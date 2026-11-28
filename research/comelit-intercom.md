@@ -1,0 +1,143 @@
+# Research — comelit-intercom silo
+
+_Collected by the Max daily run 2026-11-28 (fresh web research per page). Model/series facts only as confirmed on Comelit's own pages / 2023 US catalog._
+
+## comelit-intercom-nyc (2026-11-28, max-daily)
+
+## comelit-intercom-nyc (NYC hub) — research 2026-11-28 (max-daily)
+
+### Comelit product facts (manufacturer sources, pulled with Firecrawl 2026-11-28)
+| # | Source | Fact used |
+|---|---|---|
+| C1 | https://comelitgroupusa.com/ (scraped) | Founded 1956 by four entrepreneurs in Bergamo, Italy; operates in 96 countries, 1,000+ employees; "more than 25 million installations"; one-time license instead of monthly subscription ("No Recurring Fees"); resident app answers the door, virtual keys, elevator call; integrations incl. Livly. |
+| C2 | https://comelitgroupusa.com/case-study/parkchester-ny/ (scraped) | Parkchester (Bronx): 171 buildings, 12,271 apartments, ~48,000 residents; app-based IP video intercom replacing obsolete analog wiring; Ultra Touch entrance panels, 1456B gateways, lifetime app licenses, emergency panels, concierge switchboards; Sept 2024 start, ~9 months. |
+| C3 | https://comelitgroupusa.com/ (case study teaser) | Downtown Brooklyn: 35-story mixed-use tower, 1,098 residential units, Comelit intercom system. |
+| C4 | https://comelitgroupusa.com/products/intercom/ (scraped) | Current US monitors/handsets: Icona, People monitor, People Wi-Fi, 7Top (7" touch), Mini Audio handset, Mini Audio Handsfree, Sonus. Entry panels: Ultra (modular), 3one6 (Touch and Sense), Bello (single-family), Quadra, Ciao, Visto (wireless doorbell), Vandalcom (vandal resistant), Emergency AOR (area of refuge). |
+| C5 | https://comelitgroupusa.com/wp-content/uploads/2023/04/General-Catalog-2023.pdf (Firecrawl query, 176 pp) | Simplebus 2: "2 non-polarized wires throughout", "connection distance of up to 1,200 meters between external and internal units", "up to 120,000 users". ViP: IP-based, PoE as standard, "Cat5E or Cat6 is required", Comelit app / ViP Manager. Panel compatibility: Ultra = Simplebus 1, Simplebus 2, ViP; 3one6 = SB2 + ViP; Switch = SB1/SB2/ViP; Vandalcom = SB1/SB2/ViP; Quadra = SB2 + ViP; Ciao = SB2, traditional 4+N, 2-wire analogue; Visto = Wi-Fi/ViP. Monitors: Maxi, Icona, Mini, Mini Handsfree = SB2 + ViP; Mini Audio = SB2/4+N. Models: HFX-7000M = Quadra Mini handsfree kit; 6741W = SB2 Mini handsfree Wi-Fi monitor; 6721W = Mini handsfree monitor 2-wire; 6701W = SB2 Mini monitor with handset; 2708W/A = Simplebus 1 Mini door entry phone with handset; 1209 = 4-output power supply for 2-wire video kit; 1210 = Simplebus 2 power supply; 4888CU = Simplebus 2 colour mixer (USA); 1440 = IP (ViP) floor switch; 1406 = SB2 multi-user call forwarding module; 1409 = SB2 remote camera module; 1404 = SB2 digital switching device; 1414 = Simplebus riser shunt module. 2702W NOT found -> left out. |
+| C6 | https://comelitgroupusa.com/wp-content/uploads/2024/05/Datasheet_6205W_EN.pdf (search excerpt) | 6205W ViP hands-free door-entry phone: 5 front buttons, 2 backlit (door release, call management), 3 programmable. (not used on page) |
+
+### NYC context (reused, already sourced in research/apartment-building-security-systems.md and research/property-management-security.md)
+- MDL §50-a (nysenate.gov): post-1/1/1968 class A buildings with 8+ apartments need self-closing, self-locking entrance doors and two-way voice intercom with door release from each apartment; older buildings on majority tenant request.
+- HMC §27-2043 key lock per apartment; HMC §27-2041.1 self-closing doors (HPD), class C.
+- HPD HMC violations mentioning "intercom", 2025 (NYC Open Data wvxf-dwi5): Bronx 1,637 · Brooklyn 1,157 · Manhattan 1,020 · Queens 342 · Staten Island 24.
+- Local Law 63 of 2021 (Admin Code §§26-3001–26-3006): smart access consent/privacy/encryption/deletion; tenant can't be forced to use smart system for own apartment.
+- CHPC reading of 2023 HVS: ~54% of NYC housing built before 1947.
+
+### Customer questions seen (SERP/Reddit, 2026-11-28)
+- r/homeautomation "Comelit Ultra issues": buzz-in gives a click and the door stays open only a couple of seconds (strike/timing).
+- r/electronics "Problem with old Comelit intercom": audio + release work, buzzer only sounds intermittently.
+- r/techsupport "Comelit intercom won't turn on after I touched it" (monitor removed from wall bracket).
+- Impera blog "Why NYC intercom stopped working": handset, power supply, loose wiring, entrance panel, controller.
+
+### Prices used (site only)
+- $250 service call (START_PRICES); door-buzzer-repair-nyc ranges: station swap $250–$525, door release relay/button $250–$475, transformer $325–$650, strike + alignment $450–$950, lobby panel repair/faceplate $650–$1,800, riser repair $850–$2,400. Installation/replacement = written quote after site visit.
+
+## comelit-intercom-manhattan (2026-11-28, max-daily)
+
+## comelit-intercom-manhattan (max-daily, 2026-11-28)
+
+Queue line: comelit-intercom-manhattan | Comelit Intercom | Manhattan | up /comelit-intercom-nyc | (929) 560-0737 | GBP Bronx. Start price $250 (START_PRICES). Angle: Manhattan building stock (uptown prewar/New Law, doorman/concierge, landmarked walk-ups, ViP towers), identifying the Comelit bus, two-wire upgrade paths that keep the riser, LPC intercom rules, 2026 HPD intercom violation data by ZIP.
+
+| # | Exact query | Platform | URL | Finding | Used on page |
+|---|---|---|---|---|---|
+| C1 | Comelit Simplebus 2 system two-wire video entry datasheet | Firecrawl search | https://staticpro.comelitgroup.com/en-001/datasheets/23079-pl8451v.pdf | Simplebus 2 = Comelit digital 2-wire bus; 8451V Quadra/People Wi-Fi hands-free kit SB2; 4893M Quadra panel; 1209 Simplebus2 video kit PSU | Facts list; Identify section |
+| C2 | Comelit Mini hands-free monitor 6741W datasheet Simplebus2 | Firecrawl search (full manual text in result) | https://staticpro.comelitgroup.com/storage/2018/10/9712/MT_6741_EN.pdf | 6741W: 4.3" 16:9, hands-free, Wi-Fi 2.4 GHz b/g/n, Comelit app local+remote, compatible with all Comelit SB2 colour video systems, no masonry work; PSU 4888C/1210/1210A/1209; 6741W/BM magnetic induction; silent (privacy) button; face recognition listed | Identify; Repair 5/6; Safe checks; Upgrades; FAQ hearing loss |
+| C3 | site:comelitgroupusa.com Ultra entrance panel | Firecrawl scrape | https://comelitgroupusa.com/products/entry-panel/ultra/ | Ultra modular 2-wire or ViP; die-cast aluminum; camera up to 160x100 deg, up to 2MP; dual speakers + MEMS mic; grey/black/white; touchscreen/keypad/digital address book; BLE name management via MyComelit; virtual keys (codes/QR) via Comelit app | Repair 3/7; Upgrades; Landmarks; FAQ couriers |
+| C4 | Comelit 1456B gateway app | Firecrawl search | https://staticpro.comelitgroup.com/storage/2023/10/42824/mt-1456b-en.pdf | 1456B multi-apartment ViP gateway, up to 200 apartments, max 15 slave devices per apartment | Identify (ViP); Upgrades |
+| C5 | (same) | Firecrawl scrape | https://comelitgroupusa.com/products/entry-panel/1406-gateway/ | 1406 SB2 multi-user call forwarding module, plug & play, 9 apartments/device, 2 users/apartment, QR setup; MyComelit: tenant name changes, add/remove tenants by email, map, outage alerts | Upgrades; FAQ brownstone |
+| C6 | (from 1406 page) | Firecrawl scrape | https://comelitgroupusa.com/case-study/central-park-ny/ | "Tallest residential building in the world" (Central Park): 7 3ONE6 Touch panels, 2 concierge phones, 179 units with 6802W MAXI ViP | Borough section; Doorman section |
+| C7 | Comelit Simplebus Top 4888C power supply | Firecrawl search | https://staticpro.comelitgroup.com/storage/2018/10/9555/MT_4888C_EN.pdf | 4888C SBTOP mixer-PSU receives Simplebus 1, supplies Simplebus Top over 4 outputs | Identify (Simplebus 1 / Top) |
+| C8 | Comelit app not receiving calls reconnect | Firecrawl search | https://comelitgroupusa.com/technical-support/ | Comelit support: uninstall/reinstall app as first step when app has trouble connecting | Safe checks; FAQ Midtown app |
+| M1 | SODA `$select=class,count(*)&$where=boro='MANHATTAN' AND upper(novdescription) like '%INTERCOM%' AND inspectiondate between '2026-01-01' and '2026-11-27T23:59:59'&$group=class` | Firecrawl scrape (raw JSON) | https://data.cityofnewyork.us/resource/wvxf-dwi5.json | Manhattan 2026 YTD intercom-mention HMC violations: A 294, B 979, C 3 = 1,276 | Borough section; facts list; Rules |
+| M2 | same with `$group=zip&$order=n DESC&$limit=12` | Firecrawl scrape (raw JSON) | https://data.cityofnewyork.us/resource/wvxf-dwi5.json | 10031 169 · 10027 123 · 10032 110 · 10030 97 · 10039 97 · 10040 86 · 10035 79 · 10029 77 · 10037 62 · 10034 60 · 10033 59 · 10025 44 | Borough section; Neighborhoods |
+| M3 | LPC rules intercom installation permit staff level | Firecrawl scrape (PDF, directQuote) | https://www.nyc.gov/assets/lpc/downloads/pdf/LPC-Permit-Guidebook.pdf | Intercom panels within/adjacent to door opening or on fence/wall in front of entrance; max 2 light fixtures + 1 intercom per opening; neutral/discreet; attach at mortar joints/plain masonry/wood/metal, not cast iron/decorative; conceal conduit, else ~10 in visible painted; comparative drawings not required for in-kind intercom replacement; cut sheets required; Portico filing | Facts list; Landmarks section; FAQ UWS |
+| M4 | NYC HMC 27-2043 intercom owner maintain | Firecrawl search | https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-60147 | §27-2005 owner shall keep premises in good repair (27-2043 = dwelling-unit locks, not intercom — not cited for intercom) | Facts list; Rules |
+| R1 | reused silo/sibling sources | — | nysenate.gov MDL §50-a; HPD Tenant Data Privacy Law page; Habitat Bricks & Bucks (Turtle Bay 25% rewiring quote); HCR common rent issues (building-wide service reductions); amNY 2012 EV/LES district 330 buildings; HDC Audubon Park (2009, 19 apartment houses) | Rules; Upgrades; Neighborhoods |
+| P1 | prices | site | /door-buzzer-repair-manhattan-new-york | Station $250–$525; relay/button $250–$475; transformer $325–$650; strike+alignment $450–$950; lobby panel/faceplate $650–$1,800; riser $850–$2,400+ | Cost section; FAQ panel |
+
+Images (11, claimed in scratchpad img-claims.txt): see report. No real Comelit job photos available for Manhattan (all 4 Comelit product photos in images/equipment claimed by nyc/queens builders).
+
+## comelit-intercom-brooklyn (2026-11-28, max-daily)
+
+## comelit-intercom-brooklyn — research (max-daily, 2026-11-28)
+
+### Comelit product facts (manufacturer pages, pulled via Firecrawl 2026-11-28)
+- comelitgroupusa.com/products/entry-panels/ — entry panels: Ultra (modular), 3one6 (8" touch screen; Touch and Sense models), Bello (single-family), Quadra, Ciao, Visto (wireless), Vandalcom (vandal-resistant), Emergency AOR (area of refuge). Apartment side: People monitor (mechanical buttons, HD screen, NFC for installation/troubleshooting), People Wi-Fi (pairs to home Wi-Fi via on-screen QR code for app), Icona, 7Top (7" touch + mechanical button), Mini Audio Handset, Mini Audio Handsfree, Sonus (compact IP). "No recurring fees ... one-time licensing fee". Since 1956. 25 million+ products installed.
+- comelitgroupusa.com/products/entry-panel/ultra/ — "modular 2-Wire and ViP button panel"; keypad version; virtual keys as numeric or QR codes scanned by the audio/video module camera; field of view up to 160°x100°, resolution up to 2Mp. No IK/IP rating stated (not used).
+- Comelit General Catalog 2023 (comelitgroupusa.com/wp-content/uploads/2023/04/General-Catalog-2023.pdf) — 2-wire system "ideal for a building interested in an audio/video or audio only intercom solution utilizing the existing intercom wires"; ViP "true and unlimited IP based intercom system ... Cat5e or Cat6 is required"; 4577/100 cable for Simplebus 2 risers = two twisted red/black 1 mm² conductors.
+- staticpro.comelitgroup.com 2g32001195.pdf — 1469 interface links 2-wire and IP (hybrid blocks of flats).
+- pro.comelitgroup.com downloads — original Simplebus filed under "Simplebus discontinued".
+- comelitgroupusa.com/products/resident-app/ — Comelit App free (App Store / Google Play); video calls, remote open, virtual keys (PIN/QR), elevator control, face recognition option, Alexa/Google voice; property managers assign/update/revoke resident credentials; 75k downloads.
+- comelitgroupusa.com/case-study/downtown-brooklyn-ny-3/ — 35-story mixed-use tower, Downtown Brooklyn, 1,098 units; EZ-ULTRAMUG at entrance, 6722W Mini Handsfree in each apartment (1,098), 1952N at concierge; dealer named = JFak Security (NOT our job — page says so).
+
+### Brooklyn facts
+- NYC Open Data, HPD Housing Maintenance Code Violations (wvxf-dwi5), novdescription LIKE '%INTERCOM%', boro BROOKLYN:
+  - 2025 by ZIP (top): 11226 142; 11221 88; 11225 77; 11216 73; 11207 64; 11233 64; 11212 60; 11213 49; 11237 47; 11203 46; 11238 40; 11206 34.
+  - 2026 Jan 1–Nov 27: 1,275 (A 171, B 1,100, C 4).
+- NY Multiple Dwelling Law §50-a (nyc.gov DOB MDL pdf; Justia): class A MDs erected/converted after Jan 1 1968 with 8+ apartments need an intercom at the automatic self-locking door to the main entrance hall/lobby.
+- NY AG Residential Tenants' Rights Guide: pre-1968 MDs must have self-locking doors and two-way intercom if requested by a majority of apartments.
+- NYU Furman Center neighborhood profile: Brooklyn 954,382 housing units.
+- Brooklyn Heights designated NYC's first historic district in 1965 (DNAinfo Nov 23 2015, as already cited on co-op-security-systems-brooklyn).
+
+## comelit-intercom-queens (2026-11-28, max-daily)
+
+## comelit-intercom-queens — research (max-daily, 2026-11-28)
+
+### Comelit product facts (all from Comelit's own pages/datasheets)
+- Comelit General Catalog 2023 (comelitgroupusa.com/wp-content/uploads/2023/04/General-Catalog-2023.pdf): 2-wire system "ideal for a building interested in an audio/video or audio only intercom solution utilizing the existing intercom wires"; ViP headline "the internet at the service of door entry technology".
+- Ultra (comelitgroupusa.com/products/entry-panel/ultra/): "modular 2-Wire and ViP button panel"; 9.5x9 cm module; audio / audio-video / button / keypad / touchscreen / digital address book modules for "complexes that gather hundreds of apartments"; camera up to 160x100 deg, up to 2MP; die-cast aluminum frame resistant to weathering, chemical corrosion, UV; virtual keys (numeric or QR) via Comelit App; BLE + MyComelit app to manage names on touchscreen/digital address book; colors grey/black/white.
+- 6721W Mini hands-free monitor manual (staticpro.comelitgroup.com/storage/2021/02/26755/mt-minihf-en.pdf): wall-mounted hands-free, full-duplex, 4.3in 16:9 color; touch buttons for audio, lock release, self activation, switchboard call, privacy; door status LED; floor door call; 2 x 8-position DIP switch banks for user code and button programming; brightness control; "can only be used in Simplebus2 systems"; 115x160x22 mm; 6721W/BM adds hearing induction loop; mentions 4888C/4888CU in systems. Instruction sheet: don't run system wires in same duct as 230V+ power; products need no maintenance beyond routine cleaning; product repairs by Comelit, system repairs by qualified personnel.
+- ViP master apartment gateway datasheet (staticpro.comelitgroup.com/en-us/datasheets/13390-1456.pdf): Ethernet port for ViP riser input plus PoE ports.
+- Simplebus2 audio system diagrams PDF (staticpro.comelitgroup.com/filescms/files/diagrams-audio-simplebus2_EN.pdf).
+- Intercom range (comelitgroupusa.com/products/intercom/): Icona, People, 7Top, Mini Audio handset, Mini Audio Handsfree, Sonus, People Wifi; panels Ultra, 3one6 (Touch/Sense), Bello (single-family), Quadra, Ciao, Visto (wireless doorbell intercom), Vandalcom, Emergency AOR. App: video calls, intercom calling, remote management, elevator and gate control, virtual keys, CCTV control. "No Recurring Fees! ... one-time licensing fee".
+- Le Havre (spelled "Le Harve") Whitestone case study (comelitgroupusa.com/case-study/le-harve-whitestone-ny/): 32 buildings, 1,024 apartments; Comelit chosen "because of the need to use existing cabling while giving the tenants the latest technology including the Comelit App"; digital Ikall Metal entrance panel per building; Mini Wi-Fi 2-wire monitor (Comelit App calls anywhere, Alexa/Google Home door open, face recognition); installed by Total Security (NOT us), concluded March 2021. Note: page's own stats block (194 units, 5 acres) conflicts with its text (28 acres) — page cites only buildings/apartments/reasoning.
+
+### Queens facts
+- NYC HPD 2021 NYCHVS Selected Initial Findings: Queens 900,400 housing units (25% of city); 263,900 (29%) in buildings with an elevator; 214,600 sidewalk-to-unit without stairs.
+- NYS MDL §50-a (nysenate.gov/legislation/laws/MDW/50-A): self-closing/self-locking doors; intercom + door release in 8+ unit buildings erected/converted after Jan 1 1968.
+- NYC Building Code §1010.4.4: 8+ dwelling units need intercom at main entrance lobby door.
+- NYC Open Data HPD violations: 342 Queens 2025 violations mentioning intercom (figure carried from research/co-op-security-systems.md Queens section, all brands).
+- Jackson Heights Historic District, designated 1993, built mainly 1914–1939 (hdc.org/borough/jackson-heights/).
+- Queens door buzzer part ranges taken verbatim from door-buzzer-repair-queens-new-york.html: station $250–$525, relay/button $250–$475, transformer $325–$650, strike $450–$950, lobby panel $650–$1,800, riser $850–$2,400.
+
+## comelit-intercom-bronx (2026-11-28, max-daily)
+
+## comelit-intercom-bronx — research (max-daily, 2026-11-28)
+
+### Comelit product facts (confirmed on Comelit's own pages)
+- Comelit USA General Catalog 2023 (https://comelitgroupusa.com/wp-content/uploads/2023/04/General-Catalog-2023.pdf):
+  - 2-wire (Simplebus2): "2 non-polarized wires throughout"; 4 main entrances, 32 riser columns, 128 users per riser, 120,000 users total; up to 1,200 m between external and internal units; "ideal for a building ... utilizing the existing intercom wires. Only 2 conductors are needed for the apartments"; daisy chain or home run.
+  - ViP: "true and unlimited IP based intercom system"; Cat5e or Cat6 required; no limit to users/risers/panels/conversations; can use fiber; self-diagnosis; remote control.
+  - Older lines named in catalog: Simplebus 1 (S1 parts), Simplebus Top.
+  - Entrance panel families: Ultra, 3one6 (Touch, Sense), Switch, Vandalcom, Bello, Quadra, Ciao, Visto, Emergency.
+  - Monitor/handset families: Mini, Maxi, Icona, Planux, Sonus, Smart, Easycom, Magis, Genius.
+  - Parts: 1210 2-wire power supply (external unit + riser); 1209 Simplebus2 video kit PSU 33 VDC (110-240 VAC in); 1209/4, 1209/8; 1595 33 VDC PSU for Ikall panel; 1596B 33 VDC for 3one6 range; 1441 / 1441B ViP PSU; 1451 / 1451A ViP PoE for monitors; 1456 master apartment gateway (ViP App), 1456S slave, 1456B multi-user gateway (calls to ViP units, app, GSM/landline subject to SIP provider subscription); 6741W SB2 Mini handsfree Wi-Fi monitor; 6721W Mini handsfree; 6701W Mini with handset; 6601W Icona monitor; 4888CU Simplebus2 colour mixer for USA (8 DIN, 120 V); 1440 ViP floor switch; 1406 SB2 multi-user call forwarding module (SimpleApp); 1409 SB2 remote camera module (up to 3 cameras); 1404 SB2 digital switching device (more than one entrance); 1414 riser shunt module. Apps: MyComelit, Comelit App, Comelit ViP App, SimpleApp. 2602/2608/2702W/2708W NOT found -> not used.
+- Ultra: "modular 2-Wire and ViP button panel ... 100% Italian design" (https://comelitgroupusa.com/products/entry-panel/ultra/).
+- Ultra ViP video+touch flush panel with 5" touch module, twilight sensor (datasheet https://staticpro.comelitgroup.com/en-us/datasheets/18832-ut8090.pdf, search excerpt).
+
+### Parkchester (Bronx) — Comelit case study (https://comelitgroupusa.com/case-study/parkchester-ny/, modified 2026-10-05)
+- 171 buildings, 12,271 apartments, about 48,000 residents; built 1940s; managed by Parkchester Preservation Management.
+- Modernization launched September 2024; old wiring obsolete; nine months; Ultra Touch entrance panels, 1456B gateways, lifetime Comelit App licenses; installed by Total Security; integrated with property management software.
+- Residents without smartphones answer a phone call and dial *9; "Security" button on each panel connects to Parkchester police (3 concierge stations); resident emails/phones stored locally in each building's gateway; closed network.
+- Over 75% of residents use the app daily (vendor claim).
+- Resident help site https://www.parkchesterintercom.com/how-to-setup : email must be on file with management for the app; phone number on file for calls; check spam for the invite (via research/door-buzzer-repair.md).
+
+### Co-op City
+- https://www.coopcity.com/ : Mitchell-Lama co-op, 15,372 units, 35 high-rise buildings, 7 townhouse clusters.
+- https://www.coopcity.com/apartments : 10 chevron buildings (24 stories, 414 apts), 15 towers (33 stories, 384 apts), 10 triple-core (26 stories, 500 apts), 236 townhouses (3 floors, 2 apts). Intercom brand NOT known -> not stated.
+
+### Grand Concourse
+- HDC: most buildings in the district built 1916-1941, neo-Renaissance to Art Deco (https://hdc.org/buildings/grand-concourse-historic-district/).
+- LPC report (https://s-media.nyc.gov/agencies/lpc/lp/2403.pdf): Emery Roth & Sons designed the Art Deco 888 Grand Concourse.
+- National Register district 1987 (https://www.lehman.edu/public-art-bronx/Grand-Concourse/); LPC Grand Concourse Historic District 2011 (Wikipedia).
+
+### Law
+- MDL §50-a(2)-(3) (https://law.justia.com/codes/new-york/mdw/article-3/title-2/50-a/): class A MDs erected/converted after Jan 1 1968 with 8+ apts must have an intercom at the self-locking main door with voice to each apartment and door release from the apartment; older buildings when tenants of a majority of apartments request/consent in writing; install started within 90 days, completed within 6 months; rent-regulated cost recovery terms set by the rent agency.
+- NYC Building Code §1010.4.4 (amlegal): buildings with 8+ dwelling units need an intercom at the main entrance lobby door.
+
+### HPD violations, Bronx, 2025 (NYC Open Data wvxf-dwi5, queried 2026-11-28; novdescription contains INTERCOM, inspection date in 2025)
+- Total 1,619: class A 209, class B 1,322, class C 88.
+- By ZIP: 10457 183; 10458 177; 10452 152; 10456 144; 10467 129; 10453 125; 10460 110; 10468 97; 10459 88; 10451 80; 10455 63; 10462 43.
+
+### Prices used (all already on site: door-buzzer-repair-bronx-new-york)
+- $250 service call with diagnosis; apartment station $250-$525; door release relay/button $250-$475; 24V transformer $325-$650; amplifier $450-$900; strike + alignment $450-$950; lobby panel repair/faceplate $650-$1,800; riser pair repair/re-termination $850-$2,400. Installation = written quote after site visit.

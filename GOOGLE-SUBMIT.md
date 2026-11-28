@@ -3849,3 +3849,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-27 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-long-island | QUEUED
 2026-11-27 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-hudson-valley | QUEUED
 2026-11-27 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-nassau-county | QUEUED
+2026-11-28 | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-nyc | QUEUED
+2026-11-28 | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-manhattan | QUEUED
+2026-11-28 | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-brooklyn | QUEUED
+2026-11-28 | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-queens | QUEUED
+2026-11-28 | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-bronx | QUEUED
