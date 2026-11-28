@@ -538,11 +538,11 @@ TODO | butterflymx-installation-orange-county | ButterflyMX Installation | Orang
 TODO | butterflymx-installation-putnam-county | ButterflyMX Installation | Putnam | up /butterflymx-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | butterflymx-installation-dutchess-county | ButterflyMX Installation | Dutchess | up /butterflymx-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | butterflymx-installation-ulster-county | ButterflyMX Installation | Ulster | up /butterflymx-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | comelit-intercom-nyc | Comelit Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | comelit-intercom-manhattan | Comelit Intercom | Manhattan | up /comelit-intercom-nyc | (929) 560-0737 | GBP Bronx
-TODO | comelit-intercom-brooklyn | Comelit Intercom | Brooklyn | up /comelit-intercom-nyc | (347) 934-8335 | GBP Brooklyn
-TODO | comelit-intercom-queens | Comelit Intercom | Queens | up /comelit-intercom-nyc | (347) 434-6392 | GBP Bronx
-TODO | comelit-intercom-bronx | Comelit Intercom | Bronx | up /comelit-intercom-nyc | (646) 490-0629 | GBP Bronx
+BUILDING 2026-11-28T18:17Z max-daily | comelit-intercom-nyc | Comelit Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+BUILDING 2026-11-28T18:17Z max-daily | comelit-intercom-manhattan | Comelit Intercom | Manhattan | up /comelit-intercom-nyc | (929) 560-0737 | GBP Bronx
+BUILDING 2026-11-28T18:17Z max-daily | comelit-intercom-brooklyn | Comelit Intercom | Brooklyn | up /comelit-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-11-28T18:17Z max-daily | comelit-intercom-queens | Comelit Intercom | Queens | up /comelit-intercom-nyc | (347) 434-6392 | GBP Bronx
+BUILDING 2026-11-28T18:17Z max-daily | comelit-intercom-bronx | Comelit Intercom | Bronx | up /comelit-intercom-nyc | (646) 490-0629 | GBP Bronx
 TODO | comelit-intercom-staten-island | Comelit Intercom | Staten Island | up /comelit-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | comelit-intercom-long-island | Comelit Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | comelit-intercom-hudson-valley | Comelit Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
