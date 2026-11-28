@@ -173,3 +173,6 @@ Date | Phrase | Gamma URL | AESS page
 2026-11-27 | CCTV installation NYC | https://gamma.app/docs/sqnng0vckvdbr1r (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc
 2026-11-27 | Security cameras NYC | https://gamma.app/docs/fplkjqm9oyw6rjd (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-cameras-nyc
 2026-11-27 | Capture camera installation Hudson Valley | https://gamma.app/docs/ggmn55rt2ihi804 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-hudson-valley
+2026-11-28 | Capture camera installation Long Island | https://gamma.app/docs/6chy29vmu9qhskj (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-long-island
+2026-11-28 | AVYCON camera installation Hudson Valley | https://gamma.app/docs/3s11bcnws02wzyz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/avycon-camera-installation-hudson-valley
+2026-11-28 | GeoVision camera installation Long Island | https://gamma.app/docs/07f1sm3vgq8k7uz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/geovision-camera-installation-long-island
