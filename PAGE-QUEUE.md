@@ -554,11 +554,11 @@ TODO | comelit-intercom-orange-county | Comelit Intercom | Orange | up /comelit-
 TODO | comelit-intercom-putnam-county | Comelit Intercom | Putnam | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | comelit-intercom-dutchess-county | Comelit Intercom | Dutchess | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | comelit-intercom-ulster-county | Comelit Intercom | Ulster | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | aiphone-intercom-nyc | Aiphone Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | aiphone-intercom-manhattan | Aiphone Intercom | Manhattan | up /aiphone-intercom-nyc | (929) 560-0737 | GBP Bronx
-TODO | aiphone-intercom-brooklyn | Aiphone Intercom | Brooklyn | up /aiphone-intercom-nyc | (347) 934-8335 | GBP Brooklyn
-TODO | aiphone-intercom-queens | Aiphone Intercom | Queens | up /aiphone-intercom-nyc | (347) 434-6392 | GBP Bronx
-TODO | aiphone-intercom-bronx | Aiphone Intercom | Bronx | up /aiphone-intercom-nyc | (646) 490-0629 | GBP Bronx
+BUILDING 2026-11-29T18:18Z max-daily | aiphone-intercom-nyc | Aiphone Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+BUILDING 2026-11-29T18:18Z max-daily | aiphone-intercom-manhattan | Aiphone Intercom | Manhattan | up /aiphone-intercom-nyc | (929) 560-0737 | GBP Bronx
+BUILDING 2026-11-29T18:18Z max-daily | aiphone-intercom-brooklyn | Aiphone Intercom | Brooklyn | up /aiphone-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-11-29T18:18Z max-daily | aiphone-intercom-queens | Aiphone Intercom | Queens | up /aiphone-intercom-nyc | (347) 434-6392 | GBP Bronx
+BUILDING 2026-11-29T18:18Z max-daily | aiphone-intercom-bronx | Aiphone Intercom | Bronx | up /aiphone-intercom-nyc | (646) 490-0629 | GBP Bronx
 TODO | aiphone-intercom-staten-island | Aiphone Intercom | Staten Island | up /aiphone-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | aiphone-intercom-long-island | Aiphone Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | aiphone-intercom-hudson-valley | Aiphone Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
