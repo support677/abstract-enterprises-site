@@ -15,6 +15,7 @@ Search terms Google already shows abstractenterprisessecuritysystems.com for, wi
 |---|---|---|---|---|---|---|
 | 2026-11-27 | 22,633 | 6,857 | 435,335 | 15 NEEDS KEYWORD LIST | 32 (smart home 16, video surveillance 16) | First run. This session could not push to GitHub directly; queue committed through the GitHub connection. Pages are built by the page factory, not this run. |
 | 2026-11-28 | 22,651 | 7,095 | 455,777 | 0 new (fire detector + UniFi folded into COVERED; smart dimmer / lighting automation into Lutron) | 0 built | Data May 28 – Nov 27 (6-mo), Oct 31 – Nov 27 (28-day); 54,041 query×page rows; 3,199 sitemap URLs. All 4 keyword-ready silos (62 TODO lines) are BLOCKED at the publish gate: tools/check_page.py has no starting price for smart-home-installation, home-security-system-installation, video-surveillance-installation or burglar-alarm-installation and says to get it from Anwar (no guessed numbers). No pages built so no usage was spent on pages that can't ship. Asked Anwar via the run notification. Page factory (max-daily) is on the Comelit lines. No new keyword lists in keywords/ and no lists in Quo texts from his cell. |
+| 2026-11-29 | 22,694 | 6,395 | 368,414 | 0 new (conference-room AV, server racks, panic buttons/pendants, paging folded into COVERED; security lighting skipped as electrical) | 0 queued | Data May 29 – Nov 28 (6-mo), Nov 1 – Nov 28 (28-day); 54,094 query×page rows (6-mo), 14,749 (28-day); 3,204 sitemap URLs + 2,229 queue slugs. Only new keyword file since last run is keywords/tv-installation.md (Nov 29) — it is the list for the existing, LIVE tv-installation-* silo, not a dedicated outdoor-TV list, so Outdoor TV stays NEEDS KEYWORD LIST (a separate outdoor-TV silo would compete with tv-installation pages that already list outdoor TV). The 62 TODO lines for smart home / home security / video surveillance / burglar alarm are still blocked on starting prices (tools/check_page.py has none). No text sent: no cluster newly entered NEEDS KEYWORD LIST. Run could not git-push (repo not authorized for this session's git proxy); committed through the GitHub connection. |
 
 ## 1. Building / Queued (keyword list in keywords/)
 
@@ -36,7 +37,7 @@ Search terms Google already shows abstractenterprisessecuritysystems.com for, wi
 | Control4 | 4,476 | 445 | control4 smart home long island; control4 home automation system long island | Long Island 1,782; Westchester 1,086; NYC 544 | control4-installation-{16} (not certified yet — no dealer claim) | NEEDS KEYWORD LIST |
 | Whole-home / multi-room audio | 3,645 | 547 | multi-room audio systems long island; whole home audio brooklyn | Long Island 1,519; Westchester 688; Rockland 558 | whole-home-audio-installation-{16}; Sonos wording stays on sonos-installation-* | NEEDS KEYWORD LIST |
 | Home theater (missing areas) | 2,986 | 423 | home theater installation queens; home theater systems long island; home cinema installation nyc | Long Island 964; Queens 413; Westchester 398 | home-theater-installation-{nyc, hudson-valley, 5 boroughs, nassau, suffolk, putnam, dutchess, ulster}: 4 pages exist, no keyword file | NEEDS KEYWORD LIST |
-| Outdoor TV installation | 2,692 | 316 | outdoor tv installation long island; outdoor tv installation nyc | Long Island 906; NYC 727; Manhattan 358 | outdoor-tv-installation-{16}; link tv-installation-* | NEEDS KEYWORD LIST |
+| Outdoor TV installation | 2,692 | 316 | outdoor tv installation long island; outdoor tv installation nyc | Long Island 906; NYC 727; Manhattan 358 | outdoor-tv-installation-{16}; link tv-installation-* (Nov 29: keywords/tv-installation.md arrived but is the general TV list for the LIVE tv-installation-* pages, not an outdoor-TV list) | NEEDS KEYWORD LIST |
 | Home network / WiFi | 2,392 | 141 | home network installation scarsdale; wifi installation westchester county | Westchester 854; NYC 674; Brooklyn 310 | wifi-installation-{16}; network-installation-* keeps "network installation" | NEEDS KEYWORD LIST |
 | Surround sound | 2,001 | 207 | surround sound installation long island; surround sound design long island | Long Island 747; NYC 425 | surround-sound-installation-{16} | NEEDS KEYWORD LIST |
 | Hidden camera installation | 1,483 | 74 | hidden camera; hidden cameras; hidden camera for home | (no area) | hidden-camera-installation-nyc first; legal/consent facts sourced | NEEDS KEYWORD LIST |
@@ -71,6 +72,10 @@ Search terms Google already shows abstractenterprisessecuritysystems.com for, wi
 | Solar / mobile security trailer rental | ~1,500 | — | security tower rental; mobile solar security for rent; solar security trailer | solar-surveillance-trailer-* (16) |
 | DVR repair | 229 | 68 | dvr repair near me | security-camera-repair-*, dvr-upgrade-* |
 | Buzzer | 539 | 90 | buzzer systems nyc; replace apartment buzzer | door-buzzer-repair-*, door-buzzer-installation-nyc |
+| Conference-room / huddle-room AV | 618 | 80 | conference av installation in nyc; conference room installation long island; logitech room installer long island | av-sound-installation-* (NYC page already ranks for these and covers conference/huddle/boardroom) |
+| Server / network rack installation | 153 | 2 | server rack installation white plains ny | structured-cabling-installation-* (rack work is on those pages) |
+| Panic buttons / security pendants | 153 | 18 | panic button security system long island ny; emergency pendants | alarm-installation-* (panic buttons are alarm-panel devices) |
+| Paging / PA systems | 140 | 5 | school paging system rockland; pa system installation near me | av-sound-installation-* (watch; separate silo only if it grows and Anwar sends a list) |
 | Unmatched long tail (906 queries Nov 27; ~860 Nov 28 after the rows above) | 24,824 | — | security home systems; home cinema installation; card key access; solar security trailer rental | Mostly existing silos (home security, home theater, access control, solar-surveillance-trailer); re-checked next run |
 
 ## 4. Skipped — out of scope
@@ -83,4 +88,6 @@ Search terms Google already shows abstractenterprisessecuritysystems.com for, wi
 | Test tools ("fluke") | 1,061 | Not a service search |
 | NYC / Nassau fire alarm pages | — | Blocked until NICET (NYC) / Nassau FM number |
 | IT / VoIP / phone systems, printers, antivirus, pen testing | ~800 | Not a service Anwar has confirmed; watch only (VoIP 391 in Rockland/Putnam/Ulster) |
+| Security lighting / flood lights (non-camera) | 214 | Light-fixture install is electrical work, not our scope; floodlight cameras are covered by floodlight-camera-installation-* |
+| Panel/subpanel, water heater, chimney, plaster | ~500 | Not our scope (electrical / other trades) |
 | Spanish "camaras de seguridad" | 228 | No Spanish pages on the site; watch only |
