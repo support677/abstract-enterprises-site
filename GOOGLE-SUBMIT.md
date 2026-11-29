@@ -3858,3 +3858,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-28 | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-brooklyn | QUEUED
 2026-11-28 | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-queens | QUEUED
 2026-11-28 | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-bronx | QUEUED
+2026-11-29 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-nyc | QUEUED
+2026-11-29 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-manhattan | QUEUED
+2026-11-29 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-brooklyn | QUEUED
+2026-11-29 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-queens | QUEUED
+2026-11-29 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-bronx | QUEUED
