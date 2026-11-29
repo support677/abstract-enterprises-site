@@ -143,6 +143,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 
 2026-11-28 evening (scheduled, 01:55 UTC Nov 29, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2741 queued. Sitemap resubmitted via API (lastSubmitted 2026-11-29T01:53:33Z, 3199 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 2083 unique QUEUED URLs in 5 batches of up to 500: all 200. Inspected door-buzzer-repair-east-flatbush-brooklyn-ny (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 8 requests this morning used the daily allowance. Queue unchanged; next run starts at door-buzzer-repair-east-flatbush-brooklyn-ny. (Note: the default Chrome account prompts "Verify it's you"; use /u/1.)
 
+2026-11-29 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 10 requested, 1 indexed (door-buzzer-repair-fort-greene-brooklyn-ny, URL is on Google), 0 failed, 2724 queued. All requested URLs were Crawled - currently not indexed. fordham's first request was still "Submitting request" when the page was left (may have used quota); re-inspected and requested again with confirmation. "Quota Exceeded" on the 11th request (door-buzzer-repair-morris-park-bronx-ny, Crawled - currently not indexed), which stays QUEUED; next run starts there. Tip: reload the Overview page before each inspection - typing a new URL on an inspection page left the old result stuck.
+
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-11-15 (Anwar): CCTV INSTALLATION HUBS GO FIRST — above every other line in this file. Big gap: 256 CCTV searches, 15,522 impressions, 4 clicks, no CCTV page. The builder adds each cctv-installation-* hub here as QUEUED the moment it ships; the morning Request-indexing run requests these before anything else. Only request a URL that returns 200. -->
@@ -784,17 +786,17 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-allerton-bronx-ny | INDEXED 2026-11-28
 2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-bay-ridge-brooklyn-ny | REQUESTED 2026-11-28
 2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-bedford-park-bronx-ny | INDEXED 2026-11-28
-2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-east-flatbush-brooklyn-ny | QUEUED
-2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-east-tremont-bronx-ny | QUEUED
-2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-edenwald-bronx-ny | QUEUED
-2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-fordham-bronx-ny | QUEUED
-2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-fort-greene-brooklyn-ny | QUEUED
-2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-gowanus-brooklyn-ny | QUEUED
-2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-highbridge-bronx-ny | QUEUED
-2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-homecrest-brooklyn-ny | QUEUED
-2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-kensington-brooklyn-ny | QUEUED
-2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-madison-brooklyn-ny | QUEUED
-2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-morris-heights-bronx-ny | QUEUED
+2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-east-flatbush-brooklyn-ny | REQUESTED 2026-11-29
+2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-east-tremont-bronx-ny | REQUESTED 2026-11-29
+2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-edenwald-bronx-ny | REQUESTED 2026-11-29
+2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-fordham-bronx-ny | REQUESTED 2026-11-29
+2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-fort-greene-brooklyn-ny | INDEXED 2026-11-29
+2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-gowanus-brooklyn-ny | REQUESTED 2026-11-29
+2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-highbridge-bronx-ny | REQUESTED 2026-11-29
+2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-homecrest-brooklyn-ny | REQUESTED 2026-11-29
+2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-kensington-brooklyn-ny | REQUESTED 2026-11-29
+2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-madison-brooklyn-ny | REQUESTED 2026-11-29
+2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-morris-heights-bronx-ny | REQUESTED 2026-11-29
 2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-morris-park-bronx-ny | QUEUED
 2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-morrisania-bronx-ny | QUEUED
 2026-10-22 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-mott-haven-bronx-ny | QUEUED
@@ -3269,18 +3271,18 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-new-utrecht-brooklyn-ny | QUEUED
 2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-new-lots-brooklyn-ny | QUEUED
 2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-fiske-terrace-brooklyn-ny | QUEUED
-2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-kensington-brooklyn-ny | QUEUED
-2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-gowanus-brooklyn-ny | QUEUED
+2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-kensington-brooklyn-ny | REQUESTED 2026-11-29
+2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-gowanus-brooklyn-ny | REQUESTED 2026-11-29
 2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-ocean-parkway-brooklyn-ny | QUEUED
-2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-fort-greene-brooklyn-ny | QUEUED
-2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-homecrest-brooklyn-ny | QUEUED
+2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-fort-greene-brooklyn-ny | INDEXED 2026-11-29
+2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-homecrest-brooklyn-ny | REQUESTED 2026-11-29
 2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-gerritsen-beach-brooklyn-ny | QUEUED
 2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-prospect-lefferts-gardens-brooklyn-ny | QUEUED
 2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-park-slope-brooklyn-ny | QUEUED
 2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-prospect-park-south-brooklyn-ny | QUEUED
 2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-prospect-heights-brooklyn-ny | QUEUED
 2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-ocean-hill-brooklyn-ny | QUEUED
-2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-madison-brooklyn-ny | QUEUED
+2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-madison-brooklyn-ny | REQUESTED 2026-11-29
 2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-sea-gate-brooklyn-ny | QUEUED
 2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-new-utrecht-brooklyn-ny | QUEUED
 2026-11-11 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-marine-park-brooklyn-ny | QUEUED
@@ -3417,7 +3419,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-vinegar-hill-brooklyn-ny | QUEUED
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-stuyvesant-heights-brooklyn-ny | QUEUED
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-coney-island-brooklyn-ny | REQUESTED 2026-11-28
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-east-flatbush-brooklyn-ny | QUEUED
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-east-flatbush-brooklyn-ny | REQUESTED 2026-11-29
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-wingate-brooklyn-ny | QUEUED
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-wyckoff-heights-brooklyn-ny | QUEUED
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-weeksville-brooklyn-ny | QUEUED
