@@ -3867,3 +3867,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-29 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-brooklyn | QUEUED
 2026-11-29 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-queens | QUEUED
 2026-11-29 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-bronx | QUEUED
+2026-11-30 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-nyc | QUEUED
+2026-11-30 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-manhattan | QUEUED
+2026-11-30 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-brooklyn | QUEUED
+2026-11-30 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-queens | QUEUED
+2026-11-30 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-bronx | QUEUED

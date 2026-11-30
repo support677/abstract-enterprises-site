@@ -570,11 +570,11 @@ TODO | aiphone-intercom-orange-county | Aiphone Intercom | Orange | up /aiphone-
 TODO | aiphone-intercom-putnam-county | Aiphone Intercom | Putnam | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | aiphone-intercom-dutchess-county | Aiphone Intercom | Dutchess | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | aiphone-intercom-ulster-county | Aiphone Intercom | Ulster | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-11-30T18:17Z max-daily | akuvox-intercom-nyc | Akuvox Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-11-30T18:17Z max-daily | akuvox-intercom-manhattan | Akuvox Intercom | Manhattan | up /akuvox-intercom-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-11-30T18:17Z max-daily | akuvox-intercom-brooklyn | Akuvox Intercom | Brooklyn | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-11-30T18:17Z max-daily | akuvox-intercom-queens | Akuvox Intercom | Queens | up /akuvox-intercom-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-11-30T18:17Z max-daily | akuvox-intercom-bronx | Akuvox Intercom | Bronx | up /akuvox-intercom-nyc | (646) 490-0629 | GBP Bronx
+LIVE | akuvox-intercom-nyc | Akuvox Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+LIVE | akuvox-intercom-manhattan | Akuvox Intercom | Manhattan | up /akuvox-intercom-nyc | (929) 560-0737 | GBP Bronx
+LIVE | akuvox-intercom-brooklyn | Akuvox Intercom | Brooklyn | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | akuvox-intercom-queens | Akuvox Intercom | Queens | up /akuvox-intercom-nyc | (347) 434-6392 | GBP Bronx
+LIVE | akuvox-intercom-bronx | Akuvox Intercom | Bronx | up /akuvox-intercom-nyc | (646) 490-0629 | GBP Bronx
 TODO | akuvox-intercom-staten-island | Akuvox Intercom | Staten Island | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | akuvox-intercom-long-island | Akuvox Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | akuvox-intercom-hudson-valley | Akuvox Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx

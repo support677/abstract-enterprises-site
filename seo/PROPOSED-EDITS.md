@@ -30,3 +30,15 @@ Per DAILY-RUN.md: any job that would change an existing page stops and logs it h
    - intercom-repair-bronx → /aiphone-intercom-bronx
 2. **Still blocked by the freeze:** aiphone-intercom-staten-island and the Long Island / Hudson Valley Aiphone pages need link-downs/back-links on today's 5 pages; REBUILD lines; partial silos (same as Nov 28 list).
 3. Noticed, not changed: /intercom-repair-queens title promises "Same-Day" and lists $12,000–$28,000 ranges (conflicts with the no-same-day rule).
+
+## 2026-11-30 — Max daily run
+
+1. **Back-links to the new Akuvox pages** (keywords/akuvox.md rule: "the builder adds one contextual link back from the area's intercom installation page"). One contextual link each:
+   - intercom-installation-nyc → /akuvox-intercom-nyc
+   - intercom-installation-manhattan-ny → /akuvox-intercom-manhattan
+   - intercom-installation-brooklyn-ny → /akuvox-intercom-brooklyn
+   - intercom-installation-queens-ny → /akuvox-intercom-queens
+   - intercom-installation-bronx-ny → /akuvox-intercom-bronx
+   - /akuvox-vs-butterflymx → /akuvox-intercom-nyc (natural hub link from the comparison page)
+2. **Still blocked by the freeze:** akuvox-intercom-staten-island and the Long Island / Hudson Valley Akuvox pages need link-downs/back-links on today's 5 pages; REBUILD lines; partial silos (same as Nov 28/29 lists).
+3. Noticed, not changed: the intercom-installation-* borough pages list a "$150–$1,200" Repair & Upgrade range that sits below the $250 service call, and an "Akuvox Smart IP Intercom — Starting at $950" card (Manhattan's says $800). The Akuvox pages left the repair range out; NYC, Queens and Bronx repeat the area's Akuvox "starting at" figure as listed.
