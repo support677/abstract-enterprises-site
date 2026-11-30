@@ -1,0 +1,347 @@
+# Research — Aiphone Intercom silo (aiphone-intercom-*)
+
+Built 2026-11-29 (max-daily). Silo-wide findings and question register live in each area section below; every entry is query · platform · URL · finding · section used. Sources that could not be reached are marked EMPTY (not accessible in build env).
+
+## nyc
+
+## aiphone-intercom-nyc (NYC hub) — research 2026-11-29 (max-daily)
+
+_Fresh research for the NYC hub of the new aiphone-intercom silo. Every Aiphone series/model/feature on the page was confirmed on aiphone.com (Firecrawl scrape/search, 2026-11-29). Anything not confirmed there was dropped. Format: exact query · platform · URL · finding · page section used._
+
+### A. Aiphone product facts (manufacturer pages)
+
+| # | Exact query / action | Platform | URL | Finding | Section used |
+|---|---|---|---|---|---|
+| A1 | scrape | Firecrawl scrape | https://www.aiphone.com/products/gt-series/ (modified 2026-05-27) | GT Series = "Multi-tenant intercom system for new builds and retrofit projects"; capacity strip 480 entrance stations / 96 guard stations / 5,000 tenant stations; "highly expandable multi-tenant solution offers the advantage of using existing wire and infrastructure"; digital or modular entrance stations; PTZ camera control; audio-only entrance station available; video guard/concierge stations; reception mode intercepts visitor calls; mobile app configuration via NFC; pairs with AC Nio access control (embedded, on-site or cloud). Components listed: GT-1A, GT-1C7W, GT-1C7, GT-1D, GT-1M3, GT-MKB-N, GT-RY, GFK-PS, GT-DB, GT-DB-VN, GT-DBP, GT-VB. | Map of lines; choosing a series; equipment; upgrades |
+| A2 | "site:aiphone.com GT Series multi-tenant intercom" | Firecrawl search | https://www.aiphone.com/wp-content/uploads/GTV-DES202B-Spec.pdf | GTV-DES202B = modular video entrance station for the GT Series. | Equipment |
+| A3 | scrape (query) | Firecrawl scrape | https://www.aiphone.com/products/gt-1c7w/ (modified 2026-04-22) | GT-1C7W: app-compatible audio/video tenant station, 7" touchscreen, "Aiphone Type GT App capable (Up to 8 apps)", WLAN IEEE802.11b/g/n, hands-free, door release, concierge/guard call, PTZ; wire type 2-conductor solid non-shielded (Aiphone #872002 audio / #871802 video). | Upgrades (app on GT); equipment |
+| A4 | "site:aiphone.com GT-BC bus control unit GT Series power supply" | Firecrawl search | https://www.aiphone.com/products/gt-bc/ ; https://www.aiphone.com/products/gt-vbc/ ; https://www.aiphone.com/wp-content/uploads/GT-Series-GT-DMBN-SSP-Specificaiton.pdf | GT-BC = audio bus control unit that distributes power and data to all GT stations; GT-VBC = video bus control unit that supplies power to the video line, DIN-rail mounted; GT-DMBN-SSP: separate power supply for the LCD, audio/video power on the common bus wires, 24V DC. (Wiring distances in the multi-building manual NOT reproduced.) | Repair (whole building down); equipment |
+| A5 | "site:aiphone.com GT-DMB-N digital video entrance station keypad directory" | Firecrawl search | https://www.aiphone.com/products/gt-dmb-n/ | GT-DMB-N = 3-in-1 video entrance station with NFC reader; digital display and directory with 10-digit keypad for direct dialing and access control; 3.5" color LCD shows greeting, directory, status (spec PDF). | Equipment; repair (directory) |
+| A6 | scrape (query) | Firecrawl scrape | https://www.aiphone.com/products/ix-ixg-series/ (modified 2026-11-05) | IX/IXG = "IP video intercom built for commercial buildings, offices, and apartments"; weather- and vandal-resistant door stations; video guard stations; call transfer; elevator integration; physical and software answering stations; remote unlock through the IXG app or a standard telephone call; QR or PIN codes per visitor; AiphoneCloud Remote Management; SIP and ONVIF compliant; IXG-DM7-HIDA; pairs with AC Nio (local or cloud). Combined capacity strip shows 9,999. | Choosing a series; upgrades; IXG app questions |
+| A7 | scrape (query) | Firecrawl scrape | https://www.aiphone.com/news/aiphone-introduces-ixg-series-multi-tenant-video-intercom-solution/ | March 9, 2020: IXG introduced for multi-tenant and mixed-use buildings; cloud-based IXG Mobile App lets tenants screen visitors and unlock from their phones; app may be used with or without an interior station; calls can go to a guard station first; elevator control adaptor available. | Choosing a series; upgrades |
+| A8 | "\"Aiphone\" IXG app not receiving calls OR \"IXG app\" notifications problem" | Firecrawl search | https://www.aiphone.com/wp-content/uploads/2021/03/IXG-Complete-Quick-Start-Guide.pdf | "Outbound communication is required for the IXG Mobile app to function." | Repair (IXG app offline); FAQ-lane answers on internet |
+| A9 | scrape (query) | Firecrawl scrape | https://www.aiphone.com/products/jo-series/ (modified 2026-06-04) | JO = "Smart video intercom system with mobile app for homes and offices"; 7-inch touchscreen or 7-inch screen with side buttons; app = Aiphone Intercom App Type B; receive video calls and unlock from anywhere; video clip recording. Component list includes JO-1MDW, JO-1FD, JO-DV, JOS-1AW/1FW/1VW, JK-MB. Station counts on the page were inconsistent in the scrape -> no counts used. | Choosing a series (houses); equipment |
+| A10 | scrape (query) | Firecrawl scrape | https://www.aiphone.com/products/jp-series/ (modified 2026-10-28) | JP = video intercom "for residential and commercial use"; up to 4 door stations and 8 answering stations; 7-inch touchscreen; saves 20 calls built-in, up to 1,000 with microSD; paging; T-Coil compatibility; station-to-station or centralized wiring. | Choosing a series; equipment |
+| A11 | "site:aiphone.com JK Series video intercom" | Firecrawl search | https://www.aiphone.com/resources/jk-1hd-instructions/ ; https://www.aiphone.com/resources/jk-1med-instructions/ ; https://www.aiphone.com/products/jk-mb/ ; https://www.aiphone.com/products/jv-series/ | Aiphone itself labels JK-1HD and JK-1MED "Discontinued 09/30/19". JK-MB is a current mullion bracket for JO-DV, JP-DV and JV-DV door stations. JV Series = doorbell-style video intercom for homes and offices. | Upgrades (legacy JK); equipment |
+| A12 | "site:aiphone.com LEF Series intercom" | Firecrawl search | https://www.aiphone.com/products/lef-series/ ; /products/lef-5c/ ; /products/lef-3l/ | LEF = analog master stations: LEF-5C 5-channel, up to 6 stations, all call, hands-free reply; LEF-3L 3-channel, up to 4 stations, selective door release. | Choosing a series (offices); repair |
+| A13 | "site:aiphone.com AC Nio access control software" | Firecrawl search | https://www.aiphone.com/products/ac-nio-software/ ; https://www.aiphone.com/products/ac-series/ | AC Nio = software at the heart of Aiphone access control; manage one or several sites; real-time activity, user and muster reports; emergency lockdown; cloud or on-premises. | Integrations |
+| A14 | scrape (query) | Firecrawl scrape | https://www.aiphone.com/about/ | Aiphone founded 1948 in Nagoya, Japan; U.S. subsidiary 1970 (Greater Seattle area); operates in over 60 countries. | Intro |
+| A15 | "site:aiphone.com warranty two year limited warranty Aiphone products" | Firecrawl search | https://www.aiphone.com/support/warranty-repair-return/ | "Aiphone warrants its products to be free from defects in materials and workmanship under normal use and service for either two or five years, depending on" the product. Aiphone runs its own repair-order (RO) process. | Warranty answers; AI reality check |
+| A16 | "site:aiphone.com where to buy find a dealer Aiphone products sold through" | Firecrawl search | https://www.aiphone.com/sales/where-to-buy-aiphone/ | Aiphone sells through authorized distributors and select dealers found on its Distributor Map. (Abstract Enterprises Security Systems is not an Aiphone dealer -> page says so.) | Dealer-status answers |
+| A17 | "site:aiphone.com IXG app license tenant lifetime IXGW-GW gateway" | Firecrawl search | https://www.aiphone.com/IXG-Portal-Management-Guide | IXG Portal account and setup guide exists (Aiphone's). Per-tenant "lifetime license" wording found only on distributor sites (ADI, sdepot) -> NOT used; page says licensing terms are Aiphone's. /products/ixgw-gw/ returned 404. | Dropped |
+
+### B. NYC data and law
+
+| # | Exact query / action | Platform | URL | Finding | Section used |
+|---|---|---|---|---|---|
+| B1 | SoQL: `$select=boro,count(*)` where upper(novdescription) like '%INTERCOM%' and inspectiondate in 2025, group by boro | NYC Open Data (HPD Housing Maintenance Code Violations, wvxf-dwi5) via Firecrawl fetch, 2026-11-29 | https://data.cityofnewyork.us/resource/wvxf-dwi5.json | 2025 (inspection date): Bronx 1,619 · Brooklyn 1,116 · Manhattan 991 · Queens 340 · Staten Island 24 = 4,090. | Five boroughs; HPD section; facts list |
+| B2 | same, `$select=class,count(*)` 2025 | NYC Open Data | same | 2025 by class: A 690 · B 3,296 · C 104. | HPD section |
+| B3 | same, count 2024 | NYC Open Data | same | 2024 citywide: 4,277. | HPD section |
+| B4 | same, 2026-01-01 to 2026-11-28, by boro | NYC Open Data | same | 2026 to Nov 28: Bronx 1,857 · Manhattan 1,280 · Brooklyn 1,248 · Queens 407 · Staten Island 37 = 4,829 (already above all of 2025). | Five boroughs; HPD section |
+| B5 | same 2026, group by novdescription, top 4 | NYC Open Data | same | Typical wording: "§ 27-2005 HMC: PROPERLY REPAIR OR REPLACE THE BROKEN OR DEFECTIVE INTERCOM SYSTEM ..." (at building entrance, public hall, vestibule, 1st story). | HPD section |
+| B6 | scrape (query) | Firecrawl scrape | https://law.justia.com/codes/new-york/mdw/article-3/title-2/50-a/ | MDL §50-a(2): class A multiple dwellings erected or converted after Jan 1 1968 with 8+ apartments need an intercom at the self-locking lobby door with voice to each apartment and door release from the apartment; §50-a(3): older buildings when tenants of a majority of apartments request or consent in writing; install started within 90 days, finished within six months. | Facts list; HPD section; rules |
+| B7 | "NYC Local Law 63 of 2021 smart access building tenant data privacy act" | Firecrawl search | https://www.nyc.gov/site/hpd/services-and-information/tenant-data-privacy-law.page ; https://intro.nyc/local-laws/2021-63 | Smart access (fobs, apps, biometrics) in class A multiple dwellings: written privacy policy, express consent, minimum data, destroy authentication data within 90 days, cannot require a tenant to use the smart system to enter their own unit, no location tracking. | Rules; IXG app section |
+| B8 | "Citizens Housing and Planning Council 2023 Housing and Vacancy Survey housing built before 1947 percent" | Firecrawl search | https://www.nyc.gov/assets/hpd/downloads/pdfs/about/2023-nychvs-selected-initial-findings.pdf | 2023 NYCHVS: 2,017,000 units (54%) in buildings built before 1947. | Map of lines (why GT retrofit on existing wire matters) |
+
+### C. Local news, Reddit and SERP (customer questions)
+
+| # | Exact query | Platform | URL | Finding | Section used |
+|---|---|---|---|---|---|
+| C1 | "New York City building intercom broken tenants HPD 2026 news" | Firecrawl news search + scrape | https://www.thecityreporter.nyc/2026/02/26/rental-ripoff-hearing-tenants-landlords-mamdani/ | THE CITY, Samantha Maldonado, Feb 26 2026: Crown Heights tenant Kelsey testified that "Having so many seniors [in the building] and a smartphone-based intercom and payments — so many people have lost so much agency..."; the building's front door was unlocked for a month when the intercom broke. | Facts list (real quote); app vs wall-station section |
+| C2 | "reddit Aiphone intercom apartment not working buzz door NYC" | Firecrawl search | https://www.reddit.com/r/AskNYC/comments/17knzko/ ; /10uzqs0/ ; /163x84v/ ; /aospte/ | r/AskNYC: walk-up buzzer broken "nearly a year"; fifth-floor walk-up tenant can't let guests, packages or food delivery in; buzzer sounds one way but can't unlock the door downstairs (broken two years); building-wide outage for weeks with missed packages. (Not Aiphone-specific.) | Who books; booking lane; repair symptoms |
+| C3 | "reddit Aiphone GT intercom building problem" | Firecrawl search | https://www.reddit.com/r/accesscontrol/comments/1r1dzqv/ ; /1scfk1y/ ; /1uh0ivh/ ; /1jo390a/ ; https://www.reddit.com/r/askanelectrician/comments/awai5g/ ; https://www.reddit.com/user/Aiphone_Official/ | Condo Aiphone panel answering "denied" when residents are dialed; 10-unit condo with GT analog video/audio asking about 2-wire replacements; GT-DMB-N blank screen and entry code not working; triple beep = station can't perform the requested action (call rules); owner told by Aiphone an old GT unit was not app compatible; Aiphone's official account notes stable power could mean the GT-BC itself is failing. | Repair symptoms; upgrades; AI reality check |
+| C4 | "Aiphone intercom repair NYC" | Firecrawl search (Bing/DDG substitute) | https://vertexsecurity.com/intercom-repair-nyc/ ; https://www.imperasecurity.com/intercom-repair ; https://senecasecurity.com/repair/intercoms/aiphone/ ; https://security-systems.nyc/service/intercom-systems/aiphone/ | Competitors list Aiphone among brands serviced; one claims "authorized installer"; Impera notes discontinued parts on older Aiphone. Angles they lack: series-choice guide by NYC building type, 2026 HPD data by borough, honest dealer status, published service-call/part prices. | Positioning only (no competitor named on page) |
+| C5 | Google PAA / PASF / AI Overview / Answer the Public / Yelp 1-3 star for "aiphone intercom repair nyc" | Google, ATP, Yelp | — | EMPTY (not accessible in build env). Firecrawl web search used as the substitute surface; keyword file informational/voice phrases used as FAQ seeds. | — |
+
+### D. Prices used (site only)
+- $250 service call (START_PRICES in tools/check_page.py; /intercom-pricing). Part ranges exactly as on /door-buzzer-repair-nyc: apartment station $250–$525; door release relay/button $250–$475; 24V transformer $325–$650; electric strike + alignment $450–$950; lobby panel repair/faceplate $650–$1,800; riser pair repair/re-termination $850–$2,400. Installation/replacement = written quote after site visit. Financing: Wisetack, subject to approval. Labor warranty: 30 days (site), longer paid add-on.
+
+### E. Dropped / not confirmed
+- JF Series, KB Series, AC Series hardware model numbers, IXG app per-tenant license price or "lifetime" wording, IXGW-GW capacity (404 on aiphone.com), JO station counts (inconsistent), GT wiring distances (manual content, not reproduced).
+
+### Questions used on this page (register)
+Lane = booking, scope, brand/dealer status, product-line choice, process.
+
+FAQ (visible + FAQPage):
+- How soon can an Aiphone service visit be booked anywhere in New York City?
+- Is the $250 Aiphone service call credited if the repair goes ahead?
+- Will Aiphone's dealer locator list Abstract Enterprises Security Systems?
+- Do you work on every Aiphone family, or only apartment-building systems?
+- Which Aiphone family suits a small walk-up compared with a large elevator building?
+- Is GT or IXG the better Aiphone choice when a building is rewiring anyway?
+- Can an Aiphone visit be booked online instead of by phone?
+- Does pricing a new Aiphone system require a site visit first?
+- Does the technician carry Aiphone parts on the first visit?
+- Do you manage IXG app accounts or AiphoneCloud logins for residents?
+- Can a managing agent book Aiphone work for several buildings in one request?
+- Do you service Aiphone systems in offices, clinics and schools as well as apartments?
+- What does the written report after an Aiphone visit include?
+
+Question headings (Questions section and CTA):
+- Aiphone System Down in Your Building?
+- Who makes Aiphone equipment, and where does manufacturer support come from?
+- Does Aiphone sell straight to New York owners, or through installers?
+- Can a system still under Aiphone's warranty be serviced by an independent contractor?
+- Which jobs sit outside an Aiphone service visit?
+- Can one visit cover several entrances in the same building?
+- What should a photo of an Aiphone system show before the first visit?
+- How are apartment visits sequenced in an occupied building?
+- Who gets the paperwork when a managing agent books and a super lets us in?
+
+## manhattan
+
+## manhattan
+
+Page: `/aiphone-intercom-manhattan` (Manhattan, phone (929) 560-0737, Bronx GBP, up-link `/aiphone-intercom-nyc`). Built 2026-11-29.
+Format: exact query · platform · URL · finding · page section used.
+
+### Local / Manhattan
+
+| # | Exact query | Platform | URL | Finding | Section used |
+|---|---|---|---|---|---|
+| 1 | SoQL `select class,count(*) where boro='MANHATTAN' AND upper(novdescription) like '%INTERCOM%' AND inspectiondate>='2026-01-01T00:00:00' group by class` | NYC Open Data (Socrata API, via Firecrawl scrape) | https://data.cityofnewyork.us/resource/wvxf-dwi5.json | Class A 296, B 981, C 3 = 1,280 intercom-related HPD violations in Manhattan, Jan 1 – Nov 28 2026 | The Borough (para 4 + facts list); AI Reality Check ("just an inconvenience") |
+| 2 | SoQL `select count(distinct buildingid), count(*), max(inspectiondate) where ...same filter...` | NYC Open Data | https://data.cityofnewyork.us/resource/wvxf-dwi5.json | 702 distinct buildings; 1,280 violations; latest inspection date 2026-11-28 | The Borough; facts list |
+| 3 | SoQL `select violationstatus,count(*) where ...same filter... group by violationstatus` | NYC Open Data | https://data.cityofnewyork.us/resource/wvxf-dwi5.json | Open 934, Close 346 at time of query | The Borough; facts list |
+| 4 | SoQL `select communityboard,count(*) where ...same filter... group by communityboard order by count(*) desc` | NYC Open Data | https://data.cityofnewyork.us/resource/wvxf-dwi5.json | CB10 330, CB12 311, CB9 232, CB11 193, CB7 56, CB8 50, CB2 28, CB4 26, CB3 26, CB6 13, CB5 8, CB1 7 (CB9–12 = 1,066) | The Borough; Coverage Area (by district) |
+| 5 | NY MDL 50-a (known statute) | NY Senate | https://www.nysenate.gov/legislation/laws/MDW/50-A | Intercom with two-way voice + door release in class A MDs of 8+ apartments built/converted after 1/1/1968; older ones on written majority tenant request | Facts list; AI Reality Check |
+| 6 | "NYC Tenant Data Privacy Act smart access building Local Law 63 2021 HPD" | Firecrawl search | https://www.nyc.gov/site/hpd/services-and-information/tenant-data-privacy-law.page ; https://intro.nyc/local-laws/2021-63 | Owners of MDs with smart access (incl. mobile app) must give tenants a data retention/privacy policy; data minimization; no harassment/eviction use; can't require smart access to enter own unit | Facts list; Phones and Cloud ("Tenant Data Privacy Law"); FAQ 11 |
+| 7 | "NYC DOB Facade Inspection Safety Program FISP buildings greater than six stories Local Law 11" | Firecrawl search | https://www.nyc.gov/site/buildings/safety/facade-local-law.page ; https://www.nyc.gov/site/buildings/safety/facade-inspection-safety-program-fisp-filing-instructions.page | Buildings higher than six stories: facade inspection every 5 years + technical report filed with DOB | Facts list; Facades and Landmarks |
+| 8 | "LPC rules intercom panel installation landmark building staff level permit 63 RCNY" | Firecrawl search | https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook%20_Chapter11_HealthSafety.pdf | LPC Permit Guidebook Chapter 11 includes "Installing Light Fixtures and Intercom Panels" | Facades and Landmarks |
+| 9 | "reddit Manhattan apartment intercom broken building Aiphone buzzer" | Firecrawl search (web) | https://www.reddit.com/r/AskNYC/comments/10uzqs0/landlord_wont_fix_my_intercom_is_there_any_legal/ | Fifth-floor walk-up resident can't let in guests, packages, food delivery without going downstairs (location not stated as Manhattan; used as NYC resident voice) | AI Reality Check ("just an inconvenience") |
+| 10 | same query | Firecrawl search | https://www.nytimes.com/2024/01/20/realestate/that-broken-intercom-in-your-apartment-is-illegal-heres-what-to-do.html | NYT 2024: buildings must have two-way voice intercom linking front door to each apartment | Background only (not cited on page) |
+| 11 | "Manhattan co-ops share of housing stock cooperative apartments percent Furman Center" | Firecrawl search | https://www.nytimes.com/2012/10/07/realestate/getting-started-choosing-between-a-co-op-and-a-condo.html | 2012 quote: Manhattan ~75% co-op / 25% condo (Miller Samuel) | Not used (dated) |
+| 12 | "Harlem OR "Washington Heights" OR Inwood tenants broken intercom building news 2025 2026" | Firecrawl search (web+news) | — | EMPTY (no results) | — |
+| 13 | "Manhattan tenants intercom broken landlord HPD news" | Firecrawl search (news) | https://www.thecityreporter.nyc/2026/02/26/rental-ripoff-hearing-tenants-landlords-mamdani/ | Intercom anecdote is Bushwick (Brooklyn), not Manhattan | Not used (wrong area) |
+| 14 | Street names / corridors (Broadway, Fort Washington Ave, Bennett Ave, Dyckman, Strivers' Row, Convent Ave, Riverside Dr, Frederick Douglass Blvd, West End Ave, Central Park West, Park Ave, Fifth Ave) | General knowledge of real Manhattan streets; no stats attached | — | Building-type descriptions only, no figures | Coverage Area |
+| — | Google PAA / PASF / Answer the Public / AI Overview / Yelp 1–3★ / Bing / DDG for "aiphone intercom repair manhattan" | — | — | EMPTY (not accessible in build env) | AI Reality Check claims are the commonly repeated generic claims, not quoted SERP text |
+
+### Aiphone (manufacturer facts, all confirmed on aiphone.com / know.aiphone.com)
+
+| # | Exact query / URL | Platform | URL | Finding | Section used |
+|---|---|---|---|---|---|
+| A1 | "site:aiphone.com GT Series multi-tenant video intercom" | Firecrawl search + scrape | https://www.aiphone.com/products/gt-series/ | GT: multi-tenant for new builds and retrofits; 480 entrance / 96 guard / 5,000 tenant stations; uses existing wire; audio-only entrance option; video guard/concierge stations; reception mode intercepts calls; GT-1A, GT-1C7W, GT-1C7, GT-1D, GT-1M3, GT-MKB-N (guard w/ NFC), GT-DB, GT-DB-VN, GT-VB; pairs with AC Nio (embedded, on-site, cloud); door stations withstand rain/snow, tamper resistant | Borough facts; Know Your System; Doorman; Upgrade Paths; Facades |
+| A2 | scrape | Firecrawl | https://www.aiphone.com/products/ix-ixg-series/ | IX/IXG: 9,999 door / answering / mobile apps; weather- and vandal-resistant door stations; guard stations; call transfer; elevator integration; unlock via IXG app or telephone call; QR or PIN codes; AiphoneCloud remote mgmt; IXG-2C7, IXG-2C7-L (T-coil), IXG-MK, IXG-DM7-HIDA, IXGS-TE | Know Your System; Doorman; Phones and Cloud |
+| A3 | scrape (query) | Firecrawl | https://www.aiphone.com/products/gt-1c7w/ | 7" touchscreen; Aiphone Type GT App; WLAN 802.11b/g/n; up to 8 apps; wire #872002 audio / #871802 video | Phones and Cloud; Partial Faults (video cable); FAQ 3 |
+| A4 | "site:aiphone.com IXGW-GW mobile app gateway IXG app license" → scrape | Firecrawl | https://www.aiphone.com/products/ixgw-tgw/ | Cloud gateway for IX/IXG; connects door stations to IXG app; AiphoneCloud; optional 4G LTE, 10-digit telephone dialing from entrance panels; AT&T nano SIM; PoE | Phones and Cloud; AI Reality Check; FAQ 10 |
+| A5 | scrape (query) | Firecrawl | https://www.aiphone.com/aiphonecloud/ | Remote programming; property managers update tenant info, move-ins/outs, enroll app users; manage SIM billing; activate licenses and renew subscriptions | Phones and Cloud (licenses); Maintenance; FAQ 9 |
+| A6 | scrape (query) | Firecrawl | https://www.aiphone.com/industries/multi-tenant/ | GT: use existing wires, add in-unit stations and mobile apps; IXG: QR guest passes; door stations for package rooms, bike rooms, amenity spaces | Doorman (package rooms); Phones and Cloud |
+| A7 | scrape (query) | Firecrawl | https://www.aiphone.com/products/ixg-2c7/ | 7" touchscreen; PoE 802.3af; microSD recording; DND | Know Your System; Phones and Cloud; FAQ 4 |
+| A8 | scrape (query) | Firecrawl | https://www.aiphone.com/products/ixg-dm7-hida/ | 7" LCD, 720p camera, built-in HID reader (Prox/iCLASS), IP65 / IK08, PoE | Doorman (self-service) |
+| A9 | "Aiphone GT-DMB-N digital entrance station directory 500 tenants" | Firecrawl search | https://www.aiphone.com/wp-content/uploads/GT-Series-GT-DMBN-SSP-Specificaiton.pdf ; https://www.aiphone.com/wp-content/uploads/GT-Series-GT-Quick-Start-Installation-Guide.pdf | GT-DMB-N keypad direct dial + authorized entry; 3.5" color LCD greeting/directory/status; digital entrance stations must be programmed with resident info before tenant stations are addressed | Know Your System; Whole-Building Outages |
+| A10 | scrape (query) | Firecrawl | https://know.aiphone.com/en_US/common-issues-gt | KB titles incl. "Entrance Station Calling Multiple Tenants at Once", "Says 'Initializing' When Placing a Call", "Unresponsive GT-NS or GT-DM Digital Directory" | Whole-Building Outages; FAQ 2 |
+| A11 | "Aiphone warranty two year limited warranty aiphone.com" | Firecrawl search | https://www.aiphone.com/support/warranty-repair-return/ | "2-5 year limited bench warranty" | Maintenance (warranty) |
+| A12 | "Aiphone Corporation founded 1948 Japan" | Firecrawl search | https://www.aiphone.com/about/ | Aiphone Company LTD founded in Nagoya, Japan, 1948 | The Borough |
+| A13 | scrape (query) | Firecrawl | https://www.aiphone.com/products/jo-series/ | JO for homes and offices; 2 door / 2 answering / 8 apps; Intercom App Type B free, no subscription | Know Your System; Phones and Cloud |
+| A14 | "Aiphone JO Series JP Series JK Series AC Nio product page" | Firecrawl search | https://www.aiphone.com/products/jp-series/ | JP: larger homes and businesses | Know Your System |
+| A15 | "Aiphone IXG mobile app subscription fee license per unit" | Firecrawl search | distributor listings (adiglobaldistribution.us etc.) | IXG-APP "lifetime license per tenant" sold by distributors — NOT confirmed on aiphone.com, so not stated on page; page says licenses/subscriptions are set by Aiphone and listed in our scope | Phones and Cloud (wording only) |
+
+Dropped (not confirmed on aiphone.com): IXG-APP per-tenant license price/terms; LEF and KB series details; JK series (only a JK-MB bracket found); any discontinued status.
+
+### Question register additions (aiphone-intercom-manhattan)
+FAQ:
+1. Every apartment in our Manhattan building lost the Aiphone GT system overnight. What should the super have ready for the technician?
+2. Our Aiphone lobby panel rings several apartments at once or shows "Initializing." Does the whole GT system need replacing?
+3. Can a Manhattan co-op offer Aiphone app answering only to the shareholders who want it?
+4. Does moving our Manhattan building from Aiphone GT to IXG mean opening walls in every apartment?
+5. What does our managing agent need from you before Aiphone work starts in a Manhattan co-op or condo?
+6. Can an Aiphone upgrade in a Manhattan building be split across two budget years?
+7. Will our Manhattan doorman lose the ability to call apartments while the Aiphone entrance station is replaced?
+8. How should an Aiphone guard station behave in a Manhattan building with a part-time doorman?
+9. Who updates resident names on our Aiphone system when Manhattan apartments sell or turn over?
+10. Our building is changing internet providers. What happens to Aiphone IXG app calls during the switch?
+11. Do New York City smart-access privacy rules apply when a Manhattan building adds Aiphone app entry?
+12. How much notice do Manhattan residents need before Aiphone apartment stations are swapped?
+AI Reality Check H3 claims (statements): needs internet; swap indoor unit for app; costs a few thousand; any electrician; only authorized dealer; just an inconvenience; cloud-first switch fixes reliability.
+
+### Images
+images: 11 reused from images/door-buzzer-repair/ (a–l pool; no real Aiphone job photos yet). Every md5 chosen appears only in a–l files and on no comelit-intercom-* page.
+
+## brooklyn
+
+## aiphone-intercom-brooklyn — research (max-daily, 2026-11-29)
+
+Builder: subagent for slug `aiphone-intercom-brooklyn` (Brooklyn, (347) 934-8335, Brooklyn GBP 1282 Troy Ave, up-link /aiphone-intercom-nyc). Every entry: exact query · platform · URL · finding · page section where used. Pulled 2026-11-29 with Firecrawl (search + scrape). Sources that could not be reached are marked EMPTY.
+
+### Aiphone product facts (manufacturer pages only)
+
+- `site:aiphone.com GT Series multi-tenant video intercom` · Firecrawl search → scrape · https://www.aiphone.com/products/gt-series/ · GT Series = "Multi-tenant intercom system for new builds and retrofit projects"; capacity shown: 480 entrance stations, 96 guard stations, 5,000 tenant stations; "Our highly expandable multi-tenant solution offers the advantage of using existing wire and infrastructure"; door stations "designed to withstand harsh conditions such as rain and snow"; "sleek, digital entry option or a highly customizable modular option"; PTZ camera control; "Audio-only entrance station available"; tenant stations "Unlock entrance from tenant station"; reception mode for guard/concierge; "Mobile app configuration via NFC"; pairs with AC Nio access control ("embedded, on-site, or cloud hosting"). Components listed: GT-1A (audio open voice tenant station), GT-1C7W (app-compatible audio/video tenant station), GT-1C7 (7" video tenant station), GT-1D (audio handset tenant station), GT-1M3 (3.5" video tenant station), GT-MKB-N (video guard station with NFC), GT-RY (option relay), GT-DB / GT-DB-VN (audio module, with NFC), GT-DBP (panel), GT-VB (camera module). · Used: hero quick answer, "Which Aiphone line" section, GT sections, upgrade section, AI-myths section.
+- `GT-1C7W` · Firecrawl scrape (query mode) · https://www.aiphone.com/products/gt-1c7w/ · 7" touchscreen; "Aiphone Type GT App capable (Up to 8 apps)"; WLAN IEEE802.11b/g/n; wire type 2-cond. solid non-shielded (Aiphone #872002 audio, #871802 video). · Used: app section, upgrade section, FAQ (app answering for some tenants).
+- `GT-1M3` · Firecrawl scrape · https://www.aiphone.com/products/gt-1m3/ · "Video Tenant Station with 3.5" Display"; digital PTZ; power "DC 24V. Supplied from GT-BC, GT-VBC"; hands-free (VOX) or push-to-talk; secondary option button triggers an N/O contact. · Used: hero photo caption (photo visibly shows a GT-1M3), GT tenant station section, power section (no steps).
+- `site:aiphone.com GT-BC bus control unit power supply GT Series` · Firecrawl search · https://www.aiphone.com/products/gt-bc/ · "GT-BC is an Aiphone GT Series Audio Bus Control Unit that distributes power and data to all GT stations". Same search: GT-DMBN-SSP spec PDF (https://www.aiphone.com/wp-content/uploads/GT-Series-GT-DMBN-SSP-Specificaiton.pdf) "works on a common bus wiring system, carrying the call and communication functions on a 2-conductor wire, and the video signal on a second". · Used: "How a GT system is laid out" (plain-language only, no wiring steps), whole-building-down symptom.
+- `JO Series` · Firecrawl scrape · https://www.aiphone.com/products/jo-series/ · "Smart video intercom system with mobile app for homes and offices"; 2 door stations, 2 answering stations, 8 mobile apps; answering stations "7-inch touchscreen or a 7-inch expanded video screen with side buttons"; recording up to 10 calls built-in, microSD expansion; "Download the Aiphone Intercom App Type B for free. No subscription required."; "Control a secondary device like a light or gate"; JO-DV = "Video door station for JO and GT Series"; JOS-1AW/1FW/1VW box sets; JOW-2D adaptor "allows two video door stations". · Used: house systems section, JO vs JP section, FAQ.
+- `JO-1MDW` · Firecrawl scrape · https://www.aiphone.com/products/jo-1mdw/ · analog answering station, 7" touchscreen, Wi-Fi; up to 8 mobile devices; wireless 2.4 GHz, 802.11 b/g/n; power 18V DC from PS-1820UL; door release N/O dry contact 24V AC/DC 1A; wire door-to-master 2-cond.; distance door station to farthest master 165' (22AWG) / 330' (18AWG); IP54. · Used: JO section (2.4 GHz Wi-Fi note, single pair), FAQ on app on top floor, FAQ on reusing house wire.
+- `site:aiphone.com JP Series JK Series video intercom homes` · Firecrawl search → scrape · https://www.aiphone.com/products/jp-series/ · JP = "reliable video intercom with smart access control for residential and commercial use"; 4 door stations, 8 answering stations, 1,000 call picture memory (microSD); "Reliable entry security for larger homes and businesses"; 7" touchscreen; call partitioning ("Assign call responsibilities to specific stations"); "station-to-station and centralized wiring"; T-Coil compatibility; models JPS-4AED, JPS-4AEDF, JPS-4AEDV, JP-4HD, JP-4MED, JP-DA, JP-DV, JP-DVF, JP-DVF-PR. · Used: two-family/house section, JO vs JP, FAQ (two-family separate ringing).
+- Same search · https://www.aiphone.com/resources/jk-1hd-instructions/ · page title "JK-1HD Instructions (Discontinued 09/30/19)" — Aiphone itself lists JK-1HD as discontinued. JK Series not in current product series list. · Used: legacy house systems paragraph (only the JK-1HD discontinued statement).
+- `products` · Firecrawl scrape · https://www.aiphone.com/products/ · current series list includes IX | IXG, AC Nio, JV, JO, GT, JP, AX, KB, IM, NIM, NHX, LEF, LEM-1DL, LEM; a "Discontinued" category exists. JF and JK not listed as current series → not described as current. · Used: product-line section.
+- `LEF Series` · Firecrawl scrape · https://www.aiphone.com/products/lef-series/ · "A classic and reliable communication solution"; LEF-3/5/10 analog master stations, door release capabilities, LE-A/LE-B sub stations; LE-BN marked "DISCONTINUED". "75 Years of excellence in intercom technology". · Used: offices/storefront paragraph.
+- `IX | IXG Series` · Firecrawl scrape · https://www.aiphone.com/products/ix-ixg-series/ · "AiphoneCloud Remote Management lets you program and manage IX | IXG Series IP intercom systems from anywhere"; IXG-DM7-HIDA "Designed for multi-tenant and commercial properties". · Used: IXG section.
+- `Aiphone Introduces IXG Series` · Firecrawl scrape · https://www.aiphone.com/news/aiphone-introduces-ixg-series-multi-tenant-video-intercom-solution/ · March 9 2020 press release: cloud-based IXG Series Mobile App lets tenants screen visitors and unlock entries; "may be used with or without an individual interior station"; elevator control adaptor; "All stations are Power over Ethernet using standard structured cable (Cat-5/Cat-6)"; compatible with IX Series. · Used: IXG section, mid-rise rental section, AI-myths.
+- `site:aiphone.com IXG Series multi-tenant mobile app AiphoneCloud subscription` · Firecrawl search · https://www.aiphone.com/aiphonecloud/ · "Web-based management platform for the IX | IXG Series". No fee/subscription terms found on the pages read → page says fees are set by Aiphone and shown on our quote if any. · Used: IXG section.
+- `site:aiphone.com warranty policy years intercom products` · Firecrawl search · https://www.aiphone.com/support/warranty-repair-return/ · "Aiphone offers a 2-5 year limited bench warranty ... for either two or [five years]". · Used: warranty paragraph (Aiphone's warranty is Aiphone's).
+
+### Brooklyn local facts
+
+- NYC Open Data, HPD Housing Maintenance Code Violations (wvxf-dwi5) · Firecrawl scrape of SODA API · `https://data.cityofnewyork.us/resource/wvxf-dwi5.json?$select=class,count(*)&$group=class&$where=boro='BROOKLYN' AND upper(novdescription) like '%INTERCOM%' AND novissueddate>='2026-01-01T00:00:00'` · 2026 (Jan 1 – latest issued Nov 27): class A 171, B 1,105, C 4 = 1,280. · Used: "The borough" section, facts list.
+- Same dataset · `$select=count(distinct buildingid) as buildings,count(*) as n,max(novissueddate) as latest` · 1,280 violations at 837 distinct Brooklyn buildings; latest NOV issued 2026-11-27. · Used: "The borough" section.
+- Same dataset · `$select=zip,count(*) as n&$group=zip&$order=n DESC&$limit=12` (2026) · 11226 161; 11212 96; 11213 86; 11233 83; 11225 82; 11207 67; 11203 61; 11221 59; 11216 57; 11238 40; 11230 37; 11237 32. · Used: ZIP table.
+- Same dataset · `upper(novdescription) like '%BUZZER%'` (2026, Brooklyn, also mentions intercom) · 520 of the 1,280 also mention a buzzer. · Used: "The borough" section (door-release/buzzer share).
+- Same dataset · sample NOV wording (Oct–Nov 2026) · violations cite "§ 27-2005 HMC: PROPERLY REPAIR OR REPLACE THE BROKEN OR DEFECTIVE INTERCOM ... SYSTEM FROM BUILDING ENTRANCE ..." and variants "BUZZER AND RETURN VOICE INTERCOM SYSTEM", "RETURN BELL BUZZER". · Used: law section (owner duty), landlord/tenant split.
+- NYC Open Data, PLUTO (64uk-42ks) · Firecrawl scrape of SODA API · `$select=bldgclass,count(*) as n,sum(unitsres) as units&$group=bldgclass&$where=borough='BK'` · Brooklyn lots: two-family (B1–B9) 94,738 lots / 189,475 units; walk-up apartments (C0–CB) 63,045 lots / 349,859 units, incl. C0 three-family 34,157, C1 over-six-family 8,001, C2 five-to-six 7,834, C3 four-family 9,376, C7 walk-up with stores 1,583, C6 walk-up co-op 1,263; elevator apartments (D0–DB) 4,026 lots / 346,976 units; one-family (A0–A9) 61,353; mixed residential with stores (S0–S9) 18,260. · Used: building-stock section, facts list.
+- `NYC Department of Finance building classification codes ...` · Firecrawl search · https://www.nyc.gov/assets/finance/jump/hlpbldgcode.html · code meanings (B1 two family brick, C0 three families, C1 over six families without stores, C2 five to six families, C3 four families, C4 old law tenement, etc.). · Used: building-stock section (labels).
+- NY Multiple Dwelling Law §50-a · Firecrawl scrape · https://www.nysenate.gov/legislation/laws/MDW/50-A · class A MD erected/converted after Jan 1 1968 with 8+ apartments must have an intercommunication system at the self-locking lobby door, allowing voice communication and release from the apartment; pre-1968 buildings on written request/consent of a majority of tenants; §50-a(5) wilful damage/jamming of the equipment is a misdemeanor. · Used: law section, vandalism note.
+- LPC Permit Guidebook · Firecrawl scrape (PDF, query) · https://www.nyc.gov/assets/lpc/downloads/pdf/LPC-Permit-Guidebook.pdf · "A permit is not required for: Ordinary maintenance, repair, and retrofitting of health, safety, and utility equipment"; staff can approve intercom panels "installed within or adjacent to a door opening", or "on a fence or wall in front of the entranceway"; "A maximum of two light fixtures and one intercom panel ... per door opening"; design/size/finish "neutral and discreet"; manufacturer cut sheets required; conduit concealed, approx. ten inches visible max. · Used: brownstone/landmark section.
+- NYC Open Data, LPC Historic Districts (skyk-mpzq) · Firecrawl scrape · `$select=area_name,lp_number,desdate&$where=borough='BK'` · 42 Brooklyn designations incl. Brooklyn Heights (1965-11-23), Stuyvesant Heights (1971), Park Slope (1973-07-17), Fort Greene (1978), Prospect Lefferts Gardens (1979), Ditmas Park (1981), Crown Heights North (2007, II 2011, III 2015), Bedford (2015), four Sunset Park districts (2019-06-18), Bay Ridge Parkway–Doctors' Row (2019), Ditmas Park West and Beverley Square West (2025-11-25). · Used: brownstone/landmark section, neighborhood section.
+- `reddit brooklyn apartment intercom buzzer not working landlord Aiphone` · Firecrawl search · https://www.reddit.com/r/AskNYC/comments/10uzqs0/landlord_wont_fix_my_intercom_is_there_any_legal/ ; https://www.reddit.com/r/AskNYC/comments/17knzko/front_door_buzzer_broken_at_walkup_apartment/ ; https://www.reddit.com/r/AskNYC/comments/aospte/apartment_buzzer_broken_for_weeks/ · NYC (not Brooklyn-specific) walk-up tenants describe buzzers broken for weeks to a year, missed packages and deliveries, fifth-floor walk-up tenants walking down for every visitor. Used only as general "what tenants post" context, no quotes. · Used: landlord/tenant section.
+- `Aiphone Brooklyn apartment building intercom` · Firecrawl search · competitor pages (imperasecurity.com/aiphone-intercom-installer-nyc; security-systems.nyc Aiphone page mentions a GT install in a Brooklyn residential building) · competitor context only; not used on page, no claims copied.
+- Reddit r/Brooklyn direct search · EMPTY (no Brooklyn-specific Aiphone thread returned in build env).
+- 311 Service Requests by complaint type for intercom · EMPTY (not queried in build env; HPD violations used instead).
+
+### Prices used (site only)
+- $250 service call (START_PRICES in tools/check_page.py; /intercom-pricing).
+- Brooklyn door-side ranges exactly as on /door-buzzer-repair-brooklyn-new-york: station $250–$525, door release relay/button $250–$475, 24V transformer $325–$650, electric strike with alignment $450–$950, lobby panel repair/faceplate $650–$1,800, riser repair $850–$2,400.
+- Installation / upgrades: written quote after site visit. Financing: Wisetack, subject to approval.
+
+### Question register (this page)
+FAQ: see page (12 items). Q&A headings: see "Brooklyn Aiphone questions from the field" section.
+
+### Images
+11 reused from images/apartment-building-security-systems/ and images/co-op-security-systems/ (assigned pool images/intercom-installation/ held only 11 unique photos, all md5-identical to images already on comelit-intercom-* pages, so none were eligible). One photo (GT-1M3 tenant station) visibly shows an Aiphone unit; one is a Lee Dan audio station (other brand, labeled as such); one is an Akuvox panel (labeled as an alternative-brand product shot).
+
+## queens
+
+## Queens — /aiphone-intercom-queens (research for the Aiphone silo, 2026-11-29)
+
+Format per v2.3 §12.4: exact query · platform · URL · finding · page section used.
+This part file is merged into research/aiphone-intercom.md by the main run.
+
+### A. Aiphone product facts (manufacturer pages, Firecrawl scrape)
+
+| # | Exact query / action | Platform | URL | Finding | Section used |
+|---|---|---|---|---|---|
+| A1 | scrape "aiphone.com/products/gt-series" | Firecrawl scrape | https://www.aiphone.com/products/gt-series/ | GT Series = "Multi-tenant intercom system for new builds and retrofit projects"; capacity 480 entrance stations, 96 guard stations, 5,000 tenant stations; "offers the advantage of using existing wire and infrastructure"; audio-only entrance station available; modular entrance stations; guard/concierge stations with reception mode; mobile app configuration via NFC; page points to pairing with AC Nio | Borough intro, GT garden-complex section, identification section, upgrades, FAQ |
+| A2 | scrape "aiphone.com/products/gt-1c7w" | Firecrawl scrape | https://www.aiphone.com/products/gt-1c7w/ | GT-1C7W = app-compatible audio/video tenant station for GT, 7" touchscreen, door release, optional output, PTZ, guard call; "Aiphone Type GT App capable (Up to 8 apps)"; wire type 2-conductor solid non-shielded | GT section, upgrades, FAQ |
+| A3 | scrape "aiphone.com/products/jo-series" | Firecrawl scrape | https://www.aiphone.com/products/jo-series/ | JO = "Smart video intercom system with mobile app for homes and offices"; 2 door stations, 2 answering stations, 8 mobile apps; Aiphone Intercom App Type B; "Control a secondary device like a light or gate"; weather/vandal-resistant; video clip recording, microSD; "No subscription required" | Two-family section, gate section, FAQ |
+| A4 | search "site:aiphone.com gate intercom long distance wiring JK JO door station gate" | Firecrawl search | https://www.aiphone.com/products/jo-1fd/ ; https://www.aiphone.com/products/jos-1vw-boxed-set/ | JO-1FD spec: door station to farthest master station 165 ft (22AWG), 330 ft (18AWG). JOS-1VW set: 7" Wi-Fi touchscreen JO-1MDW for 8 mobile apps, IP54/IK08 door station | Gate / long-run section, FAQ |
+| A5 | scrape "aiphone.com/products/jp-series" | Firecrawl scrape | https://www.aiphone.com/products/jp-series/ | JP = "video intercom with smart access control for residential and commercial use"; 4 door stations, 8 answering stations; station-to-station and centralized wiring; 7" touchscreen; up to 1,000 calls with microSD; T-Coil; pairs with AC Nio | Two-family / gate sections, identification |
+| A6 | scrape "aiphone.com/products/ixg-series" (redirects to ix-ixg-series) | Firecrawl scrape | https://www.aiphone.com/products/ix-ixg-series/ | IX/IXG = IP video intercom "built for commercial buildings, offices, and apartments"; 9,999 door / answering stations / mobile apps; IXG app receives video calls and unlocks doors; AiphoneCloud | Upgrades, identification, comparison |
+| A7 | search "AiphoneCloud IXG app fee subscription site:aiphone.com" | Firecrawl search | https://www.aiphone.com/aiphonecloud/ | AiphoneCloud page: design systems, "activate licenses, and renew subscriptions on AiphoneCloud" | IXG upgrade section, FAQ (subscription answered honestly) |
+| A8 | scrape "aiphone.com/products/ac-series" | Firecrawl scrape | https://www.aiphone.com/products/ac-series/ | AC Nio access control, cloud or on-premises; integrates with IX, IXG; proximity/smart cards, mobile credentials | Access control section |
+| A9 | search "site:aiphone.com LEF series intercom" | Firecrawl search | https://www.aiphone.com/products/lef-series/ ; https://www.aiphone.com/products/lef-5/ ; https://www.aiphone.com/products/lef-3l/ | LEF = analog master stations; LEF-5 supports up to 6 stations with door release; LEF-3L up to 4 stations | Identification (older systems) |
+| A10 | scrape "aiphone.com/about-us" | Firecrawl scrape | https://www.aiphone.com/about/ | Aiphone founded 1948, HQ Nagoya, Japan; U.S. subsidiary in greater Seattle; makes audio intercoms, IP video intercoms, access control | "What is Aiphone" passages, callers' questions |
+| A11 | scrape "aiphone.com/products/jk-series" | Firecrawl scrape | https://www.aiphone.com/products/jk-series/ | 404 Page not found. JK series not confirmed as its own line (JK-MB appears only as a JO component) | DROPPED — JK series not described |
+| A12 | JF series | — | — | Not confirmed on aiphone.com in this build | DROPPED |
+
+### B. Queens local research
+
+| # | Exact query / action | Platform | URL | Finding | Section used |
+|---|---|---|---|---|---|
+| B1 | NYC Open Data SoQL: HPD violations, boro='QUEENS', novdescription like '%INTERCOM%', grouped by inspection year | NYC Open Data (via Firecrawl) | https://data.cityofnewyork.us/resource/wvxf-dwi5.json | Intercom-related HPD violations in Queens by inspection year: 2023 = 244, 2024 = 397, 2025 = 340, 2026 (to Nov 29) = 407 | Borough intro, facts list, AI reality check |
+| B2 | Same dataset, inspectiondate >= 2024-01-01, grouped by ZIP | NYC Open Data (via Firecrawl) | https://data.cityofnewyork.us/resource/wvxf-dwi5.json | Top ZIPs since 2024: 11372 (186), 11367 (92), 11373 (64), 11355 (62), 11691 (60), 11354 (55), 11435 (51), 11432 (46), 11377 (46), 11102 (43), 11385 (36), 11368 (35) | Neighborhood section, facts list |
+| B3 | search "Queens share of housing units in one- and two-family homes NYC Furman Center borough" | Firecrawl search | https://www.nyc.gov/assets/hpd/downloads/pdfs/services/2021-nychvs-selected-initial-findings.pdf | 2021 NYCHVS, Queens 900,400 units: 214,600 (24%) sidewalk-to-unit without stairs; 263,900 (29%) elevator in building; 234,600 (26%) one or more flights of stairs | Borough intro, facts list |
+| B4 | scrape Furman Center State of Homeowners 2025 | Firecrawl scrape | https://www.furmancenter.org/soc-report/state-of-the-city-2025/state-of-homeowners-and-their-homes-2025/ | "Queens had the second-highest rate at 44.4 percent" (homeownership) | Borough intro, two-family section |
+| B5 | search "Jackson Heights Historic District designation report Landmarks Preservation Commission garden apartments 1914" | Firecrawl search | http://s-media.nyc.gov/agencies/lpc/lp/1831.pdf ; https://hdc.org/hdc-across-nyc/queens/queens-landmarked/jackson-heights/ | LPC designated Oct 19, 1993; garden apartments of the 1910s–1920s among NY's earliest; garden homes built after 1924; Greystone Apartments (1917–18) on 80th St between 35th and 37th Aves with rear gardens. HDC: built primarily 1914–1939, "nation's first and largest planned cooperative and garden apartment community" | Garden-complex section, neighborhoods, landmarks |
+| B6 | search "Glen Oaks Village co-op Queens garden apartments number of buildings apartments" | Firecrawl search | https://www.glenoaksvillage.com/about ; https://cooperatornews.com/article/glen-oaks-village | Glen Oaks Village: 2,904 garden-style apartments in 134 buildings on 110 acres (two-story buildings per Habitat) | Garden-complex section, landmarks |
+| B7 | search "Forest Hills Gardens private community Tudor houses Olmsted Grosvenor Atterbury history" | Firecrawl search | https://lalh.org/exhibitions/100-years-of-design-on-the-land/forest-hills-gardens/ | Conceived 1909, 142-acre enclave by Frederick Law Olmsted Jr. and Grosvenor Atterbury | Neighborhoods, landmarks |
+| B8 | search "Hurricane Ida 2021 Queens basement apartment deaths flooding NYC report"; scrape NYCEM PDF | Firecrawl search + scrape | https://www.nyc.gov/assets/em/downloads/pdf/hazard_mitigation/Impacts_of_PTC_Ida.pdf | 13 New Yorkers died, 11 from basement apartment flooding; ~33,500 buildings damaged; Queens 40% of damage, "hardest hit borough"; high-damage areas QN3 Jackson Heights–East Elmhurst, QN7 Flushing–Murray Hill–Whitestone, QN8 Fresh Meadows–Hillcrest–Briarwood, QN11 Auburndale–Bayside–Douglaston, QN5 Middle Village–Ridgewood–Maspeth | Seasonal section, FAQ |
+| B9 | search "Queens building intercom broken tenants news QNS Queens Chronicle" | Firecrawl search | https://www.facebook.com/groups/woodsidepride/posts/9166540990065999/ | Woodside Pride group post: resident asking who can replace intercom and buzzer systems for apartments in Woodside, "2 building" | Neighborhood section (as a sign of demand; no quote of personal details) |
+| B10 | search "reddit r/Queens intercom buzzer not working landlord apartment" | Firecrawl search | https://www.reddit.com/r/AskNYC/comments/10uzqs0/landlord_wont_fix_my_intercom_is_there_any_legal/ ; https://www.reddit.com/r/AskNYC/comments/aospte/apartment_buzzer_broken_for_weeks/ | NYC renters: fifth-floor walk-up can't let in guests/packages; buzzer out for weeks causing missed deliveries. No Queens-specific Reddit thread surfaced | Residents section, holiday-packages angle |
+| B11 | search "Aiphone intercom repair Queens NY" | Firecrawl search | https://www.imperasecurity.com/aiphone-intercom-installer-nyc ; https://senecasecurity.com/repair/intercoms/aiphone/ ; https://www.uasecurity.com/Intercom-Systems-Queens-New-York.htm | Competitor landscape: Aiphone installer pages, some advertising flat prices and round-the-clock service. Used only to choose what to explain differently; no competitor named on the page | AI reality check framing |
+| B12 | MDL §50-a and NYC Building Code §1010.4.4 (sources already verified for the Queens Comelit page) | nysenate.gov / amlegal | https://www.nysenate.gov/legislation/laws/MDW/50-A ; https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-173307 | Intercom required in buildings of 8+ apartments (MDL: erected/converted after Jan 1 1968); Building Code: entrance intercom in buildings with 8+ dwelling units | Borough intro, owners section, FAQ |
+| B13 | Price check | site file | /door-buzzer-repair-queens-new-york | Queens part ranges: station $250–$525; release relay/button $250–$475; 24V transformer $325–$650; strike + alignment $450–$950; lobby panel/faceplate $650–$1,800; riser pair $850–$2,400; $250 service call | Pricing table |
+
+### C. Surfaces not reachable in the build environment
+
+- Google PAA / PASF for "aiphone intercom queens": EMPTY (not accessible in build env)
+- Answer the Public: EMPTY (not accessible in build env)
+- Google AI Overview for "aiphone intercom repair queens" / "aiphone cost queens": EMPTY (not accessible in build env) — Reality Check section answers the common generic claims seen in competitor and cost-guide copy instead, without quoting an AI Overview
+- Bing / DuckDuckGo autocomplete: EMPTY (not accessible in build env)
+- Yelp 1–3★ for Queens intercom repair: EMPTY (search listing only, no review text retrieved)
+- r/Queens thread specific to Aiphone: EMPTY (no result surfaced)
+- NYC Open Data direct API from the shell: blocked by proxy; same queries run through Firecrawl (B1, B2)
+
+### D. Question register — /aiphone-intercom-queens
+
+Visible FAQ (FAQPage, matches schema):
+1. Can a Queens three-family house add Aiphone video for one floor and keep the other bells?
+2. How long does a Queens garden-complex entrance go without its Aiphone while the panel is replaced?
+3. How far from the house can an Aiphone gate station sit on a Queens driveway?
+4. Can our Queens Aiphone open a motorized driveway gate as well as the front door?
+5. One building in our Queens garden complex lost its Aiphone; why are the others fine?
+6. Does every courtyard entrance in a Queens garden co-op need its own Aiphone panel?
+7. Can our Queens Aiphone turn on the porch light when someone rings?
+8. Does a Queens driveway gate station need a hood or a sheltered spot?
+9. Will a new Aiphone door station cover the old hole in our Queens door frame or brick?
+10. What should a Queens owner do with an Aiphone power supply that sat in floodwater?
+11. Is it cheaper to repair or replace a 20-year-old Aiphone in a Queens house?
+12. Do you work on Aiphone systems in the Rockaways and other far corners of Queens?
+
+Question headings (H3):
+- "Our basement unit has no monitor. Can it be added to the same front door?"
+- "The courtyard doors in our co-op are Aiphone but the street door is a different brand. Can you handle both?"
+- "We're selling our Queens house. Does the Aiphone go with it?"
+- "If a part has to be ordered, will our Queens front door still lock in the meantime?"
+- "Our 1920s Jackson Heights entrance has an old brass panel. Can the new Aiphone fit the look?"
+- "Is Aiphone a good brand for a Queens house?"
+
+Checked by meaning against all four sibling pages at build time (aiphone-intercom-nyc, -manhattan, -brooklyn, -bronx) and the Comelit Queens page; overlapping intents (dealer locator, warranty routing, own-equipment installs, Wi-Fi/internet outage, tenant doorbell, two-family separate rings, landlord-vs-tenant repair cost, swapping one station, adding doors, existing-wire video upgrade) were rewritten or dropped.
+
+## bronx
+
+## aiphone-intercom-bronx (2026-11-29, max-daily)
+
+Research matrix for /aiphone-intercom-bronx. Format: exact query · platform · URL · finding · page section used. All Aiphone product facts come from aiphone.com / know.aiphone.com pages pulled with Firecrawl on 2026-11-29. Anything not confirmed there was dropped.
+
+### Aiphone product facts (manufacturer sources)
+- scrape "aiphone.com/products/gt-series/" · Firecrawl scrape · https://www.aiphone.com/products/gt-series/ · GT Series = "Multi-tenant intercom system for new builds and retrofit projects"; up to 480 entrance stations, 96 guard stations, 5,000 tenant stations; door stations "designed to withstand harsh conditions such as rain and snow, and offer protection against tampering and physical damage"; digital or modular entry options; audio-only entrance station available; unlock from tenant station; video guard/concierge stations, reception mode; "Mobile app configuration via NFC"; "offers the advantage of using existing wire and infrastructure"; pairs with AC Nio. Components listed: GT-1A, GT-1C7W, GT-1C7, GT-1D, GT-1M3, GT-MKB-N, GT-RY, GFK-PS, GT-DB, GT-DB-VN, GT-DBP, GT-VB · Borough, Systems, Repair, Equipment, Upgrades.
+- scrape "aiphone.com/products/gt-1c7w/" · Firecrawl query (direct quote) · https://www.aiphone.com/products/gt-1c7w/ · app-compatible audio/video tenant station, 7" touchscreen, "Aiphone Type GT App capable (Up to 8 apps)", WLAN 802.11b/g/n, upload/download minimum 3 Mbps, power 24V DC from PS-2420UL or GT-4ZP, 2-conductor solid non-shielded wire · Upgrades, FAQ (app on GT).
+- scrape "aiphone.com/products/gt-dmb-n/" · Firecrawl query · https://www.aiphone.com/products/gt-dmb-n/ · "3-in-1 Video Entrance Station with NFC Reader", "Vandal resistant", digital display and directory with 10-digit keypad, NFC directory updates, IP43, -22 to 140 F, stainless steel, camera 170 deg horizontal x 100 deg vertical, power DC 24V from PS-2420 etc. · Vandal section, Equipment.
+- search "site:aiphone.com GT vandal resistant entrance station stainless GT-DMB" · Firecrawl search · https://www.aiphone.com/products/sbx-gtdmb/ · SBX-GTDMB = vandal/weather-resistant stainless surface-mount box for GT-DMB-N, with drainage · Vandal section.
+- same search · https://www.aiphone.com/products/gt-bc/ · GT-BC = GT audio bus control unit that "distributes power and data to all GT stations"; GT-BCXB-N expanded bus control unit (https://www.aiphone.com/products/gt-bcxb-n/) · Repair (whole building down), Equipment.
+- scrape "aiphone.com/products/ps-2420ul/" · Firecrawl query · https://www.aiphone.com/products/ps-2420ul/ · 24V DC 2A power supply, UL Listed, 0-40 deg temperature rating · Repair, Equipment.
+- search "site:aiphone.com LEF Series intercom JK Series video intercom" · Firecrawl search · https://www.aiphone.com/products/el-12s/ · EL-12S = Aiphone 12V AC electric door strike controlled by N/O contact · Repair (door), Equipment. Same search: 2025 catalogue PDF (https://www.aiphone.com/wp-content/uploads/2025/03/2025-Aiphone-Catalogue.pdf) lists LEF Series selective-call intercom with 3, 5 and 10 call-button masters · Systems (one line). JK, JF, KB: NOT confirmed -> not used.
+- scrape "aiphone.com/products/ixg-series/" · Firecrawl query · https://www.aiphone.com/products/ix-ixg-series/ · IX | IXG = IP video intercom "built for commercial buildings, offices, and apartments"; weather-resistant and vandal-resistant door stations; remote unlock "through the IXG app or a standard telephone call"; AiphoneCloud remote management to program and manage IX | IXG systems · Systems, Upgrades.
+- scrape Aiphone KB "remote management guide registering tenants" · Firecrawl query · https://know.aiphone.com/en_US/remote-management-quick-start-guide/remote-management-guide-registering-tenants-ixg-mobile-apps-and-telephone-numbers · tenants get IXG Mobile apps and a phone number; email used for app registration codes; "Telephone number dialing calling requires an IXGW-TGW app gateway with an activated SIM card" (SIM billing through AiphoneCloud) · Upgrades, FAQ (fees).
+- search "Aiphone IXG app subscription fee AiphoneCloud cost tenant" · Firecrawl search · https://www.aiphone.com/terms-conditions/ · "SIM Management subscriptions and fees are non-refundable" · Upgrades. Distributor listings of "IXG-APP lifetime license per tenant" (becintegrated.com, adiglobaldistribution) are third-party, NOT used on page.
+- scrape "aiphone.com/blogs/aiphone-intercom-guide/" · Firecrawl query · https://www.aiphone.com/blogs/aiphone-intercom-guide/ (modified 2026-05-06) · residents answer via tenant station, phone number or mobile app; JP supports up to 4 door stations and 8 answering stations; GT "Works with existing wiring or new installations"; Aiphone says its systems have no per-call or per-user charges · Systems, Myths, Choosing.
+- scrape "aiphone.com/products/jo-series/" · Firecrawl query · https://www.aiphone.com/products/jo-series/ · JO = video intercom with mobile app for homes and offices; weather- and vandal-resistant door stations; stores up to 10 calls (microSD expansion); "Aiphone Intercom App Type B" free download · Systems, houses.
+- scrape "aiphone.com/products/jp-series/" · Firecrawl query · https://www.aiphone.com/products/jp-series/ · JP: PTZ, auto image capture up to 20 calls, T-coil compatibility, station-to-station and centralized wiring · Systems.
+- scrape "aiphone.com/products/ac-series/" · Firecrawl query · https://www.aiphone.com/products/ac-series/ · AC Nio access control, cloud or on-premises; integrates with intercoms, VMS, electronic locks; works with most industry-standard readers and credentials (prox, smart cards, mobile credentials) · Systems, Upgrades.
+- scrape "aiphone.com/industries/multi-tenant/" · Firecrawl query · https://www.aiphone.com/industries/multi-tenant/ · "Utilize existing wires... Leverage existing cabling for a durable and budget conscious upgrade" (GT); AiphoneCloud resident names and phone numbers; register app access for new tenants · Upgrades.
+- scrape "aiphone.com/support/warranty-repair-return/" · Firecrawl query · https://www.aiphone.com/support/warranty-repair-return/ · limited warranty two or five years depending on series, from delivery to end user; not covered: misuse, neglect, accidents, electrical surges, lightning, water, physical damage, outside repairs; "bench repair warranty only", no on-site service, no field repair or service-call costs; unit returned to Aiphone with RO number · Vandal section, Pricing, FAQ (warranty).
+- scrape know.aiphone.com/en_US/common-issues-gt · Firecrawl · EMPTY (page rendered no article list in build env).
+
+### Bronx: HPD intercom violations (NYC Open Data, HPD Housing Maintenance Code Violations, dataset wvxf-dwi5), pulled 2026-11-29 through Firecrawl (data.cityofnewyork.us blocked by direct proxy)
+- query: boro=BRONX, upper(novdescription) like %INTERCOM%, inspectiondate >= 2020-01-01, grouped by year · https://data.cityofnewyork.us/resource/wvxf-dwi5.json · 2020: 696; 2021: 860; 2022: 1,180; 2023: 1,260; 2024: 1,829; 2025: 1,619; 2026 (Jan 1-Nov 27, latest inspection date in data): 1,857 · Borough section table.
+- same filter, 2026, by class · A 307, B 1,514, C 36 · Borough, HPD section.
+- same filter, 2026, by violationstatus · Open 1,330, Close 527 · HPD section.
+- same filter, 2026, by communityboard · CB4 306, CB5 288, CB7 203, CB6 201, CB3 198, CB1 189, CB2 103, CB9 99, CB11 93, CB12 77, CB8 76, CB10 24 · Borough table.
+- same filter, 2026, by ordernumber · order 501 = 1,813 of 1,857 ("§ 27-2005 HMC: properly repair or replace the broken or defective return bell/buzzer intercom system..."); order 510 = 11 (no access to intercom system / lock assembly at entrance door); order 506 = 8 (replace missing intercom); order 689 = 7 (unsafe electric wiring at intercom) · HPD section.
+- community board neighborhoods · Firecrawl search · https://www.nyc.gov/site/communityboards/about/bronx-boards.page · CB3 Crotona Park, Claremont Village, Concourse Village, Woodstock, Morrisania; CB4 Highbridge, Concourse, Mount Eden, Concourse Village; CB5 Fordham, University Heights, Morris Heights, Bathgate, Mount Hope; CB7 Norwood, University Heights, Jerome Park, Bedford Park, Fordham, Kingsbridge Heights · Borough table.
+
+### HPD rules and penalties
+- query "HPD violation class A B C correction period 90 days 30 days 24 hours" · Firecrawl search · https://www.nyc.gov/site/hpd/services-and-information/clear-violations.page and https://www.nyc.gov/assets/hpd/downloads/pdfs/services/Clearing-HPD-Violations.pdf · Class A non-hazardous 90 days, Class B hazardous 30 days, Class C immediately hazardous 24 hours (most); owners certify correction (eCertification or mail); HPD may reinspect; if no reinspection, non-lead violation deemed complied with 70 days after certification received · HPD section, FAQ.
+- scrape https://www.nyc.gov/assets/tenantprotection/downloads/pdf/rental-ripoffs-hearing-report-072026.pdf (Office of the Mayor, Rental Ripoff Hearing Report, July 2026) · Firecrawl query (pdf) · Class A $50-$150 plus $25/day; Class B $75-$500 plus $25-$125/day · HPD section.
+- MDL §50-a and NYC BC §1010.4.4 already sourced in research/comelit-intercom.md (justia / amlegal); used in one paraphrased sentence.
+
+### Bronx building stock and places
+- query "Bronx housing stock prewar buildings rent stabilized units share Furman Center Bronx" · Firecrawl search · https://www.furmancenter.org/wp-content/uploads/2014/06/FurmanCenter_FactBrief_RentStabilization_June2014.pdf · Bronx 231,754 rent-stabilized/controlled units, 59.7% of rental units; 81.6% of stabilized/controlled units in buildings built before 1947 (2014 brief) · Borough section.
+- scrape https://www.furmancenter.org/neighborhoods/the-bronx/ (updated 05/06/2026) · 2010-2025 the borough added 63,066 new units (19,065 market rate, 43,719 income restricted); public housing 7.9% of rental units (2025); homeownership around one in five (18.8%-21.5% across listed years) · Borough, Systems (new buildings -> IX/IXG).
+- query "Mott Haven Historic District Alexander Avenue..." · Firecrawl search · https://hdc.org/buildings/mott-haven/ , https://s-media.nyc.gov/agencies/lpc/lp/0451.pdf , LPC Facebook post · Mott Haven HD designated July 29, 1969, the Bronx's first historic district, centered on Alexander Avenue between 137th and 141st Streets; also Mott Haven East and Bertine Block districts · Landmarks.
+- query "Kingsbridge Armory redevelopment 2026 Bronx status" · Firecrawl search · https://kingsbridgetogether.com/ , https://www.bxtimes.com/kingsbridge-armory-redevelopment-housing-plan/ (Nov 24, 2026), https://hoodline.com/2026/11/kingsbridge-armory-plan-adds-16-story-green-tower-with-500-affordable-units/ · City Council approved the redevelopment land use Oct 30, 2025; plan includes a 16-story tower with 500 affordable units · Landmarks.
+- query "Pelham Parkway apartment buildings Art Deco history Bronx Lydig Avenue" · Firecrawl search · https://www.untappedcities.com/10-beautiful-apartment-entryways-of-the-bronx/ , https://cityneighborhoods.nyc/pelham-parkway · Art Deco apartment buildings along Pelham Parkway between White Plains Road and Bronx Park; prewar Art Deco and Renaissance Revival buildings on Pelham Parkway North · Landmarks.
+- Co-op City Mitchell-Lama facts reused from research/comelit-intercom.md (https://www.coopcity.com/) · one line, intercom brand not stated · Landmarks.
+- Bronx office 460 E Fordham Rd (site fact, BLUEPRINT §7) · Landmarks.
+
+### Local news / Reddit / SERP
+- query "Bronx tenants broken intercom building door news" · Firecrawl search (web+news) · https://bronx.news12.com/parkchester-couple-struggles-with-broken-intercom-system (Feb 5, 2025): couple unable to buzz in guests, deliveries, home health aides for months; management said system working · Borough section (one sentence, no brand named).
+- same search · https://www.reddit.com/r/AskNYC/comments/10uzqs0/landlord_wont_fix_my_intercom_is_there_any_legal/ · tenant on fifth-floor walk-up cannot let in guests, packages, food delivery (NYC, not Bronx-specific) · Q&A seed only.
+- query "reddit bronx intercom buzzer not working landlord apartment" · Firecrawl search · no Bronx-specific Reddit thread found -> EMPTY for r/bronx.
+- query "Bronx Times intercom building entrance vandalism package thefts lobby" · Firecrawl search · News12 Bronx package theft items (Highbridge lobby, Co-op City packages, Instagram reels) · Seasons (holiday deliveries) in general terms only, no specific incident quoted.
+- query "Aiphone intercom repair Bronx" · Firecrawl search · competitors listing Aiphone among brands (ezswitchli.com, uasecurity.com, vertexsecurity.com, senecasecurity.com, parkercustomsecurity.com) · Myths framing only, no competitor named or knocked.
+- Google PAA / PASF / Answer the Public / AI Overview / Bing / DuckDuckGo / Yelp 1-3 star reviews: EMPTY (not accessible in build env). FAQ seeds taken from keywords/aiphone.md informational and voice lists plus the HPD data above.
+
+### Prices used (site only, from door-buzzer-repair-bronx-new-york)
+- $250 service call with on-site diagnosis; apartment station $250-$525; door release relay/button $250-$475; 24V transformer $325-$650; amplifier $450-$900; strike + alignment $450-$950; lobby panel repair/faceplate $650-$1,800; riser pair repair/re-termination $850-$2,400. Installation and upgrades = written quote after site visit. Financing one line via Wisetack. Labor warranty = site 30-day warranty (/warranty).
+
+### Question register (this page)
+See the FAQ and Q&A H3 questions in aiphone-intercom-bronx.html; lane = HPD/violations, vandalism, whole building down, owner responsibilities.
