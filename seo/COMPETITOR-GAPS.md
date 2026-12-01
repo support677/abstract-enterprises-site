@@ -13,6 +13,49 @@ Demand evidence: our Search Console (sc-domain property, Composio, openeyesales@
 
 ---
 
+## 2026-12-01 — run 2
+
+**Not done this run:**
+- 0 gaps went into PAGE-QUEUE.md. All 4 new gaps are new services or topics with no keyword list in `keywords/`, so they are **NEEDS KEYWORD LIST**. The 12 open NEEDS KEYWORD LIST gaps from run 1 are still waiting too (no new list files for them since Nov 25).
+- Remote video monitoring also needs a monthly price from Anwar before any page can show one (no CHeKT monitoring price is set).
+- momentumsecuritysystems.com is NOT parked (homepage is live with Brooklyn camera, intercom and access pages) but still has no sitemap, so it can't be diffed. Kept on the list; next run reads its homepage nav links instead.
+- Depth was checked by word count and headings only (no full Firecrawl scrapes needed): ours is 3–8x longer on every COVERED match, so the decay rows below are "newer", not "deeper".
+- Google autocomplete / People Also Ask not pulled; Search Console impressions were enough.
+
+**Pulled:** 14 sitemaps (13 + 3 first baselines; Momentum has none). Snapshot now 2,682 URLs.
+**First baselines (not reported as new):** parkercustomsecurity.com 61, intercomrepairny.com 104, dtv-installations.com 68.
+**New or changed since Nov 24:** UA Security 8 (4 new: door buzzer repair NYC, Staten Island access control, Bronx and Staten Island alarm monitoring; 4 re-dated: alarm monitoring, Astoria and Upper East Side intercom repair, Queens intercom installation), Vertex 7 (3 new blogs: 2-wire intercom upgrade without rewiring, CCTV storage calculation, low-light vs IR cameras; 4 intercom pages re-dated), Sabre 2 new blogs (multi-tenant commercial intercom, remote video monitoring), Impera 22 re-dated (every one to 2026-11-24, a site-wide resave the day of our last snapshot; all already logged in run 1, nothing new), NYC Intercom site rebuild Nov 26 (blog removed, member login pages added and skipped, service pages re-dated). Nothing new: Rolo, Total Security, Security Camera NY, EZ Switch, ASM, Jacob Intercom.
+
+**Status of run-1 gaps (Dec 1):** LIVE — co-op (Nov 26), condo (Nov 26), property management (16 pages Nov 27), Comelit (Nov 28), Aiphone (Nov 29), Akuvox (Nov 30), Avigilon intercom (Dec 1). QUEUED, 16 TODO lines each in PAGE-QUEUE.md — ButterflyMX, DoorBird, Brivo, 2N, Swiftlane, Siedle, UniFi Access. Still NEEDS KEYWORD LIST — the 12 guide/blog rows in the run-1 table.
+
+### Gaps
+
+| Date | Competitor URL | Their lastmod | Intent | Suggested page / slug | Demand evidence (GSC, Aug 31 – Nov 29) | Priority | Status |
+|---|---|---|---|---|---|---|---|
+| 2026-12-01 | uasecurity.com/bronx-alarm-monitoring.htm · /staten-island-alarm-monitoring.htm · /alarm-monitoring.htm | 2026-11-28 | Service: alarm monitoring (we sell COPS central-station monitoring, $45 app / $30 keypad tiers) | Hub `/alarm-monitoring-nyc` then borough/county pages (same set the daily GSC content-gap builder logged Nov 30 as `alarm-monitoring-{16}`; one list unlocks both) | "alarm monitoring companies" 206 @9.3 · "alarm monitoring nyc" 184 @21.6 · "fire alarm monitoring nyc" 72 @26.4 · "alarm monitoring services" 66 @6.1 · ~2,600 impressions across monitoring queries, no page of ours | P1 | NEEDS KEYWORD LIST |
+| 2026-12-01 | sabreintegrated.com/benefits-of-remote-video-monitoring-for-commercial-properties | 2026-11-24 | Service: remote / live video monitoring (CHeKT dealer account) | Hub `/remote-video-monitoring-nyc` | "24/7 video monitoring service" 86 @5.1 · "live video monitoring services" 83 @5.1 · "remote video monitoring services in new york city" 68 @12.7 · "new york construction live video monitoring" 52 @17.9 (~740 total) | P1 | NEEDS KEYWORD LIST + monthly price from Anwar |
+| 2026-12-01 | vertexsecurity.com/our-blog/calculate-cctv-storage/ | 2026-11-25 | Tool/guide: how much recording storage a camera system needs | Tool page `/security-camera-storage-calculator` (our /camera-calculator only answers "how many cameras"; the standalone storage-calculator repo could be ported) | "security camera system cost calculator" 14 @14.4 · "24/7 security camera storage" 4 @8 (thin) | P2 | NEEDS KEYWORD LIST |
+| 2026-12-01 | vertexsecurity.com/our-blog/low-light-security-cameras-vs-infrared-ir/ | 2026-11-25 | Blog: low-light color vs infrared night vision | Blog | "best night vision security camera brands" 3 @4 · night-vision queries ~28 total (thin) | P3 | NEEDS KEYWORD LIST |
+| 2026-12-01 | vertexsecurity.com/our-blog/upgrade-2-wire-intercom-without-rewiring-nyc/ | 2026-11-30 | Blog: upgrade an old 2-wire intercom without rewiring | Folded into the run-1 Unitone upgrade blog gap (same intent); our /co-op-board-intercom-upgrade and /condo-intercom-replacement already cover the money intent | "upgrade wired intercom to wifi without rewiring building" 11 @11.5 | P3 | NEEDS KEYWORD LIST (shares the Unitone/upgrade list) |
+
+### Matched as COVERED (no new page; would compete with ours)
+
+- UA /door-buzzer-repair-nyc.htm (new 11-28, ~1,350 words) → our /door-buzzer-repair-nyc (~5,600 words, lastmod May 3). Newer. Added to the existing decay row.
+- UA /intercom-system-installation-queens-new-york.htm (11-28, ~1,500 words) → our /intercom-installation-queens-new-york (~4,300 words, May 3). Newer. Decay candidate.
+- UA /access-control-systems-staten-island-new-york.htm (new 11-28, ~1,800 words) → our /access-control-installation-staten-island (~6,900 words, May 3). Newer. Decay candidate.
+- UA intercom repair Astoria / Upper East Side (11-28) → our /intercom-repair-queens and /intercom-repair-manhattan (Oct 12, about 4x longer). Not a decay candidate yet.
+- Vertex /intercom-system-upgrade/, /intercom-systems/cost-of-intercom-upgrades/, blogs best apartment intercom and choosing a commercial intercom (re-dated 11-27) → our /co-op-board-intercom-upgrade (Nov 26), /condo-intercom-replacement (Nov 27), /intercom-installation-nyc and the intercom cost answer we already rank 4.0 for.
+- Sabre blog multi-tenant commercial intercom (11-25, ~2,800 words) → our /intercom-installation-nyc (~6,200 words, May 3; already a decay row). "multi tenant intercom system nyc" 187 @29.6 and "commercial intercoms nyc" 164 @19.6 sit on our existing intercom pages, so no new page.
+- NYC Intercom service pages (re-dated 11-26 in a rebuild) → our intercom installation/repair, access control and camera pages.
+
+### Skipped (out of scope)
+
+- NYC Intercom /log-in, /sign-up, /reset-password, /update-password, /access-denied, /user-account: member/login pages (also removed from the snapshot).
+- NYC Intercom /services/locksmith-services: lock work isn't our scope.
+- Impera /homepage, /brands, /contact re-dated: index pages.
+
+---
+
 ## 2026-11-24 — run 1 (full baseline)
 
 **Not done this run:**
