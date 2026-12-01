@@ -3872,3 +3872,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-30 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-brooklyn | QUEUED
 2026-11-30 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-queens | QUEUED
 2026-11-30 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-bronx | QUEUED
+2026-12-01 | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-nyc | QUEUED
+2026-12-01 | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-manhattan | QUEUED
+2026-12-01 | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-brooklyn | QUEUED
+2026-12-01 | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-queens | QUEUED
+2026-12-01 | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-bronx | QUEUED

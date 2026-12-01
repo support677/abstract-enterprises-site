@@ -42,3 +42,15 @@ Per DAILY-RUN.md: any job that would change an existing page stops and logs it h
    - /akuvox-vs-butterflymx → /akuvox-intercom-nyc (natural hub link from the comparison page)
 2. **Still blocked by the freeze:** akuvox-intercom-staten-island and the Long Island / Hudson Valley Akuvox pages need link-downs/back-links on today's 5 pages; REBUILD lines; partial silos (same as Nov 28/29 lists).
 3. Noticed, not changed: the intercom-installation-* borough pages list a "$150–$1,200" Repair & Upgrade range that sits below the $250 service call, and an "Akuvox Smart IP Intercom — Starting at $950" card (Manhattan's says $800). The Akuvox pages left the repair range out; NYC, Queens and Bronx repeat the area's Akuvox "starting at" figure as listed.
+
+## 2026-12-01 — Max daily run
+
+1. **Back-links to the new Avigilon pages** (keywords/avigilon-intercom.md rule: "the builder adds one contextual link back from the area's intercom installation page"). One contextual link each:
+   - intercom-installation-nyc → /avigilon-intercom-nyc
+   - intercom-installation-manhattan-ny → /avigilon-intercom-manhattan
+   - intercom-installation-brooklyn-ny → /avigilon-intercom-brooklyn
+   - intercom-installation-queens-ny → /avigilon-intercom-queens
+   - intercom-installation-bronx-ny → /avigilon-intercom-bronx
+2. **Still blocked by the freeze:** avigilon-intercom-staten-island and the Long Island / Hudson Valley Avigilon pages need link-downs on today's hub; REBUILD lines; partial silos (same as Nov 28–30 lists).
+3. Noticed, not changed: /access-control-installation-manhattan shows (347) 934-8335 (the Brooklyn line), not the Manhattan number (929) 560-0737. images/low-voltage/low-voltage-installation-*.jpg (Brooklyn, Queens sets) look AI-generated/staged (branded shirts, "123 Main Street" signage, faces) and are used on live pages — Anwar may want to review.
+4. For Anwar to confirm on the Avigilon pages: §50-a framing (Avigilon has no in-apartment handset; pages tell owners to check with counsel before removing apartment stations); "no promotions/Black Friday pricing" answer to deals keywords; Manhattan "resident lobby walk-through can be written into the scope".

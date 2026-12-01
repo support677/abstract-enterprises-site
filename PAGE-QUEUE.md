@@ -586,11 +586,11 @@ TODO | akuvox-intercom-orange-county | Akuvox Intercom | Orange | up /akuvox-int
 TODO | akuvox-intercom-putnam-county | Akuvox Intercom | Putnam | up /akuvox-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | akuvox-intercom-dutchess-county | Akuvox Intercom | Dutchess | up /akuvox-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | akuvox-intercom-ulster-county | Akuvox Intercom | Ulster | up /akuvox-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-01T18:16Z max-daily | avigilon-intercom-nyc | Avigilon Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-01T18:16Z max-daily | avigilon-intercom-manhattan | Avigilon Intercom | Manhattan | up /avigilon-intercom-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-01T18:16Z max-daily | avigilon-intercom-brooklyn | Avigilon Intercom | Brooklyn | up /avigilon-intercom-nyc | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-01T18:16Z max-daily | avigilon-intercom-queens | Avigilon Intercom | Queens | up /avigilon-intercom-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-01T18:16Z max-daily | avigilon-intercom-bronx | Avigilon Intercom | Bronx | up /avigilon-intercom-nyc | (646) 490-0629 | GBP Bronx
+LIVE | avigilon-intercom-nyc | Avigilon Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+LIVE | avigilon-intercom-manhattan | Avigilon Intercom | Manhattan | up /avigilon-intercom-nyc | (929) 560-0737 | GBP Bronx
+LIVE | avigilon-intercom-brooklyn | Avigilon Intercom | Brooklyn | up /avigilon-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | avigilon-intercom-queens | Avigilon Intercom | Queens | up /avigilon-intercom-nyc | (347) 434-6392 | GBP Bronx
+LIVE | avigilon-intercom-bronx | Avigilon Intercom | Bronx | up /avigilon-intercom-nyc | (646) 490-0629 | GBP Bronx
 TODO | avigilon-intercom-staten-island | Avigilon Intercom | Staten Island | up /avigilon-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | avigilon-intercom-long-island | Avigilon Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | avigilon-intercom-hudson-valley | Avigilon Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
