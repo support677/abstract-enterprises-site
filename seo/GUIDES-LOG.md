@@ -25,3 +25,4 @@ Date | Page | Guide URL | Site page | Status
 # 2026-11-28: NOT BUILT. support677/nyc-security-guides still not in this scheduled task's repo access (git proxy 403 on push). Add the guides repo to the task's GitHub access.
 # 2026-11-29: NOT BUILT. support677/nyc-security-guides still not in this scheduled task's repo access (git proxy 403 on push). Add the guides repo to the task's GitHub access.
 # 2026-11-30: NOT BUILT. support677/nyc-security-guides still not in this scheduled task's repo access (git proxy 403 on push). Add the guides repo to the task's GitHub access.
+# 2026-12-01: NOT BUILT. support677/nyc-security-guides still not in this scheduled task's repo access (git proxy 403 on push). Add the guides repo to the task's GitHub access.
