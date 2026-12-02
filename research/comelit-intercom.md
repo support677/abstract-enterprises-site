@@ -246,3 +246,249 @@ Images (11, claimed in scratchpad img-claims.txt): see report. No real Comelit j
 
 ### AI Overview — Comelit Intercom in Hudson Valley hub
 EMPTY
+
+## Long Island hub, Long Island — /comelit-intercom-long-island (factory research, 2026-12-02)
+
+**Read this first:**
+- **"Long Island hub" doesn't seem to be a real place.** It looks like a label for a website section. One competitor's site uses "Long Island (Hub)" as a heading over Nassau County and Suffolk County. The research below treats the page as covering Nassau and Suffolk.
+- **HPD, 311, DOB and LPC have no authority on Long Island.** They are New York City agencies. I found no HPD violations, 311 complaints, DOB permits or LPC rules that apply, so those items are EMPTY. The rules that do apply are listed below.
+- **Some tasks weren't possible with my tools.** I can't see Google's live results pages, People Also Ask boxes, related searches, AI Overviews, Bing, DuckDuckGo or AnswerThePublic. Those items are EMPTY, not guessed.
+
+**Building types and wiring situations**
+- One installer lists the Long Island buildings it works on: single-family homes and garden apartment complexes to co-ops, offices, and storefronts — https://douglassecuritysystem.com/intercom-installation-long-island-ny/
+- Single-door systems are common: Long Island properties are often houses and small buildings, so single-door systems are common there. Garden apartment complexes are described as low-rise buildings with several entrances. — same URL
+- Reusing old wiring: Older Long Island houses and garden complexes often have usable low-voltage cable between the entrance and each unit. The same installer recommends the Comelit Ultra Touch for garden complexes and co-ops — https://douglassecuritysystem.com/intercom-installation-long-island-ny/
+- Reuse isn't guaranteed: Not every existing two-wire system can be reused with a new Comelit installation. The existing wiring must be tested for condition, topology, distance, and compatibility. — https://www.entrypointsecurity.net/resources/best-intercom-systems-nyc-apartment-buildings
+- Damaged cable can still need replacing even when the apartment units stay. — https://douglassecuritysystem.com/intercom-repair-queens-ny/
+- Gated properties: Long Island gated properties often need equipment rated for long cable runs. — https://douglassecuritysystem.com/service-areas/
+- Gate intercoms: one installer services Comelit IP gate stations alongside DoorKing, Linear and LiftMaster on Long Island driveway gates — https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
+- Nassau conditions one competitor names: Gold Coast estate gate logistics, Five Towns affluent residential density, Long Beach barrier-island salt corrosion, post-Hurricane Sandy 2013-2015 replacement systems aging out simultaneously, Great Neck/Manhasset North Shore co-op workflows (this is the competitor's own claim) — https://www.abstractenterprisessecuritysystems.com/intercom-repair-nassau-county
+- Salt water and copper: an NPR report on Fire Island after Sandy noted salt water and copper phone lines don't mix. — https://www.npr.org/transcripts/204501411
+- Brand preference: one Long Island dealer says our top products come from Comelit as this is the preferred brand in this area (marketing claim, about 4 years old) — https://protectnet.us/long-island-ny-commercial-video-intercom-repair/
+
+**Laws and licensing (these replace the NYC agencies)**
+- Which state law applies: The Multiple Dwelling Law applies to cities with a population of 325,000 or more and the Multiple Residence Law applies to cities with less than 325,000 and to all towns and villages. Nassau and Suffolk therefore fall under the Multiple Residence Law. — https://ag.ny.gov/sites/default/files/tenants_rights.pdf
+- The entrance door and intercom rule sits in Multiple Residence Law §28 (the NYC equivalent is Multiple Dwelling Law §50-a). Municipalities may by local law adopt housing standards that are as strict as the Multiple Dwelling Law or stricter. — https://www.metcouncilonhousing.org/help-answers/new-york-city-and-state-housing-standards/
+- Where tenants complain: tenants report problems to local housing officials under Multiple Residence Law §174 — https://ag.ny.gov/publications/residential-tenants-rights-guide
+- Town rules vary: Because each town can have its own building rules, an owner on Long Island should check with the local building department about what a particular property needs — https://douglassecuritysystem.com/service-areas/
+- Licensing differs by county: New York has no statewide electrical license, so Long Island splits along the county line. Suffolk issues county licenses with restricted low-voltage classes. — https://lowvoltagenewyork.com/locations/long-island/
+- Older forum claim (2007-era Mike Holt thread): in Suffolk, low-voltage work like CCTV, Intercom, Network, Telephone and Internet Broadband needs a master electrician license or a separate low-voltage license — https://forums.mikeholt.com/threads/state-of-ny-lv-requirements.44999/
+- Nassau licensing: no separate low-voltage electrical license, but a general contractor license is required. NYS Uniform Fire Prevention and Building Code has required permits for low voltage electrical installations since January 1, 1984. Virtually all towns and villages in Nassau County enforce permit rules. — https://www.lowvoltagenation.com/posts/nassau-county-new-york-structured-cabling-permit-requirements
+- Do-it-yourself work, per a competitor: homeowners cannot DIY permit work in Nassau (Suffolk allows it). — https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+- HPD violations, 311 complaints, DOB permits, LPC rules for this service on Long Island: EMPTY (NYC-only agencies)
+
+**Local news that changes the work**
+- Copper phone lines are being retired. On September 9, 2026, Verizon and 34 Frontier operating companies filed a Section 214 application to discontinue copper POTS in portions of California, Connecticut, D.C., Illinois, Maryland, Massachusetts, Michigan, New York, Pennsylvania, and West Virginia. This matters for older phone-dialer entry panels. — https://dataremote.com/blog/verizon-copper-retirement-what-it-means-for-you
+- Verizon says it will not discontinue service where an adequate replacement is unavailable — https://cordcuttersnews.com/tomorrow-att-verizon-will-start-to-shut-down-their-traditional-copper-phone-service-dsl-internet/
+
+**Cost data**
+- Long Island prices from one competitor: Video intercom $700–$1,800. Long Island (Nassau & Suffolk) — $250 service call fee — https://www.abstractenterprisessecuritysystems.com/intercom-installation-long-island-ny
+- Another installer's prices: Most single repairs cost about $250 to $600. A video intercom for a small building with one entrance typically costs about $4,000 to $5,000 or more. — https://douglassecuritysystem.com/intercom-repair-queens-ny/
+- Comelit Ultra hardware: Basic kits start at around $1,000, but advanced setups can exceed $7,000 — https://swiftlane.com/video-intercom-for-apartments/
+- Comelit doesn't publish prices: Comelit Intercom pricing is quote-based from the manufacturer. Comelit promotes a one-time licensing model instead of a mandatory monthly subscription. — https://butterflymx.com/blog/comelit-intercom-review/
+- A real job (Manhattan, not Long Island): In July 2026 we put a two-wire IP video intercom into a 15-apartment Manhattan building on its existing wiring for $9,859 before tax. — https://www.entrypointsecurity.net/resources/best-intercom-systems-nyc-apartment-buildings
+- Install time, per a competitor: A home or small building takes 2–4 hours. An apartment building takes 4–8 hours. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-long-island-ny
+
+**Common complaints from residents (app store reviews)**
+- I do receive notifications/calls from the app when someone rings the buzzer; however, the app does not function to allow me to unlock the door. — https://apps.apple.com/us/app/comelit/id960190327
+- Other people in my building are having similar issues. (the app stopped connecting) — https://play.google.com/store/apps/details/Comelit?id=com.comelit.bigapp
+- A known fix: A red dot on the intercom icon in the top-right corner means the app has lost its link to your building. Removing and re-adding the system usually fixes it. — https://www.uasecurity.com/comelit-intercom-resources.htm
+
+**Competitors and Yelp**
+- Yelp results for Long Island intercom work are thin. Many listings are locksmiths and electricians, and Atlantic Intercoms has only 2 reviews — https://www.yelp.com/search?find_desc=Security+System+Repair&find_loc=Long+Island%2C+NY
+- Slomin's, Hicksville area: rated 1.3 from 513 reviews. One complaint: "The customer service rep would not let us make an appointment until we paid a $235.00 service fee." — https://www.m.yelp.com/search?find_desc=Intercom+Repair&find_loc=Hicksville,+NY
+- Praise in the Great Neck area: "He suggested repair before replacement which was 100% the right call - great value." — https://www.yelp.com/search?find_desc=Intercom+Repair&find_loc=Great+Neck%2C+NY
+- Reddit threads about Comelit on Long Island: EMPTY (none found)
+
+### Questions people ask — Comelit Intercom in Long Island hub
+None of these come from Google People Also Ask, related searches, AnswerThePublic, Bing or DuckDuckGo, because I couldn't see those. The labels show where each question actually appeared.
+- How much does it cost to get a Comelit intercom installed? — installer FAQ — https://www.totalsecurityny.com/intercom-systems/comelit-intercom-installations/
+- What kind of support and maintenance can I expect after installing an intercom system? — installer FAQ — same URL
+- How much does intercom installation cost on Long Island? — installer FAQ — https://www.abstractenterprisessecuritysystems.com/intercom-installation-long-island-ny
+- Can you repair my existing Long Island intercom? / How long does intercom installation take across Long Island? / Do you handle elevator access control across Long Island buildings? / Can you upgrade my old Nassau buzzer to video intercom? — installer FAQ — same URL
+- Do you service gated driveway intercoms on Long Island? — installer FAQ — https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
+- Do NYC intercom laws apply on Long Island? — installer FAQ — https://douglassecuritysystem.com/service-areas/
+- Can you upgrade to video without rewiring? / How much does intercom repair or installation cost in Long Island? — installer FAQ — https://douglassecuritysystem.com/intercom-installation-long-island-ny/
+- Can an old two-wire intercom be upgraded to video without rewiring? — installer FAQ — https://www.entrypointsecurity.net/resources/best-intercom-systems-nyc-apartment-buildings
+- What is the best type of intercom system for apartment buildings in Long Island? — installer FAQ — https://techsonduty.net/intercom-system-long-island/
+- Can you upgrade an apartment or co-op intercom? — installer FAQ — https://770doorswindows.com/intercom-installation-long-island/
+- Can I install access control myself in Nassau? / Do I need a permit for access control in my Nassau village? — installer FAQ — https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+- How do I verify a security installer for Suffolk County work? — listed as "Asked on Bing" by a competitor; I did not confirm it myself — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-suffolk-county
+- Asked by a tenant on a forum: how do I troubleshoot a dead Comelit 2402W apartment intercom with a multimeter? — https://www.electronics-lab.com/forums/threads/comelit-intercom-troubleshoot-repair-help.300468/
+- Google People Also Ask: EMPTY
+- Google related searches: EMPTY
+- AnswerThePublic: EMPTY
+- Bing / DuckDuckGo: EMPTY
+- Reddit: EMPTY
+- Quora: EMPTY (only an off-site gate-wiring forum thread came up: https://www.comfortforums.com/thread-1864.html)
+- Yelp, as questions: EMPTY (complaints and praise are listed above)
+
+### AI Overview — Comelit Intercom in Long Island hub
+- "comelit intercom Long Island hub": EMPTY (I couldn't see the Google results page)
+- "comelit intercom cost Long Island": EMPTY (I couldn't see the Google results page)
+- Nearby secondhand example only, not for either query: a competitor's page says Google's AI says low-voltage work generally doesn't require a license but local rules vary. That was about access control in Nassau. The page doesn't name the source the AI cited, and I couldn't verify it. — https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+
+## Hudson Valley hub, Hudson Valley — /comelit-intercom-hudson-valley (factory research, 2026-12-02)
+
+**Limits of this research (read first):**
+- "Hudson Valley hub" isn't a place name. It looks like a site-structure label. One installer's repair page lists "Hudson Valley (Hub) ←" Westchester Rockland Orange County in its NYC Metro & Hudson Valley silo. Findings below are for the six-county region. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+- My search tool returns web results only. It doesn't show Google's People Also Ask, People Also Search For, AI Overviews, or Bing/DuckDuckGo SERP features. Those sections are marked EMPTY rather than guessed.
+- HPD, 311, DOB and LPC are New York City agencies. They don't cover Hudson Valley buildings, so any city data here is NYC-only and useful for contrast, not as local data.
+
+**Law and code that affect Comelit work here**
+- The NYC intercom rule (MDL §50-a) generally doesn't reach Hudson Valley cities. The Multiple Dwelling Law applies to cities with a population of 325,000 or more and the Multiple Residence Law applies to cities with less than 325,000 and to all towns and villages. — https://ag.ny.gov/sites/default/files/tenants_rights.pdf
+- Yonkers, the largest city in the region, is under the line. Yonkers, with a 2020 Census population of roughly 211,000, falls well under that line. It's governed instead by the companion Multiple Residence Law — https://www.bnbcalc.com/blog/short-term-rental-regulation/Yonkers-New-York-guide
+- Towns can still set stricter rules. Municipalities may by local law adopt housing standards that are as strict as the Multiple Dwelling Law or stricter. I found no Hudson Valley local law on intercoms (EMPTY), so check each town's code before claiming a requirement. — https://www.metcouncilonhousing.org/help-answers/new-york-city-and-state-housing-standards/
+- For contrast, here's the NYC rule. Multiple dwellings which were built or converted to such use after January 1, 1968 must have automatic self-closing and self-locking doors at all entrances. If this type of building contains eight or more apartments it must also have a two-way voice intercom system. The AG guide cites only MDL §50-a for this. I found no matching section in the Multiple Residence Law. — https://ag.ny.gov/publications/residential-tenants-rights-guide
+- NYC HPD record, for contrast only: § 27-2005 hmc: properly repair or replace the broken or defective intercom system (Class B, 2025). — https://hpdonline.nyc.gov/hpdonline/building/205958/violations
+- Hudson Valley HPD violations, 311 complaints, DOB permits, LPC rules: EMPTY (these agencies don't cover the region). Local equivalents such as town building departments and the Kingston/Poughkeepsie historic commissions: EMPTY (not searched or not found).
+
+**Building types and wiring situations**
+- One installer describes Poughkeepsie's stock this way: Poughkeepsie's multi-unit housing stock includes many older buildings with outdated audio intercoms that need video and smartphone upgrades. It names the Route 9 and Main Street corridors. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-dutchess-county-ny
+- The same company groups its repair work by property type: Apartment Buildings (8–40 unit) Yonkers, White Plains, Newburgh, Poughkeepsie, Kingston. It also lists Cellular & IP gate intercom replacement when landlines die and estate gate work Common in Bedford, Pound Ridge, Mahopac, Garrison, Cold Spring, Rhinebeck, Kingston, Stone Ridge. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+- Comelit models that installer services in the region: Comelit Mini / Maxi / Icona Comelit Style Comelit Ultra Comelit IPerCom. Its listed price for a Residential video intercom monitor swap | $325–$800 | Aiphone JO, Comelit Mini, DoorBird replacement. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+- Comelit wiring options: Depending on the setup, Comelit may use Simplebus wiring, IP-based VIP wiring, or WiFi. — https://butterflymx.com/blog/comelit-intercom-review/
+- Retrofit catch: a Comelit intercom must be replaced with another Comelit intercom, an Urmet with an Urmet and so on, but even in this case, there are exceptions. — https://www.elettronew.com/blog/en/how-replace-intercom-system/
+- Simplebus apartment handsets are addressed by DIP switches: Consult your building's intercom system documentation or the previous intercom unit's settings to determine the correct 8-position dip-switch configuration — https://manuals.plus/asin/B00F8ORWPE
+- Older-building audio problems: On older Comelit systems, oxidized (rusty) wire connections are a hidden cause of bad sound. — https://bestgearreviews.org/comelit-intercom-troubleshooting/
+- Dutchess County senior and affordable buildings list intercoms as amenities, for example Pendell Commons in Poughkeepsie (Intercom system) and Spring Manor (Intercom Access). — https://www.dutchessny.gov/Departments/Aging/Docs/Brochure-SeniorHousing24-25.pdf
+- Kingston opted into rent stabilization (ETPA) as the first upstate municipality in New York to opt in. That may matter for tenant repair complaints, but I didn't confirm any intercom-specific link. — https://shelterforce.org/2024/10/11/kingston-agreed-the-rent-was-too-damn-high-so-it-lowered-it/
+
+**Costs and the no-subscription angle**
+- Comelit doesn't publish prices: Comelit directs buyers to request a quote. | No public standard price list provided. — https://butterflymx.com/blog/comelit-intercom-review/
+- One competitor's figure: Comelit Ultra basic kits start at around $1,000, but advanced setups can exceed $7,000, and Installation typically ranges from ~$500 to $2,500 per entry point. — https://swiftlane.com/video-intercom-for-apartments/
+- An NYC installer's figure for IP intercoms: A full installation typically costs about $2,500 to $7,000 per door, depending on wiring, network work, and door hardware. — https://douglassecuritysystem.com/intercom-system-cost-nyc/
+- Retail examples: Comelit PAC HFX-700W Door Station Kit with Mini Hands-Free Wi-Fi Monitor, Simplebus 2 Wire $715.55 — https://www.walmart.com/c/brand/comelit
+- On fees: Comelit systems include app access for tenants. You buy the app licenses up front instead of paying monthly. — https://douglassecuritysystem.com/no-monthly-fee-intercom-systems/
+
+**Complaints and praise**
+- Google Play complaint about the Comelit app: The intercom will not connect to my phone through the app, will not call my phone (or any other) through the intercom — https://play.google.com/store/apps/details?id=com.comelit.bigapp
+- Comelit SimpleApp on the App Store: 3.0 out of 5 10 Ratings — https://apps.apple.com/us/app/id1584093094
+- Mixed reviews overall: Some reviews on Reddit, YouTube, and third-party sales sites praise Comelit products for their durability and aesthetic design. — https://swiftlane.com/blog/comelit-intercom-review/
+- Testimonial on an installer's own site (not independent): "Our building's intercom hadn't worked in two years. Abstract came out same day and replaced the whole system. (Yonkers). — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- Hudson Valley local news about intercoms: EMPTY.
+- Reddit threads specific to the Hudson Valley: EMPTY.
+
+### Questions people ask — Comelit Intercom in Hudson Valley hub
+- PAA: EMPTY (the tool can't show it)
+- PASF / related searches: EMPTY
+- AnswerThePublic: EMPTY
+- Bing and DuckDuckGo SERP questions: EMPTY
+- Reddit (r/HudsonValley, r/AskNYC, r/homesecurity, r/longisland): EMPTY
+- Quora: EMPTY. The search returned manuals and blogs, not Quora.
+- Yelp: EMPTY for Comelit-specific complaints. Westchester results were only listings, such as Atlantic Intercoms 5.0 (2 reviews). — https://www.yelp.com/search?find_desc=Home+Network+Installation&find_loc=Westchester+County,+NY
+
+These questions are real, but they're FAQ headings from web pages, not PAA:
+- How much does intercom installation cost in the Hudson Valley? — competitor FAQ — https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- What areas in Dutchess County do you serve? — competitor FAQ — https://www.abstractenterprisessecuritysystems.com/intercom-installation-dutchess-county-ny
+- How much does Comelit Intercom cost? / What hardware is needed for a Comelit installation? / What are the main drawbacks of Comelit Intercom? — ButterflyMX FAQ — https://butterflymx.com/blog/comelit-intercom-review/
+- How much does it cost to install the Comelit Ultra Touch? — installer FAQ — https://douglassecuritysystem.com/product/comelit-smart-intercom-system-ultra-touch-screen/
+- Is there really no monthly fee? — installer FAQ — https://douglassecuritysystem.com/no-monthly-fee-intercom-systems/
+- How do I reset my Comelit intercom? / What should I do if Comelit intercom is not ringing? / How do I update Comelit intercom software? / How can I fix audio problems in Comelit intercom? — blog FAQ — https://troubleshootinglab.com/comelit-intercom-troubleshooting/
+- Does a landlord have to provide a working intercom? — Avvo (NYC tenant) — https://www.avvo.com/legal-answers/does-a-landlord-have-to-provide-a-working-intercom-4103325.html
+- Who is responsible for fixing a broken intercom, the owner or the tenant? — installer FAQ (NYC) — https://www.parkercustomsecurity.com/nyc-intercom-requirements-apartment-buildings
+
+### AI Overview — Comelit Intercom in Hudson Valley hub
+- "comelit intercom Hudson Valley hub": EMPTY. I couldn't observe an AI Overview.
+- "comelit intercom cost Hudson Valley": EMPTY. I couldn't observe an AI Overview.
+
+To fill the EMPTY sections, run these queries by hand in a logged-out browser:
+- Google PAA, PASF, related searches and AI Overview
+- Bing and DuckDuckGo
+- Reddit's own search
+- Quora
+
+## Staten Island, Staten Island — /comelit-intercom-staten-island (factory research, 2026-12-02)
+
+**Before you use this:** My search tool returns ordinary web results only. It doesn't show Google's People Also Ask, People Also Search For or AI Overview panels, and it doesn't show separate Bing or DuckDuckGo results. So those fields say EMPTY below and nothing was made up to fill them. I found no Reddit or Quora thread about Comelit or intercoms on Staten Island.
+
+**Housing and entry types on Staten Island**
+- One installer's Staten Island page says the main property types are one- and two-family houses, garden complexes and storefronts. It names the Comelit Ultra Touch for garden complexes and apartment buildings. — https://douglassecuritysystem.com/intercom-repair-staten-island-ny/
+- The same page lists common local problems: Outdoor door stations near the shore face wind, rain, and salt air, which wears out electronics faster. Separate entrances in two-family homes: Each unit needs its own door station and monitor. North Shore buildings often have older audio intercoms with worn wiring. — https://douglassecuritysystem.com/intercom-repair-staten-island-ny/
+- A Staten Island installer says its customers often need cameras that cover driveways, yards, parking lots and storefronts, plus video doorbells for front doors. It lists Comelit installation and repair as a specialty and says it services older audio intercom systems, including systems another company installed. — https://metropolitansecurity.us/security-intercom-installation-staten-island/
+- Another competitor says the buildings near the ferry in St. George, Stapleton and Tompkinsville are Victorian-era and multi-family buildings near the ferry that rely on true multi-tenant buzzer systems. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-staten-island-ny
+- One NYC repair firm describes its Staten Island work as private houses, small multi-family buildings, and storefronts. — https://douglassecuritysystem.com/services/intercom-repair-nyc/
+- Park Hill (Clifton): The Park Hill Apartments, located on Vanderbilt Avenue and on Park Hill Avenue, were initially developed in the 1960s as a private apartment complex. The complex later became federally subsidized low-income housing. This is a large multi-building complex worth targeting. — https://en.wikipedia.org/wiki/Clifton,_Staten_Island
+
+**Wiring and retrofits (Comelit specifics)**
+- Reusing old wiring for a Comelit system isn't automatic. Not every existing two-wire system can be reused with a new Comelit installation. The existing wiring must be tested for condition, topology, distance, and compatibility. — https://www.entrypointsecurity.net/resources/best-intercom-systems-nyc-apartment-buildings
+- Several manufacturers, including Akuvox and Comelit, make two-wire video systems designed to run on existing intercom cable, as long as the cable is continuous and in reasonable condition. — same URL
+- Wiring that is still in place can cause trouble: Corroded wire, shared conductors, and old splices can still cause trouble. — https://douglassecuritysystem.com/services/video-intercom-installation-nyc/
+- Old systems usually fail at worn handsets, aging power supplies, and cable that has dried out or corroded. — https://douglassecuritysystem.com/services/intercom-repair-nyc/
+- Licensing split from a competitor: a new outlet or circuit for a transformer is done by a licensed master electrician under a Department of Buildings permit. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+- Another competitor claims Low-voltage intercom wiring generally does not require a DOB permit in NYC. (This is a competitor's claim, not something DOB published.) — https://www.abstractenterprisessecuritysystems.com/intercom-installation-staten-island-ny
+
+**Flood zones and houses raised after Sandy**
+- The NYC Building Code's Appendix G (flood-resistant construction) says Floodways are mapped only in the Boroughs of the Bronx and Staten Island. It also says Electrical wiring systems shall be permitted to be located below the design flood elevation provided they conform to the provisions of the New York City Electrical Code. (This is the 2014 code text.) — https://up.codes/viewer/new_york_city/nyc-building-code-2014/chapter/G/flood-resistant-construction
+- A competitor says Build It Back served 1,982 homeowners on Staten Island and raised 838 homes across the city above base flood elevation, moving doors, stairs and doorbell wiring up with them. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+- The city's East Shore planning report covers Appendix G, the Design Flood Elevation and Build It Back. — https://www.nyc.gov/assets/planning/downloads/pdf/our-work/plans/staten-island/east-shore-neighborhoods/summary-report-east-shore.pdf
+
+**Landmarks (LPC)**
+- Staten Island's historic districts include the St. George/New Brighton Historic District · St. Paul's Avenue - Stapleton Heights Historic District. — https://www.nyc.gov/site/lpc/designations/historic-district-staten-island.page
+- St. George/New Brighton was designated on July 19, 1994. — https://en.wikipedia.org/wiki/List_of_New_York_City_Designated_Landmarks_in_Staten_Island
+- The LPC Permit Guidebook's chapter on health, safety and utility equipment has a section on installing light fixtures and intercom panels (LPC Permit Guidebook, Chapter 11). — https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-manhattan
+- A competitor says that in that district, work that changes a street-facing facade can need Landmarks Preservation Commission review, so a replacement panel is chosen to fit the existing opening and finish. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+
+**HPD violations, 311 and the law**
+- 311's Apartment Maintenance Complaint covers "doorbells, buzzers, or intercoms that are broken or missing," both inside apartments and in public areas. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+- Sample HPD wording from one building's record: § 27-2005 adm code properly repair the broken or defective intercom system. All the intercom items on that record are Class B. I couldn't confirm which borough this building is in. — https://hpdonline.nyc.gov/hpdonline/building/284576/violations
+- A competitor cites an HPD intercom violation at a Richmond Terrace building (through Weverit). I didn't verify it myself. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+- Who must provide an intercom, per a competitor: New York State Multiple Dwelling Law requires buildings constructed or converted after 1968 with eight or more units to provide a two-way voice intercom. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-nyc
+- Courts have treated a working intercom as an essential service and found that failing to maintain one breaches the warranty of habitability under Real Property Law §235-b. — https://www.parkercustomsecurity.com/nyc-intercom-requirements-apartment-buildings
+- Penalty amounts: one competitor gives a figure of $250 to $500 per day. I couldn't confirm it against HPD's own pages, so don't publish it without checking.
+
+**NYCHA (public housing) on Staten Island**
+- In the NYC Comptroller's audit of NYCHA building doors, Staten Island showed an increase from 11.1% to 37.9% in broken entry-door locks. Also, a NYCHA resident informed us that the building's intercoms have been broken for 10 years. — https://a860-gpp.nyc.gov/downloads/6d570047d?locale=en
+- From local news, September 2026: The 37-year-old woman was hit in the face with a black and silver gun and sexually assaulted inside the Berry Houses near Dongan Hills Avenue and Jefferson Street. A resident said the victim delivered a package and then went upstairs. This is about building-entry security; the article doesn't mention the intercom. — https://pix11.com/news/local-news/staten-island/woman-pistol-whipped-raped-on-staten-island-nypd/
+- NYCHA's building lists for Berry Houses (Dongan Hills Ave and Seaver Ave addresses) — https://www.nyc.gov/assets/nycha/downloads/pdf/Berry.pdf — and Todt Hill Houses (Westwood Ave and La Guardia Ave) — https://www.nyc.gov/assets/nycha/downloads/pdf/Todt%20Hill.pdf
+
+**Verizon copper phone-line shutdown (relevant to older phone-line entry systems; not Staten Island-specific)**
+- On September 9, 2026, Verizon asked the FCC to discontinue copper phone service in parts of New York and nine other states and D.C. set for automatic grant on December 20, 2026; comments due December 4. — https://metrocoloadvisory.com/copper-retirement-tracker/
+- Verizon says if a suitable replacement is not yet available, we will not discontinue a customer's copper voice service. — https://www.wwnytv.com/2026/09/17/verizon-phase-out-copper-landlines-by-end-november/
+- I couldn't find which Staten Island phone exchanges are included. That's EMPTY.
+
+**Prices and the "no monthly fee" claim**
+- One firm's average NYC price for a full installation is about $2,500 to $7,000 per door, and single repairs cost about $250 to $600. — https://douglassecuritysystem.com/intercom-system-cost-nyc/
+- A real job: In July 2026 we put a two-wire IP video intercom into a 15-apartment Manhattan building on its existing wiring for $9,859 before tax. — https://www.entrypointsecurity.net/resources/best-intercom-systems-nyc-apartment-buildings
+- A competitor's Staten Island price table: Entry panel replacement in the existing opening | $1,650–$3,850, and Shore-grade sealed panel | $1,540–$4,180. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+- A warning against assuming no fees: Owners should not assume every Comelit app arrangement is free or that every conventional wired configuration requires a subscription. — https://www.entrypointsecurity.net/resources/best-intercom-systems-nyc-apartment-buildings
+- Comelit USA's own site says its systems are available with a one-time license instead of a forever-bill. — https://comelitgroupusa.com/
+- Comelit USA's address is in California (12612 Clark Street Santa Fe Springs, CA 90670). I found no Comelit branch in New York, so local service comes through installers. — https://comelitgroupusa.com/
+
+**What Comelit app users complain about (useful for a troubleshooting section)**
+- From Google Play: it stopped connecting, and I wasn't receiving calls when people chose my apt on the directory in the lobby. — https://play.google.com/store/apps/details?id=com.comelit.bigapp&hl=en-US
+- From the App Store: It repeatedly shows "Device not registered" when trying to access the intercom camera or door unlock release from outside of the home WiFi network. — https://apps.apple.com/us/app/comelit/id960190327
+
+**Local competitors and Yelp**
+- Yelp's "Intercom Repair" results for Staten Island list Richmond Camera & Security Systems, Bilco Electric and Datacom, Flatrate Security, APB Security Systems and Cameratechguys. — https://www.yelp.com/search?find_desc=Intercom+Repair&find_loc=Staten+Island%2C+NY
+- Praise in Yelp results nearby: They went the next day to repair my intercom system." — https://www.yelp.com/search?find_desc=Intercom+Systems&find_loc=Staten+Island%2C+NY
+- Lowest-rated nearby: Vivint Vivint 1.6 (7 reviews) Serving Staten Island. — https://www.yelp.com/search?cflt=securitysystems&find_loc=Staten+Island%2C+NY
+- A Staten Island homeowner's review elsewhere praised a professional installer over "save a dollar" places that don't have a store and make a mess. — https://lockandtech.com/
+- No Yelp complaints that mention Comelit on Staten Island: EMPTY.
+- DOB permit data for intercom work on Staten Island: EMPTY.
+- 311 complaint counts for Staten Island intercoms: EMPTY.
+
+### Questions people ask — Comelit Intercom in Staten Island
+- Google People Also Ask: EMPTY (the panel isn't visible to my search tool)
+- People Also Search For / related searches: EMPTY
+- AnswerThePublic: EMPTY
+- Bing: EMPTY
+- DuckDuckGo: EMPTY
+- Reddit (r/StatenIsland, r/AskNYC, r/homesecurity, r/longisland): EMPTY (no threads found)
+- Quora: EMPTY
+- From Yelp's own suggested question (written by Yelp's assistant, not a real person): someone managing a small Staten Island commercial building with an elevator needs an intercom, an electric strike for a new elevator door, keypad access, and a tie-in to existing cameras and alarms. — Yelp — https://www.yelp.com/questions/loc/staten-island-ny/security-camera-installation-services
+- These questions appear only in competitors' FAQ sections. They aren't proof that real people searched them:
+  - Can you upgrade to video without rewiring? — competitor FAQ — https://douglassecuritysystem.com/intercom-repair-staten-island-ny/
+  - Do you repair older intercoms in North Shore apartment buildings? — competitor FAQ — same URL
+  - Do you install intercoms for Staten Island houses? — competitor FAQ — same URL
+  - My landlord won't fix the buzzer in my SI apartment — what can I do? — competitor FAQ — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-staten-island-ny
+  - As a Staten Island landlord, am I required to keep the buzzer working? — competitor FAQ — same URL
+  - Do you need a permit for intercom installation in Staten Island? — competitor FAQ — https://www.abstractenterprisessecuritysystems.com/intercom-installation-staten-island-ny
+  - I live in a NYCHA development on the island — can I hire a private company to fix our lobby intercom? — competitor FAQ — https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+  - After the lift, which parts of the intercom have to move upstairs, and which can stay below? — competitor FAQ — same URL
+  - How much does it cost to install the Comelit Ultra Touch? — competitor FAQ — https://douglassecuritysystem.com/product/comelit-smart-intercom-system-ultra-touch-screen/
+
+### AI Overview — Comelit Intercom in Staten Island
+- "comelit intercom Staten Island": EMPTY (no AI Overview available to my search tool)
+- "comelit intercom cost Staten Island": EMPTY
+- Related: one competitor's Staten Island page has its own "What AI Gets Wrong" section. It disputes the claim "Only buildings built after 1968 need an intercom". This is not Google's AI Overview, but it's a likely claim for your Reality Check section to correct. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
