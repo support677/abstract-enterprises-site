@@ -387,7 +387,7 @@ LIVE | door-buzzer-repair-bath-beach-brooklyn-ny | Door Buzzer Repair | Bath Bea
 LIVE | door-buzzer-repair-borough-park-brooklyn-ny | Door Buzzer Repair | Borough Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-cadman-plaza-brooklyn-ny | Door Buzzer Repair | Cadman Plaza, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-canarsie-brooklyn-ny | Door Buzzer Repair | Canarsie, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-02T18:22Z factory REBUILD | door-buzzer-repair-city-line-brooklyn-ny | Door Buzzer Repair | City Line, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-city-line-brooklyn-ny | Door Buzzer Repair | City Line, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-02T18:22Z factory REBUILD | door-buzzer-repair-clinton-hill-brooklyn-ny | Door Buzzer Repair | Clinton Hill, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-02T18:22Z factory REBUILD | door-buzzer-repair-columbia-street-waterfront-brooklyn-ny | Door Buzzer Repair | Columbia Street Waterfront, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-crown-heights-brooklyn-ny | Door Buzzer Repair | Crown Heights, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -535,7 +535,7 @@ TODO | apartment-building-security-systems-suffolk-county | Apartment Building S
 LIVE | apartment-building-security-systems-westchester-county | Apartment Building Security Systems | Westchester | up /apartment-building-security-systems-hudson-valley | (914) 877-2578 | GBP Bronx
 TODO | apartment-building-security-systems-rockland-county | Apartment Building Security Systems | Rockland | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | apartment-building-security-systems-orange-county | Apartment Building Security Systems | Orange | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-02T18:22Z factory | apartment-building-security-systems-putnam-county | Apartment Building Security Systems | Putnam | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | apartment-building-security-systems-putnam-county | Apartment Building Security Systems | Putnam | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | apartment-building-security-systems-dutchess-county | Apartment Building Security Systems | Dutchess | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-02T18:22Z factory | apartment-building-security-systems-ulster-county | Apartment Building Security Systems | Ulster | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | butterflymx-installation-nyc | ButterflyMX Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
