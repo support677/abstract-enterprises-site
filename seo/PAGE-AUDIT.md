@@ -1,38 +1,38 @@
-# Blueprint audit (2026-12-02 11:59 UTC)
+# Blueprint audit (2026-12-02 12:23 UTC)
 
-Checked so far: 300 of 3,167 service pages (sweep position 300).
-Pass the full blueprint check: 10. Fail: 290.
-Sent back to the factory for a rebuild this run: 20 (access-control-installation-bath-beach-brooklyn-ny, access-control-installation-bedford-stuyvesant-brooklyn-ny, access-control-installation-bergen-beach-brooklyn-ny, access-control-installation-borough-park-brooklyn-ny, access-control-installation-brooklyn-chinatown-brooklyn-ny, access-control-installation-brooklyn-heights-brooklyn-ny, access-control-installation-bushwick-brooklyn-ny, access-control-installation-carroll-gardens-brooklyn-ny, access-control-installation-clinton-hill-brooklyn-ny, access-control-installation-columbia-street-waterfront-brooklyn-ny...)
+Checked so far: 600 of 3,167 service pages (sweep position 600).
+Pass the full blueprint check: 24. Fail: 576.
+Sent back to the factory for a rebuild this run: 20 (alarm-installation-ocean-hill-brooklyn-ny, alarm-installation-ocean-parkway-brooklyn-ny, alarm-installation-prospect-lefferts-gardens-brooklyn-ny, alarm-installation-sheepshead-bay-brooklyn-ny, alarm-installation-south-williamsburg-brooklyn-ny, alarm-installation-stuyvesant-heights-brooklyn-ny, amcrest-camera-installation-hudson-valley, amcrest-camera-installation-long-island, amcrest-camera-installation-nyc, annke-camera-installation-hudson-valley...)
 
 ## Most common failures
 
-- 290 pages: missing <meta> twitter:image
-- 284 pages: missing <meta> twitter:card
-- 284 pages: missing <meta> twitter:description
-- 284 pages: missing <meta> twitter:title
-- 284 pages: no visible X date
-- 265 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
-- 250 pages: missing <meta> og:description
-- 239 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
-- 239 pages: rating N / N not shown in visible text
-- 239 pages: schema AggregateRating is not ratingValue N / reviewCount N
-- 157 pages: N /api/contact forms (hero + detail required)
-- 157 pages: N figure images (exactly N required)
-- 157 pages: no HowTo schema
-- 157 pages: rendered word count N (required N-N)
-- 152 pages: no dateModified in schema
-- 151 pages: Service schema: no offers (Offer with the area's starting price)
-- 151 pages: missing <meta> og:image
-- 151 pages: missing <meta> og:type
-- 151 pages: no BreadcrumbList schema
-- 151 pages: no visible FAQ (.faq-question / .faq-answer)
-- 135 pages: missing <meta> og:title
-- 135 pages: missing <meta> og:url
-- 115 pages: meta description is N chars (required N-N)
-- 102 pages: no Service schema
-- 95 pages: hf: landing_page is None (required X, extensionless)
+- 570 pages: missing <meta> twitter:image
+- 570 pages: no visible X date
+- 564 pages: missing <meta> twitter:card
+- 564 pages: missing <meta> twitter:description
+- 564 pages: missing <meta> twitter:title
+- 505 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
+- 505 pages: schema AggregateRating is not ratingValue N / reviewCount N
+- 504 pages: rating N / N not shown in visible text
+- 393 pages: missing <meta> og:description
+- 390 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
+- 344 pages: N figure images (exactly N required)
+- 343 pages: rendered word count N (required N-N)
+- 339 pages: no dateModified in schema
+- 328 pages: N /api/contact forms (hero + detail required)
+- 322 pages: no visible FAQ (.faq-question / .faq-answer)
+- 317 pages: missing <meta> og:image
+- 317 pages: no BreadcrumbList schema
+- 316 pages: missing <meta> og:type
+- 308 pages: no HowTo schema
+- 281 pages: meta description is N chars (required N-N)
+- 273 pages: Service schema: no offers (Offer with the area's starting price)
+- 188 pages: missing <meta> og:title
+- 188 pages: missing <meta> og:url
+- 161 pages: price $N is below the starting price $N on START_PRICES (set by Anwar) - prices must match the price
+- 138 pages: hf: landing_page is None (required X, extensionless)
 
-## Failing pages with no factory queue line (134) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (319) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
@@ -168,3 +168,188 @@ Sent back to the factory for a rebuild this run: 20 (access-control-installation
 - alarm-installation-mount-eden-bronx-ny
 - alarm-installation-mount-hope-bronx-ny
 - alarm-installation-nassau-county
+- alarm-installation-norwood-bronx-ny
+- alarm-installation-nyc
+- alarm-installation-olinville-bronx-ny
+- alarm-installation-orange-county
+- alarm-installation-park-versailles-bronx-ny
+- alarm-installation-parkchester-bronx-ny
+- alarm-installation-pelham-bay-bronx-ny
+- alarm-installation-pelham-parkway-bronx-ny
+- alarm-installation-port-morris-bronx-ny
+- alarm-installation-putnam-county
+- alarm-installation-queens
+- alarm-installation-riverdale-bronx-ny
+- alarm-installation-rockland-county
+- alarm-installation-schuylerville-bronx-ny
+- alarm-installation-silver-beach-bronx-ny
+- alarm-installation-staten-island
+- alarm-installation-suffolk-county
+- alarm-installation-the-hub-bronx-ny
+- alarm-installation-throggs-neck-bronx-ny
+- alarm-installation-ulster-county
+- alarm-installation-unionport-bronx-ny
+- alarm-installation-university-heights-bronx-ny
+- alarm-installation-van-cortlandt-village-bronx-ny
+- alarm-installation-van-nest-bronx-ny
+- alarm-installation-wakefield-bronx-ny
+- alarm-installation-washingtonville-bronx-ny
+- alarm-installation-west-farms-bronx-ny
+- alarm-installation-westchester-county
+- alarm-installation-westchester-heights-bronx-ny
+- alarm-installation-westchester-square-bronx-ny
+- alarm-installation-williamsbridge-bronx-ny
+- alarm-installation-windsor-terrace-brooklyn-ny
+- alarm-installation-woodlawn-heights-bronx-ny
+- alarm-installation-woodstock-bronx-ny
+- amcrest-camera-installation-prices-bronx
+- amcrest-camera-installation-prices-brooklyn
+- amcrest-camera-installation-prices-dutchess-county
+- amcrest-camera-installation-prices-hudson-valley
+- amcrest-camera-installation-prices-long-island
+- amcrest-camera-installation-prices-manhattan
+- amcrest-camera-installation-prices-nassau-county
+- amcrest-camera-installation-prices-nyc
+- amcrest-camera-installation-prices-orange-county
+- amcrest-camera-installation-prices-putnam-county
+- amcrest-camera-installation-prices-queens
+- amcrest-camera-installation-prices-rockland-county
+- amcrest-camera-installation-prices-staten-island
+- amcrest-camera-installation-prices-suffolk-county
+- amcrest-camera-installation-prices-ulster-county
+- amcrest-camera-installation-prices-westchester-county
+- annke-camera-installation-prices-bronx
+- annke-camera-installation-prices-brooklyn
+- annke-camera-installation-prices-dutchess-county
+- annke-camera-installation-prices-hudson-valley
+- annke-camera-installation-prices-long-island
+- annke-camera-installation-prices-manhattan
+- annke-camera-installation-prices-nassau-county
+- annke-camera-installation-prices-nyc
+- annke-camera-installation-prices-orange-county
+- annke-camera-installation-prices-putnam-county
+- annke-camera-installation-prices-queens
+- annke-camera-installation-prices-rockland-county
+- annke-camera-installation-prices-staten-island
+- annke-camera-installation-prices-suffolk-county
+- annke-camera-installation-prices-ulster-county
+- annke-camera-installation-prices-westchester-county
+- apartment-building-security-camera-installation-bronx
+- apartment-building-security-camera-installation-nassau-county
+- apartment-building-security-camera-installation-nyc
+- apartment-building-security-camera-installation-orange-county
+- apartment-building-security-camera-installation-rockland-county
+- apartment-intercom-system-nyc
+- arlo-camera-installation-prices-bronx
+- arlo-camera-installation-prices-brooklyn
+- arlo-camera-installation-prices-dutchess-county
+- arlo-camera-installation-prices-hudson-valley
+- arlo-camera-installation-prices-long-island
+- arlo-camera-installation-prices-manhattan
+- arlo-camera-installation-prices-nassau-county
+- arlo-camera-installation-prices-nyc
+- arlo-camera-installation-prices-orange-county
+- arlo-camera-installation-prices-putnam-county
+- arlo-camera-installation-prices-queens
+- arlo-camera-installation-prices-rockland-county
+- arlo-camera-installation-prices-staten-island
+- arlo-camera-installation-prices-suffolk-county
+- arlo-camera-installation-prices-ulster-county
+- arlo-camera-installation-prices-westchester-county
+- av-sound-installation-bronx
+- av-sound-installation-brooklyn
+- av-sound-installation-dutchess-county
+- av-sound-installation-hudson-valley
+- av-sound-installation-long-island
+- av-sound-installation-manhattan
+- av-sound-installation-nassau-county
+- av-sound-installation-nyc
+- av-sound-installation-orange-county
+- av-sound-installation-putnam-county
+- av-sound-installation-queens
+- av-sound-installation-rockland-county
+- av-sound-installation-staten-island
+- av-sound-installation-suffolk-county
+- av-sound-installation-ulster-county
+- av-sound-installation-westchester-county
+- avycon-camera-installation-prices-bronx
+- avycon-camera-installation-prices-brooklyn
+- avycon-camera-installation-prices-dutchess-county
+- avycon-camera-installation-prices-hudson-valley
+- avycon-camera-installation-prices-long-island
+- avycon-camera-installation-prices-manhattan
+- avycon-camera-installation-prices-nassau-county
+- avycon-camera-installation-prices-nyc
+- avycon-camera-installation-prices-orange-county
+- avycon-camera-installation-prices-putnam-county
+- avycon-camera-installation-prices-queens
+- avycon-camera-installation-prices-rockland-county
+- avycon-camera-installation-prices-staten-island
+- avycon-camera-installation-prices-suffolk-county
+- avycon-camera-installation-prices-ulster-county
+- avycon-camera-installation-prices-westchester-county
+- axis-camera-installation-prices-bronx
+- axis-camera-installation-prices-brooklyn
+- axis-camera-installation-prices-dutchess-county
+- axis-camera-installation-prices-hudson-valley
+- axis-camera-installation-prices-long-island
+- axis-camera-installation-prices-manhattan
+- axis-camera-installation-prices-nassau-county
+- axis-camera-installation-prices-nyc
+- axis-camera-installation-prices-orange-county
+- axis-camera-installation-prices-putnam-county
+- axis-camera-installation-prices-queens
+- axis-camera-installation-prices-rockland-county
+- axis-camera-installation-prices-staten-island
+- axis-camera-installation-prices-suffolk-county
+- axis-camera-installation-prices-ulster-county
+- axis-camera-installation-prices-westchester-county
+- blink-camera-installation-prices-bronx
+- blink-camera-installation-prices-brooklyn
+- blink-camera-installation-prices-dutchess-county
+- blink-camera-installation-prices-hudson-valley
+- blink-camera-installation-prices-long-island
+- blink-camera-installation-prices-manhattan
+- blink-camera-installation-prices-nassau-county
+- blink-camera-installation-prices-nyc
+- blink-camera-installation-prices-orange-county
+- blink-camera-installation-prices-putnam-county
+- blink-camera-installation-prices-queens
+- blink-camera-installation-prices-rockland-county
+- blink-camera-installation-prices-staten-island
+- blink-camera-installation-prices-suffolk-county
+- blink-camera-installation-prices-ulster-county
+- blink-camera-installation-prices-westchester-county
+- burglar-alarm-installation-nyc
+- capture-camera-installation-prices-bronx
+- capture-camera-installation-prices-brooklyn
+- capture-camera-installation-prices-dutchess-county
+- capture-camera-installation-prices-hudson-valley
+- capture-camera-installation-prices-long-island
+- capture-camera-installation-prices-manhattan
+- capture-camera-installation-prices-nassau-county
+- capture-camera-installation-prices-nyc
+- capture-camera-installation-prices-orange-county
+- capture-camera-installation-prices-putnam-county
+- capture-camera-installation-prices-queens
+- capture-camera-installation-prices-rockland-county
+- capture-camera-installation-prices-staten-island
+- capture-camera-installation-prices-suffolk-county
+- capture-camera-installation-prices-ulster-county
+- capture-camera-installation-prices-westchester-county
+- cat6-installation-bronx
+- cat6-installation-brooklyn
+- cat6-installation-dutchess-county
+- cat6-installation-hudson-valley
+- cat6-installation-long-island
+- cat6-installation-manhattan
+- cat6-installation-nassau-county
+- cat6-installation-nyc
+- cat6-installation-orange-county
+- cat6-installation-putnam-county
+- cat6-installation-queens
+- cat6-installation-rockland-county
+- cat6-installation-staten-island
+- cat6-installation-suffolk-county
+- cat6-installation-ulster-county
+- cat6-installation-westchester-county

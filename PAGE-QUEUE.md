@@ -921,11 +921,11 @@ REBUILD | fire-alarm-installation-wyckoff-heights-brooklyn-ny | Fire Alarm Insta
 LIVE REBUILD | apartment-building-security-camera-installation-brooklyn | Apartment Building Security Camera Installation | Brooklyn | up /apartment-building-security-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | apartment-building-security-camera-installation-hudson-valley | Apartment Building Security Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE REBUILD | apartment-building-security-camera-installation-long-island | Apartment Building Security Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | apartment-building-security-camera-installation-manhattan | Apartment Building Security Camera Installation | Manhattan | up /apartment-building-security-camera-installation-nyc | (929) 560-0737 | GBP Bronx
-LIVE | apartment-building-security-camera-installation-queens | Apartment Building Security Camera Installation | Queens | up /apartment-building-security-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-LIVE | apartment-building-security-camera-installation-staten-island | Apartment Building Security Camera Installation | Staten Island | up /apartment-building-security-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | apartment-building-security-camera-installation-suffolk-county | Apartment Building Security Camera Installation | Suffolk | up /apartment-building-security-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
-LIVE | apartment-building-security-camera-installation-westchester-county | Apartment Building Security Camera Installation | Westchester | up /apartment-building-security-camera-installation-hudson-valley | (914) 877-2578 | GBP Bronx
+REBUILD | apartment-building-security-camera-installation-manhattan | Apartment Building Security Camera Installation | Manhattan | up /apartment-building-security-camera-installation-nyc | (929) 560-0737 | GBP Bronx
+REBUILD | apartment-building-security-camera-installation-queens | Apartment Building Security Camera Installation | Queens | up /apartment-building-security-camera-installation-nyc | (347) 434-6392 | GBP Bronx
+REBUILD | apartment-building-security-camera-installation-staten-island | Apartment Building Security Camera Installation | Staten Island | up /apartment-building-security-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | apartment-building-security-camera-installation-suffolk-county | Apartment Building Security Camera Installation | Suffolk | up /apartment-building-security-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
+REBUILD | apartment-building-security-camera-installation-westchester-county | Apartment Building Security Camera Installation | Westchester | up /apartment-building-security-camera-installation-hudson-valley | (914) 877-2578 | GBP Bronx
 LIVE | commercial-security-camera-installation-dutchess-county | Commercial Security Camera Installation | Dutchess | up /commercial-security-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE REBUILD | dahua-camera-installation-long-island | Dahua Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE REBUILD | dahua-camera-installation-orange-county | Dahua Camera Installation | Orange | up /dahua-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -1090,8 +1090,8 @@ LIVE REBUILD | alarm-installation-manhattan-beach-brooklyn-ny | Alarm Installati
 LIVE REBUILD | alarm-installation-mapleton-brooklyn-ny | Alarm Installation | Mapleton, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | alarm-installation-marine-park-brooklyn-ny | Alarm Installation | Marine Park, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | alarm-installation-new-lots-brooklyn-ny | Alarm Installation | New Lots, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-ocean-hill-brooklyn-ny | Alarm Installation | Ocean Hill, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-ocean-parkway-brooklyn-ny | Alarm Installation | Ocean Parkway, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-ocean-hill-brooklyn-ny | Alarm Installation | Ocean Hill, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-ocean-parkway-brooklyn-ny | Alarm Installation | Ocean Parkway, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | alarm-installation-park-slope-brooklyn-ny | Alarm Installation | Park Slope, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | alarm-installation-pelham-gardens-bronx-ny | Alarm Installation | Pelham Gardens, Bronx | up /alarm-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE REBUILD | alarm-installation-prospect-heights-brooklyn-ny | Alarm Installation | Prospect Heights, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
@@ -1468,11 +1468,11 @@ LIVE | alarm-installation-east-williamsburg-brooklyn-ny | Alarm Installation | E
 LIVE | alarm-installation-flatlands-brooklyn-ny | Alarm Installation | Flatlands, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | alarm-installation-midwood-brooklyn-ny | Alarm Installation | Midwood, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | alarm-installation-new-utrecht-brooklyn-ny | Alarm Installation | New Utrecht, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-prospect-lefferts-gardens-brooklyn-ny | Alarm Installation | Prospect Lefferts Gardens, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-sheepshead-bay-brooklyn-ny | Alarm Installation | Sheepshead Bay, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-prospect-lefferts-gardens-brooklyn-ny | Alarm Installation | Prospect Lefferts Gardens, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-sheepshead-bay-brooklyn-ny | Alarm Installation | Sheepshead Bay, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | alarm-installation-soundview-bronx-ny | Alarm Installation | Soundview, Bronx | up /alarm-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | alarm-installation-south-williamsburg-brooklyn-ny | Alarm Installation | South Williamsburg, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-stuyvesant-heights-brooklyn-ny | Alarm Installation | Stuyvesant Heights, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-south-williamsburg-brooklyn-ny | Alarm Installation | South Williamsburg, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-stuyvesant-heights-brooklyn-ny | Alarm Installation | Stuyvesant Heights, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-bensonhurst-brooklyn-ny | Door Buzzer Repair | Bensonhurst, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-bergen-beach-brooklyn-ny | Door Buzzer Repair | Bergen Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-boerum-hill-brooklyn-ny | Door Buzzer Repair | Boerum Hill, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -1743,8 +1743,8 @@ LIVE | google-nest-camera-installation-nyc | Google Nest Camera Installation | N
 LIVE | google-nest-camera-installation-long-island | Google Nest Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | google-nest-camera-installation-hudson-valley | Google Nest Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | arlo-camera-installation-nyc | Arlo Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | arlo-camera-installation-long-island | Arlo Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | arlo-camera-installation-hudson-valley | Arlo Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | arlo-camera-installation-long-island | Arlo Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | arlo-camera-installation-hudson-valley | Arlo Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | eufy-camera-installation-nyc | eufy Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | eufy-camera-installation-long-island | eufy Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | eufy-camera-installation-hudson-valley | eufy Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
@@ -1766,18 +1766,18 @@ LIVE | blink-camera-installation-hudson-valley | Blink Camera Installation | Hud
 LIVE | tp-link-tapo-camera-installation-nyc | Tapo Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | tp-link-tapo-camera-installation-long-island | Tapo Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | tp-link-tapo-camera-installation-hudson-valley | Tapo Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | amcrest-camera-installation-nyc | Amcrest Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | amcrest-camera-installation-long-island | Amcrest Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | amcrest-camera-installation-hudson-valley | Amcrest Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | amcrest-camera-installation-nyc | Amcrest Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | amcrest-camera-installation-long-island | Amcrest Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | amcrest-camera-installation-hudson-valley | Amcrest Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | night-owl-camera-installation-nyc | Night Owl Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | night-owl-camera-installation-long-island | Night Owl Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | night-owl-camera-installation-hudson-valley | Night Owl Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | alarm-com-camera-installation-nyc | Alarm.com Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | alarm-com-camera-installation-long-island | Alarm.com Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | alarm-com-camera-installation-hudson-valley | Alarm.com Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | annke-camera-installation-nyc | ANNKE Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | annke-camera-installation-long-island | ANNKE Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | annke-camera-installation-hudson-valley | ANNKE Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | annke-camera-installation-nyc | ANNKE Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | annke-camera-installation-long-island | ANNKE Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | annke-camera-installation-hudson-valley | ANNKE Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | avycon-camera-installation-nyc | AVYCON Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | avycon-camera-installation-long-island | AVYCON Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | avycon-camera-installation-hudson-valley | AVYCON Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
@@ -1858,7 +1858,7 @@ TODO | google-nest-camera-installation-putnam-county | Google Nest Camera Instal
 TODO | google-nest-camera-installation-dutchess-county | Google Nest Camera Installation | Dutchess | up /google-nest-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | google-nest-camera-installation-ulster-county | Google Nest Camera Installation | Ulster | up /google-nest-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | arlo-camera-installation-manhattan | Arlo Camera Installation | Manhattan | up /arlo-camera-installation-nyc | (929) 560-0737 | GBP Bronx
-LIVE | arlo-camera-installation-brooklyn | Arlo Camera Installation | Brooklyn | up /arlo-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | arlo-camera-installation-brooklyn | Arlo Camera Installation | Brooklyn | up /arlo-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | arlo-camera-installation-queens | Arlo Camera Installation | Queens | up /arlo-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 TODO | arlo-camera-installation-bronx | Arlo Camera Installation | Bronx | up /arlo-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | arlo-camera-installation-staten-island | Arlo Camera Installation | Staten Island | up /arlo-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
