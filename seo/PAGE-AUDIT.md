@@ -1,38 +1,38 @@
-# Blueprint audit (2026-12-02 18:22 UTC)
+# Blueprint audit (2026-12-02 21:21 UTC)
 
-Checked so far: 1,195 of 3,175 service pages (sweep position 1,200).
-Pass the full blueprint check: 91. Fail: 1,104.
-Sent back to the factory for a rebuild this run: 20 (door-buzzer-repair-bushwick-brooklyn-ny, door-buzzer-repair-cadman-plaza-brooklyn-ny, door-buzzer-repair-canarsie-brooklyn-ny, door-buzzer-repair-carroll-gardens-brooklyn-ny, door-buzzer-repair-city-line-brooklyn-ny, door-buzzer-repair-clinton-hill-brooklyn-ny, door-buzzer-repair-cobble-hill-brooklyn-ny, door-buzzer-repair-columbia-street-waterfront-brooklyn-ny, door-buzzer-repair-coney-island-brooklyn-ny, door-buzzer-repair-country-club-bronx-ny...)
+Checked so far: 1,492 of 3,178 service pages (sweep position 1,500).
+Pass the full blueprint check: 105. Fail: 1,387.
+Sent back to the factory for a rebuild this run: 20 (fire-alarm-installation-bedford-stuyvesant-brooklyn-ny, fire-alarm-installation-bensonhurst-brooklyn-ny, fire-alarm-installation-bergen-beach-brooklyn-ny, fire-alarm-installation-beverley-square-brooklyn-ny, fire-alarm-installation-boerum-hill-brooklyn-ny, fire-alarm-installation-borough-park-brooklyn-ny, fire-alarm-installation-brighton-beach-brooklyn-ny, fire-alarm-installation-bronx-ny, fire-alarm-installation-bronx-river-bronx-ny, fire-alarm-installation-bronxwood-bronx-ny...)
 
 ## Most common failures
 
-- 1,092 pages: no visible X date
-- 1,079 pages: missing <meta> twitter:image
-- 1,067 pages: missing <meta> twitter:card
-- 1,067 pages: missing <meta> twitter:description
-- 1,067 pages: missing <meta> twitter:title
-- 853 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
-- 853 pages: schema AggregateRating is not ratingValue N / reviewCount N
-- 848 pages: rating N / N not shown in visible text
-- 778 pages: missing <meta> og:description
-- 770 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
-- 677 pages: Service schema: no offers (Offer with the area's starting price)
-- 604 pages: N figure images (exactly N required)
-- 588 pages: rendered word count N (required N-N)
-- 582 pages: no dateModified in schema
-- 563 pages: no visible FAQ (.faq-question / .faq-answer)
-- 554 pages: N /api/contact forms (hero + detail required)
-- 524 pages: missing <meta> og:type
-- 523 pages: missing <meta> og:image
-- 501 pages: no BreadcrumbList schema
-- 501 pages: no HowTo schema
-- 489 pages: meta description is N chars (required N-N)
-- 316 pages: missing <meta> og:title
-- 316 pages: missing <meta> og:url
-- 274 pages: Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)
-- 234 pages: price $N is below the starting price $N on START_PRICES (set by Anwar) - prices must match the price
+- 1,362 pages: missing <meta> twitter:image
+- 1,359 pages: no visible X date
+- 1,334 pages: missing <meta> twitter:card
+- 1,334 pages: missing <meta> twitter:description
+- 1,334 pages: missing <meta> twitter:title
+- 1,040 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
+- 1,040 pages: schema AggregateRating is not ratingValue N / reviewCount N
+- 1,032 pages: rating N / N not shown in visible text
+- 887 pages: missing <meta> og:description
+- 804 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
+- 755 pages: rendered word count N (required N-N)
+- 735 pages: no dateModified in schema
+- 729 pages: N figure images (exactly N required)
+- 723 pages: Service schema: no offers (Offer with the area's starting price)
+- 721 pages: N /api/contact forms (hero + detail required)
+- 714 pages: no visible FAQ (.faq-question / .faq-answer)
+- 675 pages: missing <meta> og:type
+- 657 pages: no HowTo schema
+- 641 pages: no BreadcrumbList schema
+- 632 pages: missing <meta> og:image
+- 625 pages: meta description is N chars (required N-N)
+- 387 pages: missing <meta> og:title
+- 387 pages: missing <meta> og:url
+- 316 pages: no LocalBusiness schema
+- 291 pages: Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)
 
-## Failing pages with no factory queue line (564) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (691) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
