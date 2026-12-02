@@ -1026,3 +1026,530 @@ Max vs: NYC 0.54 · Manhattan 0.54 · Brooklyn 0.49 · Queens 0.60 · Staten Isl
 - Nassau pages linked: /property-management-security-nassau-county, /apartment-building-security-camera-installation-nassau-county, /co-op-security-systems-nassau-county, /condo-security-systems-nassau-county, /door-buzzer-repair-nassau-county-new-york, /intercom-repair-nassau-county, /intercom-installation-nassau-county-new-york, /access-control-installation-nassau-county, /alarm-installation-nassau-county, /security-camera-pricing-nassau-county, /elevator-access-control-installation-nassau-county, /structured-cabling-installation-nassau-county, /door-buzzer-installation-nassau-county-ny, /smart-lock-installation-nassau-county, /security-camera-installation-nassau-county, /security-camera-repair-nassau-county, /cctv-installation-nassau-county, /security-cameras-nassau-county, /low-voltage-installation-nassau-county, /co-op-security-camera-installation-nassau-county, /condo-security-camera-installation-nassau-county; plus /door-buzzer-repair-pricing, /intercom-pricing, /apartment-intercom-system-nyc, /akuvox-vs-butterflymx, /privacy-policy, /.
 - Not linked: /fire-alarm-installation-nassau-county-ny (Nassau fire alarm work outside our scope — no FM number).
 - Link backs needed (main run): every live sibling (nyc, manhattan, brooklyn, queens, hudson-valley still missing at check time), plus per keyword rules one contextual link back from /apartment-building-security-camera-installation-nassau-county.
+
+## Westchester, Westchester — /apartment-building-security-systems-westchester-county (factory research, 2026-12-02)
+
+**Scope note:** The URL says "westchester-county," so I researched Westchester County. HPD, NYC 311, DOB and LPC are New York City agencies, and they have no authority in Yonkers, New Rochelle, White Plains or Mount Vernon. If the page is really meant for Westchester Square in the Bronx, the city-data angle changes completely and needs its own research. One HPD intercom violation did show up in search, but for a NYC building. It is not Westchester data, so I left it out of the findings.
+
+**Legal framework (the biggest angle for this page)**
+- The state law that applies is different from the one competitors quote. The Multiple Dwelling Law applies to cities with a population of 325,000 or more and the Multiple Residence Law applies to cities with less than 325,000 and to all towns and villages. The AG guide cites Multiple Residence Law §174 for the entrance-door and intercom rules. Every Westchester city is under 325,000 (general knowledge, not from a source), so the Multiple Residence Law is the one that applies, not MDL §50-a. — https://ag.ny.gov/sites/default/files/tenants_rights.pdf
+- What the rule requires: These doors must be kept locked at all times, except when an attendant is on duty. If this type of building contains eight or more apartments it must also have a two-way voice intercom system from each apartment to the front door and tenants must be able to "buzz" open the entrance door for visitors. — https://ag.ny.gov/publications/residential-tenants-rights-guide
+- Older buildings: Multiple dwellings built or converted to such use prior to January 1, 1968 also must have self-locking doors and a two-way intercom system if requested by a majority of all the apartments. — https://ag.ny.gov/publications/residential-tenants-rights-guide
+- Who pays: a forum post quoting the AG guide adds that landlords may recover from tenants the cost of providing this equipment. — https://www.city-data.com/forum/renting/1464481-landlord-wants-leave-door-open-instead.html
+- Rent regulation: Rent control is still in effect in New York City and parts of Albany, Erie, Nassau, Rensselaer, Schenectady, and Westchester counties. Westchester also has a Rent Guidelines Board. This matters because adding fobs to rent-regulated buildings can raise service-reduction questions. — https://ag.ny.gov/publications/residential-tenants-rights-guide
+- A related NYC enforcement case (Queens, not Westchester): the AG's settlement with SW Security Services covered a building where the contractor recommended the addition of an electronic access control system and handed out fobs to over 60 tenants in the lobby of the Building in March 2018, in a building with rent-stabilized tenants. It's a cautionary example about using fob data against tenants. — https://ag.ny.gov/sites/default/files/fully_executed_assurance_of_discontinuance_20.071_sw_security.pdf
+- A local contractor agrees on the code framework: Westchester generally follows the New York State Uniform Code and local enforcement. — https://familiasecured.net/intercom-replacement-and-upgrade-services/
+
+**Licensing and permits (Westchester-specific)**
+- Electrical licensing is done at the county level: Westchester County issues trade licenses for electricians, while cities and towns up the valley set their own rules and inspection regimes. In addition, alarm and security work adds the New York State Security or Fire Alarm Installer license on top. — https://lowvoltagenewyork.com/locations/westchester-hudson-valley/
+- One contractor says the Special Electrician licence, issued through the Westchester County Electrical Licensing Board and administered by the Department of Consumer Protection's Trades Licensing Division in White Plains covers low-voltage work, and lists the office at 148 Martine Avenue. — https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-hudson-valley
+- A third-party aggregator (verify with the county before publishing) says you'll need both a NYS Security Alarm Installer License (81-hour course + exam) and a Westchester County Low Voltage License. Building permits are required for electromagnetic lock installations due to life safety impact. It cites County Chapter 863 and gives Consumer Protection's number as (914) 995-2155. — https://www.lowvoltagenation.com/posts/westchester-county-new-york-access-control-permit-requirements
+- Mag-lock egress: Building access requires low-voltage wiring and local fire marshal-compliant egress configuration per NY State Building Code. — https://www.abstractenterprisessecuritysystems.com/access-control-installation-westchester-county
+- Yonkers alarm permit: No person who owns or leases real property or any premises in the City of Yonkers shall operate or cause to be operated an alarm system without a permit issued pursuant to this chapter for each alarm system. Each alarm system permit issued by the licensing authority shall be issued for a one-year period. — https://www.yonkersny.gov/164/Alarm-Permit
+- Yonkers false-alarm fees: The fourth and fifth false alarm shall result in a charge of fifty dollars ($50.00) for each false alarm, and all false alarm notifications over five (5) in a year shall be one hundred ($100) dollars for each false alarm. — https://ny-yonkers.civicplus.com/DocumentCenter/View/147/Alarm-Permit-Application-PDF
+- Yonkers licenses alarm agents too: No alarm agent shall operate, sell, maintain, lease, service, repair, alter, replace, move or install any police or fire alarm systems or provide answering service within the City of Yonkers without a license issued pursuant to this chapter. — https://ecode360.com/15089513
+
+**Building types and wiring situations**
+- Housing stock: southern Westchester cities — Yonkers (the state's fourth-largest city), Mount Vernon, and New Rochelle — have dense apartment building stock similar to the Bronx (vendor claim). — https://www.abstractenterprisessecuritysystems.com/access-control-installation-westchester-county
+- The range runs from garden apartment complexes to high-rise condos in White Plains, multi-family walk-ups in Yonkers and Mount Vernon, historic river-town buildings. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-hudson-valley
+- Retrofitting over old wiring: We retrofit existing 2-wire or coaxial wiring with modern systems like Akuvox and 2N. Full rewire is only needed when installing IP systems that require Cat5/Cat6 to each unit. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-county-ny
+- Fob cloning (vendor claim, unverified): Apartment and condo buildings across Westchester installed 125kHz key fob systems between 2005 and 2018. Former tenants, unauthorized sublettors, and Airbnb guests routinely duplicate building fobs. — https://www.abstractenterprisessecuritysystems.com/access-control-installation-westchester-county
+- Phone-line entry systems: one vendor lists Aging Telephone Entry Systems in Westchester Condo & Co-op Communities as a typical local problem. — same URL
+- Wireless and mobile options still need wiring at the door: Some mobile designs avoid dedicated new cabling to every apartment. The entrance still needs suitable power, connectivity, and a connection to its lock or access controller. — https://familiasecured.net/intercom-replacement-and-upgrade-services/
+- Co-op house rules (The Windsor, 370 Westchester Ave, Port Chester) restrict alterations involving the intercom system, so board approval is part of the job. — https://www.gramatanmanagement.com/uploads/pdf/370westchester/house-rules-april-2015.pdf
+- Camera access in high-rises: one New Rochelle installer does common-area and parking garage installs when authorized by building management. — https://www.roloelectronics.com/new-rochelle-ny-security-cameras
+
+**Local businesses competing for this search**
+- Yonkers Tech, 405 Central Park Ave, Yonkers, offers Security Camera, Video Intercom, Access Control & Low-Voltage Installation. — https://www.yonkerstech.com/
+- Beacon Protection (White Plains) sells multifamily systems with keyless entry, resident directories, video intercom systems, live video monitoring, and remote access. — https://beaconprotection.com/county/westchester/
+- Atlantic Intercoms is listed at 652 Central Park Ave Certified professionals 20 years in business. — https://www.yelp.com/search?find_desc=Alarm+Company&find_loc=Westchester+County,+NY
+
+**Costs (national and NYC benchmarks; no Westchester-specific source found)**
+- For modern IP and video systems, most multifamily projects budget $1,000 to $7,000 per entry door, or $5,000 to $50,000 for the full project. — https://swiftlane.com/apartment-video-intercom-buyers-guide/
+- Software: Cloud-based systems typically charge $5 to $15 per residential unit per month, or $15 to $100 per door per month. — same
+- NYC prices: A small walk-up with one entrance usually spends about $2,200 to $3,500 on an audio system and about $4,000 to $5,000 or more on a video system. A fully access-controlled door (reader, lock, and controller): about $2,500 to $5,000 per door. — https://douglassecuritysystem.com/intercom-system-cost-nyc/
+- Westchester vendor camera price: Residential systems start at $850 for 4 cameras with NVR and installation. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+
+**News, Reddit and Yelp**
+- Westchester local news (lohud etc.) about apartment security systems: EMPTY. Nothing turned up.
+- Reddit r/Westchester threads: EMPTY.
+- Yelp praise: "Atlantic Intercom responded promptly, diagnosed the issue, ordered the necessary parts, and..." (Yonkers) — https://www.yelp.com/search?find_desc=Intercom+Systems&find_loc=Yonkers%2C+NY
+- Yelp praise: a Westchester reviewer said an installer adjusted the quote multiple times and provided advice on what is best for our purpose. — https://www.yelp.com/search?find_desc=Security+Camera+Installation&find_loc=Westchester+County,+NY
+- Yelp complaints: EMPTY.
+
+### Questions people ask — Apartment Building Security Systems in Westchester
+I don't have access to live Google, Bing or DuckDuckGo results pages. The **PAA, PASF, AnswerThePublic, Bing and DuckDuckGo columns are therefore EMPTY**, and someone needs to capture them manually. The questions below are real, but they come from competitor FAQ sections and forums, and are labeled that way.
+- "Can you replace an old intercom in a Westchester County building without rewiring?" — competitor FAQ (not PAA) — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-county-ny
+- "Is a permit required for intercom installation?" — competitor FAQ — same URL
+- "Can you repair my existing Westchester County intercom?" — competitor FAQ — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- "How much does security camera installation cost in Westchester County, NY?" — competitor FAQ — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- "Can you install in a Westchester County co-op or condo?" — competitor FAQ — same URL
+- "Who installs multi-camera surveillance systems in Westchester, NY?" — competitor FAQ — https://www.yonkerstech.com/
+- "Do you handle apartment building access control in Yonkers?" — competitor FAQ — https://www.roloelectronics.com/yonkers-ny-security-systems
+- "Do you install in New Rochelle high-rise apartments?" — competitor FAQ — https://www.roloelectronics.com/new-rochelle-ny-security-cameras
+- "Can residents without smartphones still use the upgraded intercom?" — competitor FAQ — https://familiasecured.net/intercom-replacement-and-upgrade-services/
+- "Are there any tenant rights that guarantee I have a secure building door at all times?" — forum (City-Data, NYC) — https://www.city-data.com/forum/renting/1464481-landlord-wants-leave-door-open-instead.html
+- Reddit (r/Westchester, r/AskNYC, r/homesecurity): EMPTY
+- Quora: EMPTY
+- Yelp question-style complaints: EMPTY
+
+### AI Overview — Apartment Building Security Systems in Westchester
+EMPTY. I can't see Google's AI Overview for "apartment building security systems Westchester" or "apartment building security systems cost Westchester," so someone needs to capture it manually. Likely things to correct: (1) any answer that cites NYC's MDL §50-a or HPD/311 for Westchester, when the Multiple Residence Law and local code enforcement apply; (2) cost ranges taken from national vendor guides like Swiftlane rather than local quotes. For comparison, one competitor already has a "What AI Answers Get Wrong" section — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-westchester
+
+## Ulster, Ulster — /apartment-building-security-systems-ulster-county (factory research, 2026-12-02)
+
+**Before you use this:** I couldn't fill several parts of the brief.
+- **Wrong rulebook for this town.** HPD, 311, DOB and LPC are New York City agencies and don't cover the Town of Ulster. The local equivalents are the Town Building Department, the Planning and Town Boards, Town Code Chapter 54 and the Ulster Town Police. The findings below use those.
+- **Search pages I couldn't see.** My search tool doesn't show live Google or Bing pages. That means no People Also Ask boxes, related searches, DuckDuckGo results or AI Overviews. Those parts are marked EMPTY rather than guessed.
+- **No r/Ulster threads, Quora questions or Yelp reviews** about this service turned up in the searches I ran.
+
+**Building types and what's being built**
+- The biggest current project is a Whitestone Development Partners plan for 1530 Route 9W in Lake Katrine. In 2024 it was pitched as 298 new residential units consisting of two (2) 4-story apartment buildings with +/- 74 units each and fifteen (15) 2-story, townhouse apartment buildings each housing 10 units. — https://www.townofulster.ny.gov/wp-content/uploads/PB-October-8-2024-mins.pdf
+- That project was later scaled back. By June 2025 the developer wanted special use permit approval to construct 200 total units of multi-family within townhome-style apartments on the 69.34-acre property. Townhome-style buildings with many separate entrances need more door-by-door access control and less lobby intercom. — https://www.townofulster.ny.gov/wp-content/uploads/June-10th-2025-PB-minutes-1.pdf
+- **A local security rule worth leading with.** For the Pinsetter Apartments (644 E. Chester St Bypass, a 2-story, 4-unit building), the town's approval conditions said "The applicant's proposed security plan will need to be provided for the Town's review." They also said other security measures should be shown and noted on the final approved site plan. — https://townofulster.ny.gov/wp-content/uploads/PB-September-10-2024-mins.pdf
+- A 2022 Planning Board record for 114 Route 28 (zone HC) notes "security camera system will be set up" for a mix of studios, 1 bedrooms, 2 bedrooms and 3 bedroom apartments. The same minutes cover a plan to convert and adaptively reuse a former hotel/motel complex for assisted and supportive apartments. — https://townofulster.ny.gov/wp-content/uploads/MEETING-MINUTES-PB-4-19-2022.pdf
+- Uncle B's The Crossings Apartments (400–416 Old Neighborhood Road, zone RC) got approval for phase 2 of an existing mixed use development to include two (2) new three-story apartment buildings, with a lighting plan sheet (C-301). — https://townofulster.ny.gov/wp-content/uploads/0821town.pdf
+- Lighting plans are routinely reviewed. One board required a Lighting Photometric Plan with lighting levels calculated for the plan with levels not to exceed the Illuminating Engineering Society (IES) Outdoor Site standards. Camera placement has to work with whatever lighting gets approved. — https://townofulster.ny.gov/wp-content/uploads/November-2019.pdf
+- Small "apartment over business" buildings are common. Examples include a Residential Unit over Business Establishment, 73 Lake Road, Lake Katrine and 1986 Ulster Ave, plus new 3 unit apartment buildings on Glenerie Boulevard. — https://www.townofulster.ny.gov/wp-content/uploads/MINUTES-TB-8-17-2023.pdf
+- **iPark 87 (former IBM/TechCity).** All of iPark's commercial and residential plans for the south side of the east campus have evaporated with the May 2, 2025, expiration of site plan approval. That plan had covered 880 units. Don't present this housing as underway. — https://myemail.constantcontact.com/October-29th-Ulster-Business-Bulletin.html?soid=1138670393570&aid=GLlwFQCHiu4
+- Ulster Gardens, an affordable complex in the Town of Ulster, lists On-site Laundry Room, Security Cameras, Community Room, On-site Management among its features. — https://devonmgt.com/kingston-ny-ulster-gardens/
+
+**Codes, permits and alarm rules**
+- **Town alarm law (Chapter 54).** This chapter shall be known as the "Burglar Alarm and Fire Alarm Local Law of the Town of Ulster." The town says the Town of Ulster Police Department has recorded many false burglar, hold-up, or emergency alarms emanating from automated devices. — https://www.townofulster.ny.gov/wp-content/uploads/2026-7-15-TOWN-CODE-UPDATED.doc.pdf
+- **Alarm permits and false-alarm fines.** No person in the Town of Ulster shall operate, maintain or install an alarm system without first getting a permit; the Building Department can suspend or revoke it after repeated false alarms. The fine for the sixth or more false alarms is $800. — https://townofulster.ny.gov/wp-content/uploads/2011-05-19-Town-Board-Meeting.pdf
+- The town's alarm rules are stricter than state code. The local law are more restrictive than the New York State Uniform Fire Prevention and Building Code regarding the use of fire alarm systems in building construction. — same URL
+- The county's false-alarm law shall not apply to any Ulster County municipality that has enacted local false alarm reduction legislation, so in the town, the town's Chapter 54 applies, not the county's. — https://ecode360.com/9671196
+- Building permits: work must be visually inspected by a Town of Ulster Building Inspector and must conform to the New York State Uniform Fire and Building Code. The building office is at the Highway Complex, 584 East Chester Street By-Pass. — https://www.townofulster.ny.gov/wp-content/uploads/building-permit-application.pdf
+- **Installer licensing.** Anyone who installs alarm systems for hire needs a New York Department of State license. Requirements include at least 81 hours of qualifying education • passage of an alarm installer examination. — https://statistics.labor.ny.gov/olcny/security-fire-alarm-installer.shtm
+- Owners can skip the license for their own property: If a purchaser or owner personally installs the alarm system, or has it installed by an employee on his or her own property or place of business, a license is not required. — https://dos.ny.gov/security-or-fire-alarm-installer1
+- **Intercom law probably doesn't apply here.** The rule often quoted in competitor pages is the NYC one: Class A multiple dwellings (apartment buildings) constructed or converted after January 1, 1968, with eight or more units must have intercommunication systems at the main entrance. — https://www.recordinglaw.com/us-laws/surveillance-camera-laws/new-york-surveillance-camera-laws/
+  - From my own knowledge (no source retrieved): the Multiple Dwelling Law covers only cities of 325,000 or more, so it shouldn't apply in the Town of Ulster. Confirm this before publishing.
+- **Cameras.** NYC-focused sources say none of the housing rules in this guide require security cameras. I found no Town of Ulster camera requirement beyond the site-plan conditions above. — https://senecasecurity.com/learn/nyc-building-security-compliance/
+
+**Local police and news**
+- The Town of Ulster Police Department is an Accredited Agency established in 1983 consisting of 24 full time sworn officers. Non-emergency line: 845-382-1111. — https://www.townofulster.ny.gov/departments/police-department/
+- In November 2026, a Lake Katrine man has been charged with breaking into the Dollar General in the Town of Ulster. — https://kingstonwire.com/news/2026/11/14/ulster-cops-charge-man-with-attempted-dg-heist/853kFA
+- **Privacy is a live local issue.** In nearby Kingston, a popular interactive map making the rounds on Reddit that purports to show the locations of 13 Flock video cameras deployed throughout the city drew coverage (the article says Kingston doesn't actually use Flock). This matters for how the page talks about camera footage, who can see it and how long it's kept. — https://hudsonvalleyone.com/2026/09/02/police-defend-kingstons-surveillance-cameras-as-residents-raise-privacy-concerns/
+
+**Competitor pages (quality check)**
+- Beacon Protection advertises multifamily systems in Ulster County with keyless entry, resident directories, video intercom systems, live video monitoring, and remote access. — https://beaconprotection.com/county/ulster/
+- Abstract Enterprises claims that Apartment and condo buildings across Ulster County installed 125kHz proximity reader fob systems between 2005 and 2018. This is a marketing claim with no data behind it.
+  - Its Ulster pages look templated. One mentions "Midtown apartment lobbies," and another lists Commercial systems for Route 59, Route 304, Route 202, and Palisades Center area, which are in Rockland County. These pages don't know the town, which is an opening for ours. — https://abstractenterprisessecuritysystems.com/access-control-installation-ulster-county ; https://www.abstractenterprisessecuritysystems.com/security-camera-installation-ulster-county-ny.html
+
+**Cost benchmarks (national or NYC; no Ulster-specific prices found)**
+- For modern IP and video systems, most multifamily projects budget $1,000 to $7,000 per entry door, or $5,000 to $50,000 for the full project. — https://swiftlane.com/apartment-video-intercom-buyers-guide/
+- Key card and key fob systems generally costs $1,000-3,000 per door. — https://entegritysmart.com/access-control-pricing/
+- NYC example: A small walk-up with one entrance usually spends about $2,200 to $3,500 on an audio system and about $4,000 to $5,000 or more on a video system. — https://douglassecuritysystem.com/intercom-system-cost-nyc/
+
+**Not found:** Yelp reviews for apartment security installers near Ulster; Reddit threads about apartment security in the Town of Ulster; any Town of Ulster complaint or violation data on building security.
+
+### Questions people ask — Apartment Building Security Systems in Ulster
+Search-feature sources (PAA, PASF, AnswerThePublic, Bing, DuckDuckGo): EMPTY. I couldn't see these. Reddit, Quora and Yelp: EMPTY. The questions below appear on real web pages, mostly vendor FAQs. They were not collected from search-result features.
+- Can you install in a Ulster County co-op or condo? — vendor FAQ, not a search feature — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-ulster-county-ny.html
+- How much does security camera installation cost in Ulster County, NY? — vendor FAQ — same URL
+- Can security cameras help protect my Ulster County business? — vendor FAQ — https://abstractenterprisessecuritysystems.com/security-camera-installation-ulster-county-ny
+- My building on Route 9W has retail below and apartments above — what's needed? — vendor FAQ — https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-ulster-county-ny
+- Does my Ulster County basement need fire detection? — vendor FAQ — same URL
+- Can a landlord put cameras in the hallways and garage? — vendor FAQ (Hudson Valley) — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-hudson-valley
+- Can you install an intercom and security cameras at the same time? — vendor FAQ — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- Do landlords have to tell tenants before installing cameras? — FAQ page — https://tenant-rights.com/new-york/new-york-laws-on-security-cameras-in-building-common-areas
+- Can my landlord put cameras in the hallways or laundry rooms? — FAQ page — same URL
+- Can Tenants Install Cameras Without Landlord Permission in New York? — FAQ page — https://cameracamlens.com/what-are-the-apartment-security-camera-laws-in-new-york-state/
+- Are security cameras required in NYC apartment buildings? — FAQ page (NYC) — https://security-systems.nyc/blog/nyc-apartment-camera-requirements/
+- Who is allowed to access apartment building camera footage? — FAQ page — same URL
+- Does NYC law require a video intercom? — FAQ page — https://www.imperasecurity.com/blog/nyc-building-security-requirements-landlords
+- What is the monthly cost of an apartment intercom system? — FAQ page — https://swiftlane.com/blog/apartment-intercom-installation-cost/
+- Do I need a license to install fire alarms in New York? — FAQ page — https://firelicensemap.com/states/new-york/
+- Does my employee need a license to install a system on my property? — NYS Department of State FAQ — https://dos.ny.gov/security-or-fire-alarm-installer1
+
+### AI Overview — Apartment Building Security Systems in Ulster
+- "apartment building security systems Ulster" — EMPTY (I can't see Google's live results pages)
+- "apartment building security systems cost Ulster" — EMPTY (same reason)
+- To capture these, run both searches by hand in Google, logged out and with location set near Lake Katrine, NY 12449. Record each claim and the source it cites.
+
+## Rockland, Rockland — /apartment-building-security-systems-rockland-county (factory research, 2026-12-02)
+
+**Before you use this: some of the requested data doesn't exist for Rockland.** HPD, 311, DOB and LPC are New York City agencies, and Rockland County is outside the city, so none of them have records here. I've included the Rockland equivalents I could find. Also, my search tool doesn't show Google's People Also Ask, related searches, AI Overviews, Bing or DuckDuckGo results, so those parts are marked EMPTY rather than made up.
+
+**Which rules apply (different from NYC pages)**
+- NYC's intercom law, Multiple Dwelling Law §50-a, doesn't apply here directly. The Multiple Dwelling Law applies to cities with a population of 325,000 or more and the Multiple Residence Law applies to cities with fewer than 325,000 inhabitants and to all towns and villages. That means Rockland's towns and villages fall under the Multiple Residence Law. — https://ag.ny.gov/resources/individuals/tenants-homeowners/legal-services-and-code-enforcement
+- Local governments can go further than the state. Municipalities may by local law adopt housing standards that are as strict as the Multiple Dwelling Law or stricter. — https://www.metcouncilonhousing.org/help-answers/new-york-city-and-state-housing-standards/
+- For comparison, here is the NYC rule people often quote: buildings built or converted after January 1, 1968 must have automatic self-closing and self-locking doors at all entrances, kept locked at all times except when an attendant is on duty. If this type of building contains eight or more apartments it must also have a two-way voice intercom system from each apartment to the front door. I couldn't confirm whether the Multiple Residence Law has the same intercom rule. Treat it as UNVERIFIED for Rockland and check before publishing. — https://ag.ny.gov/publications/residential-tenants-rights-guide
+- Fire alarm tie-in (Suffern): All buildings and structures other than one-family and two-family residences shall be equipped with fire-detection and alarm systems as described in Table I, with a direct connection to Rockland County Fire Control (44-Control). — https://ecode360.com/13751984
+- Suffern also says such key boxes shall be installed prior to the issuance of a certificate of occupancy. — https://ecode360.com/13751984
+- Hillburn: The Fire Inspector shall be notified in writing prior to the installation of any fire-alarm or fire-detection system. In addition, systems shall have an annunciation or remote located at or near the main entrance of the building. — https://ecode360.com/15366574
+- State fire code: The building owner shall be responsible to maintain the fire and life safety systems in an operable condition at all times. Service personnel shall meet the qualification requirements of NFPA 72. — https://up.codes/viewer/new_york/ny-fire-code-2020/chapter/9/fire-protection-and-life-safety-systems
+
+**Rockland's stand-in for HPD/DOB: the county Office of Buildings and Codes in Spring Valley**
+- Rockland County assumed all functions and responsibilities of the Spring Valley Building Department, pursuant to an order from the New York State Department of State. — https://rocklandtimes.com/2026/02/08/the-county-executives-corner-four-years-of-the-obc/
+- After three years, the county has issued more than 16,000 violations of the New York State Uniform Code in the village. — https://www.yahoo.com/news/rockland-code-enforcement-spring-valley-200024821.html
+- Which buildings it covers: Buildings & Codes can only inspect in Spring Valley and only multiple-family homes, apartment complexes, schools, and businesses. — https://news.yahoo.com/rockland-urges-state-judge-shut-080155919.html
+- Where to complain (the local version of 311): Building & Code violations within the Village of Spring Valley can be reported to the County Office of Buildings and Codes (OBC) at 845-364-3700 or emailing obcmain@co.rockland.ny.us. — https://rocklandtimes.com/2026/01/29/obc-issues-51-violations-42k-in-fines-to-property-owner/
+- Country Village Towers, 101 Kennedy Drive, Spring Valley: "There was no early alert at all when we showed up. Those alarms were not sounding, the strobes were not activated." — https://www.cbsnews.com/amp/newyork/news/country-village-towers-fire-spring-valley-building-violations-smoke-detectors-fire-alarms-mold
+- The same building had earlier violations. Those discovered in 2019 include electrical hazards throughout the building, apartment and stairwell doors not latching properly, no elevator inspection and issues with smoke and fire alarms. — https://patch.com/new-york/nanuet/rockland-code-office-probing-apartment-buildings-100-violations
+- 17 Ridge Avenue, Spring Valley: Inspectors issued 27 violations to the owner of 17 Ridge Avenue. — https://therealdeal.com/new-york/tristate/2022/05/20/rockland-county-apartments-deemed-unsafe-in-enforcement-crackdown/
+- No HPD, 311, DOB or LPC data applies to Rockland — EMPTY
+
+**Local news about buildings and complexes**
+- Rockland Garden Farms, Nyack: tenants told trustees that the building's new camera system monitors residents' units and that the on‑site manager appears to have camera feeds on his phone. — https://citizenportal.ai/articles/9228262/New-York/Rockland-County/Nyack/Tenants-raise-safety-surveillance-and-heating-concerns-at-large-Nyack-apartment-complex
+- Same complex: tenants also said contractors repeatedly enter apartments and leave doors unsecured. — same URL
+- Gesner Garden Apartments, Spring Valley: the SWAT incident unfolded on Thursday, July 16, at the Gesner Garden Apartments at the intersection of Union Road and Gesner Drive in Spring Valley. — https://dailyvoice.com/article/swat-team-looks-for-suspect-at-apartment-complex-in-rockland-county-report-developing/
+- A New Hempstead landlord was charged with burglary after police say he stole things from his tenant's apartment. This is an angle for unit-key and lock-change policy. — https://abc7ny.com/news/landlord-charged-with-burglarizing-cancer-patient-tenants-home/333917/
+
+**New buildings coming (likely new-construction work)**
+- 10 Ashel Lane, Kaser: a 104-unit project with 45,000 square feet of ground-floor retail space at 10 Ashel Lane in Kaser, N.Y. — https://commercialobserver.com/2026/05/dwight-mortgage-trust-rockland-county-apartments/
+- 30 West, Village of Haverstraw: 81 units with 20 supportive housing units for individuals experiencing homelessness. The project is expected to be open by the end of 2027. — https://hudsonvalley.news12.com/2026/06/10/construction-begins-on-53m-affordable-housing-development-in-rockland-county/L34KplmTNfGZWFQ7RQkJ2
+- County HALO loans: the four developments would add 441 affordable units, and shore up 90 affordable senior apartments. These include an existing 90-unit affordable rental development at 140 Route 9W for qualified low-income senior renters. — https://rcbizjournal.com/2025/02/03/county-encouraging-affordable-housing-through-13-5-million-in-revolving-loans/
+- Typical small buildings on the market include a nine-unit apartment building in Monsey and 8 units plus commercial space in Haverstraw. — https://realmo.com/apartment-buildings/for-sale/ny/rockland-county/
+
+**Camera privacy and audio rules**
+- Cameras in common areas such as hallways and stairwells are also lawful as long as voice is not recorded. — https://answers.justia.com/question/2026/04/08/can-landlords-use-outdoor-cameras-to-mon-1111841
+- Sources disagree on audio:
+  - One says recording audio is not legal without consent under New York law. — https://tenant-rights.com/new-york/new-york-laws-on-security-cameras-in-building-common-areas
+  - Another says New York requires only one-party consent for audio recording under NY Penal Law §250.05. — https://surveillanceguides.com/us-surveillance-laws/new-york/
+
+**Competitors and prices**
+- Beacon Protection (Nyack) sells multifamily systems with keyless entry, resident directories, video intercom systems, live video monitoring, and remote access. — https://beaconprotection.com/county/rockland/
+- Abstract Enterprises has many Rockland pages but dispatched from the Bronx.
+  - Ubiquiti cameras: Roughly $480–$800 per camera installed.
+  - Apartment intercom install time: Apartment buildings 4–8 hours.
+  - Their pages mention Bedford estates. Bedford is in Westchester, which suggests templated content. — https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-rockland-county , https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+- National price benchmark: Most new US systems cost $1,000 to $7,000 per entry door installed, plus $5 to $15 per unit per month in software. — https://www.doorvi.co/blog/apartment-intercom-system-cost
+- Local installers on Yelp:
+  - Bob's Security Systems 5.0 (4 reviews) Serving Bardonia (9 reviews in the 2026 listing)
+  - Security Solutions 4.5 (6 reviews) Serving Nanuet
+  - Bullet Security 3.7 (9 reviews) 400 E Rt 59
+  - Inter County Alarm Serving Valley Cottage and the Surrounding Area Established in 1969
+  - Source: https://www.yelp.com/search?cflt=securitysystems&find_loc=Rockland+County,+NY , https://www.yelp.com/search?cflt=security&find_loc=Rockland+County%2C+NY
+- Local Reddit threads (r/RocklandCounty) — EMPTY (none found)
+
+### Questions people ask — Apartment Building Security Systems in Rockland
+- People Also Ask (Google) — EMPTY (not visible to my search tool)
+- People Also Search For / related searches — EMPTY
+- AnswerThePublic — EMPTY
+- Bing — EMPTY; DuckDuckGo — EMPTY
+- Reddit — EMPTY
+- Quora — EMPTY
+- Can landlords use outdoor cameras to monitor tenants in NY co-op apartments? — Justia Ask a Lawyer, a real user question (not Quora) — https://answers.justia.com/question/2026/04/08/can-landlords-use-outdoor-cameras-to-mon-1111841
+- Questions written by vendors, not searchers (useful as hints only):
+  - Can access control integrate with my Rockland County home security cameras? — https://www.abstractenterprisessecuritysystems.com/access-control-installation-rockland-county
+  - Do you cover apartment and condo buildings in Rockland? — https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-rockland-county
+  - How long does installation take? / Can you combine intercom and cameras in Rockland County? — https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+  - Does Rockland County fire alarm work require NYS approval? / How often must Rockland County fire alarms be inspected? — https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-rockland-county-ny
+  - Can you retrofit an apartment intercom without rewiring? — https://getsafeandsound.com/blog/intercom-system-for-apartments/
+  - What happens to door access and intercom functions if the internet or power goes down? — https://swiftlane.com/blog/ip-intercom-system-pricing-complete-cost-guide/
+  - Is audio surveillance legal in New York rental buildings? / Do landlords have to tell tenants before installing cameras? — https://tenant-rights.com/new-york/new-york-laws-on-security-cameras-in-building-common-areas
+- Yelp complaints and praise:
+  - Complaint: "In the beginning there was some connection issues to the doorbell camera" — https://www.yelp.com/search?cflt=security&find_loc=Rockland+County%2C+NY
+  - Complaint: a reviewer had trouble with changing Batteries in my wireless sensors because key pad still said battery was bad — https://www.yelp.com/search?find_desc=home+alarm+companies&find_loc=Rockland+County%2C+NY&start=60
+  - Praise: "The service they provide is preformed with efficiency, quality and professionalism." — https://www.yelp.com/search?cflt=securitysystems&find_loc=Rockland+County,+NY
+
+### AI Overview — Apartment Building Security Systems in Rockland
+- "apartment building security systems Rockland" — EMPTY (my search tool can't capture Google's AI Overview)
+- "apartment building security systems cost Rockland" — EMPTY (same reason)
+
+## Suffolk, Suffolk — /apartment-building-security-systems-suffolk-county (factory research, 2026-12-02)
+
+**Before you use this, three things to know:**
+- **I couldn't get the search-engine data you asked for.** My only tool was a general web search. It can't show Google People Also Ask, People Also Search For, AI Overviews, AnswerThePublic, or Bing/DuckDuckGo results side by side. Those fields say EMPTY below. Nothing was made up to fill them.
+- **The NYC data sources don't apply here.** HPD violations, 311 complaints, DOB permits and LPC rules only cover New York City. Suffolk County is outside NYC. I used the Suffolk equivalents instead: county police alarm rules, county licensing, and each town's rental-permit code.
+- **One installer showed up in almost every result.** Abstract Enterprises Security Systems (Bohemia, with a Brooklyn shop) had pages in nearly every search and is sponsored on Yelp. If that's the client, treat its pages as your own copy, not as outside evidence. They're marked [AE] below.
+
+**Rules and licensing that change how the work is done**
+- Suffolk County Code Chapter 290 (Alarms) says: "No alarm owner shall operate an alarm system within the Suffolk County Police District without first obtaining a permit for such alarm system from the Department." — https://ecode360.com/14943946
+- The county law also bans alarms that auto-dial the police: it is unlawful for an alarm owner to use an alarm system with a functioning direct-dial service that automatically dials a number in any office of the Suffolk County Police Department — https://ecode360.com/14943946
+- Registration started June 2016 because of false alarms: in 2015 Suffolk officers responded to about 97,000 false alarms, costing more than $2.1 million and 32,000 patrol hours — https://www.nbcnewyork.com/news/local/suffolk-county-residents-will-have-to-register-house-alarms-police/743583/
+- Fees: registering an alarm costs $100 for businesses and $50 for homeowners. Registered owners get two free false alarms per year, then $100 per residential false alarm and $250 per non-residential one. Unregistered owners pay for any false alarm. — https://greaterlongisland.com/11930-burglar-alarm-owners-must-register-with-suffolk-county-or-face-hefty-fees-for-false-alarms/
+- **The sources disagree on the numbers.** One installer says after two false alarms, registered residential locations are fined $100 and commercial locations $150 (https://www.longislandsecurityalarms.com/suffolk-county-alarm-management-program/). Greater Long Island says permits must be renewed annually. Low Voltage Nation says "every 2 years." Check SuffolkPD.org before the page quotes any fee.
+- Smoke, fire and carbon monoxide alarms are excluded from the program and don't count as false alarms — https://www.longislandsecurityalarms.com/suffolk-county-alarm-management-program/
+- Access control angle, from a contractor-guide site: if access control includes door-forced alarms or panic buttons, register with Suffolk County PD before commissioning — https://www.lowvoltagenation.com/posts/suffolk-county-new-york-access-control-permit-requirements
+- Nassau County and Suffolk's five East End towns have their own police departments and their own alarm registration laws, so the county program doesn't cover the East End — http://www.southshorepress.net/2016/04/12/suffolk-legislature-enacts-security-alarm-registration-law/
+- State license: NY law (Article 6D of the General Business Law, rules at 19 NYCRR) defines a security or fire alarm installer as one who installs, services or maintains systems to detect intrusion, break-in, movement, sound or fire — https://dos.ny.gov/security-or-fire-alarm-installer-application
+- Electricians who want to do security or fire alarm work aren't exempt from filing with the Department of State — https://dos.ny.gov/security-or-fire-alarm-installer-application
+- County license on top of the state one: Suffolk County runs a separate Restricted Electrician's License (Low Voltage) through its Department of Labor, Licensing and Consumer Affairs — https://shiftctrl.net/articles/what-to-ask-low-voltage-cabling-contractor
+- Nassau and Suffolk are separate licensing worlds; a crew set up for one county isn't automatically cleared for the other — https://lowvoltagenewyork.com/locations/long-island/
+- Town and village carve-out: the county law doesn't apply in a town or village with its own licensing law — https://qualifyingagents.com/electrician-license-new-york
+- Mag locks: systems with electromagnetic locks must comply with IBC egress codes, and building permits go through the town building departments (contractor-guide source, not official) — https://www.lowvoltagenation.com/posts/suffolk-county-new-york-access-control-permit-requirements
+
+**Town rental permits (the local stand-in for HPD-type enforcement)**
+- Brookhaven Ch. 82: owners of multi-unit apartment complexes pay a biennial fee based on the number of rental units — https://ecode360.com/8596302
+- Babylon: in new construction, all smoke detectors must be hardwired with battery backup; battery-only detectors aren't permitted — https://ecode360.com/6808069
+- Islip: to get or renew a rental permit, the owner files a Town of Islip carbon monoxide detector certificate of installation — https://ecode360.com/11752183
+
+**Building types the service meets**
+- Transit-oriented mid-rises: when finished, the Ronkonkoma Hub will have 1,450 multi-family units, 20% affordable — https://connectli.org/tod.html
+- Station Yards Phase 2C: three five-story buildings with 285 apartments and a 30,000 sq ft Northwell medical hub, a $175 million addition (Oct 2026) — https://longislandwave.com/news/station-yards-phase-2c-groundbreaking-northwell-ronkonkoma-2026/
+- New Village Patchogue: 4- and 5-story buildings, wood frame over a concrete podium with structured parking. Podium garages mean vehicle-gate and garage-door access points. — https://tritecre.com/project/new-village/
+- The Carriage House will have 262 rental units in two buildings on more than four acres along West Main Street (Patchogue) — https://greaterlongisland.com/carriage-house-apartments-patchogue-groundbreaking/
+- The Grove Apartments: $35 million, 55 units, mixed-use affordable and supportive housing in Patchogue village (completed Jan 2026) — https://www.governor.ny.gov/news/governor-hochul-announces-completion-35-million-affordable-housing-development-suffolk-county
+- Wyandanch Village: 177 residential units in two mixed-use buildings, delivered — https://connectli.org/tod.html
+- Garden complexes: at the Fairfield complex in Coram, residents said the gates limiting access from the main road are where the security stops. This followed tires slashed on 25 cars. — https://www.cbsnews.com/newyork/news/coram-tires-slashed/
+- A man was shot outside Fairfield at Selden, an apartment complex at 111 College Road (2020) — https://patch.com/new-york/threevillage/man-shot-outside-apartment-complex
+- In Greenlawn, two suspects got into a woman's apartment at the Paumanack Village complex by claiming to collect donations for a church. This is a door-screening / video intercom angle. — https://cbsnews.com/newyork/news/man-woman-charged-with-hate-crime-in-burglary-of-elderly-woman-on-long-island
+
+**Local news on surveillance and privacy**
+- Nearly 200 Flock license plate reader cameras are deployed in the county, drawing pushback over mass surveillance (Nov 2026) — https://www.wshu.org/long-island-news/2026-11-19/suffolk-county-delays-flock-gunshot-detectors-over-surveillance-concerns
+- East Hampton landlord case: sentenced to five years probation after pleading guilty to unlawful surveillance and other charges for hidden cameras in a rental. Useful for a "where cameras can't go" section. — https://patch.com/new-york/easthampton/east-hampton-landlord-given-five-years-probation-installing-cameras-rental-home
+- NY rules: no secret recording in bathrooms, changing rooms and similar private places, and no recording a conversation without at least one participant's consent — https://senecasecurity.com/learn/nyc-building-security-compliance/
+
+**Cost data (all from installers, not independent)**
+- A video intercom for a small one-entrance building typically costs about $4,000 to $5,000 or more — https://douglassecuritysystem.com/intercom-installation-long-island-ny/
+- [AE] Small building full system (4–12 units): $5,400–$14,400; mid-size IP system (20–40 units): $14,400–$33,600 — https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
+- [AE] Suffolk County combo price: $3475-$4195 (wireless camera plus intercom) — https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-suffolk-county
+- National benchmark: $1,000-$7,000 per door and $5,000-$50,000+ for a full multifamily project — https://swiftlane.com/blog/apartment-intercom-installation-cost/
+
+**Competitors and businesses**
+- Beacon Protection's multifamily offering covers access control, video intercom, smart apartment, vehicle access and elevator control — https://beaconprotection.com/county/suffolk-new-york/
+- CWC Security serves Nassau and Suffolk with residential and commercial installation and 24/7 monitoring since 2012, and lists Paxton and PDK access control — https://cwcsny.com/
+- Yelp Suffolk list includes Briscoe Protective (3.9, 13 reviews) and Alarm-Tech Security Systems (3.8, 4 reviews, Hauppauge) — https://www.yelp.com/search?find_desc=Security+System+Installation&find_loc=Suffolk+County,+NY
+- Reddit threads about Suffolk apartment-building security: EMPTY. Searches returned none. An [AE] page also says it searched r/longisland and Yelp for Ring install complaints in Nassau and Suffolk and found nothing quotable — https://www.abstractenterprisessecuritysystems.com/ring-camera-installation-long-island
+- Quora: EMPTY.
+
+### Questions people ask — Apartment Building Security Systems in Suffolk
+- Google PAA: EMPTY (couldn't access).
+- PASF / related searches: EMPTY.
+- AnswerThePublic: EMPTY.
+- Bing / DuckDuckGo: EMPTY.
+- Reddit: EMPTY.
+- Quora: EMPTY.
+- Yelp, praise: "Best in suffolk county." — Yelp (Centereach access control) — https://www.yelp.com/search?find_desc=Access+Control+System+Installation&find_loc=Centereach%2C+NY+11720
+- Yelp, praise: Suffolk County Locksmith reviewer "was accommodated immediately" — Yelp — https://www.yelp.com/search?find_desc=Security+Camera+Installation&find_loc=Suffolk+County,+NY
+- Yelp complaints: EMPTY (no complaint text surfaced).
+
+These next questions come from competitor FAQ pages, not PAA. Use them as a proxy only:
+- How much does security camera installation cost in Suffolk County, NY? — competitor FAQ [AE] — https://abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+- Can you install in a Suffolk County co-op or condo? — competitor FAQ [AE] — same URL
+- Can you combine intercom and security cameras in Suffolk County? — competitor FAQ [AE] — https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- What licence applies to low voltage work in Suffolk County? — competitor FAQ [AE] — https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-suffolk-county
+- Can Ring connect to the shared buzzer in a garden apartment building? — competitor FAQ [AE] — https://www.abstractenterprisessecuritysystems.com/ring-camera-installation-long-island
+- Do technicians need access to every apartment? / Can residents open the building entrance from their phones? — competitor FAQ (NYC) — https://www.imperasecurity.com/security-systems/intercom
+- Are security cameras required in NY apartment buildings? / Can a landlord put cameras in common areas? / Does a co-op or condo board have to approve cameras? — competitor FAQ (NYC-focused) — https://senecasecurity.com/learn/nyc-building-security-compliance/
+- Do landlords have to tell tenants before installing cameras? — tenant-rights FAQ — https://tenant-rights.com/new-york/new-york-laws-on-security-cameras-in-building-common-areas
+
+### AI Overview — Apartment Building Security Systems in Suffolk
+EMPTY. I couldn't see Google's AI Overview for "apartment building security systems Suffolk" or for "apartment building security systems cost Suffolk." Someone needs to capture both by hand in a browser before the AI Overview Reality Check section can be written.
+
+## Dutchess, Dutchess — /apartment-building-security-systems-dutchess-county (factory research, 2026-12-02)
+
+**Before you use this:** I had a general web search tool, not live Google, Bing or DuckDuckGo results pages. That means I could not capture People Also Ask boxes, related searches, AI Overviews or Answer the Public data, so those sections say EMPTY. Also, HPD, 311, DOB and LPC are New York City agencies with no jurisdiction in Dutchess County. Below, the local rules that actually apply here take their place.
+
+**Rules that apply here (in place of the NYC data)**
+- The New York State law that requires intercoms in apartment buildings is New York City only. The Attorney General's tenant guide says buildings built or converted after 1968 must have automatic self-closing and self-locking doors at all entrances, and that buildings with 8 or more apartments also need a two-way intercom. But that rule is Multiple Dwelling Law § 50-a, and that law set certain extra standards for building within cities with populations greater than 325,000, applying only to New York City. My conclusion, not stated in either source: Dutchess buildings are not under the 8-unit intercom rule, and NYC-style compliance claims on competitor pages don't apply. — https://ag.ny.gov/publications/residential-tenants-rights-guide ; https://en.wikipedia.org/wiki/Multiple_Dwelling_Law_(New_York)
+- **City of Poughkeepsie alarm permit:** No person shall install an alarm system on or within any structure within the City or cause the same to be done without first securing a permit from the City. — https://ecode360.com/27012913
+- **City of Poughkeepsie false-alarm fines:** Upon the fourth false alarm in any one calendar year, a person shall be subjected to a fine of $50 for that false alarm, $100 for the fifth false alarm and $200 for each false alarm thereafter. — https://ecode360.com/27012913
+- **City fire department fee:** a fee applies starting with the fourth or more needless response made by the City of Poughkeepsie Fire Department to the home or building within any one-hundred-eighty-day period. — https://ecode360.com/27007643
+- **Town of Poughkeepsie security system permit:** fee is RESIDENTIAL $75 / COMMERCIAL $100. A current state alarm license must be on file, plans are not required, and NO WORK MAY BE PERFORMED UNTIL A PERMIT IS ISSUED. — https://www.townofpoughkeepsie-ny.gov/DocumentCenter/View/1989/Security-System-Permit-2022-PDF
+- **Town of Poughkeepsie fire alarm permit:** $75 PLUS $2 PER DEVICE, and two sets of plans are required. — https://www.townofpoughkeepsie-ny.gov/DocumentCenter/View/1988/Fire-Alarm-Permit-2022-PDF
+- **State installer license:** companies that install, service or maintain security or fire alarm systems need the Department of State's Security or Fire Alarm Installer license under General Business Law Article 6-D. — https://www.withessential.com/resources/new-york-fire-protection-inspection-requirements
+- **What the license covers:** detection means to warn or to notify. Therefore, the installation of "passive" (i.e., non-detecting) security devices does not require licensure. Also, installing hard-wired smoke detectors as a business requires a license. — https://dos.ny.gov/system/files/documents/2025/01/dos-1587-f-a-security-or-fire-alarm-installer-application_12.2024_0.pdf
+- **Town of Poughkeepsie renter fire safety:** Carbon Monoxide alarm (battery operated) is required within 15 feet of all sleeping areas. The building department also offers free fire-safety inspections of apartments. — https://www.townofpoughkeepsie-ny.gov/DocumentCenter/View/112/Fire-Safety-for-Renters-PDF
+- **Lead registry (affects drilling and running wire):** the state Lead Rental Registry requires property owners (landlords) to inspect and repair lead hazards in communities of concern... In Dutchess County, this is the City of Poughkeepsie. It took effect November 3, 2025. Wiring jobs in older City of Poughkeepsie rentals will touch lead-registry properties. — https://www.dutchessny.gov/Departments/DBCH/Docs/LRR.pdf ; https://www.dutchessny.gov/Departments/DBCH/Docs/qarr.pdf
+
+**Building types and wiring situations**
+- **Interfaith Towers, 66 Washington St, Poughkeepsie:** built in 1974 and has 12 stories with 134 units. — https://www.apartmentfinder.com/New-York/Poughkeepsie-Apartments/Interfaith-Towers-Apartments
+- Interfaith Towers has a video buzz-in system and closed circuit TV in the lobby. — https://www.miradorliving.com/independent-living/new-york/poughkeepsie/interfaith-towers
+- **Senior housing:** the county's senior-housing guide lists security cameras, intercom systems and "Secured Building" as amenities across Poughkeepsie and Beacon properties, including Maplewood at 457 Maple St. — https://www.dutchessny.gov/Departments/Aging/Docs/senior-citizen-housing-in-dutchess-county.pdf
+- **Hudson Garden Apartments (public housing):** the Poughkeepsie Housing Authority planned to use $248,836 to purchase and install a video camera surveillance system with computer backup at the Hudson Garden Apartments in the city's Northside Neighborhood (2013 HUD grant). — https://archives.hud.gov/news/2013/CapFundEmergSaf2013.pdf
+- **Downtown elevator building:** 387 Main is an elevator complex with studio, one- and two-bedrooms units. Also downtown: the converted Luckey Platt building. — https://www.redfin.com/neighborhood/77130/NY/Poughkeepsie/College-Hill/cheap-apartments-for-rent
+- **Local building mix, as one competitor describes it:** Poughkeepsie student-rental + Beacon mixed-use + Fishkill commercial buildings often pair intercom + access control fob entry. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-dutchess-county
+- **Reusing old wiring:** the same competitor says older homes can sometimes reuse the wiring from an abandoned apartment intercom to power the doorbell instead of opening walls. — https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-dutchess-county
+- **Competitor quality warning:** this competitor's "Dutchess County" pages look templated from NYC content. One mentions Mott Haven walk-ups to Fordham apartment buildings to Riverdale co-ops, another lists Central station w/ NYPD dispatch, and a page title says "Bronx Shop Dispatch." This is an opening for a page with real local detail. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-dutchess-county-new-york ; https://www.abstractenterprisessecuritysystems.com/alarm-installation-dutchess-county
+- **Competitor bundle prices:** wireless camera plus video intercom Dutchess County combo price: $3910-$4720. Camera plus key fob combo: $4450-$5260. — https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-dutchess-county
+- **Another local competitor:** Beacon Protection's multifamily line covers Access Control, Video Intercom, Smart Apartment, Vehicle Access, and Elevator Control. — https://beaconprotection.com/county/dutchess/
+
+**Local news**
+- **Flock cameras:** City of Poughkeepsie council members moved to end the Flock contract. Dutchess County has used the cameras since 2007, and the City of Poughkeepsie Police Department joined the network a few years ago. — https://midhudsonnews.com/2026/09/16/councilmen-seek-to-end-flock-cameras-in-city-video/
+- **Private video filled the gap:** the city's Flock cameras were turned off Nov. 18, 2026. In a child-luring report the next day, officers went to residents and businesses nearby and collected private security video, and that footage helped them identify the truck. — https://www.yahoo.com/news/us/articles/poughkeepsie-pulled-flock-cameras-day-200000447.html
+- **City camera grant:** The city received $75,000 to upgrade its anti-crime security cameras and add new ones (News 12, about 2 years ago). — https://westchester.news12.com/city-of-poughkeepsie-upgrading-adding-new-security-cameras-to-help-reduce
+- **Pendell Commons:** shots were fired at the Town of Poughkeepsie complex in 2023. Five casings from a weapon were recovered by police in the area of Building 4. — https://midhudsonnews.com/2023/08/25/police-investigating-shots-fired-in-apartment-complex-2/
+- **Royal Cove Apartments, 134 Innis Ave:** in a 2021 shooting, building "B" and the building itself was damaged by bullets. — https://midhudsonnews.com/2021/04/19/police-search-for-suspects-in-town-of-poughkeepsie-shooting-incident/
+- **17 Rose St:** a December 2024 police shooting at this apartment building was ruled justified. The grand jury reviewed footage from security cameras and body-worn cameras. — https://www.news10.com/news/crime/poughkeepsie-officer-involved-shooting-deemed-justified/
+- **Reddit (r/Poughkeepsie, r/Dutchess):** EMPTY. No local threads came up.
+
+**Yelp (Poughkeepsie)**
+- Vector Security, 59 Page Park Dr, is rated 2.1 (12 reviews). A complaint snippet reads "I signed up with Vector Security, paid over $3,500, and had a professional home security system..." — https://m.yelp.com/biz/vector-security-poughkeepsie ; https://www.yelp.com/search?find_desc=Security+Systems&find_loc=Poughkeepsie%2C+NY
+- **Praise:** O'Toole's Security (Hopewell Junction) has 5.0 from 5 reviews. A Catskill Security reviewer said a bigger (but not better) competitor in the area had given them nothing but trouble. — https://www.yelp.com/search?find_desc=Security+Systems&find_loc=Poughkeepsie%2C+NY
+
+**National cost benchmarks (not Dutchess-specific)**
+- Apartment intercom installation runs $1,000-$7,000 per door and $5,000-$50,000+ for a full multifamily project. — https://swiftlane.com/blog/apartment-intercom-installation-cost/
+- ButterflyMX lists its video intercom panels at $3,995 to $6,495 each, and software at $30 to $42 per apartment unit per year. — https://www.doorvi.co/blog/apartment-intercom-system-cost
+
+### Questions people ask — Apartment Building Security Systems in Dutchess
+None of these are verified Google PAA. Each is labeled with where it actually appeared.
+- Do you install intercoms and access control in Dutchess County? — vendor FAQ — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-dutchess-county
+- Why is my intercom not ringing in my apartment? — vendor FAQ — https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-dutchess-county-new-york
+- Can you fix my apartment buzzer today? — vendor FAQ — same URL
+- Is a doorbell camera the same as a building intercom? — vendor FAQ — https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-dutchess-county
+- Can a landlord put cameras in the hallways and garage? — vendor FAQ — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-hudson-valley
+- Can a landlord put up security cameras? / Can I install security cameras at a rental property? — blog FAQ (national) — https://mammothsecurity.com/blog/security-cameras-for-rental-properties-guide
+- Is it illegal for a landlord to put a hidden camera in your apartment? — blog FAQ (national) — https://www.recordinglaw.com/us-laws/surveillance-camera-laws/landlord-security-camera-laws/
+- How much does an apartment intercom system cost? / What is the monthly cost of an apartment intercom system? — blog FAQ (national) — https://swiftlane.com/blog/apartment-intercom-installation-cost/
+- How much does ButterflyMX cost? — blog FAQ (national) — https://www.doorvi.co/blog/apartment-intercom-system-cost
+- Does a video intercom meet the requirement? — blog FAQ (NYC-focused) — https://douglassecuritysystem.com/nyc-intercom-requirements/
+- What are people saying about security systems services in Poughkeepsie, NY? — Yelp — https://www.yelp.com/search?find_desc=Security+Systems&find_loc=Poughkeepsie%2C+NY
+- PAA: EMPTY · PASF: EMPTY · AnswerThePublic: EMPTY · Bing: EMPTY · DuckDuckGo: EMPTY · Reddit: EMPTY · Quora: EMPTY
+
+### AI Overview — Apartment Building Security Systems in Dutchess
+- "apartment building security systems Dutchess": EMPTY (I couldn't see Google results pages)
+- "apartment building security systems cost Dutchess": EMPTY (I couldn't see Google results pages)
+
+Material for the Reality Check section once someone captures the Overview: if it cites NYC's 8-unit intercom rule (MDL § 50-a) or "NYPD dispatch," the field reality is different. In Dutchess the rules are town and city alarm permits, false-alarm fines, Article 6-D licensing, and lead-safe wiring work in City of Poughkeepsie rentals.
+
+## Putnam, Putnam — /apartment-building-security-systems-putnam-county (factory research, 2026-12-02)
+
+**Read this first:** I only had a general web search tool. I couldn't see live Google results pages, so People Also Ask, People Also Search For, AI Overviews, Bing, DuckDuckGo and AnswerThePublic are all marked EMPTY below. I didn't invent any of it. Putnam County is outside NYC, so HPD, 311, NYC DOB and LPC don't apply there. The local versions are the town and village building departments, the state Multiple Residence Law, and the Cold Spring Historic District Review Board.
+
+**Rules and city data (the local versions of HPD, DOB and LPC)**
+- **The NYC "intercom law" doesn't reach Putnam.** The Multiple Dwelling Law applies to cities with a population of 325,000 or more and the Multiple Residence Law applies to cities with less than 325,000 and to all towns and villages. Under §50-a, multiple dwellings built or converted to such use after January 1, 1968 must have automatic self-closing and self-locking doors at all entrances. If such a building contains eight or more apartments it must also have a two-way voice intercom system from each apartment to the front door. That is NYC-only. — https://ag.ny.gov/publications/residential-tenants-rights-guide
+- The Multiple Residence Law section on building entrance doors and intercom is §28 (MDL §50-a is the NYC version). Also, municipalities may by local law adopt housing standards that are as strict as the Multiple Dwelling Law or stricter. I haven't read the MRL §28 text, so check it before the page says what it requires. — https://www.metcouncilonhousing.org/help-answers/new-york-city-and-state-housing-standards/
+- A competitor already makes this argument for Nassau, rebutting the idea that "Every New York apartment building must have an intercom by law". The Putnam page should do the same, in its own words. — https://www.abstractenterprisessecuritysystems.com/property-management-security-nassau-county
+- **Who inspects (in place of HPD):** the county Fire Inspector job involves determining whether the requirements of the Multiple Residence Law are being complied with. — https://www.putnamcountyny.gov/component/zoo/item/fire-inspector?Itemid=495
+- Town code directors inspect all premises that are defined in the fire code, i.e., multifamily housing, mercantile establishments and other building types. — https://www.putnamcountyny.gov/component/zoo/item/director-of-code-enforcement?Itemid=101
+- Putnam Valley's code doesn't have its Code Enforcement Officer inspect certain multiple dwellings if OFPC performs fire safety and property maintenance inspections of such multiple dwelling at the required interval. — https://ecode360.com/9476558
+- **Fire alarm permits by town (in place of NYC DOB):** In Putnam County the town or village where the building sits approves the fire alarm, through its building department, code enforcement officer or fire inspector; the county does not. The Town of Carmel's Chapter 37 separately requires an alarm permit from the Building Department for any fire alarm device installed or maintained in a business. In Southeast and Brewster: Town permit renewed each calendar year with a certified maintenance inspection; no direct connection to police or fire; penalties from $100 to $750 per offense. This is a competitor's summary, so verify it against the town codes. — https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-putnam-county-ny
+- The state standard says a residential building with a common space or common spaces shared between three or more dwelling units shall have installed an operable smoke detecting alarm device. — https://law.justia.com/codes/new-york/exc/article-18/378/
+- **Historic district rules (in place of LPC), Cold Spring:** If your property is located within the local or national Historic District, a Certificate of Appropriateness will be required for exterior changes to your property. The application needs a $30 application fee, and the Building Inspector's written referral for review by the Historic District Review Board (HDRB). After approval, it is then necessary to obtain a Building Permit from the Building Inspector. Nothing I found says whether exterior cameras or call boxes count as "exterior changes." — https://www.coldspringny.gov/221/Building-Department
+- The HDRB met Oct. 21, 2026, to consider multiple Certificate of Appropriateness applications and compliance items across Main, Paulding, Rock, Stone and Church streets. — https://citizenportal.ai/articles/11580103/new-york/putnam-county/cold-spring/roof-window-and-signage-applications-for-historic-district-review-board-in-cold-spring
+- **Installer licensing:** no person shall engage in the business of installing, servicing or maintaining security or fire alarm systems or hold himself out as being able so to do unless he is licensed. — https://law.justia.com/codes/new-york/gbs/article-6-d/69-m/
+- Master electricians are covered too: a master electrician must be licensed as a security and fire alarm installer to install, maintain or service a security or fire alarm system in any municipality where he or she is not licensed as a master electrician. — https://dos.ny.gov/security-or-fire-alarm-installer-license-law
+- 311 complaint data for Putnam: EMPTY (Putnam has no 311 system).
+- HPD-style violation data for Putnam: EMPTY (no public equivalent found).
+
+**Building types and where the work is**
+- One competitor describes Putnam as mostly suburban housing alongside garden apartment complexes, townhouse communities, retail shopping centers, and commercial corridors. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-putnam-county-ny
+- **Brewster village:** 104 Main St rents for $2,200 - $2,400 Total Monthly Price. The listing says the local rental market is largely made up of single-family homes, with some small apartment complexes and condos available as well. — https://www.apartments.com/104-main-st-brewster-ny/l0j5tnf/
+- The Brewster Crossing plan called for three 5- to 6-story buildings hosting 408 rental apartments, a 500-space garage. This article is about 3 years old and I couldn't confirm the project's 2026 status. — https://www.putnampresstimes.com/post/brewster-revitalization-revived
+- A 2021 article reported that three quarters of Brewster's residents are renters. This is old data. — https://www.timesunion.com/hudsonvalley/realestate/article/Brewster-redevelopment-Hispanic-community-16786270.php
+- **Carmel and Mahopac:** in June 2026 the ZBA heard a request for a variance to permit 24 residential units; 14 of which are one-bedroom, 10 of which are two-bedroom at 1770 Route 6. — https://www.townofcarmelny.gov/AgendaCenter/ViewFile/Minutes/_06252026-650
+- At 186 Myrtle Ave in Mahopac, the owner said we have twelve residential units in a commercial zone, while the Town recognizes four apartments in the entire complex. This kind of "legalization" building is a likely retrofit customer. — https://www.townofcarmelny.gov/AgendaCenter/ViewFile/Minutes/_01302025-189
+- On November 23, 2026, the Carmel Planning Board opposed a proposed 100-townhouse development on 111 acres near Union Valley Road. — https://midhudsonnews.com/2026/11/23/carmel-officials-oppose-100-townhome-project-in-mahopac/
+- **Patterson:** multifamily buildings are allowed only within the Multifamily Overlay Zone located along Fair Street and along Farm to Market Road. This is a 2007 code, so confirm it's still current. — https://pattersonny.org/ZoningRegs/Chapter154ZoningAmended3-31-07.pdf
+
+**Local news and context**
+- Putnam's police license-plate readers: from January 1 through August 11, 2026, the county's 21 fixed camera sites generated 808 alerts on 250 vehicles of interest. — https://wpdh.com/ixp/854/p/putnam-county-has-a-message-for-new-york-drivers-about-its-cameras/
+- "Nearly half of these alerts (46 percent) fired at cameras on the county line" — https://www.putnampresstimes.com/post/sheriff-no-flock-cameras-used-in-putnam-county
+- Records are retained for two years and then permanently deleted. This is a possible angle on privacy and how long building footage is kept. — https://news.halstonmedia.com/hudson-valley-living/stories/putnam-law-enforcement-our-cameras-arent-flock-,92267
+- Local news stories specifically about break-ins or package theft at Putnam apartment buildings: EMPTY.
+
+**Competitors and local businesses**
+- Beacon Protection (Carmel) installs systems for homes, businesses, and multifamily properties and lists Smart Apartment, Elevator Control and Vehicle Access services. — https://beaconprotection.com/county/putnam/
+- LinkedUp Security is based at 24 Marsh Hill Rd in Putnam Valley and markets access control for apartment complexes, schools, gated communities. — https://linkedupsecurity.com/areas-we-serve/security-camera-access-control-alarm-installation-in-putnam-county/
+- Abstract Enterprises is a Bronx company with Putnam pages. One page footer says published Hikvision camera installation Putnam County (Blueprint v2.1). That suggests a similar page-factory method, so expect duplicated angles. Its Lorex page cites Angi and HomeAdvisor at around $590 to $2,040 nationally. — https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-putnam-county-ny
+- **National cost benchmarks (not Putnam-specific):** Access control systems typically run $3,000–$5,000 per door installed, with cloud-based platforms adding $5–$10 per door, per month. — https://swiftlane.com/blog/apartment-security-system/
+- A full intercom system for a 50-unit building with two entries typically lands between $11,500 and $43,000 in year one. — https://www.doorvi.co/blog/apartment-intercom-system-cost
+- Putnam-specific pricing: EMPTY.
+
+**Yelp**
+- Complaint about Star Tech Security Systems, 498 Rte 52, Carmel: "I have requested codes that I need for my security system many times, but I have never received them." MapQuest lists the business as Permanently closed. This points to an angle on code and panel lock-in when switching providers. — https://www.mapquest.com/us/new-york/star-tech-security-systems-355117793
+- Praise for All Alert Alarm & Locksmith (Carmel): "Terrific company and excellent service." — https://www.yelp.com/search?cflt=securitysystems&find_loc=Putnam+County%2C+NY
+- Other nearby listings: C P Systems 4.4 (7 reviews) Serving Brewster; Blue Line Home Theater 5.0 (24 reviews) Serving Mahopac. — https://www.yelp.com/search?find_desc=Commercial+Security+Systems&find_loc=Lake+Carmel%2C+NY
+
+**Reddit and Quora**
+- Reddit threads about Putnam apartment security: EMPTY.
+- Quora questions: EMPTY.
+
+### Questions people ask — Apartment Building Security Systems in Putnam
+None of these came from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit or Quora. They are FAQ headings on websites, labeled "Other (site FAQ)."
+- What types of security systems do you install in Putnam County? — Other (site FAQ) — https://linkedupsecurity.com/areas-we-serve/security-camera-access-control-alarm-installation-in-putnam-county/
+- Can you install an intercom and security cameras at the same time? — Other (site FAQ) — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- Do you integrate Lorex with access control or alarms? — Other (site FAQ) — https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-putnam-county
+- Can cameras avoid recording a neighbor's property? — Other (site FAQ) — https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-putnam-county-ny
+- Can you handle long rural cable runs in Putnam? — Other (site FAQ) — same URL
+- How much does a key fob entry system for buildings cost? — Other (site FAQ, national) — https://swiftlane.com/blog/apartment-entry-systems/
+- How much does an apartment intercom system cost? — Other (site FAQ, national) — https://getsafeandsound.com/blog/intercom-system-for-apartments/
+- What is the monthly cost of an apartment intercom system? — Other (site FAQ, national) — https://swiftlane.com/blog/apartment-intercom-installation-cost/
+- Is an intercom required by law in NYC apartment buildings? — Other (site FAQ; NYC-only answer) — https://senecasecurity.com/learn/nyc-building-security-compliance/
+- What are people saying about security systems services near Lake Carmel, NY? — Yelp — https://www.yelp.com/search?find_desc=Commercial+Security+Systems&find_loc=Lake+Carmel%2C+NY
+- Can landlords spy on you with security cameras? — Other (article title, NY context) — https://www.aol.com/articles/landlords-spy-security-cameras-110000140.html
+- PAA: EMPTY · PASF: EMPTY · AnswerThePublic: EMPTY · Bing: EMPTY · DuckDuckGo: EMPTY · Reddit: EMPTY · Quora: EMPTY
+
+### AI Overview — Apartment Building Security Systems in Putnam
+- "apartment building security systems Putnam": EMPTY (I couldn't see Google AI Overviews).
+- "apartment building security systems cost Putnam": EMPTY.
+- Possible correction target (from a competitor page, not an AI Overview): national aggregators like Angi, HomeAdvisor and Fixr blend consumer doorbell and trail cameras into the same average as commercial jobsite units. — https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-putnam-county
+
+I left out one search result about "Putnam County" code enforcement because it's about Tennessee (it cites a Tennessee statute).
+
+## Orange, Orange County — /apartment-building-security-systems-orange-county (factory research, 2026-12-02)
+
+**Read these four caveats before writing the page:**
+
+1. **There's no municipality called "Orange" in Orange County, NY.** The county's apartment buildings sit mostly in the cities of Newburgh and Middletown, plus some in New Windsor, Port Jervis, Walden, Goshen and Warwick. The findings below use those places.
+2. **HPD, 311, DOB and LPC are New York City agencies and don't operate here.** The local versions are the Newburgh Code Compliance Bureau, the Middletown Department of Public Works rental permits, and the Newburgh Architectural Review Commission (ARC). The state Multiple Dwelling Law still applies.
+3. **I can't see live Google, Bing or DuckDuckGo pages.** That means I can't see People Also Ask, related searches or AI Overviews. Those sections are marked EMPTY rather than made up.
+4. **Several search hits were dropped because they're about other places with the same names:** Middletown, CT; Middletown Plaza in the Bronx; and Orange County, CA.
+
+**Building types and entry hardware**
+- An installer that serves the county describes the range of jobs as everything from driveway gate access at a Warwick estate to lobby fob systems at a Newburgh apartment building. — https://abstractenterprisessecuritysystems.com/access-control-installation-orange-county
+- The same competitor pushes upgrade from legacy 125kHz to encrypted 13.56MHz credentials for lobby fobs. For Newburgh buildings it says ButterflyMX combines video intercom with building-wide fob access. — https://abstractenterprisessecuritysystems.com/access-control-installation-orange-county
+- A common wiring and door fault, according to the competitor: Heavy entrance doors on pre-war Newburgh and Middletown buildings, with closers tightened over decades, jam the latch against the keeper. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-orange-county-new-york
+- The competitor lists failure patterns by area: Newburgh/New Windsor urban multi-family walk-ups, ... Kiryas Joel/Monroe Orthodox community multi-family, ... Hudson-facing Newburgh/Cornwall waterfront-corroded outdoor panels. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+- An example of very old equipment still in service: an owner restoring a building found the original Lee Dan intercom (probably installed during a 1970s "modernization") had just died completely. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+- **Competitor note:** this company already runs Orange County pages with an "AI Overview Reality Check" section. Its page title says Bronx Shop Dispatch via NYS Thruway / Palisades Pkwy, which suggests it's based outside the county. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+- Another local integrator: Rockland & Orange Security works in Rockland, Orange and Sullivan Counties and select Northern NJ. — https://rockland-orange-security.com/
+- One Newburgh short-term rental in a historic building has an electronic lock on the exterior door, as well as another electronic lock on the interior apartment door. A guest review said we had no instruction on how to use the entry door digital lock. — https://de.trip.com/hotels/newburgh-hotel-detail-130077295/grant-a-tranquil-one-bedroom-steps-from-river
+
+**State law (the Multiple Dwelling Law applies here)**
+- Multiple dwellings which were built or converted to such use after January 1, 1968 must have automatic self-closing and self-locking doors at all entrances. These doors must be kept locked at all times, except when an attendant is on duty. If this type of building contains eight or more apartments it must also have a two-way voice intercom system. — https://ag.ny.gov/publications/residential-tenants-rights-guide
+- Buildings from before 1968 also must have self-locking doors and a two-way intercom system if requested by a majority of all the apartments. Landlords may recover the cost of providing this equipment from tenants. — https://ag.ny.gov/publications/residential-tenants-rights-guide
+- Roof doors are the exception: An entrance from the roof must have a self-closing door that is **not** self-locking. — https://douglassecuritysystem.com/nyc-intercom-requirements/
+- The competitor's claim (unverified): That state requirement reaches Orange County directly, and courts have treated a working intercom as an essential service under the warranty of habitability. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-orange-county-new-york
+
+**Local rules that stand in for HPD, DOB and LPC**
+- **Newburgh rental registration:** landlords must have any residential unit inspected every year by a City Code Compliance Officer or a Licensed Professional Engineer. — https://www.cityofnewburgh-ny.gov/DocumentCenter/View/142/What-Should-I-Know-About-My-Rental-PDF
+- **Newburgh rental licenses:** No rental license shall be issued or renewed unless the rental property and its premises conform to the Code. — https://ecode360.com/32887227
+- **Newburgh ARC (the closest thing to LPC):** it is empowered by City Code §300-38 to preserve the character of the City's historic and architectural design districts through review and (dis)approval of proposed changes to the exterior. That may cover exterior camera, intercom-panel or entry-door changes. — https://www.cityofnewburgh-ny.gov/267/Architectural-Review-Commission
+- **Size of the historic district:** The 2,239 resources in the East End alone are the most of any federally recognized district in the state. — https://en.wikipedia.org/wiki/East_End_Historic_District_(Newburgh,_New_York)
+- **ARC is strict on materials.** For example, it does not approve vinyl windows in the Historic District. — https://cityofnewburgh-ny.gov/AgendaCenter/ViewFile/Minutes/_04132021-1210
+- **Middletown rental permits:** an applicant must file with DPW, and the Commissioner shall make an on-site inspection of the proposed ... multiple dwelling. — https://ecode360.com/11066861
+- **Middletown fees:** Rooming, lodging and multiple dwelling permit | $100 per building, plus $10 per unit. — https://ecode360.com/14853161
+- **Newburgh storefront rule:** the Council found that the painting and covering of storefront windows creates a detrimental safety and security condition. This matters for mixed-use buildings. — https://ecode360.com/10871110
+
+**Local news**
+- The Kenney Apartments in Newburgh has been cited for over 160 different building code violations. — https://ag.ny.gov/press-release/2026/attorney-general-james-takes-action-stop-horrific-conditions-newburgh-apartment
+- The 2026 AG petition lists, among the violations, 9 violations of the 2020 NYS Fire Code § 906.9.1. — https://ag.ny.gov/sites/default/files/court-filings/bourne-kenney-redevelopment-company-llc-petition-2026.pdf
+- The case was settled: a $417,697 settlement with the owners of The Kenney Apartments. — https://www.cnyhomepage.com/news/ag-scores-417k-from-newburgh-landlords/
+- The competitor's local crime framing (marketing, unverified): package theft from apartment lobbies and vestibules, retail shoplifting along commercial corridors like Route 17 in Middletown, Broadway in Newburgh. — https://abstractenterprisessecuritysystems.com/security-camera-installation-orange-county-ny
+- Orange County package-theft or lobby break-in news, 2026: EMPTY. The results were for Orange County, CA and South Orange, NJ.
+
+**Blocks and rental stock where this matters (from listings)**
+- Rental listings show apartment complexes such as Summit Lane Luxury Apartments | 101 Drake Dr, Newburgh, The Point at Sutton Hill | 2 Underhill Rd, Middletown, and The Regency Club | 1200 Regency Ct, Middletown. They also show small multi-unit buildings on Liberty St and Grand St in Newburgh. — https://redfin.com/county/1980/NY/Orange-County/apartments-for-rent
+
+**Costs (national and NYC figures; nothing found specific to Orange County)**
+- Access control systems typically run $3,000–$5,000 per door installed, with cloud-based platforms adding $5–$10 per door, per month. — https://swiftlane.com/blog/apartment-security-system/
+- For a 12-Unit Walk-Up, a new audio system: new entrance panel, apartment units, and power supply, about $2,200 to $3,500. — https://douglassecuritysystem.com/intercom-system-cost-nyc/
+- ButterflyMX lists its video intercom panels at $3,995 to $6,495 each, and software at $30 to $42 per apartment unit per year. — https://www.doorvi.co/blog/apartment-intercom-system-cost
+
+**Camera and privacy law (NY)**
+- Cameras in common areas such as hallways and stairwells are also lawful as long as voice is not recorded. — https://answers.justia.com/question/2026/04/08/can-landlords-use-outdoor-cameras-to-mon-1111841
+
+**Reddit:** EMPTY. No Orange County, NY threads about apartment security came up.
+
+**Not found:** Orange County, NY 311-style complaint data (no such system found) and Newburgh or Middletown permit data for security or low-voltage work: EMPTY.
+
+### Questions people ask — Apartment Building Security Systems in Orange
+Google PAA, PASF/related searches, AnswerThePublic, Bing, DuckDuckGo, Reddit and Quora: EMPTY. I couldn't view any of these, and no Quora or Reddit threads came up.
+
+The questions below are the only ones I found. They come from Yelp search data and from FAQs on vendor or legal pages, so they're **not** confirmed real-user search questions.
+
+- Searches that led people to a Newburgh security firm (search signals, not questions): Key Fob Replacement in Newburgh, NY, Access Control System Installation in Newburgh, NY — Yelp — https://www.yelp.com/biz/d-ben-security-systems-newburgh
+- What are people saying about security systems services near Newburgh, NY? — Yelp — https://www.yelp.com/search?cflt=securitysystems&find_loc=Newburgh,+NY+12550
+- Is my Orange County landlord required to fix the buzzer? — vendor FAQ — https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-orange-county-new-york
+- Why does my intercom buzz constantly with no one pressing the button? — vendor FAQ — https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+- Who's responsible, tenant or landlord? — vendor FAQ — https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+- How much does a lobby fob system cost for an Orange County apartment building? — vendor FAQ — https://abstractenterprisessecuritysystems.com/access-control-installation-orange-county
+- Can a landlord put cameras in the hallways and garage? / Can a tenant install their own camera outside their door? — vendor FAQ — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-hudson-valley
+- Can landlords use outdoor cameras to monitor tenants in NY co-op apartments? — Justia lawyer Q&A — https://answers.justia.com/question/2026/04/08/can-landlords-use-outdoor-cameras-to-mon-1111841
+- What security devices do apartments need? / Do apartment buildings need access control? / What is the best security system for an apartment building? — vendor FAQ — https://swiftlane.com/blog/apartment-security-system/
+- What is the difference between an apartment intercom and an access control system? — vendor FAQ — https://www.2n.com/en-US/blog/apartment-intercom-systems-a-complete-guide/
+- Does a video intercom meet the requirement? — vendor FAQ — https://douglassecuritysystem.com/nyc-intercom-requirements/
+
+**Yelp praise and complaints nearby:**
+- Praise: "We have used Safe and Sound to protect our home for many years." — https://www.yelp.com/search?cflt=securitysystems&find_loc=Newburgh,+NY+12550
+- Low ratings: ADT Security Services 1.0 (31 reviews) and Safe Home Security 1.3 (537 reviews). The text of the complaints wasn't shown. — https://www.yelp.com/search?find_desc=Smart+Home+Installation&find_loc=Newburgh%2C+NY
+
+### AI Overview — Apartment Building Security Systems in Orange
+- "apartment building security systems Orange": EMPTY. I can't see Google's results page, so no AI Overview was observed.
+- "apartment building security systems cost Orange County": EMPTY, for the same reason.
+
+To fill this section, someone needs to capture both AI Overviews by hand from a live Google search in the New York market. Search "Orange County NY" specifically, because AI Overviews are likely to mix in Orange County, CA, as these search results did.
