@@ -438,7 +438,7 @@ LIVE | cctv-installation-bronx | CCTV Installation | Bronx | up /cctv-installati
 LIVE | cctv-installation-staten-island | CCTV Installation | Staten Island | up /cctv-installation-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | cctv-installation-nassau-county | CCTV Installation | Nassau | up /cctv-installation-long-island | (516) 346-5778 | GBP Brooklyn
 LIVE | cctv-installation-suffolk-county | CCTV Installation | Suffolk | up /cctv-installation-long-island | (631) 407-2884 | GBP Brooklyn
-BUILDING 2026-12-02T15:35Z factory REBUILD | cctv-installation-westchester-county | CCTV Installation | Westchester | up /cctv-installation-hudson-valley | (914) 877-2578 | GBP Bronx
+REBUILD | cctv-installation-westchester-county | CCTV Installation | Westchester | up /cctv-installation-hudson-valley | (914) 877-2578 | GBP Bronx
 LIVE | cctv-installation-rockland-county | CCTV Installation | Rockland | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | cctv-installation-orange-county | CCTV Installation | Orange | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | cctv-installation-putnam-county | CCTV Installation | Putnam | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -531,8 +531,8 @@ LIVE | apartment-building-security-systems-staten-island | Apartment Building Se
 LIVE | apartment-building-security-systems-long-island | Apartment Building Security Systems | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | apartment-building-security-systems-hudson-valley | Apartment Building Security Systems | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | apartment-building-security-systems-nassau-county | Apartment Building Security Systems | Nassau | up /apartment-building-security-systems-long-island | (516) 346-5778 | GBP Brooklyn
-BUILDING 2026-12-02T15:35Z factory | apartment-building-security-systems-suffolk-county | Apartment Building Security Systems | Suffolk | up /apartment-building-security-systems-long-island | (631) 407-2884 | GBP Brooklyn
-BUILDING 2026-12-02T15:35Z factory | apartment-building-security-systems-westchester-county | Apartment Building Security Systems | Westchester | up /apartment-building-security-systems-hudson-valley | (914) 877-2578 | GBP Bronx
+TODO | apartment-building-security-systems-suffolk-county | Apartment Building Security Systems | Suffolk | up /apartment-building-security-systems-long-island | (631) 407-2884 | GBP Brooklyn
+TODO | apartment-building-security-systems-westchester-county | Apartment Building Security Systems | Westchester | up /apartment-building-security-systems-hudson-valley | (914) 877-2578 | GBP Bronx
 BUILDING 2026-12-02T15:35Z factory | apartment-building-security-systems-rockland-county | Apartment Building Security Systems | Rockland | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-02T15:35Z factory | apartment-building-security-systems-orange-county | Apartment Building Security Systems | Orange | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-02T15:35Z factory | apartment-building-security-systems-putnam-county | Apartment Building Security Systems | Putnam | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -564,7 +564,7 @@ LIVE | comelit-intercom-long-island | Comelit Intercom | Long Island hub | up / 
 LIVE | comelit-intercom-hudson-valley | Comelit Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 BUILDING 2026-12-02T15:35Z factory | comelit-intercom-nassau-county | Comelit Intercom | Nassau | up /comelit-intercom-long-island | (516) 346-5778 | GBP Brooklyn
 BUILDING 2026-12-02T15:35Z factory | comelit-intercom-suffolk-county | Comelit Intercom | Suffolk | up /comelit-intercom-long-island | (631) 407-2884 | GBP Brooklyn
-BUILDING 2026-12-02T15:35Z factory | comelit-intercom-westchester-county | Comelit Intercom | Westchester | up /comelit-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
+LIVE | comelit-intercom-westchester-county | Comelit Intercom | Westchester | up /comelit-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
 BUILDING 2026-12-02T15:35Z factory | comelit-intercom-rockland-county | Comelit Intercom | Rockland | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | comelit-intercom-orange-county | Comelit Intercom | Orange | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | comelit-intercom-putnam-county | Comelit Intercom | Putnam | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx

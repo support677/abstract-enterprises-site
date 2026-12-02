@@ -492,3 +492,305 @@ To fill the EMPTY sections, run these queries by hand in a logged-out browser:
 - "comelit intercom Staten Island": EMPTY (no AI Overview available to my search tool)
 - "comelit intercom cost Staten Island": EMPTY
 - Related: one competitor's Staten Island page has its own "What AI Gets Wrong" section. It disputes the claim "Only buildings built after 1968 need an intercom". This is not Google's AI Overview, but it's a likely claim for your Reality Check section to correct. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+
+## Suffolk, Suffolk — /comelit-intercom-suffolk-county (factory research, 2026-12-02)
+
+- Local service pages identify Comelit among the intercom brands installed, upgraded, replaced, repaired, and maintained in Suffolk County, New York. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- A Suffolk County security provider lists Comelit alongside Siedle and Aiphone for audio and video intercom work. — https://vertexsecurity.com/intercom-systems/suffolk-county/
+- Reported local service coverage includes Western Suffolk communities such as Babylon, Brentwood, Bay Shore, and Islip, as well as Brookhaven, Smithtown, Huntington, the Hamptons, and the North Fork. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-suffolk-county
+- Local repair pages describe several relevant Suffolk property situations: multi-tenant building systems, residential video intercoms, IP/smart intercoms, commercial office systems, gate telephone-entry systems, and long-driveway estate intercoms. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
+- The same service information identifies Comelit Mini as a residential video-intercom platform and Comelit Ultra/IPerCom as a multi-tenant or IP system. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
+- A Suffolk condominium-service page describes intercoms, access control, elevator readers, and cameras used by condominium associations, including townhouse communities, age-restricted campuses, North Shore properties, and East End second-home condominiums. — https://www.abstractenterprisessecuritysystems.com/condo-security-systems-suffolk-county
+- The available local material indicates that Comelit work may involve retrofits and repairs of existing systems in addition to new installation; it does not provide verified Comelit-specific wiring diagrams for Suffolk properties. — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- A Long Island installer advertises Comelit video-intercom installations and states that its Comelit material warranty is three years, with a one-year service-and-labor warranty. — https://douglassecuritysystem.com/intercom-installation-long-island-ny/
+- One Long Island service page gives a non-binding New York price range of **$700–$1,600** for a video door station at a house; this is not a verified Suffolk-specific Comelit quote. — https://douglassecuritysystem.com/intercom-installation-long-island-ny/
+- A Suffolk repair provider lists Comelit among the brands it services, alongside Aiphone, DoorKing, Linear, Bticino, and Nutone. — https://www.ezswitchli.com/intercom-repair/suffolk-county
+- Comelit is also marketed locally as part of smart-home doorbell and automation integrations, although the available source does not establish which Comelit model or integration protocol is used at a particular Suffolk property. — https://www.abstractenterprisessecuritysystems.com/home-automation-suffolk-county
+- No verified Suffolk-specific HPD violations were found. **EMPTY** — 
+- No verified Suffolk-specific 311 complaints concerning Comelit intercoms were found. **EMPTY** — 
+- No verified Suffolk-specific DOB permit records concerning Comelit intercoms were found. **EMPTY** — 
+- No verified Suffolk-specific LPC rules concerning Comelit intercoms were found. **EMPTY** — 
+- No verified local news report specifically about Comelit intercoms in Suffolk County was found. **EMPTY** — 
+- No verified Reddit thread specifically asking about Comelit intercoms in Suffolk County was found in the gathered results. **EMPTY** —
+- No verified Quora question specifically about Comelit intercoms in Suffolk County was found. **EMPTY** —
+- No verified Yelp complaint or praise specifically naming Comelit intercom service in Suffolk County was found. **EMPTY** —
+- The gathered sources do not verify a specific Suffolk block, business district, apartment building, or landmark where Comelit is installed. **EMPTY** —
+- The gathered results do not establish whether a particular Suffolk installation uses two-wire bus wiring, conventional multi-conductor wiring, Ethernet/PoE, cellular connectivity, or a specific Comelit platform. **EMPTY** —
+
+### Questions people ask — Comelit Intercom in Suffolk
+
+- **EMPTY** — PAA — 
+- **EMPTY** — PASF — 
+- **EMPTY** — AnswerThePublic — 
+- **EMPTY** — Bing — 
+- **EMPTY** — DuckDuckGo — 
+- **EMPTY** — Reddit — 
+- **EMPTY** — Quora — 
+- **EMPTY** — Yelp — 
+
+### AI Overview — Comelit Intercom in Suffolk
+
+- **EMPTY** — No Google AI Overview result or cited AI Overview source was available in the gathered research.
+- **EMPTY** — No Google AI Overview result for “comelit intercom cost Suffolk” or cited claim was available in the gathered research.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-long-island-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://vertexsecurity.com/intercom-systems/suffolk-county/
+- https://www.abstractenterprisessecuritysystems.com/condo-security-systems-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-suffolk-county-ny
+- https://douglassecuritysystem.com/intercom-installation-long-island-ny/
+- https://www.ezswitchli.com/intercom-repair/suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
+- https://vertexsecurity.com/intercom-systems/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-nassau-county
+
+## Westchester, Westchester — /comelit-intercom-westchester-county (factory research, 2026-12-02)
+
+- Commercial and residential intercom contractors advertise Comelit installation and service throughout Westchester County, including Yonkers, White Plains, Mount Vernon, New Rochelle, and surrounding communities. — https://www.yonkerstech.com/
+- A Westchester-focused installer says it handles Comelit systems for multi-unit buildings and residential properties, including installation, upgrades, replacement, repair, and maintenance. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- Comelit is presented locally as a professional video-intercom option for multi-unit buildings, with systems that can let tenants answer visitors on their phones without adding an indoor apartment station. — https://www.yonkerstech.com/videointercom
+- Local service offerings describe Comelit systems being integrated with key-fob access control and security cameras, making the service relevant where a building wants one coordinated entry and surveillance installation. — https://www.yonkerstech.com/videointercom
+- A Westchester building-technology provider lists Comelit among systems deployed for video intercoms and visitor entry, alongside access-control, locking, camera, and building-security technologies. — https://whitcombsystems.com/locations/us/new-york/westchester/
+- One Westchester intercom-repair page specifically lists Comelit Ultra retrofits, Comelit Mini Wi-Fi, and Comelit systems in two-family homes across Yonkers, Mount Vernon, New Rochelle, Tarrytown, and Ossining. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-westchester
+- The same service page lists Comelit product families including Ultra, Mini, Maxi, Icona, IPerCom, and Style, indicating that local service may involve both older analog-style equipment and newer IP/video platforms. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-westchester
+- The listed Westchester service situations include single-apartment handset replacement, brownstone video-monitor replacement, and mid-size 25–60-unit IP-system work. The page gives advertised price ranges of $250–$600 for a single apartment handset replacement, $300–$750 for a brownstone video-monitor swap, and $12,000–$28,000 for a 25–60-unit IP system. These are contractor-published figures, not independent market averages. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-westchester
+- A Westchester intercom-installation provider states that it services older brands as well as Comelit, suggesting that retrofit work may require identifying existing wiring, apartment stations, door hardware, and legacy equipment before specifying a replacement. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- Fleetwood Locks lists Comelit alongside Aiphone and Nutone as brands used for intercom products and services, providing a local Westchester-area business angle for building owners comparing established intercom brands. — https://www.fleetwoodlock.com/intercom-systems
+- Yonkers Tech states that its Westchester work includes security cameras, access control, video intercoms, and structured networking, so Comelit projects may involve coordination among entrance doors, network cabling, cameras, and tenant communications. — https://www.yonkerstech.com/
+- A New York intercom contractor serving the metro area lists Comelit installation, upgrades, replacement, repair, and maintenance, but the source does not establish a Westchester-specific project or price. — https://nyitservice.com/intercom-systems/
+- A regional security contractor advertises Comelit service, extensions, and upgrades in New York City and the tri-state area; the source does not provide verified Westchester building examples. — https://beelocksmith.com/intercoms-comelit.html
+- A commercial-access contractor advertises Comelit installation for multi-tenant residential and commercial properties in Westchester, New York City, and Northern New Jersey, but the cited Comelit project is a hotel in Times Square rather than Westchester. — https://www.parkercustomsecurity.com/access-control-systems-nyc
+- EMPTY — No verified Westchester-specific HPD violations were found in the gathered results. HPD is a New York City agency, and the available results did not establish a Westchester County equivalent relevant to a Comelit installation page.
+- EMPTY — No verified Westchester-specific 311 complaints concerning Comelit intercoms were found in the gathered results.
+- EMPTY — No verified Westchester-specific DOB permit records concerning Comelit intercom installations were found in the gathered results.
+- EMPTY — No verified Westchester-specific LPC rule or landmark-review requirement concerning Comelit intercom installations was found in the gathered results.
+- EMPTY — No verified local news report about Comelit intercoms in Westchester was found in the gathered results.
+- EMPTY — No verified Reddit thread specifically asking about Comelit intercoms in Westchester was found in the gathered results.
+- EMPTY — No verified Quora question specifically asking about Comelit intercoms in Westchester was found in the gathered results.
+- EMPTY — No verified Yelp complaint or praise specifically concerning Comelit intercom service in Westchester was found in the gathered results.
+- EMPTY — No verified evidence was found connecting a particular Westchester business or block to a Comelit-specific installation or recurring service issue.
+
+### Questions people ask — Comelit Intercom in Westchester
+
+- EMPTY — People Also Ask — source URL unavailable in the gathered results.
+- EMPTY — People Also Search For / related searches — source URL unavailable in the gathered results.
+- EMPTY — AnswerThePublic who/what/why/how/cost/can/is/vs questions — source URL unavailable in the gathered results.
+- EMPTY — Bing question results — source URL unavailable in the gathered results.
+- EMPTY — DuckDuckGo question results — source URL unavailable in the gathered results.
+- EMPTY — Reddit questions — source URL unavailable in the gathered results.
+- EMPTY — Quora questions — source URL unavailable in the gathered results.
+- EMPTY — Yelp questions, complaints, or praise — source URL unavailable in the gathered results.
+
+### AI Overview — Comelit Intercom in Westchester
+
+- EMPTY — No Google AI Overview result or cited-source passage was available in the gathered results for “comelit intercom Westchester.”
+- EMPTY — No Google AI Overview result or cited-source passage was available in the gathered results for “comelit intercom cost Westchester.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- https://www.yonkerstech.com/videointercom
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-square-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
+- https://www.fleetwoodlock.com/intercom-systems
+- https://nyitservice.com/intercom-systems/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://whitcombsystems.com/locations/us/new-york/westchester/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.yonkerstech.com/
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-westchester
+- https://www.parkercustomsecurity.com/access-control-systems-nyc
+- https://beelocksmith.com/intercoms-comelit.html
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-queens-ny
+
+## Rockland, Rockland — /comelit-intercom-rockland-county (factory research, 2026-12-02)
+
+- Local service results describe Comelit intercom work across Rockland County, including installation, replacement, repair, apartment intercoms, building entry systems, wireless systems, and smart-building entry systems — https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+
+- A Rockland County security contractor describes intercom and access-control work for residential, commercial, and multi-site properties, including visitor verification, controlled doors, gates, and communication with entrants — https://natdefsys.com/services/access-control.html
+
+- Search results identify **churches, synagogues, and other religious institutions** as local settings where controlled visitor entry and video verification may be needed — https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+
+- Search results identify **new residential and commercial developments** in Rockland as potential applications for modern IP intercom and access-control systems designed into the property from the outset — https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+
+- Search results identify **gated communities and condominium complexes** as local settings where IP-based video intercom panels may replace aging telephone-entry systems — https://www.abstractenterprisessecuritysystems.com/access-control-installation-rockland-county
+
+- Search results identify **two-family entrances and small buildings** as applications for audio and video intercom systems — https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-rockland-county
+
+- Search results describe intercom systems for **apartment buildings, multi-unit residential properties, commercial properties, homes, gates, lobbies, medical suites, delivery doors, and controlled entrances** — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-rockland
+
+- Search results describe integration between intercoms and **key-fob access control**, allowing authorized residents or employees to enter with credentials while visitors use the intercom for screening — https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+
+- Search results list Comelit among systems used alongside Aiphone, ButterflyMX, 2N, Akuvox, DoorBird, Mircom, and other intercom or access-control platforms; they also state that legacy-brand repairs may be available — https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+
+- One local repair page claims different Rockland areas have different building and system patterns, including Comelit Mini and comparable video intercoms in Clarkstown-area single-family suburbs, and Comelit Ultra in Ramapo-area small apartment and two-family properties. These are contractor marketing claims rather than independently verified municipal statistics — https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
+
+- The same contractor page associates Clarkstown-area communities such as New City, Nanuet, West Nyack, Bardonia, Congers, and Valley Cottage with single-family housing and associates Ramapo-area communities such as Suffern, Monsey, Spring Valley, Airmont, Wesley Hills, New Hempstead, Pomona, Kaser, Hillburn, Tallman, and Sloatsburg with small apartment and two-family properties. The page does not provide an independent source for those classifications — https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
+
+- The repair page gives claimed example pricing of **$300–$750** for a monitor swap and **$12,000–$28,000** for a 25–60-unit mid-size building IP system. These are advertised estimates, not official Comelit pricing or a binding quote — https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
+
+- Another local service page gives claimed ranges of **$1,200–$3,500** for video intercom installation in four- to eight-unit buildings, **$1,200–$5,000** for multi-unit systems, and **$2,500–$8,000** for app-connected IP systems in larger buildings. These are contractor-published estimates — https://www.abstractenterprisessecuritysystems.com/property-management-security-rockland-county
+
+- The same page gives claimed ranges of **$1,700–$5,000** for a single controlled door or gate and **$4,500–$15,000** for multi-door access involving a lobby, service door, or basement. These figures are contractor-published estimates and may depend on wiring, door hardware, network work, and the number of stations — https://www.abstractenterprisessecuritysystems.com/property-management-security-rockland-county
+
+- Rockland-area commercial applications identified in search results include **Route 59 retail properties, village downtowns, the Route 303 industrial belt, medical suites, lobbies, delivery doors, and gates**. The source presents these as service-market descriptions, not a governmental inventory of affected properties — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-rockland
+
+- Search results describe Comelit systems with **smartphone support** and scalable multi-unit configurations — https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+
+- Search results describe local work involving **video door stations, resident or employee credentials, remote visitor release, gates, and multi-unit building entry** — https://www.abstractenterprisessecuritysystems.com/access-control-installation-rockland-county
+
+- Search results describe service coverage in Spring Valley, Nanuet, Nyack, Pearl River, Suffern, Haverstraw, and other Rockland communities, but they do not establish that each named place has Comelit installations specifically — https://www.abstractenterprisessecuritysystems.com/
+
+- **HPD violations:** EMPTY — no verified New York City HPD source was found showing Rockland-specific Comelit or intercom data.
+
+- **311 complaints:** EMPTY — no verified Rockland-specific 311 complaint record concerning Comelit intercoms was found.
+
+- **DOB permits:** EMPTY — no verified Rockland-specific building-permit record concerning Comelit intercom work was found.
+
+- **LPC rules:** EMPTY — no verified Rockland-specific Landmarks Preservation Commission rule concerning Comelit intercom installation was found.
+
+- **Local news:** EMPTY — no verified local-news report specifically concerning Comelit intercoms in Rockland was found.
+
+- **Reddit discussions:** EMPTY — no verified Reddit thread specifically asking about Comelit intercoms in Rockland was found.
+
+- **Quora discussions:** EMPTY — no verified Quora question specifically asking about Comelit intercoms in Rockland was found.
+
+- **Yelp complaints or praise:** EMPTY — no verified Yelp review specifically discussing Comelit intercom service in Rockland was found.
+
+- **Google People Also Ask:** EMPTY — the available search results did not provide a verifiable Google People Also Ask panel.
+
+- **Google People Also Search For / related searches:** EMPTY — the available search results did not provide a verifiable Google related-search panel.
+
+- **AnswerThePublic-style question fan-out:** EMPTY — no live AnswerThePublic result was available in the gathered material.
+
+- **Bing question results:** EMPTY — no verifiable Bing question panel or related-question result was available in the gathered material.
+
+- **DuckDuckGo question results:** EMPTY — no verifiable DuckDuckGo question panel or related-question result was available in the gathered material.
+
+### Questions people ask — Comelit Intercom in Rockland
+
+- EMPTY — no real question was verifiably captured from Google PAA, Google PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, or Yelp in the available research.
+
+### AI Overview — Comelit Intercom in Rockland
+
+- **“comelit intercom Rockland” AI Overview:** EMPTY — no verifiable Google AI Overview was captured.
+
+- **“comelit intercom cost Rockland” AI Overview:** EMPTY — no verifiable Google AI Overview or cited claim was captured.
+
+Sources:
+- https://natdefsys.com/services/access-control.html
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-rockland-county-ny
+- https://rockland-orange-security.com/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-rockland
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-rockland-county
+
+## Nassau, Nassau — /comelit-intercom-nassau-county (factory research, 2026-12-02)
+
+- Search results identify **Comelit installation and repair availability across Nassau County**, including homes, apartment buildings, and commercial properties. The available service page lists Comelit alongside Aiphone, ButterflyMX, 2N, Akuvox, DoorBird, and Siedle. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+
+- Nassau-area service offerings include **audio intercoms, video intercoms, apartment door buzzers, multi-tenant systems, commercial systems, gates, driveways, and video doorbells**. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+
+- Comelit is presented as a **one-time-purchase option without a mandatory subscription**, although the search result does not establish that every Comelit configuration or connected feature is subscription-free. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+
+- Reported Nassau repair coverage includes **Comelit Mini Wi-Fi** and residential video-intercom work in Five Towns, Levittown, Hicksville, Massapequa, Bellmore, Wantagh, and Merrick. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-nassau-county
+
+- Another Long Island service listing describes Comelit repair for **residential video intercoms, multi-tenant building systems, IP/smart intercoms, commercial office systems, gate telephone entry, and long-driveway estate intercoms**. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
+
+- A Nassau service-area listing names **Hempstead, Garden City, Mineola, Valley Stream, Lynbrook, Rockville Centre, Freeport, Baldwin, Oceanside, Long Beach, Great Neck, Port Washington, Hicksville, Levittown, and Westbury** as communities served for intercom and security work. — https://douglassecuritysystem.com/service-areas/
+
+- The same listing states that the provider installs **Comelit, Aiphone, and DNAKE** and advertises a three-year warranty on Comelit materials and a one-year warranty on service and labor. This is a provider-specific policy, not a general Comelit warranty rule. — https://douglassecuritysystem.com/service-areas/
+
+- Commercial applications in Nassau are described as including **offices and other commercial properties**, with scalable IP video and cloud-entry systems. — https://vertexsecurity.com/intercom-systems/
+
+- One security provider’s project examples describe **installing a Comelit video door station beside a door**, replacing open-voice panels with telephone entry, replacing worn multi-button plates, and upgrading audio panels to touchscreen video intercoms. — https://www.uasecurity.com/
+
+- Available repair listings mention **wiring repair, handset replacement, panel replacement, and upgrades** for Comelit and other intercom brands. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-new-york
+
+- Another repair provider lists Comelit among brands serviced throughout Nassau and Suffolk, but the available result does not provide Nassau-specific building examples or technical wiring details. — https://www.ezswitchli.com/intercom-repair
+
+- Search results distinguish Nassau from New York City for regulatory purposes, stating that **local codes apply in Long Island rather than NYC rules**. The result does not identify the specific Nassau code provisions applicable to Comelit installations. — https://douglassecuritysystem.com/
+
+- HPD violations relevant to Nassau: **EMPTY**. No Nassau-specific HPD record was found in the available search results; HPD is a New York City agency and Nassau County is outside New York City.
+
+- Nassau 311 complaints relevant to Comelit or intercom systems: **EMPTY**.
+
+- Nassau DOB permits relevant to Comelit or intercom installations: **EMPTY**.
+
+- Nassau LPC rules relevant to Comelit entry panels, wiring, or façade work: **EMPTY**.
+
+- Local Nassau news specifically discussing Comelit intercoms: **EMPTY**.
+
+- Local Nassau Reddit threads specifically discussing Comelit intercoms: **EMPTY**.
+
+- Nassau businesses or blocks specifically documented as having Comelit intercom systems: **EMPTY**. Search results identify service areas and property categories, but not verified individual businesses, addresses, or blocks using Comelit.
+
+- Nassau-specific building-type evidence beyond provider descriptions: **EMPTY**. The available results support homes, apartments, offices, commercial properties, multi-tenant buildings, gates, driveways, and estates as service categories, but do not document particular Nassau buildings.
+
+- Nassau-specific wiring or audiovisual conditions such as legacy two-wire versus multi-wire runs, coaxial video cabling, riser conditions, conduit limitations, or building-wide retrofit constraints: **EMPTY**.
+
+### Questions people ask — Comelit Intercom in Nassau
+
+- **EMPTY** — PAA — source URL unavailable in the available search results
+
+- **EMPTY** — PASF — source URL unavailable in the available search results
+
+- **EMPTY** — AnswerThePublic — source URL unavailable in the available search results
+
+- **EMPTY** — Bing — source URL unavailable in the available search results
+
+- **EMPTY** — DuckDuckGo — source URL unavailable in the available search results
+
+- **EMPTY** — Reddit — source URL unavailable in the available search results
+
+- **EMPTY** — Quora — source URL unavailable in the available search results
+
+- **EMPTY** — Yelp — source URL unavailable in the available search results
+
+- Google question set for “comelit intercom Nassau” and “comelit intercom Nassau cost”: **EMPTY**. No People Also Ask, People Also Search For, related-search, or cost-question results were captured in the available search results.
+
+- Bing and DuckDuckGo comparison: **EMPTY**. No engine-specific question expansions were captured.
+
+- Reddit communities requested for review, including r/Nassau, r/AskNYC, r/homesecurity, and r/longisland: **EMPTY**. No qualifying Comelit-intercom thread was captured.
+
+- Quora questions: **EMPTY**.
+
+- Yelp complaints or praise about comparable Nassau-area intercom services: **EMPTY**.
+
+### AI Overview — Comelit Intercom in Nassau
+
+- Google AI Overview for “comelit intercom Nassau”: **EMPTY**. No AI Overview text or cited source was captured.
+
+- Google AI Overview for “comelit intercom cost Nassau”: **EMPTY**. No AI Overview text or cited source was captured.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://douglassecuritysystem.com/service-areas/
+- https://douglassecuritysystem.com/intercom-installation-long-island-ny/
+- https://vertexsecurity.com/intercom-systems/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-staten-island-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-pricing
+- https://www.uasecurity.com/
+- https://www.ezswitchli.com/intercom-repair
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
+- https://douglassecuritysystem.com/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-new-york
