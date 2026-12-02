@@ -1,0 +1,22 @@
+{
+ "comelit-intercom-staten-island": {
+  "A": "claude",
+  "C": "moonshotai/kimi-k2.6",
+  "B": "deepseek/deepseek-v4.1-flash"
+ },
+ "apartment-building-security-systems-suffolk-county": {
+  "A": "claude",
+  "C": "moonshotai/kimi-k2.6",
+  "B": "deepseek/deepseek-v4.1-flash"
+ },
+ "aiphone-intercom-staten-island": {
+  "A": "claude",
+  "B": "moonshotai/kimi-k2.6",
+  "C": "deepseek/deepseek-v4.1-flash"
+ },
+ "apartment-building-security-systems-westchester-county": {
+  "B": "claude",
+  "C": "moonshotai/kimi-k2.6",
+  "A": "deepseek/deepseek-v4.1-flash"
+ }
+}
