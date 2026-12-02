@@ -1,5 +1,21 @@
 # PAGE-QUEUE - STATUS | slug | silo | area | up-link | phone | GBP  (daily run takes the first TODO; format notes at the bottom)
 # QUEUE ORDER (Module 3, Nov 5 2026): before claiming, read seo/ATTRIBUTION.md. The API factory alternates the line that best matches services/areas with booked/paid revenue in seo/attribution-weights.json with the next line in file order, so earners go first but every line still ships. Max-plan page tasks do the same by hand: lean toward what made money, never skip a service entirely.
+TODO | pa-system-installation-nyc | PA System Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | pa-system-installation-long-island | PA System Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | pa-system-installation-hudson-valley | PA System Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+TODO | pa-system-installation-manhattan | PA System Installation | Manhattan | up /pa-system-installation-nyc | (929) 560-0737 | GBP Bronx
+TODO | pa-system-installation-brooklyn | PA System Installation | Brooklyn | up /pa-system-installation-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | pa-system-installation-queens | PA System Installation | Queens | up /pa-system-installation-nyc | (347) 434-6392 | GBP Bronx
+TODO | pa-system-installation-bronx | PA System Installation | Bronx | up /pa-system-installation-nyc | (646) 490-0629 | GBP Bronx
+TODO | pa-system-installation-staten-island | PA System Installation | Staten Island | up /pa-system-installation-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | pa-system-installation-nassau-county | PA System Installation | Nassau | up /pa-system-installation-long-island | (516) 346-5778 | GBP Brooklyn
+TODO | pa-system-installation-suffolk-county | PA System Installation | Suffolk | up /pa-system-installation-long-island | (631) 407-2884 | GBP Brooklyn
+TODO | pa-system-installation-westchester-county | PA System Installation | Westchester | up /pa-system-installation-hudson-valley | (914) 877-2578 | GBP Bronx
+TODO | pa-system-installation-rockland-county | PA System Installation | Rockland | up /pa-system-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | pa-system-installation-orange-county | PA System Installation | Orange | up /pa-system-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | pa-system-installation-putnam-county | PA System Installation | Putnam | up /pa-system-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | pa-system-installation-dutchess-county | PA System Installation | Dutchess | up /pa-system-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | pa-system-installation-ulster-county | PA System Installation | Ulster | up /pa-system-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | fiber-optic-installation-nyc | Fiber Optic Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | fiber-optic-installation-manhattan | Fiber Optic Installation | Manhattan | up /fiber-optic-installation-nyc | (929) 560-0737 | GBP Bronx
 LIVE | fiber-optic-installation-brooklyn | Fiber Optic Installation | Brooklyn | up /fiber-optic-installation-nyc | (347) 934-8335 | GBP Brooklyn
