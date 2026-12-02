@@ -794,3 +794,278 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
 - https://douglassecuritysystem.com/
 - https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-new-york
+
+## Putnam, Putnam — /comelit-intercom-putnam-county (factory research, 2026-12-02)
+
+- A Putnam County intercom-installation provider advertises service for residential and commercial properties, including apartment, building, wireless, video, and smart-entry systems; it specifically lists Comelit among the brands installed. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-putnam-county-ny
+
+- The available source does not identify particular Putnam County buildings, neighborhoods, businesses, blocks, existing Comelit systems, or documented Comelit-specific service calls. — EMPTY
+
+- The available source describes general service categories relevant to Putnam County: apartment intercoms, building intercoms, video intercoms, wireless systems, and smart-building entry systems. It does not provide field evidence about local entry layouts, riser wiring, door hardware, gate systems, legacy audio wiring, or AV conditions. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-putnam-county-ny
+
+- A separate Putnam County service page mentions video doorbells, gated-driveway intercoms, audio and video door-buzzer systems, apartment and multi-tenant entry systems, and commercial door-buzzer installations. These are service categories, not documented local Comelit installations. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-putnam-county-ny
+
+- The same page states that Comelit and Aiphone systems are one-time purchases with no mandatory subscription, but this is a provider claim and does not establish a universal rule for every Comelit product or configuration. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-putnam-county-ny
+
+- A provider serving the region states that apartment intercom installation pricing commonly begins at $1,200 and may range from $1,200 to more than $5,000, depending mainly on unit count, reuse of existing wiring, and whether residents receive in-unit monitors or answer through phones. This is an advertised estimate, not a verified Putnam-specific Comelit quote. — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+
+- The advertised apartment-intercom service covers Comelit alongside Akuvox, DoorBird, ButterflyMX, Aiphone, and 2N. — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+
+- The available search results contain no verified Putnam County HPD violations, 311 complaints, DOB permits, LPC rules, local-news reports, Reddit discussions, Quora questions, Yelp complaints or praise, or municipal records specifically concerning Comelit intercoms. — EMPTY
+
+- HPD is generally a New York City housing agency, and the available results do not establish an HPD record applicable to Putnam County, New York. — EMPTY
+
+- The available results do not establish any Putnam County LPC requirement affecting Comelit intercom work. — EMPTY
+
+- No verified local evidence was found showing whether a given Putnam County installation requires permits, historic-review approval, fire-alarm coordination, elevator integration, telephone-entry integration, or changes to existing access-control wiring. — EMPTY
+
+- No verified local business, commercial corridor, apartment property, condominium, townhouse development, senior-housing property, school, municipal building, or gated residential community was identified as using Comelit. — EMPTY
+
+- No verified local Reddit thread asking about Comelit intercom in Putnam, Putnam County, or nearby communities was found in the available results. — EMPTY
+
+- No verified Quora question, Yelp review, Bing result, DuckDuckGo result, Google People Also Ask result, Google People Also Search For result, or AnswerThePublic-style result specifically about “Comelit intercom Putnam” or “Comelit intercom Putnam County” was found in the available results. — EMPTY
+
+### Questions people ask — Comelit Intercom in Putnam
+
+- EMPTY — no verified Google People Also Ask question found — EMPTY
+
+- EMPTY — no verified Google People Also Search For or related-search question found — EMPTY
+
+- EMPTY — no verified AnswerThePublic-style question found — EMPTY
+
+- EMPTY — no verified Bing question found — EMPTY
+
+- EMPTY — no verified DuckDuckGo question found — EMPTY
+
+- EMPTY — no verified Reddit question found in r/Putnam, r/AskNYC, r/homesecurity, r/longisland, or another relevant subreddit — EMPTY
+
+- EMPTY — no verified Quora question found — EMPTY
+
+- EMPTY — no verified Yelp complaint or praise about a nearby comparable intercom service found — EMPTY
+
+- EMPTY — no verified question found for “who installs Comelit intercom in Putnam?” — EMPTY
+
+- EMPTY — no verified question found for “what does Comelit intercom cost in Putnam?” — EMPTY
+
+- EMPTY — no verified question found for “how much does Comelit apartment intercom installation cost?” beyond the provider’s general advertised range of $1,200 to more than $5,000 — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+
+- EMPTY — no verified question found comparing Comelit with Aiphone, 2N, Akuvox, DoorBird, or ButterflyMX specifically in Putnam County — EMPTY
+
+- EMPTY — no verified question found about reusing existing Putnam County intercom wiring with Comelit — EMPTY
+
+- EMPTY — no verified question found about Comelit video, audio, gate, driveway, phone-answering, or in-unit-monitor systems in Putnam County — EMPTY
+
+### AI Overview — Comelit Intercom in Putnam
+
+- EMPTY — no Google AI Overview result was available for “comelit intercom Putnam.”
+
+- EMPTY — no Google AI Overview result was available for “comelit intercom cost Putnam.”
+
+- EMPTY — no AI Overview claim or cited source could be verified from the available research results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-putnam-county-ny
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-putnam-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-queens-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-dutchess-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-ulster-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-square-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-manhattan-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+
+## Dutchess, Dutchess — /comelit-intercom-dutchess-county (factory research, 2026-12-02)
+
+- A Dutchess County intercom-installation page identifies **Comelit** among the systems offered alongside Aiphone, ButterflyMX, 2N, Akuvox, DoorBird, and other commercial-grade platforms. It describes Comelit as a video-intercom system with smartphone support and scalable multi-unit configurations — https://www.abstractenterprisessecuritysystems.com/intercom-installation-dutchess-county-ny
+
+- The same page states that the service is intended for **building intercom use**, rather than consumer DIY doorbells, and lists outdoor-rated, commercial-grade installations — https://www.abstractenterprisessecuritysystems.com/intercom-installation-dutchess-county-ny
+
+- Local service coverage described for Dutchess includes **Poughkeepsie, Beacon, Fishkill, Wappingers Falls, Rhinebeck, Hyde Park, and other county communities** — https://www.abstractenterprisessecuritysystems.com/intercom-installation-dutchess-county-ny
+
+- A Hudson Valley service page associates local intercom work with **apartment complexes and offices along Route 9 and in Fishkill, mixed-use buildings on Main Street in Beacon, Hyde Park properties near Route 82, and Rhinebeck estates**. This is service-provider market positioning, not independently verified building-inventory data — https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+
+- A Dutchess repair page identifies **Comelit Ultra** as a multi-tenant system and **Comelit Mini** as a residential video-intercom system encountered in the county. It also lists Comelit Maxi, Icona, IPerCom, and Style among supported product families — https://www.abstractenterprisessecuritysystems.com/intercom-repair-dutchess-county
+
+- The repair page describes service situations including **single-family video intercoms, multi-tenant entry systems, gate telephone entry, IP/smart intercoms, commercial offices, and networked institutional systems**. These are provider-described service categories, not municipal statistics — https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley-ny
+
+- The page specifically names **Poughkeepsie city and college-related rentals near Vassar and Marist, Beacon mixed-use and arts-district properties, Rhinebeck and Millbrook estates, Hyde Park, Fishkill, Wappingers Falls, and rural eastern Dutchess** as distinct service contexts. No independent source confirming Comelit installations in each area was found — https://www.abstractenterprisessecuritysystems.com/intercom-repair-dutchess-county
+
+- The provider describes common repair targets including **lobby panels, apartment stations, electric strikes, release relays, transformers, riser pairs, door alignment, and network-connected intercom components**. The source does not establish that each component is Comelit-specific — https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-dutchess-county
+
+- A Dutchess co-op security page publishes provider-specific price ranges of **$1,200–$3,500 for video intercoms in four- to eight-unit buildings** and **$2,500–$8,000 and up for larger app-connected systems**. These are advertised estimates, not verified Comelit quotations or government data — https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-dutchess-county
+
+- The same page lists provider-specific repair estimates for apartment stations, release hardware, transformers, electric strikes, lobby panels, and riser pairs. It does not identify which estimates apply specifically to Comelit equipment — https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-dutchess-county
+
+- A property-management security page gives the same provider-specific installation ranges and frames the work around rental and multi-unit properties. No independent Dutchess property-management source was found in the gathered results — https://www.abstractenterprisessecuritysystems.com/property-management-security-dutchess-county
+
+- Access-control material for Dutchess describes intercoms as systems used with **CCTV, key-fob entry, elevator access control, alarm systems, and video door stations**. It does not identify Comelit-specific integrations — https://www.abstractenterprisessecuritysystems.com/access-control-installation-dutchess-county
+
+- A Dutchess smart-lock page describes intercom installation for **two- and three-family front doors and small apartment buildings**, including replacement of older buzzer and electric-strike systems from Poughkeepsie to Beacon. It does not state that the existing systems are Comelit — https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-dutchess-county
+
+- **HPD violations:** EMPTY.
+
+- **311 complaints:** EMPTY.
+
+- **DOB permits:** EMPTY.
+
+- **LPC or historic-district rules specifically affecting Comelit intercom work in Dutchess:** EMPTY.
+
+- **Dutchess local news about Comelit intercom:** EMPTY.
+
+- **Reddit discussions specifically asking about Comelit intercom in Dutchess:** EMPTY.
+
+- **Quora questions specifically asking about Comelit intercom in Dutchess:** EMPTY.
+
+- **Yelp complaints or praise specifically about Comelit intercom or comparable local intercom service:** EMPTY.
+
+- **Businesses or individual blocks independently documented as having Comelit systems:** EMPTY. The gathered provider pages mention areas and property types, but do not verify named businesses or specific blocks using Comelit.
+
+### Questions people ask — Comelit Intercom in Dutchess
+
+- EMPTY — PAA — EMPTY
+
+- EMPTY — PASF / related searches — EMPTY
+
+- EMPTY — AnswerThePublic — EMPTY
+
+- EMPTY — Bing — EMPTY
+
+- EMPTY — DuckDuckGo — EMPTY
+
+- EMPTY — Reddit — EMPTY
+
+- EMPTY — Quora — EMPTY
+
+- EMPTY — Yelp — EMPTY
+
+- No real Google, Bing, DuckDuckGo, Reddit, Quora, Yelp, or AnswerThePublic question set was available in the gathered results. The only directly retrieved Dutchess-specific Comelit material was service-provider content describing installation, repair, equipment families, property types, coverage areas, and advertised pricing — https://www.abstractenterprisessecuritysystems.com/intercom-installation-dutchess-county-ny
+
+### AI Overview — Comelit Intercom in Dutchess
+
+- **Google AI Overview for “comelit intercom Dutchess”:** EMPTY.
+
+- **Google AI Overview for “comelit intercom cost Dutchess”:** EMPTY.
+
+- No Google AI Overview claims or cited AI Overview sources were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-dutchess-county-ny
+- https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-dutchess-county-ny
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-dutchess-county
+- https://www.pbfences.com/automated-gates---access-control
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/condo-security-systems-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
+
+## Orange, Orange County — /comelit-intercom-orange-county (factory research, 2026-12-02)
+
+- A local Orange County intercom installer states that it installs **Comelit** alongside 2N, Akuvox, Aiphone, DoorBird, and ButterflyMX for commercial-grade building intercom work. https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
+
+- The local service page advertises on-site assessments and no monthly fees for intercom installation in Orange County. The result does not establish that every Comelit installation has no recurring cost; that depends on the system architecture and optional services. https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
+
+- A local repair page lists **Comelit Mini** as a possible replacement for a brownstone video-intercom monitor and gives a stated replacement range of **$300–$750**; this is a contractor’s estimate, not an independently verified Orange-specific market price. https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+
+- The same repair page lists Comelit among brands handled for single-apartment handset replacement, with a stated range of **$250–$600**. https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+
+- The page describes pre-war lobby-panel retrofits that may reuse an existing opening and wiring, with a stated range of **$1,500–$3,500**; it does not specifically identify a Comelit model or an Orange building. https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+
+- A stated range for a small building full intercom system serving **8–20 units** is **$4,500–$12,000**, including lobby equipment, handsets, power, and door release. The source does not say that this range is Comelit-specific. https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+
+- A stated range for a **25–60-unit IP system** is **$12,000–$28,000**; Comelit Ultra is listed among example platforms, but the figures are not independently verified. https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+
+- The local apartment-intercom page says installations commonly depend on the number of units, whether existing wiring can be retained, and whether occupants receive in-unit monitors or answer through phones. It gives a stated general starting point of **$1,200** and a broad range of **$1,200–$5,000+**. https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+
+- The local commercial-security page identifies intercom applications in **lobbies, medical suites, delivery doors, and gates**, including visitor video, directory calling, counter release, and logged entries. Comelit is listed among the brands used for entry work. https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-orange
+
+- A Hudson Valley repair page says its service area includes Orange County communities such as **Newburgh, Middletown, Monroe, Goshen, Warwick, Chester, Cornwall, New Windsor, Highland Falls, West Point, Tuxedo Park, Florida, and Pine Bush**. It lists Comelit repair for residential video, multi-tenant, IP/smart, commercial, school, and municipal intercom categories, but does not document a specific job in each community. https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+
+- The same page identifies Comelit Mini as a residential video-intercom type and Comelit Ultra as a multi-tenant building system; these are service-category descriptions from the contractor, not municipal records. https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+
+- A local smart-home page describes Comelit video intercoms for apartment-to-apartment, gate, and front-door applications and says they can be tied into smart-home doorbell scenes. https://www.abstractenterprisessecuritysystems.com/home-automation-installation-orange-county
+
+- A local equipment page lists Comelit video-intercom kits and access-control accessories for delivery to Orange County, but does not establish local inventory, installed examples, or model availability at a particular time. https://www.abstractenterprisessecuritysystems.com/equipment/video-intercoms-access-control
+
+- **HPD violations:** EMPTY. No real Orange, Orange County, New York HPD violation finding was available in the gathered results. New York City HPD is generally not an Orange County municipal agency, and no Orange-specific HPD record was found.
+
+- **311 complaints:** EMPTY. No Orange-specific 311 complaint concerning Comelit, apartment intercoms, door buzzers, access control, or video entry was found in the gathered results.
+
+- **DOB permits:** EMPTY. No Orange-specific building permit record concerning Comelit intercom installation, low-voltage entry wiring, or access-control work was found in the gathered results.
+
+- **LPC rules:** EMPTY. No Orange-specific Landmarks Preservation Commission rule or approval concerning Comelit intercom panels, façade penetrations, lobby alterations, or wiring was found in the gathered results.
+
+- **Local news:** EMPTY. No local-news report specifically discussing Comelit intercom installations, failures, disputes, or projects in Orange was found in the gathered results.
+
+- **Reddit:** EMPTY. No Reddit thread specifically asking about Comelit intercom in Orange or Orange County, New York was found in the gathered results.
+
+- **Quora:** EMPTY. No Quora question specifically asking about Comelit intercom in Orange or Orange County, New York was found in the gathered results.
+
+- **Yelp:** EMPTY. No Yelp complaint or praise specifically concerning Comelit intercom service near Orange, Orange County, New York was found in the gathered results.
+
+- **Businesses and blocks where it matters:** The gathered results identify broad use cases—apartment and multi-tenant buildings, lobbies, medical suites, delivery doors, gates, front doors, schools, municipal facilities, and commercial offices—but provide no verified Orange street, block, building, or business-specific Comelit installation. https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-orange
+
+- **Entry and wiring angle:** The available local service material indicates that the key field variables are existing wiring reuse, unit count, in-unit monitors versus phone answering, power supply, door-release hardware, lobby-panel condition, and whether the system is conventional or IP-based. https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+
+- **Cost angle:** The only gathered cost figures are contractor-published estimates and should be presented as indicative ranges rather than local fixed prices: approximately $250–$600 for a single handset replacement, $300–$750 for a monitor swap, $1,500–$3,500 for a pre-war lobby retrofit, $4,500–$12,000 for an 8–20-unit system, and $12,000–$28,000 for a 25–60-unit IP system. https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+
+### Questions people ask — Comelit Intercom in Orange
+
+- EMPTY — no verified Google People Also Ask question was captured in the available results — Google PAA — https://www.google.com/search?q=comelit+intercom+Orange+Orange+County+NY
+
+- EMPTY — no verified Google People Also Search For entry was captured in the available results — Google PASF — https://www.google.com/search?q=comelit+intercom+Orange+Orange+County+NY
+
+- EMPTY — no verified AnswerThePublic-style question fan-out was captured in the available results — AnswerThePublic — https://answerthepublic.com/
+
+- EMPTY — no verified Bing question result was captured in the available results — Bing — https://www.bing.com/search?q=comelit+intercom+Orange+Orange+County+NY
+
+- EMPTY — no verified DuckDuckGo question result was captured in the available results — DuckDuckGo — https://duckduckgo.com/?q=comelit+intercom+Orange+Orange+County+NY
+
+- EMPTY — no verified Reddit question was captured in the available results — Reddit — https://www.reddit.com/search/?q=comelit%20intercom%20Orange%20Orange%20County%20NY
+
+- EMPTY — no verified Quora question was captured in the available results — Quora — https://www.quora.com/search?q=comelit%20intercom%20Orange%20Orange%20County%20NY
+
+- EMPTY — no verified Yelp complaint or praise was captured in the available results — Yelp — https://www.yelp.com/search?find_desc=intercom+installation&find_loc=Orange%2C+NY
+
+- “What does Comelit intercom installation cost?” — inferred from a local contractor’s published cost material, not captured as a verified search-engine question — local contractor cost page — https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+
+- “Can existing apartment intercom wiring be reused?” — inferred from the contractor’s stated emphasis on whether existing wiring can be retained, not captured as a verified PAA/PASF question — local contractor apartment-intercom page — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+
+- “Should tenants use in-unit monitors or answer on their phones?” — inferred from the contractor’s stated installation variables, not captured as a verified search-engine question — local contractor apartment-intercom page — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+
+- “Does Comelit work for gates and front doors?” — inferred from the listed applications, not captured as a verified search-engine question — local contractor smart-home page — https://www.abstractenterprisessecuritysystems.com/home-automation-installation-orange-county
+
+### AI Overview — Comelit Intercom in Orange
+
+- EMPTY — no Google AI Overview output or cited AI Overview source was available in the gathered results for “comelit intercom Orange.”
+
+- EMPTY — no Google AI Overview output or cited AI Overview source was available in the gathered results for “comelit intercom cost Orange County.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-orange-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-orange
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-orange-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-manhattan-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-belmont-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-queens-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-dutchess-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/equipment/video-intercoms-access-control
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-county-ny
