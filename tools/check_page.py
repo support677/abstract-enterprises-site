@@ -432,7 +432,19 @@ PRICE_PAGES = {
     "cctv-installation": "security-camera-pricing",       # DAILY-RUN: same prices as the camera pages
     "condo-security-camera-installation": "security-camera-pricing",  # Nov 25 2026: camera-by-audience silo, area camera prices
     "co-op-security-camera-installation": "security-camera-pricing",  # Nov 25 2026: camera-by-audience silo, area camera prices
+    # Dec 2 2026: services whose area price pages already exist (prices Anwar set, already published).
+    "tv-installation": "tv-mounting-prices",
+    "structured-cabling-installation": "structured-cabling-pricing",
+    "solar-surveillance-trailer": "solar-surveillance-trailer-pricing",
+    # Dec 2 2026: camera installation by property type / brand without its own price pages = area camera prices
+    **{s: "security-camera-pricing" for s in (
+        "residential-security-camera-installation", "commercial-security-camera-installation",
+        "apartment-building-security-camera-installation", "warehouse-security-camera-installation",
+        "school-security-camera-installation", "construction-site-security-camera-installation",
+        "parking-lot-camera-installation", "security-cameras", "dahua-camera-installation",
+        "hikvision-security-camera-installation")},
 }
+# Brand camera silos (<brand>-camera-installation) use their own <silo>-prices-<area> pages automatically.
 # Services with no price page: {silo: {area: starting price}} - ONLY numbers Anwar has set.
 # Nov 25 2026 (Anwar): the co-op / condo / property-management / apartment-building audience hubs,
 # the two board guides and every intercom / access-control brand page start at the $250 service call
@@ -449,6 +461,38 @@ START_PRICES = {s: {a: 250 for a in (
     "nyc", "manhattan", "brooklyn", "queens", "bronx", "staten-island", "long-island", "hudson-valley",
     "nassau-county", "suffolk-county", "westchester-county", "rockland-county", "orange-county",
     "putnam-county", "dutchess-county", "ulster-county")} for s in _SERVICE_CALL_SILOS}
+# Dec 2 2026 (Anwar): camera repair and camera-app support/setup start at ONE HOUR of the area's labor rate
+# (the 3-hour minimum broken down to the first hour). Area hourly rates from Airtable Labor Rates; a hub
+# starts at its lowest area. NVR installation starts at $550 everywhere (his cheapest NVR job).
+AREA_HOURLY = {"brooklyn": 195, "queens": 195, "bronx": 225, "staten-island": 225, "manhattan": 265,
+               "nassau-county": 225, "suffolk-county": 250, "westchester-county": 235, "rockland-county": 235,
+               "orange-county": 250, "putnam-county": 250, "dutchess-county": 275, "ulster-county": 275,
+               "nyc": 195, "long-island": 225, "hudson-valley": 235}
+for _s in ("security-camera-repair", "dmss-app-support-repair", "hik-connect-app-support-repair",
+           "guarding-vision-app-support-repair", "super-live-plus-app-support-repair", "smart-pss-support-setup"):
+    START_PRICES[_s] = dict(AREA_HOURLY)
+START_PRICES["nvr-installation"] = {a: 550 for a in AREA_HOURLY}
+# Dec 2 2026 (Anwar): every other service starts with an assessment visit at ONE HOUR of the area rate, credited
+# toward the scope of work. Services that already have a visit price Anwar set keep it:
+#   alarm / intercom / door buzzer / access control = the area intercom-alarm service call (Airtable Labor Rates),
+#   elevator access control = $1,500 per car (Level 1), Sonos = $250 visit ($400 Manhattan).
+SERVICE_CALL_INTERCOM = {"brooklyn": 250, "queens": 250, "bronx": 290, "staten-island": 290, "manhattan": 340,
+                         "nassau-county": 290, "suffolk-county": 320, "westchester-county": 300,
+                         "rockland-county": 300, "orange-county": 320, "putnam-county": 320,
+                         "dutchess-county": 355, "ulster-county": 355, "nyc": 250, "long-island": 290,
+                         "hudson-valley": 300}
+for _s in ("security-camera-maintenance", "dvr-upgrade", "doorbell-camera-installation",
+           "floodlight-camera-installation", "wireless-camera-installation", "cat6-installation", "cat6-repair",
+           "network-cable-repair", "network-installation", "fiber-optic-installation", "low-voltage-installation",
+           "av-sound-installation", "soundbar-installation", "video-wall-installation", "home-automation",
+           "home-automation-installation", "smart-lock-installation"):
+    START_PRICES.setdefault(_s, dict(AREA_HOURLY))
+for _s in ("alarm-installation", "burglar-alarm-installation", "home-security-system-installation",
+           "commercial-security-systems", "intercom-installation", "intercom-repair", "apartment-intercom-system",
+           "door-buzzer-installation", "door-buzzer-repair", "access-control-installation"):
+    START_PRICES.setdefault(_s, dict(SERVICE_CALL_INTERCOM))
+START_PRICES.setdefault("elevator-access-control-installation", {a: 1500 for a in AREA_HOURLY})
+START_PRICES.setdefault("sonos-installation", {a: (400 if a == "manhattan" else 250) for a in AREA_HOURLY})
 # Starting prices Anwar set that the price page doesn't show yet. They win over the price page.
 #   Brooklyn $950 (Anwar, Nov 19 2026). security-camera-pricing-brooklyn.html still starts at $850
 #   (A Series) until he decides on the A Series. Remove this line once that page starts at $950.
@@ -466,7 +510,7 @@ def _models_min(path):
         return None
     m = re.search(r"var\s+MODELS\s*=\s*(\[.*?\]);", raw, re.S)
     if not m:
-        return None
+        return _schema_min(raw)
     try:
         prices = [x.get("price") for x in json.loads(m.group(1)) if isinstance(x, dict)]
     except ValueError:
@@ -475,11 +519,32 @@ def _models_min(path):
     return min(prices) if prices else None
 
 
+def _schema_min(raw):
+    """Dec 2 2026: price pages without a MODELS list (brand, TV, cabling, trailer pages). Starting price =
+    MIN_JOB if the page sets one, else AggregateOffer lowPrice, else the lowest Offer price in its schema."""
+    m = re.search(r"var\s+MIN_JOB\s*=\s*(\d+(?:\.\d+)?)", raw)
+    if m:
+        return int(float(m.group(1)))
+    vals = []
+    for blk in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', raw, re.S):
+        low = re.findall(r'"lowPrice"\s*:\s*"?(\d+(?:\.\d+)?)', blk)
+        if low:
+            vals += [float(x) for x in low]
+            continue
+        vals += [float(x) for x in re.findall(r'"price"\s*:\s*"?(\d+(?:\.\d+)?)', blk)]
+    vals = [v for v in vals if v > 0]
+    return int(min(vals)) if vals else None
+
+
 def start_price(root, silo, area):
     """(price, source) or (None, reason). Never guesses a number."""
     if silo in START_PRICES and area in START_PRICES[silo]:
         return int(START_PRICES[silo][area]), "START_PRICES (set by Anwar)"
     prefix = PRICE_PAGES.get(silo)
+    if not prefix and silo.endswith(("-prices", "-pricing")):
+        prefix = silo                      # a price page's starting price is its own lowest price (Dec 2 2026)
+    if not prefix and os.path.exists(os.path.join(root, f"{silo}-prices-brooklyn.html")):
+        prefix = f"{silo}-prices"          # brand camera silos (Dec 2 2026)
     if not prefix:
         return None, (f"no price page is mapped for silo '{silo}' - get the starting price from Anwar "
                       f"and add it to START_PRICES (or map its price page in PRICE_PAGES)")
@@ -537,7 +602,7 @@ def check_ai_search(root, slug, silo, area, kind, page, nodes, local, text, path
         nb = re.sub(r"-(%s)-ny$" % "|".join(BOROUGHS), "", slug[len(silo) + 1:]).replace("-", " ")
         aliases = tuple(aliases) + (nb,)
     canonical = f"{DOMAIN}/{slug}"
-    priced = not silo.startswith(NO_PRICE_SILOS)
+    priced = not silo.startswith(NO_PRICE_SILOS) and not silo.endswith("-jobs")   # job listings carry no price (Dec 2 2026)
     price, source = start_price(root, silo, area) if priced else (None, "")
     if priced and price is None:
         fail(f"starting price unknown: {source}")
