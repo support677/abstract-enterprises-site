@@ -1,0 +1,18 @@
+{
+ "comelit-intercom-staten-island": {
+  "B": "claude",
+  "A": "deepseek/deepseek-v4.1-flash"
+ },
+ "apartment-building-security-systems-suffolk-county": {
+  "A": "claude",
+  "B": "deepseek/deepseek-v4.1-flash"
+ },
+ "aiphone-intercom-staten-island": {
+  "B": "claude",
+  "A": "deepseek/deepseek-v4.1-flash"
+ },
+ "apartment-building-security-systems-westchester-county": {
+  "B": "claude",
+  "A": "deepseek/deepseek-v4.1-flash"
+ }
+}
