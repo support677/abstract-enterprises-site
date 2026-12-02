@@ -4,7 +4,7 @@
   "Brooklyn": [
    "Bath Beach",
    "Bay Ridge",
-   "Bedford",
+   "Bedford-Stuyvesant",
    "Bensonhurst",
    "Bergen Beach",
    "Boerum Hill",
@@ -56,7 +56,6 @@
    "South Williamsburg",
    "Spring Creek",
    "Starrett City",
-   "Stuyvesant",
    "Sunset Park",
    "Williamsburg",
    "Windsor Terrace",
@@ -74,7 +73,7 @@
    "Claremont",
    "Claremont Village",
    "Clason Point",
-   "Co",
+   "Co-op City",
    "Concourse",
    "Concourse Village",
    "Country Club",
@@ -117,8 +116,7 @@
    "West Farms",
    "Westchester Square",
    "Williamsbridge",
-   "Woodlawn",
-   "op City"
+   "Woodlawn"
   ],
   "Manhattan": [
    "Battery Park City",
