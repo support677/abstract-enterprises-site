@@ -436,6 +436,13 @@ PRICE_PAGES = {
     "tv-installation": "tv-mounting-prices",
     "structured-cabling-installation": "structured-cabling-pricing",
     "solar-surveillance-trailer": "solar-surveillance-trailer-pricing",
+    # Dec 2 2026: camera installation by property type / brand without its own price pages = area camera prices
+    **{s: "security-camera-pricing" for s in (
+        "residential-security-camera-installation", "commercial-security-camera-installation",
+        "apartment-building-security-camera-installation", "warehouse-security-camera-installation",
+        "school-security-camera-installation", "construction-site-security-camera-installation",
+        "parking-lot-camera-installation", "security-cameras", "dahua-camera-installation",
+        "hikvision-security-camera-installation")},
 }
 # Brand camera silos (<brand>-camera-installation) use their own <silo>-prices-<area> pages automatically.
 # Services with no price page: {silo: {area: starting price}} - ONLY numbers Anwar has set.
@@ -465,6 +472,27 @@ for _s in ("security-camera-repair", "dmss-app-support-repair", "hik-connect-app
            "guarding-vision-app-support-repair", "super-live-plus-app-support-repair", "smart-pss-support-setup"):
     START_PRICES[_s] = dict(AREA_HOURLY)
 START_PRICES["nvr-installation"] = {a: 550 for a in AREA_HOURLY}
+# Dec 2 2026 (Anwar): every other service starts with an assessment visit at ONE HOUR of the area rate, credited
+# toward the scope of work. Services that already have a visit price Anwar set keep it:
+#   alarm / intercom / door buzzer / access control = the area intercom-alarm service call (Airtable Labor Rates),
+#   elevator access control = $1,500 per car (Level 1), Sonos = $250 visit ($400 Manhattan).
+SERVICE_CALL_INTERCOM = {"brooklyn": 250, "queens": 250, "bronx": 290, "staten-island": 290, "manhattan": 340,
+                         "nassau-county": 290, "suffolk-county": 320, "westchester-county": 300,
+                         "rockland-county": 300, "orange-county": 320, "putnam-county": 320,
+                         "dutchess-county": 355, "ulster-county": 355, "nyc": 250, "long-island": 290,
+                         "hudson-valley": 300}
+for _s in ("security-camera-maintenance", "dvr-upgrade", "doorbell-camera-installation",
+           "floodlight-camera-installation", "wireless-camera-installation", "cat6-installation", "cat6-repair",
+           "network-cable-repair", "network-installation", "fiber-optic-installation", "low-voltage-installation",
+           "av-sound-installation", "soundbar-installation", "video-wall-installation", "home-automation",
+           "home-automation-installation", "smart-lock-installation"):
+    START_PRICES.setdefault(_s, dict(AREA_HOURLY))
+for _s in ("alarm-installation", "burglar-alarm-installation", "home-security-system-installation",
+           "commercial-security-systems", "intercom-installation", "intercom-repair", "apartment-intercom-system",
+           "door-buzzer-installation", "door-buzzer-repair", "access-control-installation"):
+    START_PRICES.setdefault(_s, dict(SERVICE_CALL_INTERCOM))
+START_PRICES.setdefault("elevator-access-control-installation", {a: 1500 for a in AREA_HOURLY})
+START_PRICES.setdefault("sonos-installation", {a: (400 if a == "manhattan" else 250) for a in AREA_HOURLY})
 # Starting prices Anwar set that the price page doesn't show yet. They win over the price page.
 #   Brooklyn $950 (Anwar, Nov 19 2026). security-camera-pricing-brooklyn.html still starts at $850
 #   (A Series) until he decides on the A Series. Remove this line once that page starts at $950.
