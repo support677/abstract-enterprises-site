@@ -388,7 +388,7 @@ LIVE | door-buzzer-repair-borough-park-brooklyn-ny | Door Buzzer Repair | Boroug
 REBUILD | door-buzzer-repair-cadman-plaza-brooklyn-ny | Door Buzzer Repair | Cadman Plaza, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-canarsie-brooklyn-ny | Door Buzzer Repair | Canarsie, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-city-line-brooklyn-ny | Door Buzzer Repair | City Line, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-02T21:21Z factory REBUILD | door-buzzer-repair-clinton-hill-brooklyn-ny | Door Buzzer Repair | Clinton Hill, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-clinton-hill-brooklyn-ny | Door Buzzer Repair | Clinton Hill, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-02T21:21Z factory REBUILD | door-buzzer-repair-columbia-street-waterfront-brooklyn-ny | Door Buzzer Repair | Columbia Street Waterfront, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-crown-heights-brooklyn-ny | Door Buzzer Repair | Crown Heights, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-ditmas-park-brooklyn-ny | Door Buzzer Repair | Ditmas Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -568,7 +568,7 @@ LIVE | comelit-intercom-westchester-county | Comelit Intercom | Westchester | up
 LIVE | comelit-intercom-rockland-county | Comelit Intercom | Rockland | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | comelit-intercom-orange-county | Comelit Intercom | Orange | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | comelit-intercom-putnam-county | Comelit Intercom | Putnam | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-02T21:21Z factory | comelit-intercom-dutchess-county | Comelit Intercom | Dutchess | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | comelit-intercom-dutchess-county | Comelit Intercom | Dutchess | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | comelit-intercom-ulster-county | Comelit Intercom | Ulster | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | aiphone-intercom-nyc | Aiphone Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | aiphone-intercom-manhattan | Aiphone Intercom | Manhattan | up /aiphone-intercom-nyc | (929) 560-0737 | GBP Bronx
