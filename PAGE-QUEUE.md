@@ -1394,37 +1394,37 @@ LIVE | tv-installation-wyckoff-heights-brooklyn-ny | TV Installation | Wyckoff H
 REBUILD | tv-installation-kingsbridge-heights-bronx-ny | TV Installation Kingsbridge | Heights, Bronx | up /tv-installation-kingsbridge-bronx-ny | (646) 490-0629 | GBP Bronx
 
 # REBUILD batch 2026-10-25 (factory): template clones (20%+ phrase overlap with a sibling) that do NOT rank top-20 for their own title keyword (Firecrawl, NYC). Pages that rank were left alone per Anwar.
-LIVE | access-control-installation-bath-beach-brooklyn-ny | Access Control Installation | Bath Beach, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-bath-beach-brooklyn-ny | Access Control Installation | Bath Beach, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-bathgate-bronx-ny | Access Control Installation | Bathgate, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | access-control-installation-baychester-bronx-ny | Access Control Installation | Baychester, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-bedford-stuyvesant-brooklyn-ny | Access Control Installation | Bedford Stuyvesant, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-bedford-stuyvesant-brooklyn-ny | Access Control Installation | Bedford Stuyvesant, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-belmont-bronx-ny | Access Control Installation | Belmont, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-bergen-beach-brooklyn-ny | Access Control Installation | Bergen Beach, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-borough-park-brooklyn-ny | Access Control Installation | Borough Park, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-bergen-beach-brooklyn-ny | Access Control Installation | Bergen Beach, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-borough-park-brooklyn-ny | Access Control Installation | Borough Park, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-bronxdale-bronx-ny | Access Control Installation | Bronxdale, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-brooklyn-chinatown-brooklyn-ny | Access Control Installation | Brooklyn Chinatown, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-brooklyn-heights-brooklyn-ny | Access Control Installation | Brooklyn Heights, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-brooklyn-chinatown-brooklyn-ny | Access Control Installation | Brooklyn Chinatown, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-brooklyn-heights-brooklyn-ny | Access Control Installation | Brooklyn Heights, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-bruckner-bronx-ny | Access Control Installation | Bruckner, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-bushwick-brooklyn-ny | Access Control Installation | Bushwick, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-carroll-gardens-brooklyn-ny | Access Control Installation | Carroll Gardens, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-bushwick-brooklyn-ny | Access Control Installation | Bushwick, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-carroll-gardens-brooklyn-ny | Access Control Installation | Carroll Gardens, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-castle-hill-bronx-ny | Access Control Installation | Castle Hill, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-clinton-hill-brooklyn-ny | Access Control Installation | Clinton Hill, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-clinton-hill-brooklyn-ny | Access Control Installation | Clinton Hill, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-co-op-city-bronx-ny | Access Control Installation | Co Op City, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-columbia-street-waterfront-brooklyn-ny | Access Control Installation | Columbia Street Waterfront, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-columbia-street-waterfront-brooklyn-ny | Access Control Installation | Columbia Street Waterfront, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-concourse-bronx-ny | Access Control Installation | Concourse, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-coney-island-brooklyn-ny | Access Control Installation | Coney Island, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-crown-heights-brooklyn-ny | Access Control Installation | Crown Heights, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-ditmas-park-brooklyn-ny | Access Control Installation | Ditmas Park, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-downtown-brooklyn-ny | Access Control Installation | Downtown, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-east-flatbush-brooklyn-ny | Access Control Installation | East Flatbush, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-east-new-york-brooklyn-ny | Access Control Installation | East New York, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-coney-island-brooklyn-ny | Access Control Installation | Coney Island, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-crown-heights-brooklyn-ny | Access Control Installation | Crown Heights, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-ditmas-park-brooklyn-ny | Access Control Installation | Ditmas Park, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-downtown-brooklyn-ny | Access Control Installation | Downtown, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-east-flatbush-brooklyn-ny | Access Control Installation | East Flatbush, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-east-new-york-brooklyn-ny | Access Control Installation | East New York, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-east-tremont-bronx-ny | Access Control Installation | East Tremont, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-east-williamsburg-brooklyn-ny | Access Control Installation | East Williamsburg, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-east-williamsburg-brooklyn-ny | Access Control Installation | East Williamsburg, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-edgewater-park-bronx-ny | Access Control Installation | Edgewater Park, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | access-control-installation-fairmount-bronx-ny | Access Control Installation | Fairmount, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-flatbush-brooklyn-ny | Access Control Installation | Flatbush, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-flatlands-brooklyn-ny | Access Control Installation | Flatlands, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-fort-greene-brooklyn-ny | Access Control Installation | Fort Greene, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-flatbush-brooklyn-ny | Access Control Installation | Flatbush, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-flatlands-brooklyn-ny | Access Control Installation | Flatlands, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-fort-greene-brooklyn-ny | Access Control Installation | Fort Greene, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-foxhurst-bronx-ny | Access Control Installation | Foxhurst, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | access-control-installation-gerritsen-beach-brooklyn-ny | Access Control Installation | Gerritsen Beach, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | access-control-installation-gravesend-brooklyn-ny | Access Control Installation | Gravesend, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn

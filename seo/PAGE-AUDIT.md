@@ -1,0 +1,170 @@
+# Blueprint audit (2026-12-02 11:59 UTC)
+
+Checked so far: 300 of 3,167 service pages (sweep position 300).
+Pass the full blueprint check: 10. Fail: 290.
+Sent back to the factory for a rebuild this run: 20 (access-control-installation-bath-beach-brooklyn-ny, access-control-installation-bedford-stuyvesant-brooklyn-ny, access-control-installation-bergen-beach-brooklyn-ny, access-control-installation-borough-park-brooklyn-ny, access-control-installation-brooklyn-chinatown-brooklyn-ny, access-control-installation-brooklyn-heights-brooklyn-ny, access-control-installation-bushwick-brooklyn-ny, access-control-installation-carroll-gardens-brooklyn-ny, access-control-installation-clinton-hill-brooklyn-ny, access-control-installation-columbia-street-waterfront-brooklyn-ny...)
+
+## Most common failures
+
+- 290 pages: missing <meta> twitter:image
+- 284 pages: missing <meta> twitter:card
+- 284 pages: missing <meta> twitter:description
+- 284 pages: missing <meta> twitter:title
+- 284 pages: no visible X date
+- 265 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
+- 250 pages: missing <meta> og:description
+- 239 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
+- 239 pages: rating N / N not shown in visible text
+- 239 pages: schema AggregateRating is not ratingValue N / reviewCount N
+- 157 pages: N /api/contact forms (hero + detail required)
+- 157 pages: N figure images (exactly N required)
+- 157 pages: no HowTo schema
+- 157 pages: rendered word count N (required N-N)
+- 152 pages: no dateModified in schema
+- 151 pages: Service schema: no offers (Offer with the area's starting price)
+- 151 pages: missing <meta> og:image
+- 151 pages: missing <meta> og:type
+- 151 pages: no BreadcrumbList schema
+- 151 pages: no visible FAQ (.faq-question / .faq-answer)
+- 135 pages: missing <meta> og:title
+- 135 pages: missing <meta> og:url
+- 115 pages: meta description is N chars (required N-N)
+- 102 pages: no Service schema
+- 95 pages: hf: landing_page is None (required X, extensionless)
+
+## Failing pages with no factory queue line (134) - need a queue line before the factory can rebuild them
+
+- access-control-installation-allerton-bronx-ny
+- access-control-installation-beverley-square-brooklyn-ny
+- access-control-installation-bronx
+- access-control-installation-bronx-river-bronx-ny
+- access-control-installation-bronxwood-bronx-ny
+- access-control-installation-brooklyn
+- access-control-installation-brooklyn-navy-yard-brooklyn-ny
+- access-control-installation-brownsville-brooklyn-ny
+- access-control-installation-cadman-plaza-brooklyn-ny
+- access-control-installation-canarsie-brooklyn-ny
+- access-control-installation-city-island-bronx-ny
+- access-control-installation-claremont-bronx-ny
+- access-control-installation-crotona-park-east-bronx-ny
+- access-control-installation-cypress-hills-brooklyn-ny
+- access-control-installation-dutchess-county
+- access-control-installation-dyker-heights-brooklyn-ny
+- access-control-installation-fiske-terrace-brooklyn-ny
+- access-control-installation-fordham-bronx-ny
+- access-control-installation-fort-hamilton-brooklyn-ny
+- access-control-installation-highbridge-bronx-ny
+- access-control-installation-highland-park-brooklyn-ny
+- access-control-installation-hudson-valley
+- access-control-installation-hunts-point-bronx-ny
+- access-control-installation-jerome-park-bronx-ny
+- access-control-installation-kingsbridge-bronx-ny
+- access-control-installation-locust-point-bronx-ny
+- access-control-installation-long-island
+- access-control-installation-manhattan
+- access-control-installation-mapleton-brooklyn-ny
+- access-control-installation-morrisania-bronx-ny
+- access-control-installation-mount-eden-bronx-ny
+- access-control-installation-nassau-county
+- access-control-installation-new-lots-brooklyn-ny
+- access-control-installation-norwood-bronx-ny
+- access-control-installation-nyc
+- access-control-installation-orange-county
+- access-control-installation-port-morris-bronx-ny
+- access-control-installation-prospect-heights-brooklyn-ny
+- access-control-installation-putnam-county
+- access-control-installation-queens
+- access-control-installation-remsen-village-brooklyn-ny
+- access-control-installation-rockland-county
+- access-control-installation-sea-gate-brooklyn-ny
+- access-control-installation-spring-creek-brooklyn-ny
+- access-control-installation-spuyten-duyvil-bronx-ny
+- access-control-installation-staten-island
+- access-control-installation-suffolk-county
+- access-control-installation-sunset-park-brooklyn-ny
+- access-control-installation-the-hub-bronx-ny
+- access-control-installation-ulster-county
+- access-control-installation-unionport-bronx-ny
+- access-control-installation-university-heights-bronx-ny
+- access-control-installation-van-cortlandt-village-bronx-ny
+- access-control-installation-van-nest-bronx-ny
+- access-control-installation-vinegar-hill-brooklyn-ny
+- access-control-installation-wakefield-bronx-ny
+- access-control-installation-westchester-county
+- access-control-installation-wingate-brooklyn-ny
+- access-control-installation-woodlawn-heights-bronx-ny
+- access-control-installation-woodstock-bronx-ny
+- access-control-installation-wyckoff-heights-brooklyn-ny
+- access-control-technician-jobs-bronx
+- access-control-technician-jobs-brooklyn
+- access-control-technician-jobs-manhattan
+- access-control-technician-jobs-nyc
+- access-control-technician-jobs-queens
+- access-control-technician-jobs-staten-island
+- alarm-com-camera-installation-prices-bronx
+- alarm-com-camera-installation-prices-brooklyn
+- alarm-com-camera-installation-prices-dutchess-county
+- alarm-com-camera-installation-prices-hudson-valley
+- alarm-com-camera-installation-prices-long-island
+- alarm-com-camera-installation-prices-manhattan
+- alarm-com-camera-installation-prices-nassau-county
+- alarm-com-camera-installation-prices-nyc
+- alarm-com-camera-installation-prices-orange-county
+- alarm-com-camera-installation-prices-putnam-county
+- alarm-com-camera-installation-prices-queens
+- alarm-com-camera-installation-prices-rockland-county
+- alarm-com-camera-installation-prices-staten-island
+- alarm-com-camera-installation-prices-suffolk-county
+- alarm-com-camera-installation-prices-ulster-county
+- alarm-com-camera-installation-prices-westchester-county
+- alarm-installation-allerton-bronx-ny
+- alarm-installation-bathgate-bronx-ny
+- alarm-installation-baychester-bronx-ny
+- alarm-installation-belmont-bronx-ny
+- alarm-installation-bensonhurst-brooklyn-ny
+- alarm-installation-bronx
+- alarm-installation-bronx-river-bronx-ny
+- alarm-installation-bronxdale-bronx-ny
+- alarm-installation-bronxwood-bronx-ny
+- alarm-installation-brooklyn
+- alarm-installation-castle-hill-bronx-ny
+- alarm-installation-city-island-bronx-ny
+- alarm-installation-claremont-bronx-ny
+- alarm-installation-clason-point-bronx-ny
+- alarm-installation-co-op-city-bronx-ny
+- alarm-installation-concourse-bronx-ny
+- alarm-installation-country-club-bronx-ny
+- alarm-installation-crotona-park-east-bronx-ny
+- alarm-installation-ditmas-park-brooklyn-ny
+- alarm-installation-dumbo-brooklyn-ny
+- alarm-installation-dutchess-county
+- alarm-installation-eastchester-bronx-ny
+- alarm-installation-edenwald-bronx-ny
+- alarm-installation-edgewater-park-bronx-ny
+- alarm-installation-fairmount-bronx-ny
+- alarm-installation-fieldston-bronx-ny
+- alarm-installation-fordham-bronx-ny
+- alarm-installation-foxhurst-bronx-ny
+- alarm-installation-greenpoint-brooklyn-ny
+- alarm-installation-harding-park-bronx-ny
+- alarm-installation-highbridge-bronx-ny
+- alarm-installation-hudson-hill-bronx-ny
+- alarm-installation-hudson-valley
+- alarm-installation-hunts-point-bronx-ny
+- alarm-installation-indian-village-bronx-ny
+- alarm-installation-jerome-park-bronx-ny
+- alarm-installation-kingsbridge-bronx-ny
+- alarm-installation-kingsbridge-heights-bronx-ny
+- alarm-installation-laconia-bronx-ny
+- alarm-installation-long-island
+- alarm-installation-longwood-bronx-ny
+- alarm-installation-manhattan
+- alarm-installation-melrose-bronx-ny
+- alarm-installation-mill-basin-brooklyn-ny
+- alarm-installation-morris-heights-bronx-ny
+- alarm-installation-morris-park-bronx-ny
+- alarm-installation-morrisania-bronx-ny
+- alarm-installation-mott-haven-bronx-ny
+- alarm-installation-mount-eden-bronx-ny
+- alarm-installation-mount-hope-bronx-ny
+- alarm-installation-nassau-county
