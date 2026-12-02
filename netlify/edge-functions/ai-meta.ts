@@ -75,7 +75,7 @@ function buildTags(html: string, head: string, reqUrl: URL): string {
   const tw = (n: string, v: string) => {
     if (v && !has(new RegExp(`name=["']twitter:${n}["']`, "i"))) out.push(`<meta name="twitter:${n}" content="${esc(v)}">`);
   };
-  og("type", reqUrl.pathname === "/" ? "website" : "article");
+  og("type", "website");   // site rule (tools/check_page.py): og:type is always "website"
   og("site_name", NAME);
   og("locale", "en_US");
   og("title", title);
