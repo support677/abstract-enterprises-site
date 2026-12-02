@@ -141,3 +141,31 @@ Images (11, claimed in scratchpad img-claims.txt): see report. No real Comelit j
 
 ### Prices used (all already on site: door-buzzer-repair-bronx-new-york)
 - $250 service call with diagnosis; apartment station $250-$525; door release relay/button $250-$475; 24V transformer $325-$650; amplifier $450-$900; strike + alignment $450-$950; lobby panel repair/faceplate $650-$1,800; riser pair repair/re-termination $850-$2,400. Installation = written quote after site visit.
+
+## Staten Island, Staten Island — /comelit-intercom-staten-island (factory research, 2026-12-02)
+
+- 83 percent of Staten Island's housing units are in one- or two-family homes; the borough holds about 5 percent of the city's units; only 16 percent of its units are studios or one-bedrooms — https://chpcny.org/visualization/housing-stock-visualization/
+- R3/R3X zoning on the South Shore, Mid-Island and much of the East Shore permits two-family attached, semi-attached and detached homes; up-and-down and side-by-side two-families common in Great Kills, Eltingville, New Dorp/Dongan Hills; older detached and converted Victorians on the North Shore (St. George, Stapleton) (brokerage blog citing CHPC/NYCHVS 2023; homeownership 66.6% vs 32.5% citywide) — https://prodigyre.com/blog/the-two-family-wealth-engine-how-staten-islands-most-common-home-type-built-middle-class-wealth
+- HPD violations whose description contains INTERCOM, Staten Island, inspection date in 2025: 24 total (class A 4, class B 20, no class C); by ZIP 10301 6, 10306 6, 10305 4, 10302 3, 10304 3, 10310 2 (Bronx same query: 1,619) — NYC Open Data wvxf-dwi5, queried 2026-12-02 — https://data.cityofnewyork.us/resource/wvxf-dwi5.json
+- 311 lists "Doorbells, buzzers, or intercoms that are broken or missing" as an apartment-maintenance and a public-area complaint — https://portal.311.nyc.gov/article/?kanumber=KA-01074
+- Multiple Dwelling Law: buildings built or converted after 1968 with 8+ units need a two-way voice intercom from the front door to each apartment; co-op has legal obligation to repair or replace; remedies include written demand, 311 complaint, HP proceeding (Habitat, Feb 2024) — https://habitatmag.com/Publication-Content/Building-Operations/2024/February-2024/A-Working-Intercom-Isn-t-an-Amenity.-It-s-Required-by-Law
+- MDL §50-a and NYC Building Code §1010.4.4 details already in Bronx section above (8+ units, main entrance lobby door).
+- LPC Staten Island historic districts: St. George/New Brighton, St. Paul's Avenue–Stapleton Heights, NYC Farm Colony–Seaview Hospital — https://www.nyc.gov/site/lpc/designations/historic-district-staten-island.page
+- St. George/New Brighton Historic District designated July 19, 1994; New Brighton planned from 1834; Shingle, Colonial Revival, Italianate homes, several by Edward Alfred Sargent — https://hdc.org/buildings/st-georgenew-brighton-historic-district/
+- Hurricane Sandy: 23 storm deaths on Staten Island, all but one on the East and South Shores; more than 11,700 buildings in inundated areas; 1- and 2-family homes are 84% of East/South Shore housing units — https://www.nyc.gov/site/sirr/rebuilding/east-and-south-shore-staten-island.page
+- Comelit USA site product categories: Entry Panels, Intercoms, Access Control (PAC), CCTV, Emergency Panels, Security Kits, Concierge Phones, Comelit Connect LTE; Resident App and Professional App; case studies Downtown Brooklyn (35-story, 1,098 units) and Parkchester — https://comelitgroupusa.com/
+- Comelit Resident App: answer calls anywhere, PIN/QR virtual keys scanned at the audio/video module, Alexa/Google Home door unlock, elevator call, missed-call video recordings; "integrates directly with Comelit video intercom and entry panels" — https://comelitgroupusa.com/products/resident-app/
+- Comelit product families, Simplebus2 2-wire and ViP facts and PSU part numbers: see Bronx section (General Catalog 2023) — https://comelitgroupusa.com/wp-content/uploads/2023/04/General-Catalog-2023.pdf
+- No Staten Island Comelit case study, news story or installed-building list found; no Staten Island Reddit thread on Comelit found — none stated on page.
+
+### Questions people ask — Comelit Intercom in Staten Island
+- Can a battery video doorbell go on top of the old intercom, or does the old intercom have to come off? — Brownstoner forum (multi-family house) — https://www.brownstoner.com/forum/general-discussion/video-doorbell-for-upper-levels-of-multi-fam-brownstone
+- How do I get my building's Comelit intercom to notify my phone and open the door remotely? — Home Assistant community — https://community.home-assistant.io/t/remote-building-door-entry-system-help/341128
+- Does a Ring Intercom work with a Comelit 6721W handset? — Ring community — https://community.ring.com/conversations/ringintercom/ring-intercom-doesnt-works-with-comelit-6721w/67854e56cd78e02bba9c32c1
+- Why won't the Comelit app connect / reconnect? — scos.co.uk troubleshooting index — https://scos.co.uk/troubleshooting/comelit/comelit-app-wont-connect/
+- Why does the Comelit monitor show no video? — scos.co.uk — https://scos.co.uk/troubleshooting/comelit/comelit-no-video
+- Is the co-op responsible for fixing a broken intercom? — Habitat — https://habitatmag.com/Publication-Content/Building-Operations/2024/February-2024/A-Working-Intercom-Isn-t-an-Amenity.-It-s-Required-by-Law
+- How do I report a broken buzzer or intercom to 311? — 311 portal — https://portal.311.nyc.gov/article/?kanumber=KA-01074
+- Repair or replace a broken buzzer in a small apartment building? — ButterflyMX blog — https://butterflymx.com/blog/replace-broken-buzzer-intercom-system-for-small-apartment-building/
+
+### AI Overview — Comelit Intercom in Staten Island
