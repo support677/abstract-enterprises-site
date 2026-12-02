@@ -1,38 +1,38 @@
-# Blueprint audit (2026-12-02 12:23 UTC)
+# Blueprint audit (2026-12-02 15:14 UTC)
 
-Checked so far: 600 of 3,167 service pages (sweep position 600).
-Pass the full blueprint check: 24. Fail: 576.
-Sent back to the factory for a rebuild this run: 20 (alarm-installation-ocean-hill-brooklyn-ny, alarm-installation-ocean-parkway-brooklyn-ny, alarm-installation-prospect-lefferts-gardens-brooklyn-ny, alarm-installation-sheepshead-bay-brooklyn-ny, alarm-installation-south-williamsburg-brooklyn-ny, alarm-installation-stuyvesant-heights-brooklyn-ny, amcrest-camera-installation-hudson-valley, amcrest-camera-installation-long-island, amcrest-camera-installation-nyc, annke-camera-installation-hudson-valley...)
+Checked so far: 900 of 3,170 service pages (sweep position 900).
+Pass the full blueprint check: 91. Fail: 809.
+Sent back to the factory for a rebuild this run: 20 (cctv-installation-westchester-county, commercial-security-camera-installation-dutchess-county, door-buzzer-installation-bath-beach-brooklyn-ny, door-buzzer-installation-bay-ridge-brooklyn-ny, door-buzzer-installation-bedford-stuyvesant-brooklyn-ny, door-buzzer-installation-bensonhurst-brooklyn-ny, door-buzzer-installation-bergen-beach-brooklyn-ny, door-buzzer-installation-beverley-square-brooklyn-ny, door-buzzer-installation-boerum-hill-brooklyn-ny, door-buzzer-installation-borough-park-brooklyn-ny...)
 
 ## Most common failures
 
-- 570 pages: missing <meta> twitter:image
-- 570 pages: no visible X date
-- 564 pages: missing <meta> twitter:card
-- 564 pages: missing <meta> twitter:description
-- 564 pages: missing <meta> twitter:title
-- 505 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
-- 505 pages: schema AggregateRating is not ratingValue N / reviewCount N
-- 504 pages: rating N / N not shown in visible text
-- 393 pages: missing <meta> og:description
-- 390 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
-- 344 pages: N figure images (exactly N required)
-- 343 pages: rendered word count N (required N-N)
-- 339 pages: no dateModified in schema
-- 328 pages: N /api/contact forms (hero + detail required)
-- 322 pages: no visible FAQ (.faq-question / .faq-answer)
-- 317 pages: missing <meta> og:image
-- 317 pages: no BreadcrumbList schema
-- 316 pages: missing <meta> og:type
-- 308 pages: no HowTo schema
-- 281 pages: meta description is N chars (required N-N)
-- 273 pages: Service schema: no offers (Offer with the area's starting price)
-- 188 pages: missing <meta> og:title
-- 188 pages: missing <meta> og:url
-- 161 pages: price $N is below the starting price $N on START_PRICES (set by Anwar) - prices must match the price
-- 138 pages: hf: landing_page is None (required X, extensionless)
+- 803 pages: no visible X date
+- 787 pages: missing <meta> twitter:image
+- 781 pages: missing <meta> twitter:card
+- 781 pages: missing <meta> twitter:description
+- 781 pages: missing <meta> twitter:title
+- 645 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
+- 645 pages: schema AggregateRating is not ratingValue N / reviewCount N
+- 644 pages: rating N / N not shown in visible text
+- 561 pages: missing <meta> og:description
+- 542 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
+- 469 pages: no dateModified in schema
+- 467 pages: Service schema: no offers (Offer with the area's starting price)
+- 467 pages: rendered word count N (required N-N)
+- 457 pages: N figure images (exactly N required)
+- 451 pages: no visible FAQ (.faq-question / .faq-answer)
+- 441 pages: N /api/contact forms (hero + detail required)
+- 414 pages: missing <meta> og:image
+- 413 pages: missing <meta> og:type
+- 399 pages: no BreadcrumbList schema
+- 393 pages: no HowTo schema
+- 391 pages: meta description is N chars (required N-N)
+- 253 pages: missing <meta> og:title
+- 253 pages: missing <meta> og:url
+- 197 pages: hf: landing_page is None (required X, extensionless)
+- 178 pages: price $N is below the starting price $N on START_PRICES (set by Anwar) - prices must match the price
 
-## Failing pages with no factory queue line (319) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (453) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
@@ -235,10 +235,15 @@ Sent back to the factory for a rebuild this run: 20 (alarm-installation-ocean-hi
 - annke-camera-installation-prices-ulster-county
 - annke-camera-installation-prices-westchester-county
 - apartment-building-security-camera-installation-bronx
+- apartment-building-security-camera-installation-manhattan
 - apartment-building-security-camera-installation-nassau-county
 - apartment-building-security-camera-installation-nyc
 - apartment-building-security-camera-installation-orange-county
+- apartment-building-security-camera-installation-queens
 - apartment-building-security-camera-installation-rockland-county
+- apartment-building-security-camera-installation-staten-island
+- apartment-building-security-camera-installation-suffolk-county
+- apartment-building-security-camera-installation-westchester-county
 - apartment-intercom-system-nyc
 - arlo-camera-installation-prices-bronx
 - arlo-camera-installation-prices-brooklyn
@@ -353,3 +358,79 @@ Sent back to the factory for a rebuild this run: 20 (alarm-installation-ocean-hi
 - cat6-installation-suffolk-county
 - cat6-installation-ulster-county
 - cat6-installation-westchester-county
+- commercial-security-camera-installation-bronx
+- commercial-security-camera-installation-brooklyn
+- commercial-security-camera-installation-hudson-valley
+- commercial-security-camera-installation-long-island
+- commercial-security-camera-installation-manhattan
+- commercial-security-camera-installation-nassau-county
+- commercial-security-camera-installation-nyc
+- commercial-security-camera-installation-orange-county
+- commercial-security-camera-installation-putnam-county
+- commercial-security-camera-installation-queens
+- commercial-security-camera-installation-rockland-county
+- commercial-security-camera-installation-staten-island
+- commercial-security-camera-installation-suffolk-county
+- commercial-security-camera-installation-ulster-county
+- commercial-security-camera-installation-westchester-county
+- commercial-security-systems-bronx
+- commercial-security-systems-brooklyn
+- commercial-security-systems-dutchess
+- commercial-security-systems-hudson-valley
+- commercial-security-systems-long-island
+- commercial-security-systems-manhattan
+- commercial-security-systems-nassau-county
+- commercial-security-systems-nyc
+- commercial-security-systems-orange
+- commercial-security-systems-putnam
+- commercial-security-systems-queens
+- commercial-security-systems-rockland
+- commercial-security-systems-staten-island
+- commercial-security-systems-suffolk-county
+- commercial-security-systems-ulster
+- commercial-security-systems-westchester
+- construction-site-security-camera-installation-bronx
+- construction-site-security-camera-installation-brooklyn
+- construction-site-security-camera-installation-dutchess-county
+- construction-site-security-camera-installation-hudson-valley
+- construction-site-security-camera-installation-long-island
+- construction-site-security-camera-installation-manhattan
+- construction-site-security-camera-installation-nassau-county
+- construction-site-security-camera-installation-nyc
+- construction-site-security-camera-installation-orange-county
+- construction-site-security-camera-installation-putnam-county
+- construction-site-security-camera-installation-queens
+- construction-site-security-camera-installation-rockland-county
+- construction-site-security-camera-installation-staten-island
+- construction-site-security-camera-installation-suffolk-county
+- construction-site-security-camera-installation-ulster-county
+- construction-site-security-camera-installation-westchester-county
+- d-link-camera-installation-prices-bronx
+- d-link-camera-installation-prices-brooklyn
+- d-link-camera-installation-prices-dutchess-county
+- d-link-camera-installation-prices-hudson-valley
+- d-link-camera-installation-prices-long-island
+- d-link-camera-installation-prices-manhattan
+- d-link-camera-installation-prices-nassau-county
+- d-link-camera-installation-prices-nyc
+- d-link-camera-installation-prices-orange-county
+- d-link-camera-installation-prices-putnam-county
+- d-link-camera-installation-prices-queens
+- d-link-camera-installation-prices-rockland-county
+- d-link-camera-installation-prices-staten-island
+- d-link-camera-installation-prices-suffolk-county
+- d-link-camera-installation-prices-ulster-county
+- d-link-camera-installation-prices-westchester-county
+- dahua-camera-installation-bronx
+- dahua-camera-installation-brooklyn
+- dahua-camera-installation-dutchess-county
+- dahua-camera-installation-hudson-valley
+- dahua-camera-installation-manhattan
+- dahua-camera-installation-nassau-county
+- dahua-camera-installation-nyc
+- dahua-camera-installation-putnam-county
+- dahua-camera-installation-queens
+- dahua-camera-installation-rockland-county
+- dahua-camera-installation-staten-island
+- dahua-camera-installation-ulster-county
+- dahua-camera-installation-westchester-county

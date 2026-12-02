@@ -232,24 +232,24 @@ LIVE | ring-vs-nest | Comparison: Ring vs Nest | NYC hub | up / | (800) 486-0943
 LIVE | eufy-vs-ring | Comparison: Eufy vs Ring | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | hikvision-vs-dahua | Comparison: Hikvision vs Dahua | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 # PRIORITY (Anwar, Nov 11 2026): the 150 Brooklyn neighborhood pages below go before every other TODO line. The Brooklyn neighborhood ads stay paused until all 150 are LIVE.
-LIVE | door-buzzer-installation-bath-beach-brooklyn-ny | Door Buzzer Installation | Bath Beach, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-bay-ridge-brooklyn-ny | Door Buzzer Installation | Bay Ridge, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-bedford-stuyvesant-brooklyn-ny | Door Buzzer Installation | Bedford-Stuyvesant, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-bensonhurst-brooklyn-ny | Door Buzzer Installation | Bensonhurst, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-bergen-beach-brooklyn-ny | Door Buzzer Installation | Bergen Beach, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-beverley-square-brooklyn-ny | Door Buzzer Installation | Beverley Square, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-boerum-hill-brooklyn-ny | Door Buzzer Installation | Boerum Hill, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-borough-park-brooklyn-ny | Door Buzzer Installation | Borough Park, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-brighton-beach-brooklyn-ny | Door Buzzer Installation | Brighton Beach, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-brooklyn-chinatown-brooklyn-ny | Door Buzzer Installation | Brooklyn Chinatown, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-brooklyn-heights-brooklyn-ny | Door Buzzer Installation | Brooklyn Heights, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-brooklyn-navy-yard-brooklyn-ny | Door Buzzer Installation | Brooklyn Navy Yard, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-brownsville-brooklyn-ny | Door Buzzer Installation | Brownsville, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-bushwick-brooklyn-ny | Door Buzzer Installation | Bushwick, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-cadman-plaza-brooklyn-ny | Door Buzzer Installation | Cadman Plaza, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-canarsie-brooklyn-ny | Door Buzzer Installation | Canarsie, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-carroll-gardens-brooklyn-ny | Door Buzzer Installation | Carroll Gardens, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-installation-city-line-brooklyn-ny | Door Buzzer Installation | City Line, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-bath-beach-brooklyn-ny | Door Buzzer Installation | Bath Beach, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-bay-ridge-brooklyn-ny | Door Buzzer Installation | Bay Ridge, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-bedford-stuyvesant-brooklyn-ny | Door Buzzer Installation | Bedford-Stuyvesant, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-bensonhurst-brooklyn-ny | Door Buzzer Installation | Bensonhurst, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-bergen-beach-brooklyn-ny | Door Buzzer Installation | Bergen Beach, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-beverley-square-brooklyn-ny | Door Buzzer Installation | Beverley Square, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-boerum-hill-brooklyn-ny | Door Buzzer Installation | Boerum Hill, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-borough-park-brooklyn-ny | Door Buzzer Installation | Borough Park, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-brighton-beach-brooklyn-ny | Door Buzzer Installation | Brighton Beach, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-brooklyn-chinatown-brooklyn-ny | Door Buzzer Installation | Brooklyn Chinatown, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-brooklyn-heights-brooklyn-ny | Door Buzzer Installation | Brooklyn Heights, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-brooklyn-navy-yard-brooklyn-ny | Door Buzzer Installation | Brooklyn Navy Yard, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-brownsville-brooklyn-ny | Door Buzzer Installation | Brownsville, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-bushwick-brooklyn-ny | Door Buzzer Installation | Bushwick, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-cadman-plaza-brooklyn-ny | Door Buzzer Installation | Cadman Plaza, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-canarsie-brooklyn-ny | Door Buzzer Installation | Canarsie, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-carroll-gardens-brooklyn-ny | Door Buzzer Installation | Carroll Gardens, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-installation-city-line-brooklyn-ny | Door Buzzer Installation | City Line, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-installation-clinton-hill-brooklyn-ny | Door Buzzer Installation | Clinton Hill, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-installation-cobble-hill-brooklyn-ny | Door Buzzer Installation | Cobble Hill, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-installation-columbia-street-waterfront-brooklyn-ny | Door Buzzer Installation | Columbia Street Waterfront, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
@@ -438,7 +438,7 @@ LIVE | cctv-installation-bronx | CCTV Installation | Bronx | up /cctv-installati
 LIVE | cctv-installation-staten-island | CCTV Installation | Staten Island | up /cctv-installation-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | cctv-installation-nassau-county | CCTV Installation | Nassau | up /cctv-installation-long-island | (516) 346-5778 | GBP Brooklyn
 LIVE | cctv-installation-suffolk-county | CCTV Installation | Suffolk | up /cctv-installation-long-island | (631) 407-2884 | GBP Brooklyn
-LIVE | cctv-installation-westchester-county | CCTV Installation | Westchester | up /cctv-installation-hudson-valley | (914) 877-2578 | GBP Bronx
+REBUILD | cctv-installation-westchester-county | CCTV Installation | Westchester | up /cctv-installation-hudson-valley | (914) 877-2578 | GBP Bronx
 LIVE | cctv-installation-rockland-county | CCTV Installation | Rockland | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | cctv-installation-orange-county | CCTV Installation | Orange | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | cctv-installation-putnam-county | CCTV Installation | Putnam | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -926,7 +926,7 @@ BUILDING 2026-12-02T12:42Z factory REBUILD | apartment-building-security-camera-
 BUILDING 2026-12-02T12:42Z factory REBUILD | apartment-building-security-camera-installation-staten-island | Apartment Building Security Camera Installation | Staten Island | up /apartment-building-security-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-02T12:42Z factory REBUILD | apartment-building-security-camera-installation-suffolk-county | Apartment Building Security Camera Installation | Suffolk | up /apartment-building-security-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
 BUILDING 2026-12-02T12:42Z factory REBUILD | apartment-building-security-camera-installation-westchester-county | Apartment Building Security Camera Installation | Westchester | up /apartment-building-security-camera-installation-hudson-valley | (914) 877-2578 | GBP Bronx
-LIVE | commercial-security-camera-installation-dutchess-county | Commercial Security Camera Installation | Dutchess | up /commercial-security-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | commercial-security-camera-installation-dutchess-county | Commercial Security Camera Installation | Dutchess | up /commercial-security-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE REBUILD | dahua-camera-installation-long-island | Dahua Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE REBUILD | dahua-camera-installation-orange-county | Dahua Camera Installation | Orange | up /dahua-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE REBUILD | dahua-camera-installation-suffolk-county | Dahua Camera Installation | Suffolk | up /dahua-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
