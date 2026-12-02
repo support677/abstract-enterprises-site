@@ -561,7 +561,7 @@ LIVE | comelit-intercom-queens | Comelit Intercom | Queens | up /comelit-interco
 LIVE | comelit-intercom-bronx | Comelit Intercom | Bronx | up /comelit-intercom-nyc | (646) 490-0629 | GBP Bronx
 LIVE | comelit-intercom-staten-island | Comelit Intercom | Staten Island | up /comelit-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | comelit-intercom-long-island | Comelit Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-02T14:24Z max-burn | comelit-intercom-hudson-valley | Comelit Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+LIVE | comelit-intercom-hudson-valley | Comelit Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | comelit-intercom-nassau-county | Comelit Intercom | Nassau | up /comelit-intercom-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | comelit-intercom-suffolk-county | Comelit Intercom | Suffolk | up /comelit-intercom-long-island | (631) 407-2884 | GBP Brooklyn
 TODO | comelit-intercom-westchester-county | Comelit Intercom | Westchester | up /comelit-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
