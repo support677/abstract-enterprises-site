@@ -169,3 +169,35 @@ Images (11, claimed in scratchpad img-claims.txt): see report. No real Comelit j
 - Repair or replace a broken buzzer in a small apartment building? — ButterflyMX blog — https://butterflymx.com/blog/replace-broken-buzzer-intercom-system-for-small-apartment-building/
 
 ### AI Overview — Comelit Intercom in Staten Island
+
+## Long Island hub, Long Island — /comelit-intercom-long-island (factory research, 2026-12-02)
+
+- Nassau has 2 cities (Glen Cove, Long Beach), 3 towns (Hempstead, North Hempstead, Oyster Bay) and 64 incorporated villages — https://nassaucountyny.gov/3406/Cities-Towns-Villages
+- Suffolk has 10 towns (Babylon, Brookhaven, East Hampton, Huntington, Islip, Riverhead, Shelter Island, Smithtown, Southampton, Southold) and roughly 32-33 villages; no cities — https://en.wikipedia.org/wiki/List_of_municipalities_on_Long_Island
+- The NYS Uniform Fire Prevention and Building Code "is applicable in every part of the State with the exception of New York City"; local governments may adopt stricter standards (Executive Law §379) — https://dos.ny.gov/uniform-fire-prevention-and-building-code
+- Nassau County DCA licenses home improvement contractors; "home improvement" means repair, maintenance, replacement, remodeling... on residences of no more than three families; page does not mention low voltage/alarm/security work — https://nassaucountyny.gov/3465/Who-Must-Be-Licensed
+- Long Island Index (2015): ~1,500 rental buildings with more than four units holding almost 88,000 apartments (46% Nassau, 54% Suffolk); about two-thirds low-rise, about one-third garden-style complexes; about 75% of rentals built before 1980, 44% in 1960-1979; 47% of rental buildings are in downtowns — https://s3.documentcloud.org/documents/24494313/long-island-index-findings-on-status-of-multifamily-housing.pdf
+- Long Island Index (2016): 1,456 rental buildings / 83,344 units plus 882 co-ops and condos / 78,956 units mapped; Long Island built "particularly garden style apartments" in the 1960s; over 15,000 units built largely in the 1960s converted to co-ops/condos in the 1980s; near-station rentals concentrated in Hempstead (4,253 units), Freeport (2,550), then Rockville Centre, Great Neck, Long Beach, Mineola — https://s3.documentcloud.org/documents/24493770/mapping-long-islands-rentals-2016.pdf
+- Transit-oriented buildings: New Village at Patchogue (291 units), Modera Mineola (275), Hawthorne Apartments (90) and Sun Valley Towers (72) in Valley Stream, The Cornerstone in Farmingdale (42) (Bisnow, Apr 2017) — https://www.bisnow.com/news/new-york/construction-development/eight-transit-oriented-developments-making-long-island-walkable-73103
+- 266-unit transit-oriented building at 199 2nd Street, Mineola, near the LIRR station, approved by Nassau IDA (Dec 2015) — https://nyrej.com/nassau-county-ida-approves-77-million-transit-oriented-project-mineola-metro-to-construct-266-unit-apartment-building
+- Hewlett Park Apartments: 68-unit garden co-op, two-story U-shaped buildings; replaced eight entrance doors and exterior lighting in 2014 (no intercom work mentioned) — https://habitatmag.com/Publication-Content/Bricks-Bucks/Hewlett-Park
+- Pinehurst Senior Apartments, East Patchogue (55+): residents said doors did not lock and the intercom had not worked properly for over a month (News 12, Jul 10 2023) — https://longisland.news12.com/residents-of-east-patchogue-complex-say-concerns-over-safety-cleanliness-has-gone-unanswered
+- Gated 55+ communities on East Long Island named: Greenwood Village (Manorville), Country Village Estates (Coram), Fairfield at St. James, Sunken Pond Estates and Saddle Lakes (Riverhead), Setauket Meadows, Encore Atlantic Shores (Eastport); article cites "the security of a gated entrance" generally — https://www.55places.com/blog/7-popular-gated-communities-on-east-long-island
+- Storm outages: The Tiffany senior complex, Westbury, lost power for 24+ hours after a June 2026 storm (News 12, Jun 7 2026) — https://longisland.news12.com/2026/06/07/westbury-senior-apartment-complex-frustrated-with-extended-wait-for-power-restoration/66RAXBiiDQIZHiLrZbPHx5
+- Sept 2026 coastal storm: PSEG Long Island restored 82,000+ customers; 23,668 of 1.2 million still out at 8 AM Sept 27 2026 — https://www.longisland.com/articles/09-27-26/pseg-long-island-storm-update-sunday-sept-27-8-am.html
+- Comelit USA intercom page lines: indoor Icona, People Monitor, 7Top, Mini Audio Handset, Mini Audio Handsfree, Sonus, People Wifi; entry panels Ultra, 3one6 (Touch and Sense), Bello ("door station for single-family homes"), Quadra, Ciao, Visto (wireless doorbell intercom), Vandalcom, Emergency AOR; "one-time licensing fee, with no monthly subscriptions"; resident app with video calls, virtual keys, elevator and gate control, CCTV viewing — https://comelitgroupusa.com/products/intercom/
+- Comelit kits page (en-us): external panels Ultra, 3one6, Bello, Quadra, Ciao, Visto, Vandalcom, Switch, Emergency; indoor Mini Wi-Fi, Mini, Mini Handsfree, Maxi, Icona, People; audio Mini Audio, Mini Audio Handsfree, Easycom (IP) — https://www.comelitgroup.com/en-us/products/kits/
+- No Long Island Comelit case study, news story or r/longisland Comelit thread found — none stated on page.
+
+### Questions people ask — Comelit Intercom in Long Island hub
+- Can individual smart doorbells tie into one main door lock on a small multi-unit building, and what keypad options exist for mail carriers and contractors? — BiggerPockets forum — https://www.biggerpockets.com/forums/52/topics/747228-front-door-access-for-6-unit-building
+- Does Comelit have a monthly fee? — Swiftlane review FAQ — https://swiftlane.com/blog/comelit-intercom-review
+- How many devices can you see at once on the Comelit app? — Swiftlane review FAQ — https://swiftlane.com/blog/comelit-intercom-review
+- What should I do if my Comelit intercom isn't working? — Swiftlane review FAQ — https://swiftlane.com/blog/comelit-intercom-review
+- Why do some Comelit products have names and others numeric codes? — Swiftlane review FAQ — https://swiftlane.com/blog/comelit-intercom-review
+- What are the installation requirements for a multi-tenant building? — Swiftlane review FAQ — https://swiftlane.com/blog/comelit-intercom-review
+- Can a gated community's gate intercom call residents' phones? — ButterflyMX blog — https://butterflymx.com/blog/gated-community-video-intercom-that-calls-residents-phones/
+- What should an HOA board check before replacing gate access? — ButterflyMX blog — https://butterflymx.com/blog/hoa-gate-access-control
+- Why has our complex's intercom been down for weeks and doors not locking? — News 12 Long Island (East Patchogue residents) — https://longisland.news12.com/residents-of-east-patchogue-complex-say-concerns-over-safety-cleanliness-has-gone-unanswered
+
+### AI Overview — Comelit Intercom in Long Island hub
