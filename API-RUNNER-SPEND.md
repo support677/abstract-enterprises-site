@@ -125,3 +125,4 @@ UTC time | cost | summary
 2026-12-02T06:02Z | $13.34 | (factory) model test model-test-1: 4 pages x 3 models (Claude share)
 2026-12-02T07:16Z | $13.02 | (factory) model test model-test-2: 4 pages x 2 models (Claude share)
 2026-12-02T12:12Z | $11.19 | (factory) audit 300 pages (10/300 pass so far), 20 queued for rebuild; FAIL "AESS" appears on the page — write "Abstract Enterprises Security Systems" (BLUEPRINT rule 12); Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node); BreadcrumbList must be / > /security-camera-r
+2026-12-02T15:52Z | $11.27 | (factory) audit 300 pages (91/900 pass so far), 20 queued for rebuild; apartment-building-security-systems-westchester-county writer failed: empty reply; FAIL unbalanced <div>: 418 open vs 417 close; og:image doesn't resolve to an image file in the repo: https://www.abstractenterprisessecuritysystems.com/imag
