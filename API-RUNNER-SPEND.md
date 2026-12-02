@@ -123,3 +123,4 @@ UTC time | cost | summary
 2026-11-12T03:14Z | $26.66 | (factory) FAIL broken image path: /images/door-buzzer-installation/door-buzzer-installation-brooklyn-chinatown-door-buzzer-repair-allerton-black-axis-video-door-station-with-call-butto.webp; broken image path: /images/door-buzzer-installation/door-buzzer-installation-brooklyn-chinatown-door-buzzer-repair-alle
 2026-11-12T06:18Z | $28.38 | (factory) FAIL broken image path: /images/security-camera-repair/security-camera-repair-clinton-hill-security-camera-installation-allerton-network-installation-bronx-cable-labeling-por.webp; broken image path: /images/security-camera-repair/security-camera-repair-clinton-hill-security-camera-installation-alle
 2026-12-02T06:02Z | $13.34 | (factory) model test model-test-1: 4 pages x 3 models (Claude share)
+2026-12-02T07:16Z | $13.02 | (factory) model test model-test-2: 4 pages x 2 models (Claude share)
