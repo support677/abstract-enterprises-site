@@ -124,3 +124,4 @@ UTC time | cost | summary
 2026-11-12T06:18Z | $28.38 | (factory) FAIL broken image path: /images/security-camera-repair/security-camera-repair-clinton-hill-security-camera-installation-allerton-network-installation-bronx-cable-labeling-por.webp; broken image path: /images/security-camera-repair/security-camera-repair-clinton-hill-security-camera-installation-alle
 2026-12-02T06:02Z | $13.34 | (factory) model test model-test-1: 4 pages x 3 models (Claude share)
 2026-12-02T07:16Z | $13.02 | (factory) model test model-test-2: 4 pages x 2 models (Claude share)
+2026-12-02T12:12Z | $11.19 | (factory) audit 300 pages (10/300 pass so far), 20 queued for rebuild; FAIL "AESS" appears on the page — write "Abstract Enterprises Security Systems" (BLUEPRINT rule 12); Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node); BreadcrumbList must be / > /security-camera-r

@@ -1,0 +1,54 @@
+# Waiting on Anwar (2026-12-02 12:12 UTC)
+
+The page factory skips these services until Anwar sends what's missing.
+
+service | needs | queued pages
+---|---|---
+zosi-camera-installation | keyword list + photos | 16
+wyze-camera-installation | keyword list + photos | 16
+video-surveillance-installation | photos | 16
+unifi-access-control | photos | 16
+turing-camera-installation | keyword list + photos | 16
+tp-link-vigi-camera-installation | keyword list + photos | 16
+swiftlane-access-control | photos | 16
+swann-camera-installation | keyword list + photos | 16
+speco-camera-installation | keyword list + photos | 16
+smart-home-installation | photos | 16
+siedle-intercom | photos | 16
+q-see-camera-installation | keyword list + photos | 16
+pa-system-installation | keyword list + photos | 16
+mag-lock-installation | keyword list + photos | 16
+lilin-camera-installation | keyword list + photos | 16
+invid-tech-camera-installation | keyword list + photos | 16
+honeywell-camera-installation | keyword list + photos | 16
+gw-security-camera-installation | keyword list + photos | 16
+eyemax-camera-installation | keyword list + photos | 16
+ens-security-camera-installation | keyword list + photos | 16
+doorbird-intercom | photos | 16
+digital-watchdog-camera-installation | keyword list + photos | 16
+d-link-camera-installation | keyword list + photos | 16
+butterflymx-installation | photos | 16
+brivo-access-control | photos | 16
+axis-camera-installation | keyword list + photos | 16
+2n-intercom | photos | 16
+home-security-system-installation | photos | 15
+burglar-alarm-installation | photos | 15
+hanwha-camera-installation | keyword list | 14
+tp-link-tapo-camera-installation | keyword list | 13
+night-owl-camera-installation | keyword list | 13
+geovision-camera-installation | keyword list | 13
+first-alert-camera-installation | keyword list | 13
+annke-camera-installation | keyword list | 13
+amcrest-camera-installation | keyword list | 13
+alarm-com-camera-installation | keyword list | 13
+ring-camera-installation | keyword list | 12
+reolink-camera-installation | keyword list | 12
+luminys-camera-installation | keyword list | 12
+google-nest-camera-installation | keyword list | 12
+eufy-camera-installation | keyword list | 12
+capture-camera-installation | keyword list | 12
+blink-camera-installation | keyword list | 12
+avycon-camera-installation | keyword list | 12
+arlo-camera-installation | keyword list | 12
+home-automation-installation | keyword list + photos | 4
+intercom-repair | keyword list | 1
