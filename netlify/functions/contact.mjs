@@ -211,4 +211,9 @@ export default async (req) => {
   }
 };
 
-export const config = { path: "/api/contact" };
+// Rate limit (Dec 3 2026 security pass): stops bots from flooding this endpoint;
+// a real visitor never comes close. Over the limit = HTTP 429.
+export const config = {
+  path: "/api/contact",
+  rateLimit: { windowLimit: 10, windowSize: 60, aggregateBy: ["ip", "domain"] },
+};

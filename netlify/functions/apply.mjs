@@ -88,4 +88,9 @@ export default async (req) => {
   return json(true);
 };
 
-export const config = { path: "/api/apply" };
+// Rate limit (Dec 3 2026 security pass): stops bots from flooding this endpoint;
+// a real visitor never comes close. Over the limit = HTTP 429.
+export const config = {
+  path: "/api/apply",
+  rateLimit: { windowLimit: 5, windowSize: 60, aggregateBy: ["ip", "domain"] },
+};
