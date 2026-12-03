@@ -1553,3 +1553,139 @@ The questions below are the only ones I found. They come from Yelp search data a
 - "apartment building security systems cost Orange County": EMPTY, for the same reason.
 
 To fill this section, someone needs to capture both AI Overviews by hand from a live Google search in the New York market. Search "Orange County NY" specifically, because AI Overviews are likely to mix in Orange County, CA, as these search results did.
+
+## Hudson Valley hub, Hudson Valley — /apartment-building-security-systems-hudson-valley (factory research, 2026-12-03)
+
+- The query does not identify a single municipality called “Hudson Valley hub.” The available results treat Hudson Valley as a multi-county service region covering Westchester, Rockland, Orange, Putnam, Dutchess, and Ulster counties. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc
+
+- Apartment-building security work in the region includes video intercoms, lobby and street-door entry panels, tenant handsets, key-fob readers, electric strikes, cameras, elevator access control, structured cabling, and integrated low-voltage systems. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-hudson-valley
+
+- The available local service material specifically describes rental buildings, condominiums, cooperatives, mixed-use properties, garden apartments, mid-rise buildings, and high-rise communities as relevant building types. — https://whitcombsystems.com/locations/us/new-york/westchester/
+
+- Existing wiring is a major project variable: older buildings may require apartment-station replacement, transformer work, riser repair, lobby-panel work, or conversion from legacy intercom wiring to an IP video-intercom platform. — https://www.abstractenterprisessecuritysystems.com/property-management-security-hudson-valley
+
+- Newer or substantially renovated multifamily buildings may be designed around IP cameras, PoE cabling, networked access control, smartphone-enabled video intercoms, virtual keys, and delivery access. — https://whitcombsystems.com/locations/us/new-york/westchester/
+
+- Camera placement is described as being coordinated with access-control doors so that entry events can be matched with recorded video; common target areas include entrances, lobbies, mail areas, parking areas, paths, garages, amenity floors, and building doors. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-hudson-valley
+
+- For apartment buildings, the practical system may combine a front-door video intercom, per-unit answering devices or mobile apps, electric door release, key-fob access, common-area cameras, and recording equipment. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+
+- The available regional pricing material lists apartment intercom station replacement at $250–$525, electric-strike replacement with door alignment at $450–$950, multi-unit video intercom at $1,200–$5,000, single-door access control from $1,500, and four-camera systems from $1,099. These are vendor-published figures, not independently verified market averages. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-hudson-valley
+
+- Additional vendor-published ranges include $850–$2,400 for riser repair, $650–$1,800 for lobby-panel or faceplate work, $150–$300 per structured-cabling drop, and elevator access control from $1,875 per car in Westchester. — https://www.abstractenterprisessecuritysystems.com/property-management-security-hudson-valley
+
+- Westchester-focused building-technology material identifies White Plains, Yonkers, New Rochelle, Nyack, and Brewster as markets for multifamily access control, intercoms, smart locks, cameras, cabling, and Wi-Fi. — https://whitcombsystems.com/locations/us/new-york/westchester/
+
+- Orange County material identifies Newburgh’s apartment and mixed-use redevelopment as a potential setting for modern video intercom, access control, and smartphone-entry systems. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
+
+- A regional security-camera page states that installing intercoms and cameras together can share low-voltage infrastructure and reduce duplicated labor, but this is a vendor claim rather than an independently documented savings figure. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+
+- New York State Property Maintenance Code provisions are cited by the vendor as relevant to security devices on doors, windows, and hatchways, including deadbolt requirements for rented-unit doors that can be opened from inside without a key. The cited search result does not independently verify the current code text or its local enforcement. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-hudson-valley
+
+- The available search results contain no verified Hudson Valley-specific HPD violations, 311 complaint records, DOB permit records, or LPC rules. EMPTY.
+
+- The available search results contain no verified local-news reports specifically addressing apartment-building security systems in the Hudson Valley. EMPTY.
+
+- The available search results contain no verified Reddit discussions, Quora questions, Yelp complaints, or Yelp praise specifically matching apartment-building security systems in the Hudson Valley. EMPTY.
+
+- The available search results identify no specific Hudson Valley blocks or businesses with documented security-system demand beyond the named municipalities and building-market references above. EMPTY.
+
+- A commercial directory lists Advance Security & Intercoms as serving apartments and condominiums in New York City, Long Island, and the Hudson Valley, with intercom, CCTV/IP, access-control, network, server, door, and electric/magnetic-lock capabilities. — https://www.thebluebook.com/iProView/282898/advance-security-intercoms-inc/subcontractors/
+
+### Questions people ask — Apartment Building Security Systems in Hudson Valley hub
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+
+### AI Overview — Apartment Building Security Systems in Hudson Valley hub
+
+- EMPTY — no verified Google AI Overview result or cited AI Overview source was available in the gathered material.
+- EMPTY — no verified Google AI Overview result for “apartment building security systems cost Hudson Valley” was available in the gathered material.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-orange-county
+- https://www.abstractenterprisessecuritysystems.com/condo-security-systems-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-hudson-valley
+- https://whitcombsystems.com/locations/us/new-york/westchester/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-westchester-county
+- https://www.thebluebook.com/iProView/282898/advance-security-intercoms-inc/subcontractors/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-putnam-county
+
+## Nassau, Nassau — /apartment-building-security-systems-nassau-county (factory research, 2026-12-03)
+
+- Nassau County apartment-building security systems commonly combine self-closing entry doors, tenant intercoms or video intercoms, fob/keypad access for side and service doors, alarms for hatchways, cellars and roof access, cameras at entrances, parking areas and mailrooms, and a secured network/equipment closet — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-nassau-county
+- Building types relevant to the service include apartment buildings, co-ops, condominiums, HOA-governed communities, two-story garden-style properties, gated 55-and-over communities and newer elevator buildings near Long Island Rail Road stations — https://www.abstractenterprisessecuritysystems.com/condo-security-systems-nassau-county
+- Typical apartment entry problems include failed buzzers, damaged intercom stations, unreliable door releases, unsecured rear or service doors, loose keys and limited visibility into lobbies or parking areas — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-nassau-county
+- A building-wide intercom may use existing riser pairs; IP cameras and networked entry panels generally use Cat6 and PoE switches, while larger or separated properties may use fiber or wireless links between buildings — https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-nassau-county
+- Common wiring routes include halls, risers, exterior runs, parking-lot paths and network closets. Fire-stopping and code-compliant routing are relevant where cables pass through fire-rated assemblies or shared building pathways — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county
+- Video intercoms may place a camera at the main entrance, a video station in each apartment, or provide smartphone answering. This is especially relevant where residents need to verify visitors before releasing the door — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+- Cameras, intercoms and fob access can be integrated so that visitor buzz-ins and controlled door entries are recorded in a common system — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county
+- Co-op, condo and HOA common-area camera projects generally require board or association approval and may require a certificate of insurance naming the building — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county
+- Access-control equipment may include encrypted fobs or cards, keypads, electric strikes, elevator readers and gate systems with plate cameras or video intercoms — https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-nassau-county
+- Egress is a major design constraint: locks and magnetic locks must allow occupants to exit without a key, code or fob, with releases wired as required by the building and fire codes — https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-nassau-county
+- Permit requirements vary by Nassau municipality. Local building departments may apply different rules in villages, towns and unincorporated areas — https://www.lowvoltagenation.com/posts/new-york-intercom-permit-requirements
+- Standalone low-voltage work may be exempt in some situations, but new wiring through walls, attics, plenum spaces or fire-rated assemblies can trigger permit requirements. Work involving fire alarms, fail-safe egress hardware, structural assemblies or new electrical circuits requires additional review — https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+- A standard low-voltage buzzer or doorbell installation generally does not require a permit, although new power supplies, gate motors, larger network-cabling projects and village-specific requirements can change that result — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+- Fire-alarm work is treated separately from ordinary low-voltage access or camera work and may involve the Nassau County Fire Marshal, plan review, inspections and fire-alarm permits — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-nassau-county
+- Published Nassau-area pricing found in the search results includes approximately $250–$525 to replace an apartment intercom station, $1,200–$4,500 or more for a multi-unit intercom, from $1,725 per elevator car for basic elevator access control, and from $999 for a four-camera system — https://www.abstractenterprisessecuritysystems.com/property-management-security-nassau-county
+- Published pricing also lists approximately $1,500–$3,500 per installed encrypted fob or card-reader door and $8,000–$25,000 per estate-style gate with plate camera and video intercom — https://www.abstractenterprisessecuritysystems.com/condo-security-systems-nassau-county
+- The search results did not provide verified Nassau-specific HPD violations. Nassau County is outside New York City’s HPD jurisdiction, so NYC HPD data should not be presented as Nassau building data — EMPTY
+- The search results did not provide verified Nassau-specific 311 complaint records concerning apartment-building security systems — EMPTY
+- The search results did not provide verified Nassau-specific DOB permit records tied to apartment-building security systems — EMPTY
+- The search results did not provide verified Nassau-specific Landmarks Preservation Commission rules applicable to apartment-building security-system work. The available search result incorrectly discussed NYC landmark districts, including neighborhoods outside Nassau, and should not be used for this page — EMPTY
+- Verified local news coverage specifically about apartment-building security systems in Nassau was not found in the gathered results — EMPTY
+- Verified Reddit threads specifically asking about apartment-building security systems in Nassau, r/Nassau, r/AskNYC, r/homesecurity or r/longisland were not found in the gathered results — EMPTY
+- Verified Quora questions specifically about apartment-building security systems in Nassau were not found in the gathered results — EMPTY
+- Verified Yelp complaints or praise specifically concerning comparable apartment-building security-system providers near Nassau were not found in the gathered results — EMPTY
+- The search results identify property-management security as a relevant service context for Nassau landlords and managing agents, particularly where one contractor must coordinate repairs, inspections and work across towns and villages — https://www.abstractenterprisessecuritysystems.com/property-management-security-nassau-county
+- A Nassau apartment-building system may need battery backup so entry, cameras and related equipment remain functional during a power outage — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-long-island
+- The search results did not verify specific Nassau businesses, commercial blocks or apartment addresses where security-system demand is concentrated — EMPTY
+- The search results did not verify Google People Also Ask, People Also Search For, Google related searches, Bing question panels or DuckDuckGo question panels for the exact query — EMPTY
+- The search results did not verify an Answer the Public result set for the exact query — EMPTY
+
+### Questions people ask — Apartment Building Security Systems in Nassau
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+
+### AI Overview — Apartment Building Security Systems in Nassau
+
+- EMPTY — No verified Google AI Overview output or cited AI Overview source was available in the gathered results.
+- EMPTY — No verified Google AI Overview output or cited source was available for “apartment building security systems cost Nassau.”
+
+Sources:
+- https://whitcombsystems.com/locations/us/new-york/long-island/
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-long-island
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nassau-county-ny
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-long-island
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+- https://www.desmoinesregister.com/press-release/story/103045/what-nyc-property-owners-need-to-know-before-upgrading-their-building-security-system
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-nassau-county
+- https://www.lowvoltagenation.com/posts/new-york-intercom-permit-requirements
+- https://www.lowvoltagenation.com/posts/nassau-county-new-york-structured-cabling-permit-requirements
+- https://www.abstractenterprisessecuritysystems.com/condo-security-systems-nassau-county
