@@ -3898,3 +3898,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-03 | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-staten-island | QUEUED
 2026-12-03 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-brooklyn | QUEUED
 2026-12-03 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-queens | QUEUED
+2026-12-03 | https://www.abstractenterprisessecuritysystems.com/2n-intercom-nyc | QUEUED
+2026-12-03 | https://www.abstractenterprisessecuritysystems.com/2n-intercom-manhattan | QUEUED
+2026-12-03 | https://www.abstractenterprisessecuritysystems.com/2n-intercom-brooklyn | QUEUED
+2026-12-03 | https://www.abstractenterprisessecuritysystems.com/2n-intercom-queens | QUEUED
+2026-12-03 | https://www.abstractenterprisessecuritysystems.com/2n-intercom-bronx | QUEUED

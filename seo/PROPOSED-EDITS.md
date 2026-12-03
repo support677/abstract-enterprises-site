@@ -54,3 +54,11 @@ Per DAILY-RUN.md: any job that would change an existing page stops and logs it h
 2. **Still blocked by the freeze:** avigilon-intercom-staten-island and the Long Island / Hudson Valley Avigilon pages need link-downs on today's hub; REBUILD lines; partial silos (same as Nov 28–30 lists).
 3. Noticed, not changed: /access-control-installation-manhattan shows (347) 934-8335 (the Brooklyn line), not the Manhattan number (929) 560-0737. images/low-voltage/low-voltage-installation-*.jpg (Brooklyn, Queens sets) look AI-generated/staged (branded shirts, "123 Main Street" signage, faces) and are used on live pages — Anwar may want to review.
 4. For Anwar to confirm on the Avigilon pages: §50-a framing (Avigilon has no in-apartment handset; pages tell owners to check with counsel before removing apartment stations); "no promotions/Black Friday pricing" answer to deals keywords; Manhattan "resident lobby walk-through can be written into the scope".
+
+
+## 2026-12-03 max-daily — 2N Intercom silo (5 new pages, nothing existing edited)
+1. **Back-links wanted (blocked by the freeze):**
+   - intercom-installation-nyc → /2n-intercom-nyc; intercom-installation-manhattan-ny / -brooklyn-ny / -queens-ny / -bronx-ny → their /2n-intercom-<borough> page
+   - /doorbird-vs-2n → /2n-intercom-nyc (keywords/2n.md asks for the two-way link)
+2. **For Anwar to confirm on the 2N pages:** Wisetack + 50% deposit payment lines (copied from the Akuvox exemplar); "2N firmware support at least eight years" (from 2N about page, research/doorbird-vs-2n.md); My2N free-licence conditions described without prices (sourced from 2N's AU page); hub and Manhattan pages cite Axis/2N case studies of other installers' jobs (Waldo Lofts Jersey City; a Lower Manhattan building) as not ours; Manhattan offers a photo/drawing package for the owner's LPC Portico filing; HPD ZIP→neighborhood labels on Brooklyn/Queens pages were matched by the builder.
+3. **Factory bug noticed (not changed):** factory.py schema() writes BreadcrumbList Home > / > hub for hub pages (Home twice), which check_page fails; the 2N hub was fixed after assembly.
