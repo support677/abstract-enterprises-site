@@ -534,7 +534,7 @@ REBUILD | apartment-building-security-systems-nassau-county | Apartment Building
 BUILDING 2026-12-03T00:23Z factory | apartment-building-security-systems-suffolk-county | Apartment Building Security Systems | Suffolk | up /apartment-building-security-systems-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | apartment-building-security-systems-westchester-county | Apartment Building Security Systems | Westchester | up /apartment-building-security-systems-hudson-valley | (914) 877-2578 | GBP Bronx
 LIVE | apartment-building-security-systems-rockland-county | Apartment Building Security Systems | Rockland | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-03T21:23Z factory REBUILD | apartment-building-security-systems-orange-county | Apartment Building Security Systems | Orange | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | apartment-building-security-systems-orange-county | Apartment Building Security Systems | Orange | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-03T21:23Z factory REBUILD | apartment-building-security-systems-putnam-county | Apartment Building Security Systems | Putnam | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | apartment-building-security-systems-dutchess-county | Apartment Building Security Systems | Dutchess | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-03T00:23Z factory | apartment-building-security-systems-ulster-county | Apartment Building Security Systems | Ulster | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
