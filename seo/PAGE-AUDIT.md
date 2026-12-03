@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-03 18:06 UTC)
+# Blueprint audit (2026-12-03 21:23 UTC)
 
-Checked so far: 3,185 of 3,185 service pages (sweep position 715).
+Checked so far: 3,185 of 3,190 service pages (sweep position 1,015).
 Pass the full blueprint check: 101. Fail: 3,084.
-Sent back to the factory for a rebuild this run: 20 (apartment-building-security-systems-dutchess-county, apartment-building-security-systems-hudson-valley, apartment-building-security-systems-long-island, apartment-building-security-systems-manhattan, apartment-building-security-systems-nassau-county, apartment-building-security-systems-nyc, apartment-building-security-systems-orange-county, apartment-building-security-systems-putnam-county, apartment-building-security-systems-queens, apartment-building-security-systems-staten-island...)
+Sent back to the factory for a rebuild this run: 20 (door-buzzer-installation-clinton-hill-brooklyn-ny, door-buzzer-installation-cobble-hill-brooklyn-ny, door-buzzer-installation-columbia-street-waterfront-brooklyn-ny, door-buzzer-installation-coney-island-brooklyn-ny, door-buzzer-installation-crown-heights-brooklyn-ny, door-buzzer-installation-cypress-hills-brooklyn-ny, door-buzzer-installation-ditmas-park-brooklyn-ny, door-buzzer-installation-downtown-brooklyn-ny, door-buzzer-installation-dumbo-brooklyn-ny, door-buzzer-installation-dyker-heights-brooklyn-ny...)
 
 ## Most common failures
 
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 20 (apartment-building-security
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,690) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,702) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
@@ -245,6 +245,11 @@ Sent back to the factory for a rebuild this run: 20 (apartment-building-security
 - apartment-building-security-camera-installation-staten-island
 - apartment-building-security-camera-installation-suffolk-county
 - apartment-building-security-camera-installation-westchester-county
+- apartment-building-security-systems-long-island
+- apartment-building-security-systems-manhattan
+- apartment-building-security-systems-nyc
+- apartment-building-security-systems-queens
+- apartment-building-security-systems-staten-island
 - apartment-intercom-system-nyc
 - arlo-camera-installation-prices-bronx
 - arlo-camera-installation-prices-brooklyn
@@ -359,6 +364,7 @@ Sent back to the factory for a rebuild this run: 20 (apartment-building-security
 - cat6-installation-suffolk-county
 - cat6-installation-ulster-county
 - cat6-installation-westchester-county
+- cctv-installation-westchester-county
 - commercial-security-camera-installation-bronx
 - commercial-security-camera-installation-brooklyn
 - commercial-security-camera-installation-hudson-valley
@@ -428,9 +434,3 @@ Sent back to the factory for a rebuild this run: 20 (apartment-building-security
 - dahua-camera-installation-hudson-valley
 - dahua-camera-installation-manhattan
 - dahua-camera-installation-nassau-county
-- dahua-camera-installation-nyc
-- dahua-camera-installation-putnam-county
-- dahua-camera-installation-queens
-- dahua-camera-installation-rockland-county
-- dahua-camera-installation-staten-island
-- dahua-camera-installation-ulster-county
