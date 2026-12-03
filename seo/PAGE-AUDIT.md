@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-03 15:27 UTC)
+# Blueprint audit (2026-12-03 18:06 UTC)
 
-Checked so far: 3,173 of 3,185 service pages (sweep position 415).
-Pass the full blueprint check: 114. Fail: 3,059.
-Sent back to the factory for a rebuild this run: 20 (access-control-installation-prospect-lefferts-gardens-brooklyn-ny, access-control-installation-sheepshead-bay-brooklyn-ny, access-control-installation-south-slope-brooklyn-ny, access-control-installation-stuyvesant-heights-brooklyn-ny, access-control-installation-weeksville-brooklyn-ny, akuvox-intercom-bronx, akuvox-intercom-brooklyn, akuvox-intercom-manhattan, akuvox-intercom-nyc, akuvox-intercom-queens...)
+Checked so far: 3,185 of 3,185 service pages (sweep position 715).
+Pass the full blueprint check: 101. Fail: 3,084.
+Sent back to the factory for a rebuild this run: 20 (apartment-building-security-systems-dutchess-county, apartment-building-security-systems-hudson-valley, apartment-building-security-systems-long-island, apartment-building-security-systems-manhattan, apartment-building-security-systems-nassau-county, apartment-building-security-systems-nyc, apartment-building-security-systems-orange-county, apartment-building-security-systems-putnam-county, apartment-building-security-systems-queens, apartment-building-security-systems-staten-island...)
 
 ## Most common failures
 
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 20 (access-control-installation
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,689) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,690) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
@@ -101,6 +101,7 @@ Sent back to the factory for a rebuild this run: 20 (access-control-installation
 - access-control-technician-jobs-nyc
 - access-control-technician-jobs-queens
 - access-control-technician-jobs-staten-island
+- akuvox-intercom-manhattan
 - alarm-com-camera-installation-prices-bronx
 - alarm-com-camera-installation-prices-brooklyn
 - alarm-com-camera-installation-prices-dutchess-county
@@ -433,4 +434,3 @@ Sent back to the factory for a rebuild this run: 20 (access-control-installation
 - dahua-camera-installation-rockland-county
 - dahua-camera-installation-staten-island
 - dahua-camera-installation-ulster-county
-- dahua-camera-installation-westchester-county
