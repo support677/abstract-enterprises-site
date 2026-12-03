@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-03 12:41 UTC)
+# Waiting on Anwar (2026-12-03 15:59 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -38,6 +38,7 @@ brivo-access-control | photos | 16
 axis-camera-installation | keyword list + photos | 16
 annke-camera-installation | keyword list | 16
 amcrest-camera-installation | keyword list | 16
+alarm-com-camera-installation | keyword list | 16
 2n-intercom | photos | 16
 tp-link-tapo-camera-installation | keyword list | 15
 home-security-system-installation | photos | 15
@@ -46,7 +47,6 @@ arlo-camera-installation | keyword list | 15
 hanwha-camera-installation | keyword list | 14
 geovision-camera-installation | keyword list | 13
 first-alert-camera-installation | keyword list | 13
-alarm-com-camera-installation | keyword list | 13
 google-nest-camera-installation | keyword list | 12
 eufy-camera-installation | keyword list | 12
 capture-camera-installation | keyword list | 12
