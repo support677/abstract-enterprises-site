@@ -1111,3 +1111,295 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-hudson-valley
 - https://www.abstractenterprisessecuritysystems.com/intercom-installation-dutchess-county-ny
 - https://nassecurity.com/security/surveillance-camera-system/
+
+## Westchester, Westchester — /apartment-building-security-camera-installation-westchester-county (factory research, 2026-12-03)
+
+- Search results identify **Yonkers, New Rochelle, White Plains, and Mount Vernon** as areas with substantial apartment and larger-building stock; one result claims that buildings with 50 or more units account for 66,378 units countywide, but this figure requires verification against an authoritative government dataset. — https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-westchester-county-ny
+
+- The service context includes **apartment buildings, co-ops, condos, garden complexes, mixed-use properties, offices, warehouses, and retail buildings**. — https://www.yonkerstech.com/home
+
+- Common camera locations identified in the search results include **lobbies, stairwells, parking areas, mailrooms, laundry doors, garages, package rooms, service entrances, and building exteriors**. — https://www.yonkerstech.com/cctv
+
+- Apartment-building projects may involve existing **door buzzers, video intercoms, access-control readers, elevator restrictions, parking gates, and fob or keypad systems**, rather than cameras alone. — https://www.abstractenterprisessecuritysystems.com/condo-security-systems-westchester-county
+
+- Search results describe apartment-building installations as frequently requiring **board approval, riser access, and common-area-only camera views**. — https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-westchester-county-ny
+
+- Existing construction can affect installation: the search results specifically identify **riser access** and the distinction between low-voltage cabling and new 120-volt electrical circuits as project considerations. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-hudson-valley
+
+- One provider states that its low-voltage scope does not include a new 120-volt circuit and that such work is handled by the building’s licensed electrician. This is a provider statement, not independently verified municipal guidance. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-hudson-valley
+
+- A search result states that New York’s Department of State licensing rules can cover CCTV or video-surveillance work when the system is used to detect or monitor intrusion, theft, or similar events. This should be checked against the current statutory and regulatory text before publication. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-westchester-county
+
+- A search result claims that Westchester County home-improvement licensing applies only to residences, condominiums, apartments, or dwellings of no more than three units and therefore does not cover a 40-unit apartment building. This is a legal claim requiring review by counsel or the relevant county office before relying on it. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-westchester-county
+
+- The search results mention municipal alarm permits, including a Cortlandt provision concerning alarm devices, but do not establish that a passive camera system requires an alarm permit. The distinction between recording-only cameras and systems that trigger alarm or emergency response should be confirmed for the property’s municipality. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-westchester-county
+
+- One provider advertises installed apartment-building camera pricing of **$625–$1,875 per camera**, but this is a commercial price claim rather than an independently verified market average. — https://www.abstractenterprisessecuritysystems.com/condo-security-systems-westchester-county
+
+- The same result lists broader related-system figures including approximately **$1,200–$5,000 for multi-unit video intercom**, **$1,500–$2,500 for single-door fob or keypad access**, **$4,000–$15,000 for multi-door access**, and **$15,000–$40,000 or more for a full building with elevator restriction**. These figures are provider-published estimates, not official price data. — https://www.abstractenterprisessecuritysystems.com/condo-security-systems-westchester-county
+
+- A co-op security-camera page advertises a starting package of **$1,099 for four cameras and a recorder installed**, subject to site conditions and additional cameras. This is a provider-specific offer, not a countywide cost benchmark. — https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-westchester-county
+
+- The search results did not provide verified Westchester County **HPD violation data**. HPD is New York City’s Department of Housing Preservation and Development and is generally not the applicable agency for Westchester municipalities. — EMPTY
+
+- The search results did not provide verified Westchester-specific **311 complaint data** connected to apartment-building security cameras. — EMPTY
+
+- The search results did not provide verified Westchester-specific **DOB permit records** for apartment-building camera installations. — EMPTY
+
+- The search results did not provide verified **Landmarks Preservation Commission** rules or municipal historic-district requirements affecting camera installation in Westchester. — EMPTY
+
+- No verified local-news reporting was returned concerning apartment-building security-camera installation in Westchester. — EMPTY
+
+- No usable Reddit thread was returned concerning apartment-building security-camera installation in Westchester. — EMPTY
+
+- No verified Yelp complaints or praise concerning comparable apartment-building security-camera installers in Westchester was returned. — EMPTY
+
+- No Quora question or answer concerning apartment-building security-camera installation in Westchester was returned. — EMPTY
+
+- The available results are dominated by provider pages, including pages from the same provider domain. Independent municipal, legal, news, review, and discussion sources were not found in the gathered results. — EMPTY
+
+### Questions people ask — Apartment Building Security Camera Installation in Westchester
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+
+### AI Overview — Apartment Building Security Camera Installation in Westchester
+
+- EMPTY — No Google AI Overview was captured in the available search results.
+
+- EMPTY — No Google AI Overview claim or cited source was captured for “apartment building security camera installation Westchester.”
+
+- EMPTY — No Google AI Overview claim or cited source was captured for “apartment building security camera installation cost Westchester.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-westchester-county
+- https://www.yonkerstech.com/home
+- https://www.yonkerstech.com/cctv
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-heights-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/condo-security-systems-westchester-county
+- https://abstractcameranewyork.net/
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-orange-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-hudson-valley
+
+## Suffolk, Suffolk — /apartment-building-security-camera-installation-suffolk-county (factory research, 2026-12-03)
+
+- Search results identify **garden apartment complexes** as a relevant building type, with typical coverage including building entrances, parking rows, laundry rooms, and dumpster enclosures; suggested system sizes are 12–32 cameras with a 16- or 32-channel NVR. — https://www.abstractenterprisessecuritysystems.com/security-cameras-suffolk-county
+
+- Relevant apartment-building coverage areas include **lobbies, hallways, stairwells, elevators, basements, roof doors, parking areas, and building perimeters**. Elevator cabling may require coordination with the elevator company. — https://www.abstractenterprisessecuritysystems.com/security-cameras-suffolk-county
+
+- Multi-family installations may combine **IP cameras, keyless access control, video intercoms, PoE cabling, and network configuration**. — https://techsonduty.net/security-system-installation-services-long-island/
+
+- A local installation assessment should review existing wiring, network infrastructure, blind spots, camera placement, storage requirements, and the effect of installation on building operations. — https://vertexsecurity.com/security-systems-long-island/security-cameras-suffolk-county/
+
+- Existing owner- or board-supplied equipment may be installed after checking that the cameras and recorder suit the building; one search result advertises Suffolk labor rates of $90–$180 per hour, but this is a business’s quoted rate rather than an independently verified market average. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-long-island
+
+- Search results state that standard security-camera installation commonly does not require a permit, but this claim was not verified against an official Suffolk County, town, village, or New York State source in the available results. Treat it as **unverified**. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+
+- A new 120-volt circuit or other line-voltage work may require an electrician licensed in the applicable town or village; this distinction between low-voltage camera work and electrical work was presented by a service provider and was not independently verified here. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-suffolk-county
+
+- Exterior drilling, mounting, and cable entry on a rental building generally require landlord or property-owner authorization; condo and HOA installations may also require association approval. — https://www.abstractenterprisessecuritysystems.com/eufy-camera-installation-long-island
+
+- The search results mention New York audio-recording consent restrictions and the need to avoid cameras aimed at a neighbor’s private space, but no official statutory or government source was retrieved to verify the exact application to apartment surveillance. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+
+- Search results mention Suffolk County service coverage in Huntington, Babylon, Bay Shore, and other communities, but they do not establish which individual apartment blocks, businesses, or streets have the greatest need. — https://itgonyc.com/suffolk/security-cameras/
+
+- Search results identify service providers advertising apartment, commercial, multi-tenant, mixed-use, and retail security-camera work in Suffolk County, including ITGoNYC, TechsonDuty, Sabre Integrated Security, Vertex Security, and Abstract Enterprises Security Systems. — https://itgonyc.com/suffolk/security-cameras/ — https://techsonduty.net/security-system-installation-services-long-island/ — https://www.sabreintegrated.com/security-cameras/long-island — https://vertexsecurity.com/security-systems-long-island/security-cameras-suffolk-county/ — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-suffolk-county
+
+- **HPD violations:** EMPTY — no verified New York City HPD source was found showing relevance to Suffolk, New York.
+
+- **311 complaints:** EMPTY — no verified Suffolk-specific 311 complaint dataset or apartment-camera-related complaint was found.
+
+- **DOB permits:** EMPTY — no verified Suffolk County, town, or village DOB permit record concerning apartment security-camera installation was found.
+
+- **LPC rules:** EMPTY — no verified Suffolk-specific Landmarks Preservation Commission rule or landmark-district requirement was found. One search result incorrectly discusses NYC landmark districts while referring to Suffolk County; it should not be used as evidence for Suffolk. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+
+- **Local news:** EMPTY — no verified local-news report specifically concerning apartment-building security-camera installation in Suffolk was found.
+
+- **Reddit:** EMPTY — no Reddit thread was retrieved in the available search results.
+
+- **Quora:** EMPTY — no Quora question was retrieved in the available search results.
+
+- **Yelp complaints or praise:** EMPTY — no verified Yelp review concerning comparable apartment-building security-camera installation near Suffolk was retrieved.
+
+### Questions people ask — Apartment Building Security Camera Installation in Suffolk
+
+- EMPTY — no verified Google People Also Ask questions were retrieved — source URL unavailable
+
+- EMPTY — no verified Google People Also Search For or related-search terms were retrieved — source URL unavailable
+
+- EMPTY — no verified AnswerThePublic-style question fan-out was retrieved — source URL unavailable
+
+- EMPTY — no verified Bing questions were retrieved — source URL unavailable
+
+- EMPTY — no verified DuckDuckGo questions were retrieved — source URL unavailable
+
+- EMPTY — no verified Reddit questions were retrieved — source URL unavailable
+
+- EMPTY — no verified Quora questions were retrieved — source URL unavailable
+
+- EMPTY — no verified Yelp questions or review-derived questions were retrieved — source URL unavailable
+
+### AI Overview — Apartment Building Security Camera Installation in Suffolk
+
+- EMPTY — no Google AI Overview was captured for “apartment building security camera installation Suffolk.”
+
+- EMPTY — no Google AI Overview was captured for “apartment building security camera installation cost Suffolk.”
+
+- EMPTY — no AI Overview cited claims or source citations were available to verify.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county
+- https://itgonyc.com/suffolk/security-cameras/
+- https://www.abstractenterprisessecuritysystems.com/security-cameras-suffolk-county
+- https://abstractcameranewyork.net/
+- https://techsonduty.net/security-system-installation-services-long-island/
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+- https://www.abstractenterprisessecuritysystems.com/condo-security-camera-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-long-island
+- https://www.sabreintegrated.com/security-cameras/long-island
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/affordable-security-cameras-new-york
+- https://vertexsecurity.com/security-systems-long-island/security-cameras-suffolk-county/
+- https://www.abstractenterprisessecuritysystems.com/eufy-camera-installation-long-island
+
+## Queens, Queens — /apartment-building-security-camera-installation-queens (factory research, 2026-12-03)
+
+- Queens apartment-building camera projects commonly cover entrances, lobbies, hallways, stairwells, elevators, mailrooms, package rooms, laundry rooms, basements, rooftops, garages, parking areas, and service areas. — https://nycsecuritysystemspro.com/security-camera-installation-queens/
+
+- Local providers describe work for rental buildings, multifamily properties, co-ops, condos, garden-apartment complexes, mixed-use buildings, offices, and storefront properties. — https://www.imperasecurity.com/security-systems/security-cameras-queens
+
+- Queens building systems may combine security cameras with intercoms, access control, electric door releases, resident key fobs, smart locks, and video intercoms rather than treating cameras as a standalone installation. — https://www.imperasecurity.com/
+
+- Local installation work may include camera placement, structured wiring, recorder setup, and remote-viewing configuration. — https://www.uasecurity.com/security-camera-installation-queens-new-york.htm
+
+- Small apartment buildings and multifamily properties may require different approaches for front entrances, side and rear doors, shared hallways, yards, driveways, and separate in-unit systems. — https://www.roloelectronics.com/queens-ny-security-cameras
+
+- High-rise apartments in Long Island City may use wireless or in-unit equipment for residents, while hardwired common-area installations generally require building approval. — https://www.roloelectronics.com/queens-ny-security-cameras
+
+- Providers specifically market apartment-building work in Astoria, Sunnyside, Forest Hills, Jackson Heights, Flushing, Long Island City, and other Queens neighborhoods. — https://www.imperasecurity.com/security-systems/security-cameras
+
+- Queens-specific installation conditions cited by providers include varied building heights, sightlines, lighting conditions, package rooms, tenant intercoms, entry fobs, and hallway surveillance. — https://secure360inc.com/areas/queens
+
+- The New York City Landmarks Preservation Commission states that security-camera installations on landmarked properties may require an LPC permit. — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+
+- LPC guidance says proposed security cameras should be well spaced and avoid a cluttered or haphazard appearance. — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+
+- LPC guidance allows, subject to staff review and the stated criteria, no more than two security cameras per 25 feet of street frontage for small residential or commercial buildings. — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+
+- LPC guidance allows, subject to staff review and the stated criteria, no more than three security cameras per 25 feet of street frontage for large residential, commercial, and institutional buildings. — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+
+- LPC materials indicate that applications may require color photographs showing the entire building and close-ups of proposed utility, security, or equipment locations. — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+
+- LPC materials indicate that DOB filing drawings may be required when the proposed work requires a Department of Buildings permit. — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+
+- No verified Queens-specific HPD violation dataset, 311 complaint record, or DOB permit record was located in the available search results. — EMPTY
+
+- No verified Queens-specific local-news report about apartment-building security-camera installation was located in the available search results. — EMPTY
+
+- No verified Reddit thread specific to apartment-building security-camera installation in Queens was located in the available search results. — EMPTY
+
+- No verified Quora question specific to apartment-building security-camera installation in Queens was located in the available search results. — EMPTY
+
+- No verified Yelp complaint or praise specific to a nearby apartment-building security-camera installation provider was located in the available search results. — EMPTY
+
+- No verified installation-cost range for Queens apartment-building camera projects was established from the available search results. — EMPTY
+
+### Questions people ask — Apartment Building Security Camera Installation in Queens
+
+- Can you install security cameras in Queens high-rise apartments in Long Island City? — where seen (provider FAQ) — https://www.roloelectronics.com/queens-ny-security-cameras
+
+- Do hardwired security-camera installations in common areas require building approval? — where seen (provider FAQ) — https://www.roloelectronics.com/queens-ny-security-cameras
+
+- Which areas of a Queens apartment building should security cameras cover? — where seen (provider service page) — https://nycsecuritysystemspro.com/security-camera-installation-queens/
+
+- Can apartment-building cameras cover lobbies, hallways, stairwells, elevators, basements, rooftops, garages, and package rooms? — where seen (provider service page) — https://nycsecuritysystemspro.com/security-camera-installation-queens/
+
+- Can cameras be integrated with an apartment building’s intercom and access-control system? — where seen (provider service page) — https://www.imperasecurity.com/
+
+- Can a Queens apartment building use wireless cameras, or does it need hardwired cabling? — where seen (provider FAQ) — https://www.roloelectronics.com/queens-ny-security-cameras
+
+- How should camera coverage be planned for different building heights, sightlines, and lighting conditions in Queens? — where seen (provider service page) — https://secure360inc.com/areas/queens
+
+- How many security cameras can be installed on a landmarked Queens apartment building? — where seen (LPC guidance) — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+
+- Does a landmarked Queens apartment building need an LPC permit for security cameras? — where seen (LPC guidance) — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+
+- Are DOB filing drawings required for an apartment-building security-camera installation? — where seen (LPC guidance) — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+
+- How should security cameras be spaced so a landmarked building does not look cluttered or haphazard? — where seen (LPC guidance) — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+
+- How are apartment-building camera recordings configured for remote viewing? — where seen (provider service page) — https://www.uasecurity.com/security-camera-installation-queens-new-york.htm
+
+- How should recording be sized for the retention period a Queens apartment building needs? — where seen (provider service page) — https://www.uasecurity.com/security-camera-installation-queens-new-york.htm
+
+- Do apartment-building camera systems cover package rooms and tenant entry points? — where seen (provider service page) — https://secure360inc.com/areas/queens
+
+- Can security-camera installation be combined with resident key fobs and electric door releases? — where seen (provider service page) — https://www.imperasecurity.com/
+
+- What does apartment-building security-camera installation cost in Queens? — where seen (Google PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp) — EMPTY
+
+- Which Queens security-camera installer is best for an apartment building? — where seen (Google PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp) — EMPTY
+
+- How long does apartment-building security-camera installation take in Queens? — where seen (Google PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp) — EMPTY
+
+- Do Queens apartment buildings need permits for interior security cameras? — where seen (Google PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp) — EMPTY
+
+- Can apartment-building security cameras record audio in Queens? — where seen (Google PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp) — EMPTY
+
+- What is the difference between PoE, Wi-Fi, and analog security cameras for a Queens apartment building? — where seen (Google PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp) — EMPTY
+
+- Can tenants access apartment-building security-camera footage? — where seen (Google PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp) — EMPTY
+
+- How long should a Queens apartment building retain camera footage? — where seen (Google PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp) — EMPTY
+
+- What maintenance is needed after apartment-building camera installation? — where seen (Google PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp) — EMPTY
+
+- No verified Google People Also Ask list was available in the gathered results. — EMPTY
+
+- No verified Google People Also Search For or related-search list was available in the gathered results. — EMPTY
+
+- No verified AnswerThePublic question fan-out was available in the gathered results. — EMPTY
+
+- No verified Bing-specific question list was available in the gathered results. — EMPTY
+
+- No verified DuckDuckGo-specific question list was available in the gathered results. — EMPTY
+
+### AI Overview — Apartment Building Security Camera Installation in Queens
+
+- No verifiable Google AI Overview was captured for “apartment building security camera installation Queens.” — EMPTY
+
+- No verifiable Google AI Overview was captured for “apartment building security camera installation cost Queens.” — EMPTY
+
+- No AI Overview claims or cited sources could be quoted without inventing information. — EMPTY
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-queens
+- https://nycsecuritysystemspro.com/security-camera-installation-queens/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens
+- https://www.uasecurity.com/security-camera-system-installation-queens-new-york.htm
+- https://www.uasecurity.com/security-camera-systems-queens-new-york.htm
+- https://nycsecuritysystemspro.com/security-camera-installation-nyc/
+- https://www.imperasecurity.com/security-systems/security-cameras
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc
+- https://www.imperasecurity.com/security-systems/security-cameras-queens
+- https://www.abstractenterprisessecuritysystems.com/condo-security-camera-installation-queens
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- https://www.roloelectronics.com/queens-ny-security-cameras
+- https://www.imperasecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-queens
+- https://secure360inc.com/areas/queens
