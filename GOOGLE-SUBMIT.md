@@ -3907,3 +3907,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-03 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-westchester-county | QUEUED
 2026-12-03 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-queens | QUEUED
 2026-12-03 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-orange-county | QUEUED
+2026-12-03 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-suffolk-county | QUEUED
