@@ -1,11 +1,11 @@
-# Waiting on Anwar (2026-12-03 15:59 UTC)
+# Waiting on Anwar (2026-12-03 21:41 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
 service | needs | queued pages
 ---|---|---
+door-buzzer-installation | keyword list | 38
 smart-lock-installation | keyword list | 20
-door-buzzer-installation | keyword list | 18
 zosi-camera-installation | keyword list + photos | 16
 wyze-camera-installation | keyword list + photos | 16
 video-surveillance-installation | photos | 16
@@ -35,23 +35,22 @@ digital-watchdog-camera-installation | keyword list + photos | 16
 d-link-camera-installation | keyword list + photos | 16
 butterflymx-installation | photos | 16
 brivo-access-control | photos | 16
+blink-camera-installation | keyword list | 16
 axis-camera-installation | keyword list + photos | 16
+avycon-camera-installation | keyword list | 16
+arlo-camera-installation | keyword list | 16
 annke-camera-installation | keyword list | 16
 amcrest-camera-installation | keyword list | 16
 alarm-com-camera-installation | keyword list | 16
-2n-intercom | photos | 16
 tp-link-tapo-camera-installation | keyword list | 15
 home-security-system-installation | photos | 15
 burglar-alarm-installation | photos | 15
-arlo-camera-installation | keyword list | 15
 hanwha-camera-installation | keyword list | 14
 geovision-camera-installation | keyword list | 13
 first-alert-camera-installation | keyword list | 13
 google-nest-camera-installation | keyword list | 12
 eufy-camera-installation | keyword list | 12
 capture-camera-installation | keyword list | 12
-blink-camera-installation | keyword list | 12
-avycon-camera-installation | keyword list | 12
 home-automation-installation | keyword list + photos | 4
 intercom-repair | keyword list | 1
 commercial-security-camera-installation | keyword list | 1
