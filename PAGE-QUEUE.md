@@ -1390,7 +1390,7 @@ REBUILD | tv-installation-spuyten-duyvil-bronx-ny | TV Installation | Spuyten Du
 REBUILD | tv-installation-throggs-neck-bronx-ny | TV Installation | Throggs Neck, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | tv-installation-unionport-bronx-ny | TV Installation | Unionport, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | tv-installation-wakefield-bronx-ny | TV Installation | Wakefield, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | tv-installation-wyckoff-heights-brooklyn-ny | TV Installation | Wyckoff Heights, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-wyckoff-heights-brooklyn-ny | TV Installation | Wyckoff Heights, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | tv-installation-kingsbridge-heights-bronx-ny | TV Installation Kingsbridge | Heights, Bronx | up /tv-installation-kingsbridge-bronx-ny | (646) 490-0629 | GBP Bronx
 
 # REBUILD batch 2026-10-25 (factory): template clones (20%+ phrase overlap with a sibling) that do NOT rank top-20 for their own title keyword (Firecrawl, NYC). Pages that rank were left alone per Anwar.
@@ -1426,22 +1426,22 @@ REBUILD | access-control-installation-flatbush-brooklyn-ny | Access Control Inst
 REBUILD | access-control-installation-flatlands-brooklyn-ny | Access Control Installation | Flatlands, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-fort-greene-brooklyn-ny | Access Control Installation | Fort Greene, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-foxhurst-bronx-ny | Access Control Installation | Foxhurst, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-gerritsen-beach-brooklyn-ny | Access Control Installation | Gerritsen Beach, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-gravesend-brooklyn-ny | Access Control Installation | Gravesend, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-greenpoint-brooklyn-ny | Access Control Installation | Greenpoint, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-greenwood-heights-brooklyn-ny | Access Control Installation | Greenwood Heights, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-homecrest-brooklyn-ny | Access Control Installation | Homecrest, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-gerritsen-beach-brooklyn-ny | Access Control Installation | Gerritsen Beach, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-gravesend-brooklyn-ny | Access Control Installation | Gravesend, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-greenpoint-brooklyn-ny | Access Control Installation | Greenpoint, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-greenwood-heights-brooklyn-ny | Access Control Installation | Greenwood Heights, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-homecrest-brooklyn-ny | Access Control Installation | Homecrest, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-hudson-hill-bronx-ny | Access Control Installation | Hudson Hill, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-kensington-brooklyn-ny | Access Control Installation | Kensington, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-kensington-brooklyn-ny | Access Control Installation | Kensington, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-longwood-bronx-ny | Access Control Installation | Longwood, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-madison-brooklyn-ny | Access Control Installation | Madison, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-manhattan-beach-brooklyn-ny | Access Control Installation | Manhattan Beach, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-midwood-brooklyn-ny | Access Control Installation | Midwood, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-mill-basin-brooklyn-ny | Access Control Installation | Mill Basin, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-madison-brooklyn-ny | Access Control Installation | Madison, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-manhattan-beach-brooklyn-ny | Access Control Installation | Manhattan Beach, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-midwood-brooklyn-ny | Access Control Installation | Midwood, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-mill-basin-brooklyn-ny | Access Control Installation | Mill Basin, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-mott-haven-bronx-ny | Access Control Installation | Mott Haven, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | access-control-installation-mount-hope-bronx-ny | Access Control Installation | Mount Hope, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-ocean-hill-brooklyn-ny | Access Control Installation | Ocean Hill, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-ocean-parkway-brooklyn-ny | Access Control Installation | Ocean Parkway, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-ocean-hill-brooklyn-ny | Access Control Installation | Ocean Hill, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-ocean-parkway-brooklyn-ny | Access Control Installation | Ocean Parkway, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-park-versailles-bronx-ny | Access Control Installation | Park Versailles, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | access-control-installation-prospect-lefferts-gardens-brooklyn-ny | Access Control Installation | Prospect Lefferts Gardens, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-riverdale-bronx-ny | Access Control Installation | Riverdale, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
@@ -1727,9 +1727,9 @@ REBUILD | tv-installation-weeksville-brooklyn-ny | TV Installation | Weeksville,
 REBUILD | tv-installation-west-farms-bronx-ny | TV Installation | West Farms, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | tv-installation-westchester-heights-bronx-ny | TV Installation | Westchester Heights, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | tv-installation-williamsburg-brooklyn-ny | TV Installation | Williamsburg, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-windsor-terrace-brooklyn-ny | TV Installation | Windsor Terrace, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-wingate-brooklyn-ny | TV Installation | Wingate, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-woodlawn-heights-bronx-ny | TV Installation | Woodlawn Heights, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | tv-installation-windsor-terrace-brooklyn-ny | TV Installation | Windsor Terrace, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-wingate-brooklyn-ny | TV Installation | Wingate, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-woodlawn-heights-bronx-ny | TV Installation | Woodlawn Heights, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | luminys-camera-installation-nyc | Luminys Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | luminys-camera-installation-long-island | Luminys Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | luminys-camera-installation-hudson-valley | Luminys Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx

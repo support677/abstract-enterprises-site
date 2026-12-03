@@ -1,38 +1,38 @@
-# Blueprint audit (2026-12-03 12:19 UTC)
+# Blueprint audit (2026-12-03 13:54 UTC)
 
-Checked so far: 2,987 of 3,183 service pages (sweep position 3,000).
-Pass the full blueprint check: 121. Fail: 2,866.
-Sent back to the factory for a rebuild this run: 20 (structured-cabling-installation-ocean-parkway-brooklyn-ny, structured-cabling-installation-pelham-bay-bronx-ny, structured-cabling-installation-port-morris-bronx-ny, structured-cabling-installation-prospect-heights-brooklyn-ny, structured-cabling-installation-prospect-lefferts-gardens-brooklyn-ny, structured-cabling-installation-prospect-park-south-brooklyn-ny, structured-cabling-installation-ridgewood-brooklyn-ny, structured-cabling-installation-silver-beach-bronx-ny, structured-cabling-installation-south-slope-brooklyn-ny, structured-cabling-installation-sunset-park-brooklyn-ny...)
+Checked so far: 3,170 of 3,185 service pages (sweep position 115).
+Pass the full blueprint check: 121. Fail: 3,049.
+Sent back to the factory for a rebuild this run: 16 (tv-installation-windsor-terrace-brooklyn-ny, tv-installation-wingate-brooklyn-ny, tv-installation-woodlawn-heights-bronx-ny, tv-installation-wyckoff-heights-brooklyn-ny, access-control-installation-gerritsen-beach-brooklyn-ny, access-control-installation-gravesend-brooklyn-ny, access-control-installation-greenpoint-brooklyn-ny, access-control-installation-greenwood-heights-brooklyn-ny, access-control-installation-homecrest-brooklyn-ny, access-control-installation-kensington-brooklyn-ny...)
 
 ## Most common failures
 
-- 2,763 pages: missing <meta> twitter:image
-- 2,762 pages: no visible X date
-- 2,695 pages: missing <meta> twitter:description
-- 2,695 pages: missing <meta> twitter:title
-- 2,679 pages: missing <meta> twitter:card
-- 2,310 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
-- 2,304 pages: schema AggregateRating is not ratingValue N / reviewCount N
-- 2,294 pages: rating N / N not shown in visible text
-- 1,907 pages: missing <meta> og:description
-- 1,645 pages: rendered word count N (required N-N)
-- 1,635 pages: N figure images (exactly N required)
-- 1,619 pages: no dateModified in schema
-- 1,415 pages: missing <meta> og:type
-- 1,413 pages: no HowTo schema
-- 1,411 pages: Service schema: no offers (Offer with the area's starting price)
-- 1,408 pages: missing <meta> og:image
-- 1,402 pages: no visible FAQ (.faq-question / .faq-answer)
-- 1,359 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
-- 1,356 pages: no BreadcrumbList schema
-- 1,324 pages: N /api/contact forms (hero + detail required)
-- 1,181 pages: meta description is N chars (required N-N)
-- 909 pages: missing <meta> og:url
-- 903 pages: missing <meta> og:title
-- 675 pages: no Service schema
-- 669 pages: no LocalBusiness schema
+- 2,934 pages: missing <meta> twitter:image
+- 2,932 pages: no visible X date
+- 2,866 pages: missing <meta> twitter:description
+- 2,866 pages: missing <meta> twitter:title
+- 2,850 pages: missing <meta> twitter:card
+- 2,492 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
+- 2,486 pages: schema AggregateRating is not ratingValue N / reviewCount N
+- 2,476 pages: rating N / N not shown in visible text
+- 2,002 pages: missing <meta> og:description
+- 1,802 pages: rendered word count N (required N-N)
+- 1,793 pages: N figure images (exactly N required)
+- 1,761 pages: no dateModified in schema
+- 1,551 pages: missing <meta> og:image
+- 1,549 pages: missing <meta> og:type
+- 1,544 pages: no visible FAQ (.faq-question / .faq-answer)
+- 1,511 pages: no HowTo schema
+- 1,487 pages: Service schema: no offers (Offer with the area's starting price)
+- 1,464 pages: no BreadcrumbList schema
+- 1,450 pages: N /api/contact forms (hero + detail required)
+- 1,392 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
+- 1,299 pages: meta description is N chars (required N-N)
+- 979 pages: missing <meta> og:url
+- 973 pages: missing <meta> og:title
+- 734 pages: no LocalBusiness schema
+- 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,536) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,683) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
