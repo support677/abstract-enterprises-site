@@ -590,7 +590,7 @@ REBUILD | akuvox-intercom-nyc | Akuvox Intercom | NYC hub | up / | (800) 486-094
 BUILDING 2026-12-03T15:39Z factory REBUILD | akuvox-intercom-manhattan | Akuvox Intercom | Manhattan | up /akuvox-intercom-nyc | (929) 560-0737 | GBP Bronx
 LIVE | akuvox-intercom-brooklyn | Akuvox Intercom | Brooklyn | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | akuvox-intercom-queens | Akuvox Intercom | Queens | up /akuvox-intercom-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-03T21:23Z factory REBUILD | akuvox-intercom-bronx | Akuvox Intercom | Bronx | up /akuvox-intercom-nyc | (646) 490-0629 | GBP Bronx
+REBUILD | akuvox-intercom-bronx | Akuvox Intercom | Bronx | up /akuvox-intercom-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | akuvox-intercom-staten-island | Akuvox Intercom | Staten Island | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-03T13:54Z factory | akuvox-intercom-long-island | Akuvox Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-03T13:54Z factory | akuvox-intercom-hudson-valley | Akuvox Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
@@ -623,7 +623,7 @@ LIVE | 2n-intercom-manhattan | 2N Intercom | Manhattan | up /2n-intercom-nyc | (
 LIVE | 2n-intercom-brooklyn | 2N Intercom | Brooklyn | up /2n-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | 2n-intercom-queens | 2N Intercom | Queens | up /2n-intercom-nyc | (347) 434-6392 | GBP Bronx
 LIVE | 2n-intercom-bronx | 2N Intercom | Bronx | up /2n-intercom-nyc | (646) 490-0629 | GBP Bronx
-BUILDING 2026-12-03T21:23Z factory | 2n-intercom-staten-island | 2N Intercom | Staten Island | up /2n-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | 2n-intercom-staten-island | 2N Intercom | Staten Island | up /2n-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-03T21:23Z factory | 2n-intercom-long-island | 2N Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-03T21:23Z factory | 2n-intercom-hudson-valley | 2N Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | 2n-intercom-nassau-county | 2N Intercom | Nassau | up /2n-intercom-long-island | (516) 346-5778 | GBP Brooklyn
