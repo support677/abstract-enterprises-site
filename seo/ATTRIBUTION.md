@@ -1,13 +1,13 @@
 # AESS Attribution — what produces calls and paid jobs
 
-_Generated 2026-12-02 03:14 AM ET by the nightly match on aess-hcp-webhooks. Source of truth: Airtable → Attribution. Money = Housecall Pro job totals and payments, never estimated. Leads with weak evidence are **unattributed**, not guessed._
+_Generated 2026-12-03 03:15 AM ET by the nightly match on aess-hcp-webhooks. Source of truth: Airtable → Attribution. Money = Housecall Pro job totals and payments, never estimated. Leads with weak evidence are **unattributed**, not guessed._
 
 ## How to use this (for posting / page tasks)
 
 1. Lean toward the channels, services, areas and pages at the top of the **Paid** columns below.
 2. Keep variety: never drop a service or area entirely — keep at least ~1 in 5 posts/pages on things not yet proven.
 3. Unattributed leads don't count for or against anything; they mean tracking is missing (no UTM, untracked number).
-4. Unattributed share, last 30 days: **21 of 1169** leads.
+4. Unattributed share, last 30 days: **21 of 1184** leads.
 
 ## Last 7 days
 
@@ -15,79 +15,66 @@ _Generated 2026-12-02 03:14 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| unattributed | 3 | 1 | $1,112 | $757 |
-| repeat customer | 6 | 2 | $1,174 | $464 |
-| website | 4 | 1 | $7,473 | $391 |
-| direct / unknown | 71 | 0 | $1,363 | $0 |
-| google | 11 | 0 | $0 | $0 |
-| chatgpt.com | 7 | 0 | $0 | $0 |
+| unattributed | 2 | 1 | $937 | $757 |
+| website | 2 | 1 | $668 | $391 |
+| repeat customer | 4 | 2 | $680 | $309 |
+| direct / unknown | 71 | 0 | $542 | $0 |
+| other | 1 | 1 | $258 | $0 |
+| google | 17 | 1 | $0 | $0 |
+| chatgpt.com | 4 | 0 | $0 | $0 |
 
 ### By service
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| (not set) | 78 | 4 | $9,909 | $1,611 |
-| Intercom Repair | 1 | 0 | $530 | $0 |
-| Security Camera Installation | 1 | 0 | $392 | $0 |
-| Door Buzzer Repair | 2 | 0 | $290 | $0 |
+| (not set) | 77 | 5 | $2,693 | $1,457 |
+| Security Camera Installation | 6 | 1 | $392 | $0 |
 | Sonos Installation | 5 | 0 | $0 | $0 |
 | Fiber Optic Installation | 4 | 0 | $0 | $0 |
 | Structured Cabling Installation | 3 | 0 | $0 | $0 |
 | Access Control Installation | 2 | 0 | $0 | $0 |
+| Contact | 2 | 0 | $0 | $0 |
 | Structured Cabling Pricing | 1 | 0 | $0 | $0 |
-| Video Wall Installation | 1 | 0 | $0 | $0 |
-| Cctv Installation | 1 | 0 | $0 | $0 |
-| Tv Mounting Prices | 1 | 0 | $0 | $0 |
-| Contact | 1 | 0 | $0 | $0 |
 | Tv Installation | 1 | 0 | $0 | $0 |
 
 ### By area
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| Bronx | 5 | 1 | $1,227 | $757 |
-| Brooklyn | 9 | 1 | $8,674 | $391 |
-| Bay Shore | 1 | 1 | $309 | $309 |
+| Bronx | 3 | 1 | $937 | $757 |
+| Brooklyn | 11 | 3 | $1,344 | $545 |
 | Flushing | 1 | 1 | $154 | $154 |
 | Hudson Valley | 1 | 0 | $392 | $0 |
-| West Babylon | 1 | 0 | $190 | $0 |
-| Apt 10 | 1 | 0 | $175 | $0 |
-| (not set) | 61 | 0 | $0 | $0 |
+| New York | 2 | 1 | $258 | $0 |
+| (not set) | 66 | 0 | $0 | $0 |
 | NYC | 10 | 0 | $0 | $0 |
-| Rockland | 4 | 0 | $0 | $0 |
 | Dutchess | 4 | 0 | $0 | $0 |
 | Selden | 1 | 0 | $0 | $0 |
 | Bohemia | 1 | 0 | $0 | $0 |
-| New York | 1 | 0 | $0 | $0 |
-| Long Island | 1 | 0 | $0 | $0 |
+| Rockland | 1 | 0 | $0 | $0 |
 
 ### By page / post
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| (not set) | 77 | 4 | $9,909 | $1,611 |
-| intercom-repair-brooklyn | 1 | 0 | $530 | $0 |
+| (not set) | 74 | 5 | $2,693 | $1,457 |
 | security-camera-installation-hudson-valley-ny | 1 | 0 | $392 | $0 |
-| door-buzzer-repair-bronx-new-york | 2 | 0 | $290 | $0 |
+| security-camera-installation-brooklyn-ny | 5 | 1 | $0 | $0 |
 | sonos-installation-nyc | 5 | 0 | $0 | $0 |
 | fiber-optic-installation-dutchess-county | 4 | 0 | $0 | $0 |
 | structured-cabling-installation-nyc | 3 | 0 | $0 | $0 |
+| home | 3 | 0 | $0 | $0 |
 | access-control-installation-nyc | 2 | 0 | $0 | $0 |
+| contact-us | 2 | 0 | $0 | $0 |
 | structured-cabling-pricing-brooklyn | 1 | 0 | $0 | $0 |
-| video-wall-installation-rockland-county | 1 | 0 | $0 | $0 |
-| cctv-installation-rockland-county | 1 | 0 | $0 | $0 |
-| home | 1 | 0 | $0 | $0 |
-| tv-mounting-prices-long-island | 1 | 0 | $0 | $0 |
-| contact-us | 1 | 0 | $0 | $0 |
 | tv-installation-rockland-county | 1 | 0 | $0 | $0 |
 
 ### By campaign (utm_campaign)
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| (not set) | 98 | 3 | $3,649 | $1,220 |
-| Abstract Brooklyn | 3 | 1 | $7,473 | $391 |
-| Abstract Rockland | 1 | 0 | $0 | $0 |
+| (not set) | 99 | 5 | $2,417 | $1,066 |
+| Abstract Brooklyn | 2 | 1 | $668 | $391 |
 
 ## Last 30 days
 
@@ -95,12 +82,12 @@ _Generated 2026-12-02 03:14 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| website | 29 | 13 | $37,001 | $25,482 |
-| repeat customer | 30 | 14 | $22,842 | $6,290 |
+| website | 28 | 14 | $36,742 | $25,762 |
+| repeat customer | 29 | 15 | $22,692 | $6,444 |
 | unattributed | 21 | 9 | $15,928 | $5,911 |
-| direct / unknown | 815 | 1 | $4,769 | $2,016 |
-| hcp: google | 1 | 1 | $2,395 | $0 |
-| google | 125 | 0 | $100 | $0 |
+| direct / unknown | 826 | 2 | $4,769 | $2,296 |
+| other | 1 | 1 | $258 | $0 |
+| google | 131 | 1 | $100 | $0 |
 | gbp | 2 | 1 | $0 | $0 |
 | chatgpt.com | 125 | 0 | $0 | $0 |
 | facebook | 15 | 0 | $0 | $0 |
@@ -113,12 +100,12 @@ _Generated 2026-12-02 03:14 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| (not set) | 338 | 39 | $81,722 | $39,700 |
-| Intercom Repair | 1 | 0 | $530 | $0 |
-| Security Camera Installation | 8 | 0 | $492 | $0 |
+| (not set) | 347 | 41 | $79,176 | $40,134 |
+| Intercom Repair | 1 | 1 | $530 | $280 |
+| Security Camera Installation | 13 | 1 | $492 | $0 |
 | Door Buzzer Repair | 2 | 0 | $290 | $0 |
 | Careers | 745 | 0 | $0 | $0 |
-| Contact | 14 | 0 | $0 | $0 |
+| Contact | 15 | 0 | $0 | $0 |
 | Lorex Camera Installation | 13 | 0 | $0 | $0 |
 | Structured Cabling Installation | 8 | 0 | $0 | $0 |
 | Access Control Installation | 5 | 0 | $0 | $0 |
@@ -133,12 +120,12 @@ _Generated 2026-12-02 03:14 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| Brooklyn | 48 | 17 | $46,522 | $29,691 |
+| Brooklyn | 51 | 20 | $43,874 | $30,405 |
 | White Plains | 1 | 1 | $5,122 | $2,667 |
 | Springfield Gardens  | 1 | 1 | $2,697 | $2,547 |
 | Bronx | 7 | 2 | $1,227 | $757 |
 | Westchester | 3 | 3 | $3,543 | $717 |
-| New York | 4 | 1 | $617 | $617 |
+| New York | 5 | 2 | $874 | $617 |
 | Briarwood | 1 | 1 | $524 | $524 |
 | Queens | 11 | 3 | $891 | $491 |
 | Bay Shore | 1 | 1 | $309 | $309 |
@@ -153,28 +140,28 @@ _Generated 2026-12-02 03:14 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| (not set) | 331 | 39 | $81,722 | $39,700 |
-| intercom-repair-brooklyn | 1 | 0 | $530 | $0 |
+| (not set) | 338 | 41 | $79,176 | $40,134 |
+| intercom-repair-brooklyn | 1 | 1 | $530 | $280 |
 | security-camera-installation-hudson-valley-ny | 1 | 0 | $392 | $0 |
 | door-buzzer-repair-bronx-new-york | 2 | 0 | $290 | $0 |
 | security-camera-installation-queens | 2 | 0 | $100 | $0 |
+| security-camera-installation-brooklyn-ny | 6 | 1 | $0 | $0 |
 | careers | 745 | 0 | $0 | $0 |
-| contact-us | 14 | 0 | $0 | $0 |
-| home | 8 | 0 | $0 | $0 |
+| contact-us | 15 | 0 | $0 | $0 |
+| home | 10 | 0 | $0 | $0 |
 | canarsie | 7 | 0 | $0 | $0 |
 | sonos-installation-nyc | 5 | 0 | $0 | $0 |
 | structured-cabling-pricing-suffolk-county | 4 | 0 | $0 | $0 |
 | fiber-optic-installation-dutchess-county | 4 | 0 | $0 | $0 |
 | structured-cabling-installation-nyc | 3 | 0 | $0 | $0 |
 | fire-alarm-installation-long-island-ny | 3 | 0 | $0 | $0 |
-| super-live-plus-app-support-repair-suffolk-county | 3 | 0 | $0 | $0 |
 
 ### By campaign (utm_campaign)
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| Abstract Brooklyn | 18 | 8 | $32,636 | $24,765 |
-| (not set) | 1121 | 25 | $46,035 | $14,218 |
+| Abstract Brooklyn | 17 | 9 | $32,378 | $25,045 |
+| (not set) | 1137 | 28 | $43,747 | $14,652 |
 | Abstract Westchester | 3 | 3 | $3,543 | $717 |
 | Suffolk County | 4 | 1 | $822 | $0 |
 | Abstract Rockland | 3 | 1 | $0 | $0 |
@@ -189,7 +176,7 @@ _Generated 2026-12-02 03:14 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 ## Website call/text taps, last 7 days
 
-11 taps. Top pages: free-quote (3), contact-us (3), home (2), security-camera-installation-hudson-valley-ny (2), electrician-conduit-jobs-brooklyn (1)
+17 taps. Top pages: contact-us (3), intercom-repair-manhattan (3), structured-cabling-installation-nyc (2), free-quote (2), home (2), security-camera-installation-hudson-valley-ny (2), tv-installation-westchester-county (1), camera-calculator (1), intercom-repair-brooklyn (1)
 
 ## PostHog traffic
 
