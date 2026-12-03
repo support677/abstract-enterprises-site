@@ -1,6 +1,6 @@
 {
 "_": {
-"cursor": 115
+"cursor": 415
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-03",
@@ -5216,7 +5216,7 @@
 ]
 },
 "access-control-installation-port-morris-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 51,
 "first": [
 "rendered word count 4,618 (required 12,000-25,000)",
@@ -5279,7 +5279,7 @@
 ]
 },
 "access-control-installation-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 130,
 "first": [
 "rendered word count 7,180 (required 12,000-25,000)",
@@ -5381,7 +5381,7 @@
 ]
 },
 "access-control-installation-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Prospect Lefferts Gardens means fobs, keypads, phone keys and electric locks on'",
@@ -5403,7 +5403,7 @@
 ]
 },
 "access-control-installation-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -5429,7 +5429,7 @@
 ]
 },
 "access-control-installation-putnam-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 55,
 "first": [
 "rendered word count 4,518 (required 12,000-25,000)",
@@ -5490,7 +5490,7 @@
 ]
 },
 "access-control-installation-queens": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 69,
 "first": [
 "rendered word count 6,080 (required 12,000-25,000)",
@@ -5564,7 +5564,7 @@
 ]
 },
 "access-control-installation-remsen-village-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 131,
 "first": [
 "rendered word count 7,180 (required 12,000-25,000)",
@@ -5667,7 +5667,7 @@
 ]
 },
 "access-control-installation-ridgewood-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -5693,7 +5693,7 @@
 ]
 },
 "access-control-installation-riverdale-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 49,
 "first": [
 "rendered word count 5,035 (required 12,000-25,000)",
@@ -5754,7 +5754,7 @@
 ]
 },
 "access-control-installation-rockland-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 57,
 "first": [
 "rendered word count 5,536 (required 12,000-25,000)",
@@ -5816,7 +5816,7 @@
 ]
 },
 "access-control-installation-schuylerville-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 52,
 "first": [
 "rendered word count 4,067 (required 12,000-25,000)",
@@ -5880,7 +5880,7 @@
 ]
 },
 "access-control-installation-sea-gate-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 131,
 "first": [
 "rendered word count 7,180 (required 12,000-25,000)",
@@ -5983,7 +5983,7 @@
 ]
 },
 "access-control-installation-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Sheepshead Bay means putting encrypted fobs, personal codes and phone keys on t'",
@@ -6005,7 +6005,7 @@
 ]
 },
 "access-control-installation-silver-beach-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 51,
 "first": [
 "rendered word count 4,757 (required 12,000-25,000)",
@@ -6068,7 +6068,7 @@
 ]
 },
 "access-control-installation-soundview-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -6091,7 +6091,7 @@
 ]
 },
 "access-control-installation-south-slope-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in South Slope starts with a street door that closes and locks by itself, because '",
@@ -6113,7 +6113,7 @@
 ]
 },
 "access-control-installation-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -6139,7 +6139,7 @@
 ]
 },
 "access-control-installation-spring-creek-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 131,
 "first": [
 "rendered word count 7,180 (required 12,000-25,000)",
@@ -6242,7 +6242,7 @@
 ]
 },
 "access-control-installation-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 51,
 "first": [
 "rendered word count 4,744 (required 12,000-25,000)",
@@ -6305,7 +6305,7 @@
 ]
 },
 "access-control-installation-starrett-city-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -6334,7 +6334,7 @@
 ]
 },
 "access-control-installation-staten-island": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 42,
 "first": [
 "rendered word count 6,585 (required 12,000-25,000)",
@@ -6388,7 +6388,7 @@
 ]
 },
 "access-control-installation-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Stuyvesant Heights means fitting fob readers, keypads, electric strikes and vid'",
@@ -6410,7 +6410,7 @@
 ]
 },
 "access-control-installation-suffolk-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 52,
 "first": [
 "rendered word count 4,741 (required 12,000-25,000)",
@@ -6468,7 +6468,7 @@
 ]
 },
 "access-control-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 131,
 "first": [
 "rendered word count 7,180 (required 12,000-25,000)",
@@ -6571,7 +6571,7 @@
 ]
 },
 "access-control-installation-the-hub-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 50,
 "first": [
 "rendered word count 7,360 (required 12,000-25,000)",
@@ -6633,7 +6633,7 @@
 ]
 },
 "access-control-installation-throggs-neck-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -6656,7 +6656,7 @@
 ]
 },
 "access-control-installation-tremont-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -6679,7 +6679,7 @@
 ]
 },
 "access-control-installation-ulster-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 52,
 "first": [
 "rendered word count 4,267 (required 12,000-25,000)",
@@ -6737,7 +6737,7 @@
 ]
 },
 "access-control-installation-unionport-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 51,
 "first": [
 "rendered word count 4,603 (required 12,000-25,000)",
@@ -6800,7 +6800,7 @@
 ]
 },
 "access-control-installation-university-heights-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 53,
 "first": [
 "rendered word count 7,879 (required 12,000-25,000)",
@@ -6865,7 +6865,7 @@
 ]
 },
 "access-control-installation-van-cortlandt-village-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 54,
 "first": [
 "rendered word count 8,097 (required 12,000-25,000)",
@@ -6931,7 +6931,7 @@
 ]
 },
 "access-control-installation-van-nest-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 51,
 "first": [
 "rendered word count 4,877 (required 12,000-25,000)",
@@ -6994,7 +6994,7 @@
 ]
 },
 "access-control-installation-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 131,
 "first": [
 "rendered word count 7,180 (required 12,000-25,000)",
@@ -7097,7 +7097,7 @@
 ]
 },
 "access-control-installation-wakefield-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 53,
 "first": [
 "rendered word count 8,039 (required 12,000-25,000)",
@@ -7162,7 +7162,7 @@
 ]
 },
 "access-control-installation-washingtonville-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -7185,7 +7185,7 @@
 ]
 },
 "access-control-installation-weeksville-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Weeksville means putting a fob reader, keypad or video entry panel on a street '",
@@ -7207,7 +7207,7 @@
 ]
 },
 "access-control-installation-west-farms-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 50,
 "first": [
 "rendered word count 4,531 (required 12,000-25,000)",
@@ -7269,7 +7269,7 @@
 ]
 },
 "access-control-installation-westchester-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 44,
 "first": [
 "rendered word count 6,133 (required 12,000-25,000)",
@@ -7323,7 +7323,7 @@
 ]
 },
 "access-control-installation-westchester-heights-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 51,
 "first": [
 "rendered word count 4,501 (required 12,000-25,000)",
@@ -7386,7 +7386,7 @@
 ]
 },
 "access-control-installation-westchester-square-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -7409,7 +7409,7 @@
 ]
 },
 "access-control-installation-williamsbridge-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -7433,7 +7433,7 @@
 ]
 },
 "access-control-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -7459,7 +7459,7 @@
 ]
 },
 "access-control-installation-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -7486,7 +7486,7 @@
 ]
 },
 "access-control-installation-wingate-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 131,
 "first": [
 "rendered word count 7,158 (required 12,000-25,000)",
@@ -7589,7 +7589,7 @@
 ]
 },
 "access-control-installation-woodlawn-heights-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 52,
 "first": [
 "rendered word count 8,366 (required 12,000-25,000)",
@@ -7653,7 +7653,7 @@
 ]
 },
 "access-control-installation-woodstock-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 54,
 "first": [
 "rendered word count 8,138 (required 12,000-25,000)",
@@ -7719,7 +7719,7 @@
 ]
 },
 "access-control-installation-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 130,
 "first": [
 "rendered word count 7,180 (required 12,000-25,000)",
@@ -7821,7 +7821,7 @@
 ]
 },
 "access-control-technician-jobs-bronx": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 19,
 "first": [
 "rendered word count 1,189 (required 12,000-25,000)",
@@ -7852,7 +7852,7 @@
 ]
 },
 "access-control-technician-jobs-brooklyn": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 17,
 "first": [
 "rendered word count 1,183 (required 12,000-25,000)",
@@ -7881,7 +7881,7 @@
 ]
 },
 "access-control-technician-jobs-manhattan": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 19,
 "first": [
 "rendered word count 1,170 (required 12,000-25,000)",
@@ -7912,7 +7912,7 @@
 ]
 },
 "access-control-technician-jobs-nyc": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 21,
 "first": [
 "rendered word count 1,542 (required 12,000-25,000)",
@@ -7939,7 +7939,7 @@
 ]
 },
 "access-control-technician-jobs-queens": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 19,
 "first": [
 "rendered word count 1,166 (required 12,000-25,000)",
@@ -7970,7 +7970,7 @@
 ]
 },
 "access-control-technician-jobs-staten-island": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 17,
 "first": [
 "rendered word count 1,167 (required 12,000-25,000)",
@@ -7999,67 +7999,105 @@
 ]
 },
 "aiphone-intercom-bronx": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "aiphone-intercom-brooklyn": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "aiphone-intercom-manhattan": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "aiphone-intercom-nyc": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "aiphone-intercom-queens": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "akuvox-intercom-bronx": {
-"checked": "2026-12-02",
-"fails": 0,
-"first": [],
-"kinds": []
+"checked": "2026-12-03",
+"fails": 1,
+"first": [
+"no cross-link to live sibling /akuvox-intercom-staten-island"
+],
+"kinds": [
+"no cross-link to live sibling /akuvox-intercom-staten-island"
+]
 },
 "akuvox-intercom-brooklyn": {
-"checked": "2026-12-02",
-"fails": 0,
-"first": [],
-"kinds": []
+"checked": "2026-12-03",
+"fails": 1,
+"first": [
+"no cross-link to live sibling /akuvox-intercom-staten-island"
+],
+"kinds": [
+"no cross-link to live sibling /akuvox-intercom-staten-island"
+]
 },
 "akuvox-intercom-manhattan": {
-"checked": "2026-12-02",
-"fails": 0,
-"first": [],
-"kinds": []
+"checked": "2026-12-03",
+"fails": 1,
+"first": [
+"no cross-link to live sibling /akuvox-intercom-staten-island"
+],
+"kinds": [
+"no cross-link to live sibling /akuvox-intercom-staten-island"
+]
 },
 "akuvox-intercom-nyc": {
-"checked": "2026-12-02",
-"fails": 0,
-"first": [],
-"kinds": []
+"checked": "2026-12-03",
+"fails": 1,
+"first": [
+"no cross-link to live sibling /akuvox-intercom-staten-island"
+],
+"kinds": [
+"no cross-link to live sibling /akuvox-intercom-staten-island"
+]
 },
 "akuvox-intercom-queens": {
-"checked": "2026-12-02",
-"fails": 0,
-"first": [],
-"kinds": []
+"checked": "2026-12-03",
+"fails": 1,
+"first": [
+"no cross-link to live sibling /akuvox-intercom-staten-island"
+],
+"kinds": [
+"no cross-link to live sibling /akuvox-intercom-staten-island"
+]
+},
+"akuvox-intercom-staten-island": {
+"checked": "2026-12-03",
+"fails": 6,
+"first": [
+"live sibling akuvox-intercom-bronx doesn't link back to /akuvox-intercom-staten-island",
+"live sibling akuvox-intercom-brooklyn doesn't link back to /akuvox-intercom-staten-island",
+"live sibling akuvox-intercom-manhattan doesn't link back to /akuvox-intercom-staten-island",
+"live sibling akuvox-intercom-nyc doesn't link back to /akuvox-intercom-staten-island"
+],
+"kinds": [
+"live sibling akuvox-intercom-bronx doesn't link back to /akuvox-intercom-staten-island",
+"live sibling akuvox-intercom-brooklyn doesn't link back to /akuvox-intercom-staten-island",
+"live sibling akuvox-intercom-manhattan doesn't link back to /akuvox-intercom-staten-island",
+"live sibling akuvox-intercom-nyc doesn't link back to /akuvox-intercom-staten-island",
+"live sibling akuvox-intercom-queens doesn't link back to /akuvox-intercom-staten-island",
+"parent hub akuvox-intercom-nyc doesn't link down to /akuvox-intercom-staten-island"
+]
 },
 "alarm-com-camera-installation-hudson-valley": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -8085,7 +8123,7 @@
 ]
 },
 "alarm-com-camera-installation-long-island": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -8111,7 +8149,7 @@
 ]
 },
 "alarm-com-camera-installation-nyc": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -8137,7 +8175,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-bronx": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 165,
 "first": [
 "rendered word count 1,715 (required 12,000-25,000)",
@@ -8208,7 +8246,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-brooklyn": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 165,
 "first": [
 "rendered word count 1,671 (required 12,000-25,000)",
@@ -8279,7 +8317,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 170,
 "first": [
 "rendered word count 1,715 (required 12,000-25,000)",
@@ -8353,7 +8391,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 154,
 "first": [
 "rendered word count 1,759 (required 12,000-25,000)",
@@ -8425,7 +8463,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-long-island": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 169,
 "first": [
 "rendered word count 1,715 (required 12,000-25,000)",
@@ -8498,7 +8536,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-manhattan": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 170,
 "first": [
 "rendered word count 1,677 (required 12,000-25,000)",
@@ -8572,7 +8610,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-nassau-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 170,
 "first": [
 "rendered word count 1,715 (required 12,000-25,000)",
@@ -8646,7 +8684,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-nyc": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 169,
 "first": [
 "rendered word count 1,671 (required 12,000-25,000)",
@@ -8719,7 +8757,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-orange-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 170,
 "first": [
 "rendered word count 1,715 (required 12,000-25,000)",
@@ -8793,7 +8831,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-putnam-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 170,
 "first": [
 "rendered word count 1,715 (required 12,000-25,000)",
@@ -8867,7 +8905,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-queens": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 170,
 "first": [
 "rendered word count 1,671 (required 12,000-25,000)",
@@ -8941,7 +8979,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-rockland-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 170,
 "first": [
 "rendered word count 1,715 (required 12,000-25,000)",
@@ -9015,7 +9053,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-staten-island": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 165,
 "first": [
 "rendered word count 1,715 (required 12,000-25,000)",
@@ -9086,7 +9124,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 170,
 "first": [
 "rendered word count 1,715 (required 12,000-25,000)",
@@ -9160,7 +9198,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-ulster-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 170,
 "first": [
 "rendered word count 1,715 (required 12,000-25,000)",
@@ -9234,7 +9272,7 @@
 ]
 },
 "alarm-com-camera-installation-prices-westchester-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 170,
 "first": [
 "rendered word count 1,715 (required 12,000-25,000)",
@@ -9308,7 +9346,7 @@
 ]
 },
 "alarm-installation-allerton-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 303,
 "first": [
 "rendered word count 9,164 (required 12,000-25,000)",
@@ -9458,7 +9496,7 @@
 ]
 },
 "alarm-installation-bath-beach-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -9484,7 +9522,7 @@
 ]
 },
 "alarm-installation-bathgate-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -9704,7 +9742,7 @@
 ]
 },
 "alarm-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Bay Ridge is mostly about two things: the windows and doors that residents leave unlatch'",
@@ -9727,7 +9765,7 @@
 ]
 },
 "alarm-installation-baychester-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -9947,7 +9985,7 @@
 ]
 },
 "alarm-installation-bedford-park-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -9971,7 +10009,7 @@
 ]
 },
 "alarm-installation-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Bedford Stuyvesant has to cover a house from the top down: roof hatches and skylights on'",
@@ -9994,7 +10032,7 @@
 ]
 },
 "alarm-installation-belmont-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -10214,7 +10252,7 @@
 ]
 },
 "alarm-installation-bensonhurst-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 296,
 "first": [
 "rendered word count 6,207 (required 12,000-25,000)",
@@ -10435,7 +10473,7 @@
 ]
 },
 "alarm-installation-bergen-beach-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 17,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Bergen Beach means protecting houses that are open on all four sides, built on land that'",
@@ -10458,7 +10496,7 @@
 ]
 },
 "alarm-installation-beverley-square-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Beverley Square means protecting houses that stand on their own: free-standing Queen Ann'",
@@ -10481,7 +10519,7 @@
 ]
 },
 "alarm-installation-boerum-hill-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -10506,7 +10544,7 @@
 ]
 },
 "alarm-installation-borough-park-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -10532,7 +10570,7 @@
 ]
 },
 "alarm-installation-brighton-beach-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -10557,7 +10595,7 @@
 ]
 },
 "alarm-installation-bronx": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 298,
 "first": [
 "rendered word count 6,211 (required 12,000-25,000)",
@@ -10702,7 +10740,7 @@
 ]
 },
 "alarm-installation-bronx-river-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 372,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -10921,7 +10959,7 @@
 ]
 },
 "alarm-installation-bronxdale-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -11141,7 +11179,7 @@
 ]
 },
 "alarm-installation-bronxwood-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -11361,7 +11399,7 @@
 ]
 },
 "alarm-installation-brooklyn": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 292,
 "first": [
 "rendered word count 5,816 (required 12,000-25,000)",
@@ -11500,7 +11538,7 @@
 ]
 },
 "alarm-installation-brooklyn-chinatown-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 16,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Brooklyn Chinatown has to protect two buildings for most families we work with: the stor'",
@@ -11523,7 +11561,7 @@
 ]
 },
 "alarm-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -11549,7 +11587,7 @@
 ]
 },
 "alarm-installation-brooklyn-navy-yard-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -11574,7 +11612,7 @@
 ]
 },
 "alarm-installation-brownsville-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -11600,7 +11638,7 @@
 ]
 },
 "alarm-installation-bruckner-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -11626,7 +11664,7 @@
 ]
 },
 "alarm-installation-bushwick-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -11651,7 +11689,7 @@
 ]
 },
 "alarm-installation-cadman-plaza-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -11676,7 +11714,7 @@
 ]
 },
 "alarm-installation-canarsie-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -11701,7 +11739,7 @@
 ]
 },
 "alarm-installation-carroll-gardens-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -11726,7 +11764,7 @@
 ]
 },
 "alarm-installation-castle-hill-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -11946,7 +11984,7 @@
 ]
 },
 "alarm-installation-city-island-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -12166,7 +12204,7 @@
 ]
 },
 "alarm-installation-city-line-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in City Line means protecting buildings that hold more than one household: brick two- and t'",
@@ -12189,7 +12227,7 @@
 ]
 },
 "alarm-installation-claremont-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -12409,7 +12447,7 @@
 ]
 },
 "alarm-installation-clason-point-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -12629,7 +12667,7 @@
 ]
 },
 "alarm-installation-clinton-hill-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Clinton Hill means protecting tall, deep houses that sit empty for longer stretches than'",
@@ -12652,7 +12690,7 @@
 ]
 },
 "alarm-installation-co-op-city-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -12872,7 +12910,7 @@
 ]
 },
 "alarm-installation-cobble-hill-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -12898,7 +12936,7 @@
 ]
 },
 "alarm-installation-columbia-street-waterfront-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Columbia Street Waterfront means protecting a small district of about twenty-two blocks '",
@@ -12921,7 +12959,7 @@
 ]
 },
 "alarm-installation-concourse-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -13141,7 +13179,7 @@
 ]
 },
 "alarm-installation-coney-island-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -13167,7 +13205,7 @@
 ]
 },
 "alarm-installation-country-club-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -13387,7 +13425,7 @@
 ]
 },
 "alarm-installation-crotona-park-east-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 372,
 "first": [
 "rendered word count 6,108 (required 12,000-25,000)",
@@ -13606,7 +13644,7 @@
 ]
 },
 "alarm-installation-crown-heights-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -13631,7 +13669,7 @@
 ]
 },
 "alarm-installation-cypress-hills-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -13656,7 +13694,7 @@
 ]
 },
 "alarm-installation-ditmas-park-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 296,
 "first": [
 "rendered word count 6,240 (required 12,000-25,000)",
@@ -13877,7 +13915,7 @@
 ]
 },
 "alarm-installation-downtown-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -13903,7 +13941,7 @@
 ]
 },
 "alarm-installation-dumbo-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 296,
 "first": [
 "rendered word count 6,207 (required 12,000-25,000)",
@@ -14124,7 +14162,7 @@
 ]
 },
 "alarm-installation-dutchess-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 315,
 "first": [
 "rendered word count 6,203 (required 12,000-25,000)",
@@ -14284,7 +14322,7 @@
 ]
 },
 "alarm-installation-dyker-heights-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -14309,7 +14347,7 @@
 ]
 },
 "alarm-installation-east-flatbush-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 12,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in East Flatbush has two jobs to do at once.'",
@@ -14332,7 +14370,7 @@
 ]
 },
 "alarm-installation-east-new-york-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in East New York starts with how the neighborhood was rebuilt: Nehemiah rowhouses with a pa'",
@@ -14355,7 +14393,7 @@
 ]
 },
 "alarm-installation-east-tremont-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -14575,7 +14613,7 @@
 ]
 },
 "alarm-installation-east-williamsburg-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in East Williamsburg means planning for a neighborhood that empties at night and fills on w'",
@@ -14598,7 +14636,7 @@
 ]
 },
 "alarm-installation-eastchester-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -14818,7 +14856,7 @@
 ]
 },
 "alarm-installation-edenwald-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -15038,7 +15076,7 @@
 ]
 },
 "alarm-installation-edgewater-park-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -15258,7 +15296,7 @@
 ]
 },
 "alarm-installation-fairmount-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -15478,7 +15516,7 @@
 ]
 },
 "alarm-installation-fieldston-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -15698,7 +15736,7 @@
 ]
 },
 "alarm-installation-fiske-terrace-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -15723,7 +15761,7 @@
 ]
 },
 "alarm-installation-flatbush-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -15748,7 +15786,7 @@
 ]
 },
 "alarm-installation-flatlands-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Flatlands starts at the side of the house, not the front door.'",
@@ -15771,7 +15809,7 @@
 ]
 },
 "alarm-installation-fordham-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -15991,7 +16029,7 @@
 ]
 },
 "alarm-installation-fort-greene-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -16016,7 +16054,7 @@
 ]
 },
 "alarm-installation-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -16041,7 +16079,7 @@
 ]
 },
 "alarm-installation-foxhurst-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -16261,7 +16299,7 @@
 ]
 },
 "alarm-installation-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -16286,7 +16324,7 @@
 ]
 },
 "alarm-installation-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -16311,7 +16349,7 @@
 ]
 },
 "alarm-installation-gowanus-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -16336,7 +16374,7 @@
 ]
 },
 "alarm-installation-gravesend-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -16361,7 +16399,7 @@
 ]
 },
 "alarm-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 296,
 "first": [
 "rendered word count 6,207 (required 12,000-25,000)",
@@ -16582,7 +16620,7 @@
 ]
 },
 "alarm-installation-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -16607,7 +16645,7 @@
 ]
 },
 "alarm-installation-harding-park-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -16827,7 +16865,7 @@
 ]
 },
 "alarm-installation-highbridge-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -17047,7 +17085,7 @@
 ]
 },
 "alarm-installation-highland-park-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -17072,7 +17110,7 @@
 ]
 },
 "alarm-installation-homecrest-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -17097,7 +17135,7 @@
 ]
 },
 "alarm-installation-hudson-hill-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -17317,7 +17355,7 @@
 ]
 },
 "alarm-installation-hudson-valley": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 227,
 "first": [
 "rendered word count 6,248 (required 12,000-25,000)",
@@ -17467,7 +17505,7 @@
 ]
 },
 "alarm-installation-hunts-point-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -17687,7 +17725,7 @@
 ]
 },
 "alarm-installation-indian-village-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -17907,7 +17945,7 @@
 ]
 },
 "alarm-installation-jerome-park-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -18127,7 +18165,7 @@
 ]
 },
 "alarm-installation-kensington-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -18153,7 +18191,7 @@
 ]
 },
 "alarm-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -18373,7 +18411,7 @@
 ]
 },
 "alarm-installation-kingsbridge-heights-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 372,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -18592,7 +18630,7 @@
 ]
 },
 "alarm-installation-laconia-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -18812,7 +18850,7 @@
 ]
 },
 "alarm-installation-locust-point-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -18835,7 +18873,7 @@
 ]
 },
 "alarm-installation-long-island": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 229,
 "first": [
 "rendered word count 6,282 (required 12,000-25,000)",
@@ -18987,7 +19025,7 @@
 ]
 },
 "alarm-installation-longwood-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -19207,7 +19245,7 @@
 ]
 },
 "alarm-installation-madison-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -19231,7 +19269,7 @@
 ]
 },
 "alarm-installation-manhattan": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 315,
 "first": [
 "rendered word count 6,156 (required 12,000-25,000)",
@@ -19391,7 +19429,7 @@
 ]
 },
 "alarm-installation-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -19416,7 +19454,7 @@
 ]
 },
 "alarm-installation-mapleton-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -19443,7 +19481,7 @@
 ]
 },
 "alarm-installation-marine-park-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -19468,7 +19506,7 @@
 ]
 },
 "alarm-installation-melrose-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -19688,7 +19726,7 @@
 ]
 },
 "alarm-installation-midwood-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Midwood starts at the back of the house, not the front door.'",
@@ -19711,7 +19749,7 @@
 ]
 },
 "alarm-installation-mill-basin-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 297,
 "first": [
 "rendered word count 6,240 (required 12,000-25,000)",
@@ -19933,7 +19971,7 @@
 ]
 },
 "alarm-installation-morris-heights-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -20153,7 +20191,7 @@
 ]
 },
 "alarm-installation-morris-park-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -20373,7 +20411,7 @@
 ]
 },
 "alarm-installation-morrisania-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -20593,7 +20631,7 @@
 ]
 },
 "alarm-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -20813,7 +20851,7 @@
 ]
 },
 "alarm-installation-mount-eden-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -21033,7 +21071,7 @@
 ]
 },
 "alarm-installation-mount-hope-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -21253,7 +21291,7 @@
 ]
 },
 "alarm-installation-nassau-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 319,
 "first": [
 "rendered word count 6,117 (required 12,000-25,000)",
@@ -21417,7 +21455,7 @@
 ]
 },
 "alarm-installation-new-lots-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -21442,7 +21480,7 @@
 ]
 },
 "alarm-installation-new-utrecht-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in New Utrecht means protecting buildings that sit right under the D train and share roofs '",
@@ -21465,7 +21503,7 @@
 ]
 },
 "alarm-installation-norwood-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -21685,7 +21723,7 @@
 ]
 },
 "alarm-installation-nyc": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 304,
 "first": [
 "rendered word count 6,161 (required 12,000-25,000)",
@@ -21834,7 +21872,7 @@
 ]
 },
 "alarm-installation-ocean-hill-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -21859,7 +21897,7 @@
 ]
 },
 "alarm-installation-ocean-parkway-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -21884,7 +21922,7 @@
 ]
 },
 "alarm-installation-olinville-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -22104,7 +22142,7 @@
 ]
 },
 "alarm-installation-orange-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 317,
 "first": [
 "rendered word count 6,181 (required 12,000-25,000)",
@@ -22266,7 +22304,7 @@
 ]
 },
 "alarm-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -22290,7 +22328,7 @@
 ]
 },
 "alarm-installation-park-versailles-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -22510,7 +22548,7 @@
 ]
 },
 "alarm-installation-parkchester-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -22730,7 +22768,7 @@
 ]
 },
 "alarm-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -22950,7 +22988,7 @@
 ]
 },
 "alarm-installation-pelham-gardens-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -22973,7 +23011,7 @@
 ]
 },
 "alarm-installation-pelham-parkway-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -23193,7 +23231,7 @@
 ]
 },
 "alarm-installation-port-morris-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -23413,7 +23451,7 @@
 ]
 },
 "alarm-installation-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -23438,7 +23476,7 @@
 ]
 },
 "alarm-installation-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Prospect Lefferts Gardens is mostly about the back of the building.'",
@@ -23461,7 +23499,7 @@
 ]
 },
 "alarm-installation-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -23485,7 +23523,7 @@
 ]
 },
 "alarm-installation-putnam-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 318,
 "first": [
 "rendered word count 6,182 (required 12,000-25,000)",
@@ -23648,7 +23686,7 @@
 ]
 },
 "alarm-installation-queens": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 307,
 "first": [
 "rendered word count 6,084 (required 12,000-25,000)",
@@ -23800,7 +23838,7 @@
 ]
 },
 "alarm-installation-remsen-village-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -23826,7 +23864,7 @@
 ]
 },
 "alarm-installation-ridgewood-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -23850,7 +23888,7 @@
 ]
 },
 "alarm-installation-riverdale-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -24070,7 +24108,7 @@
 ]
 },
 "alarm-installation-rockland-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 316,
 "first": [
 "rendered word count 6,192 (required 12,000-25,000)",
@@ -24231,7 +24269,7 @@
 ]
 },
 "alarm-installation-schuylerville-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -24451,7 +24489,7 @@
 ]
 },
 "alarm-installation-sea-gate-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -24476,7 +24514,7 @@
 ]
 },
 "alarm-installation-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Sheepshead Bay starts lower than it does in most of Brooklyn: in the cellars, sunken gar'",
@@ -24499,7 +24537,7 @@
 ]
 },
 "alarm-installation-silver-beach-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -24719,7 +24757,7 @@
 ]
 },
 "alarm-installation-soundview-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -24939,7 +24977,7 @@
 ]
 },
 "alarm-installation-south-slope-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -24964,7 +25002,7 @@
 ]
 },
 "alarm-installation-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in South Williamsburg comes down to two stretches of time: the hours before dawn, when a la'",
@@ -24987,7 +25025,7 @@
 ]
 },
 "alarm-installation-spring-creek-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -25012,7 +25050,7 @@
 ]
 },
 "alarm-installation-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 10,
 "first": [
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -25034,7 +25072,7 @@
 ]
 },
 "alarm-installation-starrett-city-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -25059,7 +25097,7 @@
 ]
 },
 "alarm-installation-staten-island": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 312,
 "first": [
 "rendered word count 6,110 (required 12,000-25,000)",
@@ -25218,7 +25256,7 @@
 ]
 },
 "alarm-installation-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Stuyvesant Heights means fitting a modern system into houses built between the 1880s and'",
@@ -25241,7 +25279,7 @@
 ]
 },
 "alarm-installation-suffolk-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 318,
 "first": [
 "rendered word count 6,140 (required 12,000-25,000)",
@@ -25404,7 +25442,7 @@
 ]
 },
 "alarm-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -25429,7 +25467,7 @@
 ]
 },
 "alarm-installation-the-hub-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -25649,7 +25687,7 @@
 ]
 },
 "alarm-installation-throggs-neck-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -25869,7 +25907,7 @@
 ]
 },
 "alarm-installation-tremont-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -25892,7 +25930,7 @@
 ]
 },
 "alarm-installation-ulster-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 318,
 "first": [
 "rendered word count 6,190 (required 12,000-25,000)",
@@ -26055,7 +26093,7 @@
 ]
 },
 "alarm-installation-unionport-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -26275,7 +26313,7 @@
 ]
 },
 "alarm-installation-university-heights-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 372,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -26494,7 +26532,7 @@
 ]
 },
 "alarm-installation-van-cortlandt-village-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 372,
 "first": [
 "rendered word count 6,108 (required 12,000-25,000)",
@@ -26713,7 +26751,7 @@
 ]
 },
 "alarm-installation-van-nest-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -26933,7 +26971,7 @@
 ]
 },
 "alarm-installation-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -26958,7 +26996,7 @@
 ]
 },
 "alarm-installation-wakefield-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -27178,7 +27216,7 @@
 ]
 },
 "alarm-installation-washingtonville-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -27398,7 +27436,7 @@
 ]
 },
 "alarm-installation-weeksville-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -27423,7 +27461,7 @@
 ]
 },
 "alarm-installation-west-farms-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -27643,7 +27681,7 @@
 ]
 },
 "alarm-installation-westchester-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 319,
 "first": [
 "rendered word count 6,198 (required 12,000-25,000)",
@@ -27807,7 +27845,7 @@
 ]
 },
 "alarm-installation-westchester-heights-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 372,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -28026,7 +28064,7 @@
 ]
 },
 "alarm-installation-westchester-square-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 372,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -28245,7 +28283,7 @@
 ]
 },
 "alarm-installation-williamsbridge-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -28465,7 +28503,7 @@
 ]
 },
 "alarm-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -28490,7 +28528,7 @@
 ]
 },
 "alarm-installation-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 296,
 "first": [
 "rendered word count 6,240 (required 12,000-25,000)",
@@ -28711,7 +28749,7 @@
 ]
 },
 "alarm-installation-wingate-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -28736,7 +28774,7 @@
 ]
 },
 "alarm-installation-woodlawn-heights-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,097 (required 12,000-25,000)",
@@ -28956,7 +28994,7 @@
 ]
 },
 "alarm-installation-woodstock-bronx-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 373,
 "first": [
 "rendered word count 6,086 (required 12,000-25,000)",
@@ -29176,7 +29214,7 @@
 ]
 },
 "alarm-installation-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -29202,7 +29240,7 @@
 ]
 },
 "amcrest-camera-installation-hudson-valley": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -29228,7 +29266,7 @@
 ]
 },
 "amcrest-camera-installation-long-island": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -29253,7 +29291,7 @@
 ]
 },
 "amcrest-camera-installation-nyc": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -29279,7 +29317,7 @@
 ]
 },
 "amcrest-camera-installation-prices-bronx": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 166,
 "first": [
 "rendered word count 1,854 (required 12,000-25,000)",
@@ -29347,7 +29385,7 @@
 ]
 },
 "amcrest-camera-installation-prices-brooklyn": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 166,
 "first": [
 "rendered word count 1,809 (required 12,000-25,000)",
@@ -29415,7 +29453,7 @@
 ]
 },
 "amcrest-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 171,
 "first": [
 "rendered word count 1,854 (required 12,000-25,000)",
@@ -29486,7 +29524,7 @@
 ]
 },
 "amcrest-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 156,
 "first": [
 "rendered word count 1,899 (required 12,000-25,000)",
@@ -29556,7 +29594,7 @@
 ]
 },
 "amcrest-camera-installation-prices-long-island": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 170,
 "first": [
 "rendered word count 1,854 (required 12,000-25,000)",
@@ -29626,7 +29664,7 @@
 ]
 },
 "amcrest-camera-installation-prices-manhattan": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 171,
 "first": [
 "rendered word count 1,815 (required 12,000-25,000)",
@@ -29697,7 +29735,7 @@
 ]
 },
 "amcrest-camera-installation-prices-nassau-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 171,
 "first": [
 "rendered word count 1,854 (required 12,000-25,000)",
@@ -29768,7 +29806,7 @@
 ]
 },
 "amcrest-camera-installation-prices-nyc": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 170,
 "first": [
 "rendered word count 1,809 (required 12,000-25,000)",
@@ -29838,7 +29876,7 @@
 ]
 },
 "amcrest-camera-installation-prices-orange-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 171,
 "first": [
 "rendered word count 1,854 (required 12,000-25,000)",
@@ -29909,7 +29947,7 @@
 ]
 },
 "amcrest-camera-installation-prices-putnam-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 171,
 "first": [
 "rendered word count 1,854 (required 12,000-25,000)",
@@ -29980,7 +30018,7 @@
 ]
 },
 "amcrest-camera-installation-prices-queens": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 171,
 "first": [
 "rendered word count 1,809 (required 12,000-25,000)",
@@ -30051,7 +30089,7 @@
 ]
 },
 "amcrest-camera-installation-prices-rockland-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 171,
 "first": [
 "rendered word count 1,854 (required 12,000-25,000)",
@@ -30122,7 +30160,7 @@
 ]
 },
 "amcrest-camera-installation-prices-staten-island": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 166,
 "first": [
 "rendered word count 1,854 (required 12,000-25,000)",
@@ -30190,7 +30228,7 @@
 ]
 },
 "amcrest-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 171,
 "first": [
 "rendered word count 1,854 (required 12,000-25,000)",
@@ -30261,7 +30299,7 @@
 ]
 },
 "amcrest-camera-installation-prices-ulster-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 171,
 "first": [
 "rendered word count 1,854 (required 12,000-25,000)",
@@ -30332,7 +30370,7 @@
 ]
 },
 "amcrest-camera-installation-prices-westchester-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 171,
 "first": [
 "rendered word count 1,854 (required 12,000-25,000)",
@@ -30403,7 +30441,7 @@
 ]
 },
 "annke-camera-installation-hudson-valley": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -30428,7 +30466,7 @@
 ]
 },
 "annke-camera-installation-long-island": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -30453,7 +30491,7 @@
 ]
 },
 "annke-camera-installation-nyc": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -30481,7 +30519,7 @@
 ]
 },
 "annke-camera-installation-prices-bronx": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 388,
 "first": [
 "rendered word count 8,954 (required 12,000-25,000)",
@@ -30549,7 +30587,7 @@
 ]
 },
 "annke-camera-installation-prices-brooklyn": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 388,
 "first": [
 "rendered word count 8,909 (required 12,000-25,000)",
@@ -30617,7 +30655,7 @@
 ]
 },
 "annke-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 393,
 "first": [
 "rendered word count 8,954 (required 12,000-25,000)",
@@ -30688,7 +30726,7 @@
 ]
 },
 "annke-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 378,
 "first": [
 "rendered word count 8,999 (required 12,000-25,000)",
@@ -30758,7 +30796,7 @@
 ]
 },
 "annke-camera-installation-prices-long-island": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 392,
 "first": [
 "rendered word count 8,954 (required 12,000-25,000)",
@@ -30828,7 +30866,7 @@
 ]
 },
 "annke-camera-installation-prices-manhattan": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 393,
 "first": [
 "rendered word count 8,915 (required 12,000-25,000)",
@@ -30899,7 +30937,7 @@
 ]
 },
 "annke-camera-installation-prices-nassau-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 393,
 "first": [
 "rendered word count 8,954 (required 12,000-25,000)",
@@ -30970,7 +31008,7 @@
 ]
 },
 "annke-camera-installation-prices-nyc": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 391,
 "first": [
 "rendered word count 8,909 (required 12,000-25,000)",
@@ -31039,7 +31077,7 @@
 ]
 },
 "annke-camera-installation-prices-orange-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 393,
 "first": [
 "rendered word count 8,954 (required 12,000-25,000)",
@@ -31110,7 +31148,7 @@
 ]
 },
 "annke-camera-installation-prices-putnam-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 393,
 "first": [
 "rendered word count 8,954 (required 12,000-25,000)",
@@ -31181,7 +31219,7 @@
 ]
 },
 "annke-camera-installation-prices-queens": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 393,
 "first": [
 "rendered word count 8,909 (required 12,000-25,000)",
@@ -31252,7 +31290,7 @@
 ]
 },
 "annke-camera-installation-prices-rockland-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 393,
 "first": [
 "rendered word count 8,954 (required 12,000-25,000)",
@@ -31323,7 +31361,7 @@
 ]
 },
 "annke-camera-installation-prices-staten-island": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 388,
 "first": [
 "rendered word count 8,954 (required 12,000-25,000)",
@@ -31391,7 +31429,7 @@
 ]
 },
 "annke-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 393,
 "first": [
 "rendered word count 8,954 (required 12,000-25,000)",
@@ -31462,7 +31500,7 @@
 ]
 },
 "annke-camera-installation-prices-ulster-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 393,
 "first": [
 "rendered word count 8,954 (required 12,000-25,000)",
@@ -31533,7 +31571,7 @@
 ]
 },
 "annke-camera-installation-prices-westchester-county": {
-"checked": "2026-12-02",
+"checked": "2026-12-03",
 "fails": 393,
 "first": [
 "rendered word count 8,954 (required 12,000-25,000)",
@@ -31604,10 +31642,10 @@
 ]
 },
 "apartment-building-security-camera-installation-bronx": {
-"checked": "2026-12-02",
-"fails": 77,
+"checked": "2026-12-03",
+"fails": 78,
 "first": [
-"rendered word count 7,347 (required 12,000-25,000)",
+"rendered word count 7,361 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -31629,6 +31667,7 @@
 "live sibling apartment-building-security-camera-installation-nyc doesn't link back to /apartment-bui",
 "live sibling apartment-building-security-camera-installation-orange-county doesn't link back to /apa",
 "live sibling apartment-building-security-camera-installation-rockland-county doesn't link back to /a",
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county",
 "no cross-link to live sibling /apartment-building-security-camera-installation-nassau-county",
 "no cross-link to live sibling /apartment-building-security-camera-installation-orange-county",
 "no cross-link to live sibling /apartment-building-security-camera-installation-rockland-county",
@@ -31646,8 +31685,8 @@
 ]
 },
 "apartment-building-security-camera-installation-brooklyn": {
-"checked": "2026-12-02",
-"fails": 13,
+"checked": "2026-12-03",
+"fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -31664,15 +31703,43 @@
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
 "missing <meta> twitter:title",
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county",
 "no visible X date",
 "price $N is below the starting price $N on /security-camera-pricing-brooklyn - prices must match the",
 "rating N / N not shown in visible text",
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
 },
+"apartment-building-security-camera-installation-dutchess-county": {
+"checked": "2026-12-03",
+"fails": 15,
+"first": [
+"live sibling apartment-building-security-camera-installation-bronx doesn't link back to /apartment-building-security-camera-installation-dutchess-county",
+"live sibling apartment-building-security-camera-installation-brooklyn doesn't link back to /apartment-building-security-camera-installation-dutchess-county",
+"live sibling apartment-building-security-camera-installation-hudson-valley doesn't link back to /apartment-building-security-camera-installation-dutchess-county",
+"live sibling apartment-building-security-camera-installation-long-island doesn't link back to /apartment-building-security-camera-installation-dutchess-county"
+],
+"kinds": [
+"live sibling apartment-building-security-camera-installation-bronx doesn't link back to /apartment-b",
+"live sibling apartment-building-security-camera-installation-brooklyn doesn't link back to /apartmen",
+"live sibling apartment-building-security-camera-installation-hudson-valley doesn't link back to /apa",
+"live sibling apartment-building-security-camera-installation-long-island doesn't link back to /apart",
+"live sibling apartment-building-security-camera-installation-manhattan doesn't link back to /apartme",
+"live sibling apartment-building-security-camera-installation-nassau-county doesn't link back to /apa",
+"live sibling apartment-building-security-camera-installation-nyc doesn't link back to /apartment-bui",
+"live sibling apartment-building-security-camera-installation-orange-county doesn't link back to /apa",
+"live sibling apartment-building-security-camera-installation-putnam-county doesn't link back to /apa",
+"live sibling apartment-building-security-camera-installation-queens doesn't link back to /apartment-",
+"live sibling apartment-building-security-camera-installation-rockland-county doesn't link back to /a",
+"live sibling apartment-building-security-camera-installation-staten-island doesn't link back to /apa",
+"live sibling apartment-building-security-camera-installation-suffolk-county doesn't link back to /ap",
+"live sibling apartment-building-security-camera-installation-westchester-county doesn't link back to",
+"parent hub apartment-building-security-camera-installation-hudson-valley doesn't link down to /apart"
+]
+},
 "apartment-building-security-camera-installation-hudson-valley": {
-"checked": "2026-12-02",
-"fails": 12,
+"checked": "2026-12-03",
+"fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -31689,14 +31756,15 @@
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
 "missing <meta> twitter:title",
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county",
 "no visible X date",
 "rating N / N not shown in visible text",
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
 },
 "apartment-building-security-camera-installation-long-island": {
-"checked": "2026-12-02",
-"fails": 13,
+"checked": "2026-12-03",
+"fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -31714,14 +31782,15 @@
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
 "missing <meta> twitter:title",
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county",
 "no visible X date",
 "rating N / N not shown in visible text",
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
 },
 "apartment-building-security-camera-installation-manhattan": {
-"checked": "2026-12-02",
-"fails": 12,
+"checked": "2026-12-03",
+"fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -31738,16 +31807,17 @@
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
 "missing <meta> twitter:title",
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county",
 "no visible X date",
 "rating N / N not shown in visible text",
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
 },
 "apartment-building-security-camera-installation-nassau-county": {
-"checked": "2026-12-02",
-"fails": 77,
+"checked": "2026-12-03",
+"fails": 78,
 "first": [
-"rendered word count 7,273 (required 12,000-25,000)",
+"rendered word count 7,287 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -31770,6 +31840,7 @@
 "live sibling apartment-building-security-camera-installation-orange-county doesn't link back to /apa",
 "live sibling apartment-building-security-camera-installation-rockland-county doesn't link back to /a",
 "no cross-link to live sibling /apartment-building-security-camera-installation-bronx",
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county",
 "no cross-link to live sibling /apartment-building-security-camera-installation-nyc",
 "no cross-link to live sibling /apartment-building-security-camera-installation-orange-county",
 "no cross-link to live sibling /apartment-building-security-camera-installation-rockland-county",
@@ -31786,10 +31857,10 @@
 ]
 },
 "apartment-building-security-camera-installation-nyc": {
-"checked": "2026-12-02",
-"fails": 70,
+"checked": "2026-12-03",
+"fails": 71,
 "first": [
-"rendered word count 6,948 (required 12,000-25,000)",
+"rendered word count 6,962 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -31808,6 +31879,7 @@
 "live sibling apartment-building-security-camera-installation-nassau-county doesn't link back to /apa",
 "live sibling apartment-building-security-camera-installation-orange-county doesn't link back to /apa",
 "no cross-link to live sibling /apartment-building-security-camera-installation-bronx",
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county",
 "no cross-link to live sibling /apartment-building-security-camera-installation-nassau-county",
 "no cross-link to live sibling /apartment-building-security-camera-installation-orange-county",
 "no cross-link to live sibling /apartment-building-security-camera-installation-rockland-county",
@@ -31824,10 +31896,10 @@
 ]
 },
 "apartment-building-security-camera-installation-orange-county": {
-"checked": "2026-12-02",
-"fails": 76,
+"checked": "2026-12-03",
+"fails": 77,
 "first": [
-"rendered word count 7,299 (required 12,000-25,000)",
+"rendered word count 7,313 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -31850,6 +31922,7 @@
 "live sibling apartment-building-security-camera-installation-nyc doesn't link back to /apartment-bui",
 "live sibling apartment-building-security-camera-installation-rockland-county doesn't link back to /a",
 "no cross-link to live sibling /apartment-building-security-camera-installation-bronx",
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county",
 "no cross-link to live sibling /apartment-building-security-camera-installation-nassau-county",
 "no cross-link to live sibling /apartment-building-security-camera-installation-nyc",
 "no dateModified in schema",
@@ -31864,9 +31937,19 @@
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
 },
+"apartment-building-security-camera-installation-putnam-county": {
+"checked": "2026-12-03",
+"fails": 1,
+"first": [
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county"
+],
+"kinds": [
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county"
+]
+},
 "apartment-building-security-camera-installation-queens": {
-"checked": "2026-12-02",
-"fails": 12,
+"checked": "2026-12-03",
+"fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -31883,16 +31966,17 @@
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
 "missing <meta> twitter:title",
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county",
 "no visible X date",
 "rating N / N not shown in visible text",
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
 },
 "apartment-building-security-camera-installation-rockland-county": {
-"checked": "2026-12-02",
-"fails": 75,
+"checked": "2026-12-03",
+"fails": 76,
 "first": [
-"rendered word count 7,310 (required 12,000-25,000)",
+"rendered word count 7,324 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -31914,6 +31998,7 @@
 "live sibling apartment-building-security-camera-installation-nassau-county doesn't link back to /apa",
 "live sibling apartment-building-security-camera-installation-nyc doesn't link back to /apartment-bui",
 "no cross-link to live sibling /apartment-building-security-camera-installation-bronx",
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county",
 "no cross-link to live sibling /apartment-building-security-camera-installation-nassau-county",
 "no cross-link to live sibling /apartment-building-security-camera-installation-orange-county",
 "no dateModified in schema",
@@ -31929,8 +32014,8 @@
 ]
 },
 "apartment-building-security-camera-installation-staten-island": {
-"checked": "2026-12-02",
-"fails": 12,
+"checked": "2026-12-03",
+"fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -31947,14 +32032,15 @@
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
 "missing <meta> twitter:title",
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county",
 "no visible X date",
 "rating N / N not shown in visible text",
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
 },
 "apartment-building-security-camera-installation-suffolk-county": {
-"checked": "2026-12-02",
-"fails": 12,
+"checked": "2026-12-03",
+"fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -31971,14 +32057,15 @@
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
 "missing <meta> twitter:title",
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county",
 "no visible X date",
 "rating N / N not shown in visible text",
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
 },
 "apartment-building-security-camera-installation-westchester-county": {
-"checked": "2026-12-02",
-"fails": 12,
+"checked": "2026-12-03",
+"fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -31995,22 +32082,39 @@
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
 "missing <meta> twitter:title",
+"no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county",
 "no visible X date",
 "rating N / N not shown in visible text",
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
 },
 "apartment-building-security-systems-bronx": {
-"checked": "2026-12-02",
-"fails": 0,
-"first": [],
-"kinds": []
+"checked": "2026-12-03",
+"fails": 3,
+"first": [
+"no cross-link to live sibling /apartment-building-security-systems-dutchess-county",
+"no cross-link to live sibling /apartment-building-security-systems-putnam-county",
+"no cross-link to live sibling /apartment-building-security-systems-westchester-county"
+],
+"kinds": [
+"no cross-link to live sibling /apartment-building-security-systems-dutchess-county",
+"no cross-link to live sibling /apartment-building-security-systems-putnam-county",
+"no cross-link to live sibling /apartment-building-security-systems-westchester-county"
+]
 },
 "apartment-building-security-systems-brooklyn": {
-"checked": "2026-12-02",
-"fails": 0,
-"first": [],
-"kinds": []
+"checked": "2026-12-03",
+"fails": 3,
+"first": [
+"no cross-link to live sibling /apartment-building-security-systems-dutchess-county",
+"no cross-link to live sibling /apartment-building-security-systems-putnam-county",
+"no cross-link to live sibling /apartment-building-security-systems-westchester-county"
+],
+"kinds": [
+"no cross-link to live sibling /apartment-building-security-systems-dutchess-county",
+"no cross-link to live sibling /apartment-building-security-systems-putnam-county",
+"no cross-link to live sibling /apartment-building-security-systems-westchester-county"
+]
 },
 "apartment-building-security-systems-hudson-valley": {
 "checked": "2026-12-02",

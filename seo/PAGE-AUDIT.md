@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-03 13:54 UTC)
+# Blueprint audit (2026-12-03 15:27 UTC)
 
-Checked so far: 3,170 of 3,185 service pages (sweep position 115).
-Pass the full blueprint check: 121. Fail: 3,049.
-Sent back to the factory for a rebuild this run: 16 (tv-installation-windsor-terrace-brooklyn-ny, tv-installation-wingate-brooklyn-ny, tv-installation-woodlawn-heights-bronx-ny, tv-installation-wyckoff-heights-brooklyn-ny, access-control-installation-gerritsen-beach-brooklyn-ny, access-control-installation-gravesend-brooklyn-ny, access-control-installation-greenpoint-brooklyn-ny, access-control-installation-greenwood-heights-brooklyn-ny, access-control-installation-homecrest-brooklyn-ny, access-control-installation-kensington-brooklyn-ny...)
+Checked so far: 3,173 of 3,185 service pages (sweep position 415).
+Pass the full blueprint check: 114. Fail: 3,059.
+Sent back to the factory for a rebuild this run: 20 (access-control-installation-prospect-lefferts-gardens-brooklyn-ny, access-control-installation-sheepshead-bay-brooklyn-ny, access-control-installation-south-slope-brooklyn-ny, access-control-installation-stuyvesant-heights-brooklyn-ny, access-control-installation-weeksville-brooklyn-ny, akuvox-intercom-bronx, akuvox-intercom-brooklyn, akuvox-intercom-manhattan, akuvox-intercom-nyc, akuvox-intercom-queens...)
 
 ## Most common failures
 
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 16 (tv-installation-windsor-ter
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,683) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,689) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny

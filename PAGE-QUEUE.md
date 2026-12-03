@@ -586,12 +586,12 @@ TODO | aiphone-intercom-orange-county | Aiphone Intercom | Orange | up /aiphone-
 TODO | aiphone-intercom-putnam-county | Aiphone Intercom | Putnam | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | aiphone-intercom-dutchess-county | Aiphone Intercom | Dutchess | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | aiphone-intercom-ulster-county | Aiphone Intercom | Ulster | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | akuvox-intercom-nyc | Akuvox Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | akuvox-intercom-manhattan | Akuvox Intercom | Manhattan | up /akuvox-intercom-nyc | (929) 560-0737 | GBP Bronx
-LIVE | akuvox-intercom-brooklyn | Akuvox Intercom | Brooklyn | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | akuvox-intercom-queens | Akuvox Intercom | Queens | up /akuvox-intercom-nyc | (347) 434-6392 | GBP Bronx
-LIVE | akuvox-intercom-bronx | Akuvox Intercom | Bronx | up /akuvox-intercom-nyc | (646) 490-0629 | GBP Bronx
-LIVE | akuvox-intercom-staten-island | Akuvox Intercom | Staten Island | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | akuvox-intercom-nyc | Akuvox Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | akuvox-intercom-manhattan | Akuvox Intercom | Manhattan | up /akuvox-intercom-nyc | (929) 560-0737 | GBP Bronx
+REBUILD | akuvox-intercom-brooklyn | Akuvox Intercom | Brooklyn | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | akuvox-intercom-queens | Akuvox Intercom | Queens | up /akuvox-intercom-nyc | (347) 434-6392 | GBP Bronx
+REBUILD | akuvox-intercom-bronx | Akuvox Intercom | Bronx | up /akuvox-intercom-nyc | (646) 490-0629 | GBP Bronx
+REBUILD | akuvox-intercom-staten-island | Akuvox Intercom | Staten Island | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-03T13:54Z factory | akuvox-intercom-long-island | Akuvox Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-03T13:54Z factory | akuvox-intercom-hudson-valley | Akuvox Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | akuvox-intercom-nassau-county | Akuvox Intercom | Nassau | up /akuvox-intercom-long-island | (516) 346-5778 | GBP Brooklyn
@@ -1443,22 +1443,22 @@ REBUILD | access-control-installation-mount-hope-bronx-ny | Access Control Insta
 REBUILD | access-control-installation-ocean-hill-brooklyn-ny | Access Control Installation | Ocean Hill, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-ocean-parkway-brooklyn-ny | Access Control Installation | Ocean Parkway, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-park-versailles-bronx-ny | Access Control Installation | Park Versailles, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-prospect-lefferts-gardens-brooklyn-ny | Access Control Installation | Prospect Lefferts Gardens, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-prospect-lefferts-gardens-brooklyn-ny | Access Control Installation | Prospect Lefferts Gardens, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-riverdale-bronx-ny | Access Control Installation | Riverdale, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | access-control-installation-schuylerville-bronx-ny | Access Control Installation | Schuylerville, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-sheepshead-bay-brooklyn-ny | Access Control Installation | Sheepshead Bay, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-sheepshead-bay-brooklyn-ny | Access Control Installation | Sheepshead Bay, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-silver-beach-bronx-ny | Access Control Installation | Silver Beach, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | access-control-installation-south-slope-brooklyn-ny | Access Control Installation | South Slope, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-stuyvesant-heights-brooklyn-ny | Access Control Installation | Stuyvesant Heights, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | access-control-installation-weeksville-brooklyn-ny | Access Control Installation | Weeksville, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-south-slope-brooklyn-ny | Access Control Installation | South Slope, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-stuyvesant-heights-brooklyn-ny | Access Control Installation | Stuyvesant Heights, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | access-control-installation-weeksville-brooklyn-ny | Access Control Installation | Weeksville, Brooklyn | up /access-control-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | access-control-installation-west-farms-bronx-ny | Access Control Installation | West Farms, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | access-control-installation-westchester-heights-bronx-ny | Access Control Installation | Westchester Heights, Bronx | up /access-control-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | alarm-installation-bay-ridge-brooklyn-ny | Alarm Installation | Bay Ridge, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-bedford-stuyvesant-brooklyn-ny | Alarm Installation | Bedford Stuyvesant, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-bergen-beach-brooklyn-ny | Alarm Installation | Bergen Beach, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-beverley-square-brooklyn-ny | Alarm Installation | Beverley Square, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-brooklyn-chinatown-brooklyn-ny | Alarm Installation | Brooklyn Chinatown, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-city-line-brooklyn-ny | Alarm Installation | City Line, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-bay-ridge-brooklyn-ny | Alarm Installation | Bay Ridge, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-bedford-stuyvesant-brooklyn-ny | Alarm Installation | Bedford Stuyvesant, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-bergen-beach-brooklyn-ny | Alarm Installation | Bergen Beach, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-beverley-square-brooklyn-ny | Alarm Installation | Beverley Square, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-brooklyn-chinatown-brooklyn-ny | Alarm Installation | Brooklyn Chinatown, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-city-line-brooklyn-ny | Alarm Installation | City Line, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | alarm-installation-clinton-hill-brooklyn-ny | Alarm Installation | Clinton Hill, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | alarm-installation-columbia-street-waterfront-brooklyn-ny | Alarm Installation | Columbia Street Waterfront, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | alarm-installation-east-flatbush-brooklyn-ny | Alarm Installation | East Flatbush, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
@@ -1772,9 +1772,9 @@ REBUILD | amcrest-camera-installation-hudson-valley | Amcrest Camera Installatio
 REBUILD | night-owl-camera-installation-nyc | Night Owl Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | night-owl-camera-installation-long-island | Night Owl Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | night-owl-camera-installation-hudson-valley | Night Owl Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | alarm-com-camera-installation-nyc | Alarm.com Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | alarm-com-camera-installation-long-island | Alarm.com Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | alarm-com-camera-installation-hudson-valley | Alarm.com Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | alarm-com-camera-installation-nyc | Alarm.com Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | alarm-com-camera-installation-long-island | Alarm.com Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | alarm-com-camera-installation-hudson-valley | Alarm.com Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 REBUILD | annke-camera-installation-nyc | ANNKE Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | annke-camera-installation-long-island | ANNKE Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | annke-camera-installation-hudson-valley | ANNKE Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
