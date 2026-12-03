@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-02 21:49 UTC)
+# Waiting on Anwar (2026-12-03 03:35 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -16,9 +16,13 @@ swann-camera-installation | keyword list + photos | 16
 speco-camera-installation | keyword list + photos | 16
 smart-home-installation | photos | 16
 siedle-intercom | photos | 16
+ring-camera-installation | keyword list | 16
+reolink-camera-installation | keyword list | 16
 q-see-camera-installation | keyword list + photos | 16
 pa-system-installation | keyword list + photos | 16
+night-owl-camera-installation | keyword list | 16
 mag-lock-installation | keyword list + photos | 16
+luminys-camera-installation | keyword list | 16
 lilin-camera-installation | keyword list + photos | 16
 invid-tech-camera-installation | keyword list + photos | 16
 honeywell-camera-installation | keyword list + photos | 16
@@ -39,13 +43,9 @@ burglar-alarm-installation | photos | 15
 arlo-camera-installation | keyword list | 15
 hanwha-camera-installation | keyword list | 14
 tp-link-tapo-camera-installation | keyword list | 13
-night-owl-camera-installation | keyword list | 13
 geovision-camera-installation | keyword list | 13
 first-alert-camera-installation | keyword list | 13
 alarm-com-camera-installation | keyword list | 13
-ring-camera-installation | keyword list | 12
-reolink-camera-installation | keyword list | 12
-luminys-camera-installation | keyword list | 12
 google-nest-camera-installation | keyword list | 12
 eufy-camera-installation | keyword list | 12
 capture-camera-installation | keyword list | 12
