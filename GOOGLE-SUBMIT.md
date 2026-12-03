@@ -3897,3 +3897,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-03 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-dutchess-county | QUEUED
 2026-12-03 | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-staten-island | QUEUED
 2026-12-03 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-brooklyn | QUEUED
+2026-12-03 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-queens | QUEUED
