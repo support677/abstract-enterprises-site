@@ -366,3 +366,98 @@ Note: the Queens Avigilon page appears to use different crops/files of some of t
 - Why does our Avigilon reader show offline in Alta Access when the lobby internet seems fine? (FAQ)
 - Can an Avigilon intercom at a Bronx school or clinic ring the front desk first and a manager second? (FAQ)
 - Who holds the Avigilon administrator login after you finish in our building? (FAQ)
+
+## Staten Island, Staten Island — /avigilon-intercom-staten-island (factory research, 2026-12-03)
+
+- Search results identify Staten Island applications for **IP-based video intercom panels**, aging telephone-entry replacement, gated communities, apartment buildings, private homes, and commercial properties. The available evidence does not establish that every listed system is Avigilon-branded. — https://www.abstractenterprisessecuritysystems.com/access-control-installation-staten-island
+
+- A local intercom service page describes **5–20-unit Staten Island apartment buildings** as a target for building-wide intercom installation. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-staten-island-ny
+
+- Staten Island residential conditions include **Dongan Hills single-family homes with driveway or gate entry**, South Shore properties set back from the road, and North Shore apartment buildings requiring multi-tenant directory panels. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-staten-island-ny
+
+- One Staten Island intercom provider describes possible upgrade paths as a lobby directory panel, **2-wire video over existing wiring when testing confirms it is suitable**, or a cloud panel that calls residents’ phones without wiring to each apartment. These are general intercom approaches, not proof of a specific Avigilon configuration. — https://senecasecurity.com/intercoms-staten-island/
+
+- Search results describe Staten Island work involving **private houses, office spaces, storefronts, apartment buildings, co-ops, and commercial properties**. — https://douglassecuritysystem.com/
+
+- Search results specifically mention **gated communities**, apartment buildings, and IP video intercom replacement as local access-control use cases. — https://www.abstractenterprisessecuritysystems.com/access-control-installation-staten-island
+
+- Search results mention Staten Island commercial areas including **Howland Hook container-terminal tenants** and Hylan Boulevard commercial properties in connection with enterprise video systems. The source discusses Avigilon cameras and recorders, not specifically Avigilon intercom. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+
+- A local security page lists Avigilon among brands used or supported alongside Aiphone, Latch, ButterflyMX, Hikvision, Axis, Hanwha, Ring, and others. This establishes advertised brand support, but not a verified Avigilon installation at a named Staten Island property. — https://nycintercomsecuritysystems.com/
+
+- Search results report **24 Staten Island HPD violations mentioning an intercom in 2025**, compared with much higher counts in the other boroughs. This figure should be independently checked against the underlying NYC Open Data record before publication because the search result is a contractor’s summary rather than the city dataset itself. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-nyc
+
+- The same search results report **903 Staten Island self-closing-door write-ups in 2025**, compared with 24 violations mentioning an intercom. This suggests that door hardware, closing force, latching, electric strikes, and magnetic locks may be a more frequent field issue than the intercom panel itself; the comparison is a contractor’s interpretation and requires verification against NYC Open Data. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-staten-island
+
+- A Staten Island intercom page states that buildings erected or converted after January 1, 1968, with eight or more apartments are subject to an intercom requirement under New York Multiple Dwelling Law §50-a. Verify the statute and current applicability with counsel or the relevant authority before presenting it as legal advice. — https://senecasecurity.com/intercoms-staten-island/
+
+- A local service page says a failed intercom may actually involve the **electric strike or magnetic lock**, and recommends testing the release hardware during diagnosis. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-nyc
+
+- Search results describe Staten Island co-op or garden-complex deployments as potentially involving one entry panel per building, apartment stations or app accounts, separate power supplies, door releases, and sometimes elevator access control. — https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-staten-island
+
+- Published Staten Island pricing found in the search results includes **$1,200–$4,500 and up** for building-wide intercom work in 5–20-apartment buildings, but this is not an Avigilon-specific price and is not independently verified. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-staten-island
+
+- Search results identify a published Avigilon AVI-OP video-door-entry reference with an integrated access reader, but do not provide verified Staten Island installation details, current equipment availability, or a confirmed installed-property example. — https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-staten-island
+
+- **HPD building-level records:** EMPTY.
+
+- **NYC 311 Staten Island intercom complaint records:** EMPTY.
+
+- **NYC DOB permits specifically tied to Avigilon intercom:** EMPTY.
+
+- **LPC rules or Staten Island historic-district requirements specifically addressing Avigilon intercom installation:** EMPTY.
+
+- **Named Staten Island businesses or blocks with verified Avigilon intercom installations:** EMPTY.
+
+- **Local news reports specifically about Avigilon intercom in Staten Island:** EMPTY.
+
+- **Reddit discussions specifically asking about Avigilon intercom in Staten Island:** EMPTY.
+
+- **Quora questions specifically asking about Avigilon intercom in Staten Island:** EMPTY.
+
+- **Yelp complaints or praise specifically concerning Avigilon intercom or comparable Staten Island intercom service:** EMPTY.
+
+### Questions people ask — Avigilon Intercom in Staten Island
+
+- **EMPTY** — no verified Google People Also Ask question was available in the gathered results — EMPTY
+
+- **EMPTY** — no verified Google People Also Search For or related-search phrase was available in the gathered results — EMPTY
+
+- **EMPTY** — no verified AnswerThePublic-style question was available in the gathered results — EMPTY
+
+- **EMPTY** — no verified Bing question was available in the gathered results — EMPTY
+
+- **EMPTY** — no verified DuckDuckGo question was available in the gathered results — EMPTY
+
+- **EMPTY** — no verified Reddit question was available in the gathered results — EMPTY
+
+- **EMPTY** — no verified Quora question was available in the gathered results — EMPTY
+
+- **EMPTY** — no verified Yelp question, complaint, or praise was available in the gathered results — EMPTY
+
+- **EMPTY** — the gathered search results do not support recording real questions such as “How much does Avigilon intercom cost in Staten Island?” as observed search-platform questions — EMPTY
+
+### AI Overview — Avigilon Intercom in Staten Island
+
+- **EMPTY** — no Google AI Overview result was available in the gathered results for “avigilon intercom Staten Island.”
+
+- **EMPTY** — no Google AI Overview result was available in the gathered results for “avigilon intercom cost Staten Island.”
+
+- **EMPTY** — no AI Overview claims or cited sources could be verified from the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-staten-island-new-york
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-staten-island-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-staten-island-ny
+- https://senecasecurity.com/intercoms-staten-island/
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-staten-island
+- https://douglassecuritysystem.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://nycintercomsecuritysystems.com/
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-staten-island
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-nyc
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-staten-island
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-staten-island
