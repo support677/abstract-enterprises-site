@@ -1263,8 +1263,8 @@ LIVE | intercom-installation-sunset-park-brooklyn-ny | Intercom Installation | S
 LIVE | intercom-installation-the-hub-bronx-ny | Intercom Installation | The Hub, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | intercom-installation-weeksville-brooklyn-ny | Intercom Installation | Weeksville, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | intercom-installation-wyckoff-heights-brooklyn-ny | Intercom Installation | Wyckoff Heights, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | network-cable-repair-midwood-brooklyn-ny | Network Cable Repair | Midwood, Brooklyn | up /network-cable-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-installation-allerton-bronx-ny | Security Camera Installation | Allerton, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | network-cable-repair-midwood-brooklyn-ny | Network Cable Repair | Midwood, Brooklyn | up /network-cable-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-installation-allerton-bronx-ny | Security Camera Installation | Allerton, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | security-camera-installation-bathgate-bronx-ny | Security Camera Installation | Bathgate, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | security-camera-installation-baychester-bronx-ny | Security Camera Installation | Baychester, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | security-camera-installation-belmont-bronx-ny | Security Camera Installation | Belmont, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
@@ -1587,9 +1587,9 @@ LIVE | intercom-installation-williamsburg-brooklyn-ny | Intercom Installation | 
 LIVE | intercom-installation-windsor-terrace-brooklyn-ny | Intercom Installation | Windsor Terrace, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-woodlawn-heights-bronx-ny | Intercom Installation | Woodlawn Heights, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-woodstock-bronx-ny | Intercom Installation | Woodstock, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | network-cable-repair-bushwick-brooklyn-ny | Network Cable Repair | Bushwick, Brooklyn | up /network-cable-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | network-cable-repair-williamsburg-brooklyn-ny | Network Cable Repair | Williamsburg, Brooklyn | up /network-cable-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-installation-bath-beach-brooklyn-ny | Security Camera Installation | Bath Beach, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | network-cable-repair-bushwick-brooklyn-ny | Network Cable Repair | Bushwick, Brooklyn | up /network-cable-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | network-cable-repair-williamsburg-brooklyn-ny | Network Cable Repair | Williamsburg, Brooklyn | up /network-cable-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-installation-bath-beach-brooklyn-ny | Security Camera Installation | Bath Beach, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-bedford-park-bronx-ny | Security Camera Installation | Bedford Park, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | security-camera-installation-beverley-square-brooklyn-ny | Security Camera Installation | Beverley Square, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-bronxdale-bronx-ny | Security Camera Installation | Bronxdale, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
@@ -1730,15 +1730,15 @@ REBUILD | tv-installation-williamsburg-brooklyn-ny | TV Installation | Williamsb
 LIVE | tv-installation-windsor-terrace-brooklyn-ny | TV Installation | Windsor Terrace, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | tv-installation-wingate-brooklyn-ny | TV Installation | Wingate, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | tv-installation-woodlawn-heights-bronx-ny | TV Installation | Woodlawn Heights, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | luminys-camera-installation-nyc | Luminys Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | luminys-camera-installation-long-island | Luminys Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | luminys-camera-installation-hudson-valley | Luminys Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | reolink-camera-installation-nyc | Reolink Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | reolink-camera-installation-long-island | Reolink Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | reolink-camera-installation-hudson-valley | Reolink Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | ring-camera-installation-nyc | Ring Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | ring-camera-installation-long-island | Ring Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | ring-camera-installation-hudson-valley | Ring Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | luminys-camera-installation-nyc | Luminys Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | luminys-camera-installation-long-island | Luminys Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | luminys-camera-installation-hudson-valley | Luminys Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | reolink-camera-installation-nyc | Reolink Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | reolink-camera-installation-long-island | Reolink Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | reolink-camera-installation-hudson-valley | Reolink Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | ring-camera-installation-nyc | Ring Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | ring-camera-installation-long-island | Ring Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | ring-camera-installation-hudson-valley | Ring Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | google-nest-camera-installation-nyc | Google Nest Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | google-nest-camera-installation-long-island | Google Nest Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | google-nest-camera-installation-hudson-valley | Google Nest Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
@@ -1769,9 +1769,9 @@ LIVE | tp-link-tapo-camera-installation-hudson-valley | Tapo Camera Installation
 REBUILD | amcrest-camera-installation-nyc | Amcrest Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | amcrest-camera-installation-long-island | Amcrest Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | amcrest-camera-installation-hudson-valley | Amcrest Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | night-owl-camera-installation-nyc | Night Owl Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | night-owl-camera-installation-long-island | Night Owl Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | night-owl-camera-installation-hudson-valley | Night Owl Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | night-owl-camera-installation-nyc | Night Owl Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | night-owl-camera-installation-long-island | Night Owl Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | night-owl-camera-installation-hudson-valley | Night Owl Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | alarm-com-camera-installation-nyc | Alarm.com Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | alarm-com-camera-installation-long-island | Alarm.com Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | alarm-com-camera-installation-hudson-valley | Alarm.com Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
@@ -1829,10 +1829,10 @@ TODO | turing-camera-installation-hudson-valley | Turing Camera Installation | H
 TODO | zosi-camera-installation-nyc | ZOSI Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | zosi-camera-installation-long-island | ZOSI Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | zosi-camera-installation-hudson-valley | ZOSI Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | luminys-camera-installation-brooklyn | Luminys Camera Installation | Brooklyn | up /luminys-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | reolink-camera-installation-brooklyn | Reolink Camera Installation | Brooklyn | up /reolink-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | luminys-camera-installation-brooklyn | Luminys Camera Installation | Brooklyn | up /luminys-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | reolink-camera-installation-brooklyn | Reolink Camera Installation | Brooklyn | up /reolink-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | ring-camera-installation-manhattan | Ring Camera Installation | Manhattan | up /ring-camera-installation-nyc | (929) 560-0737 | GBP Bronx
-LIVE | ring-camera-installation-brooklyn | Ring Camera Installation | Brooklyn | up /ring-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | ring-camera-installation-brooklyn | Ring Camera Installation | Brooklyn | up /ring-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | ring-camera-installation-queens | Ring Camera Installation | Queens | up /ring-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 TODO | ring-camera-installation-bronx | Ring Camera Installation | Bronx | up /ring-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | ring-camera-installation-staten-island | Ring Camera Installation | Staten Island | up /ring-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
