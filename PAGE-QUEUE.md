@@ -529,13 +529,13 @@ BUILDING 2026-12-03T18:06Z factory REBUILD | apartment-building-security-systems
 LIVE | apartment-building-security-systems-bronx | Apartment Building Security Systems | Bronx | up /apartment-building-security-systems-nyc | (646) 490-0629 | GBP Bronx
 BUILDING 2026-12-03T18:06Z factory REBUILD | apartment-building-security-systems-staten-island | Apartment Building Security Systems | Staten Island | up /apartment-building-security-systems-nyc | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-03T18:06Z factory REBUILD | apartment-building-security-systems-long-island | Apartment Building Security Systems | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-REBUILD | apartment-building-security-systems-hudson-valley | Apartment Building Security Systems | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-REBUILD | apartment-building-security-systems-nassau-county | Apartment Building Security Systems | Nassau | up /apartment-building-security-systems-long-island | (516) 346-5778 | GBP Brooklyn
+BUILDING 2026-12-03T21:23Z factory REBUILD | apartment-building-security-systems-hudson-valley | Apartment Building Security Systems | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+BUILDING 2026-12-03T21:23Z factory REBUILD | apartment-building-security-systems-nassau-county | Apartment Building Security Systems | Nassau | up /apartment-building-security-systems-long-island | (516) 346-5778 | GBP Brooklyn
 BUILDING 2026-12-03T00:23Z factory | apartment-building-security-systems-suffolk-county | Apartment Building Security Systems | Suffolk | up /apartment-building-security-systems-long-island | (631) 407-2884 | GBP Brooklyn
-REBUILD | apartment-building-security-systems-westchester-county | Apartment Building Security Systems | Westchester | up /apartment-building-security-systems-hudson-valley | (914) 877-2578 | GBP Bronx
+BUILDING 2026-12-03T21:23Z factory REBUILD | apartment-building-security-systems-westchester-county | Apartment Building Security Systems | Westchester | up /apartment-building-security-systems-hudson-valley | (914) 877-2578 | GBP Bronx
 LIVE | apartment-building-security-systems-rockland-county | Apartment Building Security Systems | Rockland | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
-REBUILD | apartment-building-security-systems-orange-county | Apartment Building Security Systems | Orange | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
-REBUILD | apartment-building-security-systems-putnam-county | Apartment Building Security Systems | Putnam | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
+BUILDING 2026-12-03T21:23Z factory REBUILD | apartment-building-security-systems-orange-county | Apartment Building Security Systems | Orange | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
+BUILDING 2026-12-03T21:23Z factory REBUILD | apartment-building-security-systems-putnam-county | Apartment Building Security Systems | Putnam | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | apartment-building-security-systems-dutchess-county | Apartment Building Security Systems | Dutchess | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-03T00:23Z factory | apartment-building-security-systems-ulster-county | Apartment Building Security Systems | Ulster | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | butterflymx-installation-nyc | ButterflyMX Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -590,7 +590,7 @@ REBUILD | akuvox-intercom-nyc | Akuvox Intercom | NYC hub | up / | (800) 486-094
 BUILDING 2026-12-03T15:39Z factory REBUILD | akuvox-intercom-manhattan | Akuvox Intercom | Manhattan | up /akuvox-intercom-nyc | (929) 560-0737 | GBP Bronx
 LIVE | akuvox-intercom-brooklyn | Akuvox Intercom | Brooklyn | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | akuvox-intercom-queens | Akuvox Intercom | Queens | up /akuvox-intercom-nyc | (347) 434-6392 | GBP Bronx
-REBUILD | akuvox-intercom-bronx | Akuvox Intercom | Bronx | up /akuvox-intercom-nyc | (646) 490-0629 | GBP Bronx
+BUILDING 2026-12-03T21:23Z factory REBUILD | akuvox-intercom-bronx | Akuvox Intercom | Bronx | up /akuvox-intercom-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | akuvox-intercom-staten-island | Akuvox Intercom | Staten Island | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-03T13:54Z factory | akuvox-intercom-long-island | Akuvox Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-03T13:54Z factory | akuvox-intercom-hudson-valley | Akuvox Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
@@ -623,9 +623,9 @@ LIVE | 2n-intercom-manhattan | 2N Intercom | Manhattan | up /2n-intercom-nyc | (
 LIVE | 2n-intercom-brooklyn | 2N Intercom | Brooklyn | up /2n-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | 2n-intercom-queens | 2N Intercom | Queens | up /2n-intercom-nyc | (347) 434-6392 | GBP Bronx
 LIVE | 2n-intercom-bronx | 2N Intercom | Bronx | up /2n-intercom-nyc | (646) 490-0629 | GBP Bronx
-TODO | 2n-intercom-staten-island | 2N Intercom | Staten Island | up /2n-intercom-nyc | (347) 934-8335 | GBP Brooklyn
-TODO | 2n-intercom-long-island | 2N Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | 2n-intercom-hudson-valley | 2N Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+BUILDING 2026-12-03T21:23Z factory | 2n-intercom-staten-island | 2N Intercom | Staten Island | up /2n-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-03T21:23Z factory | 2n-intercom-long-island | 2N Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+BUILDING 2026-12-03T21:23Z factory | 2n-intercom-hudson-valley | 2N Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | 2n-intercom-nassau-county | 2N Intercom | Nassau | up /2n-intercom-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | 2n-intercom-suffolk-county | 2N Intercom | Suffolk | up /2n-intercom-long-island | (631) 407-2884 | GBP Brooklyn
 TODO | 2n-intercom-westchester-county | 2N Intercom | Westchester | up /2n-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
@@ -921,11 +921,11 @@ REBUILD | fire-alarm-installation-wyckoff-heights-brooklyn-ny | Fire Alarm Insta
 LIVE REBUILD | apartment-building-security-camera-installation-brooklyn | Apartment Building Security Camera Installation | Brooklyn | up /apartment-building-security-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | apartment-building-security-camera-installation-hudson-valley | Apartment Building Security Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE REBUILD | apartment-building-security-camera-installation-long-island | Apartment Building Security Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-02T12:42Z factory REBUILD | apartment-building-security-camera-installation-manhattan | Apartment Building Security Camera Installation | Manhattan | up /apartment-building-security-camera-installation-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-02T12:42Z factory REBUILD | apartment-building-security-camera-installation-queens | Apartment Building Security Camera Installation | Queens | up /apartment-building-security-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-02T12:42Z factory REBUILD | apartment-building-security-camera-installation-staten-island | Apartment Building Security Camera Installation | Staten Island | up /apartment-building-security-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-02T12:42Z factory REBUILD | apartment-building-security-camera-installation-suffolk-county | Apartment Building Security Camera Installation | Suffolk | up /apartment-building-security-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
-BUILDING 2026-12-02T12:42Z factory REBUILD | apartment-building-security-camera-installation-westchester-county | Apartment Building Security Camera Installation | Westchester | up /apartment-building-security-camera-installation-hudson-valley | (914) 877-2578 | GBP Bronx
+REBUILD | apartment-building-security-camera-installation-manhattan | Apartment Building Security Camera Installation | Manhattan | up /apartment-building-security-camera-installation-nyc | (929) 560-0737 | GBP Bronx
+BUILDING 2026-12-03T21:23Z factory REBUILD | apartment-building-security-camera-installation-queens | Apartment Building Security Camera Installation | Queens | up /apartment-building-security-camera-installation-nyc | (347) 434-6392 | GBP Bronx
+REBUILD | apartment-building-security-camera-installation-staten-island | Apartment Building Security Camera Installation | Staten Island | up /apartment-building-security-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-03T21:23Z factory REBUILD | apartment-building-security-camera-installation-suffolk-county | Apartment Building Security Camera Installation | Suffolk | up /apartment-building-security-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
+BUILDING 2026-12-03T21:23Z factory REBUILD | apartment-building-security-camera-installation-westchester-county | Apartment Building Security Camera Installation | Westchester | up /apartment-building-security-camera-installation-hudson-valley | (914) 877-2578 | GBP Bronx
 REBUILD | commercial-security-camera-installation-dutchess-county | Commercial Security Camera Installation | Dutchess | up /commercial-security-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE REBUILD | dahua-camera-installation-long-island | Dahua Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE REBUILD | dahua-camera-installation-orange-county | Dahua Camera Installation | Orange | up /dahua-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
