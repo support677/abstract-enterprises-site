@@ -1,38 +1,38 @@
-# Blueprint audit (2026-12-02 21:21 UTC)
+# Blueprint audit (2026-12-03 00:23 UTC)
 
-Checked so far: 1,492 of 3,178 service pages (sweep position 1,500).
-Pass the full blueprint check: 105. Fail: 1,387.
-Sent back to the factory for a rebuild this run: 20 (fire-alarm-installation-bedford-stuyvesant-brooklyn-ny, fire-alarm-installation-bensonhurst-brooklyn-ny, fire-alarm-installation-bergen-beach-brooklyn-ny, fire-alarm-installation-beverley-square-brooklyn-ny, fire-alarm-installation-boerum-hill-brooklyn-ny, fire-alarm-installation-borough-park-brooklyn-ny, fire-alarm-installation-brighton-beach-brooklyn-ny, fire-alarm-installation-bronx-ny, fire-alarm-installation-bronx-river-bronx-ny, fire-alarm-installation-bronxwood-bronx-ny...)
+Checked so far: 1,789 of 3,181 service pages (sweep position 1,800).
+Pass the full blueprint check: 105. Fail: 1,684.
+Sent back to the factory for a rebuild this run: 20 (intercom-installation-bath-beach-brooklyn-ny, intercom-installation-bay-ridge-brooklyn-ny, intercom-installation-beverley-square-brooklyn-ny, intercom-installation-boerum-hill-brooklyn-ny, intercom-installation-borough-park-brooklyn-ny, intercom-installation-brighton-beach-brooklyn-ny, intercom-installation-brooklyn-chinatown-brooklyn-ny, intercom-installation-brooklyn-navy-yard-brooklyn-ny, intercom-installation-bushwick-brooklyn-ny, intercom-installation-canarsie-brooklyn-ny...)
 
 ## Most common failures
 
-- 1,362 pages: missing <meta> twitter:image
-- 1,359 pages: no visible X date
-- 1,334 pages: missing <meta> twitter:card
-- 1,334 pages: missing <meta> twitter:description
-- 1,334 pages: missing <meta> twitter:title
-- 1,040 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
-- 1,040 pages: schema AggregateRating is not ratingValue N / reviewCount N
-- 1,032 pages: rating N / N not shown in visible text
-- 887 pages: missing <meta> og:description
-- 804 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
-- 755 pages: rendered word count N (required N-N)
-- 735 pages: no dateModified in schema
-- 729 pages: N figure images (exactly N required)
-- 723 pages: Service schema: no offers (Offer with the area's starting price)
-- 721 pages: N /api/contact forms (hero + detail required)
-- 714 pages: no visible FAQ (.faq-question / .faq-answer)
-- 675 pages: missing <meta> og:type
-- 657 pages: no HowTo schema
-- 641 pages: no BreadcrumbList schema
-- 632 pages: missing <meta> og:image
-- 625 pages: meta description is N chars (required N-N)
-- 387 pages: missing <meta> og:title
-- 387 pages: missing <meta> og:url
-- 316 pages: no LocalBusiness schema
-- 291 pages: Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)
+- 1,659 pages: missing <meta> twitter:image
+- 1,656 pages: no visible X date
+- 1,631 pages: missing <meta> twitter:card
+- 1,631 pages: missing <meta> twitter:description
+- 1,631 pages: missing <meta> twitter:title
+- 1,310 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
+- 1,310 pages: schema AggregateRating is not ratingValue N / reviewCount N
+- 1,302 pages: rating N / N not shown in visible text
+- 1,110 pages: missing <meta> og:description
+- 1,015 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
+- 975 pages: rendered word count N (required N-N)
+- 957 pages: no dateModified in schema
+- 949 pages: N figure images (exactly N required)
+- 934 pages: no visible FAQ (.faq-question / .faq-answer)
+- 882 pages: missing <meta> og:type
+- 851 pages: missing <meta> og:image
+- 845 pages: Service schema: no offers (Offer with the area's starting price)
+- 844 pages: no BreadcrumbList schema
+- 835 pages: N /api/contact forms (hero + detail required)
+- 831 pages: no HowTo schema
+- 783 pages: meta description is N chars (required N-N)
+- 533 pages: missing <meta> og:title
+- 533 pages: missing <meta> og:url
+- 384 pages: no LocalBusiness schema
+- 365 pages: hf: landing_page is None (required X, extensionless)
 
-## Failing pages with no factory queue line (691) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (887) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
