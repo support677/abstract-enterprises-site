@@ -588,7 +588,7 @@ TODO | aiphone-intercom-dutchess-county | Aiphone Intercom | Dutchess | up /aiph
 TODO | aiphone-intercom-ulster-county | Aiphone Intercom | Ulster | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-03T15:39Z factory REBUILD | akuvox-intercom-nyc | Akuvox Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-03T15:39Z factory REBUILD | akuvox-intercom-manhattan | Akuvox Intercom | Manhattan | up /akuvox-intercom-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-03T15:39Z factory REBUILD | akuvox-intercom-brooklyn | Akuvox Intercom | Brooklyn | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | akuvox-intercom-brooklyn | Akuvox Intercom | Brooklyn | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-03T15:39Z factory REBUILD | akuvox-intercom-queens | Akuvox Intercom | Queens | up /akuvox-intercom-nyc | (347) 434-6392 | GBP Bronx
 BUILDING 2026-12-03T15:39Z factory REBUILD | akuvox-intercom-bronx | Akuvox Intercom | Bronx | up /akuvox-intercom-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | akuvox-intercom-staten-island | Akuvox Intercom | Staten Island | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
