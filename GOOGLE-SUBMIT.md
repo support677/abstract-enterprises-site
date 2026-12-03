@@ -3892,3 +3892,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-rockland-county | QUEUED
 2026-12-02 | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-putnam-county | QUEUED
 2026-12-02 | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-dutchess-county | QUEUED
+2026-12-03 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-staten-island | QUEUED
