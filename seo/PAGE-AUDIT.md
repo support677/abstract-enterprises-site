@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-04 00:23 UTC)
+# Blueprint audit (2026-12-04 03:15 UTC)
 
-Checked so far: 3,185 of 3,191 service pages (sweep position 1,315).
+Checked so far: 3,185 of 3,191 service pages (sweep position 1,615).
 Pass the full blueprint check: 101. Fail: 3,084.
-Sent back to the factory for a rebuild this run: 20 (door-buzzer-repair-ridgewood-brooklyn-ny, door-buzzer-repair-riverdale-bronx-ny, door-buzzer-repair-schuylerville-bronx-ny, door-buzzer-repair-sea-gate-brooklyn-ny, door-buzzer-repair-sheepshead-bay-brooklyn-ny, door-buzzer-repair-silver-beach-bronx-ny, door-buzzer-repair-south-slope-brooklyn-ny, door-buzzer-repair-south-williamsburg-brooklyn-ny, door-buzzer-repair-spring-creek-brooklyn-ny, door-buzzer-repair-starrett-city-brooklyn-ny...)
+Sent back to the factory for a rebuild this run: 20 (fire-alarm-installation-olinville-bronx-ny, fire-alarm-installation-orange-county-ny, fire-alarm-installation-park-slope-brooklyn-ny, fire-alarm-installation-parkchester-bronx-ny, fire-alarm-installation-pelham-parkway-bronx-ny, fire-alarm-installation-port-morris-bronx-ny, fire-alarm-installation-prospect-heights-brooklyn-ny, fire-alarm-installation-putnam-county-ny, fire-alarm-installation-queens-new-york, fire-alarm-installation-rockland-county-ny...)
 
 ## Most common failures
 
