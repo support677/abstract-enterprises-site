@@ -540,7 +540,7 @@ LIVE | apartment-building-security-systems-rockland-county | Apartment Building 
 LIVE | apartment-building-security-systems-orange-county | Apartment Building Security Systems | Orange | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | apartment-building-security-systems-putnam-county | Apartment Building Security Systems | Putnam | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | apartment-building-security-systems-dutchess-county | Apartment Building Security Systems | Dutchess | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-04T09:21Z factory | apartment-building-security-systems-ulster-county | Apartment Building Security Systems | Ulster | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | apartment-building-security-systems-ulster-county | Apartment Building Security Systems | Ulster | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | butterflymx-installation-nyc | ButterflyMX Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | butterflymx-installation-manhattan | ButterflyMX Installation | Manhattan | up /butterflymx-installation-nyc | (929) 560-0737 | GBP Bronx
 TODO | butterflymx-installation-brooklyn | ButterflyMX Installation | Brooklyn | up /butterflymx-installation-nyc | (347) 934-8335 | GBP Brooklyn
@@ -1484,7 +1484,7 @@ BUILDING 2026-12-03T18:06Z factory REBUILD | door-buzzer-repair-cobble-hill-broo
 REBUILD | door-buzzer-repair-concourse-bronx-ny | Door Buzzer Repair | Concourse, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
 BUILDING 2026-12-03T18:06Z factory REBUILD | door-buzzer-repair-cypress-hills-brooklyn-ny | Door Buzzer Repair | Cypress Hills, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-03T18:06Z factory REBUILD | door-buzzer-repair-dyker-heights-brooklyn-ny | Door Buzzer Repair | Dyker Heights, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-04T09:21Z factory REBUILD | door-buzzer-repair-east-new-york-brooklyn-ny | Door Buzzer Repair | East New York, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-east-new-york-brooklyn-ny | Door Buzzer Repair | East New York, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-flatbush-brooklyn-ny | Door Buzzer Repair | Flatbush, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-flatlands-brooklyn-ny | Door Buzzer Repair | Flatlands, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-fort-hamilton-brooklyn-ny | Door Buzzer Repair | Fort Hamilton, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
