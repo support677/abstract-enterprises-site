@@ -30,9 +30,9 @@ REBUILD | smart-lock-installation-long-island | Smart Lock Installation | Long I
 REBUILD | smart-lock-installation-hudson-valley | Smart Lock Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | fiber-optic-installation-long-island | Fiber Optic Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | fiber-optic-installation-hudson-valley | Fiber Optic Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | sonos-installation-nyc | Sonos Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | sonos-installation-long-island | Sonos Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | sonos-installation-hudson-valley | Sonos Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | sonos-installation-nyc | Sonos Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | sonos-installation-long-island | Sonos Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | sonos-installation-hudson-valley | Sonos Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | cat6-repair-nyc | Cat6 Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | cat6-repair-long-island | Cat6 Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | cat6-repair-hudson-valley | Cat6 Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
@@ -73,17 +73,17 @@ LIVE | fiber-optic-installation-orange-county | Fiber Optic Installation | Orang
 LIVE | fiber-optic-installation-putnam-county | Fiber Optic Installation | Putnam | up /fiber-optic-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | fiber-optic-installation-dutchess-county | Fiber Optic Installation | Dutchess | up /fiber-optic-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | fiber-optic-installation-ulster-county | Fiber Optic Installation | Ulster | up /fiber-optic-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | sonos-installation-manhattan | Sonos Installation | Manhattan | up /sonos-installation-nyc | (929) 560-0737 | GBP Bronx
+REBUILD | sonos-installation-manhattan | Sonos Installation | Manhattan | up /sonos-installation-nyc | (929) 560-0737 | GBP Bronx
 LIVE | sonos-installation-brooklyn | Sonos Installation | Brooklyn | up /sonos-installation-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | sonos-installation-queens | Sonos Installation | Queens | up /sonos-installation-nyc | (347) 434-6392 | GBP Bronx
+REBUILD | sonos-installation-queens | Sonos Installation | Queens | up /sonos-installation-nyc | (347) 434-6392 | GBP Bronx
 LIVE | sonos-installation-bronx | Sonos Installation | Bronx | up /sonos-installation-nyc | (646) 490-0629 | GBP Bronx
-LIVE | sonos-installation-staten-island | Sonos Installation | Staten Island | up /sonos-installation-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | sonos-installation-nassau-county | Sonos Installation | Nassau | up /sonos-installation-long-island | (516) 346-5778 | GBP Brooklyn
-LIVE | sonos-installation-suffolk-county | Sonos Installation | Suffolk | up /sonos-installation-long-island | (631) 407-2884 | GBP Brooklyn
+REBUILD | sonos-installation-staten-island | Sonos Installation | Staten Island | up /sonos-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | sonos-installation-nassau-county | Sonos Installation | Nassau | up /sonos-installation-long-island | (516) 346-5778 | GBP Brooklyn
+REBUILD | sonos-installation-suffolk-county | Sonos Installation | Suffolk | up /sonos-installation-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | sonos-installation-westchester-county | Sonos Installation | Westchester | up /sonos-installation-hudson-valley | (914) 877-2578 | GBP Bronx
-LIVE | sonos-installation-rockland-county | Sonos Installation | Rockland | up /sonos-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | sonos-installation-orange-county | Sonos Installation | Orange | up /sonos-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | sonos-installation-putnam-county | Sonos Installation | Putnam | up /sonos-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | sonos-installation-rockland-county | Sonos Installation | Rockland | up /sonos-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | sonos-installation-orange-county | Sonos Installation | Orange | up /sonos-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | sonos-installation-putnam-county | Sonos Installation | Putnam | up /sonos-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | sonos-installation-dutchess-county | Sonos Installation | Dutchess | up /sonos-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | sonos-installation-ulster-county | Sonos Installation | Ulster | up /sonos-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | cat6-repair-manhattan | Cat6 Repair | Manhattan | up /cat6-repair-nyc | (929) 560-0737 | GBP Bronx
@@ -146,15 +146,15 @@ LIVE | fiber-optic-installation-flushing-queens-ny | Fiber Optic Installation | 
 LIVE | fiber-optic-installation-fordham-bronx-ny | Fiber Optic Installation | Fordham, Bronx | up /fiber-optic-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | fiber-optic-installation-stapleton-staten-island-ny | Fiber Optic Installation | Stapleton, Staten Island | up /fiber-optic-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 LIVE | sonos-installation-upper-east-side-manhattan-ny | Sonos Installation | Upper East Side, Manhattan | up /sonos-installation-manhattan | (929) 560-0737 | GBP Bronx
-LIVE | sonos-installation-park-slope-brooklyn-ny | Sonos Installation | Park Slope, Brooklyn | up /sonos-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | sonos-installation-park-slope-brooklyn-ny | Sonos Installation | Park Slope, Brooklyn | up /sonos-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | sonos-installation-forest-hills-queens-ny | Sonos Installation | Forest Hills, Queens | up /sonos-installation-queens | (347) 434-6392 | GBP Bronx
-LIVE | sonos-installation-riverdale-bronx-ny | Sonos Installation | Riverdale, Bronx | up /sonos-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | sonos-installation-riverdale-bronx-ny | Sonos Installation | Riverdale, Bronx | up /sonos-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | sonos-installation-todt-hill-staten-island-ny | Sonos Installation | Todt Hill, Staten Island | up /sonos-installation-staten-island | (347) 934-8335 | GBP Brooklyn
-LIVE | sonos-installation-greenwich-village-manhattan-ny | Sonos Installation | Greenwich Village, Manhattan | up /sonos-installation-manhattan | (929) 560-0737 | GBP Bronx
+REBUILD | sonos-installation-greenwich-village-manhattan-ny | Sonos Installation | Greenwich Village, Manhattan | up /sonos-installation-manhattan | (929) 560-0737 | GBP Bronx
 LIVE | sonos-installation-cobble-hill-brooklyn-ny | Sonos Installation | Cobble Hill, Brooklyn | up /sonos-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | sonos-installation-astoria-queens-ny | Sonos Installation | Astoria, Queens | up /sonos-installation-queens | (347) 434-6392 | GBP Bronx
 LIVE | sonos-installation-city-island-bronx-ny | Sonos Installation | City Island, Bronx | up /sonos-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | sonos-installation-grymes-hill-staten-island-ny | Sonos Installation | Grymes Hill, Staten Island | up /sonos-installation-staten-island | (347) 934-8335 | GBP Brooklyn
+REBUILD | sonos-installation-grymes-hill-staten-island-ny | Sonos Installation | Grymes Hill, Staten Island | up /sonos-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 LIVE | sonos-installation-battery-park-city-manhattan-ny | Sonos Installation | Battery Park City, Manhattan | up /sonos-installation-manhattan | (929) 560-0737 | GBP Bronx
 LIVE | sonos-installation-ditmas-park-brooklyn-ny | Sonos Installation | Ditmas Park, Brooklyn | up /sonos-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | sonos-installation-douglaston-queens-ny | Sonos Installation | Douglaston, Queens | up /sonos-installation-queens | (347) 434-6392 | GBP Bronx
@@ -222,9 +222,9 @@ LIVE | fiber-optic-installation-riverdale-bronx-ny | Fiber Optic Installation | 
 LIVE | fiber-optic-installation-charleston-staten-island-ny | Fiber Optic Installation | Charleston, Staten Island | up /fiber-optic-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 LIVE | sonos-installation-tribeca-manhattan-ny | Sonos Installation | Tribeca, Manhattan | up /sonos-installation-manhattan | (929) 560-0737 | GBP Bronx
 LIVE | sonos-installation-brooklyn-heights-brooklyn-ny | Sonos Installation | Brooklyn Heights, Brooklyn | up /sonos-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | sonos-installation-long-island-city-queens-ny | Sonos Installation | Long Island City, Queens | up /sonos-installation-queens | (347) 434-6392 | GBP Bronx
+REBUILD | sonos-installation-long-island-city-queens-ny | Sonos Installation | Long Island City, Queens | up /sonos-installation-queens | (347) 434-6392 | GBP Bronx
 LIVE | sonos-installation-throgs-neck-bronx-ny | Sonos Installation | Throgs Neck, Bronx | up /sonos-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | sonos-installation-st-george-staten-island-ny | Sonos Installation | St. George, Staten Island | up /sonos-installation-staten-island | (347) 934-8335 | GBP Brooklyn
+REBUILD | sonos-installation-st-george-staten-island-ny | Sonos Installation | St. George, Staten Island | up /sonos-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 LIVE | sonos-installation-upper-west-side-manhattan-ny | Sonos Installation | Upper West Side, Manhattan | up /sonos-installation-manhattan | (929) 560-0737 | GBP Bronx
 LIVE | sonos-installation-williamsburg-brooklyn-ny | Sonos Installation | Williamsburg, Brooklyn | up /sonos-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | best-security-camera-brands | Comparison hub: Best Security Camera Brands (installer-compared) | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -718,12 +718,12 @@ TODO | unifi-access-control-putnam-county | UniFi Access Control | Putnam | up /
 TODO | unifi-access-control-dutchess-county | UniFi Access Control | Dutchess | up /unifi-access-control-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | unifi-access-control-ulster-county | UniFi Access Control | Ulster | up /unifi-access-control-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | sonos-installation-bayside-queens-ny | Sonos Installation | Bayside, Queens | up /sonos-installation-queens | (347) 434-6392 | GBP Bronx
-LIVE | sonos-installation-pelham-bay-bronx-ny | Sonos Installation | Pelham Bay, Bronx | up /sonos-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | sonos-installation-pelham-bay-bronx-ny | Sonos Installation | Pelham Bay, Bronx | up /sonos-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | sonos-installation-tottenville-staten-island-ny | Sonos Installation | Tottenville, Staten Island | up /sonos-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 LIVE | sonos-installation-chelsea-manhattan-ny | Sonos Installation | Chelsea, Manhattan | up /sonos-installation-manhattan | (929) 560-0737 | GBP Bronx
 LIVE | sonos-installation-fort-greene-brooklyn-ny | Sonos Installation | Fort Greene, Brooklyn | up /sonos-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | sonos-installation-jackson-heights-queens-ny | Sonos Installation | Jackson Heights, Queens | up /sonos-installation-queens | (347) 434-6392 | GBP Bronx
-LIVE | sonos-installation-morris-park-bronx-ny | Sonos Installation | Morris Park, Bronx | up /sonos-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | sonos-installation-jackson-heights-queens-ny | Sonos Installation | Jackson Heights, Queens | up /sonos-installation-queens | (347) 434-6392 | GBP Bronx
+REBUILD | sonos-installation-morris-park-bronx-ny | Sonos Installation | Morris Park, Bronx | up /sonos-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | sonos-installation-west-brighton-staten-island-ny | Sonos Installation | West Brighton, Staten Island | up /sonos-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 LIVE | security-cameras-nyc | Security Cameras | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | security-cameras-long-island | Security Cameras | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn

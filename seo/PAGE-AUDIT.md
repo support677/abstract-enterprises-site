@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-04 12:14 UTC)
+# Blueprint audit (2026-12-04 15:22 UTC)
 
-Checked so far: 3,185 of 3,194 service pages (sweep position 2,515).
+Checked so far: 3,185 of 3,194 service pages (sweep position 2,815).
 Pass the full blueprint check: 101. Fail: 3,084.
-Sent back to the factory for a rebuild this run: 20 (security-camera-installation-throggs-neck-bronx-ny, security-camera-installation-tremont-bronx-ny, security-camera-installation-unionport-bronx-ny, security-camera-installation-university-heights-bronx-ny, security-camera-installation-van-cortlandt-village-bronx-ny, security-camera-installation-van-nest-bronx-ny, security-camera-installation-wakefield-bronx-ny, security-camera-installation-washingtonville-bronx-ny, security-camera-installation-westchester-heights-bronx-ny, security-camera-installation-westchester-square-bronx-ny...)
+Sent back to the factory for a rebuild this run: 20 (sonos-installation-greenwich-village-manhattan-ny, sonos-installation-grymes-hill-staten-island-ny, sonos-installation-hudson-valley, sonos-installation-jackson-heights-queens-ny, sonos-installation-long-island-city-queens-ny, sonos-installation-long-island, sonos-installation-manhattan, sonos-installation-morris-park-bronx-ny, sonos-installation-nassau-county, sonos-installation-nyc...)
 
 ## Most common failures
 
