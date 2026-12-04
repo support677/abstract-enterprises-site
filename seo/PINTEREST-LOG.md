@@ -16,3 +16,5 @@ Date | Page | Pin URL | Site page
 2026-12-03 | Alarm installation in Long Island | https://www.pinterest.com/pin/986218018425346796/ | https://www.abstractenterprisessecuritysystems.com/alarm-installation-long-island
 2026-12-03 | Alarm installation in NYC | https://www.pinterest.com/pin/986218018425346795/ | https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc
 # 2026-12-03: 6 pins built (Composio pinterest ACTIVE). New boards: 'Access Control Installation NYC, LI, Hudson Valley' (986218087090903186) and 'Alarm System Installation NYC, LI, Hudson Valley' (986218087090903185) - Pinterest caps board names at 50 chars, so the full company name is in each board description instead. Images: site job/product photos from images/ (no price flyers). No prices quoted in pins.
+2026-12-04 | Intercom Installation NYC | https://www.pinterest.com/pin/986218018425368195/ | https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+2026-12-04 | Security Camera Installation NYC | https://www.pinterest.com/pin/986218018425368200/ | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
