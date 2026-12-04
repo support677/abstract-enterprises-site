@@ -569,7 +569,7 @@ LIVE | comelit-intercom-nassau-county | Comelit Intercom | Nassau | up /comelit-
 LIVE | comelit-intercom-suffolk-county | Comelit Intercom | Suffolk | up /comelit-intercom-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | comelit-intercom-westchester-county | Comelit Intercom | Westchester | up /comelit-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
 LIVE | comelit-intercom-rockland-county | Comelit Intercom | Rockland | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-04T15:35Z factory | comelit-intercom-orange-county | Comelit Intercom | Orange | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | comelit-intercom-orange-county | Comelit Intercom | Orange | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | comelit-intercom-putnam-county | Comelit Intercom | Putnam | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | comelit-intercom-dutchess-county | Comelit Intercom | Dutchess | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-04T15:35Z factory | comelit-intercom-ulster-county | Comelit Intercom | Ulster | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx

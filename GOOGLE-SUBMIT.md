@@ -3912,3 +3912,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-04 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-suffolk-county | QUEUED
 2026-12-04 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-ulster-county | QUEUED
 2026-12-04 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-staten-island | QUEUED
+2026-12-04 | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-orange-county | QUEUED

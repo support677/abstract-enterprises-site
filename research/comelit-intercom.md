@@ -1069,3 +1069,70 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
 - https://www.abstractenterprisessecuritysystems.com/equipment/video-intercoms-access-control
 - https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-county-ny
+
+## Ulster, Ulster — /comelit-intercom-ulster-county (factory research, 2026-12-04)
+
+- Comelit service in Ulster County is described as applying to **elevator co-ops, brick walk-ups over storefronts, apartment complexes, private driveway gates, stone-pillared entrances, and single-family homes**. The source names Kingston and other Hudson Valley locations, but does not identify a specific Ulster neighborhood or property. — https://www.abstractenterprisessecuritysystems.com/comelit-intercom-hudson-valley
+
+- In rural Ulster properties, Comelit door stations may be installed at a **driveway gate or pillar** rather than at a building lobby, with an indoor monitor or app used inside the property. — https://www.abstractenterprisessecuritysystems.com/comelit-intercom-hudson-valley
+
+- The source states that a Comelit door station calling an indoor monitor or handset over the building’s own cable **does not require internet service**, which is relevant to properties with slow or unreliable broadband. — https://www.abstractenterprisessecuritysystems.com/comelit-intercom-hudson-valley
+
+- Comelit systems listed for repair or replacement include **Comelit Mini, Maxi, Icona, Style, Ultra, and IPerCom**. The same service page distinguishes residential video intercoms, multi-tenant systems, IP/smart intercoms, gate telephone entry, commercial systems, and school or municipal networked systems. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+
+- A local Ulster County intercom-installation page lists Comelit alongside Aiphone, ButterflyMX, 2N, Akuvox, and DoorBird, and describes the work as serving professional commercial-grade systems rather than consumer DIY products. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-ulster-county-ny
+
+- A local access-control page identifies **video intercom for Ulster homes and buildings** as part of the service offering. It provides no property-specific examples, permit records, complaint data, or Comelit-specific building information. — https://www.abstractenterprisessecuritysystems.com/access-control-installation-ulster-county
+
+- A local door-buzzer page claims that New York Multiple Dwelling Law §50-a concerns intercoms at self-locking main doors in certain Class A multiple dwellings, including buildings erected or converted after January 1, 1968 with eight or more apartments. This is a contractor’s summary, not an official statutory or municipal source, so it should be independently verified before publication. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-ulster-county-ny
+
+- The available results do not establish Ulster-specific **HPD violations, 311 complaints, DOB permits, LPC restrictions, local-news reports, Reddit discussions, business addresses, or blocks** concerning Comelit intercoms. — EMPTY
+
+- The available results do not verify whether any Ulster County municipality requires a particular permit, historic-preservation approval, electrical inspection, or network standard for a Comelit intercom installation. — EMPTY
+
+- The available results do not provide Comelit-specific pricing for Ulster County. — EMPTY
+
+- The available results do not identify a Comelit-authorized dealer, factory service center, or manufacturer-listed installer located in Ulster, New York. — EMPTY
+
+### Questions people ask — Comelit Intercom in Ulster
+
+- EMPTY — PAA — EMPTY
+
+- EMPTY — PASF / related searches — EMPTY
+
+- EMPTY — AnswerThePublic — EMPTY
+
+- EMPTY — Bing — EMPTY
+
+- EMPTY — DuckDuckGo — EMPTY
+
+- EMPTY — Reddit — EMPTY
+
+- EMPTY — Quora — EMPTY
+
+- EMPTY — Yelp — EMPTY
+
+- “Our Ulster County property has slow, patchy internet. Will Comelit still work?” — contractor FAQ; not verified as a Google PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, or Yelp question — https://www.abstractenterprisessecuritysystems.com/comelit-intercom-hudson-valley
+
+- EMPTY — Google searches for “comelit intercom cost Ulster” — EMPTY
+
+### AI Overview — Comelit Intercom in Ulster
+
+- EMPTY — No Google AI Overview result or cited AI Overview source was available in the gathered search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/comelit-intercom-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-ulster-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-unionport-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-ulster-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/home-automation-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-ulster-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-ulster
+- https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-queens-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
+- https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
