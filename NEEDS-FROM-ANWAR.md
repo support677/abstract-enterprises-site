@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-04 15:58 UTC)
+# Waiting on Anwar (2026-12-04 18:40 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -13,6 +13,7 @@ video-surveillance-installation | photos | 16
 unifi-access-control | photos | 16
 turing-camera-installation | keyword list + photos | 16
 tp-link-vigi-camera-installation | keyword list + photos | 16
+tp-link-tapo-camera-installation | keyword list | 16
 swiftlane-access-control | photos | 16
 swann-camera-installation | keyword list + photos | 16
 speco-camera-installation | keyword list + photos | 16
@@ -32,7 +33,6 @@ gw-security-camera-installation | keyword list + photos | 16
 first-alert-camera-installation | keyword list | 16
 eyemax-camera-installation | keyword list + photos | 16
 ens-security-camera-installation | keyword list + photos | 16
-doorbird-intercom | photos | 16
 digital-watchdog-camera-installation | keyword list + photos | 16
 d-link-camera-installation | keyword list + photos | 16
 butterflymx-installation | photos | 16
@@ -44,7 +44,6 @@ arlo-camera-installation | keyword list | 16
 annke-camera-installation | keyword list | 16
 amcrest-camera-installation | keyword list | 16
 alarm-com-camera-installation | keyword list | 16
-tp-link-tapo-camera-installation | keyword list | 15
 home-security-system-installation | photos | 15
 geovision-camera-installation | keyword list | 15
 burglar-alarm-installation | photos | 15
@@ -52,6 +51,7 @@ hanwha-camera-installation | keyword list | 14
 google-nest-camera-installation | keyword list | 12
 eufy-camera-installation | keyword list | 12
 capture-camera-installation | keyword list | 12
+doorbird-intercom | photos | 11
 security-camera-repair | keyword list | 7
 home-automation-installation | keyword list + photos | 4
 intercom-repair | keyword list | 1
