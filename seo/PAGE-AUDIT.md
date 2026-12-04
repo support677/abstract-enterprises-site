@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-03 21:23 UTC)
+# Blueprint audit (2026-12-04 00:23 UTC)
 
-Checked so far: 3,185 of 3,190 service pages (sweep position 1,015).
+Checked so far: 3,185 of 3,191 service pages (sweep position 1,315).
 Pass the full blueprint check: 101. Fail: 3,084.
-Sent back to the factory for a rebuild this run: 20 (door-buzzer-installation-clinton-hill-brooklyn-ny, door-buzzer-installation-cobble-hill-brooklyn-ny, door-buzzer-installation-columbia-street-waterfront-brooklyn-ny, door-buzzer-installation-coney-island-brooklyn-ny, door-buzzer-installation-crown-heights-brooklyn-ny, door-buzzer-installation-cypress-hills-brooklyn-ny, door-buzzer-installation-ditmas-park-brooklyn-ny, door-buzzer-installation-downtown-brooklyn-ny, door-buzzer-installation-dumbo-brooklyn-ny, door-buzzer-installation-dyker-heights-brooklyn-ny...)
+Sent back to the factory for a rebuild this run: 20 (door-buzzer-repair-ridgewood-brooklyn-ny, door-buzzer-repair-riverdale-bronx-ny, door-buzzer-repair-schuylerville-bronx-ny, door-buzzer-repair-sea-gate-brooklyn-ny, door-buzzer-repair-sheepshead-bay-brooklyn-ny, door-buzzer-repair-silver-beach-bronx-ny, door-buzzer-repair-south-slope-brooklyn-ny, door-buzzer-repair-south-williamsburg-brooklyn-ny, door-buzzer-repair-spring-creek-brooklyn-ny, door-buzzer-repair-starrett-city-brooklyn-ny...)
 
 ## Most common failures
 
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 20 (door-buzzer-installation-cl
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,702) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,697) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
@@ -236,15 +236,10 @@ Sent back to the factory for a rebuild this run: 20 (door-buzzer-installation-cl
 - annke-camera-installation-prices-ulster-county
 - annke-camera-installation-prices-westchester-county
 - apartment-building-security-camera-installation-bronx
-- apartment-building-security-camera-installation-manhattan
 - apartment-building-security-camera-installation-nassau-county
 - apartment-building-security-camera-installation-nyc
 - apartment-building-security-camera-installation-orange-county
-- apartment-building-security-camera-installation-queens
 - apartment-building-security-camera-installation-rockland-county
-- apartment-building-security-camera-installation-staten-island
-- apartment-building-security-camera-installation-suffolk-county
-- apartment-building-security-camera-installation-westchester-county
 - apartment-building-security-systems-long-island
 - apartment-building-security-systems-manhattan
 - apartment-building-security-systems-nyc
@@ -434,3 +429,8 @@ Sent back to the factory for a rebuild this run: 20 (door-buzzer-installation-cl
 - dahua-camera-installation-hudson-valley
 - dahua-camera-installation-manhattan
 - dahua-camera-installation-nassau-county
+- dahua-camera-installation-nyc
+- dahua-camera-installation-putnam-county
+- dahua-camera-installation-queens
+- dahua-camera-installation-rockland-county
+- dahua-camera-installation-staten-island
