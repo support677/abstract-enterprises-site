@@ -19,3 +19,4 @@ Date | Page | Post URL | Site page
 # 2026-12-01: NOT PUBLISHED. HubSpot connector still missing cms.blogs.settings.read (and blog-posts-write / publish). Reconnect HubSpot with the blog permissions ticked.
 # 2026-12-02: NOT PUBLISHED. HubSpot connector still missing cms.blogs.settings.read (and blog-posts-write / publish). Reconnect HubSpot with the blog permissions ticked.
 # 2026-12-03: NOT PUBLISHED. HubSpot connector still missing cms.blogs.settings.read (and blog-posts-write / publish). Reconnect HubSpot with the blog permissions ticked.
+# 2026-12-04: NOT PUBLISHED. HubSpot connector still missing cms.blogs.settings.read (and blog-posts-write / publish). Reconnect HubSpot with the blog permissions ticked.

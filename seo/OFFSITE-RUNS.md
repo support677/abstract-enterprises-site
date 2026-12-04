@@ -1,3 +1,4 @@
 2026-12-03 | Docs 6, Pinterest 0, writer $0.06; NOT done: ubiquiti-camera-installation-long-island: writer returned no JSON / access-control-installation-hudson-valley: writer returned no JSON / access-control-installation-long-island: writer returned no JSON / pin Access Control Installation NYC: PINTEREST_CREATE_BOARD failed: Invalid request data provided
 - String should have at most 50 characters on parameter `na
 2026-12-04 | Docs 6, Pinterest 2, writer $0.06; NOT done: ubiquiti-camera-installation-long-island: writer returned no JSON / warehouse-security-camera-installation-hudson-valley: writer returned no JSON / door-buzzer-installation-nyc: writer returned no JSON / intercom-repair-hudson-valley: writer returned no JSON
+2026-12-04 (off-site task) | Pinterest +4 (today 6), Docs 0 extra (6 already today); NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Guides (repo not in task access), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)

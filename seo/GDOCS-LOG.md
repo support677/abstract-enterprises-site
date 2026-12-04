@@ -126,3 +126,4 @@ Date | Page | Doc URL | Site page
 2026-12-04 | Intercom Repair NYC | https://docs.google.com/document/d/1EtAAviotwstv_BW7RivYwtdIt7xdklIfmWl5_-RjSM0/edit | https://www.abstractenterprisessecuritysystems.com/intercom-repair-nyc
 2026-12-04 | Fiber Optic Installation NYC | https://docs.google.com/document/d/14XEo8AR_1nKjcHx0jV1rS0skOjrzElpB108AhT6KnA0/edit | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-nyc
 2026-12-04 | Soundbar Installation NYC | https://docs.google.com/document/d/1_-ldNW5ze5a5DVrVlTCDBld2iqyM64pfwBJQq2LQfk0/edit | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-nyc
+# 2026-12-04 (off-site task): no extra docs - today's 6-doc batch was already built by the page-factory run (see OFFSITE-RUNS.md). Next undone: ubiquiti-camera-installation-long-island. Link sharing still refused by the Drive connector.
