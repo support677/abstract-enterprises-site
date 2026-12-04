@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-04 15:22 UTC)
+# Blueprint audit (2026-12-04 18:16 UTC)
 
-Checked so far: 3,185 of 3,194 service pages (sweep position 2,815).
+Checked so far: 3,185 of 3,195 service pages (sweep position 3,115).
 Pass the full blueprint check: 101. Fail: 3,084.
-Sent back to the factory for a rebuild this run: 20 (sonos-installation-greenwich-village-manhattan-ny, sonos-installation-grymes-hill-staten-island-ny, sonos-installation-hudson-valley, sonos-installation-jackson-heights-queens-ny, sonos-installation-long-island-city-queens-ny, sonos-installation-long-island, sonos-installation-manhattan, sonos-installation-morris-park-bronx-ny, sonos-installation-nassau-county, sonos-installation-nyc...)
+Sent back to the factory for a rebuild this run: 20 (tp-link-tapo-camera-installation-nyc, tv-installation-bay-ridge-brooklyn-ny, tv-installation-bedford-stuyvesant-brooklyn-ny, tv-installation-belmont-bronx-ny, tv-installation-bensonhurst-brooklyn-ny, tv-installation-bergen-beach-brooklyn-ny, tv-installation-beverley-square-brooklyn-ny, tv-installation-borough-park-brooklyn-ny, tv-installation-brighton-beach-brooklyn-ny, tv-installation-bronxdale-bronx-ny...)
 
 ## Most common failures
 
