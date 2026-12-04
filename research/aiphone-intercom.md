@@ -345,3 +345,148 @@ Research matrix for /aiphone-intercom-bronx. Format: exact query · platform · 
 
 ### Question register (this page)
 See the FAQ and Q&A H3 questions in aiphone-intercom-bronx.html; lane = HPD/violations, vandalism, whole building down, owner responsibilities.
+
+## Long Island hub, Long Island — /aiphone-intercom-long-island (factory research, 2026-12-04)
+
+- Local service providers advertise **Aiphone installation, repair, replacement, upgrades, and maintenance** across Long Island, including Nassau and Suffolk County. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- Aiphone systems are marketed for **homes, apartment buildings, commercial properties, offices, retail spaces, and other multi-tenant buildings** in the Long Island service area. — https://www.securetouchtech.com/intercom-system/
+- Long Island retrofit work may involve inspecting the **entrance panel, indoor stations, power supply, door-release connection, and existing wiring** before replacement. — https://770doorswindows.com/intercom-installation-long-island/
+- Some installers state that existing wiring can often be reused during Aiphone video-intercom upgrades, potentially reducing wall-opening and rewiring work. — https://www.hulkautomation.com/intercom-systems
+- Existing building wiring varies by system; local providers describe service on older **analog 3-, 4-, and 5-wire systems** as well as newer IP video systems. — https://beelocksmith.com/intercoms.html
+- Aiphone GT and IXG systems are among the product lines advertised for Long Island projects, including multi-tenant entry applications. — https://www.hulkautomation.com/intercom-systems
+- Aiphone GT installation may include checking existing equipment and wiring, mounting and connecting the system, programming it, and testing operation. — https://douglassecuritysystem.com/product/gt-series-video-intercom/
+- Service may include **dedicated indoor answering stations, video, smartphone or app access, visitor calling, and electric door release** depending on the selected system and building requirements. — https://770doorswindows.com/intercom-installation-long-island/
+- Providers describe clean wiring work through **walls, basements, and conduit** for Suffolk County installations. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- Wireless systems are promoted for properties where installing new cable is difficult; wired systems remain available for residential and commercial applications. — https://www.securetouchtech.com/intercom-system/
+- Apartment-building retrofit work may involve replacing the lobby panel while retaining wiring to individual apartments when the existing infrastructure is compatible. — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- A local advertised price range for a **lobby-panel full retrofit** is $1,800–$4,200, with the described scope being a new panel in an existing opening and reuse of wiring. This is a provider’s published range, not an independently verified market price. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
+- Providers serving Long Island include companies based outside Long Island as well as companies advertising Nassau and Suffolk coverage; the search results do not establish which businesses are physically located in Long Island hub. — https://770doorswindows.com/intercom-installation-long-island/
+- Search results did not provide verified HPD violations specifically tied to Aiphone intercoms in Long Island hub. — EMPTY
+- Search results did not provide verified 311 complaints specifically tied to Aiphone intercoms in Long Island hub. — EMPTY
+- Search results did not provide verified DOB permits specifically tied to Aiphone intercom installations in Long Island hub. — EMPTY
+- Search results did not provide verified LPC rules specifically affecting Aiphone intercom work in Long Island hub. — EMPTY
+- Search results did not provide verified local news reports about Aiphone intercoms in Long Island hub. — EMPTY
+- Search results did not provide verified Reddit threads about Aiphone intercoms in Long Island hub, r/LongIsland, r/AskNYC, r/homesecurity, or r/longisland. — EMPTY
+- Search results did not provide verified Quora questions about Aiphone intercoms in Long Island or Long Island hub. — EMPTY
+- Search results did not provide verified Yelp complaints or praise concerning Aiphone or comparable intercom services near Long Island hub. — EMPTY
+- The search results do not establish a recognized locality officially named “Long Island hub”; the available service pages refer broadly to Long Island, Nassau County, and Suffolk County. — https://770doorswindows.com/intercom-installation-long-island/
+
+### Questions people ask — Aiphone Intercom in Long Island hub
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- “Can existing wiring be reused for an Aiphone intercom upgrade?” — inferred from provider FAQ, not a retrieved PAA/PASF question — https://www.hulkautomation.com/intercom-systems
+- “How much does a lobby-panel Aiphone/intercom retrofit cost on Long Island?” — inferred from a published local price range, not a retrieved search-engine question — https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
+- “Does Aiphone work with apartment-building entry systems?” — inferred from provider descriptions, not a retrieved search-engine question — https://www.douglassecuritysystem.com/product/gt-series-video-intercom/
+- “Can Aiphone provide smartphone or app access?” — inferred from provider descriptions, not a retrieved search-engine question — https://www.hulkautomation.com/intercom-systems
+- “What wiring does an older Aiphone intercom use?” — inferred from provider descriptions of 3-, 4-, and 5-wire systems, not a retrieved search-engine question — https://beelocksmith.com/intercoms.html
+
+### AI Overview — Aiphone Intercom in Long Island hub
+
+- Google AI Overview for “aiphone intercom Long Island hub” — EMPTY
+- Google AI Overview for “aiphone intercom cost Long Island” — EMPTY
+- No AI Overview claims or cited AI Overview sources were available in the gathered search results.
+
+Sources:
+- https://www.hulkautomation.com/intercom-systems
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- https://770doorswindows.com/intercom-installation-long-island/
+- https://www.365securitysolution.com/aiphone-gt-intercom-system-installation-ny.html
+- https://douglassecuritysystem.com/product/gt-series-video-intercom/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.totalsecurityny.com/intercom-systems/aiphone-intercom-installations/
+- https://beelocksmith.com/intercoms-aiphone.html
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://beelocksmith.com/intercoms.html
+- https://www.securetouchtech.com/intercom-system/
+- https://vertexsecurity.com/intercom-systems/suffolk-county/
+- https://www.prolocksmithny.com/intercoms
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
+- https://jacobintercom.com/brands/aiphone/
+
+## Staten Island, Staten Island — /aiphone-intercom-staten-island (factory research, 2026-12-04)
+
+- Local vendors advertise Aiphone installation, repair, maintenance, and upgrades for Staten Island residential and commercial properties. https://security-systems.nyc/locations-category/staten-island/
+- Aiphone GT and IXG systems are marketed for multi-tenant buildings with stations inside individual units; providers also describe repair-versus-upgrade evaluations. https://www.hulkautomation.com/intercom-systems
+- Aiphone service offerings in Staten Island include older wired systems, new installations, programming, and repair. One provider states that many NYC buildings can be repaired using the existing riser rather than fully replaced; this is a vendor claim, not independent field verification. https://security-systems.nyc/service/intercom-systems/aiphone/
+- Aiphone installations advertised for Staten Island include hardwired and wireless configurations, audio and video systems, and brand-specific replacements. https://doorservicesstatenisland.com/intercom-system-installation-staten-island-ny/
+- Vendors describe Staten Island applications including houses, apartment buildings, offices, gates, and walk-up buildings. https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+- Aiphone equipment cited for Staten Island work includes the JP-DV vandal-resistant door station and AC-10S keypad, with cameras and employee-entry functions also advertised. https://douglassecuritysystem.com/intercom-repair-staten-island-ny/
+- Aiphone GT is described as a multi-tenant video intercom platform with entrance stations, tenant stations, camera control, and door release. A vendor advertises installation and service across Staten Island. https://douglassecuritysystem.com/product/gt-series-video-intercom/
+- Aiphone-related service pages mention apartment buildings, houses, offices, gates, and existing risers, but the available search results do not establish which Staten Island buildings currently use Aiphone. https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- A Staten Island intercom provider advertises installation, upgrades, replacements, repairs, and maintenance for audio and video systems, including Aiphone. https://vertexsecurity.com/intercom-systems/staten-island-ny/
+- A vendor states that the Aiphone JK Series was discontinued on September 30, 2019, and that direct component replacements may not be available; verify compatibility before promising a like-for-like repair. https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+- Aiphone-related Staten Island service pages also advertise wired gate intercoms and door-buzzer repair. https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-staten-island-ny
+- A local service page advertises door-buzzer and intercom repair throughout Staten Island neighborhoods, but the search result does not identify those neighborhoods individually. https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-staten-island-new-york
+- Search results did not provide verified Staten Island-specific HPD violation records involving Aiphone intercoms. EMPTY.
+- Search results did not provide verified Staten Island-specific 311 complaint records involving Aiphone intercoms. EMPTY.
+- Search results did not provide verified Staten Island-specific DOB permits for Aiphone intercom work. EMPTY.
+- Search results did not provide verified LPC rules specifically governing Aiphone intercom installations in Staten Island. EMPTY.
+- Search results did not provide verified local news reports about Aiphone intercoms in Staten Island. EMPTY.
+- Search results did not provide verified Reddit threads specifically asking about Aiphone intercoms in Staten Island. EMPTY.
+- Search results did not provide verified Quora questions specifically asking about Aiphone intercoms in Staten Island. EMPTY.
+- Search results did not provide verified Yelp complaints or praise specifically concerning Aiphone intercom service in Staten Island. EMPTY.
+- Search results did not establish specific Staten Island businesses or blocks where Aiphone intercom service is documented as especially concentrated. EMPTY.
+- Search results did not independently verify vendor claims about authorization, certification, local parts stock, warranties, or same-day service. These claims should be treated as advertising until confirmed directly. https://security-systems.nyc/service/intercom-systems/aiphone/
+- Search results mention potential smartphone connectivity for Aiphone GT systems, but do not verify availability, configuration, or cellular/internet conditions at any particular Staten Island property. https://www.365securitysolution.com/aiphone-gt-intercom-system-installation-ny.html
+- Search results do not provide a reliable Staten Island-specific Aiphone price range. EMPTY.
+
+### Questions people ask — Aiphone Intercom in Staten Island
+
+- Can an Aiphone GT system run on our existing apartment intercom wiring? — where seen (vendor FAQ/search result; not PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, or Yelp) — https://www.365securitysolution.com/aiphone-gt-intercom-system-installation-ny.html
+- Do you install Aiphone GT systems in Staten Island? — where seen (vendor FAQ/search result; not PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, or Yelp) — https://douglassecuritysystem.com/product/gt-series-video-intercom/
+- Do you repair the Aiphone GT Series if it stops working? — where seen (vendor FAQ/search result; not PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, or Yelp) — https://douglassecuritysystem.com/product/gt-series-video-intercom/
+- Is Aiphone available for houses in Staten Island? — where seen (vendor service-page content; not PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, or Yelp) — https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+- Is Aiphone available for apartment buildings in Staten Island? — where seen (vendor service-page content; not PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, or Yelp) — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- Can an Aiphone system be repaired instead of replaced? — where seen (vendor service-page content; not PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, or Yelp) — https://security-systems.nyc/service/intercom-systems/aiphone/
+- Can Aiphone systems use existing riser wiring? — where seen (vendor service-page content; not PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, or Yelp) — https://security-systems.nyc/service/intercom-systems/aiphone/
+- Is the Aiphone JK Series still supported? — where seen (vendor service-page content; not PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, or Yelp) — https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+- What Aiphone system works for a gate? — where seen (vendor service-page content; not PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, or Yelp) — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-staten-island-ny
+- Does Aiphone offer video intercom for multi-tenant buildings? — where seen (vendor product-page content; not PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, or Yelp) — https://douglassecuritysystem.com/product/gt-series-video-intercom/
+- Can an Aiphone system include a keypad and camera? — where seen (vendor service-page content; not PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, or Yelp) — https://douglassecuritysystem.com/intercom-repair-staten-island-ny/
+- What does Aiphone intercom installation cost in Staten Island? — where seen (requested search topic; no real result captured) — EMPTY
+- Who repairs Aiphone intercoms in Staten Island? — where seen (requested search topic; no real question result captured) — EMPTY
+- Why is my Aiphone buzzer not opening the door? — where seen (requested search topic; no real question result captured) — EMPTY
+- How is Aiphone intercom wiring installed in a Staten Island apartment building? — where seen (requested search topic; no real question result captured) — EMPTY
+- Is Aiphone better than ButterflyMX for a Staten Island building? — where seen (requested search topic; no real question result captured) — EMPTY
+- Can Aiphone work during an internet outage? — where seen (requested search topic; no real question result captured) — EMPTY
+- Does Staten Island require a permit for Aiphone intercom installation? — where seen (requested search topic; no real question result captured) — EMPTY
+- Can Aiphone replace an old apartment buzzer without rewiring? — where seen (requested search topic; no real question result captured) — EMPTY
+- Are Aiphone video intercoms suitable for Staten Island outdoor gates? — where seen (requested search topic; no real question result captured) — EMPTY
+
+### AI Overview — Aiphone Intercom in Staten Island
+
+- Google AI Overview for “aiphone intercom Staten Island”: EMPTY.
+- Google AI Overview for “aiphone intercom cost Staten Island”: EMPTY.
+- AI Overview claims and cited sources could not be verified from the available search results. EMPTY.
+- Bing-specific questions not captured. EMPTY.
+- DuckDuckGo-specific questions not captured. EMPTY.
+- Google People Also Ask questions not captured. EMPTY.
+- Google People Also Search For or related searches not captured. EMPTY.
+- AnswerThePublic results not captured. EMPTY.
+- Reddit results not captured. EMPTY.
+- Quora results not captured. EMPTY.
+- Yelp results not captured. EMPTY.
+
+Sources:
+- https://security-systems.nyc/locations-category/staten-island/
+- https://www.hulkautomation.com/intercom-systems
+- https://security-systems.nyc/service/intercom-repair/
+- https://doorservicesstatenisland.com/intercom-system-installation-staten-island-ny/
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-staten-island
+- https://www.nycintercom.com/home-intercom
+- https://security-systems.nyc/service/intercom-repair-brooklyn/
+- https://douglassecuritysystem.com/product/gt-series-video-intercom/
+- https://douglassecuritysystem.com/intercom-repair-staten-island-ny/
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-staten-island-ny
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-staten-island-new-york
+- https://vertexsecurity.com/intercom-systems/staten-island-ny/
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://security-systems.nyc/service/intercom-systems/aiphone/
+- https://www.365securitysolution.com/aiphone-gt-intercom-system-installation-ny.html
