@@ -133,7 +133,7 @@ These are added on top of the v2.0 structure. Some still have unconfirmed specs 
 | 28 | **Emergency / Repair Capture** — top-of-page red banner for emergency repair pages only | confirmed |
 | 29 | **Mid-page CTA reinforce** — secondary CTA between §10 and §11 | confirmed |
 | 30 | **Cross-sell signals** — sidebar/inline "Customers in [Neighborhood] also got [Other Service]" | spec needs confirmation |
-| 31 | **Alt + filename SEO** — every image has descriptive alt + slug-style filename matching service+neighborhood | confirmed |
+| 31 | **Alt + filename SEO (Anwar, Dec 4 2026)** — every image's alt = ONE keyword from Anwar's keyword list for that service + the neighborhood (e.g. "Burglar alarm installation East Meadow"); title = same keyword "in <Neighborhood>, <Borough/County>". A different keyword on every photo of a page, rotated so no two pages share the same set. Never describe what is happening in the photo. Filename stays slug-style service+neighborhood. The Render page factory applies this in code (factory.keyword_alts). | confirmed |
 | 32 | **Answer-first block** — the target keyword's answer in the first 100 words of visible body copy (see §12.1) | confirmed (Nov 1 2026) |
 | 33 | **Proof numbers** — real AESS numbers replace vague claims; proof strip under the hero (see §12.3) | confirmed (Nov 1 2026) |
 | 34 | **Keyword placement** — target keyword in title, URL slug, H1 and the start of the first body sentence (see §12.2) | confirmed (Nov 1 2026) |
