@@ -572,7 +572,7 @@ LIVE | comelit-intercom-rockland-county | Comelit Intercom | Rockland | up /come
 LIVE | comelit-intercom-orange-county | Comelit Intercom | Orange | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | comelit-intercom-putnam-county | Comelit Intercom | Putnam | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | comelit-intercom-dutchess-county | Comelit Intercom | Dutchess | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-04T18:16Z factory | comelit-intercom-ulster-county | Comelit Intercom | Ulster | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | comelit-intercom-ulster-county | Comelit Intercom | Ulster | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | aiphone-intercom-nyc | Aiphone Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | aiphone-intercom-manhattan | Aiphone Intercom | Manhattan | up /aiphone-intercom-nyc | (929) 560-0737 | GBP Bronx
 LIVE | aiphone-intercom-brooklyn | Aiphone Intercom | Brooklyn | up /aiphone-intercom-nyc | (347) 934-8335 | GBP Brooklyn
