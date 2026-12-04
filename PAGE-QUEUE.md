@@ -1268,17 +1268,17 @@ LIVE | intercom-installation-weeksville-brooklyn-ny | Intercom Installation | We
 LIVE | intercom-installation-wyckoff-heights-brooklyn-ny | Intercom Installation | Wyckoff Heights, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | network-cable-repair-midwood-brooklyn-ny | Network Cable Repair | Midwood, Brooklyn | up /network-cable-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-allerton-bronx-ny | Security Camera Installation | Allerton, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-bathgate-bronx-ny | Security Camera Installation | Bathgate, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-baychester-bronx-ny | Security Camera Installation | Baychester, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-belmont-bronx-ny | Security Camera Installation | Belmont, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-bronx-river-bronx-ny | Security Camera Installation | Bronx River, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-bronxwood-bronx-ny | Security Camera Installation | Bronxwood, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-castle-hill-bronx-ny | Security Camera Installation | Castle Hill, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-city-line-brooklyn-ny | Security Camera Installation | City Line, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-installation-claremont-bronx-ny | Security Camera Installation | Claremont, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-clason-point-bronx-ny | Security Camera Installation | Clason Point, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-co-op-city-bronx-ny | Security Camera Installation | Co Op City, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-concourse-bronx-ny | Security Camera Installation | Concourse, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | security-camera-installation-bathgate-bronx-ny | Security Camera Installation | Bathgate, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | security-camera-installation-baychester-bronx-ny | Security Camera Installation | Baychester, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | security-camera-installation-belmont-bronx-ny | Security Camera Installation | Belmont, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | security-camera-installation-bronx-river-bronx-ny | Security Camera Installation | Bronx River, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | security-camera-installation-bronxwood-bronx-ny | Security Camera Installation | Bronxwood, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | security-camera-installation-castle-hill-bronx-ny | Security Camera Installation | Castle Hill, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | security-camera-installation-city-line-brooklyn-ny | Security Camera Installation | City Line, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-installation-claremont-bronx-ny | Security Camera Installation | Claremont, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | security-camera-installation-clason-point-bronx-ny | Security Camera Installation | Clason Point, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | security-camera-installation-co-op-city-bronx-ny | Security Camera Installation | Co Op City, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | security-camera-installation-concourse-bronx-ny | Security Camera Installation | Concourse, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | security-camera-installation-crotona-park-east-bronx-ny | Security Camera Installation | Crotona Park East, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | security-camera-installation-dumbo-brooklyn-ny | Security Camera Installation | Dumbo, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-east-tremont-bronx-ny | Security Camera Installation | East Tremont, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
@@ -1292,7 +1292,7 @@ REBUILD | security-camera-installation-harding-park-bronx-ny | Security Camera I
 REBUILD | security-camera-installation-highbridge-bronx-ny | Security Camera Installation | Highbridge, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | security-camera-installation-hudson-hill-bronx-ny | Security Camera Installation | Hudson Hill, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | security-camera-installation-hunts-point-bronx-ny | Security Camera Installation | Hunts Point, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-jerome-park-bronx-ny | Security Camera Installation | Jerome Park, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | security-camera-installation-jerome-park-bronx-ny | Security Camera Installation | Jerome Park, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | security-camera-installation-kingsbridge-bronx-ny | Security Camera Installation | Kingsbridge, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | security-camera-installation-laconia-bronx-ny | Security Camera Installation | Laconia, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | security-camera-installation-locust-point-bronx-ny | Security Camera Installation | Locust Point, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
@@ -1594,15 +1594,15 @@ REBUILD | network-cable-repair-bushwick-brooklyn-ny | Network Cable Repair | Bus
 REBUILD | network-cable-repair-williamsburg-brooklyn-ny | Network Cable Repair | Williamsburg, Brooklyn | up /network-cable-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-bath-beach-brooklyn-ny | Security Camera Installation | Bath Beach, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-bedford-park-bronx-ny | Security Camera Installation | Bedford Park, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-beverley-square-brooklyn-ny | Security Camera Installation | Beverley Square, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-installation-beverley-square-brooklyn-ny | Security Camera Installation | Beverley Square, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-bronxdale-bronx-ny | Security Camera Installation | Bronxdale, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-brooklyn-heights-brooklyn-ny | Security Camera Installation | Brooklyn Heights, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-installation-brooklyn-heights-brooklyn-ny | Security Camera Installation | Brooklyn Heights, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-bruckner-bronx-ny | Security Camera Installation | Bruckner, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-bushwick-brooklyn-ny | Security Camera Installation | Bushwick, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-installation-canarsie-brooklyn-ny | Security Camera Installation | Canarsie, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-installation-carroll-gardens-brooklyn-ny | Security Camera Installation | Carroll Gardens, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-installation-clinton-hill-brooklyn-ny | Security Camera Installation | Clinton Hill, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-installation-cobble-hill-brooklyn-ny | Security Camera Installation | Cobble Hill, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-installation-bushwick-brooklyn-ny | Security Camera Installation | Bushwick, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-installation-canarsie-brooklyn-ny | Security Camera Installation | Canarsie, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-installation-carroll-gardens-brooklyn-ny | Security Camera Installation | Carroll Gardens, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-installation-clinton-hill-brooklyn-ny | Security Camera Installation | Clinton Hill, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-installation-cobble-hill-brooklyn-ny | Security Camera Installation | Cobble Hill, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-country-club-bronx-ny | Security Camera Installation | Country Club, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | security-camera-installation-downtown-brooklyn-ny | Security Camera Installation | Downtown, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-dyker-heights-brooklyn-ny | Security Camera Installation | Dyker Heights, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
@@ -1613,7 +1613,7 @@ REBUILD | security-camera-installation-eastchester-bronx-ny | Security Camera In
 REBUILD | security-camera-installation-fort-greene-brooklyn-ny | Security Camera Installation | Fort Greene, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-greenwood-heights-brooklyn-ny | Security Camera Installation | Greenwood Heights, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-indian-village-bronx-ny | Security Camera Installation | Indian Village, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | security-camera-installation-kensington-brooklyn-ny | Security Camera Installation | Kensington, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-installation-kensington-brooklyn-ny | Security Camera Installation | Kensington, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-installation-madison-brooklyn-ny | Security Camera Installation | Madison, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-installation-midwood-brooklyn-ny | Security Camera Installation | Midwood, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-installation-ocean-parkway-brooklyn-ny | Security Camera Installation | Ocean Parkway, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn

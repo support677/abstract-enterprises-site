@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-04 06:19 UTC)
+# Blueprint audit (2026-12-04 09:20 UTC)
 
-Checked so far: 3,185 of 3,191 service pages (sweep position 1,915).
+Checked so far: 3,185 of 3,191 service pages (sweep position 2,215).
 Pass the full blueprint check: 101. Fail: 3,084.
-Sent back to the factory for a rebuild this run: 20 (intercom-installation-east-new-york-brooklyn-ny, intercom-installation-fiske-terrace-brooklyn-ny, intercom-installation-fort-greene-brooklyn-ny, intercom-installation-gerritsen-beach-brooklyn-ny, intercom-installation-gravesend-brooklyn-ny, intercom-installation-highland-park-brooklyn-ny, intercom-installation-homecrest-brooklyn-ny, intercom-installation-jerome-park-bronx-ny, intercom-installation-locust-point-bronx-ny, intercom-installation-manhattan-beach-brooklyn-ny...)
+Sent back to the factory for a rebuild this run: 20 (security-camera-installation-bathgate-bronx-ny, security-camera-installation-baychester-bronx-ny, security-camera-installation-belmont-bronx-ny, security-camera-installation-beverley-square-brooklyn-ny, security-camera-installation-bronx-river-bronx-ny, security-camera-installation-bronxwood-bronx-ny, security-camera-installation-brooklyn-heights-brooklyn-ny, security-camera-installation-bushwick-brooklyn-ny, security-camera-installation-canarsie-brooklyn-ny, security-camera-installation-carroll-gardens-brooklyn-ny...)
 
 ## Most common failures
 
