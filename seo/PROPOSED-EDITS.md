@@ -62,3 +62,18 @@ Per DAILY-RUN.md: any job that would change an existing page stops and logs it h
    - /doorbird-vs-2n → /2n-intercom-nyc (keywords/2n.md asks for the two-way link)
 2. **For Anwar to confirm on the 2N pages:** Wisetack + 50% deposit payment lines (copied from the Akuvox exemplar); "2N firmware support at least eight years" (from 2N about page, research/doorbird-vs-2n.md); My2N free-licence conditions described without prices (sourced from 2N's AU page); hub and Manhattan pages cite Axis/2N case studies of other installers' jobs (Waldo Lofts Jersey City; a Lower Manhattan building) as not ours; Manhattan offers a photo/drawing package for the owner's LPC Portico filing; HPD ZIP→neighborhood labels on Brooklyn/Queens pages were matched by the builder.
 3. **Factory bug noticed (not changed):** factory.py schema() writes BreadcrumbList Home > / > hub for hub pages (Home twice), which check_page fails; the 2N hub was fixed after assembly.
+
+
+## 2026-12-04 max-daily — DoorBird Intercom silo (5 new pages, nothing existing edited)
+1. **Back-links wanted (blocked by the freeze):**
+   - intercom-installation-nyc → /doorbird-intercom-nyc; intercom-installation-manhattan-ny / -brooklyn-ny / -queens-ny / -bronx-ny → their /doorbird-intercom-<borough> page (keywords/doorbird.md asks for one contextual link back)
+   - /doorbird-vs-2n → /doorbird-intercom-nyc
+2. **For Anwar to confirm on the DoorBird pages:**
+   - The keyword list calls the A1121 an indoor station; doorbird.com sells it as an access-control keypad/RFID device. Pages use A1121 for that and the A1101 (and announced A1103/A1104) as the indoor station.
+   - Dropped as unconfirmed on doorbird.com: ONVIF, D2100E, D2101V-era part numbers as current, current D10x models, DoorBird equipment and Cloud Pro prices. D21x datasheet EANs marked discontinued Aug 2021; pages describe features, not part numbers.
+   - Pages state our 30-day labor warranty (per /warranty and keywords/doorbird.md) alongside the required one-year parts-only terms sentence; confirm the two read the way you want. DoorBird's own warranty is named as theirs (hub cites 24 months from doorbird.com/en/warranty).
+   - The DoorBird D21DKH product photo (DoorBird's shop image, reused from /doorbird-vs-2n) is the hero on all 5; credited to DoorBird in ImageObject. Real DoorBird job photos would be better.
+   - HPD/PLUTO figures on hub/Manhattan/Queens/Bronx reuse the Dec 3 Open Data query (re-query blocked today); Brooklyn re-queried Dec 4.
+3. **Noticed, not changed:**
+   - Library "technician" photos look AI-generated and show a wrong phone number (844-386-7238) on the shirt, plus Aiphone/Wisenet products: images/comelit-intercom/comelit-intercom-brooklyn-entrance-panel-wiring.webp, comelit-intercom-queens-technician-tracing-unlabeled-cable-run.webp, and the eufy-camera-installation-*-network-installation-bronx-* set. Pages using them may need new photos.
+   - 2n-intercom-brooklyn.html footer says "Akuvox Intercom Bronx … Bronx office" and its Text button goes to sms:+16464900629 (Bronx line); 2N/DoorBird Queens LocalBusiness url field copied from the exemplar points to /akuvox-intercom-bronx.
