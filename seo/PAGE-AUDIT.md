@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-04 18:16 UTC)
+# Blueprint audit (2026-12-04 21:21 UTC)
 
-Checked so far: 3,185 of 3,195 service pages (sweep position 3,115).
-Pass the full blueprint check: 101. Fail: 3,084.
-Sent back to the factory for a rebuild this run: 20 (tp-link-tapo-camera-installation-nyc, tv-installation-bay-ridge-brooklyn-ny, tv-installation-bedford-stuyvesant-brooklyn-ny, tv-installation-belmont-bronx-ny, tv-installation-bensonhurst-brooklyn-ny, tv-installation-bergen-beach-brooklyn-ny, tv-installation-beverley-square-brooklyn-ny, tv-installation-borough-park-brooklyn-ny, tv-installation-brighton-beach-brooklyn-ny, tv-installation-bronxdale-bronx-ny...)
+Checked so far: 3,192 of 3,201 service pages (sweep position 214).
+Pass the full blueprint check: 110. Fail: 3,082.
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
