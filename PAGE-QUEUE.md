@@ -1,5 +1,8 @@
 # PAGE-QUEUE - STATUS | slug | silo | area | up-link | phone | GBP  (daily run takes the first TODO; format notes at the bottom)
 # QUEUE ORDER (Module 3, Nov 5 2026): before claiming, read seo/ATTRIBUTION.md. The API factory alternates the line that best matches services/areas with booked/paid revenue in seo/attribution-weights.json with the next line in file order, so earners go first but every line still ships. Max-plan page tasks do the same by hand: lean toward what made money, never skip a service entirely.
+# Anwar request Dec 4 2026 (GSC 8+ word report): East Meadow camera + alarm — build next, one topic per page
+TODO | security-camera-installation-east-meadow-nassau-county | Security Camera Installation | East Meadow, Nassau | up /security-camera-installation-nassau-county-ny | (516) 346-5778 | GBP Brooklyn
+TODO | alarm-installation-east-meadow-nassau-county | Alarm Installation | East Meadow, Nassau | up /alarm-installation-nassau-county | (516) 346-5778 | GBP Brooklyn
 TODO | pa-system-installation-nyc | PA System Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | pa-system-installation-long-island | PA System Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | pa-system-installation-hudson-valley | PA System Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx

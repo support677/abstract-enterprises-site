@@ -100,3 +100,10 @@ Search terms Google already shows abstractenterprisessecuritysystems.com for, wi
 | Security lighting / flood lights (non-camera) | 214 | Light-fixture install is electrical work, not our scope; floodlight cameras are covered by floodlight-camera-installation-* |
 | Panel/subpanel, water heater, chimney, plaster | ~500 | Not our scope (electrical / other trades) |
 | Spanish "camaras de seguridad" | 228 | No Spanish pages on the site; watch only |
+
+## Anwar request — Dec 4 2026 (8+ word Search Console report)
+
+He approved new pages (no edits to existing pages) for long questions Google shows the site for:
+- "east meadow new york security camera & alarm installation service" (234 impr / 16 mo, pos 13–18, shows Nassau pages) → QUEUED at top of PAGE-QUEUE.md: security-camera-installation-east-meadow-nassau-county + alarm-installation-east-meadow-nassau-county (one topic per page).
+- "central station alarm monitoring companies dutchess county ny" (72 impr, pos 15–28) and "commercial surveillance systems with 24/7 monitoring for retail business" (24 impr, pos 11) → Alarm / camera monitoring cluster, still NEEDS KEYWORD LIST from Anwar before building.
+- Add an 8+ word query scan (regex ^(\S+\s+){7,}\S+$) to each daily run; flag any long question with 100+ impressions and no page.
