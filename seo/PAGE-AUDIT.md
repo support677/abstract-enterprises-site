@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-04 09:20 UTC)
+# Blueprint audit (2026-12-04 12:14 UTC)
 
-Checked so far: 3,185 of 3,191 service pages (sweep position 2,215).
+Checked so far: 3,185 of 3,194 service pages (sweep position 2,515).
 Pass the full blueprint check: 101. Fail: 3,084.
-Sent back to the factory for a rebuild this run: 20 (security-camera-installation-bathgate-bronx-ny, security-camera-installation-baychester-bronx-ny, security-camera-installation-belmont-bronx-ny, security-camera-installation-beverley-square-brooklyn-ny, security-camera-installation-bronx-river-bronx-ny, security-camera-installation-bronxwood-bronx-ny, security-camera-installation-brooklyn-heights-brooklyn-ny, security-camera-installation-bushwick-brooklyn-ny, security-camera-installation-canarsie-brooklyn-ny, security-camera-installation-carroll-gardens-brooklyn-ny...)
+Sent back to the factory for a rebuild this run: 20 (security-camera-installation-throggs-neck-bronx-ny, security-camera-installation-tremont-bronx-ny, security-camera-installation-unionport-bronx-ny, security-camera-installation-university-heights-bronx-ny, security-camera-installation-van-cortlandt-village-bronx-ny, security-camera-installation-van-nest-bronx-ny, security-camera-installation-wakefield-bronx-ny, security-camera-installation-washingtonville-bronx-ny, security-camera-installation-westchester-heights-bronx-ny, security-camera-installation-westchester-square-bronx-ny...)
 
 ## Most common failures
 
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 20 (security-camera-installatio
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,697) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,691) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
