@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-04 09:51 UTC)
+# Waiting on Anwar (2026-12-04 12:34 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -51,6 +51,7 @@ hanwha-camera-installation | keyword list | 14
 google-nest-camera-installation | keyword list | 12
 eufy-camera-installation | keyword list | 12
 capture-camera-installation | keyword list | 12
+security-camera-repair | keyword list | 7
 home-automation-installation | keyword list + photos | 4
 intercom-repair | keyword list | 1
 commercial-security-camera-installation | keyword list | 1
