@@ -2240,7 +2240,7 @@ TODO | zosi-camera-installation-ulster-county | ZOSI Camera Installation | Ulste
 TODO | intercom-repair-ulster-county | Intercom Repair | Ulster | up /intercom-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | apartment-building-security-camera-installation-putnam-county | Apartment Building Security Camera Installation | Putnam | up /apartment-building-security-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | apartment-building-security-camera-installation-dutchess-county | Apartment Building Security Camera Installation | Dutchess | up /apartment-building-security-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-04T21:22Z factory | apartment-building-security-camera-installation-ulster-county | Apartment Building Security Camera Installation | Ulster | up /apartment-building-security-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | apartment-building-security-camera-installation-ulster-county | Apartment Building Security Camera Installation | Ulster | up /apartment-building-security-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | home-automation-installation-suffolk-county | Home Automation Installation | Suffolk | up /home-automation-installation-long-island | (631) 407-2884 | GBP Brooklyn
 TODO | home-automation-installation-putnam-county | Home Automation Installation | Putnam | up /home-automation-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | home-automation-installation-dutchess-county | Home Automation Installation | Dutchess | up /home-automation-installation-hudson-valley | (845) 640-3835 | GBP Bronx

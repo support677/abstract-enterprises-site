@@ -3919,3 +3919,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-04 | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-brooklyn | QUEUED
 2026-12-04 | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-queens | QUEUED
 2026-12-04 | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-bronx | QUEUED
+2026-12-04 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-ulster-county | QUEUED
