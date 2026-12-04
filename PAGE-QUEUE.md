@@ -637,11 +637,11 @@ TODO | 2n-intercom-orange-county | 2N Intercom | Orange | up /2n-intercom-hudson
 TODO | 2n-intercom-putnam-county | 2N Intercom | Putnam | up /2n-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | 2n-intercom-dutchess-county | 2N Intercom | Dutchess | up /2n-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | 2n-intercom-ulster-county | 2N Intercom | Ulster | up /2n-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | doorbird-intercom-nyc | DoorBird Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | doorbird-intercom-manhattan | DoorBird Intercom | Manhattan | up /doorbird-intercom-nyc | (929) 560-0737 | GBP Bronx
-TODO | doorbird-intercom-brooklyn | DoorBird Intercom | Brooklyn | up /doorbird-intercom-nyc | (347) 934-8335 | GBP Brooklyn
-TODO | doorbird-intercom-queens | DoorBird Intercom | Queens | up /doorbird-intercom-nyc | (347) 434-6392 | GBP Bronx
-TODO | doorbird-intercom-bronx | DoorBird Intercom | Bronx | up /doorbird-intercom-nyc | (646) 490-0629 | GBP Bronx
+BUILDING 2026-12-04T18:17Z max-daily | doorbird-intercom-nyc | DoorBird Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+BUILDING 2026-12-04T18:17Z max-daily | doorbird-intercom-manhattan | DoorBird Intercom | Manhattan | up /doorbird-intercom-nyc | (929) 560-0737 | GBP Bronx
+BUILDING 2026-12-04T18:17Z max-daily | doorbird-intercom-brooklyn | DoorBird Intercom | Brooklyn | up /doorbird-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-04T18:17Z max-daily | doorbird-intercom-queens | DoorBird Intercom | Queens | up /doorbird-intercom-nyc | (347) 434-6392 | GBP Bronx
+BUILDING 2026-12-04T18:17Z max-daily | doorbird-intercom-bronx | DoorBird Intercom | Bronx | up /doorbird-intercom-nyc | (646) 490-0629 | GBP Bronx
 TODO | doorbird-intercom-staten-island | DoorBird Intercom | Staten Island | up /doorbird-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | doorbird-intercom-long-island | DoorBird Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | doorbird-intercom-hudson-valley | DoorBird Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
