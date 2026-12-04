@@ -279,12 +279,33 @@ def types_of(node):
 
 # ------------------------------------------------------------------ identity
 
+def _county_nb(slug):
+    """(silo, county) for a town page in a county (…-east-meadow-nassau-county-ny), else None.
+    Added Dec 4 2026 (Anwar's East Meadow pages from the 8+ word Search Console report)."""
+    counties = [a for a in AREAS if a.endswith("-county")]
+    m = re.match(r"^(.*)-(" + "|".join(counties) + r")-ny$", slug)
+    if not m:
+        return None
+    stem, county = m.group(1), m.group(2)
+    if any(os.path.isfile(os.path.join(REPO_ROOT, f"{stem}-{county}{x}.html")) for x in ("", "-ny")):
+        return None                       # the slug is that silo's own county page
+    parts = stem.split("-")
+    for i in range(len(parts) - 1, 0, -1):
+        cand = "-".join(parts[:i])
+        if any(os.path.isfile(os.path.join(REPO_ROOT, f"{cand}-{county}{x}.html")) for x in ("", "-ny")):
+            return cand, county
+    return None
+
+
 def identify(slug):
     """(silo, area suffix) for a page slug; neighbourhood pages (…-<nbhd>-<borough>-ny)
     take their borough's rules."""
     # Nov 26 2026: the two root board guides (PAGE-QUEUE "NYC hub", up /) carry no area suffix
     if slug in ("co-op-board-intercom-upgrade", "condo-intercom-replacement"):
         return slug, "nyc"
+    _cn = _county_nb(slug)
+    if _cn:
+        return _cn
     for suffix in sorted(AREAS, key=len, reverse=True):
         if slug.endswith("-" + suffix):
             return slug[: -len(suffix) - 1], suffix
@@ -355,7 +376,7 @@ def area_slug(silo, area, root=None):
 
 
 def is_neighbourhood(slug):
-    return bool(re.match(r"^.*-(" + "|".join(BOROUGHS) + r")-ny$", slug))
+    return bool(re.match(r"^.*-(" + "|".join(BOROUGHS) + r")-ny$", slug)) or bool(_county_nb(slug))
 
 
 def silo_pages(root, silo, slug):
@@ -599,7 +620,7 @@ def check_ai_search(root, slug, silo, area, kind, page, nodes, local, text, path
     aliases = AREAS[area][0]
     if is_neighbourhood(slug) and slug.startswith(silo + "-"):
         # neighbourhood pages name the neighbourhood (Canarsie), the borough name also counts
-        nb = re.sub(r"-(%s)-ny$" % "|".join(BOROUGHS), "", slug[len(silo) + 1:]).replace("-", " ")
+        nb = re.sub(r"-(%s)-ny$" % "|".join(list(BOROUGHS) + [a for a in AREAS if a.endswith("-county")]), "", slug[len(silo) + 1:]).replace("-", " ")
         aliases = tuple(aliases) + (nb,)
     canonical = f"{DOMAIN}/{slug}"
     priced = not silo.startswith(NO_PRICE_SILOS) and not silo.endswith("-jobs")   # job listings carry no price (Dec 2 2026)
