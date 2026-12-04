@@ -1240,22 +1240,22 @@ LIVE REBUILD | intercom-installation-fairmount-bronx-ny | Intercom Installation 
 LIVE REBUILD | intercom-installation-flatbush-brooklyn-ny | Intercom Installation | Flatbush, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | intercom-installation-fort-hamilton-brooklyn-ny | Intercom Installation | Fort Hamilton, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | intercom-installation-fulton-ferry-brooklyn-ny | Intercom Installation | Fulton Ferry, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | intercom-installation-gerritsen-beach-brooklyn-ny | Intercom Installation | Gerritsen Beach, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-gerritsen-beach-brooklyn-ny | Intercom Installation | Gerritsen Beach, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | intercom-installation-greenwood-heights-brooklyn-ny | Intercom Installation | Greenwood Heights, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | intercom-installation-highland-park-brooklyn-ny | Intercom Installation | Highland Park, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | intercom-installation-homecrest-brooklyn-ny | Intercom Installation | Homecrest, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | intercom-installation-jerome-park-bronx-ny | Intercom Installation | Jerome Park, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | intercom-installation-locust-point-bronx-ny | Intercom Installation | Locust Point, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | intercom-installation-manhattan-beach-brooklyn-ny | Intercom Installation | Manhattan Beach, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | intercom-installation-mapleton-brooklyn-ny | Intercom Installation | Mapleton, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | intercom-installation-marine-park-brooklyn-ny | Intercom Installation | Marine Park, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | intercom-installation-mill-basin-brooklyn-ny | Intercom Installation | Mill Basin, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | intercom-installation-morris-park-bronx-ny | Intercom Installation | Morris Park, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | intercom-installation-morrisania-bronx-ny | Intercom Installation | Morrisania, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | intercom-installation-mott-haven-bronx-ny | Intercom Installation | Mott Haven, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | intercom-installation-ocean-hill-brooklyn-ny | Intercom Installation | Ocean Hill, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | intercom-installation-park-versailles-bronx-ny | Intercom Installation | Park Versailles, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | intercom-installation-pelham-bay-bronx-ny | Intercom Installation | Pelham Bay, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | intercom-installation-highland-park-brooklyn-ny | Intercom Installation | Highland Park, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-homecrest-brooklyn-ny | Intercom Installation | Homecrest, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-jerome-park-bronx-ny | Intercom Installation | Jerome Park, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | intercom-installation-locust-point-bronx-ny | Intercom Installation | Locust Point, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | intercom-installation-manhattan-beach-brooklyn-ny | Intercom Installation | Manhattan Beach, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-mapleton-brooklyn-ny | Intercom Installation | Mapleton, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-marine-park-brooklyn-ny | Intercom Installation | Marine Park, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-mill-basin-brooklyn-ny | Intercom Installation | Mill Basin, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-morris-park-bronx-ny | Intercom Installation | Morris Park, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | intercom-installation-morrisania-bronx-ny | Intercom Installation | Morrisania, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | intercom-installation-mott-haven-bronx-ny | Intercom Installation | Mott Haven, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | intercom-installation-ocean-hill-brooklyn-ny | Intercom Installation | Ocean Hill, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-park-versailles-bronx-ny | Intercom Installation | Park Versailles, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | intercom-installation-pelham-bay-bronx-ny | Intercom Installation | Pelham Bay, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | intercom-installation-pelham-gardens-bronx-ny | Intercom Installation | Pelham Gardens, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | intercom-installation-prospect-heights-brooklyn-ny | Intercom Installation | Prospect Heights, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | intercom-installation-remsen-village-brooklyn-ny | Intercom Installation | Remsen Village, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -1560,12 +1560,12 @@ REBUILD | intercom-installation-concourse-bronx-ny | Intercom Installation | Con
 REBUILD | intercom-installation-crotona-park-east-bronx-ny | Intercom Installation | Crotona Park East, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-downtown-brooklyn-ny | Intercom Installation | Downtown, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-dumbo-brooklyn-ny | Intercom Installation | Dumbo, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | intercom-installation-east-new-york-brooklyn-ny | Intercom Installation | East New York, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-east-new-york-brooklyn-ny | Intercom Installation | East New York, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-edgewater-park-bronx-ny | Intercom Installation | Edgewater Park, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | intercom-installation-fiske-terrace-brooklyn-ny | Intercom Installation | Fiske Terrace, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | intercom-installation-fort-greene-brooklyn-ny | Intercom Installation | Fort Greene, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-fiske-terrace-brooklyn-ny | Intercom Installation | Fiske Terrace, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-fort-greene-brooklyn-ny | Intercom Installation | Fort Greene, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-foxhurst-bronx-ny | Intercom Installation | Foxhurst, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | intercom-installation-gravesend-brooklyn-ny | Intercom Installation | Gravesend, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-gravesend-brooklyn-ny | Intercom Installation | Gravesend, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-harding-park-bronx-ny | Intercom Installation | Harding Park, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-highbridge-bronx-ny | Intercom Installation | Highbridge, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-hudson-hill-bronx-ny | Intercom Installation | Hudson Hill, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
@@ -1575,7 +1575,7 @@ REBUILD | intercom-installation-kingsbridge-bronx-ny | Intercom Installation | K
 REBUILD | intercom-installation-laconia-bronx-ny | Intercom Installation | Laconia, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-longwood-bronx-ny | Intercom Installation | Longwood, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-mount-eden-bronx-ny | Intercom Installation | Mount Eden, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | intercom-installation-new-utrecht-brooklyn-ny | Intercom Installation | New Utrecht, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-new-utrecht-brooklyn-ny | Intercom Installation | New Utrecht, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-pelham-parkway-bronx-ny | Intercom Installation | Pelham Parkway, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | intercom-installation-prospect-lefferts-gardens-brooklyn-ny | Intercom Installation | Prospect Lefferts Gardens, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | intercom-installation-prospect-park-south-brooklyn-ny | Intercom Installation | Prospect Park South, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn

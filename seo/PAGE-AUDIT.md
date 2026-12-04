@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-04 03:15 UTC)
+# Blueprint audit (2026-12-04 06:19 UTC)
 
-Checked so far: 3,185 of 3,191 service pages (sweep position 1,615).
+Checked so far: 3,185 of 3,191 service pages (sweep position 1,915).
 Pass the full blueprint check: 101. Fail: 3,084.
-Sent back to the factory for a rebuild this run: 20 (fire-alarm-installation-olinville-bronx-ny, fire-alarm-installation-orange-county-ny, fire-alarm-installation-park-slope-brooklyn-ny, fire-alarm-installation-parkchester-bronx-ny, fire-alarm-installation-pelham-parkway-bronx-ny, fire-alarm-installation-port-morris-bronx-ny, fire-alarm-installation-prospect-heights-brooklyn-ny, fire-alarm-installation-putnam-county-ny, fire-alarm-installation-queens-new-york, fire-alarm-installation-rockland-county-ny...)
+Sent back to the factory for a rebuild this run: 20 (intercom-installation-east-new-york-brooklyn-ny, intercom-installation-fiske-terrace-brooklyn-ny, intercom-installation-fort-greene-brooklyn-ny, intercom-installation-gerritsen-beach-brooklyn-ny, intercom-installation-gravesend-brooklyn-ny, intercom-installation-highland-park-brooklyn-ny, intercom-installation-homecrest-brooklyn-ny, intercom-installation-jerome-park-bronx-ny, intercom-installation-locust-point-bronx-ny, intercom-installation-manhattan-beach-brooklyn-ny...)
 
 ## Most common failures
 

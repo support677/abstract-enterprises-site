@@ -1,6 +1,6 @@
 {
 "_": {
-"cursor": 1615
+"cursor": 1915
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-03",
@@ -98890,7 +98890,7 @@
 ]
 },
 "intercom-installation-coney-island-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Coney Island means planning for buildings most of Brooklyn does not have.'",
@@ -98912,7 +98912,7 @@
 ]
 },
 "intercom-installation-country-club-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $290 from START_PRICES (set by Anwar): 'Intercom installation in Country Club, Bronx is quoted house by house at our Bronx rate, once we know how many'",
@@ -98934,7 +98934,7 @@
 ]
 },
 "intercom-installation-crotona-park-east-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,466 (required 12,000-25,000)",
@@ -99150,7 +99150,7 @@
 ]
 },
 "intercom-installation-crown-heights-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Crown Heights is mostly a job about large, old, shared buildings and the people who d'",
@@ -99172,7 +99172,7 @@
 ]
 },
 "intercom-installation-cypress-hills-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -99199,7 +99199,7 @@
 ]
 },
 "intercom-installation-ditmas-park-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,934 (required 12,000-25,000)",
@@ -99384,7 +99384,7 @@
 ]
 },
 "intercom-installation-downtown-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Downtown Brooklyn is mostly lobby work at a scale few Brooklyn neighborhoods match.'",
@@ -99406,7 +99406,7 @@
 ]
 },
 "intercom-installation-dumbo-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Dumbo, Brooklyn means fitting a modern entry system into buildings that were made to '",
@@ -99428,7 +99428,7 @@
 ]
 },
 "intercom-installation-dutchess-county-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 3,469 (required 12,000-25,000)",
@@ -99589,7 +99589,7 @@
 ]
 },
 "intercom-installation-dyker-heights-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -99616,7 +99616,7 @@
 ]
 },
 "intercom-installation-east-flatbush-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -99644,7 +99644,7 @@
 ]
 },
 "intercom-installation-east-new-york-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in East New York, Brooklyn covers a wider spread of buildings than almost any other part'",
@@ -99666,7 +99666,7 @@
 ]
 },
 "intercom-installation-east-tremont-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -99882,7 +99882,7 @@
 ]
 },
 "intercom-installation-east-williamsburg-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -99909,7 +99909,7 @@
 ]
 },
 "intercom-installation-eastchester-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -100125,7 +100125,7 @@
 ]
 },
 "intercom-installation-edenwald-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -100340,7 +100340,7 @@
 ]
 },
 "intercom-installation-edgewater-park-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -100556,7 +100556,7 @@
 ]
 },
 "intercom-installation-fairmount-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -100583,7 +100583,7 @@
 ]
 },
 "intercom-installation-fieldston-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -100798,7 +100798,7 @@
 ]
 },
 "intercom-installation-fiske-terrace-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Fiske Terrace, Brooklyn is mostly about distance.'",
@@ -100820,7 +100820,7 @@
 ]
 },
 "intercom-installation-flatbush-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -100846,7 +100846,7 @@
 ]
 },
 "intercom-installation-flatlands-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,802 (required 12,000-25,000)",
@@ -101031,7 +101031,7 @@
 ]
 },
 "intercom-installation-fordham-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -101246,7 +101246,7 @@
 ]
 },
 "intercom-installation-fort-greene-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Fort Greene, Brooklyn is mostly about one kind of building used in many ways: the 185'",
@@ -101268,7 +101268,7 @@
 ]
 },
 "intercom-installation-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -101295,7 +101295,7 @@
 ]
 },
 "intercom-installation-foxhurst-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -101510,7 +101510,7 @@
 ]
 },
 "intercom-installation-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -101536,7 +101536,7 @@
 ]
 },
 "intercom-installation-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Gerritsen Beach is mostly a house job, not a lobby job, and that changes what a good '",
@@ -101558,7 +101558,7 @@
 ]
 },
 "intercom-installation-gowanus-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,817 (required 12,000-25,000)",
@@ -101743,7 +101743,7 @@
 ]
 },
 "intercom-installation-gravesend-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Gravesend, Brooklyn means giving every apartment or household a reliable way to see o'",
@@ -101765,7 +101765,7 @@
 ]
 },
 "intercom-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,817 (required 12,000-25,000)",
@@ -101950,7 +101950,7 @@
 ]
 },
 "intercom-installation-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -101975,7 +101975,7 @@
 ]
 },
 "intercom-installation-harding-park-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -102191,7 +102191,7 @@
 ]
 },
 "intercom-installation-highbridge-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -102407,7 +102407,7 @@
 ]
 },
 "intercom-installation-highland-park-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -102432,7 +102432,7 @@
 ]
 },
 "intercom-installation-homecrest-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -102472,7 +102472,7 @@
 ]
 },
 "intercom-installation-hudson-hill-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -102688,7 +102688,7 @@
 ]
 },
 "intercom-installation-hudson-valley-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 268,
 "first": [
 "rendered word count 4,872 (required 12,000-25,000)",
@@ -102842,7 +102842,7 @@
 ]
 },
 "intercom-installation-hunts-point-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -103058,7 +103058,7 @@
 ]
 },
 "intercom-installation-indian-village-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -103274,7 +103274,7 @@
 ]
 },
 "intercom-installation-jerome-park-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -103314,7 +103314,7 @@
 ]
 },
 "intercom-installation-kensington-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,816 (required 12,000-25,000)",
@@ -103499,7 +103499,7 @@
 ]
 },
 "intercom-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -103715,7 +103715,7 @@
 ]
 },
 "intercom-installation-kingsbridge-heights-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -103931,7 +103931,7 @@
 ]
 },
 "intercom-installation-laconia-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -104146,7 +104146,7 @@
 ]
 },
 "intercom-installation-locust-point-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -104186,7 +104186,7 @@
 ]
 },
 "intercom-installation-long-island-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 367,
 "first": [
 "rendered word count 4,342 (required 12,000-25,000)",
@@ -104355,7 +104355,7 @@
 ]
 },
 "intercom-installation-longwood-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -104570,7 +104570,7 @@
 ]
 },
 "intercom-installation-madison-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,798 (required 12,000-25,000)",
@@ -104755,7 +104755,7 @@
 ]
 },
 "intercom-installation-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -104795,7 +104795,7 @@
 ]
 },
 "intercom-installation-manhattan-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1067,
 "first": [
 "rendered word count 4,379 (required 12,000-25,000)",
@@ -104956,7 +104956,7 @@
 ]
 },
 "intercom-installation-mapleton-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -104996,7 +104996,7 @@
 ]
 },
 "intercom-installation-marine-park-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Marine Park means designing around two very different kinds of property that sit a fe'",
@@ -105018,7 +105018,7 @@
 ]
 },
 "intercom-installation-melrose-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -105233,7 +105233,7 @@
 ]
 },
 "intercom-installation-midwood-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,819 (required 12,000-25,000)",
@@ -105418,7 +105418,7 @@
 ]
 },
 "intercom-installation-mill-basin-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -105458,7 +105458,7 @@
 ]
 },
 "intercom-installation-morris-heights-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -105674,7 +105674,7 @@
 ]
 },
 "intercom-installation-morris-park-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -105714,7 +105714,7 @@
 ]
 },
 "intercom-installation-morrisania-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -105754,7 +105754,7 @@
 ]
 },
 "intercom-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -105780,7 +105780,7 @@
 ]
 },
 "intercom-installation-mount-eden-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -105996,7 +105996,7 @@
 ]
 },
 "intercom-installation-mount-hope-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -106212,7 +106212,7 @@
 ]
 },
 "intercom-installation-nassau-county-new-york": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 416,
 "first": [
 "rendered word count 3,697 (required 12,000-25,000)",
@@ -106371,7 +106371,7 @@
 ]
 },
 "intercom-installation-new-lots-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,937 (required 12,000-25,000)",
@@ -106556,7 +106556,7 @@
 ]
 },
 "intercom-installation-new-utrecht-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in New Utrecht, Brooklyn is mostly about putting a working entry system where there was '",
@@ -106578,7 +106578,7 @@
 ]
 },
 "intercom-installation-norwood-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -106793,7 +106793,7 @@
 ]
 },
 "intercom-installation-nyc": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 123,
 "first": [
 "rendered word count 5,665 (required 12,000-25,000)",
@@ -106889,7 +106889,7 @@
 ]
 },
 "intercom-installation-ocean-hill-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -106914,7 +106914,7 @@
 ]
 },
 "intercom-installation-ocean-parkway-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,940 (required 12,000-25,000)",
@@ -107099,7 +107099,7 @@
 ]
 },
 "intercom-installation-olinville-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -107314,7 +107314,7 @@
 ]
 },
 "intercom-installation-orange-county-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 392,
 "first": [
 "rendered word count 3,467 (required 12,000-25,000)",
@@ -107474,7 +107474,7 @@
 ]
 },
 "intercom-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 245,
 "first": [
 "rendered word count 5,955 (required 12,000-25,000)",
@@ -107658,7 +107658,7 @@
 ]
 },
 "intercom-installation-park-versailles-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -107684,7 +107684,7 @@
 ]
 },
 "intercom-installation-parkchester-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -107900,7 +107900,7 @@
 ]
 },
 "intercom-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -107925,7 +107925,7 @@
 ]
 },
 "intercom-installation-pelham-gardens-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -107951,7 +107951,7 @@
 ]
 },
 "intercom-installation-pelham-parkway-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -108167,7 +108167,7 @@
 ]
 },
 "intercom-installation-port-morris-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -108383,7 +108383,7 @@
 ]
 },
 "intercom-installation-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -108408,7 +108408,7 @@
 ]
 },
 "intercom-installation-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Prospect Lefferts Gardens, Brooklyn usually means one of two jobs: a new lobby system'",
@@ -108431,7 +108431,7 @@
 ]
 },
 "intercom-installation-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Prospect Park South, Brooklyn means two very different jobs that sit a few hundred fe'",
@@ -108453,7 +108453,7 @@
 ]
 },
 "intercom-installation-putnam-county-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 392,
 "first": [
 "rendered word count 3,458 (required 12,000-25,000)",
@@ -108613,7 +108613,7 @@
 ]
 },
 "intercom-installation-queens-new-york": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1066,
 "first": [
 "rendered word count 3,839 (required 12,000-25,000)",
@@ -108773,7 +108773,7 @@
 ]
 },
 "intercom-installation-queens-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1071,
 "first": [
 "rendered word count 4,383 (required 12,000-25,000)",
@@ -108938,7 +108938,7 @@
 ]
 },
 "intercom-installation-remsen-village-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -108963,7 +108963,7 @@
 ]
 },
 "intercom-installation-ridgewood-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,816 (required 12,000-25,000)",
@@ -109148,7 +109148,7 @@
 ]
 },
 "intercom-installation-riverdale-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -109363,7 +109363,7 @@
 ]
 },
 "intercom-installation-rockland-county-new-york": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 416,
 "first": [
 "rendered word count 3,169 (required 12,000-25,000)",
@@ -109526,7 +109526,7 @@
 ]
 },
 "intercom-installation-rockland-county-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 3,461 (required 12,000-25,000)",
@@ -109687,7 +109687,7 @@
 ]
 },
 "intercom-installation-schuylerville-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -109903,7 +109903,7 @@
 ]
 },
 "intercom-installation-sea-gate-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Sea Gate, Brooklyn starts from a fact most installers miss: by the time a visitor rea'",
@@ -109925,7 +109925,7 @@
 ]
 },
 "intercom-installation-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,950 (required 12,000-25,000)",
@@ -110110,7 +110110,7 @@
 ]
 },
 "intercom-installation-silver-beach-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -110326,7 +110326,7 @@
 ]
 },
 "intercom-installation-soundview-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -110351,7 +110351,7 @@
 ]
 },
 "intercom-installation-south-slope-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in South Slope, Brooklyn means putting a reliable panel at the street door and a station'",
@@ -110373,7 +110373,7 @@
 ]
 },
 "intercom-installation-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -110401,7 +110401,7 @@
 ]
 },
 "intercom-installation-spring-creek-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,932 (required 12,000-25,000)",
@@ -110586,7 +110586,7 @@
 ]
 },
 "intercom-installation-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -110802,7 +110802,7 @@
 ]
 },
 "intercom-installation-starrett-city-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -110827,7 +110827,7 @@
 ]
 },
 "intercom-installation-staten-island-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1062,
 "first": [
 "rendered word count 4,441 (required 12,000-25,000)",
@@ -110985,7 +110985,7 @@
 ]
 },
 "intercom-installation-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Stuyvesant Heights, Brooklyn means fitting a modern entry system to houses and buildi'",
@@ -111008,7 +111008,7 @@
 ]
 },
 "intercom-installation-suffolk-county-new-york": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 416,
 "first": [
 "rendered word count 3,733 (required 12,000-25,000)",
@@ -111167,7 +111167,7 @@
 ]
 },
 "intercom-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -111192,7 +111192,7 @@
 ]
 },
 "intercom-installation-the-hub-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -111217,7 +111217,7 @@
 ]
 },
 "intercom-installation-throggs-neck-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -111433,7 +111433,7 @@
 ]
 },
 "intercom-installation-tremont-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -111648,7 +111648,7 @@
 ]
 },
 "intercom-installation-ulster-county-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 3,453 (required 12,000-25,000)",
@@ -111809,7 +111809,7 @@
 ]
 },
 "intercom-installation-unionport-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -112024,7 +112024,7 @@
 ]
 },
 "intercom-installation-university-heights-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -112240,7 +112240,7 @@
 ]
 },
 "intercom-installation-van-cortlandt-village-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,466 (required 12,000-25,000)",
@@ -112456,7 +112456,7 @@
 ]
 },
 "intercom-installation-van-nest-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -112671,7 +112671,7 @@
 ]
 },
 "intercom-installation-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,938 (required 12,000-25,000)",
@@ -112856,7 +112856,7 @@
 ]
 },
 "intercom-installation-wakefield-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -113071,7 +113071,7 @@
 ]
 },
 "intercom-installation-washingtonville-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -113287,7 +113287,7 @@
 ]
 },
 "intercom-installation-weeksville-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -113312,7 +113312,7 @@
 ]
 },
 "intercom-installation-west-farms-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -113528,7 +113528,7 @@
 ]
 },
 "intercom-installation-westchester-county-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 3,458 (required 12,000-25,000)",
@@ -113689,7 +113689,7 @@
 ]
 },
 "intercom-installation-westchester-heights-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1038,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -113905,7 +113905,7 @@
 ]
 },
 "intercom-installation-westchester-square-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -114121,7 +114121,7 @@
 ]
 },
 "intercom-installation-williamsbridge-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -114337,7 +114337,7 @@
 ]
 },
 "intercom-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Williamsburg, Brooklyn is rarely a simple swap of one panel for another, because so m'",
@@ -114359,7 +114359,7 @@
 ]
 },
 "intercom-installation-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Windsor Terrace, Brooklyn is, more often than not, a replacement job: the building al'",
@@ -114381,7 +114381,7 @@
 ]
 },
 "intercom-installation-wingate-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 246,
 "first": [
 "rendered word count 5,816 (required 12,000-25,000)",
@@ -114566,7 +114566,7 @@
 ]
 },
 "intercom-installation-woodlawn-heights-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1035,
 "first": [
 "rendered word count 4,424 (required 12,000-25,000)",
@@ -114782,7 +114782,7 @@
 ]
 },
 "intercom-installation-woodstock-bronx-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 1034,
 "first": [
 "rendered word count 4,382 (required 12,000-25,000)",
@@ -114997,7 +114997,7 @@
 ]
 },
 "intercom-installation-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -115022,7 +115022,7 @@
 ]
 },
 "intercom-repair-bronx": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 109,
 "first": [
 "rendered word count 6,012 (required 12,000-25,000)",
@@ -115074,7 +115074,7 @@
 ]
 },
 "intercom-repair-brooklyn": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 109,
 "first": [
 "rendered word count 5,854 (required 12,000-25,000)",
@@ -115125,7 +115125,7 @@
 ]
 },
 "intercom-repair-dutchess-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 97,
 "first": [
 "rendered word count 7,227 (required 12,000-25,000)",
@@ -115175,7 +115175,7 @@
 ]
 },
 "intercom-repair-hudson-valley": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 56,
 "first": [
 "rendered word count 6,208 (required 12,000-25,000)",
@@ -115226,7 +115226,7 @@
 ]
 },
 "intercom-repair-long-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 55,
 "first": [
 "rendered word count 5,986 (required 12,000-25,000)",
@@ -115277,7 +115277,7 @@
 ]
 },
 "intercom-repair-manhattan": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 98,
 "first": [
 "rendered word count 6,077 (required 12,000-25,000)",
@@ -115327,7 +115327,7 @@
 ]
 },
 "intercom-repair-nassau-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 107,
 "first": [
 "rendered word count 6,526 (required 12,000-25,000)",
@@ -115376,7 +115376,7 @@
 ]
 },
 "intercom-repair-nyc": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 38,
 "first": [
 "rendered word count 6,321 (required 12,000-25,000)",
@@ -115423,7 +115423,7 @@
 ]
 },
 "intercom-repair-orange": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 107,
 "first": [
 "rendered word count 7,309 (required 12,000-25,000)",
@@ -115473,7 +115473,7 @@
 ]
 },
 "intercom-repair-putnam-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -115498,7 +115498,7 @@
 ]
 },
 "intercom-repair-queens": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 110,
 "first": [
 "rendered word count 5,766 (required 12,000-25,000)",
@@ -115550,7 +115550,7 @@
 ]
 },
 "intercom-repair-rockland": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 108,
 "first": [
 "rendered word count 7,063 (required 12,000-25,000)",
@@ -115601,7 +115601,7 @@
 ]
 },
 "intercom-repair-staten-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -115626,7 +115626,7 @@
 ]
 },
 "intercom-repair-suffolk-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 109,
 "first": [
 "rendered word count 7,191 (required 12,000-25,000)",
@@ -115677,7 +115677,7 @@
 ]
 },
 "intercom-repair-westchester": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 105,
 "first": [
 "rendered word count 6,871 (required 12,000-25,000)",
@@ -115728,7 +115728,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-bronx": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 284,
 "first": [
 "rendered word count 3,229 (required 12,000-25,000)",
@@ -115801,7 +115801,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-brooklyn": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 284,
 "first": [
 "rendered word count 3,185 (required 12,000-25,000)",
@@ -115874,7 +115874,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 289,
 "first": [
 "rendered word count 3,229 (required 12,000-25,000)",
@@ -115950,7 +115950,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 274,
 "first": [
 "rendered word count 3,273 (required 12,000-25,000)",
@@ -116025,7 +116025,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-long-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 288,
 "first": [
 "rendered word count 3,229 (required 12,000-25,000)",
@@ -116100,7 +116100,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-manhattan": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 289,
 "first": [
 "rendered word count 3,191 (required 12,000-25,000)",
@@ -116176,7 +116176,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-nassau-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 289,
 "first": [
 "rendered word count 3,229 (required 12,000-25,000)",
@@ -116252,7 +116252,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-nyc": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 288,
 "first": [
 "rendered word count 3,185 (required 12,000-25,000)",
@@ -116327,7 +116327,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-orange-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 289,
 "first": [
 "rendered word count 3,229 (required 12,000-25,000)",
@@ -116403,7 +116403,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-putnam-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 289,
 "first": [
 "rendered word count 3,229 (required 12,000-25,000)",
@@ -116479,7 +116479,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-queens": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 289,
 "first": [
 "rendered word count 3,185 (required 12,000-25,000)",
@@ -116555,7 +116555,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-rockland-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 289,
 "first": [
 "rendered word count 3,229 (required 12,000-25,000)",
@@ -116631,7 +116631,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-staten-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 284,
 "first": [
 "rendered word count 3,229 (required 12,000-25,000)",
@@ -116704,7 +116704,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 289,
 "first": [
 "rendered word count 3,229 (required 12,000-25,000)",
@@ -116780,7 +116780,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-ulster-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 289,
 "first": [
 "rendered word count 3,229 (required 12,000-25,000)",
@@ -116856,7 +116856,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-westchester-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 289,
 "first": [
 "rendered word count 3,229 (required 12,000-25,000)",
@@ -116932,7 +116932,7 @@
 ]
 },
 "lilin-camera-installation-prices-bronx": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 287,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -117002,7 +117002,7 @@
 ]
 },
 "lilin-camera-installation-prices-brooklyn": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 287,
 "first": [
 "rendered word count 3,719 (required 12,000-25,000)",
@@ -117072,7 +117072,7 @@
 ]
 },
 "lilin-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 292,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -117145,7 +117145,7 @@
 ]
 },
 "lilin-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 277,
 "first": [
 "rendered word count 3,807 (required 12,000-25,000)",
@@ -117217,7 +117217,7 @@
 ]
 },
 "lilin-camera-installation-prices-long-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 291,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -117289,7 +117289,7 @@
 ]
 },
 "lilin-camera-installation-prices-manhattan": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 292,
 "first": [
 "rendered word count 3,725 (required 12,000-25,000)",
@@ -117362,7 +117362,7 @@
 ]
 },
 "lilin-camera-installation-prices-nassau-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 292,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -117435,7 +117435,7 @@
 ]
 },
 "lilin-camera-installation-prices-nyc": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 290,
 "first": [
 "rendered word count 3,719 (required 12,000-25,000)",
@@ -117506,7 +117506,7 @@
 ]
 },
 "lilin-camera-installation-prices-orange-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 292,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -117579,7 +117579,7 @@
 ]
 },
 "lilin-camera-installation-prices-putnam-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 292,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -117652,7 +117652,7 @@
 ]
 },
 "lilin-camera-installation-prices-queens": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 292,
 "first": [
 "rendered word count 3,719 (required 12,000-25,000)",
@@ -117725,7 +117725,7 @@
 ]
 },
 "lilin-camera-installation-prices-rockland-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 292,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -117798,7 +117798,7 @@
 ]
 },
 "lilin-camera-installation-prices-staten-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 287,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -117868,7 +117868,7 @@
 ]
 },
 "lilin-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 292,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -117941,7 +117941,7 @@
 ]
 },
 "lilin-camera-installation-prices-ulster-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 292,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -118014,7 +118014,7 @@
 ]
 },
 "lilin-camera-installation-prices-westchester-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 292,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -118087,7 +118087,7 @@
 ]
 },
 "lorex-camera-installation-bronx": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 336,
 "first": [
 "rendered word count 7,334 (required 12,000-25,000)",
@@ -118148,7 +118148,7 @@
 ]
 },
 "lorex-camera-installation-brooklyn": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -118173,7 +118173,7 @@
 ]
 },
 "lorex-camera-installation-dutchess-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 338,
 "first": [
 "rendered word count 7,351 (required 12,000-25,000)",
@@ -118236,7 +118236,7 @@
 ]
 },
 "lorex-camera-installation-hudson-valley": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -118262,7 +118262,7 @@
 ]
 },
 "lorex-camera-installation-long-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -118287,7 +118287,7 @@
 ]
 },
 "lorex-camera-installation-manhattan": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -118314,7 +118314,7 @@
 ]
 },
 "lorex-camera-installation-nassau-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 339,
 "first": [
 "rendered word count 7,286 (required 12,000-25,000)",
@@ -118378,7 +118378,7 @@
 ]
 },
 "lorex-camera-installation-nyc": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 334,
 "first": [
 "rendered word count 7,100 (required 12,000-25,000)",
@@ -118446,7 +118446,7 @@
 ]
 },
 "lorex-camera-installation-orange-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -118471,7 +118471,7 @@
 ]
 },
 "lorex-camera-installation-prices-bronx": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 7,725 (required 12,000-25,000)",
@@ -118542,7 +118542,7 @@
 ]
 },
 "lorex-camera-installation-prices-brooklyn": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 388,
 "first": [
 "rendered word count 7,678 (required 12,000-25,000)",
@@ -118610,7 +118610,7 @@
 ]
 },
 "lorex-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 7,725 (required 12,000-25,000)",
@@ -118681,7 +118681,7 @@
 ]
 },
 "lorex-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 378,
 "first": [
 "rendered word count 7,772 (required 12,000-25,000)",
@@ -118751,7 +118751,7 @@
 ]
 },
 "lorex-camera-installation-prices-long-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 392,
 "first": [
 "rendered word count 7,725 (required 12,000-25,000)",
@@ -118821,7 +118821,7 @@
 ]
 },
 "lorex-camera-installation-prices-manhattan": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 7,684 (required 12,000-25,000)",
@@ -118892,7 +118892,7 @@
 ]
 },
 "lorex-camera-installation-prices-nassau-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 7,725 (required 12,000-25,000)",
@@ -118963,7 +118963,7 @@
 ]
 },
 "lorex-camera-installation-prices-nyc": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 391,
 "first": [
 "rendered word count 7,700 (required 12,000-25,000)",
@@ -119032,7 +119032,7 @@
 ]
 },
 "lorex-camera-installation-prices-orange-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 7,725 (required 12,000-25,000)",
@@ -119103,7 +119103,7 @@
 ]
 },
 "lorex-camera-installation-prices-putnam-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 7,725 (required 12,000-25,000)",
@@ -119174,7 +119174,7 @@
 ]
 },
 "lorex-camera-installation-prices-queens": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 7,678 (required 12,000-25,000)",
@@ -119245,7 +119245,7 @@
 ]
 },
 "lorex-camera-installation-prices-rockland-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 7,725 (required 12,000-25,000)",
@@ -119316,7 +119316,7 @@
 ]
 },
 "lorex-camera-installation-prices-staten-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 388,
 "first": [
 "rendered word count 7,725 (required 12,000-25,000)",
@@ -119384,7 +119384,7 @@
 ]
 },
 "lorex-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 7,725 (required 12,000-25,000)",
@@ -119455,7 +119455,7 @@
 ]
 },
 "lorex-camera-installation-prices-ulster-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 7,725 (required 12,000-25,000)",
@@ -119526,7 +119526,7 @@
 ]
 },
 "lorex-camera-installation-prices-westchester-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 393,
 "first": [
 "rendered word count 7,725 (required 12,000-25,000)",
@@ -119597,7 +119597,7 @@
 ]
 },
 "lorex-camera-installation-putnam-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 339,
 "first": [
 "rendered word count 7,321 (required 12,000-25,000)",
@@ -119661,7 +119661,7 @@
 ]
 },
 "lorex-camera-installation-queens": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 337,
 "first": [
 "rendered word count 7,247 (required 12,000-25,000)",
@@ -119723,7 +119723,7 @@
 ]
 },
 "lorex-camera-installation-rockland-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 339,
 "first": [
 "rendered word count 7,224 (required 12,000-25,000)",
@@ -119787,7 +119787,7 @@
 ]
 },
 "lorex-camera-installation-staten-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 319,
 "first": [
 "rendered word count 7,323 (required 12,000-25,000)",
@@ -119849,7 +119849,7 @@
 ]
 },
 "lorex-camera-installation-suffolk-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 339,
 "first": [
 "rendered word count 7,298 (required 12,000-25,000)",
@@ -119913,7 +119913,7 @@
 ]
 },
 "lorex-camera-installation-ulster-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 339,
 "first": [
 "rendered word count 7,333 (required 12,000-25,000)",
@@ -119977,7 +119977,7 @@
 ]
 },
 "lorex-camera-installation-westchester-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 339,
 "first": [
 "rendered word count 7,232 (required 12,000-25,000)",
@@ -120041,7 +120041,7 @@
 ]
 },
 "low-voltage-installation-bronx": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 73,
 "first": [
 "rendered word count 9,209 (required 12,000-25,000)",
@@ -120087,7 +120087,7 @@
 ]
 },
 "low-voltage-installation-brooklyn": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 89,
 "first": [
 "rendered word count 9,734 (required 12,000-25,000)",
@@ -120136,7 +120136,7 @@
 ]
 },
 "low-voltage-installation-dutchess-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 102,
 "first": [
 "rendered word count 8,030 (required 12,000-25,000)",
@@ -120184,7 +120184,7 @@
 ]
 },
 "low-voltage-installation-hudson-valley": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 33,
 "first": [
 "rendered word count 10,438 (required 12,000-25,000)",
@@ -120225,7 +120225,7 @@
 ]
 },
 "low-voltage-installation-long-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 45,
 "first": [
 "rendered word count 10,094 (required 12,000-25,000)",
@@ -120277,7 +120277,7 @@
 ]
 },
 "low-voltage-installation-manhattan": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 75,
 "first": [
 "rendered word count 9,844 (required 12,000-25,000)",
@@ -120324,7 +120324,7 @@
 ]
 },
 "low-voltage-installation-nassau-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 102,
 "first": [
 "rendered word count 8,938 (required 12,000-25,000)",
@@ -120373,7 +120373,7 @@
 ]
 },
 "low-voltage-installation-nyc": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 66,
 "first": [
 "rendered word count 10,518 (required 12,000-25,000)",
@@ -120419,7 +120419,7 @@
 ]
 },
 "low-voltage-installation-orange-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 99,
 "first": [
 "rendered word count 9,355 (required 12,000-25,000)",
@@ -120467,7 +120467,7 @@
 ]
 },
 "low-voltage-installation-putnam-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 107,
 "first": [
 "rendered word count 9,217 (required 12,000-25,000)",
@@ -120516,7 +120516,7 @@
 ]
 },
 "low-voltage-installation-queens": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 87,
 "first": [
 "rendered word count 9,534 (required 12,000-25,000)",
@@ -120564,7 +120564,7 @@
 ]
 },
 "low-voltage-installation-rockland-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 109,
 "first": [
 "rendered word count 9,272 (required 12,000-25,000)",
@@ -120615,7 +120615,7 @@
 ]
 },
 "low-voltage-installation-staten-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 48,
 "first": [
 "rendered word count 9,401 (required 12,000-25,000)",
@@ -120664,7 +120664,7 @@
 ]
 },
 "low-voltage-installation-suffolk-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 96,
 "first": [
 "rendered word count 8,855 (required 12,000-25,000)",
@@ -120713,7 +120713,7 @@
 ]
 },
 "low-voltage-installation-ulster-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 95,
 "first": [
 "rendered word count 8,444 (required 12,000-25,000)",
@@ -120761,7 +120761,7 @@
 ]
 },
 "low-voltage-installation-westchester-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 100,
 "first": [
 "rendered word count 8,966 (required 12,000-25,000)",
@@ -120813,7 +120813,7 @@
 ]
 },
 "low-voltage-technician-jobs-bronx": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 47,
 "first": [
 "rendered word count 1,297 (required 12,000-25,000)",
@@ -120872,7 +120872,7 @@
 ]
 },
 "low-voltage-technician-jobs-brooklyn": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 45,
 "first": [
 "rendered word count 1,303 (required 12,000-25,000)",
@@ -120929,7 +120929,7 @@
 ]
 },
 "low-voltage-technician-jobs-dutchess-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 40,
 "first": [
 "rendered word count 1,321 (required 12,000-25,000)",
@@ -120981,7 +120981,7 @@
 ]
 },
 "low-voltage-technician-jobs-hudson-valley": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 33,
 "first": [
 "rendered word count 1,379 (required 12,000-25,000)",
@@ -121026,7 +121026,7 @@
 ]
 },
 "low-voltage-technician-jobs-long-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 28,
 "first": [
 "rendered word count 1,377 (required 12,000-25,000)",
@@ -121066,7 +121066,7 @@
 ]
 },
 "low-voltage-technician-jobs-manhattan": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 47,
 "first": [
 "rendered word count 1,283 (required 12,000-25,000)",
@@ -121125,7 +121125,7 @@
 ]
 },
 "low-voltage-technician-jobs-nassau-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 40,
 "first": [
 "rendered word count 1,367 (required 12,000-25,000)",
@@ -121177,7 +121177,7 @@
 ]
 },
 "low-voltage-technician-jobs-nyc": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 31,
 "first": [
 "rendered word count 2,008 (required 12,000-25,000)",
@@ -121212,7 +121212,7 @@
 ]
 },
 "low-voltage-technician-jobs-orange-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 39,
 "first": [
 "rendered word count 1,327 (required 12,000-25,000)",
@@ -121263,7 +121263,7 @@
 ]
 },
 "low-voltage-technician-jobs-putnam-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 40,
 "first": [
 "rendered word count 1,330 (required 12,000-25,000)",
@@ -121315,7 +121315,7 @@
 ]
 },
 "low-voltage-technician-jobs-queens": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 47,
 "first": [
 "rendered word count 1,278 (required 12,000-25,000)",
@@ -121374,7 +121374,7 @@
 ]
 },
 "low-voltage-technician-jobs-rockland-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 39,
 "first": [
 "rendered word count 1,330 (required 12,000-25,000)",
@@ -121425,7 +121425,7 @@
 ]
 },
 "low-voltage-technician-jobs-staten-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 45,
 "first": [
 "rendered word count 1,276 (required 12,000-25,000)",
@@ -121482,7 +121482,7 @@
 ]
 },
 "low-voltage-technician-jobs-suffolk-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 39,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -121533,7 +121533,7 @@
 ]
 },
 "low-voltage-technician-jobs-ulster-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 40,
 "first": [
 "rendered word count 1,323 (required 12,000-25,000)",
@@ -121585,7 +121585,7 @@
 ]
 },
 "low-voltage-technician-jobs-westchester-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 40,
 "first": [
 "rendered word count 1,345 (required 12,000-25,000)",
@@ -121637,7 +121637,7 @@
 ]
 },
 "luminys-camera-installation-brooklyn": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -121662,7 +121662,7 @@
 ]
 },
 "luminys-camera-installation-hudson-valley": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -121689,7 +121689,7 @@
 ]
 },
 "luminys-camera-installation-long-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -121715,7 +121715,7 @@
 ]
 },
 "luminys-camera-installation-nyc": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -121740,7 +121740,7 @@
 ]
 },
 "luminys-camera-installation-prices-bronx": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 274,
 "first": [
 "rendered word count 3,079 (required 12,000-25,000)",
@@ -121809,7 +121809,7 @@
 ]
 },
 "luminys-camera-installation-prices-brooklyn": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 274,
 "first": [
 "rendered word count 3,035 (required 12,000-25,000)",
@@ -121878,7 +121878,7 @@
 ]
 },
 "luminys-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 279,
 "first": [
 "rendered word count 3,079 (required 12,000-25,000)",
@@ -121950,7 +121950,7 @@
 ]
 },
 "luminys-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 264,
 "first": [
 "rendered word count 3,123 (required 12,000-25,000)",
@@ -122021,7 +122021,7 @@
 ]
 },
 "luminys-camera-installation-prices-long-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 278,
 "first": [
 "rendered word count 3,079 (required 12,000-25,000)",
@@ -122092,7 +122092,7 @@
 ]
 },
 "luminys-camera-installation-prices-manhattan": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 279,
 "first": [
 "rendered word count 3,041 (required 12,000-25,000)",
@@ -122164,7 +122164,7 @@
 ]
 },
 "luminys-camera-installation-prices-nassau-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 279,
 "first": [
 "rendered word count 3,079 (required 12,000-25,000)",
@@ -122236,7 +122236,7 @@
 ]
 },
 "luminys-camera-installation-prices-nyc": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 278,
 "first": [
 "rendered word count 3,035 (required 12,000-25,000)",
@@ -122307,7 +122307,7 @@
 ]
 },
 "luminys-camera-installation-prices-orange-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 279,
 "first": [
 "rendered word count 3,079 (required 12,000-25,000)",
@@ -122379,7 +122379,7 @@
 ]
 },
 "luminys-camera-installation-prices-putnam-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 279,
 "first": [
 "rendered word count 3,079 (required 12,000-25,000)",
@@ -122451,7 +122451,7 @@
 ]
 },
 "luminys-camera-installation-prices-queens": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 279,
 "first": [
 "rendered word count 3,035 (required 12,000-25,000)",
@@ -122523,7 +122523,7 @@
 ]
 },
 "luminys-camera-installation-prices-rockland-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 279,
 "first": [
 "rendered word count 3,079 (required 12,000-25,000)",
@@ -122595,7 +122595,7 @@
 ]
 },
 "luminys-camera-installation-prices-staten-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 274,
 "first": [
 "rendered word count 3,079 (required 12,000-25,000)",
@@ -122664,7 +122664,7 @@
 ]
 },
 "luminys-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 279,
 "first": [
 "rendered word count 3,079 (required 12,000-25,000)",
@@ -122736,7 +122736,7 @@
 ]
 },
 "luminys-camera-installation-prices-ulster-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 279,
 "first": [
 "rendered word count 3,079 (required 12,000-25,000)",
@@ -122808,7 +122808,7 @@
 ]
 },
 "luminys-camera-installation-prices-westchester-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 279,
 "first": [
 "rendered word count 3,079 (required 12,000-25,000)",
@@ -122880,7 +122880,7 @@
 ]
 },
 "network-cable-repair-bronx": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 87,
 "first": [
 "rendered word count 7,721 (required 12,000-25,000)",
@@ -122927,7 +122927,7 @@
 ]
 },
 "network-cable-repair-brooklyn": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 83,
 "first": [
 "rendered word count 7,723 (required 12,000-25,000)",
@@ -122974,7 +122974,7 @@
 ]
 },
 "network-cable-repair-bushwick-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Network cable repair in Bushwick means working inside buildings that were finished generations before anyone s'",
@@ -122996,7 +122996,7 @@
 ]
 },
 "network-cable-repair-dutchess-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 71,
 "first": [
 "rendered word count 4,561 (required 12,000-25,000)",
@@ -123068,7 +123068,7 @@
 ]
 },
 "network-cable-repair-hudson-valley": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 31,
 "first": [
 "rendered word count 8,131 (required 12,000-25,000)",
@@ -123109,7 +123109,7 @@
 ]
 },
 "network-cable-repair-long-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 52,
 "first": [
 "rendered word count 8,263 (required 12,000-25,000)",
@@ -123157,7 +123157,7 @@
 ]
 },
 "network-cable-repair-manhattan": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 86,
 "first": [
 "rendered word count 8,002 (required 12,000-25,000)",
@@ -123204,7 +123204,7 @@
 ]
 },
 "network-cable-repair-midwood-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -123229,7 +123229,7 @@
 ]
 },
 "network-cable-repair-nassau-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 86,
 "first": [
 "rendered word count 7,357 (required 12,000-25,000)",
@@ -123276,7 +123276,7 @@
 ]
 },
 "network-cable-repair-nyc": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 53,
 "first": [
 "rendered word count 7,774 (required 12,000-25,000)",
@@ -123325,7 +123325,7 @@
 ]
 },
 "network-cable-repair-orange-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 76,
 "first": [
 "rendered word count 7,489 (required 12,000-25,000)",
@@ -123371,7 +123371,7 @@
 ]
 },
 "network-cable-repair-putnam-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 84,
 "first": [
 "rendered word count 7,303 (required 12,000-25,000)",
@@ -123418,7 +123418,7 @@
 ]
 },
 "network-cable-repair-queens": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 85,
 "first": [
 "rendered word count 7,661 (required 12,000-25,000)",
@@ -123465,7 +123465,7 @@
 ]
 },
 "network-cable-repair-rockland-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 86,
 "first": [
 "rendered word count 7,379 (required 12,000-25,000)",
@@ -123512,7 +123512,7 @@
 ]
 },
 "network-cable-repair-staten-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 60,
 "first": [
 "rendered word count 7,698 (required 12,000-25,000)",
@@ -123559,7 +123559,7 @@
 ]
 },
 "network-cable-repair-suffolk-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 85,
 "first": [
 "rendered word count 7,512 (required 12,000-25,000)",
@@ -123606,7 +123606,7 @@
 ]
 },
 "network-cable-repair-ulster-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 72,
 "first": [
 "rendered word count 4,858 (required 12,000-25,000)",
@@ -123679,7 +123679,7 @@
 ]
 },
 "network-cable-repair-westchester-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 85,
 "first": [
 "rendered word count 7,303 (required 12,000-25,000)",
@@ -123726,7 +123726,7 @@
 ]
 },
 "network-cable-repair-williamsburg-brooklyn-ny": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 14,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('network cable repair'): 'Williamsburg packs more kinds of network cabling into a few square miles than almost anywhere in Brooklyn.'",
@@ -123749,7 +123749,7 @@
 ]
 },
 "network-installation-bronx": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 120,
 "first": [
 "rendered word count 10,718 (required 12,000-25,000)",
@@ -123814,7 +123814,7 @@
 ]
 },
 "network-installation-brooklyn": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 118,
 "first": [
 "rendered word count 9,760 (required 12,000-25,000)",
@@ -123868,7 +123868,7 @@
 ]
 },
 "network-installation-dutchess-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 117,
 "first": [
 "rendered word count 10,025 (required 12,000-25,000)",
@@ -123929,7 +123929,7 @@
 ]
 },
 "network-installation-hudson-valley": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 56,
 "first": [
 "rendered word count 11,849 (required 12,000-25,000)",
@@ -123985,7 +123985,7 @@
 ]
 },
 "network-installation-long-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 59,
 "first": [
 "rendered word count 10,965 (required 12,000-25,000)",
@@ -124041,7 +124041,7 @@
 ]
 },
 "network-installation-manhattan": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 87,
 "first": [
 "rendered word count 9,879 (required 12,000-25,000)",
@@ -124095,7 +124095,7 @@
 ]
 },
 "network-installation-nassau-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 125,
 "first": [
 "rendered word count 9,966 (required 12,000-25,000)",
@@ -124161,7 +124161,7 @@
 ]
 },
 "network-installation-nyc": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 68,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -124218,7 +124218,7 @@
 ]
 },
 "network-installation-orange-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 112,
 "first": [
 "rendered word count 10,924 (required 12,000-25,000)",
@@ -124281,7 +124281,7 @@
 ]
 },
 "network-installation-putnam-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 117,
 "first": [
 "rendered word count 9,967 (required 12,000-25,000)",
@@ -124344,7 +124344,7 @@
 ]
 },
 "network-installation-queens": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 118,
 "first": [
 "rendered word count 9,584 (required 12,000-25,000)",
@@ -124398,7 +124398,7 @@
 ]
 },
 "network-installation-rockland-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 126,
 "first": [
 "rendered word count 9,861 (required 12,000-25,000)",
@@ -124460,7 +124460,7 @@
 ]
 },
 "network-installation-staten-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 106,
 "first": [
 "rendered word count 11,025 (required 12,000-25,000)",
@@ -124526,7 +124526,7 @@
 ]
 },
 "network-installation-suffolk-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -124551,7 +124551,7 @@
 ]
 },
 "network-installation-ulster-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 102,
 "first": [
 "rendered word count 10,643 (required 12,000-25,000)",
@@ -124613,7 +124613,7 @@
 ]
 },
 "network-installation-westchester-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 124,
 "first": [
 "rendered word count 9,842 (required 12,000-25,000)",
@@ -124675,7 +124675,7 @@
 ]
 },
 "night-owl-camera-installation-hudson-valley": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -124702,7 +124702,7 @@
 ]
 },
 "night-owl-camera-installation-long-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -124727,7 +124727,7 @@
 ]
 },
 "night-owl-camera-installation-nyc": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -124754,7 +124754,7 @@
 ]
 },
 "night-owl-camera-installation-prices-bronx": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 245,
 "first": [
 "rendered word count 3,723 (required 12,000-25,000)",
@@ -124822,7 +124822,7 @@
 ]
 },
 "night-owl-camera-installation-prices-brooklyn": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 245,
 "first": [
 "rendered word count 3,678 (required 12,000-25,000)",
@@ -124890,7 +124890,7 @@
 ]
 },
 "night-owl-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 250,
 "first": [
 "rendered word count 3,723 (required 12,000-25,000)",
@@ -124961,7 +124961,7 @@
 ]
 },
 "night-owl-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 235,
 "first": [
 "rendered word count 3,768 (required 12,000-25,000)",
@@ -125031,7 +125031,7 @@
 ]
 },
 "night-owl-camera-installation-prices-long-island": {
-"checked": "2026-12-03",
+"checked": "2026-12-04",
 "fails": 249,
 "first": [
 "rendered word count 3,723 (required 12,000-25,000)",
