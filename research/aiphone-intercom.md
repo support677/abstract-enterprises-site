@@ -551,3 +551,179 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
 - https://www.abstractenterprisessecuritysystems.com/intercom-repair-westchester
 - https://www.abstractenterprisessecuritysystems.com/intercom-repair-putnam-county
+
+## Suffolk, Suffolk — /aiphone-intercom-suffolk-county (factory research, 2026-12-05)
+
+- Local service providers advertise **Aiphone installation, upgrades, replacement, repair, and maintenance** throughout Suffolk County, including audio and video systems. — https://vertexsecurity.com/intercom-systems/suffolk-county/
+
+- Suffolk Locksmith lists **Aiphone** among the branded intercom and door-release systems it supplies for different applications. — https://suffolklocksmith.com/services/intercom-systems/
+
+- A local Suffolk County installer describes Aiphone alongside ButterflyMX, 2N, Comelit, Akuvox, DoorBird, Siedle, Urmet, Fermax, Hikvision, Dahua, Elvox/Vimar, Linear, and Mircom as systems it installs or services. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+
+- Aiphone is marketed for **apartment, condominium, commercial, residential-gate, and visitor-entry applications** in Suffolk County. — https://www.abstractenterprisessecuritysystems.com/access-control-installation-suffolk-county
+
+- Aiphone GT and IX/IXG systems are specifically advertised for Suffolk-area installations and repairs. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-suffolk-county
+
+- One local service page states that **Aiphone GT can reuse existing two-wire infrastructure**, presenting it as an option for older garden-style apartment complexes where full rewiring is impractical. This is a contractor claim and should be confirmed against the exact existing system and manufacturer requirements before being used as a technical promise. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-long-island-ny
+
+- Local service pages distinguish conventional Aiphone systems from smartphone-oriented systems such as ButterflyMX and IP systems such as 2N or Akuvox, indicating that Suffolk projects may involve choices between in-unit handsets, video panels, mobile-app entry, and networked access control. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+
+- A Huntington-area contractor advertises Aiphone installation for **hardwired and wireless solutions**, including brand-specific installation and service. — https://huntingtondoorservices.com/intercom-system-installation-huntington-ny/
+
+- A Suffolk County intercom-repair page identifies reported service contexts including Hamptons summer-rental properties, estate gates, Fire Island and Westhampton properties, and apartment or cooperative buildings in Stony Brook and Port Jefferson. These are marketing statements from the contractor, not independently verified property counts. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-suffolk-county
+
+- The same service page claims that high-end smart IP intercoms are common in Hamptons properties and that gate intercoms are used on waterfront estates. No independent municipal or news source confirming the prevalence of these systems was found. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-suffolk-county
+
+- Local service pages mention environmental and infrastructure considerations for coastal locations, including marine-grade replacement equipment for Fire Island and Westhampton Beach. This is a vendor recommendation, not an independently verified local code requirement. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-suffolk-county
+
+- Suffolk County building-specific examples found in the search results include garden complexes, apartment and cooperative buildings, residential gates, estate gates, summer rentals, commercial properties, and smart-home installations. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-suffolk-county-ny
+
+- Aiphone systems are also marketed for integration with smart-home doorbell scenes and other home-automation functions. — https://www.abstractenterprisessecuritysystems.com/home-automation-suffolk-county
+
+- **HPD violations:** EMPTY. No New York City Department of Housing Preservation and Development source relevant to Suffolk County, New York, was found. HPD generally concerns New York City housing rather than Suffolk County municipalities. — EMPTY
+
+- **311 complaints:** EMPTY. No Suffolk-specific 311 complaint dataset or complaint concerning Aiphone intercoms was found in the available results. — EMPTY
+
+- **DOB permits:** EMPTY. No Suffolk County or municipal building-permit record specifically identifying Aiphone intercom work was found. — EMPTY
+
+- **LPC rules:** EMPTY. No Suffolk-specific Landmarks Preservation Commission rule concerning Aiphone intercom installation was found. — EMPTY
+
+- **Local news:** EMPTY. No independent local-news report specifically concerning Aiphone intercom installation, failure, regulation, or dispute in Suffolk County was found. — EMPTY
+
+- **Reddit discussions:** EMPTY. No qualifying Reddit thread specifically asking about Aiphone intercoms in Suffolk County was found. — EMPTY
+
+- **Quora discussions:** EMPTY. No qualifying Quora question specifically asking about Aiphone intercoms in Suffolk County was found. — EMPTY
+
+- **Yelp complaints or praise:** EMPTY. No qualifying Yelp review specifically discussing Aiphone intercom service in Suffolk County was found. — EMPTY
+
+### Questions people ask — Aiphone Intercom in Suffolk
+
+- EMPTY — PAA — EMPTY
+
+- EMPTY — PASF / related searches — EMPTY
+
+- EMPTY — AnswerThePublic — EMPTY
+
+- EMPTY — Bing — EMPTY
+
+- EMPTY — DuckDuckGo — EMPTY
+
+- EMPTY — Reddit — EMPTY
+
+- EMPTY — Quora — EMPTY
+
+- EMPTY — Yelp — EMPTY
+
+### AI Overview — Aiphone Intercom in Suffolk
+
+- EMPTY. No Google AI Overview result was available in the gathered search results for “aiphone intercom Suffolk.” — EMPTY
+
+- EMPTY. No Google AI Overview result was available in the gathered search results for “aiphone intercom cost Suffolk.” — EMPTY
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-suffolk-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-suffolk-county
+- https://vertexsecurity.com/intercom-systems/suffolk-county/
+- https://suffolklocksmith.com/services/intercom-systems/
+- https://vertexsecurity.com/security-systems-long-island/intercom/
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-long-island-ny
+- https://huntingtondoorservices.com/intercom-system-installation-huntington-ny/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-new-york
+- https://vertexsecurity.com/intercom-systems/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+
+## Nassau, Nassau — /aiphone-intercom-nassau-county (factory research, 2026-12-05)
+
+- Service providers advertise Aiphone installation and repair for **homes, apartment buildings, condominiums, co-ops, and commercial properties** throughout Nassau County, including Garden City, Hempstead, Great Neck, Massapequa, Valley Stream, and other communities — https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+
+- Aiphone systems identified for Nassau service include **GT, JO, LE, IX, and IXG** product families, covering conventional audio/video systems and IP-based systems — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+
+- Aiphone is marketed for **shared apartment and condominium entrances**, where residents need dedicated answering stations or video communication with visitors — https://770doorswindows.com/intercom-installation-long-island/
+
+- Nassau service pages describe Aiphone systems alongside **Comelit, 2N, Akuvox, ButterflyMX, DoorBird, Siedle, Mircom, Linear, and other brands**, indicating that local technicians may encounter mixed-brand or legacy access systems during upgrades and repairs — https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+
+- Aiphone installation and service is advertised for **commercial buildings**, including multi-tenant offices, medical plazas, warehouses, and other controlled-entry properties — https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+
+- Nassau properties may require **audio-only, video, IP, mobile-app, or cloud-managed entry** depending on the entrance, tenant count, wiring, and desired remote-release capability. Local service pages specifically distinguish conventional systems from IP and cellular/cloud options — https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+
+- Aiphone IXG is presented as an option for **cellular or cloud-managed intercom access**, including installations where a traditional landline is not required — https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+
+- Nassau repair listings mention **dead Aiphone JO video monitors**, handset replacement, panel replacement, wiring repair, and system upgrades as relevant service situations — https://www.abstractenterprisessecuritysystems.com/intercom-repair-nassau-county
+
+- Local service pages identify several Nassau property contexts where intercom work matters: **Five Towns homes, Great Neck and Manhasset co-ops, Long Beach waterfront condominiums, Gold Coast estates, Hempstead/Garden City/Mineola commercial properties, and suburban homes in Levittown, Hicksville, Massapequa, Bellmore, and Wantagh** — https://www.abstractenterprisessecuritysystems.com/intercom-repair-nassau-county
+
+- Outdoor conditions can affect equipment selection and repair. A Nassau access-control page specifically mentions **marine-grade equipment for Long Beach waterfront properties**, while the repair page mentions salt-related corrosion as a local service issue — https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county — https://www.abstractenterprisessecuritysystems.com/intercom-repair-nassau-county
+
+- Gate-entry applications are relevant to larger Nassau properties. Local service information describes intercoms for **driveway gates and estate properties**, including systems from Aiphone and DoorKing — https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+
+- The available local pages indicate that Aiphone work may involve **existing analog wiring, IP network infrastructure, door strikes, electric locks, gate operators, tenant handsets, video monitors, entrance panels, and mobile applications**; the pages do not provide a Nassau-specific wiring code or permit determination — https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york — https://www.365securitysolution.com/aiphone-gt-intercom-system-installation-ny.html
+
+- Aiphone GT service is advertised for Nassau communities including **Great Neck, Manhasset, Garden City, Mineola, and Roslyn**, with engineering, migration, wiring, and maintenance listed as part of the service — https://www.365securitysolution.com/aiphone-gt-intercom-system-installation-ny.html
+
+- Commercial intercom providers advertise Aiphone installation and service across Nassau and Suffolk, including scalable **IP video and cloud entry systems** — https://vertexsecurity.com/intercom-systems/
+
+- One provider advertises Aiphone video intercom service throughout Nassau and Suffolk, including installation, repair, and systems paired with mobile applications — https://vertexsecurity.com/security-systems-long-island/intercom/
+
+- A local provider states that it services systems it did not originally install, which is relevant to Nassau buildings with inherited, discontinued, or mixed-brand equipment — https://vertexsecurity.com/security-systems-long-island/intercom/
+
+- A Nassau-specific repair page advertises approximate pricing of **$360–$840 for some single-family video-intercom repairs**, consisting of a stated diagnostic range and possible monitor replacement. This is a provider’s advertised estimate, not an independently verified Nassau market average — https://www.abstractenterprisessecuritysystems.com/intercom-repair-nassau-county
+
+- A New York security company states that older Aiphone, TekTone, Comelit, Lee Dan, and other systems may require compatible replacement parts and that service is available in Nassau subject to scheduling and project scope — https://www.uasecurity.com/
+
+- **HPD violations:** EMPTY. No verified New York City HPD source was found that applies to Nassau County, which is outside New York City’s HPD jurisdiction.
+
+- **311 complaints:** EMPTY. No verified Nassau-specific 311 complaint dataset or complaint concerning Aiphone intercoms was found in the available research.
+
+- **DOB permits:** EMPTY. No verified Nassau County or local-building-department permit record specifically concerning Aiphone intercom installation was found.
+
+- **LPC rules:** EMPTY. No verified Nassau-specific Landmarks Preservation Commission rule concerning Aiphone intercom installation was found. New York City LPC rules were not treated as Nassau rules.
+
+- **Local news:** EMPTY. No verified local-news report specifically concerning Aiphone intercom systems in Nassau was found.
+
+- **Reddit discussions:** EMPTY. No verified Reddit thread specifically asking about Aiphone intercoms in Nassau was found.
+
+- **Quora discussions:** EMPTY. No verified Quora question specifically concerning Aiphone intercoms in Nassau was found.
+
+- **Yelp complaints or praise:** EMPTY. No verified Yelp review specifically discussing Aiphone intercom installation or repair in Nassau was found.
+
+- **Google People Also Ask:** EMPTY. The available research did not capture Google’s live People Also Ask results.
+
+- **Google People Also Search For / related searches:** EMPTY. The available research did not capture Google’s live related-search results.
+
+- **AnswerThePublic-style fan-out:** EMPTY. No verified AnswerThePublic result set was captured.
+
+- **Bing questions:** EMPTY. No verified Bing question results were captured.
+
+- **DuckDuckGo questions:** EMPTY. No verified DuckDuckGo question results were captured.
+
+### Questions people ask — Aiphone Intercom in Nassau
+
+- EMPTY — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp) — No verified question results were captured.
+
+### AI Overview — Aiphone Intercom in Nassau
+
+- **“Aiphone intercom Nassau” AI Overview:** EMPTY. No verified Google AI Overview was captured.
+
+- **“Aiphone intercom cost Nassau” AI Overview:** EMPTY. No verified Google AI Overview or cited claim was captured.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+- https://www.365securitysolution.com/aiphone-gt-intercom-system-installation-ny.html
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-long-island
+- https://vertexsecurity.com/security-systems-long-island/intercom/
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-nassau-county
+- https://770doorswindows.com/intercom-installation-long-island/
+- https://vertexsecurity.com/intercom-systems/
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-long-island-ny
+- https://www.365securitysolution.com/audio-intercom-system.html
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-new-york
+- https://www.uasecurity.com/
