@@ -5,8 +5,8 @@
   "bay-shore": 309.0,
   "bayside": 1.0,
   "briarwood": 524.16,
-  "bronx": 757.96,
-  "brooklyn": 30409.39,
+  "bronx": 4314.52,
+  "brooklyn": 30689.75,
   "centereach": 308.41,
   "congers": 300.28,
   "flushing": 154.5,
@@ -20,7 +20,7 @@
   "westchester": 280.06,
   "white-plains": 2667.4
  },
- "generated": "2026-12-04T08:15:00.000321+00:00",
+ "generated": "2026-12-05T08:14:59.999838+00:00",
  "service": {
   "intercom-repair": 280.36,
   "security-camera-installation": 1.0
