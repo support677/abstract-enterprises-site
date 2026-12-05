@@ -3929,3 +3929,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-05 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-long-island | QUEUED
 2026-12-05 | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-long-island | QUEUED
 2026-12-05 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-hudson-valley | QUEUED
+2026-12-05 | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-suffolk-county | QUEUED

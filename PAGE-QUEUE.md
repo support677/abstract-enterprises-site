@@ -388,7 +388,7 @@ LIVE | security-camera-repair-wyckoff-heights-brooklyn-ny | Security Camera Repa
 # Anwar Nov 11 2026: rebuild every Brooklyn door buzzer repair neighborhood page with keywords/door-buzzer-repair.md (list + neighborhood as geo modifier).
 LIVE | door-buzzer-repair-bath-beach-brooklyn-ny | Door Buzzer Repair | Bath Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-borough-park-brooklyn-ny | Door Buzzer Repair | Borough Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-05T15:36Z factory REBUILD | door-buzzer-repair-cadman-plaza-brooklyn-ny | Door Buzzer Repair | Cadman Plaza, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-cadman-plaza-brooklyn-ny | Door Buzzer Repair | Cadman Plaza, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-05T15:36Z factory REBUILD | door-buzzer-repair-canarsie-brooklyn-ny | Door Buzzer Repair | Canarsie, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-05T15:36Z factory REBUILD | door-buzzer-repair-city-line-brooklyn-ny | Door Buzzer Repair | City Line, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-05T15:36Z factory REBUILD | door-buzzer-repair-clinton-hill-brooklyn-ny | Door Buzzer Repair | Clinton Hill, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -614,7 +614,7 @@ LIVE | avigilon-intercom-staten-island | Avigilon Intercom | Staten Island | up 
 LIVE | avigilon-intercom-long-island | Avigilon Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | avigilon-intercom-hudson-valley | Avigilon Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | avigilon-intercom-nassau-county | Avigilon Intercom | Nassau | up /avigilon-intercom-long-island | (516) 346-5778 | GBP Brooklyn
-BUILDING 2026-12-05T15:36Z factory | avigilon-intercom-suffolk-county | Avigilon Intercom | Suffolk | up /avigilon-intercom-long-island | (631) 407-2884 | GBP Brooklyn
+LIVE | avigilon-intercom-suffolk-county | Avigilon Intercom | Suffolk | up /avigilon-intercom-long-island | (631) 407-2884 | GBP Brooklyn
 TODO | avigilon-intercom-westchester-county | Avigilon Intercom | Westchester | up /avigilon-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
 TODO | avigilon-intercom-rockland-county | Avigilon Intercom | Rockland | up /avigilon-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | avigilon-intercom-orange-county | Avigilon Intercom | Orange | up /avigilon-intercom-hudson-valley | (845) 640-3835 | GBP Bronx

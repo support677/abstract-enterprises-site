@@ -667,3 +667,55 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
 - https://www.telecomny.com/safetech/solutions/cloud-based-access-control.htm
 - https://www.reddit.com/r/accesscontrol/comments/1phe7e7/its_almost_2026_whats_the_best_video_intercom/nsyfexv/
+
+## Suffolk, Suffolk — /avigilon-intercom-suffolk-county (factory research, 2026-12-05)
+
+- A Suffolk County commercial-security integrator describes video intercom applications in **lobbies, medical suites, delivery doors, gates, retail, offices, industrial parks, yards, and seasonal East End properties**, with visitor video, directory calling, door release, and entry logging integrated with access control — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-suffolk-county
+- The same source identifies Suffolk-specific environmental considerations for exterior installations, including **harborfront and East End locations** where marine-rated housings may be appropriate — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-suffolk-county
+- An Avigilon service provider in Holbrook states that Avigilon systems can work with existing **access control, intercom, external alarms, and point-of-sale systems**, relevant to retrofit projects in occupied commercial buildings — https://www.goiwt.com/avigilon/index.htm
+- Avigilon’s H4 Video Intercom is presented for **school main entrances**, allowing operators to communicate with visitors and approve or deny access — https://www.goiwt.com/avigilon/industries/education.htm
+- A Suffolk County doorbell-installation page identifies Avigilon’s **AVI-OP video door entry with integrated access reader** as an option for managed buildings rather than ordinary residential doorbell-only applications — https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-suffolk-county
+- A Suffolk County multifamily-security source describes **garden complexes, condominiums, townhouse communities, co-ops, and multifamily buildings** as local building types where video intercom and analog-to-IP upgrades may be relevant — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county
+- That source says Avigilon is used for higher-specification buildings, including properties with **HUD or federal funding**, and mentions NDAA Section 889 considerations; this is a project-specific procurement issue, not proof that every Suffolk property requires Avigilon — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county
+- A Long Island integrator advertises video-intercom installation, integration, repair, and maintenance for **enterprise and stand-alone systems**, including access control, biometrics, visitor management, parking gates, and perimeter protection, with Suffolk County among its service areas — https://www.thebluebook.com/iProView/800004/intelli-tec-security-services/subcontractors/
+- An additional Suffolk County intercom installer advertises installation services in the county but does not establish that it is an Avigilon-authorized provider — https://vertexsecurity.com/intercom-systems/suffolk-county/
+- A Suffolk County commercial-security page describes Avigilon-class systems alongside Axis and Hanwha, and Avigilon Alta alongside other cloud-access platforms; the page does not provide a Suffolk-specific Avigilon intercom model, price, permit requirement, or completed-project record — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-suffolk-county
+- Search results did not provide verified Suffolk city data specifically linking Avigilon intercom work to **HPD violations, 311 complaints, DOB permits, or LPC rules**. **EMPTY**
+- Search results did not provide a verified Suffolk-specific local-news article about Avigilon intercom installations, failures, disputes, or neighborhood demand. **EMPTY**
+- Search results did not provide a verified Reddit thread specifically asking about Avigilon intercom in Suffolk, Suffolk County, or Long Island. **EMPTY**
+- Search results did not provide a verified Quora question specifically about Avigilon intercom in Suffolk or Suffolk County. **EMPTY**
+- Search results did not provide a verified Yelp complaint or praise specifically naming Avigilon intercom in Suffolk County. **EMPTY**
+- No Suffolk-specific wiring topology, building-code requirement, landmark restriction, permit number, or municipal approval rule for Avigilon intercom was found in the gathered results. **EMPTY**
+
+### Questions people ask — Avigilon Intercom in Suffolk
+
+- **EMPTY** — PAA — source URL unavailable
+- **EMPTY** — PASF / related searches — source URL unavailable
+- **EMPTY** — AnswerThePublic who/what/why/how/cost/can/is/vs questions — source URL unavailable
+- **EMPTY** — Bing — source URL unavailable
+- **EMPTY** — DuckDuckGo — source URL unavailable
+- **EMPTY** — Reddit — source URL unavailable
+- **EMPTY** — Quora — source URL unavailable
+- **EMPTY** — Yelp — source URL unavailable
+
+### AI Overview — Avigilon Intercom in Suffolk
+
+- **EMPTY** — No verified Google AI Overview text or cited source was available in the gathered results for “avigilon intercom Suffolk.”
+- **EMPTY** — No verified Google AI Overview text or cited source was available in the gathered results for “avigilon intercom cost Suffolk.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://www.goiwt.com/avigilon/index.htm
+- https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-suffolk-county
+- https://www.goiwt.com/avigilon/industries/education.htm
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-staten-island
+- https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-suffolk-county
+- https://www.intelli-tec.net/avigilon/
+- https://www.thebluebook.com/iProView/1871192/abstract-enterprises-security-systems/subcontractors/
+- https://www.thebluebook.com/iProView/800004/intelli-tec-security-services/subcontractors/
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-nassau-county
+- https://vertexsecurity.com/intercom-systems/suffolk-county/
