@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-05 03:06 UTC)
+# Blueprint audit (2026-12-05 06:27 UTC)
 
-Checked so far: 3,197 of 3,202 service pages (sweep position 814).
-Pass the full blueprint check: 119. Fail: 3,078.
-Sent back to the factory for a rebuild this run: 20 (capture-camera-installation-brooklyn, capture-camera-installation-hudson-valley, capture-camera-installation-long-island, capture-camera-installation-nyc, cat6-repair-astoria-queens-ny, cat6-repair-bay-ridge-brooklyn-ny, cat6-repair-bronx, cat6-repair-brooklyn, cat6-repair-dutchess-county, cat6-repair-financial-district-manhattan-ny...)
+Checked so far: 3,202 of 3,202 service pages (sweep position 1,114).
+Pass the full blueprint check: 124. Fail: 3,078.
+Sent back to the factory for a rebuild this run: 20 (door-buzzer-installation-gowanus-brooklyn-ny, door-buzzer-installation-gravesend-brooklyn-ny, door-buzzer-installation-greenpoint-brooklyn-ny, door-buzzer-installation-greenwood-heights-brooklyn-ny, door-buzzer-installation-highland-park-brooklyn-ny, door-buzzer-installation-homecrest-brooklyn-ny, door-buzzer-installation-kensington-brooklyn-ny, door-buzzer-installation-madison-brooklyn-ny, door-buzzer-installation-manhattan-beach-brooklyn-ny, door-buzzer-installation-mapleton-brooklyn-ny...)
 
 ## Most common failures
 
