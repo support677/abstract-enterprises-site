@@ -151,6 +151,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 
 2026-12-04 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 6 requested, 9 indexed (door-buzzer-repair park versailles, security-camera-installation-bronx-ny, structured-cabling cadman plaza, structured-cabling-pricing and -manhattan, network-cable-repair ulster/dutchess, apartment-building-security-camera bronx/nassau; URL is on Google), 0 failed, 2715 queued. Requested URLs were Crawled - currently not indexed (tv-installation kingsbridge heights: Discovered - currently not indexed). "Quota Exceeded" on the 7th request (apartment-building-security-camera-installation-nyc, Crawled - currently not indexed), which stays QUEUED; next run starts there. Quota hit earlier than usual (6 instead of ~11) with no other run today in this file.
 
+2026-12-04 evening (scheduled, 04:44-04:52 UTC Dec 5, Claude in Chrome, account /u/1): 5 requested, but all 5 duplicate the run above (access-control locust point; door-buzzer-repair kingsbridge, hunts point, olinville; tv-installation kingsbridge heights) — that run was working the same queue in the same Chrome at the same time and committed at 04:50 UTC, so the two shared one daily allowance (6 + 5 = 11) and no new URL was added tonight. 6 newly marked indexed via the URL Inspection API (cat6-installation bronx/brooklyn/dutchess/hudson valley/long island/manhattan). "Quota Exceeded" on apartment-building-security-camera-installation-nyc and again on orange county (pre-screened not indexed: nyc, orange county, rockland county). Sitemap resubmitted via API (lastSubmitted 2026-12-05T04:44:08Z, 3249 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 2077 unique QUEUED URLs in 5 batches of up to 500: all 200. 2709 queued. Next run starts at apartment-building-security-camera-installation-nyc. ACTION: two request-indexing tasks are firing at the same time; stagger or disable one so they stop splitting the quota.
+
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-11-15 (Anwar): CCTV INSTALLATION HUBS GO FIRST — above every other line in this file. Big gap: 256 CCTV searches, 15,522 impressions, 4 clicks, no CCTV page. The builder adds each cctv-installation-* hub here as QUEUED the moment it ships; the morning Request-indexing run requests these before anything else. Only request a URL that returns 200. -->
@@ -1192,12 +1194,12 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-orange-county | REQUESTED 2026-12-04
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-manhattan | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-bronx | INDEXED 2026-12-04
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-brooklyn | INDEXED 2026-12-04
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-dutchess-county | INDEXED 2026-12-04
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-hudson-valley | INDEXED 2026-12-04
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-long-island | INDEXED 2026-12-04
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-manhattan | INDEXED 2026-12-04
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-nassau-county | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-nyc | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-orange-county | QUEUED
