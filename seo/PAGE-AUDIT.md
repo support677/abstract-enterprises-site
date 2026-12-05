@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-05 15:23 UTC)
+# Blueprint audit (2026-12-05 18:12 UTC)
 
-Checked so far: 3,202 of 3,204 service pages (sweep position 2,314).
+Checked so far: 3,202 of 3,206 service pages (sweep position 2,614).
 Pass the full blueprint check: 124. Fail: 3,078.
-Sent back to the factory for a rebuild this run: 20 (security-camera-installation-kingsbridge-bronx-ny, security-camera-installation-laconia-bronx-ny, security-camera-installation-locust-point-bronx-ny, security-camera-installation-longwood-bronx-ny, security-camera-installation-madison-brooklyn-ny, security-camera-installation-melrose-bronx-ny, security-camera-installation-midwood-brooklyn-ny, security-camera-installation-morris-heights-bronx-ny, security-camera-installation-morris-park-bronx-ny, security-camera-installation-morrisania-bronx-ny...)
+Sent back to the factory for a rebuild this run: 20 (security-camera-repair-ditmas-park-brooklyn-ny, security-camera-repair-downtown-brooklyn-ny, security-camera-repair-dumbo-brooklyn-ny, security-camera-repair-dyker-heights-brooklyn-ny, security-camera-repair-east-flatbush-brooklyn-ny, security-camera-repair-east-new-york-brooklyn-ny, security-camera-repair-east-williamsburg-brooklyn-ny, security-camera-repair-fiske-terrace-brooklyn-ny, security-camera-repair-flatbush-brooklyn-ny, security-camera-repair-flatlands-brooklyn-ny...)
 
 ## Most common failures
 
