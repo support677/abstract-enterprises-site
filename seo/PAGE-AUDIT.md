@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-05 09:24 UTC)
+# Blueprint audit (2026-12-05 12:19 UTC)
 
-Checked so far: 3,202 of 3,202 service pages (sweep position 1,414).
+Checked so far: 3,202 of 3,202 service pages (sweep position 1,714).
 Pass the full blueprint check: 124. Fail: 3,078.
-Sent back to the factory for a rebuild this run: 20 (elevator-access-control-installation-queens, elevator-access-control-installation-rockland-county, elevator-access-control-installation-staten-island, elevator-access-control-installation-suffolk-county, elevator-access-control-installation-ulster-county, elevator-access-control-installation-westchester-county, eufy-camera-installation-brooklyn, eufy-camera-installation-hudson-valley, eufy-camera-installation-long-island, eufy-camera-installation-nyc...)
+Sent back to the factory for a rebuild this run: 12 (geovision-camera-installation-nyc, google-nest-camera-installation-brooklyn, google-nest-camera-installation-hudson-valley, google-nest-camera-installation-long-island, google-nest-camera-installation-nyc, hanwha-camera-installation-brooklyn, hanwha-camera-installation-nyc, intercom-installation-pelham-gardens-bronx-ny, intercom-installation-prospect-heights-brooklyn-ny, intercom-installation-prospect-lefferts-gardens-brooklyn-ny...)
 
 ## Most common failures
 

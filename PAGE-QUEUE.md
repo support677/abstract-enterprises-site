@@ -1256,9 +1256,9 @@ REBUILD | intercom-installation-mott-haven-bronx-ny | Intercom Installation | Mo
 REBUILD | intercom-installation-ocean-hill-brooklyn-ny | Intercom Installation | Ocean Hill, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-park-versailles-bronx-ny | Intercom Installation | Park Versailles, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-pelham-bay-bronx-ny | Intercom Installation | Pelham Bay, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | intercom-installation-pelham-gardens-bronx-ny | Intercom Installation | Pelham Gardens, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | intercom-installation-prospect-heights-brooklyn-ny | Intercom Installation | Prospect Heights, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | intercom-installation-remsen-village-brooklyn-ny | Intercom Installation | Remsen Village, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-pelham-gardens-bronx-ny | Intercom Installation | Pelham Gardens, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | intercom-installation-prospect-heights-brooklyn-ny | Intercom Installation | Prospect Heights, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-remsen-village-brooklyn-ny | Intercom Installation | Remsen Village, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | intercom-installation-soundview-bronx-ny | Intercom Installation | Soundview, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | intercom-installation-south-williamsburg-brooklyn-ny | Intercom Installation | South Williamsburg, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | intercom-installation-starrett-city-brooklyn-ny | Intercom Installation | Starrett City, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -1577,8 +1577,8 @@ REBUILD | intercom-installation-longwood-bronx-ny | Intercom Installation | Long
 REBUILD | intercom-installation-mount-eden-bronx-ny | Intercom Installation | Mount Eden, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-new-utrecht-brooklyn-ny | Intercom Installation | New Utrecht, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-pelham-parkway-bronx-ny | Intercom Installation | Pelham Parkway, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | intercom-installation-prospect-lefferts-gardens-brooklyn-ny | Intercom Installation | Prospect Lefferts Gardens, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | intercom-installation-prospect-park-south-brooklyn-ny | Intercom Installation | Prospect Park South, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-prospect-lefferts-gardens-brooklyn-ny | Intercom Installation | Prospect Lefferts Gardens, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-prospect-park-south-brooklyn-ny | Intercom Installation | Prospect Park South, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-riverdale-bronx-ny | Intercom Installation | Riverdale, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | intercom-installation-sea-gate-brooklyn-ny | Intercom Installation | Sea Gate, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | intercom-installation-south-slope-brooklyn-ny | Intercom Installation | South Slope, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -1742,16 +1742,16 @@ REBUILD | reolink-camera-installation-hudson-valley | Reolink Camera Installatio
 REBUILD | ring-camera-installation-nyc | Ring Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | ring-camera-installation-long-island | Ring Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | ring-camera-installation-hudson-valley | Ring Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | google-nest-camera-installation-nyc | Google Nest Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | google-nest-camera-installation-long-island | Google Nest Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | google-nest-camera-installation-hudson-valley | Google Nest Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | google-nest-camera-installation-nyc | Google Nest Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | google-nest-camera-installation-long-island | Google Nest Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | google-nest-camera-installation-hudson-valley | Google Nest Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 REBUILD | arlo-camera-installation-nyc | Arlo Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | arlo-camera-installation-long-island | Arlo Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | arlo-camera-installation-hudson-valley | Arlo Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 REBUILD | eufy-camera-installation-nyc | eufy Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | eufy-camera-installation-long-island | eufy Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | eufy-camera-installation-hudson-valley | eufy Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | hanwha-camera-installation-nyc | Hanwha Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | hanwha-camera-installation-nyc | Hanwha Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | hanwha-camera-installation-long-island | Hanwha Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | hanwha-camera-installation-hudson-valley | Hanwha Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | axis-camera-installation-nyc | Axis Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -1802,7 +1802,7 @@ TODO | eyemax-camera-installation-hudson-valley | Eyemax Camera Installation | H
 REBUILD | first-alert-camera-installation-nyc | First Alert Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | first-alert-camera-installation-long-island | First Alert Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | first-alert-camera-installation-hudson-valley | First Alert Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | geovision-camera-installation-nyc | GeoVision Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | geovision-camera-installation-nyc | GeoVision Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | geovision-camera-installation-long-island | GeoVision Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | geovision-camera-installation-hudson-valley | GeoVision Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | gw-security-camera-installation-nyc | GW Security Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -1848,7 +1848,7 @@ TODO | ring-camera-installation-putnam-county | Ring Camera Installation | Putna
 TODO | ring-camera-installation-dutchess-county | Ring Camera Installation | Dutchess | up /ring-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | ring-camera-installation-ulster-county | Ring Camera Installation | Ulster | up /ring-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | google-nest-camera-installation-manhattan | Google Nest Camera Installation | Manhattan | up /google-nest-camera-installation-nyc | (929) 560-0737 | GBP Bronx
-LIVE | google-nest-camera-installation-brooklyn | Google Nest Camera Installation | Brooklyn | up /google-nest-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | google-nest-camera-installation-brooklyn | Google Nest Camera Installation | Brooklyn | up /google-nest-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | google-nest-camera-installation-queens | Google Nest Camera Installation | Queens | up /google-nest-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 TODO | google-nest-camera-installation-bronx | Google Nest Camera Installation | Bronx | up /google-nest-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | google-nest-camera-installation-staten-island | Google Nest Camera Installation | Staten Island | up /google-nest-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
@@ -1887,7 +1887,7 @@ TODO | eufy-camera-installation-putnam-county | eufy Camera Installation | Putna
 TODO | eufy-camera-installation-dutchess-county | eufy Camera Installation | Dutchess | up /eufy-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | eufy-camera-installation-ulster-county | eufy Camera Installation | Ulster | up /eufy-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | hanwha-camera-installation-manhattan | Hanwha Camera Installation | Manhattan | up /hanwha-camera-installation-nyc | (929) 560-0737 | GBP Bronx
-LIVE | hanwha-camera-installation-brooklyn | Hanwha Camera Installation | Brooklyn | up /hanwha-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | hanwha-camera-installation-brooklyn | Hanwha Camera Installation | Brooklyn | up /hanwha-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | hanwha-camera-installation-queens | Hanwha Camera Installation | Queens | up /hanwha-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 TODO | hanwha-camera-installation-bronx | Hanwha Camera Installation | Bronx | up /hanwha-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | hanwha-camera-installation-staten-island | Hanwha Camera Installation | Staten Island | up /hanwha-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
