@@ -1,3 +1,4 @@
 # Guides site (support677.github.io/nyc-security-guides) - daily sitemap + IndexNow from Render
 2026-12-03 | sitemap submitted; IndexNow 314 URLs (403)
 2026-12-04 | sitemap submitted; IndexNow 314 URLs (403)
+2026-12-05 | sitemap submitted; IndexNow 317 URLs (403)
