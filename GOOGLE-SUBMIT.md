@@ -149,6 +149,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 
 2026-11-30 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 10 requested, 37 indexed (all 16 tv-mounting-prices pages, 9 intercom-repair county pages, access-control westchester/norwood/allerton/bronx-river/schuylerville, door-buzzer-installation-nyc, door-buzzer-repair fordham heights, network-cable-repair bushwick/midwood/williamsburg, services, tv-installation starrett city; URL is on Google), 0 failed, 2676 queued. The main queue is now empty; requests continued into BACKLOG (areas, intercom-repair-nassau-county, fire-alarm crotona park east). melrose and intercom nassau returned "Oops! Something went wrong" once and succeeded on retry; areas' first click closed the live-test dialog with no result and succeeded on retry. "Quota Exceeded" on the 11th request (access-control-installation-locust-point-bronx-ny, not on Google), which stays QUEUED; next run starts there.
 
+2026-12-04 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 6 requested, 9 indexed (door-buzzer-repair park versailles, security-camera-installation-bronx-ny, structured-cabling cadman plaza, structured-cabling-pricing and -manhattan, network-cable-repair ulster/dutchess, apartment-building-security-camera bronx/nassau; URL is on Google), 0 failed, 2715 queued. Requested URLs were Crawled - currently not indexed (tv-installation kingsbridge heights: Discovered - currently not indexed). "Quota Exceeded" on the 7th request (apartment-building-security-camera-installation-nyc, Crawled - currently not indexed), which stays QUEUED; next run starts there. Quota hit earlier than usual (6 instead of ~11) with no other run today in this file.
+
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-11-15 (Anwar): CCTV INSTALLATION HUBS GO FIRST — above every other line in this file. Big gap: 256 CCTV searches, 15,522 impressions, 4 clicks, no CCTV page. The builder adds each cctv-installation-* hub here as QUEUED the moment it ships; the morning Request-indexing run requests these before anything else. Only request a URL that returns 200. -->
@@ -1173,22 +1175,22 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-10-01 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-allerton-bronx-ny | INDEXED 2026-11-30
 2026-10-01 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bronx-river-bronx-ny | INDEXED 2026-11-30
 2026-10-01 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-schuylerville-bronx-ny | INDEXED 2026-11-30
-2026-10-01 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-locust-point-bronx-ny | QUEUED
-2026-10-01 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-kingsbridge-bronx-ny | QUEUED
-2026-10-01 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-hunts-point-bronx-ny | QUEUED
-2026-10-01 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-olinville-bronx-ny | QUEUED
-2026-10-01 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-park-versailles-bronx-ny | QUEUED
-2026-10-01 | https://www.abstractenterprisessecuritysystems.com/tv-installation-kingsbridge-heights-bronx-ny | QUEUED
-2026-10-01 | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny | QUEUED
-2026-10-01 | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-cadman-plaza-brooklyn-ny | QUEUED
-2026-10-01 | https://www.abstractenterprisessecuritysystems.com/structured-cabling-pricing-manhattan | QUEUED
-2026-10-01 | https://www.abstractenterprisessecuritysystems.com/structured-cabling-pricing | QUEUED
-2026-09-04 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-ulster-county | QUEUED
-2026-09-04 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county | QUEUED
+2026-10-01 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-locust-point-bronx-ny | REQUESTED 2026-12-04
+2026-10-01 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-kingsbridge-bronx-ny | REQUESTED 2026-12-04
+2026-10-01 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-hunts-point-bronx-ny | REQUESTED 2026-12-04
+2026-10-01 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-olinville-bronx-ny | REQUESTED 2026-12-04
+2026-10-01 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-park-versailles-bronx-ny | INDEXED 2026-12-04
+2026-10-01 | https://www.abstractenterprisessecuritysystems.com/tv-installation-kingsbridge-heights-bronx-ny | REQUESTED 2026-12-04
+2026-10-01 | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny | INDEXED 2026-12-04
+2026-10-01 | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-cadman-plaza-brooklyn-ny | INDEXED 2026-12-04
+2026-10-01 | https://www.abstractenterprisessecuritysystems.com/structured-cabling-pricing-manhattan | INDEXED 2026-12-04
+2026-10-01 | https://www.abstractenterprisessecuritysystems.com/structured-cabling-pricing | INDEXED 2026-12-04
+2026-09-04 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-ulster-county | INDEXED 2026-12-04
+2026-09-04 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-dutchess-county | INDEXED 2026-12-04
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-bronx | INDEXED 2026-12-04
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county | INDEXED 2026-12-04
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-orange-county | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-orange-county | REQUESTED 2026-12-04
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-rockland-county | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-bronx | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-brooklyn | QUEUED
