@@ -1,20 +1,20 @@
-# Blueprint audit (2026-12-04 21:21 UTC)
+# Blueprint audit (2026-12-05 00:23 UTC)
 
-Checked so far: 3,192 of 3,201 service pages (sweep position 214).
-Pass the full blueprint check: 110. Fail: 3,082.
-Sent back to the factory for a rebuild this run: 0
+Checked so far: 3,195 of 3,202 service pages (sweep position 514).
+Pass the full blueprint check: 117. Fail: 3,078.
+Sent back to the factory for a rebuild this run: 20 (alarm-installation-clinton-hill-brooklyn-ny, alarm-installation-columbia-street-waterfront-brooklyn-ny, alarm-installation-dyker-heights-brooklyn-ny, alarm-installation-east-flatbush-brooklyn-ny, alarm-installation-east-new-york-brooklyn-ny, alarm-installation-east-williamsburg-brooklyn-ny, alarm-installation-fiske-terrace-brooklyn-ny, alarm-installation-flatbush-brooklyn-ny, alarm-installation-flatlands-brooklyn-ny, alarm-installation-fort-greene-brooklyn-ny...)
 
 ## Most common failures
 
-- 2,934 pages: missing <meta> twitter:image
-- 2,932 pages: no visible X date
-- 2,866 pages: missing <meta> twitter:description
-- 2,866 pages: missing <meta> twitter:title
-- 2,850 pages: missing <meta> twitter:card
-- 2,492 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
-- 2,486 pages: schema AggregateRating is not ratingValue N / reviewCount N
-- 2,476 pages: rating N / N not shown in visible text
-- 2,002 pages: missing <meta> og:description
+- 2,932 pages: missing <meta> twitter:image
+- 2,930 pages: no visible X date
+- 2,864 pages: missing <meta> twitter:description
+- 2,864 pages: missing <meta> twitter:title
+- 2,848 pages: missing <meta> twitter:card
+- 2,490 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
+- 2,484 pages: schema AggregateRating is not ratingValue N / reviewCount N
+- 2,474 pages: rating N / N not shown in visible text
+- 2,000 pages: missing <meta> og:description
 - 1,802 pages: rendered word count N (required N-N)
 - 1,793 pages: N figure images (exactly N required)
 - 1,761 pages: no dateModified in schema
@@ -22,7 +22,7 @@ Sent back to the factory for a rebuild this run: 0
 - 1,549 pages: missing <meta> og:type
 - 1,544 pages: no visible FAQ (.faq-question / .faq-answer)
 - 1,511 pages: no HowTo schema
-- 1,487 pages: Service schema: no offers (Offer with the area's starting price)
+- 1,485 pages: Service schema: no offers (Offer with the area's starting price)
 - 1,464 pages: no BreadcrumbList schema
 - 1,450 pages: N /api/contact forms (hero + detail required)
 - 1,392 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 0
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,691) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,685) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny

@@ -1074,25 +1074,25 @@ LIVE REBUILD | alarm-installation-coney-island-brooklyn-ny | Alarm Installation 
 LIVE REBUILD | alarm-installation-crown-heights-brooklyn-ny | Alarm Installation | Crown Heights, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | alarm-installation-cypress-hills-brooklyn-ny | Alarm Installation | Cypress Hills, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | alarm-installation-downtown-brooklyn-ny | Alarm Installation | Downtown, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-dyker-heights-brooklyn-ny | Alarm Installation | Dyker Heights, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-fiske-terrace-brooklyn-ny | Alarm Installation | Fiske Terrace, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-flatbush-brooklyn-ny | Alarm Installation | Flatbush, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-fort-greene-brooklyn-ny | Alarm Installation | Fort Greene, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-fort-hamilton-brooklyn-ny | Alarm Installation | Fort Hamilton, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-fulton-ferry-brooklyn-ny | Alarm Installation | Fulton Ferry, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-gerritsen-beach-brooklyn-ny | Alarm Installation | Gerritsen Beach, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-gowanus-brooklyn-ny | Alarm Installation | Gowanus, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-gravesend-brooklyn-ny | Alarm Installation | Gravesend, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-greenwood-heights-brooklyn-ny | Alarm Installation | Greenwood Heights, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-highland-park-brooklyn-ny | Alarm Installation | Highland Park, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-homecrest-brooklyn-ny | Alarm Installation | Homecrest, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-dyker-heights-brooklyn-ny | Alarm Installation | Dyker Heights, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-fiske-terrace-brooklyn-ny | Alarm Installation | Fiske Terrace, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-flatbush-brooklyn-ny | Alarm Installation | Flatbush, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-fort-greene-brooklyn-ny | Alarm Installation | Fort Greene, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-fort-hamilton-brooklyn-ny | Alarm Installation | Fort Hamilton, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-fulton-ferry-brooklyn-ny | Alarm Installation | Fulton Ferry, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-gerritsen-beach-brooklyn-ny | Alarm Installation | Gerritsen Beach, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-gowanus-brooklyn-ny | Alarm Installation | Gowanus, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-gravesend-brooklyn-ny | Alarm Installation | Gravesend, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-greenwood-heights-brooklyn-ny | Alarm Installation | Greenwood Heights, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-highland-park-brooklyn-ny | Alarm Installation | Highland Park, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-homecrest-brooklyn-ny | Alarm Installation | Homecrest, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | alarm-installation-kensington-brooklyn-ny | Alarm Installation | Kensington, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | alarm-installation-locust-point-bronx-ny | Alarm Installation | Locust Point, Bronx | up /alarm-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE REBUILD | alarm-installation-madison-brooklyn-ny | Alarm Installation | Madison, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | alarm-installation-manhattan-beach-brooklyn-ny | Alarm Installation | Manhattan Beach, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | alarm-installation-mapleton-brooklyn-ny | Alarm Installation | Mapleton, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | alarm-installation-marine-park-brooklyn-ny | Alarm Installation | Marine Park, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-new-lots-brooklyn-ny | Alarm Installation | New Lots, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-new-lots-brooklyn-ny | Alarm Installation | New Lots, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | alarm-installation-ocean-hill-brooklyn-ny | Alarm Installation | Ocean Hill, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | alarm-installation-ocean-parkway-brooklyn-ny | Alarm Installation | Ocean Parkway, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | alarm-installation-park-slope-brooklyn-ny | Alarm Installation | Park Slope, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
@@ -1462,14 +1462,14 @@ REBUILD | alarm-installation-bergen-beach-brooklyn-ny | Alarm Installation | Ber
 REBUILD | alarm-installation-beverley-square-brooklyn-ny | Alarm Installation | Beverley Square, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | alarm-installation-brooklyn-chinatown-brooklyn-ny | Alarm Installation | Brooklyn Chinatown, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | alarm-installation-city-line-brooklyn-ny | Alarm Installation | City Line, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-clinton-hill-brooklyn-ny | Alarm Installation | Clinton Hill, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-columbia-street-waterfront-brooklyn-ny | Alarm Installation | Columbia Street Waterfront, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-east-flatbush-brooklyn-ny | Alarm Installation | East Flatbush, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-east-new-york-brooklyn-ny | Alarm Installation | East New York, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-clinton-hill-brooklyn-ny | Alarm Installation | Clinton Hill, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-columbia-street-waterfront-brooklyn-ny | Alarm Installation | Columbia Street Waterfront, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-east-flatbush-brooklyn-ny | Alarm Installation | East Flatbush, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-east-new-york-brooklyn-ny | Alarm Installation | East New York, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | alarm-installation-east-tremont-bronx-ny | Alarm Installation | East Tremont, Bronx | up /alarm-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | alarm-installation-east-williamsburg-brooklyn-ny | Alarm Installation | East Williamsburg, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-flatlands-brooklyn-ny | Alarm Installation | Flatlands, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-midwood-brooklyn-ny | Alarm Installation | Midwood, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-east-williamsburg-brooklyn-ny | Alarm Installation | East Williamsburg, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-flatlands-brooklyn-ny | Alarm Installation | Flatlands, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-midwood-brooklyn-ny | Alarm Installation | Midwood, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | alarm-installation-new-utrecht-brooklyn-ny | Alarm Installation | New Utrecht, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | alarm-installation-prospect-lefferts-gardens-brooklyn-ny | Alarm Installation | Prospect Lefferts Gardens, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | alarm-installation-sheepshead-bay-brooklyn-ny | Alarm Installation | Sheepshead Bay, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
