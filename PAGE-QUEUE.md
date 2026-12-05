@@ -595,7 +595,7 @@ LIVE | akuvox-intercom-brooklyn | Akuvox Intercom | Brooklyn | up /akuvox-interc
 LIVE | akuvox-intercom-queens | Akuvox Intercom | Queens | up /akuvox-intercom-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | akuvox-intercom-bronx | Akuvox Intercom | Bronx | up /akuvox-intercom-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | akuvox-intercom-staten-island | Akuvox Intercom | Staten Island | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-05T18:18Z max-daily | akuvox-intercom-long-island | Akuvox Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+LIVE | akuvox-intercom-long-island | Akuvox Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-05T18:18Z max-daily | akuvox-intercom-hudson-valley | Akuvox Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | akuvox-intercom-nassau-county | Akuvox Intercom | Nassau | up /akuvox-intercom-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | akuvox-intercom-suffolk-county | Akuvox Intercom | Suffolk | up /akuvox-intercom-long-island | (631) 407-2884 | GBP Brooklyn
