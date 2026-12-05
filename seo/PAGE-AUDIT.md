@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-05 12:19 UTC)
+# Blueprint audit (2026-12-05 14:10 UTC)
 
-Checked so far: 3,202 of 3,202 service pages (sweep position 1,714).
+Checked so far: 3,202 of 3,202 service pages (sweep position 2,014).
 Pass the full blueprint check: 124. Fail: 3,078.
-Sent back to the factory for a rebuild this run: 12 (geovision-camera-installation-nyc, google-nest-camera-installation-brooklyn, google-nest-camera-installation-hudson-valley, google-nest-camera-installation-long-island, google-nest-camera-installation-nyc, hanwha-camera-installation-brooklyn, hanwha-camera-installation-nyc, intercom-installation-pelham-gardens-bronx-ny, intercom-installation-prospect-heights-brooklyn-ny, intercom-installation-prospect-lefferts-gardens-brooklyn-ny...)
+Sent back to the factory for a rebuild this run: 12 (intercom-installation-sea-gate-brooklyn-ny, intercom-installation-soundview-bronx-ny, intercom-installation-south-slope-brooklyn-ny, intercom-installation-south-williamsburg-brooklyn-ny, intercom-installation-starrett-city-brooklyn-ny, intercom-installation-stuyvesant-heights-brooklyn-ny, intercom-installation-sunset-park-brooklyn-ny, intercom-installation-the-hub-bronx-ny, intercom-installation-weeksville-brooklyn-ny, intercom-installation-williamsburg-brooklyn-ny...)
 
 ## Most common failures
 
