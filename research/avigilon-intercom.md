@@ -741,3 +741,122 @@ Sources:
 - Hudson City School District $8.345M 2025 capital project: replacing 21 exterior doors and renovating interior fire door hardware — https://www.hudsoncsd.org/departments-programs/facilities/2025-capital-project-energy-performance-contract/
 - Superintendent capital project update (Mar 2026): "Secure daytime entrance with gate, camera, and intercom" — https://go.boarddocs.com/ny/pvufsd/Board.nsf/files/DS9TH777674E/$file/Supt.%20Update%20on%20Capital%20Project%203.17.26.pdf
 - PAA / Reddit / AI Overview for "avigilon intercom hudson valley": EMPTY (not captured this run)
+
+## Westchester, Westchester — /avigilon-intercom-westchester-county (factory research, 2026-12-05)
+
+- Avigilon-related commercial security offerings identified for Westchester include Avigilon video systems and Avigilon Alta access-control platforms; the available result describes applications across corporate, government-adjacent, and commercial properties. — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-westchester
+- A local Westchester intercom-installation result identifies **apartment buildings, houses, and buildings requiring smartphone, handset, or IP-based entry systems** as relevant service contexts, but it does not specifically document an Avigilon intercom deployment. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- A Westchester video-intercom installer describes residential installations using a camera at the entrance and either an indoor screen or mobile application. — https://www.yonkerstech.com/videointercom
+- A Westchester commercial-security provider advertises commercial door, intercom, access-control, fire-rated-door, storefront-security, and hardware work across the county. — https://www.parkercustomsecurity.com/westchester-county
+- Avigilon Alta, 2N, and integrated visitor-management systems are listed by a regional electronic-security company; the result states that these systems can integrate with Avigilon Alta, Avigilon Unity, LenelS2, AMAG, and Genetec platforms. — https://www.wesnyc.com/services
+- A regional Avigilon dealer advertises design, installation, and support for Avigilon video and access control in the New York/New Jersey area. The result does not establish a Westchester-specific project. — https://www.paxsecurity.com/brands/avigilon
+- The available results do not provide verified Westchester-specific information about HPD violations, 311 complaints, DOB permits, or LPC rules bearing directly on Avigilon intercom installations. **EMPTY**
+- The available results do not provide verified local news reports or Reddit discussions specifically about Avigilon intercom in Westchester. **EMPTY**
+- The available results do not identify specific Westchester businesses or blocks where Avigilon intercom is documented as installed. **EMPTY**
+- The available results do not establish Westchester-specific wiring conditions, building-by-building retrofit constraints, permit requirements, or landmark-preservation rules for Avigilon intercom. **EMPTY**
+- No verified Westchester-specific Avigilon intercom pricing was found. A Bronx service-page result states that an existing-system service call begins at $250, but that is not Westchester pricing and should not be presented as a Westchester quote. — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-bronx
+- No verified Google People Also Ask results, People Also Search For results, or related-search results were captured. **EMPTY**
+- No verified AnswerThePublic-style results were captured. **EMPTY**
+- No verified Bing question results were captured. **EMPTY**
+- No verified DuckDuckGo question results were captured. **EMPTY**
+- No verified Reddit threads were captured in r/Westchester, r/AskNYC, r/homesecurity, or r/longisland. **EMPTY**
+- No verified Quora questions were captured. **EMPTY**
+- No verified Yelp complaints or praise concerning Avigilon intercom or comparable nearby services were captured. **EMPTY**
+
+### Questions people ask — Avigilon Intercom in Westchester
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+
+### AI Overview — Avigilon Intercom in Westchester
+
+- EMPTY — no verified Google AI Overview result was captured for “avigilon intercom Westchester.”
+- EMPTY — no verified Google AI Overview result was captured for “avigilon intercom cost Westchester.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-westchester
+- https://www.paxsecurity.com/brands/avigilon
+- https://www.wesnyc.com/services
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-bronx
+- https://www.yonkerstech.com/videointercom
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-county-ny
+- https://nyitservice.com/intercom-systems/
+- https://www.parkercustomsecurity.com/westchester-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-orange-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-westchester
+
+## Rockland, Rockland — /avigilon-intercom-rockland-county (factory research, 2026-12-05)
+
+- Avigilon’s **Intercom Touch** is a smart video-intercom product intended for controlled entry; Avigilon directs buyers to contact its team for purchasing. — https://www.avigilon.com/access-control/intercom-touch
+
+- A Rockland County intercom-installation provider describes service coverage for **video intercom, wireless intercom, apartment intercom, building intercom, and smart-building entry systems**. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+
+- A Rockland commercial-security page identifies access-control platforms including **Avigilon Alta**, alongside readers and controllers from other manufacturers. This supports an angle involving commercial buildings, offices, and managed entry rather than only residential doorbells. — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-rockland
+
+- A Rockland County apartment-security page identifies Avigilon among the compliant product lines considered for buildings with **HUD, Section 8, public-housing, or other federal funding**, where federal procurement restrictions may affect product selection. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-rockland-county
+
+- A Rockland County doorbell-camera page specifically lists **Avigilon AVI-OP video door entry with an integrated access reader**. — https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-rockland-county
+
+- A New York City Avigilon-intercom page describes typical retrofit situations as replacing a **worn-out buzzer or telephone-entry panel** in office buildings, mixed-use properties, rental buildings, co-ops, and commercial sites. These building types are relevant to a Rockland County service page, but the cited page is not Rockland-specific. — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-nyc
+
+- The available search results did not provide Rockland-specific details about existing Avigilon intercom wiring, door stations, handset systems, riser conditions, elevator integration, tenant directories, or network architecture. — EMPTY
+
+- The available search results did not provide Rockland city or county **HPD violations, 311 complaints, DOB permits, or LPC rules** specifically tied to Avigilon intercom work. — EMPTY
+
+- The available search results did not provide local Rockland news reports or Reddit discussions specifically about Avigilon intercom systems, failed entry panels, or Avigilon-related access-control projects. — EMPTY
+
+- The available search results did not identify specific Rockland businesses, apartment complexes, commercial blocks, or landmarks where Avigilon intercom service is documented. — EMPTY
+
+- The available search results identify an authorized Avigilon integrator serving NYC and Long Island, but do not establish Rockland County authorization or a Rockland-specific installation. — https://www.intelli-tec.net/avigilon/
+
+- Avigilon’s product page does not state a public installation price for Intercom Touch; it instructs prospective buyers to contact Avigilon. — https://www.avigilon.com/access-control/intercom-touch
+
+### Questions people ask — Avigilon Intercom in Rockland
+
+- EMPTY — PAA — EMPTY
+
+- EMPTY — PASF — EMPTY
+
+- EMPTY — AnswerThePublic — EMPTY
+
+- EMPTY — Bing — EMPTY
+
+- EMPTY — DuckDuckGo — EMPTY
+
+- EMPTY — Reddit — EMPTY
+
+- EMPTY — Quora — EMPTY
+
+- EMPTY — Yelp — EMPTY
+
+### AI Overview — Avigilon Intercom in Rockland
+
+- EMPTY — no verifiable Google AI Overview result or cited AI Overview source was available in the gathered search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-rockland
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-long-island
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county
+- https://www.avigilon.com/access-control/intercom-touch
+- https://www.intelli-tec.net/avigilon/
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-nyc
