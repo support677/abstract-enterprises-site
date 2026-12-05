@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-05 06:27 UTC)
+# Blueprint audit (2026-12-05 09:24 UTC)
 
-Checked so far: 3,202 of 3,202 service pages (sweep position 1,114).
+Checked so far: 3,202 of 3,202 service pages (sweep position 1,414).
 Pass the full blueprint check: 124. Fail: 3,078.
-Sent back to the factory for a rebuild this run: 20 (door-buzzer-installation-gowanus-brooklyn-ny, door-buzzer-installation-gravesend-brooklyn-ny, door-buzzer-installation-greenpoint-brooklyn-ny, door-buzzer-installation-greenwood-heights-brooklyn-ny, door-buzzer-installation-highland-park-brooklyn-ny, door-buzzer-installation-homecrest-brooklyn-ny, door-buzzer-installation-kensington-brooklyn-ny, door-buzzer-installation-madison-brooklyn-ny, door-buzzer-installation-manhattan-beach-brooklyn-ny, door-buzzer-installation-mapleton-brooklyn-ny...)
+Sent back to the factory for a rebuild this run: 20 (elevator-access-control-installation-queens, elevator-access-control-installation-rockland-county, elevator-access-control-installation-staten-island, elevator-access-control-installation-suffolk-county, elevator-access-control-installation-ulster-county, elevator-access-control-installation-westchester-county, eufy-camera-installation-brooklyn, eufy-camera-installation-hudson-valley, eufy-camera-installation-long-island, eufy-camera-installation-nyc...)
 
 ## Most common failures
 
