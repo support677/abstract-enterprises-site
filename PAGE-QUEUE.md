@@ -583,7 +583,7 @@ LIVE | aiphone-intercom-long-island | Aiphone Intercom | Long Island hub | up / 
 LIVE | aiphone-intercom-hudson-valley | Aiphone Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 BUILDING 2026-12-05T18:13Z factory | aiphone-intercom-nassau-county | Aiphone Intercom | Nassau | up /aiphone-intercom-long-island | (516) 346-5778 | GBP Brooklyn
 BUILDING 2026-12-05T18:13Z factory | aiphone-intercom-suffolk-county | Aiphone Intercom | Suffolk | up /aiphone-intercom-long-island | (631) 407-2884 | GBP Brooklyn
-BUILDING 2026-12-05T18:13Z factory | aiphone-intercom-westchester-county | Aiphone Intercom | Westchester | up /aiphone-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
+LIVE | aiphone-intercom-westchester-county | Aiphone Intercom | Westchester | up /aiphone-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
 BUILDING 2026-12-05T18:13Z factory | aiphone-intercom-rockland-county | Aiphone Intercom | Rockland | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-05T18:13Z factory | aiphone-intercom-orange-county | Aiphone Intercom | Orange | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-05T18:13Z factory | aiphone-intercom-putnam-county | Aiphone Intercom | Putnam | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
