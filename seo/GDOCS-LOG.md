@@ -133,3 +133,4 @@ Date | Page | Doc URL | Site page
 2026-12-05 | Smart Lock Installation Long Island | https://docs.google.com/document/d/1tt2i8MabqR-CmBK8g8f2LMl3uN7TDyFI2gWf3-9z4cY/edit | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-long-island
 2026-12-05 | Smart Lock Installation Hudson Valley | https://docs.google.com/document/d/1p6onvcc2cLT1d1yYMzqVOj8s18ACVB1RuAMyycbamMc/edit | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-hudson-valley
 2026-12-05 | Fiber Optic Installation Hudson Valley NY | https://docs.google.com/document/d/1fJu4aC_KDlu0YET9Zazw2w2YYRGxf5kyoY--Ormlqcw/edit | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-hudson-valley
+# 2026-12-05: (off-site task): no extra docs - today's 6-doc batch was already built by the page-factory run (see OFFSITE-RUNS.md). Link sharing still refused by the Drive connector.
