@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-05 06:48 UTC)
+# Waiting on Anwar (2026-12-05 09:44 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -32,6 +32,7 @@ honeywell-camera-installation | keyword list + photos | 16
 gw-security-camera-installation | keyword list + photos | 16
 first-alert-camera-installation | keyword list | 16
 eyemax-camera-installation | keyword list + photos | 16
+eufy-camera-installation | keyword list | 16
 ens-security-camera-installation | keyword list + photos | 16
 digital-watchdog-camera-installation | keyword list + photos | 16
 d-link-camera-installation | keyword list + photos | 16
@@ -51,7 +52,7 @@ geovision-camera-installation | keyword list | 15
 burglar-alarm-installation | photos | 15
 hanwha-camera-installation | keyword list | 14
 google-nest-camera-installation | keyword list | 12
-eufy-camera-installation | keyword list | 12
+fiber-optic-installation | keyword list | 10
 security-camera-repair | keyword list | 7
 home-automation-installation | keyword list + photos | 4
 intercom-repair | keyword list | 1
