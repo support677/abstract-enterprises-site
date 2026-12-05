@@ -587,16 +587,16 @@ BUILDING 2026-12-05T18:13Z factory | aiphone-intercom-westchester-county | Aipho
 BUILDING 2026-12-05T18:13Z factory | aiphone-intercom-rockland-county | Aiphone Intercom | Rockland | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-05T18:13Z factory | aiphone-intercom-orange-county | Aiphone Intercom | Orange | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-05T18:13Z factory | aiphone-intercom-putnam-county | Aiphone Intercom | Putnam | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | aiphone-intercom-dutchess-county | Aiphone Intercom | Dutchess | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | aiphone-intercom-ulster-county | Aiphone Intercom | Ulster | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+BUILDING 2026-12-05T18:18Z max-daily | aiphone-intercom-dutchess-county | Aiphone Intercom | Dutchess | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+BUILDING 2026-12-05T18:18Z max-daily | aiphone-intercom-ulster-county | Aiphone Intercom | Ulster | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | akuvox-intercom-nyc | Akuvox Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | akuvox-intercom-manhattan | Akuvox Intercom | Manhattan | up /akuvox-intercom-nyc | (929) 560-0737 | GBP Bronx
 LIVE | akuvox-intercom-brooklyn | Akuvox Intercom | Brooklyn | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | akuvox-intercom-queens | Akuvox Intercom | Queens | up /akuvox-intercom-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | akuvox-intercom-bronx | Akuvox Intercom | Bronx | up /akuvox-intercom-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | akuvox-intercom-staten-island | Akuvox Intercom | Staten Island | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
-TODO | akuvox-intercom-long-island | Akuvox Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | akuvox-intercom-hudson-valley | Akuvox Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+BUILDING 2026-12-05T18:18Z max-daily | akuvox-intercom-long-island | Akuvox Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+BUILDING 2026-12-05T18:18Z max-daily | akuvox-intercom-hudson-valley | Akuvox Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | akuvox-intercom-nassau-county | Akuvox Intercom | Nassau | up /akuvox-intercom-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | akuvox-intercom-suffolk-county | Akuvox Intercom | Suffolk | up /akuvox-intercom-long-island | (631) 407-2884 | GBP Brooklyn
 TODO | akuvox-intercom-westchester-county | Akuvox Intercom | Westchester | up /akuvox-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
@@ -612,7 +612,7 @@ LIVE | avigilon-intercom-queens | Avigilon Intercom | Queens | up /avigilon-inte
 LIVE | avigilon-intercom-bronx | Avigilon Intercom | Bronx | up /avigilon-intercom-nyc | (646) 490-0629 | GBP Bronx
 LIVE | avigilon-intercom-staten-island | Avigilon Intercom | Staten Island | up /avigilon-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | avigilon-intercom-long-island | Avigilon Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | avigilon-intercom-hudson-valley | Avigilon Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+BUILDING 2026-12-05T18:18Z max-daily | avigilon-intercom-hudson-valley | Avigilon Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | avigilon-intercom-nassau-county | Avigilon Intercom | Nassau | up /avigilon-intercom-long-island | (516) 346-5778 | GBP Brooklyn
 LIVE | avigilon-intercom-suffolk-county | Avigilon Intercom | Suffolk | up /avigilon-intercom-long-island | (631) 407-2884 | GBP Brooklyn
 TODO | avigilon-intercom-westchester-county | Avigilon Intercom | Westchester | up /avigilon-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
