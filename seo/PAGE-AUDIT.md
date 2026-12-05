@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-05 18:12 UTC)
+# Blueprint audit (2026-12-05 21:21 UTC)
 
-Checked so far: 3,202 of 3,206 service pages (sweep position 2,614).
+Checked so far: 3,202 of 3,213 service pages (sweep position 2,914).
 Pass the full blueprint check: 124. Fail: 3,078.
-Sent back to the factory for a rebuild this run: 20 (security-camera-repair-ditmas-park-brooklyn-ny, security-camera-repair-downtown-brooklyn-ny, security-camera-repair-dumbo-brooklyn-ny, security-camera-repair-dyker-heights-brooklyn-ny, security-camera-repair-east-flatbush-brooklyn-ny, security-camera-repair-east-new-york-brooklyn-ny, security-camera-repair-east-williamsburg-brooklyn-ny, security-camera-repair-fiske-terrace-brooklyn-ny, security-camera-repair-flatbush-brooklyn-ny, security-camera-repair-flatlands-brooklyn-ny...)
+Sent back to the factory for a rebuild this run: 20 (structured-cabling-installation-bath-beach-brooklyn-ny, structured-cabling-installation-bathgate-bronx-ny, structured-cabling-installation-bay-ridge-brooklyn-ny, structured-cabling-installation-baychester-bronx-ny, structured-cabling-installation-belmont-bronx-ny, structured-cabling-installation-boerum-hill-brooklyn-ny, structured-cabling-installation-brighton-beach-brooklyn-ny, structured-cabling-installation-bronx-river-bronx-ny, structured-cabling-installation-bronxwood-bronx-ny, structured-cabling-installation-bruckner-bronx-ny...)
 
 ## Most common failures
 
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 20 (security-camera-repair-ditm
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,672) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,677) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
