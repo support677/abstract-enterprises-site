@@ -719,3 +719,25 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-long-island
 - https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-nassau-county
 - https://vertexsecurity.com/intercom-systems/suffolk-county/
+
+
+## Hudson Valley hub, Hudson Valley — /avigilon-intercom-hudson-valley (max-daily research, 2026-12-05)
+
+- Avigilon Intercom Touch (Alta): one device combining video, audio, access and an interactive directory; 7-inch impact-resistant touchscreen directory that doubles as a keypad; built-in reader (wave, tap a phone, PIN); built-in access controller, powered by a single PoE+ cable; 5MP IR camera with analytics; Alta Visitor time-limited QR codes; noise-cancelling two-way audio; dual LED lighting; IP65 and IK08; customizable backgrounds/messages/button layouts; managed from the Alta dashboard — https://www.avigilon.com/fs/documents/Intercom-Touch-One-Pager.pdf
+- Intercom Touch "powered and connected by a single POE+ cable. No extra hardware is required to connect it to your Avigilon Alta system" — https://www.avigilon.com/access-control/intercom-touch
+- Intercom Touch install guide (model OP-VID-TSN-7) explains install/config as part of an Alta access control system — https://www.avigilon.com/fs/documents/op-vid-tsn-7-install-pdf-en.pdf
+- H4 Video Intercom (Unity on-premise), Video Intercom Reader Pro (Alta; needs an ACU or third-party panel / Smart Hub for locking hardware), Video Reader Pro (no call button) — confirmed in research/avigilon-intercom.md silo-wide section, 2026-12-01 Firecrawl of avigilon.com pages and datasheets — https://www.avigilon.com/access-control/h4-video-intercom ; https://www.avigilon.com/access-control/video-intercom-reader-pro ; https://docs.avigilon.com/bundle/op-vid-pro-int-install/page/hardware/op-vid-pro-int/video-intercom-reader.htm
+- NY Multiple Residence Law applies to all cities under 325,000 population and to all towns and villages — https://www.nysenate.gov/legislation/laws/MRE/3
+- NY Multiple Dwelling Law applies to cities of 325,000+ and to any city, town or village that adopts it by local law (articles/sections enumerated) — https://www.nysenate.gov/legislation/laws/MDW/3 ; https://www.metcouncilonhousing.org/new-york-city-and-state-housing-standards
+- NYS AG tenants' rights guide: under MDL, buildings with 8+ apartments must have a two-way voice intercom from each apartment to the front door with buzz-open — https://ag.ny.gov/sites/default/files/tenants_rights.pdf
+- Westchester County office Q3 2026: overall vacancy 24.0% (down 61 bps YOY, up 86 bps QOQ); asking rent $30.63 psf; Class A $31.26; White Plains CBD highest at $34.44 psf; leasing down 26.4% YOY — https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/connecticut-marketbeats/westchester-county-office
+- Lincoln Property Co Q3 2026: Westchester office vacancy 24.87% — https://lpc.com/wp-content/uploads/WCC_Office_MarketReport_Q3_2026_final.pdf
+- 360 Hamilton Ave, White Plains: six leases totaling ~34,200 sf bring the building to 85% occupancy (TKF Burnside) — https://www.hgar.com/six-leases-totaling-34-200-square-feet-bring-white-plains-office-building-to-85-occupancy
+- New Rochelle downtown towers: Encore, 29 stories, 241 residences, 95% leased (Apr 2025) — https://www.mannpublications.com/mannreport/2025/04/23/encore-high-rise-luxury-tower-in-new-rochelle-reaches-95-leased-and-debuts-exclusive-spa/
+- Proposed Walmart fulfillment center near Route 17K / Stone School House Road (Town of Wallkill, Orange/Sullivan border): ~1.5 million sf of warehouse/distribution, truck parking and loading; $1.6–1.8B investment — https://www.hgar.com/walmart-fulfillment-center-in-orange-county-advances-with-construction-labor-agreement
+- City of Newburgh logistics center groundbreaking, expected completion August 2026 (Newburgh IDA / Mid Hudson Times) — https://newburghindustrialdevelopmentagency.org/press-cf/developers-break-ground-on-distribution-center-in-city-of-newburgh/
+- Newburgh Class A logistics building marketed with tenant not public — https://hudsonvalleypost.com/massive-hudson-valley-warehouse-in-newburgh-almost-complete/
+- Orange-Ulster BOCES Axelrod Education Center (Amy Bull Crist Campus, Goshen): new single point of entry security vestibule — https://www.ouboces.org/about-us/capital-project
+- Hudson City School District $8.345M 2025 capital project: replacing 21 exterior doors and renovating interior fire door hardware — https://www.hudsoncsd.org/departments-programs/facilities/2025-capital-project-energy-performance-contract/
+- Superintendent capital project update (Mar 2026): "Secure daytime entrance with gate, camera, and intercom" — https://go.boarddocs.com/ny/pvufsd/Board.nsf/files/DS9TH777674E/$file/Supt.%20Update%20on%20Capital%20Project%203.17.26.pdf
+- PAA / Reddit / AI Overview for "avigilon intercom hudson valley": EMPTY (not captured this run)
