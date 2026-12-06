@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-06 00:15 UTC)
+# Blueprint audit (2026-12-06 03:30 UTC)
 
-Checked so far: 3,202 of 3,214 service pages (sweep position 0).
-Pass the full blueprint check: 124. Fail: 3,078.
-Sent back to the factory for a rebuild this run: 20 (tv-installation-castle-hill-bronx-ny, tv-installation-city-line-brooklyn-ny, tv-installation-clason-point-bronx-ny, tv-installation-columbia-street-waterfront-brooklyn-ny, tv-installation-coney-island-brooklyn-ny, tv-installation-crown-heights-brooklyn-ny, tv-installation-ditmas-park-brooklyn-ny, tv-installation-dumbo-brooklyn-ny, tv-installation-east-flatbush-brooklyn-ny, tv-installation-east-new-york-brooklyn-ny...)
+Checked so far: 3,210 of 3,214 service pages (sweep position 300).
+Pass the full blueprint check: 122. Fail: 3,088.
+Sent back to the factory for a rebuild this run: 10 (aiphone-intercom-bronx, aiphone-intercom-brooklyn, aiphone-intercom-hudson-valley, aiphone-intercom-long-island, aiphone-intercom-manhattan, aiphone-intercom-nassau-county, aiphone-intercom-nyc, aiphone-intercom-queens, aiphone-intercom-staten-island, aiphone-intercom-westchester-county)
 
 ## Most common failures
 
