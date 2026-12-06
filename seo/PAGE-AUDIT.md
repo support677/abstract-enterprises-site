@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-06 15:23 UTC)
+# Blueprint audit (2026-12-06 18:24 UTC)
 
-Checked so far: 3,214 of 3,215 service pages (sweep position 1,500).
+Checked so far: 3,214 of 3,215 service pages (sweep position 1,800).
 Pass the full blueprint check: 126. Fail: 3,088.
-Sent back to the factory for a rebuild this run: 20 (fiber-optic-installation-gowanus-brooklyn-ny, fiber-optic-installation-harlem-manhattan-ny, fiber-optic-installation-hudson-square-manhattan-ny, fiber-optic-installation-hudson-valley, fiber-optic-installation-hunts-point-bronx-ny, fiber-optic-installation-jamaica-queens-ny, fiber-optic-installation-long-island-city-queens-ny, fiber-optic-installation-long-island, fiber-optic-installation-manhattan, fiber-optic-installation-maspeth-queens-ny...)
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
