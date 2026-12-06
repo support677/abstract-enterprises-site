@@ -134,3 +134,9 @@ Date | Page | Doc URL | Site page
 2026-12-05 | Smart Lock Installation Hudson Valley | https://docs.google.com/document/d/1p6onvcc2cLT1d1yYMzqVOj8s18ACVB1RuAMyycbamMc/edit | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-hudson-valley
 2026-12-05 | Fiber Optic Installation Hudson Valley NY | https://docs.google.com/document/d/1fJu4aC_KDlu0YET9Zazw2w2YYRGxf5kyoY--Ormlqcw/edit | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-hudson-valley
 # 2026-12-05: (off-site task): no extra docs - today's 6-doc batch was already built by the page-factory run (see OFFSITE-RUNS.md). Link sharing still refused by the Drive connector.
+2026-12-06 | Ubiquiti UniFi Camera Installation Long Island | https://docs.google.com/document/d/1EX0RyD7FZ-2go4RtgJIUbYxI20PXTGFeFbv2Vkur2As/edit | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-long-island
+2026-12-06 | Intercom Repair Hudson Valley | https://docs.google.com/document/d/19Hvf1pkYusXvcYytCZUBkEbJsuJ6ExqC8qrRDBamp_E/edit | https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+2026-12-06 | Soundbar Installation Hudson Valley | https://docs.google.com/document/d/1RY2Vq_xpN_59MIYEtJRTO83rRNVhHcbtqiXmoG8Sp9M/edit | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-hudson-valley
+2026-12-06 | Sonos Installation Long Island | https://docs.google.com/document/d/1bfWguj_BicbeSnd2IA1vDCXalqLFXbmPQjJKgkkh1WE/edit | https://www.abstractenterprisessecuritysystems.com/sonos-installation-long-island
+2026-12-06 | Cat6 Repair NYC | https://docs.google.com/document/d/1qk3dtWAdpy1Wp2Rhbq2iGLGfWUASNukJ-ULWsTeX250/edit | https://www.abstractenterprisessecuritysystems.com/cat6-repair-nyc
+2026-12-06 | Cat6 Repair Long Island | https://docs.google.com/document/d/1XJcD2m1No3H0GrPhE6PUL94utm4UrpFZOddx4t4kyu4/edit | https://www.abstractenterprisessecuritysystems.com/cat6-repair-long-island
