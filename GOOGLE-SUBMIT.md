@@ -157,6 +157,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 
 2026-12-05 evening (scheduled, 01:53-02:05 UTC Dec 6, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2721 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-06T01:53:29Z, 3261 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 2068 unique QUEUED URLs in 5 batches of up to 500: all 200. Inspected apartment-building-security-camera-installation-nyc (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try. Google's allowance looks like a rolling 24 hours from the 04:44-04:52 UTC Dec 5 requests, so it should reopen after about 04:52 UTC Dec 6; the next morning run should get a full allowance. Queue unchanged; next run starts at apartment-building-security-camera-installation-nyc.
 
+2026-12-06 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 40 indexed (cat6-installation nassau/nyc/orange/putnam/queens/rockland/staten island/suffolk/ulster/westchester; 13 commercial-security-camera-installation pages; 12 commercial-security-systems pages; construction-site brooklyn/dutchess/hudson valley/long island/manhattan/nyc; URL is on Google), 0 failed, 2670 queued. All requested URLs were Crawled - currently not indexed. "Quota Exceeded" on the 12th request (construction-site-security-camera-installation-orange-county), which stays QUEUED; next run starts there. Note: the local Windows checkout cannot pull (images/ filenames ending in "." are invalid on Windows), so this commit was built from origin/main with git plumbing.
+
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-11-15 (Anwar): CCTV INSTALLATION HUBS GO FIRST — above every other line in this file. Big gap: 256 CCTV searches, 15,522 impressions, 4 clicks, no CCTV page. The builder adds each cctv-installation-* hub here as QUEUED the moment it ships; the morning Request-indexing run requests these before anything else. Only request a URL that returns 200. -->
@@ -1195,64 +1197,64 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-09-04 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-dutchess-county | INDEXED 2026-12-04
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-bronx | INDEXED 2026-12-04
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county | INDEXED 2026-12-04
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc | REQUESTED 2026-12-06
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-orange-county | REQUESTED 2026-12-04
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-rockland-county | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-rockland-county | REQUESTED 2026-12-06
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-bronx | INDEXED 2026-12-04
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-brooklyn | INDEXED 2026-12-04
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-dutchess-county | INDEXED 2026-12-04
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-hudson-valley | INDEXED 2026-12-04
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-long-island | INDEXED 2026-12-04
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-manhattan | INDEXED 2026-12-04
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-manhattan | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-dutchess | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-manhattan | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-orange | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-putnam | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-rockland | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-ulster | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-westchester | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-manhattan | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-nyc | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-nassau-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-nyc | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-orange-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-putnam-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-queens | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-rockland-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-staten-island | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-suffolk-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-ulster-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/cat6-installation-westchester-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-bronx | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-brooklyn | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-hudson-valley | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-long-island | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-manhattan | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-nassau-county | REQUESTED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-nyc | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-orange-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-putnam-county | REQUESTED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-queens | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-rockland-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-staten-island | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-suffolk-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-ulster-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-westchester-county | REQUESTED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-bronx | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-brooklyn | REQUESTED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-dutchess | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-hudson-valley | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-long-island | REQUESTED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-manhattan | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-nassau-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-nyc | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-orange | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-putnam | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-queens | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-rockland | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-staten-island | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-suffolk-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-ulster | REQUESTED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-westchester | REQUESTED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-bronx | REQUESTED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-brooklyn | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-dutchess-county | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-hudson-valley | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-long-island | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-manhattan | INDEXED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-nassau-county | REQUESTED 2026-12-06
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-nyc | INDEXED 2026-12-06
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-orange-county | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-putnam-county | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-queens | QUEUED
