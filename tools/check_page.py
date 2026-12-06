@@ -44,10 +44,12 @@ SIZE_CLUSTER_BYTES = 2048
 CLONE_TEXT_SHARE = 0.30
 REQUIRED_SCHEMA = ("LocalBusiness", "Service", "FAQPage", "BreadcrumbList", "ImageObject", "HowTo")
 
-# LIVE CONVENTION, verbatim: the warranty/terms sentence on 13 of the 16
-# Network Cable Repair area pages (e.g. network-cable-repair-bronx.html).
+# The warranty/terms sentence every page carries, verbatim (factory.py WARRANTY must match).
+# (Anwar, Dec 6 2026): "The standard warranty is 30 days" - 1-year, 2-year etc. are paid add-ons.
+# Door buzzer / intercom / access control parts keep 1 year included (Anwar, Nov 13 2026).
 WARRANTY = (
-    "Full terms — including 50% deposit, one-year parts-only warranty on Abstract Enterprises Security Systems-supplied products, "
+    "Full terms — including 50% deposit, a 30-day parts-only warranty on Abstract Enterprises Security Systems-supplied products "
+    "(one year on door buzzer, intercom and access control parts), longer coverage as a paid add-on, "
     "and the late-fee schedule — are set out in the service agreement."
 )
 
