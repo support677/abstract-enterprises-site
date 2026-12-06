@@ -33,7 +33,7 @@ LIVE | fiber-optic-installation-hudson-valley | Fiber Optic Installation | Hudso
 REBUILD | sonos-installation-nyc | Sonos Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | sonos-installation-long-island | Sonos Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | sonos-installation-hudson-valley | Sonos Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | cat6-repair-nyc | Cat6 Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | cat6-repair-nyc | Cat6 Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | cat6-repair-long-island | Cat6 Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | cat6-repair-hudson-valley | Cat6 Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | soundbar-installation-manhattan | Soundbar Installation | Manhattan | up /soundbar-installation-nyc | (929) 560-0737 | GBP Bronx
@@ -88,17 +88,17 @@ LIVE | sonos-installation-dutchess-county | Sonos Installation | Dutchess | up /
 LIVE | sonos-installation-ulster-county | Sonos Installation | Ulster | up /sonos-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | cat6-repair-manhattan | Cat6 Repair | Manhattan | up /cat6-repair-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | cat6-repair-brooklyn | Cat6 Repair | Brooklyn | up /cat6-repair-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | cat6-repair-queens | Cat6 Repair | Queens | up /cat6-repair-nyc | (347) 434-6392 | GBP Bronx
+REBUILD | cat6-repair-queens | Cat6 Repair | Queens | up /cat6-repair-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | cat6-repair-bronx | Cat6 Repair | Bronx | up /cat6-repair-nyc | (646) 490-0629 | GBP Bronx
-LIVE | cat6-repair-staten-island | Cat6 Repair | Staten Island | up /cat6-repair-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | cat6-repair-staten-island | Cat6 Repair | Staten Island | up /cat6-repair-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | cat6-repair-nassau-county | Cat6 Repair | Nassau | up /cat6-repair-long-island | (516) 346-5778 | GBP Brooklyn
-LIVE | cat6-repair-suffolk-county | Cat6 Repair | Suffolk | up /cat6-repair-long-island | (631) 407-2884 | GBP Brooklyn
-LIVE | cat6-repair-westchester-county | Cat6 Repair | Westchester | up /cat6-repair-hudson-valley | (914) 877-2578 | GBP Bronx
-LIVE | cat6-repair-rockland-county | Cat6 Repair | Rockland | up /cat6-repair-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | cat6-repair-orange-county | Cat6 Repair | Orange | up /cat6-repair-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | cat6-repair-putnam-county | Cat6 Repair | Putnam | up /cat6-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | cat6-repair-suffolk-county | Cat6 Repair | Suffolk | up /cat6-repair-long-island | (631) 407-2884 | GBP Brooklyn
+REBUILD | cat6-repair-westchester-county | Cat6 Repair | Westchester | up /cat6-repair-hudson-valley | (914) 877-2578 | GBP Bronx
+REBUILD | cat6-repair-rockland-county | Cat6 Repair | Rockland | up /cat6-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | cat6-repair-orange-county | Cat6 Repair | Orange | up /cat6-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | cat6-repair-putnam-county | Cat6 Repair | Putnam | up /cat6-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | cat6-repair-dutchess-county | Cat6 Repair | Dutchess | up /cat6-repair-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | cat6-repair-ulster-county | Cat6 Repair | Ulster | up /cat6-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | cat6-repair-ulster-county | Cat6 Repair | Ulster | up /cat6-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 
 LIVE | soundbar-installation-upper-west-side-manhattan-ny | Soundbar Installation | Upper West Side, Manhattan | up /soundbar-installation-manhattan | (929) 560-0737 | GBP Bronx
 LIVE | soundbar-installation-park-slope-brooklyn-ny | Soundbar Installation | Park Slope, Brooklyn | up /soundbar-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
@@ -176,20 +176,20 @@ LIVE | soundbar-installation-jackson-heights-queens-ny | Soundbar Installation |
 LIVE | soundbar-installation-morris-park-bronx-ny | Soundbar Installation | Morris Park, Bronx | up /soundbar-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | soundbar-installation-west-brighton-staten-island-ny | Soundbar Installation | West Brighton, Staten Island | up /soundbar-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | cat6-repair-midtown-manhattan-ny | Cat6 Repair | Midtown, Manhattan | up /cat6-repair-manhattan | (929) 560-0737 | GBP Bronx
-LIVE | cat6-repair-williamsburg-brooklyn-ny | Cat6 Repair | Williamsburg, Brooklyn | up /cat6-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | cat6-repair-williamsburg-brooklyn-ny | Cat6 Repair | Williamsburg, Brooklyn | up /cat6-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | cat6-repair-long-island-city-queens-ny | Cat6 Repair | Long Island City, Queens | up /cat6-repair-queens | (347) 434-6392 | GBP Bronx
 REBUILD | cat6-repair-fordham-bronx-ny | Cat6 Repair | Fordham, Bronx | up /cat6-repair-bronx | (646) 490-0629 | GBP Bronx
-LIVE | cat6-repair-st-george-staten-island-ny | Cat6 Repair | St. George, Staten Island | up /cat6-repair-staten-island | (347) 934-8335 | GBP Brooklyn
+REBUILD | cat6-repair-st-george-staten-island-ny | Cat6 Repair | St. George, Staten Island | up /cat6-repair-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | cat6-repair-financial-district-manhattan-ny | Cat6 Repair | Financial District, Manhattan | up /cat6-repair-manhattan | (929) 560-0737 | GBP Bronx
-LIVE | cat6-repair-park-slope-brooklyn-ny | Cat6 Repair | Park Slope, Brooklyn | up /cat6-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | cat6-repair-park-slope-brooklyn-ny | Cat6 Repair | Park Slope, Brooklyn | up /cat6-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | cat6-repair-flushing-queens-ny | Cat6 Repair | Flushing, Queens | up /cat6-repair-queens | (347) 434-6392 | GBP Bronx
-LIVE | cat6-repair-riverdale-bronx-ny | Cat6 Repair | Riverdale, Bronx | up /cat6-repair-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | cat6-repair-riverdale-bronx-ny | Cat6 Repair | Riverdale, Bronx | up /cat6-repair-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | cat6-repair-new-dorp-staten-island-ny | Cat6 Repair | New Dorp, Staten Island | up /cat6-repair-staten-island | (347) 934-8335 | GBP Brooklyn
-LIVE | cat6-repair-upper-west-side-manhattan-ny | Cat6 Repair | Upper West Side, Manhattan | up /cat6-repair-manhattan | (929) 560-0737 | GBP Bronx
+REBUILD | cat6-repair-upper-west-side-manhattan-ny | Cat6 Repair | Upper West Side, Manhattan | up /cat6-repair-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | cat6-repair-bay-ridge-brooklyn-ny | Cat6 Repair | Bay Ridge, Brooklyn | up /cat6-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | cat6-repair-astoria-queens-ny | Cat6 Repair | Astoria, Queens | up /cat6-repair-queens | (347) 434-6392 | GBP Bronx
 REBUILD | cat6-repair-mott-haven-bronx-ny | Cat6 Repair | Mott Haven, Bronx | up /cat6-repair-bronx | (646) 490-0629 | GBP Bronx
-LIVE | cat6-repair-tottenville-staten-island-ny | Cat6 Repair | Tottenville, Staten Island | up /cat6-repair-staten-island | (347) 934-8335 | GBP Brooklyn
+REBUILD | cat6-repair-tottenville-staten-island-ny | Cat6 Repair | Tottenville, Staten Island | up /cat6-repair-staten-island | (347) 934-8335 | GBP Brooklyn
 LIVE | smart-lock-installation-upper-west-side-manhattan-ny | Smart Lock Installation | Upper West Side, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | smart-lock-installation-park-slope-brooklyn-ny | Smart Lock Installation | Park Slope, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | smart-lock-installation-astoria-queens-ny | Smart Lock Installation | Astoria, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
@@ -432,12 +432,12 @@ LIVE | elevator-access-control-installation-putnam-county | Elevator Access Cont
 LIVE | elevator-access-control-installation-dutchess-county | Elevator Access Control Installation | Dutchess | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | elevator-access-control-installation-ulster-county | Elevator Access Control Installation | Ulster | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | cctv-installation-nyc | CCTV Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | cctv-installation-long-island | CCTV Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | cctv-installation-hudson-valley | CCTV Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | cctv-installation-long-island | CCTV Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | cctv-installation-hudson-valley | CCTV Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | cctv-installation-manhattan | CCTV Installation | Manhattan | up /cctv-installation-nyc | (929) 560-0737 | GBP Bronx
-LIVE | cctv-installation-brooklyn | CCTV Installation | Brooklyn | up /cctv-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | cctv-installation-brooklyn | CCTV Installation | Brooklyn | up /cctv-installation-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | cctv-installation-queens | CCTV Installation | Queens | up /cctv-installation-nyc | (347) 434-6392 | GBP Bronx
-LIVE | cctv-installation-bronx | CCTV Installation | Bronx | up /cctv-installation-nyc | (646) 490-0629 | GBP Bronx
+REBUILD | cctv-installation-bronx | CCTV Installation | Bronx | up /cctv-installation-nyc | (646) 490-0629 | GBP Bronx
 LIVE | cctv-installation-staten-island | CCTV Installation | Staten Island | up /cctv-installation-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | cctv-installation-nassau-county | CCTV Installation | Nassau | up /cctv-installation-long-island | (516) 346-5778 | GBP Brooklyn
 LIVE | cctv-installation-suffolk-county | CCTV Installation | Suffolk | up /cctv-installation-long-island | (631) 407-2884 | GBP Brooklyn
@@ -445,7 +445,7 @@ REBUILD | cctv-installation-westchester-county | CCTV Installation | Westchester
 LIVE | cctv-installation-rockland-county | CCTV Installation | Rockland | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | cctv-installation-orange-county | CCTV Installation | Orange | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | cctv-installation-putnam-county | CCTV Installation | Putnam | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | cctv-installation-dutchess-county | CCTV Installation | Dutchess | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | cctv-installation-dutchess-county | CCTV Installation | Dutchess | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | cctv-installation-ulster-county | CCTV Installation | Ulster | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | doorbird-vs-2n | Comparison: DoorBird vs 2N | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | akuvox-vs-butterflymx | Comparison: Akuvox vs ButterflyMX | NYC hub | up / | (800) 486-0943 | GBP Brooklyn

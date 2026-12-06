@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-06 06:14 UTC)
+# Blueprint audit (2026-12-06 09:10 UTC)
 
-Checked so far: 3,214 of 3,214 service pages (sweep position 600).
+Checked so far: 3,214 of 3,215 service pages (sweep position 900).
 Pass the full blueprint check: 126. Fail: 3,088.
-Sent back to the factory for a rebuild this run: 6 (alarm-installation-new-utrecht-brooklyn-ny, apartment-building-security-camera-installation-dutchess-county, apartment-building-security-camera-installation-putnam-county, apartment-building-security-systems-bronx, apartment-building-security-systems-brooklyn, apartment-building-security-systems-westchester-county)
+Sent back to the factory for a rebuild this run: 20 (cat6-repair-nyc, cat6-repair-orange-county, cat6-repair-park-slope-brooklyn-ny, cat6-repair-putnam-county, cat6-repair-queens, cat6-repair-riverdale-bronx-ny, cat6-repair-rockland-county, cat6-repair-st-george-staten-island-ny, cat6-repair-staten-island, cat6-repair-suffolk-county...)
 
 ## Most common failures
 
