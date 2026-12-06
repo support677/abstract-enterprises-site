@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-05 21:21 UTC)
+# Blueprint audit (2026-12-06 00:15 UTC)
 
-Checked so far: 3,202 of 3,213 service pages (sweep position 2,914).
+Checked so far: 3,202 of 3,214 service pages (sweep position 0).
 Pass the full blueprint check: 124. Fail: 3,078.
-Sent back to the factory for a rebuild this run: 20 (structured-cabling-installation-bath-beach-brooklyn-ny, structured-cabling-installation-bathgate-bronx-ny, structured-cabling-installation-bay-ridge-brooklyn-ny, structured-cabling-installation-baychester-bronx-ny, structured-cabling-installation-belmont-bronx-ny, structured-cabling-installation-boerum-hill-brooklyn-ny, structured-cabling-installation-brighton-beach-brooklyn-ny, structured-cabling-installation-bronx-river-bronx-ny, structured-cabling-installation-bronxwood-bronx-ny, structured-cabling-installation-bruckner-bronx-ny...)
+Sent back to the factory for a rebuild this run: 20 (tv-installation-castle-hill-bronx-ny, tv-installation-city-line-brooklyn-ny, tv-installation-clason-point-bronx-ny, tv-installation-columbia-street-waterfront-brooklyn-ny, tv-installation-coney-island-brooklyn-ny, tv-installation-crown-heights-brooklyn-ny, tv-installation-ditmas-park-brooklyn-ny, tv-installation-dumbo-brooklyn-ny, tv-installation-east-flatbush-brooklyn-ny, tv-installation-east-new-york-brooklyn-ny...)
 
 ## Most common failures
 

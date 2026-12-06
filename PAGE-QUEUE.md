@@ -1374,15 +1374,15 @@ REBUILD | tv-installation-bergen-beach-brooklyn-ny | TV Installation | Bergen Be
 REBUILD | tv-installation-bronxdale-bronx-ny | TV Installation | Bronxdale, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | tv-installation-bronxwood-bronx-ny | TV Installation | Bronxwood, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | tv-installation-bruckner-bronx-ny | TV Installation | Bruckner, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | tv-installation-castle-hill-bronx-ny | TV Installation | Castle Hill, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | tv-installation-clason-point-bronx-ny | TV Installation | Clason Point, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | tv-installation-columbia-street-waterfront-brooklyn-ny | TV Installation | Columbia Street Waterfront, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-crown-heights-brooklyn-ny | TV Installation | Crown Heights, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-ditmas-park-brooklyn-ny | TV Installation | Ditmas Park, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-fiske-terrace-brooklyn-ny | TV Installation | Fiske Terrace, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-kensington-brooklyn-ny | TV Installation | Kensington, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-kingsbridge-bronx-ny | TV Installation | Kingsbridge, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | tv-installation-manhattan-beach-brooklyn-ny | TV Installation | Manhattan Beach, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-castle-hill-bronx-ny | TV Installation | Castle Hill, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | tv-installation-clason-point-bronx-ny | TV Installation | Clason Point, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | tv-installation-columbia-street-waterfront-brooklyn-ny | TV Installation | Columbia Street Waterfront, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-crown-heights-brooklyn-ny | TV Installation | Crown Heights, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-ditmas-park-brooklyn-ny | TV Installation | Ditmas Park, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-fiske-terrace-brooklyn-ny | TV Installation | Fiske Terrace, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-kensington-brooklyn-ny | TV Installation | Kensington, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-kingsbridge-bronx-ny | TV Installation | Kingsbridge, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | tv-installation-manhattan-beach-brooklyn-ny | TV Installation | Manhattan Beach, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | tv-installation-marine-park-brooklyn-ny | TV Installation | Marine Park, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | tv-installation-morrisania-bronx-ny | TV Installation | Morrisania, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | tv-installation-new-lots-brooklyn-ny | TV Installation | New Lots, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
@@ -1673,23 +1673,23 @@ REBUILD | tv-installation-cadman-plaza-brooklyn-ny | TV Installation | Cadman Pl
 REBUILD | tv-installation-canarsie-brooklyn-ny | TV Installation | Canarsie, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | tv-installation-carroll-gardens-brooklyn-ny | TV Installation | Carroll Gardens, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | tv-installation-city-island-bronx-ny | TV Installation | City Island, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | tv-installation-city-line-brooklyn-ny | TV Installation | City Line, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-city-line-brooklyn-ny | TV Installation | City Line, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | tv-installation-concourse-bronx-ny | TV Installation | Concourse, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | tv-installation-coney-island-brooklyn-ny | TV Installation | Coney Island, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-coney-island-brooklyn-ny | TV Installation | Coney Island, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | tv-installation-country-club-bronx-ny | TV Installation | Country Club, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | tv-installation-dumbo-brooklyn-ny | TV Installation | Dumbo, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-east-flatbush-brooklyn-ny | TV Installation | East Flatbush, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-east-new-york-brooklyn-ny | TV Installation | East New York, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-east-williamsburg-brooklyn-ny | TV Installation | East Williamsburg, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-dumbo-brooklyn-ny | TV Installation | Dumbo, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-east-flatbush-brooklyn-ny | TV Installation | East Flatbush, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-east-new-york-brooklyn-ny | TV Installation | East New York, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-east-williamsburg-brooklyn-ny | TV Installation | East Williamsburg, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | tv-installation-eastchester-bronx-ny | TV Installation | Eastchester, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | tv-installation-edenwald-bronx-ny | TV Installation | Edenwald, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | tv-installation-edgewater-park-bronx-ny | TV Installation | Edgewater Park, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | tv-installation-fairmount-bronx-ny | TV Installation | Fairmount, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | tv-installation-flatbush-brooklyn-ny | TV Installation | Flatbush, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-flatlands-brooklyn-ny | TV Installation | Flatlands, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-fort-greene-brooklyn-ny | TV Installation | Fort Greene, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-fort-hamilton-brooklyn-ny | TV Installation | Fort Hamilton, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-fulton-ferry-brooklyn-ny | TV Installation | Fulton Ferry, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-flatbush-brooklyn-ny | TV Installation | Flatbush, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-flatlands-brooklyn-ny | TV Installation | Flatlands, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-fort-greene-brooklyn-ny | TV Installation | Fort Greene, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-fort-hamilton-brooklyn-ny | TV Installation | Fort Hamilton, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-fulton-ferry-brooklyn-ny | TV Installation | Fulton Ferry, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | tv-installation-gowanus-brooklyn-ny | TV Installation | Gowanus, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | tv-installation-gravesend-brooklyn-ny | TV Installation | Gravesend, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | tv-installation-greenwood-heights-brooklyn-ny | TV Installation | Greenwood Heights, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
