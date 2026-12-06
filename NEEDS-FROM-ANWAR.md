@@ -1,10 +1,11 @@
-# Waiting on Anwar (2026-12-06 06:32 UTC)
+# Waiting on Anwar (2026-12-06 09:28 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
 service | needs | queued pages
 ---|---|---
 door-buzzer-installation | keyword list | 58
+cat6-repair | keyword list | 31
 security-camera-repair | keyword list | 27
 sonos-installation | keyword list | 20
 smart-lock-installation | keyword list | 20
@@ -40,7 +41,6 @@ eufy-camera-installation | keyword list | 16
 ens-security-camera-installation | keyword list + photos | 16
 digital-watchdog-camera-installation | keyword list + photos | 16
 d-link-camera-installation | keyword list + photos | 16
-cat6-repair | keyword list | 16
 capture-camera-installation | keyword list | 16
 butterflymx-installation | photos | 16
 brivo-access-control | photos | 16
