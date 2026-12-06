@@ -527,15 +527,15 @@ LIVE | property-management-security-dutchess-county | Property Management Securi
 LIVE | property-management-security-ulster-county | Property Management Security | Ulster | up /property-management-security-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | apartment-building-security-systems-nyc | Apartment Building Security Systems | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | apartment-building-security-systems-manhattan | Apartment Building Security Systems | Manhattan | up /apartment-building-security-systems-nyc | (929) 560-0737 | GBP Bronx
-LIVE | apartment-building-security-systems-brooklyn | Apartment Building Security Systems | Brooklyn | up /apartment-building-security-systems-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | apartment-building-security-systems-brooklyn | Apartment Building Security Systems | Brooklyn | up /apartment-building-security-systems-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | apartment-building-security-systems-queens | Apartment Building Security Systems | Queens | up /apartment-building-security-systems-nyc | (347) 434-6392 | GBP Bronx
-LIVE | apartment-building-security-systems-bronx | Apartment Building Security Systems | Bronx | up /apartment-building-security-systems-nyc | (646) 490-0629 | GBP Bronx
+REBUILD | apartment-building-security-systems-bronx | Apartment Building Security Systems | Bronx | up /apartment-building-security-systems-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | apartment-building-security-systems-staten-island | Apartment Building Security Systems | Staten Island | up /apartment-building-security-systems-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | apartment-building-security-systems-long-island | Apartment Building Security Systems | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | apartment-building-security-systems-hudson-valley | Apartment Building Security Systems | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | apartment-building-security-systems-nassau-county | Apartment Building Security Systems | Nassau | up /apartment-building-security-systems-long-island | (516) 346-5778 | GBP Brooklyn
 LIVE | apartment-building-security-systems-suffolk-county | Apartment Building Security Systems | Suffolk | up /apartment-building-security-systems-long-island | (631) 407-2884 | GBP Brooklyn
-LIVE | apartment-building-security-systems-westchester-county | Apartment Building Security Systems | Westchester | up /apartment-building-security-systems-hudson-valley | (914) 877-2578 | GBP Bronx
+REBUILD | apartment-building-security-systems-westchester-county | Apartment Building Security Systems | Westchester | up /apartment-building-security-systems-hudson-valley | (914) 877-2578 | GBP Bronx
 LIVE | apartment-building-security-systems-rockland-county | Apartment Building Security Systems | Rockland | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | apartment-building-security-systems-orange-county | Apartment Building Security Systems | Orange | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | apartment-building-security-systems-putnam-county | Apartment Building Security Systems | Putnam | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -1470,7 +1470,7 @@ REBUILD | alarm-installation-east-tremont-bronx-ny | Alarm Installation | East T
 REBUILD | alarm-installation-east-williamsburg-brooklyn-ny | Alarm Installation | East Williamsburg, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | alarm-installation-flatlands-brooklyn-ny | Alarm Installation | Flatlands, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | alarm-installation-midwood-brooklyn-ny | Alarm Installation | Midwood, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | alarm-installation-new-utrecht-brooklyn-ny | Alarm Installation | New Utrecht, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | alarm-installation-new-utrecht-brooklyn-ny | Alarm Installation | New Utrecht, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | alarm-installation-prospect-lefferts-gardens-brooklyn-ny | Alarm Installation | Prospect Lefferts Gardens, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | alarm-installation-sheepshead-bay-brooklyn-ny | Alarm Installation | Sheepshead Bay, Brooklyn | up /alarm-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | alarm-installation-soundview-bronx-ny | Alarm Installation | Soundview, Bronx | up /alarm-installation-bronx | (646) 490-0629 | GBP Bronx
@@ -2238,8 +2238,8 @@ TODO | zosi-camera-installation-putnam-county | ZOSI Camera Installation | Putna
 TODO | zosi-camera-installation-dutchess-county | ZOSI Camera Installation | Dutchess | up /zosi-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | zosi-camera-installation-ulster-county | ZOSI Camera Installation | Ulster | up /zosi-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | intercom-repair-ulster-county | Intercom Repair | Ulster | up /intercom-repair-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | apartment-building-security-camera-installation-putnam-county | Apartment Building Security Camera Installation | Putnam | up /apartment-building-security-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | apartment-building-security-camera-installation-dutchess-county | Apartment Building Security Camera Installation | Dutchess | up /apartment-building-security-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | apartment-building-security-camera-installation-putnam-county | Apartment Building Security Camera Installation | Putnam | up /apartment-building-security-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | apartment-building-security-camera-installation-dutchess-county | Apartment Building Security Camera Installation | Dutchess | up /apartment-building-security-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | apartment-building-security-camera-installation-ulster-county | Apartment Building Security Camera Installation | Ulster | up /apartment-building-security-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | home-automation-installation-suffolk-county | Home Automation Installation | Suffolk | up /home-automation-installation-long-island | (631) 407-2884 | GBP Brooklyn
 TODO | home-automation-installation-putnam-county | Home Automation Installation | Putnam | up /home-automation-installation-hudson-valley | (845) 640-3835 | GBP Bronx

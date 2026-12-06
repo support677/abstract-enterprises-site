@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-06 03:30 UTC)
+# Blueprint audit (2026-12-06 06:14 UTC)
 
-Checked so far: 3,210 of 3,214 service pages (sweep position 300).
-Pass the full blueprint check: 122. Fail: 3,088.
-Sent back to the factory for a rebuild this run: 10 (aiphone-intercom-bronx, aiphone-intercom-brooklyn, aiphone-intercom-hudson-valley, aiphone-intercom-long-island, aiphone-intercom-manhattan, aiphone-intercom-nassau-county, aiphone-intercom-nyc, aiphone-intercom-queens, aiphone-intercom-staten-island, aiphone-intercom-westchester-county)
+Checked so far: 3,214 of 3,214 service pages (sweep position 600).
+Pass the full blueprint check: 126. Fail: 3,088.
+Sent back to the factory for a rebuild this run: 6 (alarm-installation-new-utrecht-brooklyn-ny, apartment-building-security-camera-installation-dutchess-county, apartment-building-security-camera-installation-putnam-county, apartment-building-security-systems-bronx, apartment-building-security-systems-brooklyn, apartment-building-security-systems-westchester-county)
 
 ## Most common failures
 
