@@ -1,0 +1,554 @@
+<<<META>>>
+{"title": "2N Intercom Installation & Upgrades Hudson Valley NY", "meta_description": "2N intercom installation and upgrades in the Hudson Valley: lobby panels on old buzzer wire in Yonkers walk-ups, Putnam gates, readers and elevator units.", "service_type": "2N Intercom Installation", "service_name": "2N Intercom Installation and Upgrades in the Hudson Valley", "howto": {"name": "How a 2N intercom installation runs in a Hudson Valley building", "description": "The steps Abstract Enterprises Security Systems follows to plan, install and hand over a 2N intercom system in Westchester, Rockland, Orange, Putnam, Dutchess and Ulster counties.", "totalTime": "P1D", "tools": ["Cable tester and tone kit", "PoE switch with battery backup", "Laptop with the 2N web interface", "Door strike and power supply", "2N 2Wire converters where old cable is reused"], "steps": [{"name": "Share photos and building details", "text": "The owner or manager sends photos of the entrance panel, one apartment or office station, the equipment closet and the door, with the county, town and number of units."}, {"name": "Paid site visit", "text": "A technician makes the $250 visit, tests the old cable pair by pair, checks the door hardware, power and network, and notes what can stay."}, {"name": "Written scope and price", "text": "The owner receives a written scope naming the 2N entrance station, the answering units or app plan, the cable approach, the door hardware and the price."}, {"name": "Deposit, order and scheduling", "text": "Equipment is ordered once the deposit is paid, and install days are set with the owner, board or manager, with notices posted for residents."}, {"name": "Rough-in while the old system runs", "text": "Cable, PoE switch, 2N 2Wire or 2wire-IP switches, power supply and door strike are installed while the old intercom keeps answering the door."}, {"name": "Cutover and unit testing", "text": "The old panel comes off, the 2N station goes on, and every apartment or office call path and door release is tested one at a time."}, {"name": "Programming and My2N setup", "text": "The directory, codes, cards, Bluetooth access, schedules and any My2N accounts are configured, and the manager is shown the everyday tasks."}, {"name": "Handover", "text": "The owner walks the system with the technician, receives written notes on what was installed and takes the administrator logins."}]}, "breadcrumb_parent_name": "Home", "og_image": 1}
+<<<CONTENT>>>
+<div style="background:#C8102E;color:#fff;text-align:center;font-size:.82rem;font-weight:600;padding:9px 16px;margin-top:72px">A lobby panel nobody can hear in a Yonkers walk-up, a phone-line entry box at a Rockland condo, a gate in Putnam that rings no one? 2N installation, upgrades and repair across the Hudson Valley: <a href="tel:+18004860943" style="color:#fff;text-decoration:underline">(800) 486-0943</a></div>
+<div class="cx" style="padding-top:22px;font-size:.78rem;color:var(--g)"><a href="/" style="color:var(--a);text-decoration:none">Home</a> › <span>2N Intercom Hudson Valley</span></div>
+
+<section class="hero" style="min-height:auto;padding-top:10px">
+<div class="cx" style="position:relative;z-index:1;padding-top:26px;padding-bottom:60px">
+<div class="hero-grid">
+<div>
+<div class="rv"><div class="hbadge">Westchester · Rockland · Orange · Putnam · Dutchess · Ulster — Prewar Walk-Ups, Garden Apartments, Condo Associations, Mixed-Use Main Streets, Offices, Gated Homes and Elevator Buildings</div></div>
+<div class="rv"><h1>2N Intercom<br>Installation &amp; Upgrades in<br><span class="ac">the Hudson Valley</span></h1></div>
+<div class="rv"><p style="font-size:.85rem;font-weight:600;letter-spacing:.06em;color:rgba(17,24,39,.45);margin:16px 0 18px;text-transform:uppercase">2N IP Entrance Stations · Retrofits Over Existing Buzzer Cable · My2N App Answering · Access Unit Readers · LiftIP Elevator Units · 2N Repair and Service</p></div>
+<div class="rv"><p class="hsub">2N intercom installation in the Hudson Valley starts at $250 for the site visit, and the 2N system itself is priced in a written quote after a technician has tested the cable, the door and the network you already have. Most of the 2N calls we get from the six counties north of the city are upgrades rather than blank-slate projects: an owner in Mount Vernon whose 1960s buzzer panel has worn-out buttons, a condo board in Fishkill paying for a telephone line that rings a dwindling list of landlines, a Kingston landlord who lives two hours away and wants to issue a tenant's door code from a phone, or a family in Garrison with a long driveway and a gate nobody answers. 2N, the Prague maker that has been part of Axis since 2016, builds IP door stations, apartment answering units, Bluetooth and card readers and elevator communicators that all speak the same open language, which is why we install it where a building wants one long-lived system rather than another patch. This page explains how 2N fits the walk-ups, garden complexes, associations, offices and houses of Westchester, Rockland, Orange, Putnam, Dutchess and Ulster, what old wiring it can reuse, what the state rules outside New York City actually say, and how a changeover works while people live in the building.</p></div>
+<div class="rv br"><a href="#quick-form" class="bp">Get Free Quote →</a><a href="tel:+18004860943" class="bo">Call (800) 486-0943</a></div>
+<div class="rv"><ul class="pg-list" style="margin:16px 0 0 18px;font-size:.88rem"><li><a href="tel:+18004860943" class="lnk">Call or text (800) 486-0943</a>, <a href="https://wa.me/17186790359" class="lnk">send photos of the entrance panel and one apartment unit on WhatsApp</a>, or <a href="#quick-form" class="lnk">use the short request form</a></li><li>2N installation and upgrades first, plus 2N repair on systems we or other companies installed</li><li>Rated 4.7★ across 201 Google Reviews</li></ul></div>
+<p class="pg-stamp" style="margin-top:18px;font-size:.8rem;color:var(--g)">Last updated December 6, 2026, checked against 2N's own pages for the IP Style, IP Verso 2.0, IP One, IP Solo, Access Unit 2.0, 2N 2Wire, Clip 2wire-IP, indoor stations, LiftIP 2.0, the My2N app and management platform and 2N's retrofit guide; New York's Multiple Dwelling Law section 3 and Multiple Residence Law section 3; the New York State Education Department and the Town of Harrison on the 2025 Uniform Code that took effect December 31, 2025; the Westchester County Department of Health's 2025 housing data brief; and News 12 Hudson Valley reporting from Yonkers and Poughkeepsie. · Abstract Enterprises Security Systems, NYS license #12000287431 · crews dispatched from our Bronx office at 460 E Fordham Rd</p>
+</div>
+<div class="hero-img rv">
+<figure class="pg-fig rv"><img src="{{IMG:1}}" alt="2N intercom installation Hudson Valley" title="2N intercom installation in the Hudson Valley" width="415" height="690" loading="eager"><figcaption>A photo from our job library, taken on a Bronx job and not in the Hudson Valley: blue cable coming out of a plastic wall box fixed to a steel stud in an open partition. This is the rough-in stage for an apartment answering unit, and it is what a gut-renovated unit in a White Plains or Beacon building looks like before a 2N indoor station goes on the wall.</figcaption></figure>
+<div class="hf-card" style="margin-top:26px;max-width:420px;width:100%">
+<div class="hf-head" style="padding:14px 20px 10px">
+<div class="hf-title" style="font-size:1rem">Hudson Valley 2N Request</div>
+<div class="hf-sub" style="font-size:.75rem">Give us the county, the town or village and the kind of building. A technician calls back with the next step.</div>
+</div>
+<form class="hf-form" id="hf" action="/api/contact" method="POST" style="padding:10px 20px 14px;gap:10px">
+{{FORM_HIDDEN}}
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+<input type="text" name="name" placeholder="Full Name *" required>
+<input type="tel" name="phone" placeholder="Phone *" required>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+<input type="email" name="email" placeholder="Email">
+<select name="property" required>
+<option value="" disabled selected>Type of property *</option>
+<option>House, estate or gated driveway</option><option>Two- to four-family house</option><option>Walk-up or elevator apartment building</option><option>Garden apartment complex</option><option>Condo, co-op or townhouse association</option><option>Shop with apartments above</option><option>Office, medical or professional building</option><option>School, daycare or house of worship</option><option>Warehouse or industrial building</option><option>Something else</option>
+</select>
+</div>
+<select name="service" required>
+<option value="" disabled selected>What do you need? *</option>
+<option value="Replace old intercom">Replace an old buzzer or audio intercom with 2N</option>
+<option value="Replace telephone entry">Replace a phone-line entry panel with 2N</option>
+<option value="New 2N system">New 2N system for a new or renovated building</option>
+<option value="Gate">2N station at a gate or driveway</option>
+<option value="Readers">2N readers, keypads or Bluetooth access</option>
+<option value="Elevator">2N elevator communicator</option>
+<option value="Repair">2N repair or service</option>
+<option value="Other">Something else</option>
+</select>
+<textarea name="message" placeholder="County and town or village, number of apartments or suites, the make of the current system if you know it, and whether people should answer on a wall unit, a phone or both." rows="3" style="padding:11px 12px;font-size:.84rem;resize:vertical"></textarea>
+<label style="display:flex;align-items:flex-start;gap:8px;font-size:.72rem;color:#6b7280;line-height:1.5;cursor:pointer;margin-top:2px"><input type="checkbox" name="sms_consent" value="yes" required style="margin-top:2px;accent-color:#C8102E;flex-shrink:0;width:14px;height:14px">I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label>
+<button type="submit" class="hf-btn" id="hf-btn" style="padding:12px;font-size:.9rem">Send Request →</button>
+<p id="hf-status" role="status" aria-live="polite" style="font-size:.72rem;color:#6b7280;margin:0"></p>
+</form>
+<div class="hf-ok" id="hf-ok">
+<div style="font-size:28px;margin-bottom:8px">✅</div>
+<div class="hf-title" style="font-size:.95rem">Request Sent!</div>
+<div class="hf-sub" style="font-size:.78rem">Thank you. A technician will call you about the Hudson Valley property shortly.</div>
+</div>
+</div>
+</div>
+</div>
+<div class="stats rv"><div class="st"><div class="stn">25+</div><div class="stl">Years Experience</div></div><div class="st"><div class="stn">6</div><div class="stl">Hudson Valley Counties</div></div><div class="st"><div class="stn">100%</div><div class="stl">Licensed &amp; Insured</div></div><div class="st"><div class="stn">4.7★</div><div class="stl">201 Google Reviews</div></div></div>
+<p class="rv" style="text-align:center;font-size:.85rem;font-weight:600;margin-top:14px;color:var(--g)">Owner-operated since 2002 · Thousands of jobs completed · Booked within 2 hours</p>
+</div></section>
+
+<section class="sg" style="padding:46px 0"><div class="cx" style="max-width:900px">
+<div class="rv">
+<p class="bt"><strong>Quick answer for the Hudson Valley.</strong> A 2N intercom job here opens with a $250 site visit. The technician tests the old intercom cable to each unit, the door release, the power and the building network, and you then get a written quote that names the 2N entrance station, how residents or staff will answer (a 2N indoor station, the My2N app, or both), what happens at the door, and the price. Older buildings can often keep their existing two-wire cable, because 2N makes converters and a 2wire-IP answering unit built for that; new and gutted buildings normally go straight to Cat6 and power over Ethernet. A 2N station and indoor units on the same local network call each other without the cloud, so the door keeps working if the internet drops. We book requests within two hours and schedule visits seven days a week, first come first served once the visit is paid. Call or text <a href="tel:+18004860943" class="lnk">(800) 486-0943</a>, or send photos on <a href="https://wa.me/17186790359" class="lnk">WhatsApp</a>.</p>
+</div>
+</div></section>
+<section class="sw"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">The Neighborhood</span></div>
+<h2>Why Hudson Valley Properties Need a 2N Intercom Plan of Their Own</h2></div>
+<div class="rv">
+<p class="bt">A great deal of what is written about apartment intercoms in New York is really about the five boroughs. It talks about HPD inspectors, Class B violations and city privacy rules for smart locks. North of the Bronx line those details mostly fall away, and what replaces them is less tidy: a patchwork of city, town and village codes, buildings of every age and shape, owners who are often not on site, and longer drives between the property and anyone who can fix the door. That is why this hub page exists, and why the county pages under it go into each county's own buildings.</p>
+<p class="bt">Start with which state law even applies. The Multiple Dwelling Law, home of the well-known section that tells larger newer apartment buildings to keep a working intercom, says in its section 3 that it covers cities with a population of three hundred twenty-five thousand or more. The state's other housing statute, the Multiple Residence Law, says in its own section 3 that it applies to all cities of less than three hundred twenty-five thousand people and to all towns and villages. Every city, town and village in Westchester, Rockland, Orange, Putnam, Dutchess and Ulster falls into that second group. So the familiar "the law requires an intercom" line that floats around the internet is a New York City rule being repeated as if it were statewide. Whether a particular Hudson Valley building has a duty to keep a working intercom depends on the Multiple Residence Law, any local code the municipality has adopted, the lease and any housing program the building is enrolled in. We do not give legal advice on that question; the building department or the owner's attorney does. What we can say from experience is that Hudson Valley owners rarely call us with a violation deadline. They call because the system is failing, tenants are frustrated, and they want something that will last.</p>
+<p class="bt">Then there is the building stock itself, which is older than many people assume. The Westchester County Department of Health's 2025 data brief on housing, built from Census survey figures for 2019 to 2023, counts 109,608 homes built in 1939 or earlier, which is 27.7 percent of the county's housing, and shows that more than half of the county's housing was built before 1960. The same brief counts 139,962 renter-occupied homes, and 71,910 of those rentals are in buildings of ten or more units. Those are exactly the buildings that were fitted with a lobby panel, a speaker grille and a handset in every apartment decades ago, joined by thin multi-conductor cable that runs up stairwells and through plaster. That cable is the single biggest factor in what a 2N upgrade costs, and it is why our surveys spend so long on it.</p>
+<p class="bt">Finally there is the security problem that the front door is meant to solve. In February 2026, News 12 Hudson Valley reported that residents of an apartment building on Locust Hill Avenue in Yonkers described unhoused people sleeping in the building and drug use in the lobby. That report did not mention the intercom, and we make no claim about that building. But anyone who manages a Hudson Valley multifamily property recognizes the pattern: once the entry system stops working, the outer door gets propped, the lock gets taped, and the lobby stops being private. A 2N entrance station with video, a working door release and a log of who was let in at what time is one of the most practical ways to give that door back to the residents. Most Hudson Valley owners who call us also pair the intercom with readers on the side and rear doors, which 2N handles on the same platform.</p>
+</div>
+<div class="rv">
+<h3 class="pg-h3">Six facts that shape 2N work north of the city</h3>
+<ul class="pg-list">
+<li><strong>The state housing law changes at the city line.</strong> Multiple Dwelling Law section 3 covers cities of 325,000 people or more; Multiple Residence Law section 3 covers smaller cities and all towns and villages, which is every Hudson Valley municipality.</li>
+<li><strong>The building code changed on December 31, 2025.</strong> The New York State Education Department's facilities office announced that the 2025 Uniform Code and Energy Code took effect that day, after a transition from October 1 to December 30, 2025, with no grace period afterward. Door hardware we install on new permits is designed to the code in force.</li>
+<li><strong>2N's retrofit kit is sized for mid-size blocks.</strong> 2N's own retrofit guide describes the IP Style or IP Verso 2.0 with the Clip 2wire-IP answering unit as designed for blocks of 20 to 50 units, which matches a large share of the walk-ups in the southern Westchester cities, Newburgh and Poughkeepsie.</li>
+<li><strong>Distance shapes the plan.</strong> A Saugerties or Port Jervis property is a long drive from our Bronx office, so the survey has to answer every question and the system has to be manageable remotely through 2N's platform rather than by a technician standing at the panel.</li>
+</ul>
+</div>
+</div></section>
+
+<section class="sg"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">The Counties</span></div>
+<h2>2N Intercom Work County by County Across the Hudson Valley</h2></div>
+<div class="rv">
+<p class="bt">The six counties we cover north of the city share a river and a commuter rail line, and not much else when it comes to front doors. Here is how the 2N requests we hear about differ from one county to the next, starting with the county that has its own detailed 2N page.</p>
+<h3 class="pg-h3">Westchester County</h3>
+<p class="bt">Westchester is where the Hudson Valley looks most like the city. Yonkers, Mount Vernon, New Rochelle and White Plains hold most of the county's true apartment buildings, from four-story brick walk-ups with a vestibule and a row of push buttons to postwar elevator buildings with sixty or more apartments. The river towns and the Sound Shore add co-ops and condominiums whose boards treat the lobby as the building's face, and the main corridors are lined with medical offices and small professional buildings. A typical Westchester 2N job is replacing a worn lobby panel with an IP Style touchscreen or a modular IP Verso 2.0, deciding whether apartment answering moves to the My2N app or to wall units, and adding readers on the garage and side doors. We go into the county's cities, its co-op and condo boards and its office corridors in detail on our <a href="/2n-intercom-westchester-county" class="lnk">2N intercom installation page for Westchester County</a>.</p>
+<h3 class="pg-h3">Rockland County</h3>
+<p class="bt">Rockland's multifamily housing leans toward garden apartment complexes and two-family houses rather than tall buildings, with condo communities in the Clarkstown and Orangetown hamlets and a large number of schools, houses of worship and community buildings. That makes a Rockland 2N design more about many small entrances on one system than about one big lobby. Each building in a complex gets its own entrance station, the management office sees every door in one place, and readers handle side doors, laundry rooms and community rooms.</p>
+<h3 class="pg-h3">Orange County</h3>
+<p class="bt">Orange runs from the old river city of Newburgh, with its brick row buildings and conversions, through Middletown and Port Jervis to suburban towns with newer complexes, warehouses and distribution buildings along the highways. The 2N work there splits between replacing tired systems in older multi-unit buildings and putting entrance stations and readers on commercial and industrial doors, where a visitor needs to be seen and spoken to before anyone opens a loading-dock man door.</p>
+<h3 class="pg-h3">Putnam County</h3>
+<p class="bt">Putnam is mostly houses, many of them set back on long driveways, with small commercial centers in Carmel, Brewster, Mahopac and along Route 6 and Route 9, and the village of Cold Spring on the river. Most 2N requests here are for a single-family station at the front door or the gate, ringing an indoor unit and the owner's phone, and for small offices and shops that want to see who is at the back door before unlocking it.</p>
+<h3 class="pg-h3">Dutchess County</h3>
+<p class="bt">Dutchess combines the city of Poughkeepsie, with its older walk-ups and a growing number of new apartment buildings, the city of Beacon, where former industrial buildings have been converted to apartments and studios, and condo and townhouse communities around Fishkill and Wappingers Falls. Its 2N jobs range from lobby retrofits in occupied buildings to new IP systems in buildings whose walls are open during renovation.</p>
+<h3 class="pg-h3">Ulster County</h3>
+<p class="bt">Ulster centers on Kingston, with its apartment buildings, historic Stockade and Rondout districts and mixed-use streets, and continues to villages such as New Paltz, Saugerties and Woodstock where shops sit below apartments and many owners live elsewhere. Remote management is the main reason Ulster owners ask about 2N: issuing and revoking codes, seeing the side door and opening it for a contractor from a phone, without a drive.</p>
+</div>
+</div></section>
+
+<section class="sw"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">What We Install</span></div>
+<h2>2N Intercom Services in the Hudson Valley, From Replacement to Repair</h2></div>
+<div class="rv">
+<p class="bt">Nearly every 2N installation we price in the six counties replaces something. The equipment already on the wall decides how much of the old system can stay, how long the job runs and how the cutover is planned, so it is the first thing we ask about. These are the systems we find most often, and what a 2N replacement looks like for each.</p>
+<h3 class="pg-h3">Replacing an analog buzzer or audio intercom with 2N</h3>
+<p class="bt">Postwar walk-ups and garden buildings were usually wired with a lobby panel of push buttons, a speaker, and an audio handset or speaker box in each apartment, all on multi-conductor cable. Nutone, M&amp;S and Lee Dan equipment turns up often in Hudson Valley buildings, alongside panels whose maker is long gone. When the complaints are a handset that buzzes but cannot be heard, a door release that works from some floors and not others, or buttons worn smooth, the 2N answer is an IP entrance station at the door and either a 2N answering unit or the My2N app in each apartment. If a single failed part is the real problem, the honest answer may be a repair instead, and our <a href="/intercom-repair-hudson-valley" class="lnk">Hudson Valley intercom repair team</a> handles that side for every brand.</p>
+<h3 class="pg-h3">Replacing a telephone entry system with 2N</h3>
+<p class="bt">Condo associations, office parks and gated communities in the Hudson Valley often have a telephone-entry box that dials residents over a dedicated phone line. As landlines disappear, those boxes turn into a monthly bill for a line that reaches fewer and fewer people, and a resident who changed numbers simply stops getting calls. A 2N station replaces the box and calls residents through the My2N app, through 2N indoor stations, or through any SIP phone system the association already runs, since 2N intercoms are built on open SIP calling. The resident list then lives in software that the manager can edit, rather than in a phone company's records.</p>
+<h3 class="pg-h3">Replacing an older video intercom with a 2N upgrade</h3>
+<p class="bt">Some Hudson Valley buildings already have a video intercom from another maker that has reached the end of its support, or one installed by a company that has since closed. If that system was run on Cat5e or Cat6, a 2N upgrade can often reuse the cable as is. If it used a proprietary bus cable, we treat it like the analog systems above and test it for reuse through 2N's two-wire products. We also see older 2N systems: 2N lists the IP Force as discontinued, with a final order date of June 30, 2026, so a building with a failed IP Force station is now choosing a current 2N model rather than a like-for-like part.</p>
+<h3 class="pg-h3">Replacing a doorbell or a gate call box with 2N on a house</h3>
+<p class="bt">On houses and estates, the thing being replaced is usually a wired doorbell, a consumer video doorbell that never quite stays connected, or a gate call box with a handset in the kitchen. 2N's single-family stations, the IP One and the IP Solo, ring an indoor station and the owner's phone, open a door strike or a gate input, and give the house the same kind of hardware an office building uses. For homeowners weighing 2N against a premium single-family door station from another maker, our <a href="/doorbird-vs-2n" class="lnk">DoorBird vs 2N comparison</a> sets the two side by side.</p>
+<h3 class="pg-h3">The full list of 2N services we provide in the six counties</h3>
+<ul class="pg-list">
+<li><strong>2N intercom installation</strong> for apartment, condo, co-op, office, school and house entrances, new or replacement.</li>
+<li><strong>2N retrofit installation</strong> over existing intercom cable, using 2N 2Wire converters and the Clip 2wire-IP answering unit where the cable tests clean.</li>
+<li><strong>2N access control installation</strong> with Access Unit 2.0 readers for cards, PIN codes, Bluetooth phones and fingerprints on side doors, amenity rooms and gates.</li>
+<li><strong>2N elevator intercom installation</strong> on the low-voltage side, with LiftIP 2.0 communicators, coordinated with the building's elevator contractor.</li>
+<li><strong>2N system programming and My2N setup</strong>, including directories, schedules, guest codes and app accounts.</li>
+<li><strong>2N repair, maintenance and replacement parts</strong> on systems we installed and on systems other companies installed.</li>
+</ul>
+</div>
+<figure class="pg-fig rv"><img src="{{IMG:2}}" alt="2N intercom replacement Hudson Valley" title="2N intercom replacement in the Hudson Valley" width="748" height="392" loading="lazy"><figcaption>A photo from our job library, taken on a Bronx job and not in the Hudson Valley: bundles of blue, white, purple and red cable dropping from a ceiling into an equipment rack above a monitor. In a mid-size elevator building in New Rochelle or Poughkeepsie, this rack is where a 2N system's PoE switch, battery backup and network link to the entrance station live.</figcaption></figure>
+</div></section>
+
+<section class="sg"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Reusing the Wire</span></div>
+<h2>2N Retrofit Installation on the Cable Already in Hudson Valley Walls</h2></div>
+<div class="rv">
+<p class="bt">Ask any owner what scares them about replacing an apartment intercom and the answer is the walls. Pulling new Cat6 from a basement to every apartment in an occupied building with finished plaster, painted stairwells and residents in every unit means opening ceilings and chases, patching, painting and coordinating access to every home. In a three-story garden building it is disruptive; in a five-story prewar walk-up with one cramped riser it can be the most expensive part of the project by a wide margin. So the question we answer first on almost every Hudson Valley survey is whether the cable that is already there can carry a 2N system.</p>
+<p class="bt">2N has built a set of products for exactly that question, and its retrofit guide for apartment buildings lays them out. At the entrance, an IP Style or IP Verso 2.0 station connects through a 2wire-IP adapter. In each apartment, the 2N Clip 2wire-IP answering unit replaces the old wall handset, with a 4.3-inch color screen and three touch buttons, and it is powered over the same two wires that carry its audio and video. 2N's product page for the Clip 2wire-IP recommends one pair of Cat3 or better, 24 AWG cable, needs a Clip 2wire-IP switch for every floor or every six stations, and says plainly to always verify the condition of legacy cabling before use. Where a single IP device needs to reach a single point over old wire, the 2N 2Wire converter pair carries IP data, audio, video and PoE power over two existing conductors, and 2N lists distances up to 220 meters.</p>
+<p class="bt">The phrase "verify the condition of legacy cabling" is where our survey does its real work. We trace each pair from the equipment location to each apartment, check it for opens, shorts and crossed conductors, and look at how the old system was laid out. Some buildings have a separate home run to every apartment; others were wired as a long chain from unit to unit, spliced in junction boxes in the halls or the cellar. Both can sometimes be reused, but the layout decides where the 2wire-IP switches go and how many units share a run. A corroded splice in a basement junction box or a pair cut during a kitchen renovation in 1998 is common, and finding it on the survey rather than on install day is the difference between a clean cutover and a second trip up the Thruway.</p>
+<p class="bt">2N's retrofit guide also describes two other routes for buildings where the old cable is unusable or missing. One is wireless: an IP Verso 2.0 at the entrance with a cellular router, 2N Indoor View units on Wi-Fi in the apartments, or the My2N app acting as a virtual answering unit with no apartment hardware at all. The other is a hybrid, mixing wired, two-wire and wireless parts in the same building. 2N also sells cover plates sized to hide the holes left by an old panel, which matters in a vestibule with tile or marble that the board does not want to replace.</p>
+<h3 class="pg-h3">How we choose the cable approach for a Hudson Valley building</h3>
+<ul class="pg-list">
+<li><strong>Two-wire retrofit</strong> when the building is occupied, the walls are finished, the old pairs test clean to most apartments, and residents want a screen on the wall without anyone opening plaster.</li>
+<li><strong>Full IP on new Cat6</strong> when the building is new or gutted, when several entrances, readers and an elevator need to share one network, or when the owner wants larger indoor touchscreens in every unit.</li>
+<li><strong>Hybrid</strong> when the entrance, office and elevator get new Cat6 and PoE while apartment runs stay on two-wire, a common pattern in garden complexes where each building has its own small stair hall.</li>
+<li><strong>App-only or Wi-Fi</strong> when apartment cable is missing or ruined and the residents are comfortable answering on phones or Wi-Fi units. It avoids apartment wiring, but it relies on residents' phones and on Wi-Fi coverage inside thick prewar walls, and we say so in the quote.</li>
+</ul>
+</div>
+<figure class="pg-fig rv"><img src="{{IMG:7}}" alt="2N retrofit installation Hudson Valley" title="2N retrofit installation in the Hudson Valley" width="710" height="215" loading="lazy"><figcaption>A photo from our job library, taken on a Bronx job and not in the Hudson Valley: bundles of blue and white low-voltage cable running along a pipe and a beam across a cellar ceiling. Cellars in Mount Vernon and Newburgh walk-ups look much like this, and the old intercom cable we test for a 2N retrofit usually runs through them on its way to the riser.</figcaption></figure>
+</div></section>
+<section class="sw"><div class="cx">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Building Specialists</span></div></div>
+<div class="rv"><h2>2N Intercom for the Hudson Valley's Architecture</h2></div>
+<div class="rv"><p class="bt">2N makes stations from a single button up to a ten-inch touchscreen, answering units from an audio-only handset to a seven-inch touchscreen, and separate readers and elevator units, so the same brand can be sized to very different buildings. These are the property types we design 2N systems for most often in the six counties.</p></div>
+<div class="pg rv">
+<div class="sc"><h3>Prewar and postwar walk-ups</h3><p>Four- to six-story brick buildings in Yonkers, Mount Vernon, Newburgh and Poughkeepsie with a vestibule, one lobby panel and old handsets upstairs. Usually a retrofit over the existing cable.</p></div>
+<div class="sc"><h3>Garden apartment complexes</h3><p>Rows of two- and three-story buildings, each with its own stair hall. One 2N station per entrance on a single system the office can run from one screen.</p></div>
+<div class="sc"><h3>Co-ops, condos and townhouse associations</h3><p>Boards that care how the lobby looks, gates and clubhouses, and residents who want the phone, the wall unit or both. Directory stations plus readers.</p></div>
+<div class="sc"><h3>Mixed-use main-street buildings</h3><p>A shop below and two or three apartments above a narrow side door, often with an owner who lives elsewhere and manages everything from a phone.</p></div>
+<div class="sc"><h3>Offices, clinics and industrial doors</h3><p>A reception desk that sees and speaks to visitors, staff who badge in, and loading-dock or rear doors that need a camera before anyone opens them.</p></div>
+<div class="sc"><h3>Houses, estates and gated driveways</h3><p>A single-family 2N station at the front door or a gate pier, an indoor unit in the house and the owner's phone as the fallback.</p></div>
+</div>
+</div></section>
+
+<section class="sg"><div class="cx" style="max-width:900px">
+<div class="rv">
+<h3 class="pg-h3">Walk-ups with a vestibule and a single lobby panel</h3>
+<p class="bt">The classic Hudson Valley walk-up sits in the older cities: four to six stories of brick, a small outer vestibule with mailboxes, an inner lobby door, a stair and sometimes a small elevator. The intercom is a long panel of buttons in the vestibule and a handset in every apartment. For these, the 2N choice is usually the IP Style, whose ten-inch touchscreen holds a searchable directory and an on-screen keypad, or a modular IP Verso 2.0 built up from button, keypad, reader and display modules to fit the opening the old panel leaves. 2N rates the IP Style at IP65 and IK08 and the IP Verso 2.0 at IP54 and IK08, and both mount surface or flush.</p>
+<p class="bt">Two details come up in nearly every walk-up. The first is the vestibule: the station often sits on the outer wall while the locked door is the inner one, and in some buildings both doors need to release, one after the other. The second is the cable: these buildings are where 2N's two-wire retrofit earns its keep, because the riser is already full and every apartment is occupied. We plan the two-wire switches by floor, keep the old system running during rough-in, and swap apartments over one at a time.</p>
+<h3 class="pg-h3">Garden apartment complexes with many small front doors</h3>
+<p class="bt">Garden complexes are a Hudson Valley signature, especially in Rockland, Orange and Dutchess: rows of brick or frame buildings around parking courts, each building with its own entry and a handful of apartments. When the original buzzers fail, they fail one building at a time, and the superintendent spends the week walking from door to door. A 2N design treats each entrance as its own station on one shared system. The management office uses 2N's platform to see every station, add and remove residents and set access groups by building, and residents answer on Clip 2wire-IP units over the existing cable or on the My2N app. The part that usually needs new work is the link between buildings, because the old systems were almost never connected across a complex; we look for existing conduit or an existing network path to each building before proposing anything that involves trenching.</p>
+</div>
+<figure class="pg-fig rv"><img src="{{IMG:3}}" alt="2N apartment intercom installation Hudson Valley" title="2N apartment intercom installation in the Hudson Valley" width="615" height="1000" loading="lazy"><figcaption>A photo from our job library, taken on a Bronx job and not in the Hudson Valley: a plain corridor with a grey door at the end, a small black camera on the drop ceiling and two blank wall plates on a white wall. Upper-floor hallways in garden buildings across Rockland and Orange look much like this, and the blank plates are the kind of spot where an old handset comes off and a 2N answering unit goes on.</figcaption></figure>
+<div class="rv">
+<h3 class="pg-h3">Co-op, condo and townhouse associations</h3>
+<p class="bt">Associations in the river towns, the Sound Shore, Fishkill, Wappingers Falls, Carmel and the Rockland hamlets bring the longest list of doors: a lobby or gatehouse, a vehicle gate, a pool gate, a clubhouse with a gym, a mail room and a management office. Board members want the lobby to look right, residents want to answer on their phones, and some older owners want a screen on the kitchen wall. 2N handles that mix because the indoor units and the app are options on the same system. An apartment can have a 2N Indoor View touchscreen, a simpler Indoor Compact, an audio-only Indoor Talk, the My2N app or a combination, and the board decides whether the association pays for wall units or leaves them to owners.</p>
+<p class="bt">For the doors around the lobby, 2N Access Unit 2.0 readers take cards, PIN codes, Bluetooth phones through 2N's WaveKey, and fingerprints, in a slim unit 2N says needs no separate controller. The clubhouse can then open to residents at set hours and stay locked otherwise, and the board can see who used which door. For the vehicle gate, a 2N station signals the gate operator's input; the operator, its safety sensors and its power belong to the gate company, and we coordinate with them rather than touching their equipment.</p>
+<h3 class="pg-h3">Main-street buildings with a shop below and apartments above</h3>
+<p class="bt">The village main streets of the Hudson Valley, from Nyack and Ossining to Beacon, Rhinebeck, New Paltz and Saugerties, are lined with buildings that have a storefront on the ground floor and two or three apartments above a narrow side door. The owner may live in another county or another state. For these owners 2N is mostly about control at a distance: a compact station at the side door, tenants answering on the app, and the owner holding the administrator account so codes for new tenants, contractors and inspectors can be issued and revoked from a phone. Where the building sits in a local historic district, any change to the facade may need the village's review before we mount anything; we ask the owner to check first and we can supply 2N's product drawings and photos for that review.</p>
+</div>
+<figure class="pg-fig rv"><img src="{{IMG:9}}" alt="2N commercial intercom Hudson Valley" title="2N commercial intercom in the Hudson Valley" width="470" height="235" loading="lazy"><figcaption>A photo from our job library, taken on a Bronx job and not in the Hudson Valley: a yellow painted fascia board with a small black box on a bracket and a grey junction box near the top. Storefront fascias like this on Kingston, Beacon and Newburgh main streets are where the low-voltage feed for a side-door 2N station often has to be routed.</figcaption></figure>
+<div class="rv">
+<h3 class="pg-h3">Offices, clinics, schools and industrial buildings</h3>
+<p class="bt">Small office and medical buildings on the main roads of all six counties usually want a front door that stays locked, a receptionist who can see and talk to whoever is outside, and staff who come and go with a card or a phone. A 2N station at the entrance, answered on a desk unit or on the office's own SIP phones, covers the first two; Access Unit 2.0 readers cover the third. In multi-tenant buildings each suite gets its own directory entry, and the landlord keeps control of the building door schedule. Warehouses and distribution buildings in Orange and Dutchess add rear and loading-dock man doors, where a 2N station with a camera lets the office see a driver before releasing anything.</p>
+<p class="bt">Schools, daycares and houses of worship follow a stricter rule that sits above everything else: people inside must always be able to leave. The New York State Education Department's facilities planning office has published guidance against electromagnetic locking devices in school buildings and points to electric strikes working with panic hardware as the way to combine controlled entry with free exit. We follow that principle at any building where children or crowds gather. A 2N station at the entrance, a staff answering point at the front office, and an electric strike alongside the existing exit hardware is our standard design.</p>
+<h3 class="pg-h3">Houses, estates and gated driveways</h3>
+<p class="bt">Putnam, northern Westchester, Dutchess and Ulster are full of houses where the front door is far from the road and the driveway has a gate. 2N describes the IP One as designed for single-family homes, with an IP66 and IK08 rating, an anodized aluminium body in black, grey or bronze, a full HD camera with adaptive face zooming, and a backlit button that changes color to show idle, ringing, in-call or door-open status. The smaller IP Solo, with one button and a camera or audio-only option, suits a side door or a pedestrian gate. The hard part of a gate job is rarely the station; it is getting low-voltage power and a network connection out to the pier. Existing conduit for the gate operator can sometimes carry our cable; without it the options are new conduit, a point-to-point wireless link or a cellular router, and the written quote explains the trade-offs of each.</p>
+</div>
+<figure class="pg-fig rv"><img src="{{IMG:10}}" alt="2N door entry system Hudson Valley" title="2N door entry system in the Hudson Valley" width="228" height="368" loading="lazy"><figcaption>A photo from our job library, taken on a Bronx job and not in the Hudson Valley: the stone front of an older apartment building with tall windows and a camera on a steel arm above the ground floor. Older stone and brick fronts in Yonkers, Kingston and Poughkeepsie raise the same questions about where a 2N station and its cable can be mounted without damaging the facade.</figcaption></figure>
+</div></section>
+
+<section class="sw"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Commercial 2N Intercom</span></div>
+<h2>Business 2N Intercom in the Hudson Valley's Commercial Corridors</h2></div>
+<div class="rv">
+<p class="bt">Commercial 2N work in the Hudson Valley follows the roads. Each county has a handful of corridors where offices, clinics, shops and light industry concentrate, and each corridor has its own kind of front door. These are the ones our commercial requests come from most.</p>
+<ul class="pg-list">
+<li><strong>Central Avenue and the White Plains business district, Westchester.</strong> Medical suites, professional offices and multi-tenant buildings where a reception desk answers the door and each suite wants its own directory entry.</li>
+<li><strong>Route 59 through Nanuet, Spring Valley and Suffern, Rockland.</strong> Strip centers, medical buildings, schools and houses of worship, many with a single controlled front door during the day and readers on staff entrances.</li>
+<li><strong>Route 17 and Route 300 in Orange.</strong> Offices, warehouses and distribution buildings where the issue is often a rear man door or a loading dock that needs a camera and a voice before anyone opens it.</li>
+<li><strong>Route 9 from Fishkill to Poughkeepsie, Dutchess.</strong> Office parks, clinics and retail, plus the Main Street corridor in the city of Poughkeepsie, where News 12 Hudson Valley reported in September 2024 that the city was upgrading and adding street security cameras with a state grant.</li>
+<li><strong>Route 6 in Carmel, Mahopac and Brewster, Putnam.</strong> Small offices, shops and service businesses where the owner wants to see the back door from the counter or from a phone.</li>
+<li><strong>Broadway and the Uptown and Rondout districts in Kingston, Ulster.</strong> Mixed-use buildings, professional offices and small hospitality businesses, often in older buildings with historic fronts.</li>
+</ul>
+<p class="bt">For a business, a 2N station is less a doorbell than the front end of the building's access system. It answers into the phones the office already uses, because 2N intercoms work as SIP endpoints and can ring a desk phone, a ring group or a softphone; it logs every call and every door release; and it shares credentials and schedules with 2N Access Unit 2.0 readers on the other doors. 2N's IP Style also lists integrations with larger access platforms and video systems, which matters to a medical group or a company that already runs those systems at another location. For buildings that need cameras and readers on many doors beyond the intercom, the intercom is one part of a larger design that we scope together.</p>
+<h3 class="pg-h3">Compliance points we check on commercial 2N jobs</h3>
+<ul class="pg-list">
+<li><strong>Free egress.</strong> Every door we put on a 2N system still opens from the inside without a key, a card or special knowledge, whatever happens to the intercom or the power.</li>
+<li><strong>The code in force.</strong> New York's 2025 Uniform Code, including the 2025 Building, Fire, Property Maintenance and Existing Building Codes of New York State, took effect on December 31, 2025, as the Town of Harrison's building department posted. New permits are designed to it, and the local building department has the final word on each project.</li>
+<li><strong>Accessibility at the door.</strong> We mount stations and readers at heights that a seated visitor can reach and use, and the IP Style's two-way video lets a hearing-impaired visitor sign with a receptionist, a feature 2N describes on its product page.</li>
+<li><strong>Electrical work stays with electricians.</strong> We install the low-voltage side: PoE, power supplies on existing outlets, door strikes and readers. Any new line-voltage circuit is run by the building's licensed electrician.</li>
+</ul>
+</div>
+<figure class="pg-fig rv"><img src="{{IMG:5}}" alt="2N access control installation Hudson Valley" title="2N access control installation in the Hudson Valley" width="935" height="600" loading="lazy"><figcaption>A photo from our job library, taken on a Bronx job and not in the Hudson Valley: a lobby ceiling with a square vent, a lit red exit sign, recessed lights and a small black camera on a white wall. Lobbies in White Plains office buildings and Route 9 medical buildings share the same mix of exit signage, cameras and door hardware that a 2N entrance station has to work alongside.</figcaption></figure>
+</div></section>
+
+<section class="sg"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Equipment</span></div>
+<h2>Types of 2N Intercom Equipment We Install in the Hudson Valley</h2></div>
+<div class="rv">
+<p class="bt">2N's catalog is wide, and most buildings need only a few pieces of it. This is the short list we design with, checked against 2N's own product pages. 2N revises hardware and retires models, so every written quote names the exact model and version, and we recheck it against 2N's current page before ordering.</p>
+<h3 class="pg-h3">Entrance stations: what the visitor sees</h3>
+<ul class="pg-list">
+<li><strong>2N IP Style.</strong> A ten-inch 1280 by 800 touchscreen station with an on-screen keypad and a directory 2N rates for up to 10,000 users in office or residential mode, a high-resolution wide-angle camera with forensic wide dynamic range and adaptive face zoom, Bluetooth and RFID, PoE+ power, IP65 and IK08. Our usual choice for a lobby with dozens of apartments or a multi-tenant office building.</li>
+<li><strong>2N IP Verso 2.0.</strong> A modular station that combines up to 20 modules (buttons, keypad, display, card and Bluetooth reader, fingerprint reader) in a zinc frame, IP54 and IK08, rated by 2N for operation from minus 40 to 60 degrees Celsius. It fits the odd-sized openings old panels leave and suits gates and exposed entrances.</li>
+<li><strong>2N IP One.</strong> 2N's single-family station, IP66 and IK08, with a full HD camera and a color-coded status button. For houses and estate front doors.</li>
+<li><strong>2N IP Solo.</strong> A one-button station with or without a camera, surface or flush, IP54 and IK08. For side doors, pedestrian gates and small offices.</li>
+</ul>
+<h3 class="pg-h3">Readers: the other doors</h3>
+<ul class="pg-list">
+<li><strong>2N Access Unit 2.0.</strong> A reader that combines Bluetooth phone access, RFID cards, a touch keypad and fingerprint options in different versions, with no separate controller required, flush, surface or glass mounting, PoE or 12-volt power, IP54 and IK08, and an operating range 2N gives as minus 40 to 60 degrees Celsius. For garage doors, amenity rooms, side entrances and staff doors.</li>
+</ul>
+<h3 class="pg-h3">Answering units: where residents and staff pick up</h3>
+<ul class="pg-list">
+<li><strong>2N Indoor View.</strong> A seven-inch touchscreen in flush, surface or desk versions; 2N also offers it with Wi-Fi so no Ethernet cable is needed.</li>
+<li><strong>2N Indoor Compact.</strong> A smaller 4.3-inch unit for apartments that want video without a large screen.</li>
+<li><strong>2N Clip and Clip 2wire-IP.</strong> Compact units; the Clip 2wire-IP is the retrofit version powered over existing two-wire cable.</li>
+<li><strong>2N Indoor Talk.</strong> An audio-only unit with no display, for residents who just want to talk and open the door.</li>
+<li><strong>2N IP Handset.</strong> A unit with physical buttons that 2N lists as a cost-efficient option for multi-unit buildings, useful for residents who prefer a traditional handset.</li>
+</ul>
+<h3 class="pg-h3">Elevator and infrastructure</h3>
+<ul class="pg-list">
+<li><strong>2N LiftIP 2.0.</strong> An IP elevator emergency communicator using VoIP from the cab, in top-of-cabin and car-panel versions, powered by PoE or 10 to 30 volts DC.</li>
+<li><strong>2N 2Wire.</strong> A converter pair that carries IP, audio, video and PoE over two existing conductors.</li>
+</ul>
+</div>
+<figure class="pg-fig rv"><img src="{{IMG:8}}" alt="2N IP intercom installation Hudson Valley" title="2N IP intercom installation in the Hudson Valley" width="510" height="265" loading="lazy"><figcaption>A photo from our job library, taken on a Bronx job and not in the Hudson Valley: an open suspended-ceiling grid with ductwork, pipes and bundles of blue and white cable above it. Office suites along Central Avenue and Route 59 usually have a ceiling like this, which is the easy path for the Cat6 that feeds a 2N IP Style and its readers.</figcaption></figure>
+</div></section>
+
+<section class="sw"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Apps and Cloud</span></div>
+<h2>The My2N App and Platform: What a Hudson Valley Building Actually Pays For</h2></div>
+<div class="rv">
+<p class="bt">The question we hear most from Hudson Valley boards and owners is whether 2N comes with a monthly bill. The honest answer is that it depends on how residents answer the door, and that the building gets to choose. A 2N entrance station and 2N indoor stations on the same local network call each other directly. That path needs no cloud service, no app and no subscription, and it keeps working when the internet connection to the building is down. Cloud calling to phones is the part that can carry a charge.</p>
+<p class="bt">2N's My2N management platform is the cloud layer. 2N describes it as a way to connect to an installation remotely, set up devices, manage users, update firmware and diagnose problems, and to set access rights by apartment and by groups of users. 2N says most of the platform's features are free and that premium services, such as calling from an IP intercom to a smartphone, are charged under its pricing policy. 2N's published conditions for free cloud calling add an important detail for residential buildings: on new residential sites the first apartment is free for up to four mobile devices, and each qualifying 2N indoor station carries a free apartment licence for that station's lifetime. Commercial, non-residential projects pay for cloud calling. We do not quote My2N licence prices on this page; those are 2N's and they change, and the written quote states what applies to your building.</p>
+<p class="bt">The My2N app itself is what residents and staff see. 2N lists video calls from the entrance, time-limited guest QR codes and PIN codes, delivery codes, a call log with snapshots, WaveKey Bluetooth access that opens a reader as the phone approaches, and calling or sending the elevator from the app where the building's elevators are integrated. The app requires iOS 17 or Android 10 or newer, which is worth knowing in a building with many older residents. 2N's older Mobile Video app has been moving to My2N, so a building that set up Mobile Video years ago may find its residents being prompted to change apps.</p>
+<h3 class="pg-h3">Three ways Hudson Valley buildings set up 2N answering</h3>
+<ul class="pg-list">
+<li><strong>Wall units only.</strong> Every apartment gets a 2N indoor station; calls stay on the building network; no app is required. Best for buildings with many older residents or poor cellular coverage inside thick walls.</li>
+<li><strong>App only.</strong> No apartment hardware; residents answer on My2N. Lowest up-front cost and no apartment wiring, but every resident needs a recent smartphone, and cloud calling terms apply.</li>
+<li><strong>Both.</strong> The most common choice: wall units for those who want them, the app for those who are away or prefer their phones. Where a qualifying indoor station is installed, 2N's free apartment licence covers that apartment's app calls.</li>
+</ul>
+</div>
+</div></section>
+
+<section class="sg"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Elevator Buildings</span></div>
+<h2>2N Elevator Intercom Installation in Hudson Valley Buildings</h2></div>
+<div class="rv">
+<p class="bt">Elevator buildings are a minority in the Hudson Valley, concentrated in the southern Westchester cities, the larger buildings of Poughkeepsie, Newburgh and Kingston, senior housing, hospitals and office buildings. Where they exist, 2N covers two different jobs, and it is important to keep them apart.</p>
+<p class="bt">The first is the emergency communicator inside the car, the device a trapped passenger uses to talk to help. 2N's LiftIP 2.0 is an IP-based communicator that places a VoIP call from the cab to a monitoring center, with top-of-cabin and car-operating-panel versions, full-duplex audio, an induction loop output for hearing aids on some versions, and PoE or low-voltage DC power. Replacing an old analog emergency phone with LiftIP 2.0 often goes along with a building dropping its last analog phone lines. The second job is access: limiting which floors a card holder or visitor can reach, or letting a resident call the elevator from the My2N app, which 2N describes on its retrofit page for buildings whose elevators are integrated.</p>
+<p class="bt">Both jobs touch equipment that is not ours. Anything inside the elevator controller, the car operating panel wiring and the code requirements for elevator emergency communication belong to the building's elevator contractor, and the inspection that follows is theirs too. Our part is the low-voltage side: the network drop to the machine room or the top of the car, the PoE, the 2N device configuration and the integration with the intercom and access system. We schedule that work with the elevator company rather than around it, and we never tell a building that its elevator phone meets code; only the elevator contractor and the inspector can say that.</p>
+</div>
+<figure class="pg-fig rv"><img src="{{IMG:6}}" alt="2N elevator intercom installation Hudson Valley" title="2N elevator intercom installation in the Hudson Valley" width="200" height="460" loading="lazy"><figcaption>A photo from our job library, taken on a Bronx job and not in the Hudson Valley: a long drop ceiling and white walls running down a corridor toward a lit red exit sign. In an elevator building in Yonkers or Poughkeepsie, a ceiling like this is the cable path from the riser to the machine room for a 2N elevator communicator and the floor readers.</figcaption></figure>
+</div></section>
+
+<section class="sw"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Network and Power</span></div>
+<h2>Power, Network and the Equipment Closet Behind a 2N System</h2></div>
+<div class="rv">
+<p class="bt">A 2N system is a network system, and most of the problems we are called to fix on IP intercoms of any make start in the closet rather than at the door. We design that closet as carefully as the entrance.</p>
+<p class="bt">Power is the first item. 2N stations draw their power over the network cable, but not all of them draw the same amount: 2N specifies PoE+ (802.3at) for the IP Style, standard PoE (802.3af) for the IP Verso 2.0, IP One, IP Solo and Access Unit 2.0, and 2wire-IP power for the Clip 2wire-IP answering units. A switch that is fine for a few cameras can come up short once a touchscreen station, several readers and a dozen indoor units share it. We size the switch to the full load with headroom, and we put it and the router on a battery backup so a short outage does not drop the front door. The door strike usually has its own power supply on an existing outlet, chosen so the door behaves correctly when power is lost.</p>
+<p class="bt">The network is the second item. In a Hudson Valley apartment building the intercom often shares an internet connection with cameras, laundry machines and the superintendent's office. We keep the 2N devices on their own network segment, with fixed addresses and a clean path to the internet for My2N, so a new router from the internet provider or a tenant plugging into the wrong port does not take the intercom offline. In a garden complex the links between buildings need the same care, whether they are existing cable, new conduit or a wireless bridge.</p>
+</div>
+<figure class="pg-fig rv"><img src="{{IMG:11}}" alt="2N intercom repair Hudson Valley" title="2N intercom repair in the Hudson Valley" width="658" height="998" loading="lazy"><figcaption>A photo from our job library, taken on a Bronx job and not in the Hudson Valley: a narrow closet packed with tangled blue, white and yellow cables hanging over equipment, with a battery backup unit on the floor. This is the kind of closet we often find behind a failing intercom in an older Hudson Valley building, and the first thing we straighten out before a 2N system goes in.</figcaption></figure>
+</div></section>
+
+<section class="sg"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Door Hardware</span></div>
+<h2>The Door Itself: Strikes, Locks and Releases on a 2N Installation</h2></div>
+<div class="rv">
+<p class="bt">An intercom that rings perfectly and a door that does not open is a failed system, and in our experience the door is where most intercom complaints really live. Every 2N station and reader has a switch output that tells a lock to release; what that lock is, and how the door around it behaves, decides whether residents are happy with the job.</p>
+<p class="bt">Most Hudson Valley apartment entrances we see use an electric strike: the latch stays in the door, and the strike in the frame lets it pass when the intercom releases it. Strikes keep the existing key and the existing inside lever working, which is why they are our default on apartment buildings, offices and anywhere children or crowds gather. Magnetic locks are simpler to fit on some glass and aluminum storefront doors, but they hold the door with power and release it without power, so they come with exit requirements that the building code treats seriously: a way to release from inside, interfaces with the fire alarm, and behavior on power loss. The New York State Education Department's guidance against electromagnetic locks in schools is a reminder of how seriously. We use them only where the door and the code allow, and we put the plan in writing first.</p>
+<p class="bt">The door has to be ready as well. A sagging door, a worn closer that lets the door drift instead of latching, a frame that was painted shut or a storm-door gap on a house are all common in the Hudson Valley's older buildings, and each one will make a new strike look broken. The survey checks the door, the closer and the frame, and the quote lists any adjustments or replacement hardware. For a vestibule with two doors, we plan whether both release, in what order and with what delay. For a gate, the release signal goes to the gate operator's input and the gate company's safety devices stay as they are.</p>
+</div>
+</div></section>
+
+<section class="sw"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Occupied Buildings</span></div>
+<h2>Changing a Lived-In Hudson Valley Building Over to 2N</h2></div>
+<div class="rv">
+<p class="bt">Almost every 2N upgrade we plan in the Hudson Valley happens in a building where people live or work every day. Nobody can be left without a way to let in a visitor, a home health aide or a delivery for long, so the changeover is planned as carefully as the equipment.</p>
+<p class="bt">The order of work is what makes that possible. Rough-in comes first while the old system keeps running: the switch and battery backup in the closet, any new cable, the two-wire switches, the new strike and its power supply. Then the entrance station is swapped, usually in a single visit, and each apartment or suite is moved to its 2N answering unit or app and tested one by one. In an apartment building this means a call from the door to every unit, a door release from every unit, and a check that the right name rings the right home. Anything we cannot complete that day, for example an apartment nobody could open, is listed in writing and finished on a return visit.</p>
+<p class="bt">Access to apartments is the part that needs the owner's or manager's help. Where indoor units are going in, we need into each home for a short time, and the owner arranges that with the tenants in advance, usually with a posted notice and a window of time for each floor. App-only systems need far less access, but residents still need an invitation to the app and a short explanation, so we prepare a one-page sheet the manager can slip under doors.</p>
+</div>
+<figure class="pg-fig rv"><img src="{{IMG:4}}" alt="2N video intercom installation Hudson Valley" title="2N video intercom installation in the Hudson Valley" width="555" height="490" loading="lazy"><figcaption>A photo from our job library, taken on a Bronx job and not in the Hudson Valley: a small black camera at the edge of a white lobby bulkhead above a dark ceiling with downlights. Co-op and condo lobbies in the river towns and on the Sound Shore have the same finished ceilings, which is why a 2N changeover there is planned around the existing finishes rather than through them.</figcaption></figure>
+</div></section>
+
+<section class="sg"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Repair and Service</span></div>
+<h2>2N Repair, Maintenance and Replacement When Something Stops Working</h2></div>
+<div class="rv">
+<p class="bt">2N equipment is well made, but every intercom eventually fails at something, and the failures follow patterns. We handle 2N repair on systems we installed and on systems other companies installed, from a single dead indoor unit to a whole building that stopped ringing. As with any repair, the visit starts with the $250 service call, which covers the trip and the diagnosis, and the repair itself is quoted before we do it.</p>
+<h3 class="pg-h3">What usually sits behind "2N not working"</h3>
+<ul class="pg-list">
+<li><strong>The station is dark or reboots.</strong> Usually power: a failed PoE port, an overloaded switch, a damaged cable, or a battery backup that has quietly died.</li>
+<li><strong>The station rings but the door does not open.</strong> Usually the door: a strike that has worn out, a power supply that has failed, a door that has dropped in its frame, or a wiring fault between the station's output and the lock.</li>
+<li><strong>Wall units work but phones stopped ringing.</strong> Usually the cloud path: an internet change at the building, an expired or missing My2N licence, or a resident's phone settings. 2N's own diagnostics guidance covers network reachability, logs and call tests, and those are the checks we run first.</li>
+<li><strong>Some apartments work and others do not.</strong> Usually a two-wire switch, a damaged pair or a configuration change on one floor.</li>
+<li><strong>Audio is weak or echoes.</strong> Often a damaged speaker or microphone from weather or vandalism, or settings that need adjusting.</li>
+</ul>
+<p class="bt">What a manager can safely check before calling us is simple: whether the building's internet is up, whether anyone changed the router or the internet provider recently, whether the problem is one apartment or many, and whether the closet equipment has power. We do not walk managers through resets or settings changes over the phone for buildings that are not our customers, because a factory reset done without a backup can erase the building's directory and accounts. Our own customers get free technical support by phone, and many configuration problems can be looked at remotely through the My2N platform once the owner grants access, but we never promise that a hardware fault can be fixed remotely.</p>
+<p class="bt">Repairs in a building need access to every affected unit on the visit, so we ask the manager to arrange entry where apartments are involved. For buildings that want fewer surprises, we offer preventive maintenance: a scheduled visit to test every call path and door release, check the strike and closer, clean and check exposed stations after winter, update firmware, test the battery backup and review the directory with the manager.</p>
+<p class="bt">When parts are needed, they are 2N's parts. 2N's manufacturer warranty on its hardware is 2N's, and claims go through 2N's process; we help the owner with that process and install the replacement. For models 2N has discontinued, such as the IP Force, a failed station is usually replaced with a current model, and the quote explains what that changes. For repair work on other makes in the same building, our <a href="/door-buzzer-repair-hudson-valley-ny" class="lnk">door buzzer repair service in the Hudson Valley</a> covers the older equipment.</p>
+</div>
+</div></section>
+
+<section class="sw"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Field Notes</span></div>
+<h2>Field Notes: What Intercom Work in Older Buildings Teaches Us About 2N</h2></div>
+<div class="rv">
+<p class="bt">We do not publish customers' names or addresses, and we will not dress up a story to sell a system. What we can share are the patterns that repeat across the intercom jobs we have done in older multi-unit buildings since 2002, and how they shape the way we plan a 2N installation in the Hudson Valley.</p>
+<p class="bt">The first lesson is that the cable lies. A pair that looks perfect at the panel can be broken three floors up, spliced with tape in a junction box nobody has opened in decades, or shared between two apartments because someone ran out of conductors during a renovation. That is why we never promise a two-wire retrofit until every pair has been tested, and why the Clip 2wire-IP's own documentation telling installers to verify legacy cabling matches what we would have said anyway. The second lesson is that the door causes more callbacks than the electronics. A strike installed on a door that drags, or a closer that never pulls the door fully shut, will produce "the intercom is broken" calls for years. We fix the door as part of the job, or we say in writing that it needs fixing. The third lesson is that ownership of the system has to be settled on day one. Buildings that let an installer keep the only administrator login end up stuck when that installer is gone, which is why every 2N system we set up is handed over with the owner holding the keys.</p>
+<p class="bt">North of the city, distance adds a fourth lesson: plan for the visit you do not want to make. A return trip to Ellenville or Millbrook costs everyone time, so our Hudson Valley surveys take longer, our trucks carry the common failure parts, and we set up the 2N platform so the owner or manager can handle routine changes without us.</p>
+</div>
+</div></section>
+
+<section class="sg"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Comparisons</span></div>
+<h2>2N Next to the Other Intercom Choices for a Hudson Valley Building</h2></div>
+<div class="rv">
+<p class="bt">We install several intercom brands, and 2N is not the right answer for every building. This is the installer's view we give owners who are weighing options. It is not a ranking, and we do not knock any company's equipment or work to win a job.</p>
+<p class="bt"><strong>2N versus a subscription cloud intercom.</strong> Cloud-first intercoms keep the hardware simple and put the features in an app and a per-unit plan. They suit a building that wants the provider to run the software and is happy to pay for it every year. 2N lets the building decide how much of the system depends on the cloud, from nothing, with wall units on the local network, to everything, with app-only answering. The trade-off is that the building or its installer takes on more of the setup.</p>
+<p class="bt"><strong>2N versus a traditional wired apartment intercom.</strong> Traditional audio and video systems from long-established makers do one job for a very long time, and in some Hudson Valley buildings repairing or extending one is better value than replacing it. Our <a href="/intercom-installation-hudson-valley-ny" class="lnk">intercom installation page for the Hudson Valley</a> covers those systems. 2N makes more sense when the owner wants phone answering, codes and cards, remote management, an elevator integration or several doors on one platform.</p>
+<p class="bt"><strong>2N for a house.</strong> For a single-family home, the comparison is usually between a 2N IP One or IP Solo and another premium door station. Our <a href="/doorbird-vs-2n" class="lnk">DoorBird vs 2N page</a> goes through that decision in detail. Whatever the brand, if your current system can be repaired for a fraction of the cost of replacing it, we will say so.</p>
+</div>
+</div></section>
+
+<section class="sw"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Your Questions Answered</span></div>
+<h2>2N Intercom in the Hudson Valley: Questions Answered</h2></div>
+<div class="rv">
+<p class="bt">These are the questions Hudson Valley owners, boards and managers bring to us about 2N, answered the way we answer them on the phone.</p>
+<h3 class="pg-h3">What does a 2N setup look like for a six-apartment house in Ossining or Peekskill?</h3>
+<p class="bt">Usually a compact entrance station, an IP Verso 2.0 with six buttons or a small keypad and display, at the front door, an electric strike on the door, and either a 2N answering unit or the My2N app for each apartment. In a building that size the old cable often tests well enough for 2N's two-wire retrofit, which keeps the work inside the walls that are already there. The survey tells you which, and the quote prices both answering options so the owner can choose.</p>
+<h3 class="pg-h3">Do we have to trench between buildings to connect 2N stations across a garden complex?</h3>
+<p class="bt">Not necessarily. Many complexes already have some path between buildings: conduit for site lighting, cable for cameras or laundry card machines, or a network the management company installed years ago. We look for those on the survey and use them on a separate network segment where they are sound. Where there is no path, a point-to-point wireless link between buildings is often far cheaper than trenching across parking courts, and we only propose new conduit when neither works.</p>
+<h3 class="pg-h3">Which New York housing statute covers an apartment building outside the five boroughs?</h3>
+<p class="bt">The Multiple Dwelling Law covers cities of 325,000 people or more, according to its section 3. The Multiple Residence Law, by its own section 3, covers all smaller cities and all towns and villages, which includes every municipality in the six Hudson Valley counties. Local codes, leases and housing programs can add their own requirements. For what that means for your building, ask the local building department or your attorney; we install the system, we do not give legal advice.</p>
+<h3 class="pg-h3">Can the board pull up a record of who was buzzed in and when?</h3>
+<p class="bt">Yes. 2N stations keep a log of calls and door releases, and the My2N app shows residents a call log with a snapshot of each visitor. The board or manager can review entry events through the system's administration tools. How long records are kept and who can see them is a decision the board should make at the start, and we set the system up to match it.</p>
+<h3 class="pg-h3">Can tenant fobs we already issued be enrolled on 2N readers?</h3>
+<p class="bt">Sometimes. 2N readers handle both 125 kHz and 13.56 MHz cards, and secured versions support several encrypted card families, so many existing fobs can be read. Whether yours can depends on the exact card technology and how it was encoded, which we check on the survey with a sample fob. If they cannot be enrolled, new fobs or Bluetooth phone access through WaveKey replace them.</p>
+<h3 class="pg-h3">Can a landlord who lives far away run a Kingston or New Paltz building's 2N system from a phone?</h3>
+<p class="bt">That is one of the main reasons Ulster and Dutchess owners choose 2N. The owner holds the administrator account, adds and removes tenants, issues time-limited codes for contractors and inspectors, and sees the door from the My2N app. 2N's platform also lets an installer connect remotely, with the owner's permission, to change settings or diagnose a problem, which saves a trip for anything that is not a hardware fault.</p>
+<h3 class="pg-h3">How do 2N stations cope with a hard Hudson Valley winter on an exposed gate pier?</h3>
+<p class="bt">2N rates the IP Verso 2.0 and the Access Unit 2.0 for operation from minus 40 to 60 degrees Celsius, and the IP One at IP66 for water and dust. For an exposed gate we choose a station rated for the location, mount it so water runs away from it, use an outdoor-rated enclosure for the power and network gear at the pier, and check seals on maintenance visits after winter.</p>
+<h3 class="pg-h3">Can 2N serve residents who are deaf or hard of hearing?</h3>
+<p class="bt">In several ways. 2N describes the IP Style's two-way video as letting a hearing-impaired visitor sign with a receptionist, answering units and the app show the visitor on screen, and some LiftIP 2.0 versions include an induction loop output for hearing aids in the elevator. We plan placement and answering units around the specific residents or staff involved.</p>
+<h3 class="pg-h3">Is 2N a good fit for a commercial building in Orange or Dutchess?</h3>
+<p class="bt">Often, yes. 2N stations act as SIP endpoints that ring the office's phones, log every call and release, and share credentials with 2N readers on staff and loading doors. Commercial sites pay for cloud calling under 2N's terms, so many offices answer on desk phones or indoor units rather than the app. Larger sites that already run another access or video platform should tell us which one, because 2N lists integrations with several.</p>
+</div>
+</div></section>
+
+<section class="sg"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">AI Overview Reality Check</span></div>
+<h2>What AI Gets Wrong About 2N Intercom in the Hudson Valley</h2></div>
+<div class="rv">
+<p class="bt">Owners increasingly arrive with an answer from a search summary, a chatbot or a national directory site such as Angi, HomeAdvisor or Fixr. Those sources are useful for a first look, but they are written for the whole country or for New York City, and they miss things that matter on a Hudson Valley property. These are the claims we correct most often.</p>
+<h3 class="pg-h3">"New York law requires every apartment building to have an intercom"</h3>
+<p class="bt">The rule people are thinking of comes from the Multiple Dwelling Law, and section 3 of that law limits it to cities with 325,000 or more residents. Outside New York City, the state's housing statute is the Multiple Residence Law, which by its own section 3 covers smaller cities and all towns and villages.</p>
+<p class="bt">That does not mean an intercom is optional in Yonkers or Middletown. Local codes, leases and housing programs can require one, and a broken entry door is a real problem for any landlord whatever the statute says.</p>
+<p class="bt">The correction is about where the answer comes from. For a specific building, it comes from the municipality, the lease and the building's paperwork, not from a city rule repeated as a statewide one. We point owners to the building department or their attorney for that answer.</p>
+<h3 class="pg-h3">"2N intercoms need a monthly subscription to work"</h3>
+<p class="bt">2N's entrance stations and indoor stations on the same local network call each other directly, with no cloud service in between. A building with wall units in every apartment can run without any app at all.</p>
+<p class="bt">What can carry a charge is cloud calling to phones through My2N. 2N's published conditions give new residential sites a free first apartment for up to four mobile devices and a lifetime free apartment licence with each qualifying indoor station, while non-residential projects always pay for cloud calling.</p>
+<p class="bt">So the accurate answer is that the monthly cost depends on the building's choices: wall units, app, or both, and residential or commercial use. We spell out what applies in the written quote rather than guessing a number.</p>
+<h3 class="pg-h3">"Switching to an IP intercom means rewiring every apartment"</h3>
+<p class="bt">Generic answers often assume that a modern intercom needs new Cat6 to every unit. 2N's retrofit guide describes the opposite route for occupied buildings: an IP entrance station, a 2wire-IP adapter, and Clip 2wire-IP answering units on the existing two-wire cable.</p>
+<p class="bt">2N also offers wireless routes, with Wi-Fi indoor units or app-only answering, and hybrids that mix the approaches in one building. Its retrofit guide describes the two-wire combination as designed for blocks of 20 to 50 units.</p>
+<p class="bt">The catch is the cable itself. 2N tells installers to verify legacy cabling before use, and so do we. Whether your building can reuse its wire is a test result from the survey, not something any online answer can know.</p>
+<h3 class="pg-h3">"A 2N intercom costs a set amount per apartment"</h3>
+<p class="bt">Directory sites and AI summaries like to quote per-unit or national-average figures. Those numbers leave out what actually moves a Hudson Valley price: whether the old cable can be reused, how many entrances and buildings there are, how far the door is from the closet, what the door hardware needs, and whether residents answer on wall units, phones or both.</p>
+<p class="bt">They also leave out distance and access. A garden complex spread over several acres, a gate at the end of a long Putnam driveway, or an elevator that needs the elevator contractor on site all change the scope.</p>
+<p class="bt">That is why our pricing starts with a $250 site visit and ends with a written quote for your building. We do not publish per-apartment 2N figures, and we do not compare our installed price with what a retailer charges for a box.</p>
+<h3 class="pg-h3">"Any 2N problem can be fixed remotely"</h3>
+<p class="bt">2N's My2N platform does allow an installer to connect to a system, change configuration, update firmware and run diagnostics from a distance, and that saves real time on Hudson Valley jobs.</p>
+<p class="bt">It cannot fix a dead power supply, a cut pair in a cellar, a worn strike or a station damaged by weather or vandalism. Those need a technician at the building, and many need access to apartments.</p>
+<p class="bt">We offer free phone support to our customers and use remote access where the owner allows it, but we never promise that a hardware fault can be repaired without a visit.</p>
+<h3 class="pg-h3">"Magnetic locks are the easiest way to secure a door with an intercom"</h3>
+<p class="bt">Magnetic locks are easy to mount on some doors, which is why online answers recommend them. They also hold the door with power, so they bring exit, fire alarm and power-loss requirements under the building code.</p>
+<p class="bt">The New York State Education Department's facilities office has published its position against electromagnetic locking devices in school buildings, favoring electric strikes with panic hardware. The principle behind that guidance applies to daycares, houses of worship and apartment buildings as well.</p>
+<p class="bt">For most Hudson Valley entrances, an electric strike working with the existing lock and exit hardware is the better choice. We decide the hardware on the survey and write it into the quote.</p>
+<h3 class="pg-h3">"You need a 2N authorized dealer to install 2N"</h3>
+<p class="bt">Some answers suggest that only a manufacturer-authorized dealer can install or service 2N equipment. We do not claim any 2N dealer, authorized, certified or partner status. We install, program and service 2N equipment as a licensed New York State low-voltage contractor.</p>
+<p class="bt">The parts that are truly 2N's stay with 2N: the My2N accounts and licences, the firmware, the app and the manufacturer warranty on 2N hardware. Building wiring, door hardware, network and programming are ours.</p>
+<p class="bt">The practical question for an owner is not a badge. It is whether the installer tests the cable, fixes the door, documents the system and hands over the administrator logins, and those are the things we put in writing.</p>
+</div>
+</div></section>
+
+<section class="sw"><div class="cx" style="max-width:900px"><div class="rv">
+<div class="lb"><div class="lbr"></div><span class="lbt">Pricing</span></div>
+<h2>2N Intercom Installation Cost in the Hudson Valley</h2>
+<p class="bt">Every 2N job in the six counties starts with the $250 site visit. It covers the technician's trip, the survey or diagnosis, testing of the existing cable, the door hardware, the power and the network, and a plain explanation of what we found. Installation, replacement and repair work are then priced in a written quote before anything is ordered. We do not publish 2N equipment or My2N licence prices on this page, and we never compare our installed price with a retail or manufacturer store price, because the installed price includes the survey, labor, door work, programming and support.</p>
+<p class="bt">These are the factors that move a Hudson Valley 2N quote up or down:</p>
+<ul class="pg-list">
+<li><strong>The cable.</strong> A clean two-wire retrofit on existing cable costs far less than new Cat6 through finished walls in an occupied building.</li>
+<li><strong>Entrances and buildings.</strong> A single-lobby walk-up needs one station; a garden complex may need one per building plus a way to link them.</li>
+<li><strong>Answering choice.</strong> Wall units add hardware and labor up front; app-only lowers the up-front cost and follows 2N's cloud calling terms.</li>
+<li><strong>The station.</strong> A one-button IP Solo and a ten-inch IP Style are very different pieces of equipment.</li>
+<li><strong>The door.</strong> A strike that drops into a sound frame is quick; a dragging door, a new closer or a glass door that needs different hardware adds work.</li>
+<li><strong>Readers, gates and elevators.</strong> Each extra controlled door, gate interface or elevator unit is its own line, and elevator and gate work is scheduled with those contractors.</li>
+</ul>
+<p class="bt">Equipment is ordered after the deposit is paid, and special-order 2N items are scheduled when they arrive.</p>
+{{WARRANTY}}
+<p class="bt">2N's manufacturer warranty on its own hardware belongs to 2N, and claims under it go through 2N's process, which we help the owner with.</p>
+</div></div></section>
+
+<section class="sg" style="padding:46px 0"><div class="cx" style="max-width:900px"><div class="rv">
+<h2>Speak With a Technician Before You Commit to 2N</h2>
+<p class="bt">Not sure whether your cable can stay, whether residents will use an app, or whether your door needs new hardware? Send photos of the entrance panel, one apartment unit, the closet and the door, with the county and the number of units, and a technician will tell you what the survey is likely to find. Call or text <a href="tel:+18004860943" class="lnk">(800) 486-0943</a>, or <a href="https://wa.me/17186790359" class="lnk">send the photos on WhatsApp</a>.</p>
+</div></div></section>
+
+<section class="sw" id="quick-form"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Get In Touch</span></div></div>
+<div class="rv"><h2>Request a Free Quote</h2></div>
+<div class="rv">
+<p class="bt">Tell us the county and town or village, the kind of property, how many apartments, suites or doors the system serves, what is on the wall now, and how people should answer. A technician will call back with the plan for your Hudson Valley property, or call <a href="tel:+18004860943" class="lnk">(800) 486-0943</a> now.</p>
+<div class="qf-card">
+<form class="qf-form" id="qf" action="/api/contact" method="POST" style="gap:10px;max-width:620px">
+{{FORM_HIDDEN}}
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+<input type="text" name="name" placeholder="Full Name *" required>
+<input type="tel" name="phone" placeholder="Phone *" required>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+<input type="email" name="email" placeholder="Email">
+<input type="text" name="address" placeholder="County, town or village and address *" required>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+<select name="property" required>
+<option value="" disabled selected>Type of property *</option>
+<option>House, estate or gated driveway</option><option>Two- to four-family house</option><option>Walk-up or elevator apartment building</option><option>Garden apartment complex</option><option>Condo, co-op or townhouse association</option><option>Shop with apartments above</option><option>Office, medical or professional building</option><option>School, daycare or house of worship</option><option>Warehouse or industrial building</option>
+</select>
+<select name="service" required>
+<option value="" disabled selected>What do you need? *</option>
+<option value="Replace old intercom">Replace an old intercom with 2N</option>
+<option value="Replace telephone entry">Replace a phone-line entry panel</option>
+<option value="New 2N system">New 2N system</option>
+<option value="Gate">Gate or driveway station</option>
+<option value="Readers">Readers on more doors</option>
+<option value="Elevator">Elevator communicator</option>
+<option value="Repair">2N repair or maintenance</option>
+</select>
+</div>
+<textarea name="message" placeholder="For example: 24-unit walk-up in Mount Vernon, old buzzer panel in the vestibule, half the handsets have no audio, owner wants video at the door and phone answering for residents who travel, closet is in the cellar." rows="4" style="padding:11px 12px;font-size:.84rem;resize:vertical"></textarea>
+<label style="display:flex;align-items:flex-start;gap:8px;font-size:.72rem;color:#6b7280;line-height:1.5;cursor:pointer;margin-top:2px"><input type="checkbox" name="sms_consent" value="yes" required style="margin-top:2px;accent-color:#C8102E;flex-shrink:0;width:14px;height:14px">I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label>
+<button type="submit" class="hf-btn" id="qf-btn" style="padding:12px;font-size:.9rem">Send My Request →</button>
+<p id="qf-status" role="status" aria-live="polite" style="font-size:.72rem;color:#6b7280;margin:0"></p>
+</form>
+<div class="qf-ok" id="qf-ok">
+<div style="font-size:28px;margin-bottom:8px">✅</div>
+<div class="hf-title" style="font-size:.95rem">Request Sent!</div>
+<div class="hf-sub" style="font-size:.78rem">Thank you. A technician will call you about the Hudson Valley property shortly.</div>
+</div>
+</div>
+</div>
+</div></section>
+
+<section class="sd"><div class="cx">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">How It Works</span></div></div>
+<div class="rv"><h2>Our 2N Installation Process, Step by Step</h2></div>
+<div class="pg rv">
+<div class="pc"><h3>1. Share photos and details</h3><p>The entrance panel, one apartment or office unit, the closet and the door, plus county, town and unit count.</p></div>
+<div class="pc"><h3>2. Paid site visit</h3><p>The $250 visit: old cable tested pair by pair, door, power and network checked, reusable parts noted.</p></div>
+<div class="pc"><h3>3. Written scope and price</h3><p>The 2N station, answering plan, cable approach, door hardware and price, in writing.</p></div>
+<div class="pc"><h3>4. Deposit, order, schedule</h3><p>2N equipment ordered after the deposit; install days set and resident notices posted.</p></div>
+<div class="pc"><h3>5. Rough-in</h3><p>Switch, battery backup, cable, two-wire switches and strike installed while the old system still works.</p></div>
+<div class="pc"><h3>6. Cutover and testing</h3><p>Old panel off, 2N on, every unit's call and door release tested one at a time.</p></div>
+<div class="pc"><h3>7. Programming and My2N</h3><p>Directory, codes, cards, Bluetooth access, schedules and app accounts set up; manager trained.</p></div>
+<div class="pc"><h3>8. Handover</h3><p>A walk-through, written notes on the system and the administrator logins handed to the owner.</p></div>
+</div>
+</div></section>
+
+<section class="sw"><div class="cx">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Coverage Area</span></div></div>
+<div class="rv"><h2>2N Intercom Near the Hudson Valley's Landmarks and Towns</h2></div>
+<div class="pg rv">
+<div class="lcard"><h3>Westchester County</h3><p>Walk-ups and elevator buildings in Yonkers, Mount Vernon, New Rochelle and White Plains, river-town co-ops and Central Avenue offices.</p></div>
+<div class="lcard"><h3>Rockland County</h3><p>Garden complexes, condo communities and Route 59 offices from Nyack and Nanuet to Spring Valley and Suffern.</p></div>
+<div class="lcard"><h3>Orange County</h3><p>Newburgh's brick buildings, Middletown and Port Jervis, and warehouses along Route 17 and Route 300.</p></div>
+<div class="lcard"><h3>Putnam County</h3><p>Gated homes and estates, and small offices in Carmel, Brewster, Mahopac and Cold Spring.</p></div>
+<div class="lcard"><h3>Dutchess County</h3><p>Poughkeepsie walk-ups, Beacon conversions and associations around Fishkill and Wappingers Falls.</p></div>
+<div class="lcard"><h3>Ulster County</h3><p>Kingston's Uptown and Rondout buildings and village main streets in New Paltz, Saugerties and Woodstock.</p></div>
+</div>
+<div class="rv"><p class="bt" style="margin-top:18px">We also serve 2N buildings in New York City; see our <a href="/2n-intercom-nyc" class="lnk">2N intercom installation page for NYC</a>, including the <a href="/2n-intercom-bronx" class="lnk">Bronx</a>, the borough next door to southern Westchester.</p></div>
+</div></section>
+
+<section class="sd"><div class="cx">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">Complete Services</span></div></div>
+<div class="rv"><h2>Every 2N Intercom Service in the Hudson Valley</h2></div>
+<div class="pg rv">
+<div class="sc"><h3>2N installation</h3><p>New systems and replacements for apartment, association, office and house entrances. <a href="#quick-form" class="lnk">Request a quote</a></p></div>
+<div class="sc"><h3>2N in Westchester</h3><p>County detail for Yonkers, Mount Vernon, New Rochelle, White Plains and the river towns. <a href="/2n-intercom-westchester-county" class="lnk">2N intercom Westchester County</a></p></div>
+<div class="sc"><h3>Other intercom brands</h3><p>Audio and video systems from other makers, new or extended. <a href="/intercom-installation-hudson-valley-ny" class="lnk">Intercom installation Hudson Valley</a></p></div>
+<div class="sc"><h3>Intercom repair</h3><p>Diagnosis and repair across brands when a full 2N upgrade is not the answer. <a href="/intercom-repair-hudson-valley" class="lnk">Intercom repair Hudson Valley</a></p></div>
+<div class="sc"><h3>2N in New York City</h3><p>2N installation across the five boroughs. <a href="/2n-intercom-nyc" class="lnk">2N intercom NYC</a></p></div>
+<div class="sc"><h3>Back to the main site</h3><p>Every service we offer across the region. <a href="/" class="lnk">Abstract Enterprises Security Systems home</a></p></div>
+</div>
+</div></section>
+
+<section class="sg"><div class="cx" style="max-width:900px">
+<div class="rv"><div class="lb"><div class="lbr"></div><span class="lbt">FAQ</span></div></div>
+<div class="rv"><h2>Hudson Valley 2N Intercom FAQ</h2></div>
+<div class="rv">
+<div class="fc">
+<div class="fi"><div class="fh" onclick="tf(0)"><div class="fq faq-question">Which Hudson Valley counties do you cover for 2N work?</div><div class="ft">+</div></div><div class="fa faq-answer"><p>All six: Westchester, Rockland, Orange, Putnam, Dutchess and Ulster. Crews are dispatched from our Bronx office at 460 E Fordham Rd, and longer drives are planned so the survey answers every question in one visit.</p></div></div>
+<div class="fi"><div class="fh" onclick="tf(1)"><div class="fq faq-question">Are you a 2N authorized or certified installer?</div><div class="ft">+</div></div><div class="fa faq-answer"><p>No, and we do not claim any 2N dealer, authorized, certified or partner status. We install, program and service 2N equipment under NYS license 12000287431. The My2N accounts, licences, firmware, app and manufacturer warranty remain 2N's.</p></div></div>
+<div class="fi"><div class="fh" onclick="tf(2)"><div class="fq faq-question">Can a resident send a guest a one-time code instead of buzzing them in?</div><div class="ft">+</div></div><div class="fa faq-answer"><p>Yes. The My2N app lets residents create time-limited PIN or QR codes for guests and deliveries, and the code stops working when its time runs out. The building manager decides whether residents can create codes and for which doors.</p></div></div>
+<div class="fi"><div class="fh" onclick="tf(3)"><div class="fq faq-question">Can 2N stations open the door with a fingerprint?</div><div class="ft">+</div></div><div class="fa faq-answer"><p>Yes. 2N offers a fingerprint reader module for the IP Verso 2.0 and fingerprint versions of the Access Unit 2.0. Fingerprint access involves personal data, so we set it up only where the owner decides to use it and agrees on who manages enrollment.</p></div></div>
+<div class="fi"><div class="fh" onclick="tf(4)"><div class="fq faq-question">Will a 2N station work with the smart home system in our house?</div><div class="ft">+</div></div><div class="fa faq-answer"><p>Often. 2N says the IP One works with home automation and security systems through open protocols and plug-ins. Whether your specific system connects is something we confirm against both makers' documentation before quoting, rather than promising it on the phone.</p></div></div>
+<div class="fi"><div class="fh" onclick="tf(5)"><div class="fq faq-question">Will the new 2N panel cover the hole left by our old buzzer panel?</div><div class="ft">+</div></div><div class="fa faq-answer"><p>Usually. 2N sells retrofit cover plates in more than one size to hide the opening an old panel leaves, and the modular IP Verso 2.0 can be built up to fit. We measure the old opening on the survey and list the plate or frame in the quote.</p></div></div>
+<div class="fi"><div class="fh" onclick="tf(6)"><div class="fq faq-question">Can the survey be scheduled when board members can be there?</div><div class="ft">+</div></div><div class="fa faq-answer"><p>Yes. We schedule visits seven days a week with early-day starts, first come first served once the visit is paid, and requests are booked within two hours. Arrival is given as a two-hour window, so pick a window that suits the board.</p></div></div>
+<div class="fi"><div class="fh" onclick="tf(7)"><div class="fq faq-question">Can a 2N reader open our garage or parking gate?</div><div class="ft">+</div></div><div class="fa faq-answer"><p>Yes, by signaling the gate or garage door operator's input when a valid card, code or phone is presented. The operator, its safety sensors and its power stay with the door or gate company, and we coordinate the connection with them.</p></div></div>
+<div class="fi"><div class="fh" onclick="tf(8)"><div class="fq faq-question">Does a 2N station need its own phone line?</div><div class="ft">+</div></div><div class="fa faq-answer"><p>No. 2N stations work over the building network and call indoor units, SIP phones or the My2N app, so the dedicated phone line an old telephone-entry box used can usually be cancelled once the 2N system is running.</p></div></div>
+<div class="fi"><div class="fh" onclick="tf(9)"><div class="fq faq-question">Who supplies the network the intercom runs on?</div><div class="ft">+</div></div><div class="fa faq-answer"><p>The building supplies the internet service. We supply and install the switch, the battery backup and the cabling the 2N system needs, set it up on its own segment, and document it so the building's internet provider changes do not break the intercom.</p></div></div>
+<div class="fi"><div class="fh" onclick="tf(10)"><div class="fq faq-question">What warranty comes with a 2N installation?</div><div class="ft">+</div></div><div class="fa faq-answer"><p>Two things apply. 2N's manufacturer warranty covers 2N hardware and is handled through 2N's process. Our own terms are set out in the service agreement and summarized in the pricing section of this page.</p></div></div>
+<div class="fi"><div class="fh" onclick="tf(11)"><div class="fq faq-question">Can you install 2N in a building that is still under construction?</div><div class="ft">+</div></div><div class="fa faq-answer"><p>Yes. On new construction we work from the drawings, run Cat6 and door hardware prep during rough-in, and install the 2N stations and units at finish. Bringing us in before walls close saves the cost of fishing cable later.</p></div></div>
+</div>
+</div>
+</div></section>
+
+{{SILO_LINKS}}
+
+<section class="sd" style="padding:60px 0"><div class="cx" style="max-width:900px"><div class="rv">
+<h2>Give Your Hudson Valley Front Door a 2N System It Can Run Itself</h2>
+<p class="bt">Send photos of the entrance panel and one apartment unit with your county and unit count, and we will tell you whether the wiring can stay, what the door needs and what the survey will cover. 2N installation, upgrades and repair across Westchester, Rockland, Orange, Putnam, Dutchess and Ulster, from Abstract Enterprises Security Systems.</p>
+<div class="br"><a href="#quick-form" class="bp">Get Free Quote →</a><a href="tel:+18004860943" class="bo">Call (800) 486-0943</a></div>
+</div></div></section>
