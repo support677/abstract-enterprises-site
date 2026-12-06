@@ -140,3 +140,4 @@ Date | Page | Doc URL | Site page
 2026-12-06 | Sonos Installation Long Island | https://docs.google.com/document/d/1bfWguj_BicbeSnd2IA1vDCXalqLFXbmPQjJKgkkh1WE/edit | https://www.abstractenterprisessecuritysystems.com/sonos-installation-long-island
 2026-12-06 | Cat6 Repair NYC | https://docs.google.com/document/d/1qk3dtWAdpy1Wp2Rhbq2iGLGfWUASNukJ-ULWsTeX250/edit | https://www.abstractenterprisessecuritysystems.com/cat6-repair-nyc
 2026-12-06 | Cat6 Repair Long Island | https://docs.google.com/document/d/1XJcD2m1No3H0GrPhE6PUL94utm4UrpFZOddx4t4kyu4/edit | https://www.abstractenterprisessecuritysystems.com/cat6-repair-long-island
+# 2026-12-06: (off-site task): no extra docs - today's 6-doc batch was already built by the page-factory run (see OFFSITE-RUNS.md). Link sharing still refused by the Drive connector.

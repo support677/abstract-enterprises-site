@@ -33,3 +33,7 @@ Date | Page | Pin URL | Site page
 2026-12-06 | Security Camera Repair NYC | https://www.pinterest.com/pin/986218018425433394/ | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
 2026-12-06 | Security Camera Repair Hudson Valley | https://www.pinterest.com/pin/986218018425433410/ | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
 2026-12-06 | Security Camera Repair Long Island | https://www.pinterest.com/pin/986218018425433417/ | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+2026-12-06 | Home automation installation in Hudson Valley | https://www.pinterest.com/pin/986218018425442054/ | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-hudson-valley
+2026-12-06 | AV & sound installation in Hudson Valley | https://www.pinterest.com/pin/986218018425442053/ | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-hudson-valley
+2026-12-06 | AV installation in NYC | https://www.pinterest.com/pin/986218018425442055/ | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-nyc
+# 2026-12-06 (off-site task): 3 more pins to bring today to 6. New board: 'AV & Sound Installation NYC, LI, Hudson Valley' (986218087090904898). Images: site images/ (home-automation-smart-panel, abstract-outdoor-weatherproof-speaker, abstract-in-ceiling-speakers), no price flyers. No prices quoted (no AV or home automation price page).
