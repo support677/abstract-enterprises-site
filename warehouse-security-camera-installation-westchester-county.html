@@ -259,14 +259,14 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 .logo img{height:54px;width:auto;display:block}
 @media(max-width:860px){.logo img{height:42px}}
 nav.top a{color:#e8edf3;text-decoration:none;margin-left:18px;font-size:.95rem;font-weight:600}
-nav.top a:hover{color:var(--amber)}
+@media(hover:hover) and (pointer:fine){nav.top a:hover{color:var(--amber)}}
 .btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:8px;padding:13px 22px;text-align:center;border:2px solid transparent;cursor:pointer;font-size:1rem}
 .btn-amber{background:var(--amber);color:var(--navy)}
-.btn-amber:hover{background:#ffb63a}
+@media(hover:hover) and (pointer:fine){.btn-amber:hover{background:#ffb63a}}
 .btn-ghost{background:transparent;color:#fff;border-color:#4a5c72}
-.btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
+@media(hover:hover) and (pointer:fine){.btn-ghost:hover{border-color:var(--amber);color:var(--amber)}}
 .btn-navy{background:var(--navy);color:#fff}
-.btn-navy:hover{background:var(--navy2)}
+@media(hover:hover) and (pointer:fine){.btn-navy:hover{background:var(--navy2)}}
 .crumbs{font-size:.85rem;color:var(--mut);padding:12px 0}
 .crumbs a{color:var(--steel);text-decoration:none}
 .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 70%,#1d3550 100%);color:#fff;padding:56px 0 48px;border-bottom:10px solid var(--amber)}
@@ -331,7 +331,7 @@ details.faq .a{padding:0 18px 16px;color:#33414f}
 .silo h2{color:#fff;font-size:1.25rem}
 .silo ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:8px 20px;margin-top:12px}
 .silo a{color:#cfe0f2;text-decoration:none;font-size:.93rem}
-.silo a:hover{color:var(--amber)}
+@media(hover:hover) and (pointer:fine){.silo a:hover{color:var(--amber)}}
 .silo .here{color:var(--amber);font-weight:800}
 footer.site{background:var(--navy);color:#b9c6d4;padding:36px 0;font-size:.95rem}
 footer.site a{color:#e2ebf4}
@@ -490,8 +490,12 @@ footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
 <meta name="theme-color" content="#0B1F3A">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Warehouse Security Camera Installation in Westchester | Abstract Enterprises Security Systems", "description": "Warehouse Security Camera Installation by Abstract Enterprises Security Systems in Westchester. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/warehouse-security-camera-installation-westchester-county.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT34S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/warehouse-security-camera-installation-westchester-county.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-westchester-county", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site">
   <div class="wrap">
@@ -519,7 +523,7 @@ footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
   <div class="wrap hero-grid">
     <div class="hero-head">
     <span class="eyebrow" style="color:var(--amber)">Westchester County &middot; County Page</span>
-    <h1>Warehouse Security Camera Installation <br>in Westchester County</h1>
+    <h1 id="main-content" tabindex="-1">Warehouse Security Camera Installation <br>in Westchester County</h1>
     <p class="sub">4K PoE camera systems built for the way Westchester warehouses actually work: the Elmsford distribution corridor, contractor yards up the river towns, moving-company vaults, wine and estate storage, and shared flex buildings where three tenants argue over one dock. The recorder, footage and passwords stay yours &mdash; the monthly fee stays zero.</p>
     </div>
     <div class="hero-cta">
@@ -737,7 +741,7 @@ footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
 <div class="card qa"><span class="tag">Landlord / Tenant</span><h3>Multi-tenant flex building in Greenburgh &mdash; who owns the camera problem?</h3><p>The lease speaks first; county practice fills the gaps: ownership covers common drives, courts, and perimeter, while each tenant covers their demised docks, floor, and cages. We wire both layers weekly with synchronized clocks and scoped logins &mdash; every party sees precisely their own space, nobody shares a password.</p></div>
 <div class="card qa"><span class="tag">Landlord / Tenant</span><h3>My tenant wants the shared lot covered at night. Am I on the hook?</h3><p>Rarely obligated, frequently wise. The standard structure: ownership builds the lot coverage as shared infrastructure, recovers through CAM, and grants the tenant a scoped view of their rows. Whichever way it lands, land it on paper &mdash; the handshake version fails at the exact moment somebody needs it.</p></div>
 <div class="card qa"><span class="tag">Complaints</span><h3>Twelve cameras on the building. Zero usable footage, three incidents running.</h3><p>That system was decorated, not designed: overviews where identification shots belong, blind lanes between racks, a gate head staring into sunrise. We audit the layout against how your losses actually occur, re-aim and re-spec the failures, and close the map. Recording everything except the answer is the most expensive recording there is.</p></div>
-<div class="card qa"><span class="tag">Complaints</span><h3>Every vendor pitch ends in a monthly platform fee. Can ownership still just... own?</h3><p>It can, and around here it mostly still does. A locally recording PoE system carries zero required fees: hardware titled to you, footage on your NVR, remote viewing free. Cloud tiers and central monitoring exist as options with legitimate jobs &mdash; never as rent on your own gate.</p></div>
+<div class="card qa"><span class="tag">Complaints</span><h3>Every vendor pitch ends in a monthly platform fee. Can ownership still just… own?</h3><p>It can, and around here it mostly still does. A locally recording PoE system carries zero required fees: hardware titled to you, footage on your NVR, remote viewing free. Cloud tiers and central monitoring exist as options with legitimate jobs &mdash; never as rent on your own gate.</p></div>
 </div></section>
 <section class="wrap" id="atp">
   <span class="eyebrow">Element 10 &middot; Answer The Public</span>

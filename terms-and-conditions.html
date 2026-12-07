@@ -16,7 +16,7 @@ nav:not(.mn-wrap){position:fixed;top:0;left:0;right:0;z-index:100;background:rgb
 .nm{display:flex;align-items:center;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .nm::-webkit-scrollbar{display:none}
 .nl{color:var(--d);text-decoration:none;font-size:.82rem;font-weight:600;padding:8px 10px;border-radius:8px;white-space:nowrap;transition:background .15s}
-.nl:hover{background:var(--l)}
+@media(hover:hover) and (pointer:fine){.nl:hover{background:var(--l)}}
 .nc{background:var(--a);color:#fff;font-weight:700;font-size:.82rem;padding:10px 20px;border-radius:8px;text-decoration:none}
 .hb{display:none;background:none;border:none;font-size:1.5rem;cursor:pointer;padding:8px}
 .ac{color:var(--a)}
@@ -29,7 +29,7 @@ p,li{font-size:.97rem;line-height:1.8;color:#374151;margin-bottom:14px}
 ul{padding-left:24px;margin-bottom:20px}
 li{margin-bottom:6px}
 a.lnk{color:var(--a);font-weight:600;text-decoration:none}
-a.lnk:hover{text-decoration:underline}
+@media(hover:hover) and (pointer:fine){a.lnk:hover{text-decoration:underline}}
 .highlight{background:var(--l);border:1px solid var(--b);border-radius:14px;padding:24px 28px;margin:24px 0}
 .highlight strong{display:block;font-size:1.02rem;margin-bottom:6px}
 .divider{height:1px;background:var(--b);margin:32px 0}
@@ -41,8 +41,12 @@ a.lnk:hover{text-decoration:underline}
 }
 </style>
 <link rel="stylesheet" href="/css/mega-nav.css">
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 <link rel="stylesheet" href="/css/mega-nav.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -370,7 +374,7 @@ a.lnk:hover{text-decoration:underline}
 <div class="cx" style="max-width:800px">
 
 <div class="lb"><div class="lbr"></div><span class="lbt">Legal</span></div>
-<h1>Terms &amp; <span class="ac">Conditions</span></h1>
+<h1 id="main-content" tabindex="-1">Terms &amp; <span class="ac">Conditions</span></h1>
 <p style="color:var(--g);font-size:.88rem;margin-bottom:32px"><strong style="color:var(--d)">Last Updated:</strong> April 1, 2026</p>
 
 <p>These Terms and Conditions ("Terms") govern your use of the website <a href="https://www.abstractenterprisessecuritysystems.com" class="lnk">abstractenterprisessecuritysystems.com</a> and the services provided by Abstract Enterprises Security Systems LLC ("Abstract Enterprises," "we," "us," "our"). By using our website or engaging our services, you agree to these Terms.</p>

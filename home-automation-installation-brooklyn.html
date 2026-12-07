@@ -32,7 +32,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .lbt{font-size:.75rem;color:var(--a);letter-spacing:2.5px;font-weight:700;text-transform:uppercase}
 .bt{font-size:1.02rem;line-height:1.8;color:var(--g);max-width:760px;margin-bottom:20px}
 .bd{color:var(--d);font-weight:700}
-.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:#fff;padding-top:80px}
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;background:#fff;padding-top:80px}
 .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
 .hero-img{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
 .hero-img img{max-width:400px;width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 72%);mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 72%)}
@@ -51,7 +51,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .ctag{background:#fff;border:1px solid var(--b);border-radius:100px;padding:8px 16px;font-size:.8rem;color:#4b5563;font-weight:500}
 .sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .sc{background:#fff;border:1px solid var(--b);border-radius:14px;padding:30px 24px;transition:all .35s;cursor:default;min-height:190px}
-.sc:hover{background:var(--d);border-color:var(--d);transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.1)}
+@media(hover:hover) and (pointer:fine){.sc:hover{background:var(--d);border-color:var(--d);transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.1)}}
 .sc .si{font-size:32px;margin-bottom:14px}.sc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px;transition:color .3s}
 .sc p{font-size:.87rem;line-height:1.65;color:var(--g);transition:color .3s}
 .sc:hover h3{color:#fff}.sc:hover p{color:rgba(255,255,255,.7)}
@@ -85,7 +85,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .wi{font-size:26px;flex-shrink:0;margin-top:2px}.wt{font-weight:700;font-size:.95rem;margin-bottom:6px}.wd{font-size:.86rem;color:var(--g);line-height:1.65}
 .agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
 .acard{background:#fff;border:1px solid var(--b);border-radius:14px;padding:20px;transition:all .3s}
-.acard:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.06)}
+@media(hover:hover) and (pointer:fine){.acard:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.06)}}
 .acard h3{font-size:.95rem;font-weight:700;margin-bottom:4px}.acard p{font-size:.82rem;color:var(--g);line-height:1.5}
 .acard a{display:inline-block;margin-top:8px;color:var(--a);font-weight:700;font-size:.82rem;text-decoration:none}
 .rv{opacity:0;transform:translateY(32px);transition:opacity .65s ease,transform .65s ease}.rv.vis{opacity:1;transform:translateY(0)}
@@ -100,7 +100,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 
 .nm{display:flex;align-items:center;gap:6px;flex-wrap:nowrap}
 .nl{font-size:.72rem;font-weight:600;color:var(--d);text-decoration:none;padding:6px 8px;border-radius:6px;transition:all .2s;white-space:nowrap}
-.nl:hover{background:var(--l);color:var(--a)}
+@media(hover:hover) and (pointer:fine){.nl:hover{background:var(--l);color:var(--a)}}
 .hb{display:none;background:none;border:1px solid var(--b);border-radius:8px;font-size:20px;padding:6px 10px;cursor:pointer;color:var(--d)}
 @media(max-width:1100px){.nl{font-size:.68rem;padding:5px 5px}}
 @media(max-width:900px){
@@ -112,7 +112,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 }
 
 .wa-float{position:fixed;bottom:24px;right:24px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:999;transition:transform .3s}
-.wa-float:hover{transform:scale(1.1)}
+@media(hover:hover) and (pointer:fine){.wa-float:hover{transform:scale(1.1)}}
 @media(max-width:768px){.wa-float{bottom:16px;right:16px;width:54px;height:54px}}
 /* Quick Contact Form */
 .qf-section{padding:100px 0;background:var(--l)}
@@ -127,7 +127,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .qf-field textarea{resize:vertical;min-height:80px}
 .qf-field select{cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
 .qf-submit{font-family:var(--f);display:inline-block;background:var(--a);color:#fff;font-weight:700;font-size:1rem;padding:16px 40px;border-radius:10px;border:none;cursor:pointer;transition:background .2s,transform .2s;box-shadow:0 4px 20px rgba(200,16,46,.25)}
-.qf-submit:hover{background:#a00d25;transform:translateY(-2px)}
+@media(hover:hover) and (pointer:fine){.qf-submit:hover{background:#a00d25;transform:translateY(-2px)}}
 .qf-submit:disabled{opacity:.6;cursor:not-allowed;transform:none}
 .qf-success{display:none;text-align:center;padding:40px 20px}
 .qf-success.show{display:block}
@@ -143,7 +143,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .hf-form input:focus,.hf-form select:focus,.hf-form textarea:focus{border-color:var(--a);box-shadow:0 0 0 3px rgba(200,16,46,.08)}
 .hf-form select{cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:36px}
 .hf-btn{font-family:var(--f);width:100%;background:var(--a);color:#fff;font-weight:700;font-size:.95rem;padding:14px;border-radius:10px;border:none;cursor:pointer;transition:background .2s;box-shadow:0 4px 16px rgba(200,16,46,.2)}
-.hf-btn:hover{background:#a00d25}
+@media(hover:hover) and (pointer:fine){.hf-btn:hover{background:#a00d25}}
 .hf-ok{display:none;padding:32px 24px;text-align:center}
 .hf-ok.show{display:block}
 @media(max-width:900px){.hf-card{display:none!important}}
@@ -151,8 +151,12 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Home Automation Installation in Brooklyn | Abstract Enterprises Security Systems", "description": "Home Automation Installation by Abstract Enterprises Security Systems in Brooklyn. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/home-automation-installation-brooklyn.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT45S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/home-automation-installation-brooklyn.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/home-automation-installation-brooklyn", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- ELEMENT 27: Schema Stack (Service + LocalBusiness + AggregateRating + HowTo + FAQPage + Person) -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Abstract Enterprises Security Systems", "description": "Licensed home automation installation company serving Brooklyn. Lutron HomeWorks, Control4, Crestron, Savant smart home installation.", "telephone": "(347) 934-8335", "url": "https://www.abstractenterprisessecuritysystems.com/home-automation-installation-brooklyn", "address": [{"@type": "PostalAddress", "streetAddress": "1282 Troy Ave", "addressLocality": "Brooklyn", "addressRegion": "NY", "postalCode": "11203", "addressCountry": "US"}, {"@type": "PostalAddress", "streetAddress": "460 E Fordham Rd", "addressLocality": "Bronx", "addressRegion": "NY", "postalCode": "10458", "addressCountry": "US"}], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "393"}, "priceRange": "$$", "openingHours": "Mo-Su 08:00-20:00", "sameAs": ["https://www.instagram.com/security_cameras_new_york/", "https://www.youtube.com/@openeye0007", "https://www.tiktok.com/@andyjeffres515", "https://www.facebook.com/abstractenterprise", "https://twitter.com/Abstract00007"]}</script>
@@ -487,7 +491,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <div class="hero-grid">
 <div>
 <div class="hbadge">🏠 NYS LIC #12000287431 · LUTRON · CONTROL4 · CRESTRON · SAVANT</div>
-<h1>Home Automation Installation Brooklyn NY</h1>
+<h1 id="main-content" tabindex="-1">Home Automation Installation Brooklyn NY</h1>
 <p class="hsub">Lutron HomeWorks, Control4, Crestron, Savant for Park Slope brownstones, Fort Greene townhouses, DUMBO lofts, Williamsburg condos, Cobble Hill historic homes.</p>
 <div class="br">
 <a href="tel:3479348335" class="bp">📞 Call (347) 934-8335</a>
@@ -1131,16 +1135,16 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <input type="hidden" name="subject" value="HA Quick Qualifier — Brooklyn">
 <input type="hidden" name="from_name" value="HA Brooklyn Page">
 <div><label style="display:block;font-weight:600;margin-bottom:6px;font-size:.92rem">1. Building type</label>
-<select name="building_type" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:6px">
-<option value="">Choose...</option><option>Single-family detached</option><option>Brownstone / Townhouse</option><option>Co-op / Condo</option><option>Pre-war apartment</option><option>New construction</option><option>Commercial / Office</option></select></div>
+<select name="building_type" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:6px" aria-label="Choose">
+<option value="">Choose…</option><option>Single-family detached</option><option>Brownstone / Townhouse</option><option>Co-op / Condo</option><option>Pre-war apartment</option><option>New construction</option><option>Commercial / Office</option></select></div>
 <div><label style="display:block;font-weight:600;margin-bottom:6px;font-size:.92rem">2. Budget range</label>
-<select name="budget" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:6px">
-<option value="">Choose...</option><option>Under $5K (entry / DIY-adjacent)</option><option>$5K-$25K (mid-range)</option><option>$25K-$80K (whole-home)</option><option>$80K-$250K (estate)</option><option>$250K+ (ultra-luxury)</option></select></div>
+<select name="budget" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:6px" aria-label="Choose">
+<option value="">Choose…</option><option>Under $5K (entry / DIY-adjacent)</option><option>$5K-$25K (mid-range)</option><option>$25K-$80K (whole-home)</option><option>$80K-$250K (estate)</option><option>$250K+ (ultra-luxury)</option></select></div>
 <div><label style="display:block;font-weight:600;margin-bottom:6px;font-size:.92rem">3. Top priority</label>
-<select name="priority" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:6px">
-<option value="">Choose...</option><option>Lighting + scenes</option><option>Motorized shades</option><option>Whole-home audio</option><option>Home theater</option><option>Vacation mode / remote monitoring</option><option>Bundled (cameras + alarm + smart home)</option></select></div>
+<select name="priority" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:6px" aria-label="Choose">
+<option value="">Choose…</option><option>Lighting + scenes</option><option>Motorized shades</option><option>Whole-home audio</option><option>Home theater</option><option>Vacation mode / remote monitoring</option><option>Bundled (cameras + alarm + smart home)</option></select></div>
 <div><label style="display:block;font-weight:600;margin-bottom:6px;font-size:.92rem">4. Phone / email + zip</label>
-<input type="text" name="contact" required placeholder="Phone or email + Brooklyn zip" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:6px"></div>
+<input type="text" name="contact" required placeholder="Phone or email + Brooklyn zip" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:6px" aria-label="Phone or email + Brooklyn zip"></div>
 <button type="submit" class="bp" style="margin-top:6px">Get My Brooklyn Smart Home Quote →</button>
 <p style="margin:6px 0 0;font-size:.78rem;color:#666;text-align:center">Same-day reply · NYS Lic #12000287431 · No spam, ever</p>
 </form>

@@ -26,7 +26,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .lbt{font-size:.75rem;color:var(--a);letter-spacing:2.5px;font-weight:700;text-transform:uppercase}
 .bt{font-size:1.02rem;line-height:1.8;color:var(--g);max-width:760px;margin-bottom:20px}
 .bd{color:var(--d);font-weight:700}
-.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:#fff;padding-top:80px}
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;background:#fff;padding-top:80px}
 .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
 .hero-img{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
 .hero-img img{max-width:400px;width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 72%);mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 72%)}
@@ -43,7 +43,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .ctag{background:#fff;border:1px solid var(--b);border-radius:100px;padding:8px 16px;font-size:.8rem;color:#4b5563;font-weight:500}
 .sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .sc{background:#fff;border:1px solid var(--b);border-radius:14px;padding:30px 24px;transition:all .35s;cursor:default;min-height:190px}
-.sc:hover{background:var(--d);border-color:var(--d);transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.1)}
+@media(hover:hover) and (pointer:fine){.sc:hover{background:var(--d);border-color:var(--d);transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.1)}}
 .sc .si{font-size:32px;margin-bottom:14px}.sc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px;transition:color .3s}
 .sc p{font-size:.87rem;line-height:1.65;color:var(--g);transition:color .3s}
 .sc:hover h3{color:#fff}.sc:hover p{color:rgba(255,255,255,.7)}
@@ -68,7 +68,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .wi{font-size:26px;flex-shrink:0;margin-top:2px}.wt{font-weight:700;font-size:.95rem;margin-bottom:6px}.wd{font-size:.86rem;color:var(--g);line-height:1.65}
 .agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
 .acard{background:#fff;border:1px solid var(--b);border-radius:14px;padding:20px;transition:all .3s}
-.acard:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.06)}
+@media(hover:hover) and (pointer:fine){.acard:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.06)}}
 .acard h3{font-size:.95rem;font-weight:700;margin-bottom:4px}.acard p{font-size:.82rem;color:var(--g);line-height:1.5}
 .acard a{display:inline-block;margin-top:8px;color:var(--a);font-weight:700;font-size:.82rem;text-decoration:none}
 .rv{opacity:0;transform:translateY(32px);transition:opacity .65s ease,transform .65s ease}.rv.vis{opacity:1;transform:translateY(0)}
@@ -81,7 +81,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .ftc{font-size:.75rem;color:rgba(255,255,255,.2)}
 .nm{display:flex;align-items:center;gap:6px;flex-wrap:nowrap}
 .nl{font-size:.72rem;font-weight:600;color:var(--d);text-decoration:none;padding:6px 8px;border-radius:6px;transition:all .2s;white-space:nowrap}
-.nl:hover{background:var(--l);color:var(--a)}
+@media(hover:hover) and (pointer:fine){.nl:hover{background:var(--l);color:var(--a)}}
 .hb{display:none;background:none;border:1px solid var(--b);border-radius:8px;font-size:20px;padding:6px 10px;cursor:pointer;color:var(--d)}
 @media(max-width:1100px){.nl{font-size:.68rem;padding:5px 5px}}
 @media(max-width:900px){
@@ -92,7 +92,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .hb{display:block}
 }
 .wa-float{position:fixed;bottom:24px;right:24px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:999;transition:transform .3s}
-.wa-float:hover{transform:scale(1.1)}
+@media(hover:hover) and (pointer:fine){.wa-float:hover{transform:scale(1.1)}}
 @media(max-width:768px){.sw,.sg,.sd{padding:70px 0}.ni img{height:42px}.stats{gap:20px}.st{border-right:none;border-bottom:1px solid var(--b);padding-bottom:16px;margin-bottom:16px;flex:1 1 45%}.st:last-child{border-bottom:none}.wa-float{bottom:16px;right:16px;width:54px;height:54px}}
 .qf-section{padding:100px 0;background:var(--l)}
 .qf-wrap{max-width:680px;margin:0 auto}
@@ -106,7 +106,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .qf-field textarea{resize:vertical;min-height:80px}
 .qf-field select{cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
 .qf-submit{font-family:var(--f);display:inline-block;background:var(--a);color:#fff;font-weight:700;font-size:1rem;padding:16px 40px;border-radius:10px;border:none;cursor:pointer;transition:background .2s,transform .2s;box-shadow:0 4px 20px rgba(200,16,46,.25)}
-.qf-submit:hover{background:#a00d25;transform:translateY(-2px)}
+@media(hover:hover) and (pointer:fine){.qf-submit:hover{background:#a00d25;transform:translateY(-2px)}}
 .qf-submit:disabled{opacity:.6;cursor:not-allowed;transform:none}
 .qf-success{display:none;text-align:center;padding:40px 20px}
 .qf-success.show{display:block}
@@ -122,7 +122,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .hf-form input:focus,.hf-form select:focus,.hf-form textarea:focus{border-color:var(--a);box-shadow:0 0 0 3px rgba(200,16,46,.08)}
 .hf-form select{cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:36px}
 .hf-btn{font-family:var(--f);width:100%;background:var(--a);color:#fff;font-weight:700;font-size:.9rem;padding:13px;border-radius:10px;border:none;cursor:pointer;transition:background .2s;box-shadow:0 4px 16px rgba(200,16,46,.2)}
-.hf-btn:hover{background:#a00d25}
+@media(hover:hover) and (pointer:fine){.hf-btn:hover{background:#a00d25}}
 .hf-ok{display:none;padding:32px 24px;text-align:center}
 .hf-ok.show{display:block}
 @media(max-width:900px){.hf-card{display:none!important}}
@@ -346,10 +346,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   border-radius: 6px;
   transition: background 0.12s, color 0.12s;
 }
-.mn-mega-right a:hover {
+@media(hover:hover) and (pointer:fine){.mn-mega-right a:hover{
   background: var(--mn-hover-bg);
   color: var(--mn-red);
-}
+}}
 
 .mn-area-group {
   font-size: 9px !important;
@@ -381,7 +381,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   border-radius: 6px;
   transition: background 0.12s;
 }
-.mn-mega-cta a:hover { background: #fef2f2; }
+@media(hover:hover) and (pointer:fine){.mn-mega-cta a:hover{ background: #fef2f2; }}
 .mn-mega-cta .mn-mega-phone {
   font-size: 14px;
   font-weight: 700;
@@ -413,10 +413,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   border-radius: 6px;
   transition: background 0.12s, color 0.12s;
 }
-.mn-mega--company .mn-mega-col a:hover {
+@media(hover:hover) and (pointer:fine){.mn-mega--company .mn-mega-col a:hover{
   background: var(--mn-hover-bg);
   color: var(--mn-red);
-}
+}}
 
 /* ── Right side CTA button ── */
 .mn-cta-wrap {
@@ -433,9 +433,9 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   white-space: nowrap;
   transition: color 0.15s;
 }
-.mn-cta-phone:hover {
+@media(hover:hover) and (pointer:fine){.mn-cta-phone:hover{
   color: var(--mn-red);
-}
+}}
 
 .mn-cta-btn {
   display: inline-flex;
@@ -450,10 +450,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   white-space: nowrap;
   transition: background 0.15s, transform 0.1s;
 }
-.mn-cta-btn:hover {
+@media(hover:hover) and (pointer:fine){.mn-cta-btn:hover{
   background: var(--mn-red-hover);
   transform: translateY(-1px);
-}
+}}
 
 /* ── Hamburger (mobile) ── */
 .mn-hamburger {
@@ -769,10 +769,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   margin-right: 6px;
   font-size: 0.95em;
 }
-.mn-link-item[data-mega="repair"] > button:hover {
+@media(hover:hover) and (pointer:fine){.mn-link-item[data-mega="repair"] > button:hover{
   color: #b91c1c !important;
   background: rgba(220, 38, 38, 0.05);
-}
+}}
 .mn-link-item[data-mega="repair"] .mn-rpr-trigger {
   display: flex;
   align-items: center;
@@ -802,10 +802,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   text-decoration: none;
   display: block;
 }
-.mn-rpr-emergency-cta:hover {
+@media(hover:hover) and (pointer:fine){.mn-rpr-emergency-cta:hover{
   background: linear-gradient(135deg, #b91c1c, #991b1b);
   color: #fff !important;
-}
+}}
 
 </style>
 <style>
@@ -850,8 +850,12 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "How Sonos is installed in an older Dutchess County house", "description": "The seven steps Abstract Enterprises Security Systems follows for a Sonos installation in Dutchess County: describe the house, walk through and mark what stays untouched, agree a written plan, fix the network first, place and wire, set up the system, then tune, test and hand over.", "tool": [{"@type": "HowToTool", "name": "Wi-Fi signal survey app"}, {"@type": "HowToTool", "name": "Stud and obstruction scanner"}, {"@type": "HowToTool", "name": "Tone generator and probe"}, {"@type": "HowToTool", "name": "Fish tape and glow rods"}, {"@type": "HowToTool", "name": "HEPA-filtered vacuum"}, {"@type": "HowToTool", "name": "Fire-rated sealant"}, {"@type": "HowToTool", "name": "Compatible iPhone for Trueplay"}], "step": [{"@type": "HowToStep", "position": 1, "name": "Describe the house and the rooms", "text": "You tell us the town, roughly when the house was built, which rooms you want music in and anything that must not be cut or drilled, with photos of the rooms, the ceilings, the cellar and the attic hatch. We reply with a written price from our published lines and say which parts need a walkthrough."}, {"@type": "HowToStep", "position": 2, "name": "Walkthrough: what stays untouched", "text": "For ceiling speakers, cable routes or outbuildings we visit first, mark every cornice, medallion and original finish that is off limits, check the cellar and attic for routes, old wiring and insulation, and measure the signal in each room."}, {"@type": "HowToStep", "position": 3, "name": "Written plan and booking", "text": "You get a room-by-room plan showing which rooms stay wireless, where any cable runs and how outbuildings connect, with a fixed price. We book a 2-hour arrival window between 8 AM and 8 PM and confirm access with you or your caretaker."}, {"@type": "HowToStep", "position": 4, "name": "Fix the network first", "text": "On arrival we place the router where it serves the house, run the agreed wired link from the cellar or attic, add an access point or a link to the barn if planned, remove any extenders or powerline adapters, and check the signal again in every room."}, {"@type": "HowToStep", "position": 5, "name": "Place, mount and wire", "text": "Speakers set on furniture and stands or mounted to framing and mortar joints, ceiling openings cut only where approved after a check from above, cable routed through existing paths, and every hole through a plate sealed with fire-rated material."}, {"@type": "HowToStep", "position": 6, "name": "Set up the system", "text": "Every product joined to the right system, rooms named the way you use them, groups for the parlor and the porch or the house and the barn, music services signed in, line inputs and volume limits set, and business systems put on a licensed service."}, {"@type": "HowToStep", "position": 7, "name": "Tune, test and hand over", "text": "Trueplay run in each tunable room, levels checked with you in the room and outside, the system tested after a router restart, and a short written note left showing what is where and which outlets are on surge protection or the generator."}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Sonos Installation in Dutchess County | Abstract Enterprises Security Systems", "description": "Sonos Installation by Abstract Enterprises Security Systems in Dutchess County. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/sonos-installation-dutchess-county.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT47S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/sonos-installation-dutchess-county.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/sonos-installation-dutchess-county", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1183,7 +1187,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <div class="hero-grid">
 <div>
 <div class="rv"><div class="hbadge">NYS Licensed Low-Voltage Contractor &middot; Beacon to Pine Plains &middot; Hudson Valley Line (845) 640-3835</div></div>
-<div class="rv" style="transition-delay:.08s"><h1>Sonos<br>Installation in<br><span class="ac">Dutchess County</span></h1></div>
+<div class="rv" style="transition-delay:.08s"><h1 id="main-content" tabindex="-1">Sonos<br>Installation in<br><span class="ac">Dutchess County</span></h1></div>
 <div class="rv" style="transition-delay:.12s"><p style="font-size:.85rem;font-weight:600;letter-spacing:.06em;color:rgba(17,24,39,.45);margin:16px 0 18px;text-transform:uppercase">Plaster &amp; Lath &middot; Balloon Frames &middot; Mill Lofts &middot; Main Street Storefronts &middot; Estates &amp; Barns</p></div>
 <div class="rv" style="transition-delay:.16s"><p class="hsub">Dutchess houses were built to last, not to be rewired. Horsehair plaster on wood lath in Poughkeepsie, open stud bays that run from cellar to attic in village houses, fieldstone foundations, original cornices you would never cut, brick mill lofts in Beacon with ceilings fifteen feet up, and barns a long walk from the router. We plan Sonos for that housing stock: wireless where the plaster must stay whole, wire only along routes that already exist through the basement and the attic, speakers chosen to sit on surfaces rather than in them, and a proper link out to the barn. Booked in 2-hour arrival windows from 8 AM to 8 PM, seven days a week.</p></div>
 <div class="rv br" style="transition-delay:.22s"><a href="#quick-form" class="bp">Get Free Quote &rarr;</a><a href="tel:+18456403835" class="bo">Call (845) 640-3835</a></div>
@@ -1203,17 +1207,17 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <input type="hidden" name="landing_page" value="sonos-installation-dutchess-county">
 <input type="checkbox" name="botcheck" style="display:none">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-<input type="text" name="name" placeholder="Full Name *" required style="padding:11px 12px;font-size:.84rem">
-<input type="tel" name="phone" placeholder="Phone *" required style="padding:11px 12px;font-size:.84rem">
+<input type="text" name="name" placeholder="Full Name *" required style="padding:11px 12px;font-size:.84rem" autocomplete="name" aria-label="Full Name">
+<input type="tel" name="phone" placeholder="Phone *" required style="padding:11px 12px;font-size:.84rem" autocomplete="tel" aria-label="Phone">
 </div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-<input type="email" name="email" placeholder="Email" style="padding:11px 12px;font-size:.84rem">
-<select name="home_type" required style="padding:11px 12px;font-size:.84rem">
+<input type="email" name="email" placeholder="Email" style="padding:11px 12px;font-size:.84rem" autocomplete="email" aria-label="Email">
+<select name="home_type" required style="padding:11px 12px;font-size:.84rem" aria-label="Building type">
 <option value="" disabled selected>Building type *</option>
 <option>Pre-1940 house (plaster)</option><option>Later house (drywall)</option><option>Loft / converted mill</option><option>Apartment over a shop</option><option>Estate or farm with outbuildings</option><option>Business</option>
 </select>
 </div>
-<select name="service" required style="padding:11px 12px;font-size:.84rem">
+<select name="service" required style="padding:11px 12px;font-size:.84rem" aria-label="Sonos job">
 <option value="" disabled selected>Sonos job *</option>
 <option value="Sonos wireless old-house setup">Wireless rooms, no drilling</option>
 <option value="Sonos soundbar and surround">Soundbar, Sub and rear speakers</option>
@@ -1223,7 +1227,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <option value="Sonos troubleshooting">Fix dropouts or a missing speaker</option>
 <option value="Other">Other / not sure</option>
 </select>
-<textarea name="message" placeholder="Town, roughly when the house was built, the rooms you want music in, anything that must not be cut, and whether there is a barn or outbuilding." rows="3" style="padding:11px 12px;font-size:.84rem;resize:vertical"></textarea>
+<textarea name="message" placeholder="Town, roughly when the house was built, the rooms you want music in, anything that must not be cut, and whether there is a barn or outbuilding." rows="3" style="padding:11px 12px;font-size:.84rem;resize:vertical" aria-label="Town, roughly when the house was built, the rooms you want music in, anything that must not be cut, and whether there is a barn or outbuilding"></textarea>
 <label style="display:flex;align-items:flex-start;gap:8px;font-size:.72rem;color:#6b7280;line-height:1.5;cursor:pointer;margin-top:2px"><input type="checkbox" name="sms_consent" value="yes" required style="margin-top:2px;accent-color:#C8102E;flex-shrink:0;width:14px;height:14px">I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label>
 <button type="submit" class="hf-btn" id="hf-btn" style="padding:12px;font-size:.9rem">Send Request &rarr;</button>
 <p id="hf-status" role="status" aria-live="polite" style="font-size:.72rem;color:#6b7280;margin:0"></p>
@@ -1726,9 +1730,9 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <input type="hidden" name="from_name" value="Abstract Enterprises Website">
 <input type="hidden" name="landing_page" value="sonos-installation-dutchess-county">
 <input type="checkbox" name="botcheck" style="display:none">
-<div class="qf-row"><div class="qf-field"><label for="qf-name">Full Name *</label><input id="qf-name" type="text" name="name" placeholder="Your name" required></div><div class="qf-field"><label for="qf-phone">Phone Number *</label><input id="qf-phone" type="tel" name="phone" placeholder="Best number to reach you" required></div></div>
-<div class="qf-row"><div class="qf-field"><label for="qf-email">Email Address</label><input id="qf-email" type="email" name="email" placeholder="you@example.com"></div><div class="qf-field"><label for="qf-service">Service Needed *</label><select id="qf-service" name="service" required><option value="" disabled selected>Select a service</option><option value="Sonos wireless old-house setup">Wireless rooms, no drilling</option><option value="Sonos soundbar and surround">Soundbar, Sub and rears</option><option value="Sonos ceiling speakers">Ceiling speakers on Amp</option><option value="Sonos wired anchor">Basement or attic cable route</option><option value="Sonos loft or mezzanine">Loft or mezzanine sound</option><option value="Sonos barn or outbuilding">Barn or outbuilding link</option><option value="Commercial Sonos">Shop or restaurant music</option><option value="Sonos troubleshooting">Dropouts and troubleshooting</option><option value="Other">Other / not sure</option></select></div></div>
-<div class="qf-row"><div class="qf-field"><label for="qf-town">Town or village</label><input id="qf-town" type="text" name="town" placeholder="e.g. Beacon, Rhinebeck, Millbrook"></div><div class="qf-field"><label for="qf-age">Age of the building</label><input id="qf-age" type="text" name="building_age" placeholder="e.g. 1880s Victorian, 1870 mill loft, 1960s ranch"></div></div>
+<div class="qf-row"><div class="qf-field"><label for="qf-name">Full Name *</label><input id="qf-name" type="text" name="name" placeholder="Your name" required autocomplete="name"></div><div class="qf-field"><label for="qf-phone">Phone Number *</label><input id="qf-phone" type="tel" name="phone" placeholder="Best number to reach you" required autocomplete="tel"></div></div>
+<div class="qf-row"><div class="qf-field"><label for="qf-email">Email Address</label><input id="qf-email" type="email" name="email" placeholder="you@example.com" autocomplete="email"></div><div class="qf-field"><label for="qf-service">Service Needed *</label><select id="qf-service" name="service" required><option value="" disabled selected>Select a service</option><option value="Sonos wireless old-house setup">Wireless rooms, no drilling</option><option value="Sonos soundbar and surround">Soundbar, Sub and rears</option><option value="Sonos ceiling speakers">Ceiling speakers on Amp</option><option value="Sonos wired anchor">Basement or attic cable route</option><option value="Sonos loft or mezzanine">Loft or mezzanine sound</option><option value="Sonos barn or outbuilding">Barn or outbuilding link</option><option value="Commercial Sonos">Shop or restaurant music</option><option value="Sonos troubleshooting">Dropouts and troubleshooting</option><option value="Other">Other / not sure</option></select></div></div>
+<div class="qf-row"><div class="qf-field"><label for="qf-town">Town or village</label><input id="qf-town" type="text" name="town" placeholder="e.g. Beacon, Rhinebeck, Millbrook" autocomplete="address-level2"></div><div class="qf-field"><label for="qf-age">Age of the building</label><input id="qf-age" type="text" name="building_age" placeholder="e.g. 1880s Victorian, 1870 mill loft, 1960s ranch"></div></div>
 <div class="qf-field"><label for="qf-msg">Message (optional)</label><textarea id="qf-msg" name="message" placeholder="Rooms you want music in, anything that must not be cut or drilled, where the router is, cellar and attic access, outbuildings and their distance from the house, and the Sonos products you have or plan to buy." rows="3"></textarea></div>
 <div class="qf-field"><label style="display:flex;align-items:flex-start;gap:8px;font-size:.82rem;color:#6b7280;line-height:1.5;cursor:pointer"><input type="checkbox" name="sms_consent" value="yes" required style="margin-top:3px;accent-color:#C8102E;flex-shrink:0;width:15px;height:15px">I consent to follow-up &amp; informational text messages. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label></div>
 <div style="text-align:center"><button type="submit" class="qf-submit" id="qf-btn">Send Request &rarr;</button></div>

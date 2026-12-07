@@ -36,7 +36,7 @@
 body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
 .container{max-width:1200px;margin:0 auto;padding:0 20px;}
 a{color:var(--accent);text-decoration:none;}
-a:hover{color:var(--accent-hover);}
+@media(hover:hover) and (pointer:fine){a:hover{color:var(--accent-hover);}}
 
 /* NAV */
 .top-bar{background:#000;padding:8px 0;font-size:13px;text-align:center;color:var(--text-muted);}
@@ -47,9 +47,9 @@ nav:not(.mn-wrap) .container{display:flex;justify-content:space-between;align-it
 .logo span{color:var(--accent);}
 .nav-links{display:flex;gap:20px;flex-wrap:wrap;align-items:center;}
 .nav-links a{color:var(--text);font-size:14px;font-weight:500;}
-.nav-links a:hover{color:var(--accent);}
+@media(hover:hover) and (pointer:fine){.nav-links a:hover{color:var(--accent);}}
 .nav-links .btn-nav{background:var(--accent);color:#fff;padding:8px 18px;border-radius:6px;font-weight:700;}
-.nav-links .btn-nav:hover{background:var(--accent-hover);}
+@media(hover:hover) and (pointer:fine){.nav-links .btn-nav:hover{background:var(--accent-hover);}}
 
 /* HERO */
 .hero{padding:80px 0 60px;background:linear-gradient(135deg,#0d0d1a 0%,#1a1a2e 100%);}
@@ -62,7 +62,7 @@ nav:not(.mn-wrap) .container{display:flex;justify-content:space-between;align-it
 .hero-form input,.hero-form select,.hero-form textarea{width:100%;padding:12px 15px;margin-bottom:12px;border:1px solid var(--card-border);border-radius:8px;background:#111125;color:var(--text);font-family:inherit;font-size:14px;}
 .hero-form textarea{height:80px;resize:vertical;}
 .hero-form button{width:100%;padding:14px;background:var(--accent);color:#fff;border:none;border-radius:8px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit;}
-.hero-form button:hover{background:var(--accent-hover);}
+@media(hover:hover) and (pointer:fine){.hero-form button:hover{background:var(--accent-hover);}}
 
 .stats-bar{background:var(--primary);border-top:1px solid var(--card-border);border-bottom:1px solid var(--card-border);padding:25px 0;}
 .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center;}
@@ -79,7 +79,7 @@ section>div>p{color:var(--text-muted);margin-bottom:30px;font-size:16px;max-widt
 /* CARDS */
 .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:20px;}
 .card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:12px;padding:28px;transition:transform .2s,border-color .2s;}
-.card:hover{transform:translateY(-3px);border-color:var(--accent);}
+@media(hover:hover) and (pointer:fine){.card:hover{transform:translateY(-3px);border-color:var(--accent);}}
 .card h3{font-size:20px;font-weight:700;margin-bottom:10px;color:var(--white);}
 .card h4{font-size:17px;font-weight:700;margin-bottom:8px;color:var(--white);}
 .card p{color:var(--text-muted);font-size:14px;line-height:1.6;}
@@ -108,7 +108,7 @@ section>div>p{color:var(--text-muted);margin-bottom:30px;font-size:16px;max-widt
 .faq-grid{margin-top:20px;}
 .faq-item{background:var(--card-bg);border:1px solid var(--card-border);border-radius:10px;margin-bottom:10px;overflow:hidden;}
 .faq-question{padding:18px 24px;cursor:pointer;font-weight:700;font-size:15px;display:flex;justify-content:space-between;align-items:center;transition:background .2s;}
-.faq-question:hover{background:#222240;}
+@media(hover:hover) and (pointer:fine){.faq-question:hover{background:#222240;}}
 .faq-question::after{content:'+';font-size:20px;color:var(--accent);transition:transform .2s;}
 .faq-item.active .faq-question::after{transform:rotate(45deg);}
 .faq-answer{padding:0 24px;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--text-muted);font-size:14px;line-height:1.7;}
@@ -117,14 +117,14 @@ section>div>p{color:var(--text-muted);margin-bottom:30px;font-size:16px;max-widt
 /* COVERAGE GRID */
 .coverage-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:20px;}
 .coverage-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:10px;padding:20px;text-align:center;transition:border-color .2s,transform .2s;display:block;color:var(--text);}
-.coverage-card:hover{border-color:var(--accent);transform:translateY(-2px);color:var(--text);}
+@media(hover:hover) and (pointer:fine){.coverage-card:hover{border-color:var(--accent);transform:translateY(-2px);color:var(--text);}}
 .coverage-card h4{font-size:16px;margin-bottom:6px;color:var(--white);}
 .coverage-card p{font-size:13px;color:var(--text-muted);}
 
 /* SERVICES BOTTOM */
 .services-bottom-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:20px;}
 .service-bottom-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:10px;padding:20px;text-align:center;transition:border-color .2s,transform .2s;display:block;color:var(--text);}
-.service-bottom-card:hover{border-color:var(--accent);transform:translateY(-2px);color:var(--text);}
+@media(hover:hover) and (pointer:fine){.service-bottom-card:hover{border-color:var(--accent);transform:translateY(-2px);color:var(--text);}}
 .service-bottom-card h4{font-size:15px;margin-bottom:4px;color:var(--white);}
 .service-bottom-card p{font-size:13px;color:var(--text-muted);}
 
@@ -133,9 +133,9 @@ section>div>p{color:var(--text-muted);margin-bottom:30px;font-size:16px;max-widt
 .cta-banner h2{color:#fff;margin-bottom:12px;}
 .cta-banner p{color:rgba(255,255,255,.9);margin-bottom:25px;font-size:16px;max-width:700px;margin-left:auto;margin-right:auto;}
 .cta-banner .btn-cta{display:inline-block;background:#fff;color:var(--accent);padding:14px 36px;border-radius:8px;font-weight:700;font-size:16px;margin:0 8px 10px;}
-.cta-banner .btn-cta:hover{background:#f0f0f0;color:var(--accent-hover);}
+@media(hover:hover) and (pointer:fine){.cta-banner .btn-cta:hover{background:#f0f0f0;color:var(--accent-hover);}}
 .cta-banner .btn-cta-outline{display:inline-block;border:2px solid #fff;color:#fff;padding:12px 36px;border-radius:8px;font-weight:700;font-size:16px;margin:0 8px 10px;}
-.cta-banner .btn-cta-outline:hover{background:rgba(255,255,255,.15);}
+@media(hover:hover) and (pointer:fine){.cta-banner .btn-cta-outline:hover{background:rgba(255,255,255,.15);}}
 
 /* SILO FOOTER */
 .silo-footer{background:#000;padding:30px 0;border-top:1px solid var(--card-border);}
@@ -143,7 +143,7 @@ section>div>p{color:var(--text-muted);margin-bottom:30px;font-size:16px;max-widt
 .silo-footer h4{color:var(--text-muted);font-size:13px;text-transform:uppercase;letter-spacing:1px;margin-bottom:12px;}
 .silo-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;}
 .silo-links a{background:var(--card-bg);border:1px solid var(--card-border);padding:8px 16px;border-radius:6px;font-size:13px;color:var(--text-muted);transition:border-color .2s,color .2s;}
-.silo-links a:hover{border-color:var(--accent);color:var(--accent);}
+@media(hover:hover) and (pointer:fine){.silo-links a:hover{border-color:var(--accent);color:var(--accent);}}
 .silo-links a.active{border-color:var(--accent);color:var(--accent);font-weight:700;}
 
 /* FOOTER */
@@ -151,13 +151,13 @@ footer{background:#000;padding:40px 0 20px;border-top:1px solid var(--card-borde
 .footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;}
 .footer-col h4{font-size:15px;font-weight:700;margin-bottom:12px;color:var(--white);}
 .footer-col p,.footer-col a{font-size:13px;color:var(--text-muted);display:block;margin-bottom:6px;}
-.footer-col a:hover{color:var(--accent);}
+@media(hover:hover) and (pointer:fine){.footer-col a:hover{color:var(--accent);}}
 .footer-bottom{text-align:center;padding-top:20px;margin-top:20px;border-top:1px solid var(--card-border);font-size:12px;color:var(--text-muted);}
 
 /* STICKY CALCULATOR - WESTCHESTER STYLE */
 .sticky-calc-trigger{position:fixed;bottom:0;left:0;right:0;z-index:9999;}
 .sticky-bar{background:var(--primary);color:#fff;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;border-top:3px solid var(--accent);}
-.sticky-bar:hover{background:#222240;}
+@media(hover:hover) and (pointer:fine){.sticky-bar:hover{background:#222240;}}
 .sticky-bar-left{display:flex;align-items:center;gap:14px;}
 .sticky-bar-icon{width:40px;height:40px;background:var(--accent);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;}
 .sticky-bar h4{font-size:1.05rem;font-weight:700;}.sticky-bar span{font-size:0.85rem;opacity:0.7;}
@@ -173,14 +173,14 @@ footer{background:#000;padding:40px 0 20px;border-top:1px solid var(--card-borde
 .step-num{background:var(--accent);color:#fff;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:800;}
 .option-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;}
 .option-btn{border:2px solid #ddd;background:#fff;border-radius:8px;padding:14px 12px;text-align:center;cursor:pointer;transition:all 0.2s;}
-.option-btn:hover{border-color:var(--accent);background:rgba(232,99,43,0.05);}
+@media(hover:hover) and (pointer:fine){.option-btn:hover{border-color:var(--accent);background:rgba(232,99,43,0.05);}}
 .option-btn.selected{border-color:var(--accent);background:rgba(232,99,43,0.08);box-shadow:0 0 0 1px var(--accent);}
 .opt-title{font-weight:700;font-size:0.95rem;color:var(--primary);display:block;}
 .opt-price{font-family:'Space Mono',monospace;font-size:0.8rem;color:var(--accent);margin-top:4px;display:block;}
 .opt-desc{font-size:0.75rem;color:var(--text-muted);margin-top:3px;display:block;line-height:1.3;}
 .addon-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;}
 .addon-btn{border:2px solid #ddd;background:#fff;border-radius:8px;padding:12px 14px;cursor:pointer;transition:all 0.2s;display:flex;align-items:flex-start;gap:10px;text-align:left;}
-.addon-btn:hover{border-color:var(--accent);}
+@media(hover:hover) and (pointer:fine){.addon-btn:hover{border-color:var(--accent);}}
 .addon-btn.selected{border-color:#22c55e;background:rgba(34,197,94,0.06);}
 .addon-check{width:22px;height:22px;min-width:22px;border:2px solid #ddd;border-radius:5px;display:flex;align-items:center;justify-content:center;margin-top:2px;font-size:0.75rem;color:transparent;}
 .addon-btn.selected .addon-check{background:#22c55e;border-color:#22c55e;color:#fff;}
@@ -188,7 +188,7 @@ footer{background:#000;padding:40px 0 20px;border-top:1px solid var(--card-borde
 .addon-info .opt-price{font-family:'Space Mono',monospace;font-size:0.78rem;color:var(--accent);display:block;margin-top:2px;}
 .qty-row{display:flex;align-items:center;gap:16px;margin-top:4px;}
 .qty-btn{width:36px;height:36px;border:2px solid #ddd;border-radius:8px;background:#fff;font-size:1.2rem;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--primary);}
-.qty-btn:hover{border-color:var(--accent);background:rgba(232,99,43,0.05);}
+@media(hover:hover) and (pointer:fine){.qty-btn:hover{border-color:var(--accent);background:rgba(232,99,43,0.05);}}
 .qty-display{font-family:'Space Mono',monospace;font-size:1.4rem;font-weight:700;color:var(--primary);min-width:40px;text-align:center;}
 .estimate-box{background:linear-gradient(135deg,var(--primary) 0%,#222240 100%);border-radius:12px;padding:24px;color:#fff;margin-top:28px;}
 .estimate-box h4{font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;opacity:0.7;margin-bottom:4px;}
@@ -199,9 +199,9 @@ footer{background:#000;padding:40px 0 20px;border-top:1px solid var(--card-borde
 .estimate-note{font-size:0.78rem;opacity:0.55;margin-top:12px;}
 .estimate-actions{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap;}
 .est-cta{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:8px;font-weight:700;font-size:1rem;border:none;cursor:pointer;text-align:center;text-decoration:none;}
-.est-cta:hover{background:var(--accent-hover);color:#fff;}
+@media(hover:hover) and (pointer:fine){.est-cta:hover{background:var(--accent-hover);color:#fff;}}
 .est-cta-outline{display:inline-flex;align-items:center;gap:8px;color:#fff;padding:13px 20px;border-radius:8px;font-weight:700;font-size:1rem;border:2px solid rgba(255,255,255,0.3);background:transparent;cursor:pointer;text-decoration:none;}
-.est-cta-outline:hover{border-color:#fff;color:#fff;}
+@media(hover:hover) and (pointer:fine){.est-cta-outline:hover{border-color:#fff;color:#fff;}}
 
 /* RESPONSIVE */
 @media(max-width:768px){
@@ -222,8 +222,12 @@ footer{background:#000;padding:40px 0 20px;border-top:1px solid var(--card-borde
 <link rel="stylesheet" href="/css/mega-nav.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "TV Installation in Rockland County | Abstract Enterprises Security Systems", "description": "TV Installation by Abstract Enterprises Security Systems in Rockland County. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/tv-installation-rockland-county.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT32S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/tv-installation-rockland-county.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/tv-installation-rockland-county", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- TOP BAR -->
 <div class="top-bar">
@@ -559,7 +563,7 @@ TV Installer Near Me Open Now &#8212; Serving All of Rockland County &#8212; New
 <div class="container">
 <div class="hero-grid">
   <div>
-    <h1>TV Installation <span>Rockland County</span> &#8212; Professional TV Mounting Service</h1>
+    <h1 id="main-content" tabindex="-1">TV Installation <span>Rockland County</span> &#8212; Professional TV Mounting Service</h1>
     <p>Looking for a professional TV installer in Rockland County NY? Abstract Enterprises is the top rated TV mounting company serving every community in Rockland &#8212; New City, Nanuet, Spring Valley, Nyack, Pearl River, Suffern, Haverstraw, Congers, Blauvelt, Stony Point, and all five towns. We offer same day TV installation, flat screen TV mounting on drywall, brick, stone, and stone fireplace walls, TV wall mounting with wire concealment, soundbar installation, smart TV installation, home theater setup, Samsung TV mounting service, outdoor TV installation, ceiling TV mounting, corner TV mounting, and above fireplace TV mounting. Licensed and insured TV installer. Affordable TV mounting Rockland NY. Call (845) 640-3835 for a free quote.</p>
     <p>Don&#8217;t mount your TV until you read this &#8212; the biggest TV mounting mistakes homeowners make are using drywall anchors instead of studs, mounting too high (check r/TVTooHigh), running power cords inside walls in violation of NEC code, and using mounts not rated for their TV&#8217;s weight. Whether you need someone to mount your TV today, a 75 inch TV installation, or a full home theater setup in Rockland County &#8212; Abstract Enterprises is the trusted TV installation company Rockland County homeowners and businesses rely on. Book TV mounting today &#8212; weekend TV installation available.</p>
   </div>
@@ -568,10 +572,10 @@ TV Installer Near Me Open Now &#8212; Serving All of Rockland County &#8212; New
     <form action="/api/contact" method="POST">
       <input type="hidden" name="access_key" value="88890030-1770-483e-a622-0e054d8e14b1">
       <input type="hidden" name="subject" value="TV Installation Rockland County - Free Quote Request">
-      <input type="text" name="name" placeholder="Your Name" required>
-      <input type="tel" name="phone" placeholder="Phone Number" required>
-      <input type="email" name="email" placeholder="Email Address" required>
-      <select name="service" required>
+      <input type="text" name="name" placeholder="Your Name" required autocomplete="name" aria-label="Your Name">
+      <input type="tel" name="phone" placeholder="Phone Number" required autocomplete="tel" aria-label="Phone Number">
+      <input type="email" name="email" placeholder="Email Address" required autocomplete="email" aria-label="Email Address">
+      <select name="service" required aria-label="Select Service">
         <option value="">Select Service</option>
         <option value="TV Wall Mounting">TV Wall Mounting</option>
         <option value="TV Mounting Above Fireplace">TV Mounting Above Fireplace</option>
@@ -583,13 +587,13 @@ TV Installer Near Me Open Now &#8212; Serving All of Rockland County &#8212; New
         <option value="Commercial TV Installation">Commercial TV Installation</option>
         <option value="Multiple TVs">Multiple TV Installation</option>
       </select>
-      <textarea name="message" placeholder="Tell us about your project &#8212; TV size, wall type, location in home..."></textarea>
+      <textarea name="message" placeholder="Tell us about your project &#8212; TV size, wall type, location in home..." aria-label="Tell us about your project &#8212; TV size, wall type, location in home"></textarea>
       <label style="display:flex;align-items:flex-start;gap:8px;font-size:.78rem;color:#6b7280;line-height:1.5;cursor:pointer;margin:8px 0"><input type="checkbox" name="sms_consent" value="yes" required style="margin-top:2px;accent-color:#C8102E;flex-shrink:0;width:14px;height:14px">I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label>
 <button type="submit">Get My Free Quote &#8594;</button>
     </form>
   </div>
 </div>
-<div class="hv-box" data-hero-video="/v/hero/tv-installation-rockland-county.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/tv-installation-rockland-county.jpg" alt="TV Installation in Rockland County - Abstract Enterprises Security Systems video" width="1280" height="720" loading="lazy" style="display:block;width:100%;height:auto"></div>
+<div class="hv-box" data-hero-video="/v/hero/tv-installation-rockland-county.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/tv-installation-rockland-county.jpg" alt="TV Installation in Rockland County - Abstract Enterprises Security Systems video" width="1280" height="720" loading="eager" style="display:block;width:100%;height:auto" fetchpriority="high"></div>
 </div>
 </section>
 

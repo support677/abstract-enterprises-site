@@ -63,7 +63,7 @@ a{color:inherit;text-decoration:none}
 .area-picker{display:inline-flex;align-items:center;gap:10px;background:var(--d2);border:1px solid var(--b);padding:8px 8px 8px 18px;border-radius:50px;margin-bottom:8px;flex-wrap:wrap;justify-content:center;max-width:calc(100% - 32px)}
 .area-picker-label{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--g);white-space:nowrap}
 .area-picker select{background:rgba(255,255,255,.05);border:1px solid var(--b);color:var(--w);font-family:var(--font);font-size:.88rem;font-weight:700;padding:10px 38px 10px 14px;border-radius:50px;cursor:pointer;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'><path d='M1 1l5 5 5-5' stroke='%23f5a623' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>");background-repeat:no-repeat;background-position:right 14px center;outline:none;transition:border-color .2s}
-.area-picker select:hover{border-color:var(--accent)}
+@media(hover:hover) and (pointer:fine){.area-picker select:hover{border-color:var(--accent)}}
 .area-picker select:focus{border-color:var(--accent);background-color:rgba(245,166,35,.08)}
 .area-display{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;color:var(--g);margin-top:10px}
 .area-display strong{color:var(--accent)}
@@ -77,7 +77,7 @@ a{color:inherit;text-decoration:none}
 /* TIER GRID */
 .tier-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
 .tier-card{background:var(--d2);border:1px solid var(--b);border-radius:16px;padding:30px 26px;position:relative;transition:transform .2s,border-color .2s;display:flex;flex-direction:column}
-.tier-card:hover{transform:translateY(-3px);border-color:rgba(245,166,35,.25)}
+@media(hover:hover) and (pointer:fine){.tier-card:hover{transform:translateY(-3px);border-color:rgba(245,166,35,.25)}}
 .tier-card.tier-featured{border-color:rgba(245,166,35,.4);background:linear-gradient(180deg,rgba(245,166,35,.05),var(--d2) 60%)}
 .tier-card.tier-featured::before{content:"🔥 MOST POPULAR";position:absolute;top:-12px;left:26px;background:var(--accent);color:var(--d);font-size:.65rem;font-weight:900;padding:5px 12px;border-radius:4px;letter-spacing:.08em}
 .tier-card.tier-purchase{border-color:rgba(59,130,246,.25);background:linear-gradient(180deg,rgba(59,130,246,.05),var(--d2) 60%)}
@@ -95,15 +95,15 @@ a{color:inherit;text-decoration:none}
 .tier-cta{display:flex;gap:8px;flex-direction:column}
 .tier-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 18px;border-radius:10px;font-family:var(--font);font-size:.88rem;font-weight:800;cursor:pointer;transition:all .2s;text-align:center}
 .tier-btn-primary{background:var(--accent);color:var(--d)}
-.tier-btn-primary:hover{background:var(--accent2);transform:translateY(-1px);box-shadow:0 6px 20px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.tier-btn-primary:hover{background:var(--accent2);transform:translateY(-1px);box-shadow:0 6px 20px rgba(245,166,35,.35)}}
 .tier-btn-secondary{background:transparent;color:var(--w);border:1px solid rgba(255,255,255,.15)}
-.tier-btn-secondary:hover{border-color:var(--accent);color:var(--accent)}
+@media(hover:hover) and (pointer:fine){.tier-btn-secondary:hover{border-color:var(--accent);color:var(--accent)}}
 .tier-note{font-size:.72rem;color:rgba(255,255,255,.35);margin-top:12px;text-align:center;line-height:1.5}
 
 /* WHAT'S INCLUDED */
 .included-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
 .included-item{background:var(--d2);border:1px solid var(--b);border-radius:12px;padding:20px;transition:border-color .2s}
-.included-item:hover{border-color:rgba(34,197,94,.2)}
+@media(hover:hover) and (pointer:fine){.included-item:hover{border-color:rgba(34,197,94,.2)}}
 .included-item .icon{font-size:1.4rem;margin-bottom:8px}
 .included-item h3{font-size:.92rem;font-weight:800;color:var(--w);margin-bottom:6px}
 .included-item p{font-size:.8rem;color:var(--g);line-height:1.55}
@@ -149,7 +149,7 @@ a{color:inherit;text-decoration:none}
 .faq-item summary::-webkit-details-marker{display:none}
 .faq-item summary::after{content:"+";font-size:1.4rem;color:var(--accent);font-weight:700;transition:transform .2s;flex-shrink:0}
 .faq-item[open] summary::after{content:"−"}
-.faq-item summary:hover{background:rgba(245,166,35,.03)}
+@media(hover:hover) and (pointer:fine){.faq-item summary:hover{background:rgba(245,166,35,.03)}}
 .faq-item div{padding:0 22px 18px;font-size:.88rem;color:var(--g);line-height:1.7}
 
 /* CTA BOTTOM */
@@ -158,9 +158,9 @@ a{color:inherit;text-decoration:none}
 .cta-bottom p{font-size:.95rem;color:var(--g);margin-bottom:28px;max-width:550px;margin-left:auto;margin-right:auto}
 .cta-row{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
 .cta-quote{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--d);font-family:var(--font);font-size:.92rem;font-weight:800;padding:15px 30px;border-radius:10px;transition:all .2s}
-.cta-quote:hover{background:var(--accent2);transform:translateY(-1px);box-shadow:0 6px 20px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.cta-quote:hover{background:var(--accent2);transform:translateY(-1px);box-shadow:0 6px 20px rgba(245,166,35,.35)}}
 .cta-call{display:inline-flex;align-items:center;gap:8px;color:var(--w);font-family:var(--font);font-size:.92rem;font-weight:700;padding:15px 26px;border:1px solid rgba(255,255,255,.15);border-radius:10px;transition:all .2s}
-.cta-call:hover{border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.04)}
+@media(hover:hover) and (pointer:fine){.cta-call:hover{border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.04)}}
 .areas{font-size:.82rem;color:var(--g);text-align:center;max-width:700px;margin:22px auto 0;line-height:1.8}
 .areas strong{color:var(--w)}
 
@@ -183,7 +183,7 @@ a{color:inherit;text-decoration:none}
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--g)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 35s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);line-height:1.3}
@@ -200,10 +200,10 @@ a{color:inherit;text-decoration:none}
 .spb-chip--red .spb-chip-tag{color:var(--red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:#0a0f1c;font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;border:none;cursor:pointer;transition:all .2s;white-space:nowrap}
-.spb-btn-primary:hover{background:var(--accent2);transform:translateY(-1px)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--accent2);transform:translateY(-1px)}}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;color:var(--w);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);white-space:nowrap}
 .spb-dismiss{width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px}.spb-cta{width:100%;padding:0;gap:8px;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}
@@ -212,8 +212,12 @@ a{color:inherit;text-decoration:none}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Solar Surveillance Trailer | Abstract Enterprises Security Systems", "description": "Solar Surveillance Trailer by Abstract Enterprises Security Systems. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/solar-surveillance-trailer-pricing.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT32S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/solar-surveillance-trailer-pricing.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/solar-surveillance-trailer-pricing", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 <link rel="stylesheet" href="/css/mega-nav.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -538,12 +542,12 @@ a{color:inherit;text-decoration:none}
 <section class="hero">
 <div class="hero-inner">
 <div class="hero-badge">☀️ Solar Surveillance Trailer Pricing</div>
-<h1>Rent From <em>$2,500/mo</em> or Buy From <em>$30,000</em></h1>
+<h1 id="main-content" tabindex="-1">Rent From <em>$2,500/mo</em> or Buy From <em>$30,000</em></h1>
 <p class="hero-sub">Transparent pricing across 13 NYC metro, Long Island, and Hudson Valley service areas. Pick your area — prices auto-adjust. Full payment upfront for rentals; custom financing available on purchase.</p>
 
 <div class="area-picker">
 <span class="area-picker-label">📍 Your Area:</span>
-<select id="areaSelect" onchange="updateArea(this.value)">
+<select id="areaSelect" onchange="updateArea(this.value)" aria-label="Brooklyn">
   <option value="brooklyn">Brooklyn</option>
   <option value="manhattan">Manhattan</option>
   <option value="queens">Queens</option>
@@ -562,7 +566,7 @@ a{color:inherit;text-decoration:none}
 </select>
 </div>
 <div class="area-display">Showing pricing for: <strong id="currentArea">Brooklyn</strong></div>
-<div class="hv-box" data-hero-video="/v/hero/solar-surveillance-trailer-pricing.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/solar-surveillance-trailer-pricing.jpg" alt="Solar Surveillance Trailer in  - Abstract Enterprises Security Systems video" width="1280" height="720" loading="lazy" style="display:block;width:100%;height:auto"></div>
+<div class="hv-box" data-hero-video="/v/hero/solar-surveillance-trailer-pricing.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/solar-surveillance-trailer-pricing.jpg" alt="Solar Surveillance Trailer in  - Abstract Enterprises Security Systems video" width="1280" height="720" loading="eager" style="display:block;width:100%;height:auto" fetchpriority="high"></div>
 </div>
 </section>
 

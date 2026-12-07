@@ -242,10 +242,10 @@
   border-radius: 6px;
   transition: background 0.12s, color 0.12s;
 }
-.mn-mega-right a:hover {
+@media(hover:hover) and (pointer:fine){.mn-mega-right a:hover{
   background: var(--mn-hover-bg);
   color: var(--mn-red);
-}
+}}
 
 .mn-area-group {
   font-size: 9px !important;
@@ -277,7 +277,7 @@
   border-radius: 6px;
   transition: background 0.12s;
 }
-.mn-mega-cta a:hover { background: #fef2f2; }
+@media(hover:hover) and (pointer:fine){.mn-mega-cta a:hover{ background: #fef2f2; }}
 .mn-mega-cta .mn-mega-phone {
   font-size: 14px;
   font-weight: 700;
@@ -309,10 +309,10 @@
   border-radius: 6px;
   transition: background 0.12s, color 0.12s;
 }
-.mn-mega--company .mn-mega-col a:hover {
+@media(hover:hover) and (pointer:fine){.mn-mega--company .mn-mega-col a:hover{
   background: var(--mn-hover-bg);
   color: var(--mn-red);
-}
+}}
 
 /* ── Right side CTA button ── */
 .mn-cta-wrap {
@@ -329,9 +329,9 @@
   white-space: nowrap;
   transition: color 0.15s;
 }
-.mn-cta-phone:hover {
+@media(hover:hover) and (pointer:fine){.mn-cta-phone:hover{
   color: var(--mn-red);
-}
+}}
 
 .mn-cta-btn {
   display: inline-flex;
@@ -346,10 +346,10 @@
   white-space: nowrap;
   transition: background 0.15s, transform 0.1s;
 }
-.mn-cta-btn:hover {
+@media(hover:hover) and (pointer:fine){.mn-cta-btn:hover{
   background: var(--mn-red-hover);
   transform: translateY(-1px);
-}
+}}
 
 /* ── Hamburger (mobile) ── */
 .mn-hamburger {
@@ -665,10 +665,10 @@
   margin-right: 6px;
   font-size: 0.95em;
 }
-.mn-link-item[data-mega="repair"] > button:hover {
+@media(hover:hover) and (pointer:fine){.mn-link-item[data-mega="repair"] > button:hover{
   color: #b91c1c !important;
   background: rgba(220, 38, 38, 0.05);
-}
+}}
 .mn-link-item[data-mega="repair"] .mn-rpr-trigger {
   display: flex;
   align-items: center;
@@ -698,10 +698,10 @@
   text-decoration: none;
   display: block;
 }
-.mn-rpr-emergency-cta:hover {
+@media(hover:hover) and (pointer:fine){.mn-rpr-emergency-cta:hover{
   background: linear-gradient(135deg, #b91c1c, #991b1b);
   color: #fff !important;
-}
+}}
 
 </style>
 <style>
@@ -832,8 +832,12 @@ th{background:var(--asphalt);color:var(--white);font-family:'Barlow Condensed';f
 @media(max-width:900px){.bzf-card{margin:0 auto}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Door Buzzer Repair in Fordham Heights | Abstract Enterprises Security Systems", "description": "Door Buzzer Repair by Abstract Enterprises Security Systems in Fordham Heights. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/door-buzzer-repair-fordham-heights-bronx-ny.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT39S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/door-buzzer-repair-fordham-heights-bronx-ny.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-fordham-heights-bronx-ny", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- MEGA-NAV START -->
 <nav aria-label="Main navigation" class="mn-wrap" role="navigation">
 <div class="mn-bar">
@@ -1142,7 +1146,7 @@ th{background:var(--asphalt);color:var(--white);font-family:'Barlow Condensed';f
 <div class="herogrid">
 <div>
 <span class="kick">Fordham Heights Door Buzzer &amp; Intercom Repair</span>
-<h1>Door Buzzer <br/>Repair <br/><span class="ac">in Fordham Heights, Bronx</span></h1>
+<h1 id="main-content" tabindex="-1">Door Buzzer <br/>Repair <br/><span class="ac">in Fordham Heights, Bronx</span></h1>
 <p class="sub">Buzzer and intercom service for the prewar six-stories on the heights — buildings that have quietly grown more households than their lobby panels were ever built to serve, directories drifted out of date, buttons doing double duty, risers still sound underneath it all. Ryer, Walton and Anthony to the Concourse flank. NYS-licensed, one published rate, the panel reconciled with the building as it actually lives.</p>
 <div class="ctaline">
 <a class="btn fill" href="#quote">Book a Repair</a>
@@ -1169,11 +1173,11 @@ th{background:var(--asphalt);color:var(--white);font-family:'Barlow Condensed';f
 <input name="landing_page" type="hidden" value="/door-buzzer-repair-fordham-heights-bronx-ny"/>
 <input name="subject" type="hidden" value="Door Buzzer Repair Lead — Fordham Heights"/>
 <label for="br-name">Name</label>
-<input id="br-name" name="name" required="" type="text"/>
+<input id="br-name" name="name" required="" type="text" autocomplete="name" />
 <label for="br-phone">Telephone</label>
-<input id="br-phone" name="phone" required="" type="tel"/>
+<input id="br-phone" name="phone" required="" type="tel" autocomplete="tel" />
 <label for="br-email">Email</label>
-<input id="br-email" name="email" required="" type="email"/>
+<input id="br-email" name="email" required="" type="email" autocomplete="email" />
 <label for="br-address">Building Address</label>
 <input id="br-address" name="project_address" required="" type="text"/>
 <label for="br-role">You are the…</label>
@@ -1195,7 +1199,7 @@ th{background:var(--asphalt);color:var(--white);font-family:'Barlow Condensed';f
 </div>
 </div>
 <ul class="tick" style="margin-top:12px;margin-bottom:0"><li>NYS-licensed, insured low-voltage contractor (License #12000287431) — Bronx shop at 460 E Fordham Rd.</li><li>Reconciliation-first: the panel brought true to the building before any part takes the blame.</li><li>$195/hr, three-hour minimum, printed sitewide — the Concourse flank pays the same number as Ryer Avenue.</li></ul>
-<div class="hv-box" data-hero-video="/v/hero/door-buzzer-repair-fordham-heights-bronx-ny.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/door-buzzer-repair-fordham-heights-bronx-ny.jpg" alt="Door Buzzer Repair in Fordham Heights - Abstract Enterprises Security Systems video" width="1280" height="720" loading="lazy" style="display:block;width:100%;height:auto"></div>
+<div class="hv-box" data-hero-video="/v/hero/door-buzzer-repair-fordham-heights-bronx-ny.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/door-buzzer-repair-fordham-heights-bronx-ny.jpg" alt="Door Buzzer Repair in Fordham Heights - Abstract Enterprises Security Systems video" width="1280" height="720" loading="eager" style="display:block;width:100%;height:auto" fetchpriority="high"></div>
 </div></section><section style="padding:52px 24px;background:#f8f9fb"><div class="bz-quote"><div><h2 style="font-size:1.7rem;font-weight:800;margin:0 0 12px;color:#0b1733">Tell us what the buzzer is doing</h2><p style="font-size:1.02rem;line-height:1.8;color:#4b5563;margin:0">Give us the symptom and we will tell you which component is most likely at fault before anyone comes out.</p></div><div class="bzf-card">
 <div class="bzf-head"><p class="bzf-title">Get a Free Quote</p><p class="bzf-sub">Fordham Heights · we call back within the hour</p></div>
 <form action="/api/contact" class="bzf-form" id="bzf" method="POST">
@@ -1203,18 +1207,18 @@ th{background:var(--asphalt);color:var(--white);font-family:'Barlow Condensed';f
 <input name="subject" type="hidden" value="Door Buzzer Repair — Fordham Heights"/>
 <input name="page" type="hidden" value="/door-buzzer-repair-fordham-heights-bronx-ny"/>
 <input name="botcheck" style="display:none" type="checkbox"/>
-<div class="bzf-row"><input name="name" placeholder="Full Name *" required="" type="text"/><input name="phone" placeholder="Phone *" required="" type="tel"/></div>
-<input name="email" placeholder="Email" type="email"/>
-<select name="problem" required=""><option disabled="" selected="" value="">What is it doing? *</option>
+<div class="bzf-row"><input name="name" placeholder="Full Name *" required="" type="text" autocomplete="name" aria-label="Full Name" /><input name="phone" placeholder="Phone *" required="" type="tel" autocomplete="tel" aria-label="Phone" /></div>
+<input name="email" placeholder="Email" type="email" autocomplete="email" aria-label="Email" />
+<select name="problem" required="" aria-label="What is it doing?"><option disabled="" selected="" value="">What is it doing? *</option>
 <option>Buzzer works but the door will not unlock</option><option>No sound / no power at the panel</option>
 <option>Buzzer will not stop buzzing</option><option>Only one apartment is dead</option>
 <option>Static, humming, or one-way audio</option><option>Call button not working</option>
 <option>Panel damaged or weather-worn</option><option>Not sure — needs diagnosis</option></select>
-<select name="property_type" required=""><option disabled="" selected="" value="">Property type *</option>
+<select name="property_type" required="" aria-label="Property type"><option disabled="" selected="" value="">Property type *</option>
 <option>Apartment building / walk-up</option><option>Co-op</option><option>Condo</option>
 <option>Single-family home</option><option>Two- or three-family</option>
 <option>Storefront / commercial</option><option>Office / medical</option><option>Other</option></select>
-<textarea name="message" placeholder="Building address, number of units, how long it has been out" rows="3"></textarea>
+<textarea name="message" placeholder="Building address, number of units, how long it has been out" rows="3" aria-label="Building address, number of units, how long it has been out"></textarea>
 <label class="bzf-consent"><input name="sms_consent" required="" type="checkbox" value="yes"/>I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#0b5cd5" target="_blank">Privacy Policy</a>.</label>
 <button class="bzf-btn" id="bzf-btn" type="submit">Send Request →</button>
 </form>
@@ -1449,11 +1453,11 @@ th{background:var(--asphalt);color:var(--white);font-family:'Barlow Condensed';f
 <input name="landing_page" type="hidden" value="/door-buzzer-repair-fordham-heights-bronx-ny"/>
 <input name="subject" type="hidden" value="Door Buzzer Repair Detail — Fordham Heights"/>
 <label for="fh-name">Name</label>
-<input id="fh-name" name="name" required="" type="text"/>
+<input id="fh-name" name="name" required="" type="text" autocomplete="name" />
 <label for="fh-phone">Telephone</label>
-<input id="fh-phone" name="phone" required="" type="tel"/>
+<input id="fh-phone" name="phone" required="" type="tel" autocomplete="tel" />
 <label for="fh-email">Email</label>
-<input id="fh-email" name="email" required="" type="email"/>
+<input id="fh-email" name="email" required="" type="email" autocomplete="email" />
 <label for="fh-block">Where in Fordham Heights?</label>
 <select id="fh-block" name="neighborhood" required="">
 <option value="">Select one</option>

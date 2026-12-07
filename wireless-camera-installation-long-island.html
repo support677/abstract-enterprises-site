@@ -70,7 +70,7 @@ section p{margin-bottom:14px}
 .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
 .svc-card{background:#f9fafb;padding:24px;border-radius:10px;border:1px solid #e5e7eb;transition:transform .2s,box-shadow .2s}
-.svc-card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.08)}
+@media(hover:hover) and (pointer:fine){.svc-card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.08)}}
 .svc-card .icon{font-size:2.2em;margin-bottom:10px}
 .svc-card h3{margin-top:0;font-size:1.15em}
 .svc-card p{font-size:.95em;color:#475569;margin-bottom:0}
@@ -80,7 +80,7 @@ section p{margin-bottom:14px}
 .process-step h3{margin-top:8px;font-size:1.1em}
 .pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
 .pkg{background:#fff;border:2px solid #e5e7eb;border-radius:10px;padding:24px;text-align:center;transition:border-color .2s}
-.pkg:hover{border-color:#f97316}
+@media(hover:hover) and (pointer:fine){.pkg:hover{border-color:#f97316}}
 .pkg .tier{font-size:.8em;font-weight:800;color:#f97316;letter-spacing:1.5px;text-transform:uppercase}
 .pkg .pkg-name{font-size:1.2em;font-weight:700;color:#0a2540;margin:8px 0}
 .pkg .pkg-desc{font-size:.9em;color:#64748b;margin-bottom:14px;min-height:60px}
@@ -112,7 +112,7 @@ form.qualifier button{background:#f97316;color:#fff;border:none;padding:14px 28p
 .silo-footer h3{color:#fff;margin-bottom:14px}
 .silo-footer .silo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
 .silo-footer a{color:#cbd5e1;text-decoration:none;font-size:.95em;padding:4px 0;display:block}
-.silo-footer a:hover{color:#f97316}
+@media(hover:hover) and (pointer:fine){.silo-footer a:hover{color:#f97316}}
 .contact-block{background:#f9fafb;padding:48px 20px;text-align:center}
 .contact-block h2{color:#0a2540;margin-bottom:14px}
 .contact-block .addr{font-size:1.1em;margin:10px 0;color:#1a1a1a}
@@ -143,11 +143,11 @@ form.qualifier button{background:#f97316;color:#fff;border:none;padding:14px 28p
 .brand-footer .areas-served{max-width:800px;margin:20px auto;font-size:.9em;opacity:.85;line-height:1.7}
 .copyright{background:#061a30;color:#94a3b8;padding:16px;text-align:center;font-size:.82em}
 .copyright a{color:#94a3b8;text-decoration:none;margin:0 6px}
-.copyright a:hover{color:#fff}
+@media(hover:hover) and (pointer:fine){.copyright a:hover{color:#fff}}
 .changelog{font-size:.85em;color:#64748b;border-top:1px solid #e5e7eb;padding-top:16px;margin-top:24px}
 .services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .services-grid a{display:block;padding:14px;background:#f9fafb;border:1px solid #e5e7eb;text-decoration:none;color:#0a2540;border-radius:6px;text-align:center;font-weight:600;font-size:.95em}
-.services-grid a:hover{background:#0a2540;color:#fff}
+@media(hover:hover) and (pointer:fine){.services-grid a:hover{background:#0a2540;color:#fff}}
 .sticky-bottom{position:fixed;bottom:0;left:0;right:0;background:#0a2540;color:#fff;padding:10px 16px;z-index:999;text-align:center;font-size:.85em;box-shadow:0 -2px 8px rgba(0,0,0,.15);overflow-x:auto;white-space:nowrap}
 .sticky-bottom a{color:#fff;text-decoration:none;margin:0 8px;font-weight:600}
 .sticky-bottom a.cta{background:#f97316;padding:6px 14px;border-radius:4px}
@@ -171,7 +171,7 @@ form.qualifier button{background:#f97316;color:#fff;border:none;padding:14px 28p
 .mega-nav .dropdown.wide{min-width:680px;display:none;flex-direction:row;gap:24px}
 .mega-nav ul.menu > li:hover > .dropdown{display:flex}
 .mega-nav .dropdown a{color:#1a1a1a;text-decoration:none;padding:8px 10px;font-size:.93em;border-radius:5px;transition:background .15s}
-.mega-nav .dropdown a:hover{background:#fff8ed;color:#f97316}
+@media(hover:hover) and (pointer:fine){.mega-nav .dropdown a:hover{background:#fff8ed;color:#f97316}}
 .mega-nav .dropdown a.new-badge:after{content:"NEW";background:#16a34a;color:#fff;font-size:.62em;padding:2px 6px;border-radius:3px;margin-left:6px;font-weight:800;letter-spacing:.5px}
 .mega-nav .dropdown .col{display:flex;flex-direction:column;gap:2px;min-width:200px}
 .mega-nav .dropdown .col h4{font-size:.7em;font-weight:800;color:#64748b;text-transform:uppercase;letter-spacing:1.2px;padding:4px 10px;margin-bottom:4px}
@@ -195,8 +195,12 @@ form.qualifier button{background:#f97316;color:#fff;border:none;padding:14px 28p
 <script src="/js/ph.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Wireless Camera Installation in Long Island | Abstract Enterprises Security Systems", "description": "Wireless Camera Installation by Abstract Enterprises Security Systems in Long Island. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/wireless-camera-installation-long-island.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT30S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/wireless-camera-installation-long-island.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-long-island", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- STICKY BAR -->
 <div class="sticky-bar">
@@ -338,7 +342,7 @@ document.querySelectorAll('.mega-nav .menu-item').forEach(function(el){
 <!-- HERO -->
 <header class="hero">
   <div class="hero-inner">
-    <h1>Wireless Security Camera Installation Long Island, New York</h1>
+    <h1 id="main-content" tabindex="-1">Wireless Security Camera Installation Long Island, New York</h1>
     <div class="tagline">No-Drill · Battery · Solar · 4G LTE · Wi-Fi · No Monthly Fees</div>
     <p class="subtitle">Professional wireless camera installation across Long Island — both Nassau and Suffolk Counties, North Shore and South Shore, all the way to the Hamptons and Montauk. Single-family homes, beach properties, marinas, commercial. Licensed, insured, 25+ years experience, zero monthly fees on most systems.</p>
     <div class="hero-cta">
@@ -372,10 +376,10 @@ document.querySelectorAll('.mega-nav .menu-item').forEach(function(el){
       <input type="hidden" name="access_key" value="88890030-1770-483e-a622-0e054d8e14b1">
       <input type="hidden" name="subject" value="Wireless Camera Hero Form — Long Island">
       <input type="hidden" name="from_name" value="Abstract Enterprises Wireless Long Island">
-      <input type="text" name="name" placeholder="Full Name *" required>
-      <input type="tel" name="phone" placeholder="Phone Number *" required>
-      <input type="email" name="email" placeholder="Email Address">
-      <select name="service" required>
+      <input type="text" name="name" placeholder="Full Name *" required autocomplete="name" aria-label="Full Name">
+      <input type="tel" name="phone" placeholder="Phone Number *" required autocomplete="tel" aria-label="Phone Number">
+      <input type="email" name="email" placeholder="Email Address" autocomplete="email" aria-label="Email Address">
+      <select name="service" required aria-label="— Service Needed * —">
         <option value="">— Service Needed * —</option>
         <option>Wireless Camera Installation</option>
         <option>Wireless Camera Repair</option>
@@ -387,7 +391,7 @@ document.querySelectorAll('.mega-nav .menu-item').forEach(function(el){
         <option>Access Control Combo</option>
         <option>Other / Not Sure</option>
       </select>
-      <textarea name="message" rows="2" placeholder="Message (optional) — borough, # of cameras, timing"></textarea>
+      <textarea name="message" rows="2" placeholder="Message (optional) — borough, # of cameras, timing" aria-label="Message (optional) — borough, # of cameras, timing"></textarea>
       <label class="consent"><input type="checkbox" required> I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out.</label>
       <input type="hidden" name="redirect" value="https://www.abstractenterprisessecuritysystems.com/thanks.html">
       <input type="checkbox" name="botcheck" style="display:none">
@@ -938,16 +942,16 @@ document.querySelectorAll('.mega-nav .menu-item').forEach(function(el){
 <input type="hidden" name="from_name" value="Abstract Enterprises Wireless Cameras Long Island">
 
 <label for="name">Your name</label>
-<input type="text" id="name" name="name" required>
+<input type="text" id="name" name="name" required autocomplete="name">
 
 <label for="phone">Phone (so we can text or call you back)</label>
-<input type="tel" id="phone" name="phone" required>
+<input type="tel" id="phone" name="phone" required autocomplete="tel">
 
 <label for="email">Email (optional)</label>
-<input type="email" id="email" name="email">
+<input type="email" id="email" name="email" autocomplete="email">
 
 <label for="borough">Which borough?</label>
-<select id="county" name="county" required>
+<select id="county" name="county" required aria-label="— Select —">
 <option value="">— Select —</option>
 <option>Nassau County</option>
 <option>Suffolk County</option>

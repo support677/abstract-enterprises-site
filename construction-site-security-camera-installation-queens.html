@@ -262,7 +262,7 @@ ul.plain{list-style:none}
 .section-label::before{content:"";width:14px;height:8px;background:repeating-linear-gradient(45deg,var(--safety) 0 4px,var(--ink) 4px 8px);border-radius:2px}
 .topbar{background:var(--ink);color:#e5e7eb;font-size:13px;text-align:center;padding:8px 14px;font-weight:500}
 .topbar a{color:var(--hivis);text-decoration:none;font-weight:700}
-.topbar a:hover{color:#fde047}
+@media(hover:hover) and (pointer:fine){.topbar a:hover{color:#fde047}}
 
 /* ===== HERO — steel + hazard stripe ===== */
 .hero{
@@ -300,9 +300,9 @@ h1 .hl{background:linear-gradient(115deg,var(--hivis) 0%,var(--safety) 90%);-web
 .cta-row{display:flex;gap:13px;flex-wrap:wrap;margin-bottom:26px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:10px;font-weight:800;font-size:15.5px;text-decoration:none;transition:transform .15s,box-shadow .15s;letter-spacing:.01em}
 .btn-primary{background:linear-gradient(120deg,var(--safety) 0%,var(--safety-deep) 100%);color:#fff;box-shadow:0 8px 26px rgba(249,115,22,.4)}
-.btn-primary:hover{transform:translateY(-2px)}
+@media(hover:hover) and (pointer:fine){.btn-primary:hover{transform:translateY(-2px)}}
 .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.22)}
-.btn-ghost:hover{background:rgba(255,255,255,.14)}
+@media(hover:hover) and (pointer:fine){.btn-ghost:hover{background:rgba(255,255,255,.14)}}
 .hero-chips{display:flex;flex-wrap:wrap;gap:9px}
 .chip{font-family:var(--mono);font-size:11.5px;font-weight:500;color:#e5e7eb;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);padding:7px 12px;border-radius:99px}
 
@@ -346,7 +346,7 @@ h1 .hl{background:linear-gradient(115deg,var(--hivis) 0%,var(--safety) 90%);-web
 .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:box-shadow .2s,transform .2s}
-.card:hover{box-shadow:0 10px 34px rgba(21,24,29,.08);transform:translateY(-2px)}
+@media(hover:hover) and (pointer:fine){.card:hover{box-shadow:0 10px 34px rgba(21,24,29,.08);transform:translateY(-2px)}}
 .card h3{font-size:17.5px}
 .card .k{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--safety-deep);font-weight:600;display:block;margin-bottom:8px}
 .icon{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:21px;background:#fff7ed;border:1px solid #fed7aa;margin-bottom:14px}
@@ -398,10 +398,10 @@ h1 .hl{background:linear-gradient(115deg,var(--hivis) 0%,var(--safety) 90%);-web
 .silo-col ul{list-style:none}
 .silo-col li{margin-bottom:8px}
 .silo-col a{color:#c4cbd7;text-decoration:none;font-size:14px}
-.silo-col a:hover{color:#fff;text-decoration:underline}
+@media(hover:hover) and (pointer:fine){.silo-col a:hover{color:#fff;text-decoration:underline}}
 .cov-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .cov{background:#fff;border:1px solid var(--line);border-left:4px solid var(--safety);border-radius:10px;padding:16px 18px;text-decoration:none;transition:transform .15s,box-shadow .15s;display:block}
-.cov:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(21,24,29,.08)}
+@media(hover:hover) and (pointer:fine){.cov:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(21,24,29,.08)}}
 .cov b{color:var(--ink);font-size:15px;display:block}
 .cov span{font-size:12.5px;color:var(--muted)}
 
@@ -419,7 +419,7 @@ footer h4{color:#fff;font-size:14px;margin-bottom:13px;font-weight:700}
 footer ul{list-style:none}
 footer li{margin-bottom:8px}
 footer a{color:#9aa2b1;text-decoration:none}
-footer a:hover{color:#fff}
+@media(hover:hover) and (pointer:fine){footer a:hover{color:#fff}}
 .foot-bottom{border-top:1px solid #232935;padding-top:22px;text-align:center;font-size:12.5px;color:#6b7280}
 
 /* photos */
@@ -454,8 +454,12 @@ footer a:hover{color:#fff}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Construction Site Security Camera Installation in Queens | Abstract Enterprises Security Systems", "description": "Construction Site Security Camera Installation by Abstract Enterprises Security Systems in Queens. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/construction-site-security-camera-installation-queens.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT42S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/construction-site-security-camera-installation-queens.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-queens", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- TOP BAR (NYC trust strip) -->
 <div class="topbar">
@@ -795,7 +799,7 @@ footer a:hover{color:#fff}
   <div class="hero-grid">
     <div>
       <div class="eyebrow">Long Island City · Astoria · Flushing · Jamaica · Maspeth · The Rockaways</div>
-      <h1>Construction Site Security Camera <span class="hl">Installation, Queens</span></h1>
+      <h1 id="main-content" tabindex="-1">Construction Site Security Camera <span class="hl">Installation, Queens</span></h1>
       <p class="lede">Jobsite cameras for the borough building the biggest projects in the city — high-rise decks, stadium-scale sites, airport-corridor warehouses, contractor yards full of sleeping machines, and one- and two-family jobs on quiet blocks. Installed and monitored 24/7 by a licensed NYS low-voltage contractor working Queens from both flanks: our Brooklyn headquarters to the south, our Bronx office across the bridge to the north.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="/free-quote">Get a Site Camera Plan →</a>
@@ -1698,10 +1702,10 @@ footer a:hover{color:#fff}
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-gray)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 30s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0;transition:background .2s,border-color .2s;cursor:default;text-decoration:none;color:inherit}
-.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}
+@media(hover:hover) and (pointer:fine){.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent);line-height:1.3}
 .spb-chip-mid{font-size:.78rem;font-weight:600;color:var(--spb-gray);line-height:1.3}
 .spb-chip-val{font-size:.85rem;font-weight:800;color:var(--spb-white);line-height:1.3}
@@ -1713,13 +1717,13 @@ footer a:hover{color:#fff}
 .spb-chip--red .spb-chip-tag{color:var(--spb-red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--spb-accent);color:var(--spb-bg);font-family:var(--spb-font);font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}}
 .spb-btn-primary svg{width:15px;height:15px;flex-shrink:0}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--spb-white);font-family:var(--spb-font);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}}
 .spb-btn-secondary svg{width:14px;height:14px;flex-shrink:0;opacity:.7}
 .spb-dismiss{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px;transition:color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}.spb-inner{height:68px}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px;order:1;align-items:center}.spb-chip{padding:8px 12px;gap:8px;border-radius:7px}.spb-chip-tag{font-size:.65rem}.spb-chip-mid{font-size:.72rem}.spb-chip-val{font-size:.78rem}.spb-chip-div{height:20px}.spb-cta{width:100%;padding:0;gap:8px;order:2;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px;font-size:.86rem}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px;font-size:.8rem}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}

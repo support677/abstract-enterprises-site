@@ -657,7 +657,7 @@ h3{font-size:clamp(1.15rem,2vw,1.4rem);font-weight:600}
 h4{font-size:1.03rem;font-weight:600}
 p{margin:0 0 1.15em}
 a{color:var(--copper-dk);text-decoration:none}
-a:hover{text-decoration:underline}
+@media(hover:hover) and (pointer:fine){a:hover{text-decoration:underline}}
 .container{max-width:1180px;margin:0 auto;padding:0 22px}
 .narrow{max-width:880px;margin:0 auto}
 section{padding:64px 0}
@@ -682,9 +682,9 @@ section{padding:64px 0}
 .hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .btn{display:inline-block;padding:14px 26px;border-radius:10px;font-weight:600;font-size:.97rem;border:1px solid transparent;cursor:pointer}
 .btn-primary{background:var(--copper);color:#fff}
-.btn-primary:hover{background:var(--copper-dk);text-decoration:none}
+@media(hover:hover) and (pointer:fine){.btn-primary:hover{background:var(--copper-dk);text-decoration:none}}
 .btn-outline{border-color:rgba(255,255,255,.3);color:#fff}
-.btn-outline:hover{background:rgba(255,255,255,.08);text-decoration:none}
+@media(hover:hover) and (pointer:fine){.btn-outline:hover{background:rgba(255,255,255,.08);text-decoration:none}}
 .hero-trust{display:flex;gap:20px;flex-wrap:wrap;margin-top:26px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.72rem;color:#93A2B2;letter-spacing:.04em}
 .hero-trust span{display:flex;align-items:center;gap:7px}
 .hero-trust b{color:var(--copper-lt);font-weight:500}
@@ -751,7 +751,7 @@ figcaption{font-size:.79rem;color:#6A7683;margin-top:10px;font-family:'JetBrains
 /* ---------- COVERAGE ---------- */
 .area-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
 .area-links a{font-size:.83rem;padding:7px 14px;border:1px solid var(--line);border-radius:100px;background:#fff;color:var(--body)}
-.area-links a:hover{border-color:var(--copper);color:var(--copper-dk);text-decoration:none}
+@media(hover:hover) and (pointer:fine){.area-links a:hover{border-color:var(--copper);color:var(--copper-dk);text-decoration:none}}
 .sec-dark .area-links a{background:var(--slate-2);border-color:#3A4855;color:#B4C0CD}
 
 /* ---------- FOOTER ---------- */
@@ -767,8 +767,12 @@ figcaption{font-size:.79rem;color:#6A7683;margin-top:10px;font-family:'JetBrains
   ol.steps li{padding-left:44px}
 }
 </style>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 <link rel="stylesheet" href="/css/mega-nav.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1105,7 +1109,7 @@ figcaption{font-size:.79rem;color:#6A7683;margin-top:10px;font-family:'JetBrains
     <div class="hero-grid">
       <div class="hero-text">
         <div class="hero-label">Orange County, New York</div>
-        <h1>Network Installation Orange County</h1>
+        <h1 id="main-content" tabindex="-1">Network Installation Orange County</h1>
         <div class="hero-sub">New construction rough-in · distribution building zone rooms · business Wi-Fi and roaming · managed switching · firewalls and VLANs · repair</div>
         <p>Commercial network installation across Orange County — the Newburgh and Stewart distribution corridor, the Montgomery and I-84 logistics belt, Middletown and Goshen, the Route 17 growth corridor through Chester, Monroe and Woodbury, and the villages west to Warwick and Port Jervis.</p>
         <p>More of our work here is in buildings that do not exist yet than anywhere else in the region. That turns the job from a retrofit problem into a scheduling one: there is a window between the studs going up and the drywall closing when cable is trivially cheap to install, and it closes on a date somebody else sets. We ask for the construction schedule before we ask for a floor plan.</p>
@@ -1131,19 +1135,19 @@ figcaption{font-size:.79rem;color:#6A7683;margin-top:10px;font-family:'JetBrains
           <input type="hidden" name="landing_page" value="network-installation-orange-county">
           <div class="form-group">
             <label for="h-name">Full Name *</label>
-            <input type="text" id="h-name" name="name" required placeholder="Your name">
+            <input type="text" id="h-name" name="name" required placeholder="Your name" autocomplete="name">
           </div>
           <div class="form-group">
             <label for="h-phone">Phone Number *</label>
-            <input type="tel" id="h-phone" name="phone" required placeholder="(___) ___-____">
+            <input type="tel" id="h-phone" name="phone" required placeholder="(___) ___-____" autocomplete="tel">
           </div>
           <div class="form-group">
             <label for="h-email">Email *</label>
-            <input type="email" id="h-email" name="email" required placeholder="you@company.com">
+            <input type="email" id="h-email" name="email" required placeholder="you@company.com" autocomplete="email">
           </div>
           <div class="form-group">
             <label for="h-address">Property Address *</label>
-            <input type="text" id="h-address" name="address" required placeholder="Street, neighbourhood, ZIP">
+            <input type="text" id="h-address" name="address" required placeholder="Street, neighbourhood, ZIP" autocomplete="street-address">
           </div>
           <div class="form-group">
             <label for="h-users">Roughly how many people?</label>
@@ -2076,19 +2080,19 @@ figcaption{font-size:.79rem;color:#6A7683;margin-top:10px;font-family:'JetBrains
         <input type="hidden" name="landing_page" value="network-installation-orange-county">
         <div class="form-group">
           <label for="d-name">Full Name *</label>
-          <input type="text" id="d-name" name="name" required placeholder="Your name">
+          <input type="text" id="d-name" name="name" required placeholder="Your name" autocomplete="name">
         </div>
         <div class="form-group">
           <label for="d-phone">Phone Number *</label>
-          <input type="tel" id="d-phone" name="phone" required placeholder="(___) ___-____">
+          <input type="tel" id="d-phone" name="phone" required placeholder="(___) ___-____" autocomplete="tel">
         </div>
         <div class="form-group">
           <label for="d-email">Email *</label>
-          <input type="email" id="d-email" name="email" required placeholder="you@company.com">
+          <input type="email" id="d-email" name="email" required placeholder="you@company.com" autocomplete="email">
         </div>
         <div class="form-group">
           <label for="d-address">Property Address *</label>
-          <input type="text" id="d-address" name="address" required placeholder="Street, neighbourhood, ZIP">
+          <input type="text" id="d-address" name="address" required placeholder="Street, neighbourhood, ZIP" autocomplete="street-address">
         </div>
         <div class="form-group">
           <label for="d-type">Property Type</label>

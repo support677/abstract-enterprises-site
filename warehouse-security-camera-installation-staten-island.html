@@ -259,14 +259,14 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 .logo img{height:54px;width:auto;display:block}
 @media(max-width:860px){.logo img{height:42px}}
 nav.top a{color:#e8edf3;text-decoration:none;margin-left:18px;font-size:.95rem;font-weight:600}
-nav.top a:hover{color:var(--amber)}
+@media(hover:hover) and (pointer:fine){nav.top a:hover{color:var(--amber)}}
 .btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:8px;padding:13px 22px;text-align:center;border:2px solid transparent;cursor:pointer;font-size:1rem}
 .btn-amber{background:var(--amber);color:var(--navy)}
-.btn-amber:hover{background:#ffb63a}
+@media(hover:hover) and (pointer:fine){.btn-amber:hover{background:#ffb63a}}
 .btn-ghost{background:transparent;color:#fff;border-color:#4a5c72}
-.btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
+@media(hover:hover) and (pointer:fine){.btn-ghost:hover{border-color:var(--amber);color:var(--amber)}}
 .btn-navy{background:var(--navy);color:#fff}
-.btn-navy:hover{background:var(--navy2)}
+@media(hover:hover) and (pointer:fine){.btn-navy:hover{background:var(--navy2)}}
 .crumbs{font-size:.85rem;color:var(--mut);padding:12px 0}
 .crumbs a{color:var(--steel);text-decoration:none}
 .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 70%,#1d3550 100%);color:#fff;padding:56px 0 48px;border-bottom:10px solid var(--amber)}
@@ -331,7 +331,7 @@ details.faq .a{padding:0 18px 16px;color:#33414f}
 .silo h2{color:#fff;font-size:1.25rem}
 .silo ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:8px 20px;margin-top:12px}
 .silo a{color:#cfe0f2;text-decoration:none;font-size:.93rem}
-.silo a:hover{color:var(--amber)}
+@media(hover:hover) and (pointer:fine){.silo a:hover{color:var(--amber)}}
 .silo .here{color:var(--amber);font-weight:800}
 footer.site{background:var(--navy);color:#b9c6d4;padding:36px 0;font-size:.95rem}
 footer.site a{color:#e2ebf4}
@@ -490,8 +490,12 @@ footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
 <meta name="theme-color" content="#0B1F3A">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Warehouse Security Camera Installation in Staten Island | Abstract Enterprises Security Systems", "description": "Warehouse Security Camera Installation by Abstract Enterprises Security Systems in Staten Island. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/warehouse-security-camera-installation-staten-island.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT39S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/warehouse-security-camera-installation-staten-island.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-staten-island", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site">
   <div class="wrap">
@@ -519,7 +523,7 @@ footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
   <div class="wrap hero-grid">
     <div class="hero-head">
     <span class="eyebrow" style="color:var(--amber)">Staten Island &middot; Borough Page</span>
-    <h1>Warehouse Security Camera Installation <br>on Staten Island</h1>
+    <h1 id="main-content" tabindex="-1">Warehouse Security Camera Installation <br>on Staten Island</h1>
     <p class="sub">4K PoE camera systems built for the way Staten Island warehouses actually work: fulfillment floors off the West Shore Expressway, equipment yards down Arthur Kill Road, salt-air waterfront operations, long fence lines, and machines that roll toward a bridge before sunrise. The recorder, footage and passwords stay yours &mdash; the monthly fee stays zero.</p>
     </div>
     <div class="hero-cta">

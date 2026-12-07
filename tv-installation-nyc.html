@@ -82,7 +82,7 @@ body { font-family: 'DM Sans', sans-serif; color: var(--text); line-height: 1.7;
 
 a { color: var(--accent); text-decoration: none; }
 
-a:hover { color: var(--accent-hover); }
+@media(hover:hover) and (pointer:fine){a:hover{ color: var(--accent-hover); }}
 
 .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
 
@@ -116,7 +116,7 @@ a:hover { color: var(--accent-hover); }
   border-radius: 8px; font-weight: 700; font-size: 1.05rem; transition: all 0.3s; border: none; cursor: pointer;
 }
 
-.hero-cta:hover { background: var(--accent-hover); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(232,99,43,0.3); color: #fff; }
+@media(hover:hover) and (pointer:fine){.hero-cta:hover{ background: var(--accent-hover); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(232,99,43,0.3); color: #fff; }}
 
 .hero-phone { font-size: 1.45rem; font-weight: 700; margin-top: 18px; }
 
@@ -154,7 +154,7 @@ p { margin-bottom: 14px; }
   padding: 26px; transition: all 0.3s;
 }
 
-.card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.06); border-color: var(--accent); }
+@media(hover:hover) and (pointer:fine){.card:hover{ box-shadow: 0 8px 30px rgba(0,0,0,0.06); border-color: var(--accent); }}
 
 .card h3 { font-size: 1.1rem; }
 
@@ -168,7 +168,7 @@ p { margin-bottom: 14px; }
   cursor: pointer; border-top: 3px solid var(--accent);
 }
 
-.sticky-bar:hover { background: var(--primary-light); }
+@media(hover:hover) and (pointer:fine){.sticky-bar:hover{ background: var(--primary-light); }}
 
 .sticky-bar-left { display: flex; align-items: center; gap: 14px; }
 
@@ -218,7 +218,7 @@ p { margin-bottom: 14px; }
   padding: 14px 12px; text-align: center; cursor: pointer; transition: all 0.2s;
 }
 
-.option-btn:hover { border-color: var(--accent); background: var(--accent-glow); }
+@media(hover:hover) and (pointer:fine){.option-btn:hover{ border-color: var(--accent); background: var(--accent-glow); }}
 
 .option-btn.selected { border-color: var(--accent); background: var(--accent-glow); box-shadow: 0 0 0 1px var(--accent); }
 
@@ -236,7 +236,7 @@ p { margin-bottom: 14px; }
   display: flex; align-items: flex-start; gap: 10px; text-align: left;
 }
 
-.addon-btn:hover { border-color: var(--accent); }
+@media(hover:hover) and (pointer:fine){.addon-btn:hover{ border-color: var(--accent); }}
 
 .addon-btn.selected { border-color: var(--green); background: var(--green-light); }
 
@@ -262,7 +262,7 @@ p { margin-bottom: 14px; }
   display: flex; align-items: center; justify-content: center; transition: all 0.2s; color: var(--primary);
 }
 
-.qty-btn:hover { border-color: var(--accent); background: var(--accent-glow); }
+@media(hover:hover) and (pointer:fine){.qty-btn:hover{ border-color: var(--accent); background: var(--accent-glow); }}
 
 .qty-display { font-family: 'Space Mono', monospace; font-size: 1.4rem; font-weight: 700; color: var(--primary); min-width: 40px; text-align: center; }
 
@@ -290,7 +290,7 @@ p { margin-bottom: 14px; }
   border-radius: 8px; font-weight: 700; font-size: 1rem; transition: all 0.3s; border: none; cursor: pointer; text-align: center;
 }
 
-.est-cta:hover { background: var(--accent-hover); color: #fff; }
+@media(hover:hover) and (pointer:fine){.est-cta:hover{ background: var(--accent-hover); color: #fff; }}
 
 .est-cta-outline {
   display: inline-flex; align-items: center; gap: 8px; color: #fff; padding: 13px 20px;
@@ -298,7 +298,7 @@ p { margin-bottom: 14px; }
   border: 2px solid rgba(255,255,255,0.3); background: transparent; cursor: pointer; transition: all 0.3s;
 }
 
-.est-cta-outline:hover { border-color: #fff; color: #fff; }
+@media(hover:hover) and (pointer:fine){.est-cta-outline:hover{ border-color: #fff; color: #fff; }}
 
 .pain-point { margin-bottom: 28px; border-left: 4px solid var(--accent); padding-left: 20px; }
 
@@ -328,7 +328,7 @@ p { margin-bottom: 14px; }
   padding: 18px; text-align: center; transition: all 0.3s; display: block; color: var(--text);
 }
 
-.coverage-card:hover { border-color: var(--accent); box-shadow: 0 4px 16px rgba(0,0,0,0.06); color: var(--text); }
+@media(hover:hover) and (pointer:fine){.coverage-card:hover{ border-color: var(--accent); box-shadow: 0 4px 16px rgba(0,0,0,0.06); color: var(--text); }}
 
 .coverage-card h4 { font-size: 1rem; color: var(--primary); margin-bottom: 4px; }
 
@@ -349,7 +349,7 @@ p { margin-bottom: 14px; }
   text-align: center; transition: transform 0.3s; display: block;
 }
 
-.service-bottom-card:hover { transform: translateY(-2px); color: #fff; }
+@media(hover:hover) and (pointer:fine){.service-bottom-card:hover{ transform: translateY(-2px); color: #fff; }}
 
 .service-bottom-card h4 { font-size: 0.95rem; margin-bottom: 4px; color: #fff; }
 
@@ -366,7 +366,7 @@ p { margin-bottom: 14px; }
   border-radius: 8px; font-weight: 700; font-size: 1.05rem; transition: all 0.3s;
 }
 
-.cta-btn-white:hover { background: #f0f0f0; color: var(--accent); }
+@media(hover:hover) and (pointer:fine){.cta-btn-white:hover{ background: #f0f0f0; color: var(--accent); }}
 
 .silo-footer { background: var(--primary); color: #fff; padding: 45px 0 90px; }
 
@@ -379,7 +379,7 @@ p { margin-bottom: 14px; }
   border-radius: 6px; font-size: 0.88rem; transition: background 0.3s;
 }
 
-.silo-links a:hover { background: var(--accent); color: #fff; }
+@media(hover:hover) and (pointer:fine){.silo-links a:hover{ background: var(--accent); color: #fff; }}
 
 .brand-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin-top: 18px; }
 
@@ -388,7 +388,7 @@ p { margin-bottom: 14px; }
   padding: 12px; text-align: center; font-weight: 700; font-size: 0.88rem; color: var(--primary); transition: all 0.2s;
 }
 
-.brand-tag:hover { border-color: var(--accent); background: var(--accent-glow); }
+@media(hover:hover) and (pointer:fine){.brand-tag:hover{ border-color: var(--accent); background: var(--accent-glow); }}
 
 @media (max-width: 768px) {
   .hero h1 { font-size: 1.7rem; }
@@ -414,8 +414,12 @@ p { margin-bottom: 14px; }
 <link rel="stylesheet" href="/css/mega-nav.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "TV Installation in New York City | Abstract Enterprises Security Systems", "description": "TV Installation by Abstract Enterprises Security Systems in New York City. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/tv-installation-nyc.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT31S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/tv-installation-nyc.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 <link rel="stylesheet" href="/css/mega-nav.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -745,7 +749,7 @@ p { margin-bottom: 14px; }
   <div class="container">
     <div class="hero-grid">
       <div>
-        <h1>TV Installation NYC &#8212; Professional TV Mounting Service in New York City</h1>
+        <h1 id="main-content" tabindex="-1">TV Installation NYC &#8212; Professional TV Mounting Service in New York City</h1>
         <p>Looking to hire a TV installer near me in NYC? Abstract Enterprises is the best TV mounting service NYC trusts for professional TV wall mounting service on every wall type &#8212; drywall, plaster, brick, concrete, and metal studs. Same day TV installation NYC. Flat screen TV mounting service with cable concealment, soundbar installation, home theater setup, and smart TV installation and setup. Wall mounting TV NYC done right by a licensed TV installer NYC and insured TV mounting company.</p>
         <a href="#" onclick="document.getElementById('calcPanel').classList.add('open');document.getElementById('calcPanel').scrollIntoView({behavior:'smooth'});return false;" class="hero-cta">Get Your Price →</a>
         <div class="hero-phone">Call <a href="tel:8004860943">(800) 486-0943</a></div>
@@ -757,7 +761,7 @@ p { margin-bottom: 14px; }
         <a href="#" onclick="document.getElementById('calcPanel').classList.add('open');document.getElementById('calcPanel').scrollIntoView({behavior:'smooth'});return false;" class="hero-cta">Get Your Price →</a>
       </div>
     </div>
-  <div class="hv-box" data-hero-video="/v/hero/tv-installation-nyc.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/tv-installation-nyc.jpg" alt="TV Installation in New York City - Abstract Enterprises Security Systems video" width="1280" height="720" loading="lazy" style="display:block;width:100%;height:auto"></div>
+  <div class="hv-box" data-hero-video="/v/hero/tv-installation-nyc.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/tv-installation-nyc.jpg" alt="TV Installation in New York City - Abstract Enterprises Security Systems video" width="1280" height="720" loading="eager" style="display:block;width:100%;height:auto" fetchpriority="high"></div>
 </div>
 </section>
 

@@ -39,12 +39,12 @@ a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}
 .area-grp-label{font-size:.62rem;font-weight:700;color:var(--g2);text-transform:uppercase;letter-spacing:.12em;margin-bottom:4px}
 .area-chips{display:flex;flex-wrap:wrap;gap:6px}
 .area-chip{padding:8px 14px;border:1px solid var(--bd2);border-radius:50px;font-size:.78rem;font-weight:600;color:var(--g);cursor:pointer;transition:all .15s;user-select:none}
-.area-chip:hover{border-color:var(--a);color:var(--w);background:rgba(34,197,94,.06)}
+@media(hover:hover) and (pointer:fine){.area-chip:hover{border-color:var(--a);color:var(--w);background:rgba(34,197,94,.06)}}
 .area-chip.active{border-color:var(--a);background:var(--ad);color:var(--a);font-weight:700}
 .area-locked{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;background:var(--s2);border-bottom:1px solid var(--bd)}
 .area-locked-name{font-size:.88rem;font-weight:700;color:var(--w)}
 .area-change-btn{background:none;border:1px solid var(--bd2);color:var(--g);font-family:var(--f);font-size:.72rem;font-weight:700;padding:5px 14px;border-radius:6px;cursor:pointer;transition:all .15s}
-.area-change-btn:hover{border-color:var(--a);color:var(--a)}
+@media(hover:hover) and (pointer:fine){.area-change-btn:hover{border-color:var(--a);color:var(--a)}}
 .svc-content{display:none}
 .svc-content.visible{display:block}
 
@@ -57,7 +57,7 @@ a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}
 /* CATEGORY TABS */
 .cat-tabs{display:flex;flex-wrap:wrap;gap:0;border-bottom:1px solid var(--bd);background:var(--s2);padding:0 16px;overflow-x:auto}
 .cat-tab{padding:12px 18px;font-size:.78rem;font-weight:700;color:var(--g2);cursor:pointer;border-bottom:2px solid transparent;transition:all .15s;white-space:nowrap;user-select:none}
-.cat-tab:hover{color:var(--w)}
+@media(hover:hover) and (pointer:fine){.cat-tab:hover{color:var(--w)}}
 .cat-tab.active{color:var(--a);border-bottom-color:var(--a)}
 .cat-panel{display:none;padding:24px}
 .cat-panel.active{display:block}
@@ -66,13 +66,13 @@ a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}
 .svc-section{margin-bottom:20px}
 .svc-section-head{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--g2);padding-bottom:8px;border-bottom:1px solid var(--bd);margin-bottom:12px}
 .svc-row{display:grid;grid-template-columns:1fr auto auto auto;align-items:center;gap:12px;padding:14px 16px;background:rgba(255,255,255,.02);border:1px solid var(--bd);border-radius:10px;margin-bottom:8px;transition:border-color .15s}
-.svc-row:hover{border-color:var(--bd2)}
+@media(hover:hover) and (pointer:fine){.svc-row:hover{border-color:var(--bd2)}}
 .svc-info h3{font-size:.88rem;font-weight:700;color:var(--w);margin-bottom:2px}
 .svc-info p{font-size:.72rem;color:var(--g)}
 .svc-price{font-family:var(--m);font-size:.82rem;font-weight:700;color:var(--a);white-space:nowrap;text-align:right;min-width:65px}
 .svc-qty{display:flex;align-items:center;gap:0;border:1px solid var(--bd2);border-radius:8px;overflow:hidden}
 .svc-qty button{width:34px;height:34px;background:var(--s2);color:var(--w);border:none;font-size:1rem;font-weight:700;cursor:pointer;font-family:var(--f);transition:background .12s}
-.svc-qty button:hover{background:var(--s3)}
+@media(hover:hover) and (pointer:fine){.svc-qty button:hover{background:var(--s3)}}
 .svc-qty span{width:36px;text-align:center;font-family:var(--m);font-size:.85rem;font-weight:700;color:var(--w);background:var(--bg)}
 .svc-subtotal{font-family:var(--m);font-size:.82rem;font-weight:700;color:var(--w);text-align:right;min-width:65px}
 
@@ -84,9 +84,9 @@ a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}
 .total-note{font-size:.7rem;color:var(--g2);margin-top:4px}
 .total-area{font-size:.75rem;color:var(--a);font-weight:600;margin-top:4px}
 .book-btn{display:inline-flex;align-items:center;gap:8px;background:var(--a);color:#000;font-weight:800;font-size:.95rem;padding:14px 28px;border-radius:10px;border:none;cursor:pointer;font-family:var(--f);transition:background .15s,transform .1s;white-space:nowrap}
-.book-btn:hover{background:var(--a2);transform:translateY(-1px)}
+@media(hover:hover) and (pointer:fine){.book-btn:hover{background:var(--a2);transform:translateY(-1px)}}
 .call-btn{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--bd2);color:var(--w);font-weight:700;font-size:.85rem;padding:12px 20px;border-radius:10px;transition:border-color .15s;white-space:nowrap}
-.call-btn:hover{border-color:var(--a)}
+@media(hover:hover) and (pointer:fine){.call-btn:hover{border-color:var(--a)}}
 .total-btns{display:flex;gap:10px;flex-wrap:wrap}
 
 /* INFO SECTIONS */
@@ -100,7 +100,7 @@ a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}
 .section-desc{font-size:.85rem;color:var(--g);max-width:600px;line-height:1.7}
 .brands-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin-top:16px}
 .brand-chip{background:var(--s);border:1px solid var(--bd);border-radius:8px;padding:10px;text-align:center;font-size:.78rem;font-weight:700;color:var(--w);transition:border-color .15s}
-.brand-chip:hover{border-color:var(--a)}
+@media(hover:hover) and (pointer:fine){.brand-chip:hover{border-color:var(--a)}}
 .brand-chip span{display:block;font-size:.65rem;color:var(--g);font-weight:500;margin-top:2px}
 
 /* CTA */
@@ -110,13 +110,13 @@ a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}
 .cta-btns{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
 .cta-green{background:var(--a);color:#000;font-weight:800;padding:14px 28px;border-radius:10px;font-size:.92rem}
 .cta-outline{border:2px solid var(--bd2);color:var(--w);font-weight:700;padding:12px 28px;border-radius:10px;font-size:.92rem;transition:border-color .15s}
-.cta-outline:hover{border-color:var(--a)}
+@media(hover:hover) and (pointer:fine){.cta-outline:hover{border-color:var(--a)}}
 .pg-footer{background:var(--bg);border-top:1px solid var(--bd);text-align:center;padding:24px;font-size:.75rem;color:var(--g2)}
 .pg-footer a{color:var(--g)}
 
 /* WHATSAPP */
 .wa-float{position:fixed;bottom:24px;right:24px;width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:999;transition:transform .3s}
-.wa-float:hover{transform:scale(1.1)}
+@media(hover:hover) and (pointer:fine){.wa-float:hover{transform:scale(1.1)}}
 
 @media(max-width:768px){
 .svc-row{grid-template-columns:1fr;gap:8px}
@@ -130,8 +130,12 @@ a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Install Your Own Camera System | Abstract Enterprises Security Systems", "description": "Install Your Own Camera System by Abstract Enterprises Security Systems. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/install-your-own-camera-system.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT34S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/install-your-own-camera-system.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/install-your-own-camera-system", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 <link rel="stylesheet" href="/css/mega-nav.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -457,7 +461,7 @@ a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}
 
 <section class="hero">
 <div class="hero-badge">✅ You Bought It — We Install It</div>
-<h1>We Install <em>Your Equipment.</em></h1>
+<h1 id="main-content" tabindex="-1">We Install <em>Your Equipment.</em></h1>
 <p class="hero-sub">Bought cameras, an alarm system, a TV, or smart home devices from Amazon, Costco, Best Buy, or anywhere else? We professionally install everything — any brand, any type. Licensed, insured, and better than Geek Squad.</p>
 <div class="hero-brands">
 <span class="hero-brand">Ring</span>
@@ -474,7 +478,7 @@ a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}
 <span class="hero-brand">Lorex</span>
 <span class="hero-brand">Ecobee</span>
 <span class="hero-brand">Any Brand</span>
-<div class="hv-box" data-hero-video="/v/hero/install-your-own-camera-system.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/install-your-own-camera-system.jpg" alt="Install Your Own Camera System in  - Abstract Enterprises Security Systems video" width="1280" height="720" loading="lazy" style="display:block;width:100%;height:auto"></div>
+<div class="hv-box" data-hero-video="/v/hero/install-your-own-camera-system.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/install-your-own-camera-system.jpg" alt="Install Your Own Camera System in  - Abstract Enterprises Security Systems video" width="1280" height="720" loading="eager" style="display:block;width:100%;height:auto" fetchpriority="high"></div>
 </div>
 </section>
 

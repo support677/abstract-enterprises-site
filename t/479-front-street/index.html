@@ -23,11 +23,15 @@
   .help a{color:var(--sky);font-weight:700;text-decoration:none}
 </style>
 <script src="/js/ph.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <main>
   <span class="tag">479 FRONT STREET</span>
-  <h1>Your new door system</h1>
+  <h1 id="main-content" tabindex="-1">Your new door system</h1>
   <p>Watch this 70-second video to set up the DoorBird app and get in the building.</p>
   <video src="doorbird-app-setup.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
   <div class="code">Temporary entry code (front &amp; back door)<b>2580#</b>Use it until your key fob is active.</div>

@@ -19,7 +19,7 @@ a{color:inherit;text-decoration:none}
 .pn-right{display:flex;align-items:center;gap:16px}
 .pn-phone{color:var(--accent);font-weight:800;font-size:.9rem}
 .pn-back{font-size:.78rem;color:var(--g);border:1px solid var(--b);padding:6px 14px;border-radius:6px;transition:all .2s}
-.pn-back:hover{border-color:var(--accent);color:var(--accent)}
+@media(hover:hover) and (pointer:fine){.pn-back:hover{border-color:var(--accent);color:var(--accent)}}
 .hero{padding:60px 24px 50px;text-align:center;background:linear-gradient(170deg,var(--d2),var(--d) 60%)}
 .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(245,166,35,.1);border:1px solid rgba(245,166,35,.2);color:var(--accent);font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:8px 18px;border-radius:50px;margin-bottom:20px}
 .hero h1{font-size:clamp(1.8rem,4.5vw,3rem);font-weight:900;color:var(--w);line-height:1.15;margin-bottom:16px}
@@ -36,7 +36,7 @@ a{color:inherit;text-decoration:none}
 .section h2{font-size:1.3rem;font-weight:800;color:var(--w);margin-bottom:20px;text-align:center}
 .covered-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-bottom:40px}
 .covered-item{background:var(--d2);border:1px solid var(--b);border-radius:12px;padding:20px;transition:border-color .2s}
-.covered-item:hover{border-color:rgba(34,197,94,.2)}
+@media(hover:hover) and (pointer:fine){.covered-item:hover{border-color:rgba(34,197,94,.2)}}
 .covered-item .icon{font-size:1.4rem;margin-bottom:8px}
 .covered-item h3{font-size:.9rem;font-weight:800;color:var(--w);margin-bottom:6px}
 .covered-item p{font-size:.8rem;color:var(--g);line-height:1.6}
@@ -50,9 +50,9 @@ a{color:inherit;text-decoration:none}
 .cta-bottom p{font-size:.9rem;color:var(--g);margin-bottom:28px;max-width:500px;margin-left:auto;margin-right:auto}
 .cta-row{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
 .cta-quote{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--d);font-family:var(--font);font-size:.9rem;font-weight:800;padding:14px 28px;border-radius:10px;transition:all .2s}
-.cta-quote:hover{background:var(--accent2);transform:translateY(-1px);box-shadow:0 6px 20px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.cta-quote:hover{background:var(--accent2);transform:translateY(-1px);box-shadow:0 6px 20px rgba(245,166,35,.35)}}
 .cta-call{display:inline-flex;align-items:center;gap:8px;color:var(--w);font-family:var(--font);font-size:.9rem;font-weight:700;padding:14px 24px;border:1px solid rgba(255,255,255,.15);border-radius:10px;transition:all .2s}
-.cta-call:hover{border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.04)}
+@media(hover:hover) and (pointer:fine){.cta-call:hover{border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.04)}}
 .areas{font-size:.82rem;color:var(--g);text-align:center;max-width:600px;margin:20px auto 0;line-height:1.8}
 .areas strong{color:var(--w)}
 .pf{background:var(--d2);border-top:1px solid var(--b);padding:24px;text-align:center}
@@ -81,10 +81,10 @@ a{color:inherit;text-decoration:none}
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-gray)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 30s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0;transition:background .2s,border-color .2s;cursor:default;text-decoration:none;color:inherit}
-.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}
+@media(hover:hover) and (pointer:fine){.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent);line-height:1.3}
 .spb-chip-mid{font-size:.78rem;font-weight:600;color:var(--spb-gray);line-height:1.3}
 .spb-chip-val{font-size:.85rem;font-weight:800;color:var(--spb-white);line-height:1.3}
@@ -96,13 +96,13 @@ a{color:inherit;text-decoration:none}
 .spb-chip--red .spb-chip-tag{color:var(--spb-red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--spb-accent);color:var(--spb-bg);font-family:var(--spb-font);font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}}
 .spb-btn-primary svg{width:15px;height:15px;flex-shrink:0}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--spb-white);font-family:var(--spb-font);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}}
 .spb-btn-secondary svg{width:14px;height:14px;flex-shrink:0;opacity:.7}
 .spb-dismiss{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px;transition:color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}.spb-inner{height:68px}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px;order:1;align-items:center}.spb-chip{padding:8px 12px;gap:8px;border-radius:7px}.spb-chip-tag{font-size:.65rem}.spb-chip-mid{font-size:.72rem}.spb-chip-val{font-size:.78rem}.spb-chip-div{height:20px}.spb-cta{width:100%;padding:0;gap:8px;order:2;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px;font-size:.86rem}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px;font-size:.8rem}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}
@@ -119,9 +119,9 @@ a{color:inherit;text-decoration:none}
 .hero--bz .hsub{color:rgba(255,255,255,.80)!important}
 .hero--bz .kicker{color:rgba(255,255,255,.52)!important}
 .hero--bz .bp{background:#f5b31c!important;color:#0b1733!important;border-color:#f5b31c!important;font-weight:800}
-.hero--bz .bp:hover{filter:brightness(.94)}
+@media(hover:hover) and (pointer:fine){.hero--bz .bp:hover{filter:brightness(.94)}}
 .hero--bz .bo{background:rgba(255,255,255,.08)!important;color:#fff!important;border:1px solid rgba(255,255,255,.30)!important}
-.hero--bz .bo:hover{background:rgba(255,255,255,.15)!important}
+@media(hover:hover) and (pointer:fine){.hero--bz .bo:hover{background:rgba(255,255,255,.15)!important}}
 .hero--bz .hero-img img{box-shadow:0 14px 40px rgba(0,0,0,.42)!important}
 .hero--bz .hero-cap{color:rgba(255,255,255,.55)!important}
 .hero--bz .stats{border-top-color:rgba(255,255,255,.16)!important}
@@ -179,8 +179,12 @@ a{color:inherit;text-decoration:none}
 @media(max-width:900px){.bzf-card{margin:0 auto}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Door Buzzer Repair | Abstract Enterprises Security Systems", "description": "Door Buzzer Repair by Abstract Enterprises Security Systems. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/door-buzzer-repair-pricing.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT31S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/door-buzzer-repair-pricing.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-pricing", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 <link href="/css/mega-nav.css" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -499,8 +503,8 @@ a{color:inherit;text-decoration:none}
 <!-- ═══ MEGA-NAV END ═══ -->
 <section class="hero hero--bz">
 <div class="hero-badge">🔔 Door Buzzer Repair</div>
-<h1>Door Buzzer Repair<br/><em>$250 Service Call</em></h1>
-<p class="hero-sub">We come out, diagnose the problem, and fix it. If it’s a simple fix, the $250 covers it. If it’s bigger, the $250 goes toward the job.</p><figure style="margin:34px 0"><div class="hv-box" data-hero-video="/v/hero/door-buzzer-repair-pricing.mp4"><img alt="Door release relay repair Pricing" height="933" loading="lazy" src="/images/buzzer-repair/intercom-amplifier-relay-bank-service.jpg" style="width:100%;height:auto;border-radius:12px;display:block" width="1400"/></div><figcaption style="font-size:.85rem;color:#6b7280;margin-top:10px;line-height:1.6">Relay bank service. Welded contacts leave the entrance unlocked.</figcaption></figure>
+<h1 id="main-content" tabindex="-1">Door Buzzer Repair<br/><em>$250 Service Call</em></h1>
+<p class="hero-sub">We come out, diagnose the problem, and fix it. If it’s a simple fix, the $250 covers it. If it’s bigger, the $250 goes toward the job.</p><figure style="margin:34px 0"><div class="hv-box" data-hero-video="/v/hero/door-buzzer-repair-pricing.mp4"><img alt="Door release relay repair Pricing" height="933" loading="eager" src="/images/buzzer-repair/intercom-amplifier-relay-bank-service.jpg" style="width:100%;height:auto;border-radius:12px;display:block" width="1400" fetchpriority="high" /></div><figcaption style="font-size:.85rem;color:#6b7280;margin-top:10px;line-height:1.6">Relay bank service. Welded contacts leave the entrance unlocked.</figcaption></figure>
 <div class="price-hero">
 <div class="price-big"><div class="amount">$250</div><div class="label">Service Call</div></div>
 <div class="price-divider"></div>
@@ -698,18 +702,18 @@ render(detect());chk();
 <input type="hidden" name="subject" value="Door Buzzer Repair &mdash; Buzzer Pricing">
 <input type="hidden" name="page" value="/door-buzzer-repair-pricing">
 <input type="checkbox" name="botcheck" style="display:none">
-<div class="bzf-row"><input type="text" name="name" placeholder="Full Name *" required><input type="tel" name="phone" placeholder="Phone *" required></div>
-<input type="email" name="email" placeholder="Email">
-<select name="problem" required><option value="" disabled selected>What is it doing? *</option>
+<div class="bzf-row"><input type="text" name="name" placeholder="Full Name *" required autocomplete="name" aria-label="Full Name"><input type="tel" name="phone" placeholder="Phone *" required autocomplete="tel" aria-label="Phone"></div>
+<input type="email" name="email" placeholder="Email" autocomplete="email" aria-label="Email">
+<select name="problem" required aria-label="What is it doing?"><option value="" disabled selected>What is it doing? *</option>
 <option>Buzzer works but the door will not unlock</option><option>No sound / no power at the panel</option>
 <option>Buzzer will not stop buzzing</option><option>Only one apartment is dead</option>
 <option>Static, humming, or one-way audio</option><option>Call button not working</option>
 <option>Panel damaged or weather-worn</option><option>Not sure &mdash; needs diagnosis</option></select>
-<select name="property_type" required><option value="" disabled selected>Property type *</option>
+<select name="property_type" required aria-label="Property type"><option value="" disabled selected>Property type *</option>
 <option>Apartment building / walk-up</option><option>Co-op</option><option>Condo</option>
 <option>Single-family home</option><option>Two- or three-family</option>
 <option>Storefront / commercial</option><option>Office / medical</option><option>Other</option></select>
-<textarea name="message" placeholder="Building address, number of units, how long it has been out" rows="3"></textarea>
+<textarea name="message" placeholder="Building address, number of units, how long it has been out" rows="3" aria-label="Building address, number of units, how long it has been out"></textarea>
 <label class="bzf-consent"><input type="checkbox" name="sms_consent" value="yes" required>I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#0b5cd5" target="_blank">Privacy Policy</a>.</label>
 <button type="submit" class="bzf-btn" id="bzf-btn">Send Request &rarr;</button>
 </form>

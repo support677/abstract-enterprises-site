@@ -16,7 +16,7 @@ a{color:inherit;text-decoration:none}
 .nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .nav-logo{display:flex;align-items:center;gap:8px}.nav-logo img{height:36px;border-radius:7px;background:#fff;padding:2px 4px}.nav-logo span{font-weight:800;font-size:.82rem;color:var(--w)}
 .nav-right{display:flex;align-items:center;gap:12px}
-.nav-back{font-size:.72rem;color:var(--g);border:1px solid var(--border);padding:5px 12px;border-radius:6px;transition:all .2s}.nav-back:hover{border-color:var(--accent);color:var(--accent)}
+.nav-back{font-size:.72rem;color:var(--g);border:1px solid var(--border);padding:5px 12px;border-radius:6px;transition:all .2s}@media(hover:hover) and (pointer:fine){.nav-back:hover{border-color:var(--accent);color:var(--accent)}}
 .nav-phone{color:var(--accent);font-weight:800;font-size:.85rem}
 .hero{padding:56px 24px 44px;text-align:center;background:linear-gradient(175deg,var(--d2),var(--d) 55%);position:relative;overflow:hidden}
 .hero::before{content:'';position:absolute;top:-80px;left:50%;transform:translateX(-50%);width:700px;height:700px;background:radial-gradient(circle,rgba(6,182,212,.03),transparent 65%);pointer-events:none}
@@ -39,7 +39,7 @@ a{color:inherit;text-decoration:none}
 /* ── PRICE CARDS ── */
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-bottom:16px}
 .card{background:var(--d2);border:1px solid var(--border);border-radius:var(--radius);padding:24px 20px;transition:transform .3s,box-shadow .3s,border-color .3s}
-.card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.3);border-color:var(--border2)}
+@media(hover:hover) and (pointer:fine){.card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.3);border-color:var(--border2)}}
 .card-icon{font-size:1.6rem;margin-bottom:10px}
 .card h3{font-size:.88rem;font-weight:800;color:var(--w);margin-bottom:4px;line-height:1.3}
 .card-desc{font-size:.76rem;color:var(--g);margin-bottom:14px;line-height:1.6}
@@ -50,15 +50,15 @@ a{color:inherit;text-decoration:none}
 .card-includes li:last-child{border-bottom:none}
 .card-includes li .ck{color:var(--green);font-weight:800;font-size:.6rem;flex-shrink:0;margin-top:3px}
 .card-btn{display:block;background:var(--accent);color:var(--d);font-family:var(--font);font-size:.78rem;font-weight:800;padding:10px 16px;border-radius:8px;text-align:center;transition:all .2s}
-.card-btn:hover{background:var(--accent2);transform:translateY(-1px)}
-.card-btn--outline{background:transparent;color:var(--w);border:1px solid var(--border2)}.card-btn--outline:hover{border-color:rgba(255,255,255,.2);background:rgba(255,255,255,.04)}
+@media(hover:hover) and (pointer:fine){.card-btn:hover{background:var(--accent2);transform:translateY(-1px)}}
+.card-btn--outline{background:transparent;color:var(--w);border:1px solid var(--border2)}@media(hover:hover) and (pointer:fine){.card-btn--outline:hover{border-color:rgba(255,255,255,.2);background:rgba(255,255,255,.04)}}
 .card--featured{border-color:rgba(6,182,212,.2);background:linear-gradient(170deg,rgba(6,182,212,.04),var(--d2) 35%)}
-.card--featured:hover{border-color:rgba(6,182,212,.35)}
+@media(hover:hover) and (pointer:fine){.card--featured:hover{border-color:rgba(6,182,212,.35)}}
 
 /* ── UPGRADE CHIPS ── */
 .upgrades{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-bottom:16px}
 .upgrade{background:var(--d2);border:1px solid var(--border);border-radius:10px;padding:16px;display:flex;align-items:center;gap:14px;transition:border-color .2s}
-.upgrade:hover{border-color:var(--border2)}
+@media(hover:hover) and (pointer:fine){.upgrade:hover{border-color:var(--border2)}}
 .upgrade-icon{font-size:1.3rem;flex-shrink:0}
 .upgrade-info{flex:1}
 .upgrade h4{font-size:.8rem;font-weight:800;color:var(--w);margin-bottom:2px}
@@ -78,7 +78,7 @@ a{color:inherit;text-decoration:none}
 /* ── AREAS ── */
 .areas-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin:20px 0}
 .area-chip{background:var(--d2);border:1px solid var(--border);border-radius:8px;padding:10px 14px;font-size:.78rem;font-weight:700;color:var(--w);transition:all .2s;text-align:center}
-.area-chip:hover{border-color:var(--cyan);color:var(--cyan);background:rgba(6,182,212,.04)}
+@media(hover:hover) and (pointer:fine){.area-chip:hover{border-color:var(--cyan);color:var(--cyan);background:rgba(6,182,212,.04)}}
 
 /* ── CTA ── */
 .cta-sec{text-align:center;padding:50px 24px 80px;background:linear-gradient(0deg,var(--d2),var(--d))}
@@ -86,9 +86,9 @@ a{color:inherit;text-decoration:none}
 .cta-sec p{font-size:.88rem;color:var(--g);margin-bottom:24px;max-width:480px;margin-left:auto;margin-right:auto}
 .cta-row{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
 .cta-big{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--d);font-family:var(--font);font-size:.9rem;font-weight:800;padding:14px 28px;border-radius:10px;transition:all .2s}
-.cta-big:hover{background:var(--accent2);transform:translateY(-1px);box-shadow:0 6px 20px rgba(245,166,35,.3)}
+@media(hover:hover) and (pointer:fine){.cta-big:hover{background:var(--accent2);transform:translateY(-1px);box-shadow:0 6px 20px rgba(245,166,35,.3)}}
 .cta-outline{display:inline-flex;align-items:center;gap:8px;color:var(--w);font-family:var(--font);font-size:.9rem;font-weight:700;padding:14px 24px;border:1px solid rgba(255,255,255,.12);border-radius:10px;transition:all .2s}
-.cta-outline:hover{border-color:rgba(255,255,255,.25);background:rgba(255,255,255,.04)}
+@media(hover:hover) and (pointer:fine){.cta-outline:hover{border-color:rgba(255,255,255,.25);background:rgba(255,255,255,.04)}}
 .foot{background:var(--d2);border-top:1px solid var(--border);padding:20px 24px;text-align:center}
 .foot-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .foot-brand{display:flex;align-items:center;gap:8px}.foot-brand img{height:30px;border-radius:6px;background:#fff;padding:2px 4px}.foot-brand span{font-size:.62rem;color:rgba(255,255,255,.18);letter-spacing:.08em;text-transform:uppercase}
@@ -111,8 +111,12 @@ a{color:inherit;text-decoration:none}
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Structured Cabling | Abstract Enterprises Security Systems", "description": "Structured Cabling by Abstract Enterprises Security Systems. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/structured-cabling-pricing.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT41S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/structured-cabling-pricing.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/structured-cabling-pricing", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 <link rel="stylesheet" href="/css/mega-nav.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -444,7 +448,7 @@ a{color:inherit;text-decoration:none}
 <div style="background:rgba(245,179,28,0.95);color:#0b1733;padding:8px 16px;border-radius:24px;font-size:14px;font-weight:600">⚡ Per-Drop Pricing</div>
 <div style="background:rgba(255,255,255,0.1);padding:8px 16px;border-radius:24px;font-size:14px">🛡️ Fluke DSX Certified</div>
 </div>
-<h1 style="font-size:48px;font-weight:800;margin:0 0 24px;line-height:1.1">Structured Cabling Pricing <span style="color:#f5b31c">NYC, LI & Hudson Valley</span></h1>
+<h1 style="font-size:48px;font-weight:800;margin:0 0 24px;line-height:1.1" id="main-content" tabindex="-1">Structured Cabling Pricing <span style="color:#f5b31c">NYC, LI & Hudson Valley</span></h1>
 <p style="font-size:19px;line-height:1.6;max-width:900px;margin-bottom:32px;opacity:0.95">Transparent per-drop pricing for structured cabling installation across all 5 NYC boroughs, Long Island, and the Hudson Valley. Cat6 data and voice drops start at $175. Cat6A drops start at $250 (10Gbps capable, Wi-Fi 7 ready, full PoE++). Fiber optic backbone runs custom-quoted. Plenum-rated CMP, riser CMR, shielded STP, and specialty cable upgrades priced separately. Patch panels, racks, Wi-Fi access point drops, server-rack cleanup, demarc extensions — all itemized below. $500 minimum job size. Every drop tested and certified to TIA-568 spec with a Fluke DSX CableAnalyzer. NYS Low-Voltage Electrical Contractor License #12000287431. Free on-site assessment before any quote.</p>
 <div style="display:flex;gap:16px;flex-wrap:wrap">
 <a href="tel:+13479348335" style="background:#f5b31c;color:#0b1733;padding:18px 32px;border-radius:8px;font-weight:700;text-decoration:none;display:inline-block;font-size:18px">📞 Call (347) 934-8335</a>
@@ -457,7 +461,7 @@ a{color:inherit;text-decoration:none}
 <div><strong style="font-size:32px;color:#f5b31c;display:block">$500</strong><span style="opacity:0.8;font-size:14px">JOB MINIMUM</span></div>
 <div><strong style="font-size:32px;color:#f5b31c;display:block">$20</strong><span style="opacity:0.8;font-size:14px">FLUKE CERT / DROP</span></div>
 </div>
-<div class="hv-box" data-hero-video="/v/hero/structured-cabling-pricing.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/structured-cabling-pricing.jpg" alt="Structured Cabling in  - Abstract Enterprises Security Systems video" width="1280" height="720" loading="lazy" style="display:block;width:100%;height:auto"></div>
+<div class="hv-box" data-hero-video="/v/hero/structured-cabling-pricing.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/structured-cabling-pricing.jpg" alt="Structured Cabling in  - Abstract Enterprises Security Systems video" width="1280" height="720" loading="eager" style="display:block;width:100%;height:auto" fetchpriority="high"></div>
 </div>
 </section>
 
@@ -994,10 +998,10 @@ a{color:inherit;text-decoration:none}
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-gray)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 30s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0;transition:background .2s,border-color .2s;cursor:default;text-decoration:none;color:inherit}
-.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}
+@media(hover:hover) and (pointer:fine){.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent);line-height:1.3}
 .spb-chip-mid{font-size:.78rem;font-weight:600;color:var(--spb-gray);line-height:1.3}
 .spb-chip-val{font-size:.85rem;font-weight:800;color:var(--spb-white);line-height:1.3}
@@ -1009,13 +1013,13 @@ a{color:inherit;text-decoration:none}
 .spb-chip--red .spb-chip-tag{color:var(--spb-red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--spb-accent);color:var(--spb-bg);font-family:var(--spb-font);font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}}
 .spb-btn-primary svg{width:15px;height:15px;flex-shrink:0}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--spb-white);font-family:var(--spb-font);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}}
 .spb-btn-secondary svg{width:14px;height:14px;flex-shrink:0;opacity:.7}
 .spb-dismiss{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px;transition:color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}.spb-inner{height:68px}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px;order:1;align-items:center}.spb-chip{padding:8px 12px;gap:8px;border-radius:7px}.spb-chip-tag{font-size:.65rem}.spb-chip-mid{font-size:.72rem}.spb-chip-val{font-size:.78rem}.spb-chip-div{height:20px}.spb-cta{width:100%;padding:0;gap:8px;order:2;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px;font-size:.86rem}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px;font-size:.8rem}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}

@@ -16,7 +16,7 @@ nav:not(.mn-wrap){position:fixed;top:0;left:0;right:0;z-index:100;background:rgb
 .ni img{height:52px;width:auto}
 .nm{display:flex;align-items:center;gap:6px}
 .nl{color:var(--d);text-decoration:none;font-size:.78rem;font-weight:600;padding:8px 10px;border-radius:8px;white-space:nowrap;transition:background .15s}
-.nl:hover{background:var(--l)}
+@media(hover:hover) and (pointer:fine){.nl:hover{background:var(--l)}}
 .nc{background:var(--a);color:#fff;font-weight:700;font-size:.82rem;padding:10px 20px;border-radius:8px;text-decoration:none}
 .hb{display:none;background:none;border:none;font-size:1.5rem;cursor:pointer;padding:8px}
 .ac{color:var(--a)}
@@ -31,7 +31,7 @@ nav:not(.mn-wrap){position:fixed;top:0;left:0;right:0;z-index:100;background:rgb
 .step-sub{font-size:.88rem;color:var(--g);margin-bottom:24px}
 .pkg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:40px}
 .pkg{border:2px solid var(--b);border-radius:16px;padding:24px 20px;cursor:pointer;transition:all .25s;position:relative}
-.pkg:hover{border-color:var(--d);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.06)}
+@media(hover:hover) and (pointer:fine){.pkg:hover{border-color:var(--d);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.06)}}
 .pkg.selected{border-color:var(--a);background:rgba(200,16,46,.03)}
 .pkg.selected::after{content:'\2713';position:absolute;top:12px;right:14px;background:var(--a);color:#fff;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800}
 .pkg-name{font-size:1rem;font-weight:800;margin-bottom:4px}
@@ -43,7 +43,7 @@ nav:not(.mn-wrap){position:fixed;top:0;left:0;right:0;z-index:100;background:rgb
 .pkg-tag{position:absolute;top:-10px;left:20px;background:var(--a);color:#fff;font-size:.6rem;font-weight:700;padding:3px 10px;border-radius:100px;letter-spacing:1px;text-transform:uppercase}
 .comp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:40px}
 .comp{border:1px solid var(--b);border-radius:12px;padding:16px;cursor:pointer;transition:all .2s;display:flex;align-items:center;gap:12px;user-select:none}
-.comp:hover{border-color:var(--d);background:var(--l)}
+@media(hover:hover) and (pointer:fine){.comp:hover{border-color:var(--d);background:var(--l)}}
 .comp.added{border-color:var(--green);background:rgba(5,150,105,.04)}
 .comp-icon{font-size:24px;flex-shrink:0;width:40px;text-align:center}
 .comp-info{flex:1;min-width:0}
@@ -51,7 +51,7 @@ nav:not(.mn-wrap){position:fixed;top:0;left:0;right:0;z-index:100;background:rgb
 .comp-price{font-size:.78rem;color:var(--a);font-weight:700}
 .comp-qty{display:flex;align-items:center;gap:8px;flex-shrink:0}
 .comp-qty button{width:28px;height:28px;border-radius:6px;border:1px solid var(--b);background:#fff;font-size:14px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .15s;color:var(--d)}
-.comp-qty button:hover{background:var(--d);color:#fff;border-color:var(--d)}
+@media(hover:hover) and (pointer:fine){.comp-qty button:hover{background:var(--d);color:#fff;border-color:var(--d)}}
 .comp-qty span{font-size:.9rem;font-weight:800;min-width:20px;text-align:center}
 .cart{position:sticky;top:90px;background:var(--d);border-radius:20px;overflow:hidden;box-shadow:0 12px 48px rgba(0,0,0,.15)}
 .cart-head{padding:24px 24px 16px;border-bottom:1px solid rgba(255,255,255,.06)}
@@ -75,13 +75,13 @@ nav:not(.mn-wrap){position:fixed;top:0;left:0;right:0;z-index:100;background:rgb
 .cart-grand-val{font-size:1.5rem;color:var(--a);font-weight:800}
 .cart-cta{padding:0 24px 24px;display:flex;flex-direction:column;gap:10px}
 .cart-btn{display:block;width:100%;text-align:center;background:var(--a);color:#fff;font-family:var(--f);font-weight:700;font-size:.92rem;padding:14px;border-radius:10px;border:none;cursor:pointer;text-decoration:none;transition:background .2s;box-shadow:0 4px 16px rgba(200,16,46,.3)}
-.cart-btn:hover{background:#a00d25}
+@media(hover:hover) and (pointer:fine){.cart-btn:hover{background:#a00d25}}
 .cart-btn-secondary{display:block;width:100%;text-align:center;color:rgba(255,255,255,.5);font-family:var(--f);font-weight:600;font-size:.82rem;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,.08);text-decoration:none;transition:all .2s;background:none;cursor:pointer}
-.cart-btn-secondary:hover{background:rgba(255,255,255,.05);color:#fff}
+@media(hover:hover) and (pointer:fine){.cart-btn-secondary:hover{background:rgba(255,255,255,.05);color:#fff}}
 .cart-note{font-size:.7rem;color:rgba(255,255,255,.2);text-align:center;padding:0 24px 16px}
 .cam-section{margin-bottom:40px}
 .cam-toggle{display:flex;align-items:center;gap:14px;padding:20px;border:2px solid var(--b);border-radius:14px;cursor:pointer;transition:all .2s}
-.cam-toggle:hover{border-color:var(--d)}
+@media(hover:hover) and (pointer:fine){.cam-toggle:hover{border-color:var(--d)}}
 .cam-toggle.active{border-color:var(--blue);background:rgba(59,130,246,.04)}
 .cam-check{width:22px;height:22px;border:2px solid var(--b);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s;font-size:12px;color:transparent}
 .cam-toggle.active .cam-check{background:var(--blue);border-color:var(--blue);color:#fff}
@@ -98,7 +98,7 @@ nav:not(.mn-wrap){position:fixed;top:0;left:0;right:0;z-index:100;background:rgb
 .cam-opt .cam-opt-price{font-size:.85rem;font-weight:700;color:var(--blue)}
 .mon-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:40px}
 .mon{border:2px solid var(--b);border-radius:12px;padding:18px;cursor:pointer;transition:all .2s;text-align:center}
-.mon:hover{border-color:var(--d)}
+@media(hover:hover) and (pointer:fine){.mon:hover{border-color:var(--d)}}
 .mon.selected{border-color:var(--gold);background:rgba(245,158,11,.04)}
 .mon-name{font-size:.88rem;font-weight:700;margin-bottom:4px}
 .mon-price{font-size:1.2rem;font-weight:800;color:var(--gold)}
@@ -109,7 +109,7 @@ nav:not(.mn-wrap){position:fixed;top:0;left:0;right:0;z-index:100;background:rgb
 .byos-divider-line{flex:1;height:1px;background:var(--b)}
 .byos-divider-text{font-size:.78rem;font-weight:700;color:#22c55e;white-space:nowrap;letter-spacing:.5px}
 .pkg.byos-card{border-color:rgba(34,197,94,.25);background:rgba(34,197,94,.02)}
-.pkg.byos-card:hover{border-color:#22c55e}
+@media(hover:hover) and (pointer:fine){.pkg.byos-card:hover{border-color:#22c55e}}
 .pkg.byos-card.selected{border-color:#22c55e;background:rgba(34,197,94,.06)}
 .pkg.byos-card.selected::after{background:#22c55e}
 .pkg.byos-card .pkg-price{color:#22c55e}
@@ -120,7 +120,7 @@ nav:not(.mn-wrap){position:fixed;top:0;left:0;right:0;z-index:100;background:rgb
 .area-group-label:first-child{margin-top:0}
 .area-grid{display:flex;flex-wrap:wrap;gap:8px}
 .area-chip{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border:2px solid var(--b);border-radius:100px;font-size:.82rem;font-weight:600;cursor:pointer;transition:all .2s;user-select:none;background:#fff}
-.area-chip:hover{border-color:var(--d);background:var(--l)}
+@media(hover:hover) and (pointer:fine){.area-chip:hover{border-color:var(--d);background:var(--l)}}
 .area-chip.selected{border-color:var(--a);background:rgba(200,16,46,.05);color:var(--a);font-weight:700}
 .area-dot{width:8px;height:8px;border-radius:50%;background:var(--b);transition:background .2s;flex-shrink:0}
 .area-chip.selected .area-dot{background:var(--a)}
@@ -139,13 +139,17 @@ nav:not(.mn-wrap){position:fixed;top:0;left:0;right:0;z-index:100;background:rgb
 .cart{position:relative;top:0}
 }
 .wa-float{position:fixed;bottom:24px;right:24px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:999;transition:transform .3s;text-decoration:none}
-.wa-float:hover{transform:scale(1.1)}
+@media(hover:hover) and (pointer:fine){.wa-float:hover{transform:scale(1.1)}}
 </style>
 <link rel="stylesheet" href="/css/mega-nav.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Build Your Alarm System | Abstract Enterprises Security Systems", "description": "Build Your Alarm System by Abstract Enterprises Security Systems. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/alarm-calculator.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT30S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/alarm-calculator.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/alarm-calculator", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 <link rel="stylesheet" href="/css/mega-nav.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -472,9 +476,9 @@ nav:not(.mn-wrap){position:fixed;top:0;left:0;right:0;z-index:100;background:rgb
 <section class="builder-hero">
 <div class="cx" style="position:relative;z-index:1">
 <div class="hero-badge">&#x1F6E1;&#xFE0F; Interactive Builder</div>
-<h1>Build Your <span class="ac">Alarm System</span></h1>
+<h1 id="main-content" tabindex="-1">Build Your <span class="ac">Alarm System</span></h1>
 <p>Pick a starter package or build from scratch. Add sensors, detectors, and smart features. See your total update live. Professional installation included.</p>
-<div class="hv-box" data-hero-video="/v/hero/alarm-calculator.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/alarm-calculator.jpg" alt="Build Your Alarm System in  - Abstract Enterprises Security Systems video" width="1280" height="720" loading="lazy" style="display:block;width:100%;height:auto"></div>
+<div class="hv-box" data-hero-video="/v/hero/alarm-calculator.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/alarm-calculator.jpg" alt="Build Your Alarm System in  - Abstract Enterprises Security Systems video" width="1280" height="720" loading="eager" style="display:block;width:100%;height:auto" fetchpriority="high"></div>
 </div>
 </section>
 

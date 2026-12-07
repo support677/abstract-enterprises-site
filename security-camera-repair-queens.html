@@ -56,7 +56,7 @@ a{color:var(--blue);text-decoration:none}
 .badge{background:rgba(255,255,255,.12);backdrop-filter:blur(8px);padding:8px 16px;border-radius:999px;font-size:.88rem;border:1px solid rgba(255,255,255,.2)}
 .cta-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px}
 .btn{display:inline-block;padding:16px 32px;border-radius:10px;font-weight:700;font-size:1.05rem;transition:transform .2s;text-decoration:none}
-.btn:hover{transform:translateY(-2px)}
+@media(hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-2px)}}
 .btn-primary{background:var(--gold2);color:var(--navy)}
 .btn-secondary{background:rgba(255,255,255,.15);color:#fff;border:2px solid rgba(255,255,255,.3)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:20px;margin-top:48px;padding-top:32px;border-top:1px solid rgba(255,255,255,.15)}
@@ -77,7 +77,7 @@ p{margin-bottom:14px}
 .grid-3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
 .grid-4{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px;transition:all .25s}
-.card:hover{border-color:var(--blue);box-shadow:0 8px 24px rgba(30,64,175,.08);transform:translateY(-3px)}
+@media(hover:hover) and (pointer:fine){.card:hover{border-color:var(--blue);box-shadow:0 8px 24px rgba(30,64,175,.08);transform:translateY(-3px)}}
 .card .icon{width:48px;height:48px;background:linear-gradient(135deg,var(--blue),var(--accent));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:#fff;margin-bottom:16px}
 .card p{color:var(--muted);font-size:.96rem;line-height:1.65}
 .card ul{margin-top:12px;padding-left:20px;color:var(--muted);font-size:.93rem}
@@ -99,7 +99,7 @@ p{margin-bottom:14px}
 /* BRANDS */
 .brand-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px}
 .brand{background:#fff;border:1px solid var(--border);border-radius:10px;padding:20px;text-align:center;font-weight:700;color:var(--navy);transition:all .2s}
-.brand:hover{border-color:var(--blue);background:#eff6ff}
+@media(hover:hover) and (pointer:fine){.brand:hover{border-color:var(--blue);background:#eff6ff}}
 .brand small{display:block;font-size:.75rem;font-weight:500;color:var(--muted);margin-top:4px}
 
 /* QA / FAQ */
@@ -121,7 +121,7 @@ p{margin-bottom:14px}
 /* PRICING */
 .price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:30px}
 .price-card{background:#fff;border:2px solid var(--border);border-radius:14px;padding:30px;position:relative;transition:all .25s}
-.price-card:hover{border-color:var(--blue);transform:translateY(-4px);box-shadow:0 12px 30px rgba(30,64,175,.1)}
+@media(hover:hover) and (pointer:fine){.price-card:hover{border-color:var(--blue);transform:translateY(-4px);box-shadow:0 12px 30px rgba(30,64,175,.1)}}
 .price-card.featured{border-color:var(--gold2);background:linear-gradient(180deg,#fffbeb,#fff)}
 .price-card.featured::before{content:"MOST COMMON";position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--gold2);color:var(--navy);padding:4px 14px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.5px}
 .price-card h3{color:var(--navy);margin-bottom:8px}
@@ -134,14 +134,14 @@ p{margin-bottom:14px}
 /* COVERAGE */
 .coverage-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
 .coverage-card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:20px;text-align:center;transition:all .2s}
-.coverage-card:hover{border-color:var(--blue);background:#eff6ff}
+@media(hover:hover) and (pointer:fine){.coverage-card:hover{border-color:var(--blue);background:#eff6ff}}
 .coverage-card a{color:var(--navy);font-weight:700;display:block}
 .coverage-card small{display:block;color:var(--muted);font-size:.82rem;margin-top:4px}
 
 /* SERVICES GRID */
 .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
 .service-tile{background:#fff;border:1px solid var(--border);border-radius:10px;padding:18px;transition:all .2s;display:block}
-.service-tile:hover{border-color:var(--blue);background:#eff6ff}
+@media(hover:hover) and (pointer:fine){.service-tile:hover{border-color:var(--blue);background:#eff6ff}}
 .service-tile strong{color:var(--navy);display:block;font-size:.98rem}
 .service-tile small{color:var(--muted);font-size:.82rem;display:block;margin-top:4px}
 
@@ -197,7 +197,7 @@ p{margin-bottom:14px}
 .micro-form input,.micro-form select{padding:13px 14px;border:1px solid var(--border);border-radius:10px;font-size:.95rem;font-family:inherit;width:100%;background:#fff;color:var(--text)}
 .micro-form input:focus,.micro-form select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(30,64,175,.08)}
 .micro-form button{background:var(--blue);color:#fff;border:none;padding:14px 32px;border-radius:10px;font-weight:700;font-size:1rem;cursor:pointer;transition:background .2s;width:100%}
-.micro-form button:hover{background:var(--navy)}
+@media(hover:hover) and (pointer:fine){.micro-form button:hover{background:var(--navy)}}
 @media(max-width:600px){.micro-form .row{grid-template-columns:1fr}}
 
 /* FIELD NOTES */
@@ -227,7 +227,7 @@ footer{background:var(--navy);color:#94a3b8;padding:50px 20px 30px}
 footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px}
 footer h4{color:#fff;margin-bottom:14px;font-size:1rem;font-weight:700}
 footer a{color:#94a3b8;display:block;padding:4px 0;font-size:.9rem}
-footer a:hover{color:var(--gold2)}
+@media(hover:hover) and (pointer:fine){footer a:hover{color:var(--gold2)}}
 .copyright{border-top:1px solid #1e293b;margin-top:30px;padding-top:20px;text-align:center;font-size:.85rem;color:#94a3b8}
 
 @media(max-width:768px){
@@ -253,10 +253,10 @@ footer a:hover{color:var(--gold2)}
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-gray)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 30s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0;transition:background .2s,border-color .2s;cursor:default;text-decoration:none;color:inherit}
-.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}
+@media(hover:hover) and (pointer:fine){.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent);line-height:1.3}
 .spb-chip-mid{font-size:.78rem;font-weight:600;color:var(--spb-gray);line-height:1.3}
 .spb-chip-val{font-size:.85rem;font-weight:800;color:var(--spb-white);line-height:1.3}
@@ -268,13 +268,13 @@ footer a:hover{color:var(--gold2)}
 .spb-chip--red .spb-chip-tag{color:var(--spb-red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--spb-accent);color:var(--spb-bg);font-family:var(--spb-font);font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}}
 .spb-btn-primary svg{width:15px;height:15px;flex-shrink:0}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--spb-white);font-family:var(--spb-font);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}}
 .spb-btn-secondary svg{width:14px;height:14px;flex-shrink:0;opacity:.7}
 .spb-dismiss{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px;transition:color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}.spb-inner{height:68px}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px;order:1;align-items:center}.spb-chip{padding:8px 12px;gap:8px;border-radius:7px}.spb-chip-tag{font-size:.65rem}.spb-chip-mid{font-size:.72rem}.spb-chip-val{font-size:.78rem}.spb-chip-div{height:20px}.spb-cta{width:100%;padding:0;gap:8px;order:2;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px;font-size:.86rem}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px;font-size:.8rem}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}
@@ -293,7 +293,7 @@ footer a:hover{color:var(--gold2)}
 .rh-form input,.rh-form select{width:100%;padding:12px;border:1px solid var(--border,#e5e7eb);border-radius:10px;font:inherit;font-size:.92rem;background:#fff;color:#111827}
 .rh-form input:focus,.rh-form select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(30,64,175,.1)}
 .rh-form button{width:100%;background:var(--gold2);color:var(--navy);border:none;padding:14px;border-radius:10px;font-weight:800;font-size:1rem;cursor:pointer;margin-top:4px}
-.rh-form button:hover{background:var(--gold)}
+@media(hover:hover) and (pointer:fine){.rh-form button:hover{background:var(--gold)}}
 .rh-form .rh-consent{display:flex;gap:8px;align-items:flex-start;font-size:.74rem;color:#6b7280;line-height:1.45;margin:10px 0 0}
 .rh-form .rh-consent input{width:14px;height:14px;margin-top:2px;flex-shrink:0}
 .rh-price{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border:1px solid rgba(251,191,36,.55);border-radius:12px;padding:10px 16px;margin:0 0 22px;font-size:1rem}
@@ -314,15 +314,19 @@ footer a:hover{color:var(--gold2)}
 .rp-gallery img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
 .rp-gallery figcaption{padding:10px 12px;font-size:.84rem;font-weight:600;color:var(--navy)}
 .wa-float{position:fixed;bottom:96px;right:20px;width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:9998;transition:transform .3s}
-.wa-float:hover{transform:scale(1.08)}
+@media(hover:hover) and (pointer:fine){.wa-float:hover{transform:scale(1.08)}}
 @media(max-width:960px){.rh-grid{grid-template-columns:1fr;gap:26px}.rp-gallery{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.sc-strip{grid-template-columns:1fr;text-align:left;padding:22px}.sc-big{text-align:left}.rh-form .rh-row{grid-template-columns:1fr}.rp-gallery{grid-template-columns:1fr 1fr;gap:10px}.rp-gallery figcaption{font-size:.76rem;padding:8px}.wa-float{width:50px;height:50px;right:14px;bottom:136px}}
 </style>
 <script src="/js/ph.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Security Camera Repair in Queens | Abstract Enterprises Security Systems", "description": "Security Camera Repair by Abstract Enterprises Security Systems in Queens. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/security-camera-repair-queens.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT46S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/security-camera-repair-queens.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV ═══ -->
 <div class="mn-spacer"></div>
 <nav class="mn-wrap" role="navigation" aria-label="Main navigation"><div class="mn-bar">
@@ -349,7 +353,7 @@ footer a:hover{color:var(--gold2)}
 <div class="badge">⚡ Same-Day Queens</div>
 <div class="badge">🏘 Driveway · Co-op · Flood Zone</div>
 </div>
-<h1>Security Camera Repair in <span>Queens</span></h1>
+<h1 id="main-content" tabindex="-1">Security Camera Repair in <span>Queens</span></h1>
 <p class="lead">Same-day camera, DVR, NVR, and wiring repair across Queens — single-family driveways and backyards in Bayside, Fresh Meadows, Whitestone, Douglaston, Jamaica Estates, and Howard Beach; 2-family brick row houses in Ridgewood, Maspeth, Glendale, Astoria, Sunnyside, and Woodside; pre-war Tudor and Art Deco co-ops in Forest Hills, Rego Park, Kew Gardens, and Jackson Heights; LIC waterfront high-rises; flood-zone homes in the Rockaways, Broad Channel, and Hamilton Beach; and retail along Steinway Street, Roosevelt Avenue, Main Street Flushing, Queens Boulevard, Bell Boulevard, Austin Street, Jamaica Avenue, and Hillside Avenue. Hikvision, Dahua, Lorex, Speco, Uniview, Amcrest, and most analog and IP commercial brands. Most repairs land between $150 and $1,500. Multilingual customer service standard — Mandarin, Korean, Spanish, Greek, Bengali, Hindi. Firm written quote on-site after a 30-minute diagnostic — no surprises, no monthly fees, no contracts.</p>
 <div class="rh-price">Already have cameras? Service call <strong>$160</strong></div>
 <div class="cta-row">
@@ -367,8 +371,8 @@ footer a:hover{color:var(--gold2)}
 <input type="hidden" name="from_name" value="Abstract Enterprises Website">
 <input type="hidden" name="page" value="/security-camera-repair-queens">
 <input type="checkbox" name="botcheck" style="display:none">
-<div class="rh-row"><input type="text" name="name" placeholder="Your name *" required autocomplete="name"><input type="tel" name="phone" placeholder="Phone *" required autocomplete="tel"></div>
-<div class="rh-row"><select name="symptom" required><option value="">What's wrong? *</option><option>Camera offline / no signal</option><option>Black screen on recorder</option><option>App won't connect</option><option>Recorder not recording</option><option>Night vision not working</option><option>Blurry or fogged picture</option><option>Forgot password / locked out</option><option>Several cameras down</option><option>Something else</option></select><input type="text" name="area" placeholder="Town / neighborhood *" required></div>
+<div class="rh-row"><input type="text" name="name" placeholder="Your name *" required autocomplete="name" aria-label="Your name"><input type="tel" name="phone" placeholder="Phone *" required autocomplete="tel" aria-label="Phone"></div>
+<div class="rh-row"><select name="symptom" required aria-label="What's wrong?"><option value="">What's wrong? *</option><option>Camera offline / no signal</option><option>Black screen on recorder</option><option>App won't connect</option><option>Recorder not recording</option><option>Night vision not working</option><option>Blurry or fogged picture</option><option>Forgot password / locked out</option><option>Several cameras down</option><option>Something else</option></select><input type="text" name="area" placeholder="Town / neighborhood *" required aria-label="Town / neighborhood"></div>
 <button type="submit">Get My Repair Price &rarr;</button>
 <label class="rh-consent"><input type="checkbox" name="sms_consent" value="yes" required>I agree to receive texts about my repair request. Msg &amp; data rates may apply. Reply STOP to opt out.</label>
 </form>
@@ -440,20 +444,20 @@ footer a:hover{color:var(--gold2)}
 <input type="hidden" name="access_key" value="88890030-1770-483e-a622-0e054d8e14b1">
 <input type="hidden" name="subject" value="Queens Camera Repair Quote Request">
 <div class="row">
-<input type="text" name="name" placeholder="Your name" required>
-<input type="tel" name="phone" placeholder="Best phone" required>
+<input type="text" name="name" placeholder="Your name" required autocomplete="name" aria-label="Your name">
+<input type="tel" name="phone" placeholder="Best phone" required autocomplete="tel" aria-label="Best phone">
 </div>
 <div class="row">
-<select name="brand" required>
+<select name="brand" required aria-label="Camera brand?">
 <option value="">Camera brand?</option>
 <option>Hikvision</option><option>Dahua</option><option>Lorex</option><option>Swann</option><option>Speco</option><option>Uniview</option><option>Amcrest</option><option>Reolink</option><option>Q-See</option><option>Annke</option><option>Ring / Nest / Arlo</option><option>Other / I don't know</option>
 </select>
-<select name="symptom" required>
+<select name="symptom" required aria-label="What's wrong?">
 <option value="">What's wrong?</option>
 <option>Black screen / no signal</option><option>App won't connect</option><option>DVR/NVR not recording</option><option>Camera offline</option><option>IR night vision broken</option><option>Wiring damaged / weather/rodent</option><option>Forgot password / locked out</option><option>Multiple cameras failing at once</option><option>Other / not sure</option>
 </select>
 </div>
-<input type="text" name="area" placeholder="Queens neighborhood (Astoria, Forest Hills, Bayside, Flushing, LIC, Jamaica, etc.)" required style="margin-bottom:14px">
+<input type="text" name="area" placeholder="Queens neighborhood (Astoria, Forest Hills, Bayside, Flushing, LIC, Jamaica, etc.)" required style="margin-bottom:14px" aria-label="Queens neighborhood (Astoria, Forest Hills, Bayside, Flushing, LIC, Jamaica, etc.)">
 <button type="submit">Get My Quote →</button>
 <input type="checkbox" name="sms_consent" style="margin-top:14px"> <span style="font-size:.82rem;color:var(--muted)">Yes, you can text me at this number about my repair quote.</span>
 </form>
