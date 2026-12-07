@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-07 06:16 UTC)
+# Blueprint audit (2026-12-07 07:21 UTC)
 
-Checked so far: 3,214 of 3,215 service pages (sweep position 85).
+Checked so far: 3,214 of 3,215 service pages (sweep position 385).
 Pass the full blueprint check: 126. Fail: 3,088.
-Sent back to the factory for a rebuild this run: 2 (tv-installation-park-slope-brooklyn-ny, tv-installation-south-williamsburg-brooklyn-ny)
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
