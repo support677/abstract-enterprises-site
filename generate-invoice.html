@@ -8,7 +8,7 @@
     <meta name="description" content="Abstract Enterprises Security Systems — Generate Invoice services in NYC. Licensed, insured, same-day service. NYS License #12000287431.">
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #0a0a0a; color: #e0e0e0; line-height: 1.6; min-height: 100vh; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #0a0a0a; color: #e0e0e0; line-height: 1.6; min-height:100vh;min-height:100svh; }
 
     .admin-bar { background: #1a0a00; border-bottom: 2px solid #ff6600; padding: 12px 20px; text-align: center; }
     .admin-bar span { color: #ff6600; font-weight: 700; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; }
@@ -32,7 +32,7 @@
       width: 100%; background: #00bfff; color: #000; font-weight: 700; font-size: 1.05rem;
       padding: 16px; border: none; border-radius: 8px; cursor: pointer; margin-bottom: 24px;
     }
-    .gen-btn:hover { background: #00a0d6; }
+    @media(hover:hover) and (pointer:fine){.gen-btn:hover{ background: #00a0d6; }}
 
     /* RESULT */
     .result { display: none; background: #151515; border: 1px solid #2a2a2a; border-radius: 12px; padding: 24px; margin-bottom: 20px; }
@@ -50,7 +50,7 @@
       padding: 12px 16px; margin: 16px 0; word-break: break-all; font-size: 0.85rem; color: #00bfff;
       cursor: pointer; position: relative;
     }
-    .link-box:hover { border-color: #00bfff; }
+    @media(hover:hover) and (pointer:fine){.link-box:hover{ border-color: #00bfff; }}
     .link-box .tap { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: #667; font-size: 0.75rem; }
 
     .action-btns { display: flex; gap: 10px; flex-wrap: wrap; }
@@ -59,41 +59,45 @@
       font-weight: 700; font-size: 0.9rem; cursor: pointer; text-align: center; text-decoration: none;
     }
     .btn-copy { background: #333; color: #fff; }
-    .btn-copy:hover { background: #444; }
+    @media(hover:hover) and (pointer:fine){.btn-copy:hover{ background: #444; }}
     .btn-text { background: #25d366; color: #fff; }
-    .btn-text:hover { background: #1da851; }
+    @media(hover:hover) and (pointer:fine){.btn-text:hover{ background: #1da851; }}
     .btn-sms { background: #00bfff; color: #000; }
-    .btn-sms:hover { background: #00a0d6; }
+    @media(hover:hover) and (pointer:fine){.btn-sms:hover{ background: #00a0d6; }}
 
     .copied { position: fixed; top: 20px; left: 50%; transform: translateX(-50%); background: #00bfff; color: #000; padding: 10px 24px; border-radius: 8px; font-weight: 700; font-size: 0.9rem; display: none; z-index: 999; }
   </style>
 <script src="/js/ph.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
   <div class="admin-bar"><span>⚡ Admin — Payment Link Generator</span></div>
   <div class="copied" id="copiedToast">Copied!</div>
 
   <div class="container">
-    <h1>Generate Payment Link</h1>
+    <h1 id="main-content" tabindex="-1">Generate Payment Link</h1>
     <p class="sub">Fill in the job details. Tax calculates automatically.</p>
 
     <div class="form-group">
       <label>Job Description</label>
-      <textarea id="desc" placeholder="4x A1 Dome Cameras + 8ch NVR + 150ft cabling + installation"></textarea>
+      <textarea id="desc" placeholder="4x A1 Dome Cameras + 8ch NVR + 150ft cabling + installation" aria-label="4x A1 Dome Cameras + 8ch NVR + 150ft cabling + installation"></textarea>
     </div>
 
     <div class="form-group">
       <label>Job Amount (Before Tax)</label>
       <div style="position:relative;">
         <span style="position:absolute; left:16px; top:50%; transform:translateY(-50%); color:#00bfff; font-weight:700; font-size:1.1rem;">$</span>
-        <input type="number" id="amount" placeholder="2800.00" min="1" step="0.01" style="padding-left:36px;">
+        <input type="number" id="amount" placeholder="2800.00" min="1" step="0.01" style="padding-left:36px;" aria-label="2800.00">
       </div>
     </div>
 
     <div class="form-group">
       <label>Customer's Service Area</label>
-      <select id="area">
+      <select id="area" aria-label="— Select Area —">
         <option value="">— Select Area —</option>
         <optgroup label="NYC (8.875%)">
           <option value="brooklyn">Brooklyn</option>

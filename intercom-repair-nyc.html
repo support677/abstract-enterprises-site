@@ -142,7 +142,7 @@ header{background:linear-gradient(135deg,#0a2d5a 0%,#0d4d92 100%);color:#fff;pad
 .logo{font-weight:800;font-size:1.05rem;letter-spacing:.2px}
 .logo span{color:var(--accent)}
 .nav-cta{background:var(--accent);color:#000;padding:9px 16px;border-radius:8px;font-weight:800;text-decoration:none;font-size:.95rem}
-.nav-cta:hover{background:#ffc733}
+@media(hover:hover) and (pointer:fine){.nav-cta:hover{background:#ffc733}}
 .hero{background:linear-gradient(rgba(10,45,90,.88),rgba(13,77,146,.92)),url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"><rect width="20" height="20" fill="%23123"/><path d="M0 0h20v20H0z" fill="%23234" fill-opacity=".25"/></svg>');color:#fff;padding:48px 0 38px}
 .hero h1{font-size:2.35rem;font-weight:800;line-height:1.18;margin-bottom:14px}
 .hero .sub{font-size:1.1rem;opacity:.95;margin-bottom:18px;max-width:760px}
@@ -151,9 +151,9 @@ header{background:linear-gradient(135deg,#0a2d5a 0%,#0d4d92 100%);color:#fff;pad
 .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
 .btn{display:inline-block;padding:13px 22px;border-radius:9px;font-weight:800;text-decoration:none;font-size:1rem;border:0;cursor:pointer;transition:all .18s}
 .btn-primary{background:var(--accent);color:#000}
-.btn-primary:hover{background:#ffc733;transform:translateY(-1px)}
+@media(hover:hover) and (pointer:fine){.btn-primary:hover{background:#ffc733;transform:translateY(-1px)}}
 .btn-ghost{background:transparent;color:#fff;border:2px solid #fff}
-.btn-ghost:hover{background:#fff;color:var(--ink)}
+@media(hover:hover) and (pointer:fine){.btn-ghost:hover{background:#fff;color:var(--ink)}}
 .trust-bullets{display:flex;flex-direction:column;gap:7px;font-size:.95rem;opacity:.95}
 .trust-bullets li{list-style:none;padding-left:24px;position:relative}
 .trust-bullets li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:900}
@@ -186,7 +186,7 @@ h4{font-size:1.08rem;color:var(--ink2);font-weight:700;margin:14px 0 6px}
 .qa-cat{display:inline-block;background:#fff8e1;color:#7a5800;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:4px;margin-left:8px;text-transform:uppercase}
 .faq{background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:10px;overflow:hidden}
 .faq summary{padding:14px 18px;font-weight:700;cursor:pointer;color:var(--ink);background:#f9fbfd}
-.faq summary:hover{background:#f1f5fa}
+@media(hover:hover) and (pointer:fine){.faq summary:hover{background:#f1f5fa}}
 .faq p{padding:0 18px 14px;color:var(--ink2)}
 .pricing-table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.05)}
 .pricing-table th,.pricing-table td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:.94rem}
@@ -211,7 +211,7 @@ h4{font-size:1.08rem;color:var(--ink2);font-weight:700;margin:14px 0 6px}
 .emergency h3{color:#fff;font-size:1.35rem;margin-bottom:8px}
 .emergency p{margin-bottom:12px;font-size:1.02rem;opacity:.97}
 .emergency .btn{background:#fff;color:#8c1820}
-.emergency .btn:hover{background:var(--accent);color:#000}
+@media(hover:hover) and (pointer:fine){.emergency .btn:hover{background:var(--accent);color:#000}}
 .field-notes{background:#fffdf2;border:2px dashed #d4af37;border-radius:10px;padding:18px;margin:22px 0}
 .field-notes h4{color:#7a5800;margin-top:0;font-style:italic}
 .field-notes p{font-style:italic;color:#3e3a2a}
@@ -220,7 +220,7 @@ h4{font-size:1.08rem;color:var(--ink2);font-weight:700;margin:14px 0 6px}
 .silo-footer{background:#0a2d5a;color:#fff;padding:40px 0}
 .silo-footer h4{color:var(--accent);margin-bottom:14px;font-size:1.05rem;text-transform:uppercase;letter-spacing:.5px}
 .silo-footer a{color:#cfd9e8;text-decoration:none;display:block;padding:5px 0;font-size:.92rem}
-.silo-footer a:hover{color:var(--accent)}
+@media(hover:hover) and (pointer:fine){.silo-footer a:hover{color:var(--accent)}}
 footer{background:#06182f;color:#9fb1c8;padding:24px 0;text-align:center;font-size:.85rem}
 footer a{color:#d4e1f0}
 .sticky-bar{position:fixed;bottom:0;left:0;right:0;background:linear-gradient(90deg,var(--brand) 0%,var(--brand2) 100%);padding:11px 14px;display:flex;justify-content:space-around;align-items:center;box-shadow:0 -4px 18px rgba(0,0,0,.2);z-index:90;gap:8px}
@@ -241,8 +241,12 @@ body{padding-bottom:72px}
 <script src="/js/ph.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Intercom Repair in New York City | Abstract Enterprises Security Systems", "description": "Intercom Repair by Abstract Enterprises Security Systems in New York City. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/intercom-repair-nyc.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT33S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/intercom-repair-nyc.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/intercom-repair-nyc", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- HEADER -->
 <header>
@@ -257,7 +261,7 @@ body{padding-bottom:72px}
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <h1>Intercom Repair NYC — Same-Day Buzzer & Door Entry Fix</h1>
+        <h1 id="main-content" tabindex="-1">Intercom Repair NYC — Same-Day Buzzer & Door Entry Fix</h1>
         <p class="sub">Licensed NYC low-voltage contractor (NYS Lic #12000287431). We repair Aiphone, Comelit, Mircom, Lee Dan, M&S, Nutone, ButterflyMX, Akuvox, 2N, Siedle, Fermax, BPT, Tektone, DoorKing, Linear, LiftMaster, Hikvision, and Aiphone GT systems across all five boroughs. Apartment buzzers, video intercoms, door release strikes, lobby panels, transformer swaps — same-day diagnostic, real parts on the truck.</p>
         <div class="hero-cta">
           <a href="tel:+18004860943" class="btn btn-primary">📞 Call (800) 486-0943</a>
@@ -274,13 +278,13 @@ body{padding-bottom:72px}
         <form action="/api/contact" method="POST">
           <input type="hidden" name="access_key" value="88890030-1770-483e-a622-0e054d8e14b1">
           <input type="hidden" name="subject" value="Intercom Repair NYC — Hero Lead">
-          <input type="text" name="name" placeholder="Your name" required>
-          <input type="tel" name="phone" placeholder="Phone number" required>
-          <select name="borough" required>
+          <input type="text" name="name" placeholder="Your name" required autocomplete="name" aria-label="Your name">
+          <input type="tel" name="phone" placeholder="Phone number" required autocomplete="tel" aria-label="Phone number">
+          <select name="borough" required aria-label="Borough">
             <option value="">Borough</option>
             <option>Manhattan</option><option>Brooklyn</option><option>Queens</option><option>Bronx</option><option>Staten Island</option>
           </select>
-          <select name="issue" required>
+          <select name="issue" required aria-label="What's broken?">
             <option value="">What's broken?</option>
             <option>Buzzer no audio</option>
             <option>Door release not working</option>
@@ -289,12 +293,12 @@ body{padding-bottom:72px}
             <option>Static / buzzing noise</option>
             <option>Other / not sure</option>
           </select>
-          <input type="text" name="brand" placeholder="Intercom brand (if known)">
+          <input type="text" name="brand" placeholder="Intercom brand (if known)" aria-label="Intercom brand (if known)">
           <button type="submit" class="btn btn-primary">Get My Quote →</button>
         </form>
       </div>
     </div>
-  <div class="hv-box" data-hero-video="/v/hero/intercom-repair-nyc.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/intercom-repair-nyc.jpg" alt="Intercom Repair in New York City - Abstract Enterprises Security Systems video" width="1280" height="720" loading="lazy" style="display:block;width:100%;height:auto"></div>
+  <div class="hv-box" data-hero-video="/v/hero/intercom-repair-nyc.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/intercom-repair-nyc.jpg" alt="Intercom Repair in New York City - Abstract Enterprises Security Systems video" width="1280" height="720" loading="eager" style="display:block;width:100%;height:auto" fetchpriority="high"></div>
 </div>
 </section>
 
@@ -318,14 +322,14 @@ body{padding-bottom:72px}
       <form action="/api/contact" method="POST">
         <input type="hidden" name="access_key" value="88890030-1770-483e-a622-0e054d8e14b1">
         <input type="hidden" name="subject" value="Intercom Repair NYC — Qualifier Micro-Form">
-        <select name="urgency" required>
+        <select name="urgency" required aria-label="When do you need it fixed?">
           <option value="">When do you need it fixed?</option>
           <option>Today / emergency</option>
           <option>This week</option>
           <option>Next 2 weeks</option>
           <option>Just getting quotes</option>
         </select>
-        <select name="building_size" required>
+        <select name="building_size" required aria-label="Building size">
           <option value="">Building size</option>
           <option>Single-family / 1–3 units</option>
           <option>Walk-up 4–12 units</option>
@@ -333,7 +337,7 @@ body{padding-bottom:72px}
           <option>High-rise 40+ units</option>
           <option>Commercial / office</option>
         </select>
-        <input type="tel" name="phone" placeholder="Phone (we'll text back in minutes)" required>
+        <input type="tel" name="phone" placeholder="Phone (we'll text back in minutes)" required autocomplete="tel" aria-label="Phone (we'll text back in minutes)">
         <button type="submit" class="btn btn-primary">Send & Get Priced</button>
       </form>
     </div>

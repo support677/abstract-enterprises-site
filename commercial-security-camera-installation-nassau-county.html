@@ -25,7 +25,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .lbt{font-size:.75rem;color:var(--a);letter-spacing:2.5px;font-weight:700;text-transform:uppercase}
 .bt{font-size:1.02rem;line-height:1.8;color:var(--g);max-width:760px;margin-bottom:20px}
 .bd{color:var(--d);font-weight:700}
-.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:#fff;padding-top:80px}
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;background:#fff;padding-top:80px}
 .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
 .hero-img{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
 .hero-img img{max-width:340px;width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse 85% 90% at 50% 45%,#000 55%,transparent 78%);mask-image:radial-gradient(ellipse 85% 90% at 50% 45%,#000 55%,transparent 78%);margin-top:0}
@@ -41,7 +41,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .hf-form select{cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
 .hf-form textarea{resize:none;min-height:56px}
 .hf-btn{font-family:var(--f);width:100%;background:var(--a);color:#fff;font-weight:700;font-size:.95rem;padding:14px;border-radius:10px;border:none;cursor:pointer;transition:background .2s;box-shadow:0 4px 16px rgba(200,16,46,.2)}
-.hf-btn:hover{background:#a00d25}
+@media(hover:hover) and (pointer:fine){.hf-btn:hover{background:#a00d25}}
 .hf-btn:disabled{opacity:.6;cursor:not-allowed}
 .hf-ok{display:none;padding:32px 24px;text-align:center}
 .hf-ok.show{display:block}
@@ -72,9 +72,9 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .sc-drop{display:none;position:absolute;top:100%;left:-1px;right:-1px;z-index:50;background:#fff;border:1px solid var(--b);border-top:1px solid #eee;border-radius:0 0 14px 14px;box-shadow:0 12px 40px rgba(0,0,0,.12);padding:10px 8px}
 .sc:hover .sc-drop,.sc.sc-touch-open .sc-drop{display:block}
 .sc-drop a{display:block;padding:8px 14px;font-size:.82rem;font-weight:600;color:var(--d);text-decoration:none;border-radius:8px;transition:background .2s,color .2s}
-.sc-drop a:hover{background:var(--a);color:#fff}
+@media(hover:hover) and (pointer:fine){.sc-drop a:hover{background:var(--a);color:#fff}}
 .sc-drop a.dim{color:#ccc;pointer-events:none;cursor:default}
-.sc-drop a.dim:hover{background:transparent;color:#ccc}
+@media(hover:hover) and (pointer:fine){.sc-drop a.dim:hover{background:transparent;color:#ccc}}
 .sc-drop .drop-title{font-size:.68rem;font-weight:700;color:var(--a);letter-spacing:1.5px;text-transform:uppercase;padding:4px 14px 6px;border-bottom:1px solid var(--b);margin-bottom:4px}
 .cpg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .cp{background:#fff;border:1px solid var(--b);border-radius:12px;padding:18px 20px;cursor:pointer;text-align:left;transition:all .3s}
@@ -106,7 +106,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .wi{font-size:26px;flex-shrink:0;margin-top:2px}.wt{font-weight:700;font-size:.95rem;margin-bottom:6px}.wd{font-size:.86rem;color:var(--g);line-height:1.65}
 .agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
 .acard{background:#fff;border:1px solid var(--b);border-radius:14px;padding:20px;transition:all .3s}
-.acard:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.06)}
+@media(hover:hover) and (pointer:fine){.acard:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.06)}}
 .acard h3{font-size:.95rem;font-weight:700;margin-bottom:4px}.acard p{font-size:.82rem;color:var(--g);line-height:1.5}
 .acard a{display:inline-block;margin-top:8px;color:var(--a);font-weight:700;font-size:.82rem;text-decoration:none}
 .rv{opacity:0;transform:translateY(32px);transition:opacity .65s ease,transform .65s ease}.rv.vis{opacity:1;transform:translateY(0)}
@@ -121,7 +121,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 
 .nm{display:flex;align-items:center;gap:6px;flex-wrap:nowrap}
 .nl{font-size:.72rem;font-weight:600;color:var(--d);text-decoration:none;padding:6px 8px;border-radius:6px;transition:all .2s;white-space:nowrap}
-.nl:hover{background:var(--l);color:var(--a)}
+@media(hover:hover) and (pointer:fine){.nl:hover{background:var(--l);color:var(--a)}}
 .hb{display:none;background:none;border:1px solid var(--b);border-radius:8px;font-size:20px;padding:6px 10px;cursor:pointer;color:var(--d)}
 @media(max-width:1100px){.nl{font-size:.68rem;padding:5px 5px}}
 @media(max-width:900px){
@@ -133,7 +133,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 }
 
 .wa-float{position:fixed;bottom:24px;right:24px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:999;transition:transform .3s}
-.wa-float:hover{transform:scale(1.1)}
+@media(hover:hover) and (pointer:fine){.wa-float:hover{transform:scale(1.1)}}
 @media(max-width:768px){.wa-float{bottom:16px;right:16px;width:54px;height:54px}}
 /* Quick Contact Form */
 .qf-section{padding:100px 0;background:var(--l)}
@@ -148,7 +148,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .qf-field textarea{resize:vertical;min-height:80px}
 .qf-field select{cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
 .qf-submit{font-family:var(--f);display:inline-block;background:var(--a);color:#fff;font-weight:700;font-size:1rem;padding:16px 40px;border-radius:10px;border:none;cursor:pointer;transition:background .2s,transform .2s;box-shadow:0 4px 20px rgba(200,16,46,.25)}
-.qf-submit:hover{background:#a00d25;transform:translateY(-2px)}
+@media(hover:hover) and (pointer:fine){.qf-submit:hover{background:#a00d25;transform:translateY(-2px)}}
 .qf-submit:disabled{opacity:.6;cursor:not-allowed;transform:none}
 .qf-success{display:none;text-align:center;padding:40px 20px}
 .qf-success.show{display:block}
@@ -159,7 +159,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .geo-tag-bar .geo-label{color:#666;font-weight:600}
 .geo-tag-bar .geo-sep{color:#ccc;font-weight:400}
 .geo-tag-bar a{color:#c0392b;text-decoration:none;transition:color .2s}
-.geo-tag-bar a:hover{color:#e74c3c;text-decoration:underline}
+@media(hover:hover) and (pointer:fine){.geo-tag-bar a:hover{color:#e74c3c;text-decoration:underline}}
 @media(max-width:600px){.geo-tag-bar{font-size:10px;gap:3px 5px}}
 
 </style>
@@ -186,10 +186,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-gray)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 30s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0;transition:background .2s,border-color .2s;cursor:default;text-decoration:none;color:inherit}
-.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}
+@media(hover:hover) and (pointer:fine){.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent);line-height:1.3}
 .spb-chip-mid{font-size:.78rem;font-weight:600;color:var(--spb-gray);line-height:1.3}
 .spb-chip-val{font-size:.85rem;font-weight:800;color:var(--spb-white);line-height:1.3}
@@ -201,13 +201,13 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .spb-chip--red .spb-chip-tag{color:var(--spb-red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--spb-accent);color:var(--spb-bg);font-family:var(--spb-font);font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}}
 .spb-btn-primary svg{width:15px;height:15px;flex-shrink:0}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--spb-white);font-family:var(--spb-font);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}}
 .spb-btn-secondary svg{width:14px;height:14px;flex-shrink:0;opacity:.7}
 .spb-dismiss{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px;transition:color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}.spb-inner{height:68px}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px;order:1;align-items:center}.spb-chip{padding:8px 12px;gap:8px;border-radius:7px}.spb-chip-tag{font-size:.65rem}.spb-chip-mid{font-size:.72rem}.spb-chip-val{font-size:.78rem}.spb-chip-div{height:20px}.spb-cta{width:100%;padding:0;gap:8px;order:2;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px;font-size:.86rem}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px;font-size:.8rem}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}
@@ -216,8 +216,12 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "Commercial Security Camera Installation Nassau County", "serviceType": "Commercial Security Camera Installation", "provider": {"@type": "LocalBusiness", "name": "Abstract Enterprises Security Systems", "telephone": "+1-516-346-5778"}, "areaServed": {"@type": "AdministrativeArea", "name": "Nassau County, NY"}, "description": "Licensed commercial security camera (CCTV) installation for offices, retail, warehouses, dealerships, and multi-tenant buildings across Nassau County."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.abstractenterprisessecuritysystems.com/"}, {"@type": "ListItem", "position": 2, "name": "Commercial Security Cameras", "item": "https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-long-island"}, {"@type": "ListItem", "position": 3, "name": "Nassau County", "item": "https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-nassau-county"}]}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Commercial Security Camera Installation in Nassau County | Abstract Enterprises Security Systems", "description": "Commercial Security Camera Installation by Abstract Enterprises Security Systems in Nassau County. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/commercial-security-camera-installation-nassau-county.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT39S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/commercial-security-camera-installation-nassau-county.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-nassau-county", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- NAV -->
 <!-- ═══ MEGA-NAV START ═══ -->
@@ -557,7 +561,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <div class="hero-grid">
 <div>
 <div class="rv"><div class="hbadge"><svg width="20" height="20" viewBox="0 0 24 24" fill="#4285F4"><path d="M12 0C7.31 0 3.5 3.81 3.5 8.5c0 6.38 8.5 15.5 8.5 15.5s8.5-9.12 8.5-15.5C20.5 3.81 16.69 0 12 0zm0 11.5c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z"/></svg> OFFICE &middot; RETAIL &middot; INDUSTRIAL &middot; NASSAU COUNTY</div></div>
-<div class="rv" style="transition-delay:.08s"><h1>Commercial Security<br>Camera Installation<br><span class="ac">Nassau County</span></h1></div>
+<div class="rv" style="transition-delay:.08s"><h1 id="main-content" tabindex="-1">Commercial Security<br>Camera Installation<br><span class="ac">Nassau County</span></h1></div>
 <div class="rv" style="transition-delay:.12s"><p style="font-size:.85rem;font-weight:600;letter-spacing:.06em;color:var(--g);margin-bottom:18px;text-transform:uppercase">Business CCTV for Offices &middot; Retail &middot; Warehouses &middot; Auto Dealerships &middot; Shopping Centers &middot; Multi-Tenant &mdash; IP/PoE &middot; Local <a href="/nvr-installation-nyc" style="color:inherit;text-decoration:underline">NVR</a> &middot; LPR &middot; No Monthly Fees &middot; Licensed &amp; Insured</p></div>
 <div class="rv" style="transition-delay:.16s"><p class="hsub">Professional commercial security camera installation, CCTV surveillance systems, 4K IP cameras, and local NVR recording for Nassau County businesses &#x2014; offices and medical along the Route 110 corridor, retail and shopping centers on Hempstead Turnpike and Northern Boulevard, auto dealerships, restaurants, warehouses, and industrial properties from Garden City and Hempstead to Great Neck and Massapequa. Abstract Enterprises is a licensed and insured commercial CCTV company &#x2014; with no monthly fees on local NVR.</p></div>
 <div class="rv br" style="transition-delay:.22s">
@@ -578,12 +582,12 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <input type="hidden" name="from_name" value="Abstract Enterprises Website">
 <input type="checkbox" name="botcheck" style="display:none">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-<input type="text" name="name" placeholder="Full Name *" required style="padding:11px 12px;font-size:.84rem">
-<input type="tel" name="phone" placeholder="Phone *" required style="padding:11px 12px;font-size:.84rem">
+<input type="text" name="name" placeholder="Full Name *" required style="padding:11px 12px;font-size:.84rem" autocomplete="name" aria-label="Full Name">
+<input type="tel" name="phone" placeholder="Phone *" required style="padding:11px 12px;font-size:.84rem" autocomplete="tel" aria-label="Phone">
 </div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-<input type="email" name="email" placeholder="Email" style="padding:11px 12px;font-size:.84rem">
-<select name="service" required style="padding:11px 12px;font-size:.84rem">
+<input type="email" name="email" placeholder="Email" style="padding:11px 12px;font-size:.84rem" autocomplete="email" aria-label="Email">
+<select name="service" required style="padding:11px 12px;font-size:.84rem" aria-label="Service">
 <option value="" disabled selected>Service *</option>
 <option value="Security Camera Installation">Security Cameras</option>
 <option value="Security Camera Repair">Camera Repair</option>
@@ -604,7 +608,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <option value="Other">Other</option>
 </select>
 </div>
-<textarea name="message" placeholder="Tell us about your project — property type, number of cameras, location, etc." rows="3" style="padding:11px 12px;font-size:.84rem;resize:vertical"></textarea>
+<textarea name="message" placeholder="Tell us about your project — property type, number of cameras, location, etc." rows="3" style="padding:11px 12px;font-size:.84rem;resize:vertical" aria-label="Tell us about your project — property type, number of cameras, location, etc"></textarea>
 <label style="display:flex;align-items:flex-start;gap:8px;font-size:.72rem;color:#6b7280;line-height:1.5;cursor:pointer;margin-top:2px"><input type="checkbox" name="sms_consent" value="yes" required style="margin-top:2px;accent-color:#C8102E;flex-shrink:0;width:14px;height:14px">I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label>
 <button type="submit" class="hf-btn" id="hf-btn" style="padding:12px;font-size:.9rem">Send Request &rarr;</button>
 </form>

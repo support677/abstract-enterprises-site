@@ -110,7 +110,7 @@ h2 {
   color:var(--d);
   font-weight:700}
 .hero {
-  min-height:100vh;
+  min-height:100vh;min-height:100svh;
   display:flex;
   align-items:center;
   position:relative;
@@ -231,11 +231,11 @@ h2 {
   transition:all .35s;
   cursor:default;
   min-height:190px}
-.sc:hover {
+@media(hover:hover) and (pointer:fine){.sc:hover{
   background:var(--d);
   border-color:var(--d);
   transform:translateY(-4px);
-  box-shadow:0 12px 40px rgba(0,0,0,.1)}
+  box-shadow:0 12px 40px rgba(0,0,0,.1)}}
 .sc .si {
   font-size:32px;
   margin-bottom:14px}
@@ -396,9 +396,9 @@ h2 {
   border-radius:14px;
   padding:20px;
   transition:all .3s}
-.acard:hover {
+@media(hover:hover) and (pointer:fine){.acard:hover{
   transform:translateY(-3px);
-  box-shadow:0 8px 30px rgba(0,0,0,.06)}
+  box-shadow:0 8px 30px rgba(0,0,0,.06)}}
 .acard h3 {
   font-size:.95rem;
   font-weight:700;
@@ -475,9 +475,9 @@ footer {
   border-radius:6px;
   transition:all .2s;
   white-space:nowrap}
-.nl:hover {
+@media(hover:hover) and (pointer:fine){.nl:hover{
   background:var(--l);
-  color:var(--a)}
+  color:var(--a)}}
 .hb {
   display:none;
   background:none;
@@ -536,8 +536,8 @@ footer {
   box-shadow:0 4px 20px rgba(37,211,102,.4);
   z-index:999;
   transition:transform .3s}
-.wa-float:hover {
-  transform:scale(1.1)}
+@media(hover:hover) and (pointer:fine){.wa-float:hover{
+  transform:scale(1.1)}}
 @media(max-width:768px) {
   .sw,.sg,.sd {
   padding:70px 0}
@@ -623,9 +623,9 @@ footer {
   cursor:pointer;
   transition:background .2s,transform .2s;
   box-shadow:0 4px 20px rgba(200,16,46,.25)}
-.qf-submit:hover {
+@media(hover:hover) and (pointer:fine){.qf-submit:hover{
   background:#a00d25;
-  transform:translateY(-2px)}
+  transform:translateY(-2px)}}
 .qf-submit:disabled {
   opacity:.6;
   cursor:not-allowed;
@@ -707,8 +707,8 @@ footer {
   cursor:pointer;
   transition:background .2s;
   box-shadow:0 4px 16px rgba(200,16,46,.2)}
-.hf-btn:hover {
-  background:#a00d25}
+@media(hover:hover) and (pointer:fine){.hf-btn:hover{
+  background:#a00d25}}
 .hf-ok {
   display:none;
   padding:32px 24px;
@@ -906,10 +906,10 @@ footer {
   border-radius:6px;
   transition:background 0.12s,color 0.12s;
   }
-.mn-mega-right a:hover {
+@media(hover:hover) and (pointer:fine){.mn-mega-right a:hover{
   background:var(--mn-hover-bg);
   color:var(--mn-red);
-  }
+  }}
 .mn-area-group {
   font-size:9px !important;
   margin-top:8px;
@@ -938,9 +938,9 @@ footer {
   border-radius:6px;
   transition:background 0.12s;
   }
-.mn-mega-cta a:hover {
+@media(hover:hover) and (pointer:fine){.mn-mega-cta a:hover{
   background:#fef2f2;
-  }
+  }}
 .mn-mega-cta .mn-mega-phone {
   font-size:14px;
   font-weight:700;
@@ -968,10 +968,10 @@ footer {
   border-radius:6px;
   transition:background 0.12s,color 0.12s;
   }
-.mn-mega--company .mn-mega-col a:hover {
+@media(hover:hover) and (pointer:fine){.mn-mega--company .mn-mega-col a:hover{
   background:var(--mn-hover-bg);
   color:var(--mn-red);
-  }
+  }}
 /* ── Right side CTA button ── */ .mn-cta-wrap {
   display:flex;
   align-items:center;
@@ -985,9 +985,9 @@ footer {
   white-space:nowrap;
   transition:color 0.15s;
   }
-.mn-cta-phone:hover {
+@media(hover:hover) and (pointer:fine){.mn-cta-phone:hover{
   color:var(--mn-red);
-  }
+  }}
 .mn-cta-btn {
   display:inline-flex;
   align-items:center;
@@ -1001,10 +1001,10 @@ footer {
   white-space:nowrap;
   transition:background 0.15s,transform 0.1s;
   }
-.mn-cta-btn:hover {
+@media(hover:hover) and (pointer:fine){.mn-cta-btn:hover{
   background:var(--mn-red-hover);
   transform:translateY(-1px);
-  }
+  }}
 /* ── Hamburger (mobile) ── */ .mn-hamburger {
   display:none;
   background:none;
@@ -1363,10 +1363,10 @@ footer {
   margin-right:6px;
   font-size:0.95em;
   }
-.mn-link-item[data-mega="repair"]>button:hover {
+@media(hover:hover) and (pointer:fine){.mn-link-item[data-mega="repair"]>button:hover{
   color:#b91c1c !important;
   background:rgba(220,38,38,0.05);
-  }
+  }}
 .mn-link-item[data-mega="repair"] .mn-rpr-trigger {
   display:flex;
   align-items:center;
@@ -1395,10 +1395,10 @@ footer {
   text-decoration:none;
   display:block;
   }
-.mn-rpr-emergency-cta:hover {
+@media(hover:hover) and (pointer:fine){.mn-rpr-emergency-cta:hover{
   background:linear-gradient(135deg,#b91c1c,#991b1b);
   color:#fff !important;
-  }
+  }}
 
 </style>
 <style>
@@ -2163,8 +2163,12 @@ footer {
    }                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Soundbar Installation in Dumbo | Abstract Enterprises Security Systems", "description": "Soundbar Installation by Abstract Enterprises Security Systems in Dumbo. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/soundbar-installation-dumbo-brooklyn-ny.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT37S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/soundbar-installation-dumbo-brooklyn-ny.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/soundbar-installation-dumbo-brooklyn-ny", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2489,7 +2493,7 @@ Licensed &amp; Insured
 <div class="hero-grid">
 <div>
 <div class="rv"><div class="hbadge">Licensed Low-Voltage Contractor &middot; DUMBO, ZIP 11201 &middot; Gair Concrete Lofts, Brick-and-Timber Warehouses &amp; Condo Towers</div></div>
-<div class="rv" style="transition-delay:.08s"><h1>Soundbar<br>Installation in<br><span class="ac">DUMBO</span></h1></div>
+<div class="rv" style="transition-delay:.08s"><h1 id="main-content" tabindex="-1">Soundbar<br>Installation in<br><span class="ac">DUMBO</span></h1></div>
 <div class="rv" style="transition-delay:.12s"><p style="font-size:.85rem;font-weight:600;letter-spacing:.06em;color:rgba(17,24,39,.45);margin:16px 0 18px;text-transform:uppercase">Down Under the Manhattan Bridge Overpass &middot; Century-Old Concrete &middot; Belgian Block &middot; Four Subway Lines Overhead</p></div>
 <div class="rv" style="transition-delay:.16s"><p class="hsub">DUMBO is the only neighbourhood we cover where the loudest thing in the living room is often a subway train that never comes indoors. The B, D, N and Q cross the Manhattan Bridge directly over the district, and when the MTA measured train noise at residents' homes here at the end of 2023, the loudest single pass reached 94.76 dB(A) on Plymouth Street. The rooms underneath are just as particular: reinforced-concrete factories that Robert Gair began putting up in 1905, nineteenth-century brick-and-timber warehouses by the river, and newer towers with steel-stud partitions. We fix the bar into whatever the wall really is, route the cable without carving into concrete nobody wants carved, connect it by HDMI eARC or ARC so the TV remote runs everything, and tune dialogue and bass for a room that has to compete with the bridge. Two-hour arrival windows, seven days a week, 8 AM to 8 PM.</p></div>
 <div class="rv br" style="transition-delay:.22s"><a href="#quick-form" class="bp">Get Free Quote &rarr;</a><a href="tel:+13479348335" class="bo">Call (347) 934-8335</a></div>
@@ -2505,11 +2509,11 @@ Licensed &amp; Insured
 <input type="hidden" name="from_name" value="Abstract Enterprises Website">
 <input type="hidden" name="landing_page" value="soundbar-installation-dumbo-brooklyn-ny">
 <input type="checkbox" name="botcheck" style="display:none">
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><input type="text" name="name" placeholder="Full Name *" required style="padding:11px 12px;font-size:.84rem"><input type="tel" name="phone" placeholder="Phone *" required style="padding:11px 12px;font-size:.84rem"></div>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><input type="email" name="email" placeholder="Email" style="padding:11px 12px;font-size:.84rem">
-<select name="home" required style="padding:11px 12px;font-size:.84rem"><option value="" disabled selected>Type of building *</option><option>Condo in a converted concrete factory</option><option>Rental loft in a converted factory</option><option>Loft in a brick-and-timber warehouse</option><option>Apartment in a newer tower</option><option>Office, studio or coworking suite</option><option>Shop, gallery, restaurant or venue</option><option>Not sure</option></select></div>
-<select name="service" required style="padding:11px 12px;font-size:.84rem"><option value="" disabled selected>What's the job? *</option><option value="Soundbar on concrete wall">Bar on a concrete wall or pier</option><option value="Soundbar on brick wall">Bar on a brick wall</option><option value="Soundbar on TV arm">Bar fixed to the TV or its arm</option><option value="Soundbar on console">Bar on the console, no drilling</option><option value="Soundbar sub and rears">Bar, sub and rear speakers</option><option value="TV and soundbar together">New TV and soundbar together</option><option value="Soundbar problem">Sound problem / stopped working</option><option value="Business soundbar">Office, shop or gallery</option><option value="Other">Other / not sure</option></select>
-<textarea name="message" placeholder="Bar and TV models, the floor, what the TV wall is (concrete, brick, drywall) and where the cable box or router lives. A photo can follow by text." rows="3" style="padding:11px 12px;font-size:.84rem;resize:vertical"></textarea>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><input type="text" name="name" placeholder="Full Name *" required style="padding:11px 12px;font-size:.84rem" autocomplete="name" aria-label="Full Name"><input type="tel" name="phone" placeholder="Phone *" required style="padding:11px 12px;font-size:.84rem" autocomplete="tel" aria-label="Phone"></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><input type="email" name="email" placeholder="Email" style="padding:11px 12px;font-size:.84rem" autocomplete="email" aria-label="Email">
+<select name="home" required style="padding:11px 12px;font-size:.84rem" aria-label="Type of building"><option value="" disabled selected>Type of building *</option><option>Condo in a converted concrete factory</option><option>Rental loft in a converted factory</option><option>Loft in a brick-and-timber warehouse</option><option>Apartment in a newer tower</option><option>Office, studio or coworking suite</option><option>Shop, gallery, restaurant or venue</option><option>Not sure</option></select></div>
+<select name="service" required style="padding:11px 12px;font-size:.84rem" aria-label="What's the job?"><option value="" disabled selected>What's the job? *</option><option value="Soundbar on concrete wall">Bar on a concrete wall or pier</option><option value="Soundbar on brick wall">Bar on a brick wall</option><option value="Soundbar on TV arm">Bar fixed to the TV or its arm</option><option value="Soundbar on console">Bar on the console, no drilling</option><option value="Soundbar sub and rears">Bar, sub and rear speakers</option><option value="TV and soundbar together">New TV and soundbar together</option><option value="Soundbar problem">Sound problem / stopped working</option><option value="Business soundbar">Office, shop or gallery</option><option value="Other">Other / not sure</option></select>
+<textarea name="message" placeholder="Bar and TV models, the floor, what the TV wall is (concrete, brick, drywall) and where the cable box or router lives. A photo can follow by text." rows="3" style="padding:11px 12px;font-size:.84rem;resize:vertical" aria-label="Bar and TV models, the floor, what the TV wall is (concrete, brick, drywall) and where the cable box or router lives. A photo can follow by text"></textarea>
 <label style="display:flex;align-items:flex-start;gap:8px;font-size:.72rem;color:#6b7280;line-height:1.5;cursor:pointer;margin-top:2px"><input type="checkbox" name="sms_consent" value="yes" required style="margin-top:2px;accent-color:#C8102E;flex-shrink:0;width:14px;height:14px">I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label>
 <button type="submit" class="hf-btn" id="hf-btn" style="padding:12px;font-size:.9rem">Send Request &rarr;</button>
 <p id="hf-status" role="status" aria-live="polite" style="font-size:.72rem;color:#6b7280;margin:0"></p>
@@ -2843,8 +2847,8 @@ Licensed &amp; Insured
 <input type="hidden" name="from_name" value="Abstract Enterprises Website">
 <input type="hidden" name="landing_page" value="soundbar-installation-dumbo-brooklyn-ny">
 <input type="checkbox" name="botcheck" style="display:none">
-<div class="qf-row"><div class="qf-field"><label for="qf-name">Full Name *</label><input id="qf-name" type="text" name="name" placeholder="Your name" required></div><div class="qf-field"><label for="qf-phone">Phone Number *</label><input id="qf-phone" type="tel" name="phone" placeholder="Best number to reach you" required></div></div>
-<div class="qf-row"><div class="qf-field"><label for="qf-email">Email Address</label><input id="qf-email" type="email" name="email" placeholder="you@example.com"></div>
+<div class="qf-row"><div class="qf-field"><label for="qf-name">Full Name *</label><input id="qf-name" type="text" name="name" placeholder="Your name" required autocomplete="name"></div><div class="qf-field"><label for="qf-phone">Phone Number *</label><input id="qf-phone" type="tel" name="phone" placeholder="Best number to reach you" required autocomplete="tel"></div></div>
+<div class="qf-row"><div class="qf-field"><label for="qf-email">Email Address</label><input id="qf-email" type="email" name="email" placeholder="you@example.com" autocomplete="email"></div>
 <div class="qf-field"><label for="qf-service">Service Needed *</label><select id="qf-service" name="service" required><option value="" disabled selected>Select a service</option><option value="Soundbar wall-mounted under TV">Soundbar wall-mounted under TV</option><option value="Soundbar on concrete wall">Soundbar on a concrete wall or pier</option><option value="Soundbar on brick wall">Soundbar on a brick wall</option><option value="TV-attached soundbar bracket">TV-attached soundbar bracket</option><option value="Soundbar placed on console">Soundbar on a console or stand</option><option value="TV and soundbar mounting">TV + soundbar mounting</option><option value="Bar sub and rears">Bar, sub and rear speakers</option><option value="Soundbar tuning">Calibration / dialogue tuning</option><option value="Soundbar troubleshooting">Soundbar troubleshooting / eARC</option><option value="Business soundbar">Office, gallery, shop or restaurant</option><option value="Other">Other / not sure</option></select></div></div>
 <div class="qf-row"><div class="qf-field"><label for="qf-street">Building or nearest corner</label><input id="qf-street" type="text" name="area" placeholder="e.g. Main and Water, Jay and Front"></div><div class="qf-field"><label for="qf-wall">Wall, room and floor</label><input id="qf-wall" type="text" name="wall" placeholder="e.g. concrete wall, 6th floor living room"></div></div>
 <div class="qf-field"><label for="qf-msg">Message (optional)</label><textarea id="qf-msg" name="message" placeholder="Bar and TV models, any sub or rear speakers, where the cable box and router are, and whether a condo board, landlord or coworking operator has to approve the work." rows="3"></textarea></div>

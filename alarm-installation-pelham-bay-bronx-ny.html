@@ -24,7 +24,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .lbt{font-size:.75rem;color:var(--a);letter-spacing:2.5px;font-weight:700;text-transform:uppercase}
 .bt{font-size:1.02rem;line-height:1.8;color:var(--g);max-width:760px;margin-bottom:20px}
 .bd{color:var(--d);font-weight:700}
-.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:#fff;padding-top:80px}
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;background:#fff;padding-top:80px}
 .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
 .hero-img{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
 .hero-img img{max-width:400px;width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 72%);mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 72%)}
@@ -43,7 +43,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .ctag{background:#fff;border:1px solid var(--b);border-radius:100px;padding:8px 16px;font-size:.8rem;color:#4b5563;font-weight:500}
 .sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .sc{background:#fff;border:1px solid var(--b);border-radius:14px;padding:30px 24px;transition:all .35s;cursor:default;min-height:190px}
-.sc:hover{background:var(--d);border-color:var(--d);transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.1)}
+@media(hover:hover) and (pointer:fine){.sc:hover{background:var(--d);border-color:var(--d);transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.1)}}
 .sc .si{font-size:32px;margin-bottom:14px}.sc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px;transition:color .3s}
 .sc p{font-size:.87rem;line-height:1.65;color:var(--g);transition:color .3s}
 .sc:hover h3{color:#fff}.sc:hover p{color:rgba(255,255,255,.7)}
@@ -77,7 +77,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .wi{font-size:26px;flex-shrink:0;margin-top:2px}.wt{font-weight:700;font-size:.95rem;margin-bottom:6px}.wd{font-size:.86rem;color:var(--g);line-height:1.65}
 .agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
 .acard{background:#fff;border:1px solid var(--b);border-radius:14px;padding:20px;transition:all .3s}
-.acard:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.06)}
+@media(hover:hover) and (pointer:fine){.acard:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.06)}}
 .acard h3{font-size:.95rem;font-weight:700;margin-bottom:4px}.acard p{font-size:.82rem;color:var(--g);line-height:1.5}
 .acard a{display:inline-block;margin-top:8px;color:var(--a);font-weight:700;font-size:.82rem;text-decoration:none}
 .rv{opacity:0;transform:translateY(32px);transition:opacity .65s ease,transform .65s ease}.rv.vis{opacity:1;transform:translateY(0)}
@@ -92,7 +92,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 
 .nm{display:flex;align-items:center;gap:6px;flex-wrap:nowrap}
 .nl{font-size:.72rem;font-weight:600;color:var(--d);text-decoration:none;padding:6px 8px;border-radius:6px;transition:all .2s;white-space:nowrap}
-.nl:hover{background:var(--l);color:var(--a)}
+@media(hover:hover) and (pointer:fine){.nl:hover{background:var(--l);color:var(--a)}}
 .hb{display:none;background:none;border:1px solid var(--b);border-radius:8px;font-size:20px;padding:6px 10px;cursor:pointer;color:var(--d)}
 @media(max-width:1100px){.nl{font-size:.68rem;padding:5px 5px}}
 @media(max-width:900px){
@@ -104,7 +104,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 }
 
 .wa-float{position:fixed;bottom:24px;right:24px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:999;transition:transform .3s}
-.wa-float:hover{transform:scale(1.1)}
+@media(hover:hover) and (pointer:fine){.wa-float:hover{transform:scale(1.1)}}
 @media(max-width:768px){.wa-float{bottom:16px;right:16px;width:54px;height:54px}}
 /* Quick Contact Form */
 .qf-section{padding:100px 0;background:var(--l)}
@@ -119,7 +119,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .qf-field textarea{resize:vertical;min-height:80px}
 .qf-field select{cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
 .qf-submit{font-family:var(--f);display:inline-block;background:var(--a);color:#fff;font-weight:700;font-size:1rem;padding:16px 40px;border-radius:10px;border:none;cursor:pointer;transition:background .2s,transform .2s;box-shadow:0 4px 20px rgba(200,16,46,.25)}
-.qf-submit:hover{background:#a00d25;transform:translateY(-2px)}
+@media(hover:hover) and (pointer:fine){.qf-submit:hover{background:#a00d25;transform:translateY(-2px)}}
 .qf-submit:disabled{opacity:.6;cursor:not-allowed;transform:none}
 .qf-success{display:none;text-align:center;padding:40px 20px}
 .qf-success.show{display:block}
@@ -135,7 +135,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .hf-form input:focus,.hf-form select:focus,.hf-form textarea:focus{border-color:var(--a);box-shadow:0 0 0 3px rgba(200,16,46,.08)}
 .hf-form select{cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:36px}
 .hf-btn{font-family:var(--f);width:100%;background:var(--a);color:#fff;font-weight:700;font-size:.95rem;padding:14px;border-radius:10px;border:none;cursor:pointer;transition:background .2s;box-shadow:0 4px 16px rgba(200,16,46,.2)}
-.hf-btn:hover{background:#a00d25}
+@media(hover:hover) and (pointer:fine){.hf-btn:hover{background:#a00d25}}
 .hf-ok{display:none;padding:32px 24px;text-align:center}
 .hf-ok.show{display:block}
 @media(max-width:900px){.hf-card{display:none!important}}
@@ -163,10 +163,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-gray)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 30s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0;transition:background .2s,border-color .2s;cursor:default;text-decoration:none;color:inherit}
-.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}
+@media(hover:hover) and (pointer:fine){.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent);line-height:1.3}
 .spb-chip-mid{font-size:.78rem;font-weight:600;color:var(--spb-gray);line-height:1.3}
 .spb-chip-val{font-size:.85rem;font-weight:800;color:var(--spb-white);line-height:1.3}
@@ -178,13 +178,13 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .spb-chip--red .spb-chip-tag{color:var(--spb-red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--spb-accent);color:var(--spb-bg);font-family:var(--spb-font);font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}}
 .spb-btn-primary svg{width:15px;height:15px;flex-shrink:0}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--spb-white);font-family:var(--spb-font);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}}
 .spb-btn-secondary svg{width:14px;height:14px;flex-shrink:0;opacity:.7}
 .spb-dismiss{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px;transition:color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}.spb-inner{height:68px}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px;order:1;align-items:center}.spb-chip{padding:8px 12px;gap:8px;border-radius:7px}.spb-chip-tag{font-size:.65rem}.spb-chip-mid{font-size:.72rem}.spb-chip-val{font-size:.78rem}.spb-chip-div{height:20px}.spb-cta{width:100%;padding:0;gap:8px;order:2;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px;font-size:.86rem}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px;font-size:.8rem}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}
@@ -192,8 +192,12 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <link rel="stylesheet" href="/css/mega-nav.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Alarm Installation in Pelham Bay | Abstract Enterprises Security Systems", "description": "Alarm Installation by Abstract Enterprises Security Systems in Pelham Bay. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/alarm-installation-pelham-bay-bronx-ny.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT37S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/alarm-installation-pelham-bay-bronx-ny.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-pelham-bay-bronx-ny", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- JSON-LD LocalBusiness Schema -->
 <script type="application/ld+json">
@@ -535,7 +539,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <div class="hero-grid">
 <div>
 <div class="rv"><div class="hbadge"><svg width="20" height="20" viewBox="0 0 24 24" fill="#4285F4"><path d="M12 0C7.31 0 3.5 3.81 3.5 8.5c0 6.38 8.5 15.5 8.5 15.5s8.5-9.12 8.5-15.5C20.5 3.81 16.69 0 12 0zm0 11.5c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z"/></svg> BRONX &amp; ALL NEIGHBORHOODS</div></div>
-<div class="rv" style="transition-delay:.08s"><h1>Alarm Installation<br>Pelham Bay, NY<br><span class="ac">Licensed &amp; Same Day</span></h1></div>
+<div class="rv" style="transition-delay:.08s"><h1 id="main-content" tabindex="-1">Alarm Installation<br>Pelham Bay, NY<br><span class="ac">Licensed &amp; Same Day</span></h1></div>
 <div class="rv" style="transition-delay:.12s"><p style="font-size:.85rem;font-weight:600;letter-spacing:.06em;color:rgba(17,24,39,.45);margin-bottom:18px;text-transform:uppercase">Burglar Alarm &middot; Fire Alarm &middot; Wireless Alarm &middot; Commercial Alarm &middot; Smart Alarm &middot; All Bronx Neighborhoods</p></div>
 <div class="rv" style="transition-delay:.16s"><p class="hsub">Abstract Enterprises Security Systems is a New York State licensed alarm installation company providing professional security alarm installation for homes and businesses across all five NYC boroughs. From burglar alarm installation in Brooklyn brownstones to commercial alarm installation for Manhattan warehouses, our certified alarm system installers deliver same day alarm installation with 24/7 central station monitoring &mdash; no monthly contracts required.</p></div>
 <div class="rv br" style="transition-delay:.22s"><a href="/free-quote" class="bp">Get Free Quote &rarr;</a><a href="tel:6464900629" class="bo">Call (646) 490-0629</a></div>
@@ -552,12 +556,12 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <input type="hidden" name="from_name" value="Abstract Enterprises Website">
 <input type="checkbox" name="botcheck" style="display:none">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-<input type="text" name="name" placeholder="Full Name *" required style="padding:11px 12px;font-size:.84rem">
-<input type="tel" name="phone" placeholder="Phone *" required style="padding:11px 12px;font-size:.84rem">
+<input type="text" name="name" placeholder="Full Name *" required style="padding:11px 12px;font-size:.84rem" autocomplete="name" aria-label="Full Name">
+<input type="tel" name="phone" placeholder="Phone *" required style="padding:11px 12px;font-size:.84rem" autocomplete="tel" aria-label="Phone">
 </div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-<input type="email" name="email" placeholder="Email" style="padding:11px 12px;font-size:.84rem">
-<select name="service" required style="padding:11px 12px;font-size:.84rem">
+<input type="email" name="email" placeholder="Email" style="padding:11px 12px;font-size:.84rem" autocomplete="email" aria-label="Email">
+<select name="service" required style="padding:11px 12px;font-size:.84rem" aria-label="Alarm Service">
 <option value="" disabled selected>Alarm Service *</option>
 <option value="Home Alarm Installation">Home Alarm Installation</option>
 <option value="Commercial Alarm Installation">Commercial Alarm Installation</option>
@@ -569,7 +573,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <option value="Alarm Monitoring Setup">Alarm Monitoring Setup</option>
 </select>
 </div>
-<select name="borough" style="padding:11px 12px;font-size:.84rem">
+<select name="borough" style="padding:11px 12px;font-size:.84rem" aria-label="Neighborhood">
 <option value="" disabled selected>Neighborhood</option>
 <option value="Fordham">Fordham</option>
 <option value="Hunts Point">Hunts Point</option>
@@ -581,7 +585,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <option value="Morris Park">Morris Park</option>
 <option value="Other Bronx">Other Bronx</option>
 </select>
-<textarea name="message" placeholder="Property type, number of entry points, existing system details..." rows="3" style="padding:11px 12px;font-size:.84rem;resize:vertical"></textarea>
+<textarea name="message" placeholder="Property type, number of entry points, existing system details..." rows="3" style="padding:11px 12px;font-size:.84rem;resize:vertical" aria-label="Property type, number of entry points, existing system details"></textarea>
 <label style="display:flex;align-items:flex-start;gap:8px;font-size:.72rem;color:#6b7280;line-height:1.5;cursor:pointer;margin-top:2px"><input type="checkbox" name="sms_consent" value="yes" required style="margin-top:2px;accent-color:#C8102E;flex-shrink:0;width:14px;height:14px">I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label>
 <button type="submit" class="hf-btn" id="hf-btn" style="padding:12px;font-size:.9rem">Send Request &rarr;</button>
 </form>
@@ -595,7 +599,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 </div>
 <div class="stats rv" style="transition-delay:.3s"><div class="st"><div class="stn">390+</div><div class="stl">Google Reviews</div></div><div class="st"><div class="stn">50+</div><div class="stl">Neighborhoods</div></div><div class="st"><div class="stn">24/7</div><div class="stl">Emergency Service</div></div><div class="st"><div class="stn">Same Day</div><div class="stl">Installation Available</div></div></div>
 
-<div class="hv-box" data-hero-video="/v/hero/alarm-installation-pelham-bay-bronx-ny.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/alarm-installation-pelham-bay-bronx-ny.jpg" alt="Alarm Installation in Pelham Bay - Abstract Enterprises Security Systems video" width="1280" height="720" loading="lazy" style="display:block;width:100%;height:auto"></div>
+<div class="hv-box" data-hero-video="/v/hero/alarm-installation-pelham-bay-bronx-ny.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/alarm-installation-pelham-bay-bronx-ny.jpg" alt="Alarm Installation in Pelham Bay - Abstract Enterprises Security Systems video" width="1280" height="720" loading="eager" style="display:block;width:100%;height:auto" fetchpriority="high"></div>
 </div></section>
 
 <!-- ELEMENT 3: INTRO -->

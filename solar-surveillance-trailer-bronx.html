@@ -51,13 +51,13 @@ body{
 }
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
 a{color:var(--blue);text-decoration:none}
-a:hover{color:var(--accent)}
+@media(hover:hover) and (pointer:fine){a:hover{color:var(--accent)}}
 img{max-width:100%;display:block}
 
 /* ===== TOP BAR ===== */
 .topbar{background:#000;color:#fff;padding:8px 0;font-size:13px;text-align:center;position:relative;z-index:100001}
 .topbar a{color:var(--solar);font-weight:600}
-.topbar a:hover{color:var(--solar-soft)}
+@media(hover:hover) and (pointer:fine){.topbar a:hover{color:var(--solar-soft)}}
 
 /* ===== HERO (dark — matches sibling pattern) ===== */
 .hero{
@@ -106,9 +106,9 @@ h1 .hl{
   transition:transform .15s,box-shadow .15s,background .15s;cursor:pointer;border:0;
 }
 .btn-primary{background:var(--solar);color:#000;box-shadow:0 8px 22px rgba(245,158,11,.3)}
-.btn-primary:hover{transform:translateY(-2px);color:#000;background:var(--solar-soft)}
+@media(hover:hover) and (pointer:fine){.btn-primary:hover{transform:translateY(-2px);color:#000;background:var(--solar-soft)}}
 .btn-secondary{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25)}
-.btn-secondary:hover{background:rgba(255,255,255,.2);color:#fff}
+@media(hover:hover) and (pointer:fine){.btn-secondary:hover{background:rgba(255,255,255,.2);color:#fff}}
 
 .trust-row{display:flex;gap:24px;flex-wrap:wrap;align-items:center;margin-top:16px}
 .trust-item{display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,.75)}
@@ -152,7 +152,7 @@ strong{color:var(--navy);font-weight:700}
   box-shadow:0 1px 3px rgba(15,23,42,.04);
   transition:transform .2s, box-shadow .2s;
 }
-.why-card:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(15,23,42,.08)}
+@media(hover:hover) and (pointer:fine){.why-card:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(15,23,42,.08)}}
 .why-card::before{
   content:"";position:absolute;top:0;left:0;right:0;height:3px;
   background:linear-gradient(90deg,var(--solar),var(--blue));
@@ -169,7 +169,7 @@ strong{color:var(--navy);font-weight:700}
   padding:28px;transition:transform .2s,box-shadow .2s;
   box-shadow:0 1px 3px rgba(15,23,42,.04);
 }
-.sys-card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(15,23,42,.08)}
+@media(hover:hover) and (pointer:fine){.sys-card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(15,23,42,.08)}}
 .sys-tag{display:inline-block;background:rgba(59,130,246,.08);color:var(--blue);
   font-size:11px;font-weight:700;padding:4px 10px;border-radius:4px;letter-spacing:.06em;
   text-transform:uppercase;margin-bottom:12px}
@@ -185,7 +185,7 @@ strong{color:var(--navy);font-weight:700}
   background:var(--card);border:1px solid var(--border);border-radius:10px;
   padding:20px;text-align:center;transition:all .15s;
 }
-.brand-pill:hover{border-color:var(--blue);transform:translateY(-2px)}
+@media(hover:hover) and (pointer:fine){.brand-pill:hover{border-color:var(--blue);transform:translateY(-2px)}}
 .brand-pill .bn{font-size:15px;font-weight:700;color:var(--navy);margin-bottom:4px}
 .brand-pill .bd{font-size:12px;color:var(--muted)}
 
@@ -205,7 +205,7 @@ strong{color:var(--navy);font-weight:700}
   background:var(--card);border:1px solid var(--border);padding:14px 18px;
   border-radius:8px;font-size:14px;color:var(--text-dim);transition:all .15s;
 }
-.landmark-item:hover{border-color:var(--solar);transform:translateX(2px)}
+@media(hover:hover) and (pointer:fine){.landmark-item:hover{border-color:var(--solar);transform:translateX(2px)}}
 .landmark-item strong{color:var(--blue)}
 
 /* ===== Q&A / FAQ ===== */
@@ -215,7 +215,7 @@ strong{color:var(--navy);font-weight:700}
   padding:24px;transition:border-color .15s,box-shadow .15s;
   box-shadow:0 1px 3px rgba(15,23,42,.04);
 }
-.qa-card:hover{border-color:var(--blue);box-shadow:0 6px 20px rgba(15,23,42,.06)}
+@media(hover:hover) and (pointer:fine){.qa-card:hover{border-color:var(--blue);box-shadow:0 6px 20px rgba(15,23,42,.06)}}
 .qa-card .q{font-size:16px;font-weight:700;color:var(--navy);margin-bottom:10px;line-height:1.4}
 .qa-card .q::before{content:"Q";color:var(--blue);font-weight:900;margin-right:8px}
 .qa-card .a{font-size:14.5px;color:var(--text-dim);line-height:1.65}
@@ -250,7 +250,7 @@ strong{color:var(--navy);font-weight:700}
   padding:26px;position:relative;transition:transform .2s,box-shadow .2s;
   box-shadow:0 1px 3px rgba(15,23,42,.04);
 }
-.price-card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(15,23,42,.08)}
+@media(hover:hover) and (pointer:fine){.price-card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(15,23,42,.08)}}
 .price-card.featured{border-color:var(--solar);box-shadow:0 10px 30px rgba(245,158,11,.15)}
 .price-card.featured::before{
   content:"MOST REQUESTED";position:absolute;top:-10px;left:20px;
@@ -293,7 +293,7 @@ strong{color:var(--navy);font-weight:700}
 .hooks-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
 .hook-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px;
   box-shadow:0 1px 3px rgba(15,23,42,.04);transition:transform .15s,box-shadow .15s}
-.hook-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(15,23,42,.06)}
+@media(hover:hover) and (pointer:fine){.hook-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(15,23,42,.06)}}
 .hook-card h4{color:var(--blue);font-size:16px;margin-bottom:8px;font-weight:700}
 .hook-card p{font-size:14px;color:var(--muted);margin:0}
 
@@ -303,7 +303,7 @@ strong{color:var(--navy);font-weight:700}
   padding:16px;display:flex;flex-direction:column;gap:4px;transition:all .15s;
   text-decoration:none;
 }
-.svc-tile:hover{border-color:var(--solar);background:var(--card-2);transform:translateY(-2px);color:var(--navy)}
+@media(hover:hover) and (pointer:fine){.svc-tile:hover{border-color:var(--solar);background:var(--card-2);transform:translateY(-2px);color:var(--navy)}}
 .svc-tile .sn{font-size:14px;font-weight:700;color:var(--navy)}
 .svc-tile .sd{font-size:12px;color:var(--muted)}
 
@@ -348,9 +348,9 @@ strong{color:var(--navy);font-weight:700}
 .cta-block p{color:rgba(0,0,0,.82);font-size:17px;margin-bottom:26px;position:relative}
 .cta-block .btn{position:relative}
 .cta-block .btn-primary{background:#000;color:var(--solar);box-shadow:0 8px 22px rgba(0,0,0,.22)}
-.cta-block .btn-primary:hover{background:#1a1a1a;color:var(--solar-soft)}
+@media(hover:hover) and (pointer:fine){.cta-block .btn-primary:hover{background:#1a1a1a;color:var(--solar-soft)}}
 .cta-block .btn-secondary{background:rgba(255,255,255,.92);color:#000;border-color:rgba(0,0,0,.15)}
-.cta-block .btn-secondary:hover{background:#fff;color:#000}
+@media(hover:hover) and (pointer:fine){.cta-block .btn-secondary:hover{background:#fff;color:#000}}
 
 /* ===== SILO FOOTER ===== */
 .silo-wrap{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:36px}
@@ -360,7 +360,7 @@ strong{color:var(--navy);font-weight:700}
 .silo-col ul{list-style:none}
 .silo-col li{padding:4px 0}
 .silo-col a{color:var(--text-dim);font-size:13.5px}
-.silo-col a:hover{color:var(--blue)}
+@media(hover:hover) and (pointer:fine){.silo-col a:hover{color:var(--blue)}}
 
 /* ===== FOOTER ===== */
 footer{background:var(--navy);color:#cbd5e1;padding:50px 20px 30px}
@@ -370,12 +370,12 @@ footer{background:var(--navy);color:#cbd5e1;padding:50px 20px 30px}
 .foot-grid p,.foot-grid li{color:#94a3b8;font-size:14px;line-height:1.75}
 .foot-grid ul{list-style:none}
 .foot-grid a{color:#94a3b8}
-.foot-grid a:hover{color:var(--solar)}
+@media(hover:hover) and (pointer:fine){.foot-grid a:hover{color:var(--solar)}}
 .foot-grid strong{color:#fff}
 .foot-bot{border-top:1px solid rgba(255,255,255,.08);padding-top:20px;text-align:center;
   color:#64748b;font-size:12px;max-width:var(--maxw);margin:0 auto}
 .foot-bot a{color:#64748b}
-.foot-bot a:hover{color:var(--solar)}
+@media(hover:hover) and (pointer:fine){.foot-bot a:hover{color:var(--solar)}}
 .foot-logo{height:64px;width:auto;margin-bottom:16px;filter:brightness(1.02)}
 
 /* ===== STICKY PRICING BAR — SPB ticker pattern (matches security camera silo) ===== */
@@ -401,10 +401,10 @@ footer{background:var(--navy);color:#cbd5e1;padding:50px 20px 30px}
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-gray)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 35s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0;transition:background .2s,border-color .2s;cursor:default;text-decoration:none;color:inherit}
-.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}
+@media(hover:hover) and (pointer:fine){.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent);line-height:1.3}
 .spb-chip-mid{font-size:.78rem;font-weight:600;color:var(--spb-gray);line-height:1.3}
 .spb-chip-val{font-size:.85rem;font-weight:800;color:var(--spb-white);line-height:1.3}
@@ -419,13 +419,13 @@ footer{background:var(--navy);color:#cbd5e1;padding:50px 20px 30px}
 .spb-chip--red .spb-chip-tag{color:var(--spb-red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--spb-accent);color:var(--spb-bg);font-family:var(--spb-font);font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}}
 .spb-btn-primary svg{width:15px;height:15px;flex-shrink:0}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--spb-white);font-family:var(--spb-font);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}}
 .spb-btn-secondary svg{width:14px;height:14px;flex-shrink:0;opacity:.7}
 .spb-dismiss{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px;transition:color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}.spb-inner{height:68px}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px;order:1;align-items:center}.spb-chip{padding:8px 12px;gap:8px;border-radius:7px}.spb-chip-tag{font-size:.65rem}.spb-chip-mid{font-size:.72rem}.spb-chip-val{font-size:.78rem}.spb-chip-div{height:20px}.spb-cta{width:100%;padding:0;gap:8px;order:2;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px;font-size:.86rem}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px;font-size:.8rem}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}
@@ -486,8 +486,12 @@ footer{background:var(--navy);color:#cbd5e1;padding:50px 20px 30px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Solar Surveillance Trailer Rental & Sales in The Bronx, NY | Abstract Enterprises Security Systems", "description": "Solar Surveillance Trailer Rental & Sales in The Bronx, NY by Abstract Enterprises Security Systems. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/solar-surveillance-trailer-bronx.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT40S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/solar-surveillance-trailer-bronx.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/solar-surveillance-trailer-bronx", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- TOP BAR (NYC trust strip) -->
 <div class="topbar">
@@ -823,7 +827,7 @@ footer{background:var(--navy);color:#cbd5e1;padding:50px 20px 30px}
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow">Mobile Off-Grid Security · The Bronx</span>
-      <h1>Solar Surveillance <span class="hl">Trailer</span> Rental &amp; Sales in The Bronx, NY</h1>
+      <h1 id="main-content" tabindex="-1">Solar Surveillance <span class="hl">Trailer</span> Rental &amp; Sales in The Bronx, NY</h1>
       <p class="lede">A solar surveillance trailer — also called a mobile solar surveillance trailer, solar CCTV trailer, solar camera trailer, solar surveillance unit, or solar powered surveillance tower — is a self-contained security tower on wheels. Our units combine 4K HD cameras, PTZ optics, night vision, motion detection, intrusion detection, AI detection, and perimeter protection with solar panels, battery backup, 4G LTE cellular connectivity, cloud VMS, strobe lights, loudspeaker deterrence, and remote access from any mobile app or web browser. Rapid deployment, weather resistant, plug and play — deployed across The Bronx for Brookfield's Bankside Mott Haven waterfront development (7 towers / 1,379 units), Fordham Landing South (927 affordable units on Harlem River), River Avenue Apartments II ($225M, Yankee Stadium-adjacent), the Cross Bronx Expressway 5-bridge rehabilitation project (starting 2026), Hunts Point Market perimeter security (largest produce market in the world), the $1.7B Hunts Point Access Improvement Project, 161st Street/Yankee Stadium bus lane construction (2028 completion), Bay Plaza Mall expansion, and vacant lot holding across rezoned parcels from Morrisania to Wakefield.</p>
 
       <div class="cta-row">

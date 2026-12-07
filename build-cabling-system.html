@@ -31,7 +31,7 @@ a{color:inherit;text-decoration:none}
 .nav-logo span{font-weight:800;font-size:.8rem;color:var(--w)}
 .nav-right{display:flex;align-items:center;gap:12px}
 .nav-back{font-size:.72rem;color:var(--g);border:1px solid var(--border);padding:5px 12px;border-radius:6px;transition:all .2s}
-.nav-back:hover{border-color:var(--cyan);color:var(--cyan)}
+@media(hover:hover) and (pointer:fine){.nav-back:hover{border-color:var(--cyan);color:var(--cyan)}}
 .nav-phone{color:var(--accent);font-weight:800;font-size:.82rem}
 
 /* LAYOUT */
@@ -48,7 +48,7 @@ a{color:inherit;text-decoration:none}
 /* CONFIG SECTIONS */
 .config{display:flex;flex-direction:column;gap:16px}
 .cfg{background:var(--s1);border:1px solid var(--border);border-radius:var(--radius);padding:20px;transition:border-color .3s}
-.cfg:hover{border-color:var(--border2)}
+@media(hover:hover) and (pointer:fine){.cfg:hover{border-color:var(--border2)}}
 .cfg-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;gap:8px}
 .cfg-step{font-size:.55rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--g2);background:rgba(255,255,255,.04);padding:3px 9px;border-radius:4px}
 .cfg-title{font-size:.86rem;font-weight:800;color:var(--w);flex:1}
@@ -63,7 +63,7 @@ a{color:inherit;text-decoration:none}
 .drop-unit{font-family:var(--mono);font-size:.75rem;font-weight:700;color:var(--g);width:70px;text-align:right;flex-shrink:0}
 .drop-controls{display:flex;align-items:center;gap:8px;flex-shrink:0}
 .drop-btn{width:34px;height:34px;border-radius:8px;border:1px solid var(--border2);background:var(--s2);color:var(--w);font-size:1rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .15s;font-family:var(--font)}
-.drop-btn:hover{background:var(--cyan);color:var(--bg);border-color:var(--cyan)}
+@media(hover:hover) and (pointer:fine){.drop-btn:hover{background:var(--cyan);color:var(--bg);border-color:var(--cyan)}}
 .drop-btn:disabled{opacity:.25;cursor:not-allowed;background:var(--s2);color:var(--g);border-color:var(--border)}
 .drop-count{font-family:var(--mono);font-size:1.1rem;font-weight:700;color:var(--w);min-width:28px;text-align:center}
 
@@ -117,9 +117,9 @@ a{color:inherit;text-decoration:none}
 .sum-total .sv{font-family:var(--mono);font-size:1.2rem;font-weight:700;color:var(--cyan)}
 .sum-cta{padding:0 20px 18px}
 .sum-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:var(--accent);color:var(--bg);font-family:var(--font);font-size:.88rem;font-weight:800;padding:14px;border-radius:10px;border:none;cursor:pointer;transition:all .2s;margin-bottom:8px}
-.sum-btn:hover{background:var(--accent2);transform:translateY(-1px);box-shadow:0 6px 20px rgba(245,166,35,.3)}
+@media(hover:hover) and (pointer:fine){.sum-btn:hover{background:var(--accent2);transform:translateY(-1px);box-shadow:0 6px 20px rgba(245,166,35,.3)}}
 .sum-call{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;color:var(--w);font-family:var(--font);font-size:.8rem;font-weight:700;padding:11px;border-radius:10px;border:1px solid var(--border2);background:transparent;transition:all .2s}
-.sum-call:hover{border-color:rgba(255,255,255,.2);background:rgba(255,255,255,.04)}
+@media(hover:hover) and (pointer:fine){.sum-call:hover{border-color:rgba(255,255,255,.2);background:rgba(255,255,255,.04)}}
 .sum-trust{padding:10px 20px 14px;border-top:1px solid var(--border)}
 .sum-trust div{font-size:.66rem;color:var(--g);display:flex;align-items:center;gap:5px;padding:2px 0}
 .sum-trust .ck{color:var(--green);font-weight:800;font-size:.58rem}
@@ -149,7 +149,7 @@ a{color:inherit;text-decoration:none}
 .mfield input:focus,.mfield textarea:focus{outline:none;border-color:var(--cyan)}
 .mfield textarea{resize:vertical;min-height:60px}
 .msubmit{width:100%;background:var(--accent);color:var(--bg);font-family:var(--font);font-size:.9rem;font-weight:800;padding:14px;border-radius:10px;border:none;cursor:pointer;margin-top:4px}
-.msubmit:hover{background:var(--accent2)}
+@media(hover:hover) and (pointer:fine){.msubmit:hover{background:var(--accent2)}}
 .msubmit:disabled{opacity:.5;cursor:not-allowed}
 .mclose{position:absolute;top:14px;right:14px;background:none;border:none;color:var(--g);font-size:1.2rem;cursor:pointer}
 .msuccess{text-align:center;padding:20px 0}
@@ -161,8 +161,12 @@ a{color:inherit;text-decoration:none}
 .foot span{font-size:.62rem;color:rgba(255,255,255,.12)}
 </style>
 <link rel="stylesheet" href="/css/mega-nav.css">
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- ═══ MEGA-NAV START ═══ -->
 <link rel="stylesheet" href="/css/mega-nav.css">
@@ -492,7 +496,7 @@ a{color:inherit;text-decoration:none}
 <!-- HERO -->
 <div class="hero-mini">
 <div class="badge">&#x26A1; Quote Builder</div>
-<h1>Build Your <em>Cabling System</em></h1>
+<h1 id="main-content" tabindex="-1">Build Your <em>Cabling System</em></h1>
 <p>Pick your drops, upgrades, and infrastructure. See your total update live. Submit when you're ready.</p>
 </div>
 
@@ -749,11 +753,11 @@ a{color:inherit;text-decoration:none}
 <input type="hidden" name="subject" value="Cabling System Quote — Build Your System">
 <input type="hidden" name="from_name" value="Cabling Configurator">
 <input type="hidden" id="orderData" name="order_details" value="">
-<div class="mfield"><label>Full Name *</label><input type="text" name="name" required placeholder="Your name"></div>
-<div class="mfield"><label>Phone Number *</label><input type="tel" name="phone" required placeholder="(xxx) xxx-xxxx"></div>
-<div class="mfield"><label>Email</label><input type="email" name="email" placeholder="email@example.com"></div>
-<div class="mfield"><label>Job Site Address</label><input type="text" name="address" placeholder="Street address, city, state"></div>
-<div class="mfield"><label>Notes / Timeline</label><textarea name="notes" placeholder="Building type, number of floors, preferred dates..."></textarea></div>
+<div class="mfield"><label>Full Name *</label><input type="text" name="name" required placeholder="Your name" autocomplete="name" aria-label="Your name"></div>
+<div class="mfield"><label>Phone Number *</label><input type="tel" name="phone" required placeholder="(xxx) xxx-xxxx" autocomplete="tel" aria-label="(xxx) xxx-xxxx"></div>
+<div class="mfield"><label>Email</label><input type="email" name="email" placeholder="email@example.com" autocomplete="email" aria-label="email@example.com"></div>
+<div class="mfield"><label>Job Site Address</label><input type="text" name="address" placeholder="Street address, city, state" autocomplete="street-address" aria-label="Street address, city, state"></div>
+<div class="mfield"><label>Notes / Timeline</label><textarea name="notes" placeholder="Building type, number of floors, preferred dates..." aria-label="Building type, number of floors, preferred dates"></textarea></div>
 <label style="display:flex;align-items:flex-start;gap:8px;font-size:.75rem;color:#6b7280;line-height:1.5;cursor:pointer;margin:8px 0"><input type="checkbox" name="sms_consent" value="yes" required style="margin-top:2px;accent-color:#C8102E;flex-shrink:0;width:14px;height:14px">I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label>
 <button type="submit" class="msubmit" id="mBtn">Submit Quote Request &rarr;</button>
 </form>

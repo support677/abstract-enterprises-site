@@ -173,7 +173,7 @@
             background: var(--white);
         }
         a { color: var(--accent); text-decoration: none; }
-        a:hover { color: var(--accent-hover); }
+        @media(hover:hover) and (pointer:fine){a:hover{ color: var(--accent-hover); }}
         img { max-width: 100%; height: auto; display: block; }
 
         .container { max-width: var(--max-width); margin: 0 auto; padding: 0 24px; }
@@ -202,13 +202,13 @@
             border-radius: 6px;
             transition: all 0.2s;
         }
-        .nav-links a:hover { background: rgba(255,255,255,0.1); color: var(--white); }
+        @media(hover:hover) and (pointer:fine){.nav-links a:hover{ background: rgba(255,255,255,0.1); color: var(--white); }}
         .nav-cta {
             background: var(--accent) !important;
             color: var(--white) !important;
             font-weight: 600;
         }
-        .nav-cta:hover { background: var(--accent-hover) !important; }
+        @media(hover:hover) and (pointer:fine){.nav-cta:hover{ background: var(--accent-hover) !important; }}
         .nav-toggle { display: none; background: none; border: none; color: white; font-size: 24px; cursor: pointer; }
 
         /* ========== HERO ========== */
@@ -271,9 +271,9 @@
             cursor: pointer;
         }
         .btn-primary { background: var(--accent); color: var(--white); }
-        .btn-primary:hover { background: var(--accent-hover); color: var(--white); transform: translateY(-1px); }
+        @media(hover:hover) and (pointer:fine){.btn-primary:hover{ background: var(--accent-hover); color: var(--white); transform: translateY(-1px); }}
         .btn-outline { background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,0.3); }
-        .btn-outline:hover { border-color: var(--white); color: var(--white); }
+        @media(hover:hover) and (pointer:fine){.btn-outline:hover{ border-color: var(--white); color: var(--white); }}
 
         /* Hero Form */
         .hero-form-card {
@@ -310,7 +310,7 @@
             cursor: pointer;
             transition: all 0.2s;
         }
-        .form-submit:hover { background: var(--accent-hover); }
+        @media(hover:hover) and (pointer:fine){.form-submit:hover{ background: var(--accent-hover); }}
 
         /* Stats Bar */
         .stats-bar {
@@ -373,7 +373,7 @@
             transition: all 0.2s;
         }
         .section-alt .need-card { background: var(--white); }
-        .need-card:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+        @media(hover:hover) and (pointer:fine){.need-card:hover{ box-shadow: var(--shadow); transform: translateY(-2px); }}
         .need-card h3 { font-size: 17px; margin-bottom: 8px; }
         .need-card p { font-size: 14px; color: var(--text-light); }
 
@@ -392,7 +392,7 @@
             text-align: center;
             transition: all 0.2s;
         }
-        .type-card:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+        @media(hover:hover) and (pointer:fine){.type-card:hover{ box-shadow: var(--shadow); transform: translateY(-2px); }}
         .type-icon { font-size: 36px; margin-bottom: 12px; }
         .type-card h3 { font-size: 17px; margin-bottom: 8px; }
         .type-card p { font-size: 14px; color: var(--text-light); }
@@ -499,7 +499,7 @@
             background: var(--white);
             transition: background 0.2s;
         }
-        .faq-question:hover { background: var(--light-bg); }
+        @media(hover:hover) and (pointer:fine){.faq-question:hover{ background: var(--light-bg); }}
         .faq-toggle { font-size: 20px; color: var(--accent); transition: transform 0.3s; }
         .faq-answer {
             max-height: 0;
@@ -525,7 +525,7 @@
             text-align: center;
             transition: all 0.2s;
         }
-        .coverage-card:hover { border-color: var(--accent); box-shadow: var(--shadow); }
+        @media(hover:hover) and (pointer:fine){.coverage-card:hover{ border-color: var(--accent); box-shadow: var(--shadow); }}
         .coverage-card h4 { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
         .coverage-card p { font-size: 12px; color: var(--text-light); }
         .coverage-card a { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 600; }
@@ -564,7 +564,7 @@
             text-align: center;
             transition: all 0.2s;
         }
-        .service-bottom-card:hover { border-color: var(--accent); }
+        @media(hover:hover) and (pointer:fine){.service-bottom-card:hover{ border-color: var(--accent); }}
         .service-bottom-card .svc-icon { font-size: 28px; margin-bottom: 8px; }
         .service-bottom-card h4 { font-size: 15px; margin-bottom: 4px; }
         .service-bottom-card p { font-size: 12px; color: var(--text-light); }
@@ -590,7 +590,7 @@
             color: var(--text);
             transition: all 0.2s;
         }
-        .silo-links a:hover { border-color: var(--accent); color: var(--accent); }
+        @media(hover:hover) and (pointer:fine){.silo-links a:hover{ border-color: var(--accent); color: var(--accent); }}
 
         /* ========== CTA BANNER ========== */
         .cta-banner {
@@ -602,7 +602,7 @@
         .cta-banner h2 { font-size: 28px; margin-bottom: 8px; }
         .cta-banner p { font-size: 16px; opacity: 0.9; margin-bottom: 24px; }
         .cta-banner .btn { background: var(--white); color: var(--accent); }
-        .cta-banner .btn:hover { background: var(--light-bg); color: var(--accent); }
+        @media(hover:hover) and (pointer:fine){.cta-banner .btn:hover{ background: var(--light-bg); color: var(--accent); }}
 
         /* ========== REVIEWS / WHY US ========== */
         .reviews-grid {
@@ -647,14 +647,14 @@
         }
         .footer-links { display: flex; justify-content: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
         .footer-links a { color: rgba(255,255,255,0.6); font-size: 13px; }
-        .footer-links a:hover { color: var(--white); }
+        @media(hover:hover) and (pointer:fine){.footer-links a:hover{ color: var(--white); }}
 
         /* ========== COMPARISON TABLE ========== */
         .comparison-table { width: 100%; border-collapse: collapse; margin-top: 24px; font-size: 14px; }
         .comparison-table th, .comparison-table td { padding: 14px 16px; text-align: center; border-bottom: 1px solid var(--border); }
         .comparison-table thead th { background: var(--primary); color: var(--white); font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
         .comparison-table tbody td:first-child { text-align: left; font-weight: 600; }
-        .comparison-table tbody tr:hover { background: var(--light-bg); }
+        @media(hover:hover) and (pointer:fine){.comparison-table tbody tr:hover{ background: var(--light-bg); }}
 
         /* ========== RELATED SEARCHES (keyword cloud) ========== */
         .keyword-cloud { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
@@ -697,10 +697,10 @@
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-gray)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 30s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0;transition:background .2s,border-color .2s;cursor:default;text-decoration:none;color:inherit}
-.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}
+@media(hover:hover) and (pointer:fine){.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent);line-height:1.3}
 .spb-chip-mid{font-size:.78rem;font-weight:600;color:var(--spb-gray);line-height:1.3}
 .spb-chip-val{font-size:.85rem;font-weight:800;color:var(--spb-white);line-height:1.3}
@@ -712,13 +712,13 @@
 .spb-chip--red .spb-chip-tag{color:var(--spb-red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--spb-accent);color:var(--spb-bg);font-family:var(--spb-font);font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}}
 .spb-btn-primary svg{width:15px;height:15px;flex-shrink:0}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--spb-white);font-family:var(--spb-font);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}}
 .spb-btn-secondary svg{width:14px;height:14px;flex-shrink:0;opacity:.7}
 .spb-dismiss{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px;transition:color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}.spb-inner{height:68px}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px;order:1;align-items:center}.spb-chip{padding:8px 12px;gap:8px;border-radius:7px}.spb-chip-tag{font-size:.65rem}.spb-chip-mid{font-size:.72rem}.spb-chip-val{font-size:.78rem}.spb-chip-div{height:20px}.spb-cta{width:100%;padding:0;gap:8px;order:2;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px;font-size:.86rem}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px;font-size:.8rem}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}
@@ -729,8 +729,12 @@
 <link rel="stylesheet" href="/css/mega-nav.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Structured Cabling Installation in Melrose | Abstract Enterprises Security Systems", "description": "Structured Cabling Installation by Abstract Enterprises Security Systems in Melrose. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/structured-cabling-installation-melrose-bronx-ny.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT36S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/structured-cabling-installation-melrose-bronx-ny.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-melrose-bronx-ny", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- ========== NAVIGATION ========== -->
 <!-- ═══ MEGA-NAV START ═══ -->
@@ -1062,7 +1066,7 @@
         <div class="hero-grid">
             <div class="hero-text">
                 <div class="hero-label">Bronx, New York</div>
-                <h1>Structured Cabling Installation Melrose, NY</h1>
+                <h1 id="main-content" tabindex="-1">Structured Cabling Installation Melrose, NY</h1>
                 <div class="hero-sub">Structured Cabling · Data Cabling · Network Wiring · Ethernet Installation · Cat6 · Cat6A · Fiber Optic · Low Voltage Contractor · Licensed & Insured</div>
                 <p>Professional structured cabling installation and data cabling services for medical campuses, commercial buildings, warehouses, offices, and residential properties throughout the Bronx — from Fordham Road to Pelham Bay, Mott Haven to Riverdale. Network wiring, ethernet installation, server rack setup, patch panel installation, and fiber optic cabling — designed, installed, tested, certified, and documented by a licensed low voltage contractor. No shortcuts, no spaghetti wiring.</p>
                 <div class="hero-btns">
@@ -1078,15 +1082,15 @@
                     <input type="hidden" name="subject" value="Structured Cabling Bronx - Free Quote Request">
                     <div class="form-group">
                         <label>Full Name *</label>
-                        <input type="text" name="name" required placeholder="Your name">
+                        <input type="text" name="name" required placeholder="Your name" autocomplete="name" aria-label="Your name">
                     </div>
                     <div class="form-group">
                         <label>Phone Number *</label>
-                        <input type="tel" name="phone" required placeholder="(___) ___-____">
+                        <input type="tel" name="phone" required placeholder="(___) ___-____" autocomplete="tel" aria-label="(___) ___-____">
                     </div>
                     <div class="form-group">
                         <label>Service *</label>
-                        <select name="service" required>
+                        <select name="service" required aria-label="Structured Cabling">
                             <option value="Structured Cabling">Structured Cabling</option>
                             <option value="Network Wiring">Network Wiring</option>
                             <option value="Fiber Optic">Fiber Optic</option>
@@ -1098,7 +1102,7 @@
                     </div>
                     <div class="form-group">
                         <label>Message (optional)</label>
-                        <textarea name="message" rows="2" placeholder="Describe your project..."></textarea>
+                        <textarea name="message" rows="2" placeholder="Describe your project..." aria-label="Describe your project"></textarea>
                     </div>
                     <label style="display:flex;align-items:flex-start;gap:8px;font-size:.75rem;color:rgba(255,255,255,.5);line-height:1.5;cursor:pointer;margin:8px 0 4px"><input type="checkbox" name="sms_consent" value="yes" required style="margin-top:2px;accent-color:#C8102E;flex-shrink:0;width:14px;height:14px">I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label>
 <button type="submit" class="form-submit">Send Request →</button>
@@ -1111,7 +1115,7 @@
             <div class="stat"><span class="stat-num">4.6★</span><span class="stat-label">Google Rating</span></div>
             <div class="stat"><span class="stat-num">190</span><span class="stat-label">5-Star Reviews</span></div>
         </div>
-    <div class="hv-box" data-hero-video="/v/hero/structured-cabling-installation-melrose-bronx-ny.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/structured-cabling-installation-melrose-bronx-ny.jpg" alt="Structured Cabling Installation in Melrose - Abstract Enterprises Security Systems video" width="1280" height="720" loading="lazy" style="display:block;width:100%;height:auto"></div>
+    <div class="hv-box" data-hero-video="/v/hero/structured-cabling-installation-melrose-bronx-ny.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/structured-cabling-installation-melrose-bronx-ny.jpg" alt="Structured Cabling Installation in Melrose - Abstract Enterprises Security Systems video" width="1280" height="720" loading="eager" style="display:block;width:100%;height:auto" fetchpriority="high"></div>
 </div>
 </section>
 
@@ -1849,11 +1853,11 @@
                 <form action="/api/contact" method="POST">
                     <input type="hidden" name="access_key" value="88890030-1770-483e-a622-0e054d8e14b1">
                     <input type="hidden" name="subject" value="Structured Cabling Bronx - Bottom Form">
-                    <div class="form-group"><label>Full Name *</label><input type="text" name="name" required placeholder="Your name"></div>
-                    <div class="form-group"><label>Phone Number *</label><input type="tel" name="phone" required placeholder="(___) ___-____"></div>
+                    <div class="form-group"><label>Full Name *</label><input type="text" name="name" required placeholder="Your name" autocomplete="name" aria-label="Your name"></div>
+                    <div class="form-group"><label>Phone Number *</label><input type="tel" name="phone" required placeholder="(___) ___-____" autocomplete="tel" aria-label="(___) ___-____"></div>
                     <div class="form-group"><label>Service Needed *</label>
-                        <select name="service" required>
-                            <option value="">Select a service...</option>
+                        <select name="service" required aria-label="Select a service">
+                            <option value="">Select a service…</option>
                             <option value="Structured Cabling">Structured Cabling</option>
                             <option value="Security Camera Installation">Security Camera Installation</option>
                             <option value="Intercom Installation">Intercom Installation</option>
@@ -1865,7 +1869,7 @@
                             <option value="Other">Other / Not Sure</option>
                         </select>
                     </div>
-                    <div class="form-group"><label>Message (optional)</label><textarea name="message" rows="3" placeholder="Describe your project..."></textarea></div>
+                    <div class="form-group"><label>Message (optional)</label><textarea name="message" rows="3" placeholder="Describe your project..." aria-label="Describe your project"></textarea></div>
                     <label style="display:flex;align-items:flex-start;gap:8px;font-size:.75rem;color:rgba(255,255,255,.5);line-height:1.5;cursor:pointer;margin:8px 0 4px"><input type="checkbox" name="sms_consent" value="yes" required style="margin-top:2px;accent-color:#C8102E;flex-shrink:0;width:14px;height:14px">I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label>
 <button type="submit" class="form-submit">Send Request →</button>
                 </form>

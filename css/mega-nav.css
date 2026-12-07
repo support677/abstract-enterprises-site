@@ -1,3 +1,4 @@
+/* ux-fixes-20261207: hover rules gated for touch */
 /* ═══════════════════════════════════════════════════════════════
    MEGA-NAV v1.0 — Abstract Enterprises Security Systems
    Self-contained. Overrides all page template nav styles.
@@ -216,10 +217,10 @@
   border-radius: 6px;
   transition: background 0.12s, color 0.12s;
 }
-.mn-mega-right a:hover {
+@media(hover:hover) and (pointer:fine){.mn-mega-right a:hover{
   background: var(--mn-hover-bg);
   color: var(--mn-red);
-}
+}}
 
 .mn-area-group {
   font-size: 9px !important;
@@ -251,7 +252,7 @@
   border-radius: 6px;
   transition: background 0.12s;
 }
-.mn-mega-cta a:hover { background: #fef2f2; }
+@media(hover:hover) and (pointer:fine){.mn-mega-cta a:hover{ background: #fef2f2; }}
 .mn-mega-cta .mn-mega-phone {
   font-size: 14px;
   font-weight: 700;
@@ -283,10 +284,10 @@
   border-radius: 6px;
   transition: background 0.12s, color 0.12s;
 }
-.mn-mega--company .mn-mega-col a:hover {
+@media(hover:hover) and (pointer:fine){.mn-mega--company .mn-mega-col a:hover{
   background: var(--mn-hover-bg);
   color: var(--mn-red);
-}
+}}
 
 /* ── Right side CTA button ── */
 .mn-cta-wrap {
@@ -303,9 +304,9 @@
   white-space: nowrap;
   transition: color 0.15s;
 }
-.mn-cta-phone:hover {
+@media(hover:hover) and (pointer:fine){.mn-cta-phone:hover{
   color: var(--mn-red);
-}
+}}
 
 .mn-cta-btn {
   display: inline-flex;
@@ -320,10 +321,10 @@
   white-space: nowrap;
   transition: background 0.15s, transform 0.1s;
 }
-.mn-cta-btn:hover {
+@media(hover:hover) and (pointer:fine){.mn-cta-btn:hover{
   background: var(--mn-red-hover);
   transform: translateY(-1px);
-}
+}}
 
 /* ── Hamburger (mobile) ── */
 .mn-hamburger {
@@ -639,10 +640,10 @@
   margin-right: 6px;
   font-size: 0.95em;
 }
-.mn-link-item[data-mega="repair"] > button:hover {
+@media(hover:hover) and (pointer:fine){.mn-link-item[data-mega="repair"] > button:hover{
   color: #b91c1c !important;
   background: rgba(220, 38, 38, 0.05);
-}
+}}
 .mn-link-item[data-mega="repair"] .mn-rpr-trigger {
   display: flex;
   align-items: center;
@@ -672,7 +673,7 @@
   text-decoration: none;
   display: block;
 }
-.mn-rpr-emergency-cta:hover {
+@media(hover:hover) and (pointer:fine){.mn-rpr-emergency-cta:hover{
   background: linear-gradient(135deg, #b91c1c, #991b1b);
   color: #fff !important;
-}
+}}

@@ -525,7 +525,7 @@ h3{font-size:clamp(1.15rem,2vw,1.4rem);font-weight:600}
 h4{font-size:1.03rem;font-weight:600}
 p{margin:0 0 1.15em}
 a{color:var(--copper-dk);text-decoration:none}
-a:hover{text-decoration:underline}
+@media(hover:hover) and (pointer:fine){a:hover{text-decoration:underline}}
 .container{max-width:1180px;margin:0 auto;padding:0 22px}
 .narrow{max-width:880px;margin:0 auto}
 section{padding:64px 0}
@@ -550,9 +550,9 @@ section{padding:64px 0}
 .hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .btn{display:inline-block;padding:14px 26px;border-radius:10px;font-weight:600;font-size:.97rem;border:1px solid transparent;cursor:pointer}
 .btn-primary{background:var(--copper);color:#fff}
-.btn-primary:hover{background:var(--copper-dk);text-decoration:none}
+@media(hover:hover) and (pointer:fine){.btn-primary:hover{background:var(--copper-dk);text-decoration:none}}
 .btn-outline{border-color:rgba(255,255,255,.3);color:#fff}
-.btn-outline:hover{background:rgba(255,255,255,.08);text-decoration:none}
+@media(hover:hover) and (pointer:fine){.btn-outline:hover{background:rgba(255,255,255,.08);text-decoration:none}}
 .hero-trust{display:flex;gap:20px;flex-wrap:wrap;margin-top:26px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.72rem;color:#93A2B2;letter-spacing:.04em}
 .hero-trust span{display:flex;align-items:center;gap:7px}
 .hero-trust b{color:var(--copper-lt);font-weight:500}
@@ -619,7 +619,7 @@ figcaption{font-size:.79rem;color:#6A7683;margin-top:10px;font-family:'JetBrains
 /* ---------- COVERAGE ---------- */
 .area-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
 .area-links a{font-size:.83rem;padding:7px 14px;border:1px solid var(--line);border-radius:100px;background:#fff;color:var(--body)}
-.area-links a:hover{border-color:var(--copper);color:var(--copper-dk);text-decoration:none}
+@media(hover:hover) and (pointer:fine){.area-links a:hover{border-color:var(--copper);color:var(--copper-dk);text-decoration:none}}
 .sec-dark .area-links a{background:var(--slate-2);border-color:#3A4855;color:#B4C0CD}
 
 /* ---------- FOOTER ---------- */
@@ -637,8 +637,12 @@ figcaption{font-size:.79rem;color:#6A7683;margin-top:10px;font-family:'JetBrains
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Cat6 Installation in the Hudson Valley | Abstract Enterprises Security Systems", "description": "Cat6 Installation by Abstract Enterprises Security Systems in the Hudson Valley. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/cat6-installation-hudson-valley.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT32S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/cat6-installation-hudson-valley.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/cat6-installation-hudson-valley", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 <link rel="stylesheet" href="/css/mega-nav.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -972,7 +976,7 @@ figcaption{font-size:.79rem;color:#6A7683;margin-top:10px;font-family:'JetBrains
     <div class="hero-grid">
       <div class="hero-text">
         <div class="hero-label">Westchester &middot; Rockland &middot; Orange &middot; Putnam &middot; Dutchess &middot; Ulster</div>
-        <h1>Cat6 Installation Hudson Valley</h1>
+        <h1 id="main-content" tabindex="-1">Cat6 Installation Hudson Valley</h1>
         <div class="hero-sub">Cat6 cable installation &middot; data drops &middot; patch panel termination &middot; campus fiber backbone &middot; testing &amp; labeling &middot; licensed &amp; insured</div>
         <p>Cat6 installation for corporate campuses, suburban office, converted industrial buildings, medical, school districts, municipal properties and homes across all six Hudson Valley counties. Each run is carried on proper supported pathway, terminated on components matched to category, tested, identified at both ends, and handed over with a map of the panel.</p>
         <p>Three building eras sit side by side in this region — 1980s office parks, nineteenth-century masonry along the river, and new distribution construction off the interstates — and they cable nothing alike. A great many sites here have more than one building, which makes closet placement and fiber backbone design part of the job rather than an add-on.</p>
@@ -998,19 +1002,19 @@ figcaption{font-size:.79rem;color:#6A7683;margin-top:10px;font-family:'JetBrains
           <input type="hidden" name="landing_page" value="cat6-installation-hudson-valley">
           <div class="form-group">
             <label for="h-name">Full Name *</label>
-            <input type="text" id="h-name" name="name" required placeholder="Your name">
+            <input type="text" id="h-name" name="name" required placeholder="Your name" autocomplete="name">
           </div>
           <div class="form-group">
             <label for="h-phone">Phone Number *</label>
-            <input type="tel" id="h-phone" name="phone" required placeholder="(___) ___-____">
+            <input type="tel" id="h-phone" name="phone" required placeholder="(___) ___-____" autocomplete="tel">
           </div>
           <div class="form-group">
             <label for="h-email">Email *</label>
-            <input type="email" id="h-email" name="email" required placeholder="you@company.com">
+            <input type="email" id="h-email" name="email" required placeholder="you@company.com" autocomplete="email">
           </div>
           <div class="form-group">
             <label for="h-address">Property Address *</label>
-            <input type="text" id="h-address" name="address" required placeholder="Street, city, ZIP">
+            <input type="text" id="h-address" name="address" required placeholder="Street, city, ZIP" autocomplete="street-address">
           </div>
           <div class="form-group">
             <label for="h-area">Service Area *</label>
@@ -1581,19 +1585,19 @@ figcaption{font-size:.79rem;color:#6A7683;margin-top:10px;font-family:'JetBrains
           <input type="hidden" name="landing_page" value="cat6-installation-hudson-valley">
           <div class="form-group">
             <label for="d-name">Full Name *</label>
-            <input type="text" id="d-name" name="name" required placeholder="Your name">
+            <input type="text" id="d-name" name="name" required placeholder="Your name" autocomplete="name">
           </div>
           <div class="form-group">
             <label for="d-phone">Phone Number *</label>
-            <input type="tel" id="d-phone" name="phone" required placeholder="(___) ___-____">
+            <input type="tel" id="d-phone" name="phone" required placeholder="(___) ___-____" autocomplete="tel">
           </div>
           <div class="form-group">
             <label for="d-email">Email *</label>
-            <input type="email" id="d-email" name="email" required placeholder="you@company.com">
+            <input type="email" id="d-email" name="email" required placeholder="you@company.com" autocomplete="email">
           </div>
           <div class="form-group">
             <label for="d-address">Property Address *</label>
-            <input type="text" id="d-address" name="address" required placeholder="Street, city, ZIP">
+            <input type="text" id="d-address" name="address" required placeholder="Street, city, ZIP" autocomplete="street-address">
           </div>
           <div class="form-group">
             <label for="d-area">Service Area *</label>
@@ -1701,10 +1705,10 @@ document.querySelectorAll('.faq-question').forEach(function(btn){
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-gray)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 30s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0;transition:background .2s,border-color .2s;cursor:default;text-decoration:none;color:inherit}
-.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}
+@media(hover:hover) and (pointer:fine){.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent);line-height:1.3}
 .spb-chip-mid{font-size:.78rem;font-weight:600;color:var(--spb-gray);line-height:1.3}
 .spb-chip-val{font-size:.85rem;font-weight:800;color:var(--spb-white);line-height:1.3}
@@ -1716,13 +1720,13 @@ document.querySelectorAll('.faq-question').forEach(function(btn){
 .spb-chip--red .spb-chip-tag{color:var(--spb-red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--spb-accent);color:var(--spb-bg);font-family:var(--spb-font);font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}}
 .spb-btn-primary svg{width:15px;height:15px;flex-shrink:0}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--spb-white);font-family:var(--spb-font);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}}
 .spb-btn-secondary svg{width:14px;height:14px;flex-shrink:0;opacity:.7}
 .spb-dismiss{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px;transition:color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}.spb-inner{height:68px}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px;order:1;align-items:center}.spb-chip{padding:8px 12px;gap:8px;border-radius:7px}.spb-chip-tag{font-size:.65rem}.spb-chip-mid{font-size:.72rem}.spb-chip-val{font-size:.78rem}.spb-chip-div{height:20px}.spb-cta{width:100%;padding:0;gap:8px;order:2;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px;font-size:.86rem}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px;font-size:.8rem}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}

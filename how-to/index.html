@@ -19,10 +19,14 @@
   .card span{display:block;padding:10px 12px;font-weight:800;font-size:14px}
 </style>
 <script src="/js/ph.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <main>
-  <h1>How-to videos</h1>
+  <h1 id="main-content" tabindex="-1">How-to videos</h1>
   <p>Short videos on running your Abstract Enterprises system. Tap one to watch.</p>
   <h2>Cameras</h2>
   <div class="grid">

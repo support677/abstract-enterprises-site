@@ -85,7 +85,7 @@ figcaption{font-size:13px;color:var(--mut);margin-top:6px}
 .stamp{font-size:13px;color:var(--mut);border:1px dashed var(--line);border-radius:8px;padding:12px 14px;margin:18px 0}
 footer.silo{background:var(--soft);border-top:1px solid var(--line);margin-top:44px;padding:30px 0 40px;font-size:14px}
 footer.silo a{color:var(--acc);text-decoration:none}
-footer.silo a:hover{text-decoration:underline}
+@media(hover:hover) and (pointer:fine){footer.silo a:hover{text-decoration:underline}}
 .sticky{position:fixed;left:0;right:0;bottom:0;background:var(--ink);display:flex;z-index:99}
 .sticky a{flex:1;text-align:center;color:#fff;text-decoration:none;padding:13px 6px;font-weight:700;font-size:14px}
 .sticky a+a{border-left:1px solid #2b3742}
@@ -96,8 +96,12 @@ body{padding-bottom:52px}
 <script src="/js/ph.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Network Cable Repair in New York City | Abstract Enterprises Security Systems", "description": "Network Cable Repair by Abstract Enterprises Security Systems in New York City. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/network-cable-repair-nyc.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT31S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/network-cable-repair-nyc.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/network-cable-repair-nyc", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <header class="top">
   <div class="wrap">
@@ -118,7 +122,7 @@ body{padding-bottom:52px}
 </nav>
 
 <!-- 2. H1 -->
-<h1>Network Cable Repair NYC — Same-Day Ethernet, Cat6 &amp; Data Jack Repair in All Five Boroughs</h1>
+<h1 id="main-content" tabindex="-1">Network Cable Repair NYC — Same-Day Ethernet, Cat6 &amp; Data Jack Repair in All Five Boroughs</h1>
 
 <div>
   <span class="badge">Same-Day &amp; Emergency Dispatch</span>
@@ -128,7 +132,7 @@ body{padding-bottom:52px}
 </div>
 
 <!-- 3. INTRO -->
-<p class="lede"><strong>Network cable repair in NYC</strong> means finding the exact fault in a run you cannot see, fixing it without tearing up a finished wall, and proving the repair with a test report. Abstract Enterprises Security Systems is a New York State licensed low-voltage contractor doing <strong>Ethernet cable repair, Cat6 cable repair, network jack repair, patch panel retermination, and network cable testing</strong> across Manhattan, Brooklyn, Queens, the Bronx and Staten Island.</p><div class="hv-box" data-hero-video="/v/hero/network-cable-repair-nyc.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/network-cable-repair-nyc.jpg" alt="Network Cable Repair in New York City - Abstract Enterprises Security Systems video" width="1280" height="720" loading="lazy" style="display:block;width:100%;height:auto"></div>
+<p class="lede"><strong>Network cable repair in NYC</strong> means finding the exact fault in a run you cannot see, fixing it without tearing up a finished wall, and proving the repair with a test report. Abstract Enterprises Security Systems is a New York State licensed low-voltage contractor doing <strong>Ethernet cable repair, Cat6 cable repair, network jack repair, patch panel retermination, and network cable testing</strong> across Manhattan, Brooklyn, Queens, the Bronx and Staten Island.</p><div class="hv-box" data-hero-video="/v/hero/network-cable-repair-nyc.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/network-cable-repair-nyc.jpg" alt="Network Cable Repair in New York City - Abstract Enterprises Security Systems video" width="1280" height="720" loading="eager" style="display:block;width:100%;height:auto" fetchpriority="high"></div>
 
 
 <p>Most calls we take are not "install a new network." They are: a data jack went dead in a Midtown suite, a POS terminal in a Queens restaurant drops mid-shift, a Brooklyn warehouse camera keeps rebooting on PoE, a contractor put a screw through a bundle above a Bronx drop ceiling. Those are repair problems, and they get solved with a tester, a toner and a punch-down tool — not a rewire quote. <strong>Commercial network cable repair</strong> is billed at our specialty service rate of <strong>$195/hr with a three-hour minimum ($585)</strong>, and we bring the diagnostic gear on the first visit so the fault gets located the same day it is reported.</p>
@@ -683,9 +687,9 @@ body{padding-bottom:52px}
   <input type="hidden" name="from_name" value="AESS Website">
   <input type="checkbox" name="botcheck" style="display:none">
   <div class="grid g2">
-    <div><label for="n">Name</label><input id="n" type="text" name="name" required></div>
-    <div><label for="p">Phone</label><input id="p" type="tel" name="phone" required></div>
-    <div><label for="e">Email</label><input id="e" type="email" name="email"></div>
+    <div><label for="n">Name</label><input id="n" type="text" name="name" required autocomplete="name"></div>
+    <div><label for="p">Phone</label><input id="p" type="tel" name="phone" required autocomplete="tel"></div>
+    <div><label for="e">Email</label><input id="e" type="email" name="email" autocomplete="email"></div>
     <div><label for="b">Borough</label>
       <select id="b" name="borough" required>
         <option value="">Select…</option><option>Brooklyn</option><option>Manhattan</option><option>Queens</option><option>Bronx</option><option>Staten Island</option><option>Nassau</option><option>Suffolk</option><option>Hudson Valley</option>

@@ -21,11 +21,15 @@
   .help a{color:var(--sky);font-weight:700;text-decoration:none}
 </style>
 <script src="/js/ph.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <main>
   <span class="tag">MR. PAUL</span>
-  <h1>Fix your camera clock</h1>
+  <h1 id="main-content" tabindex="-1">Fix your camera clock</h1>
   <p>Daylight saving ended, so the recorder is an hour off. Watch this short video, then do the 5 steps at the recorder with the monitor and mouse.</p>
   <video src="fix-recorder-clock.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
   <ol>

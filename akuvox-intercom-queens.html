@@ -146,7 +146,7 @@ h2 {
 }
 
 .hero {
-    min-height:100vh;
+    min-height:100vh;min-height:100svh;
     display:flex;
     align-items:center;
     position:relative;
@@ -305,12 +305,12 @@ h2 {
     min-height:190px
 }
 
-.sc:hover {
+@media(hover:hover) and (pointer:fine){.sc:hover{
     background:var(--d);
     border-color:var(--d);
     transform:translateY(-4px);
     box-shadow:0 12px 40px rgba(0,0,0,.1)
-}
+}}
 
 .sc .si {
     font-size:32px;
@@ -533,10 +533,10 @@ h2 {
     transition:all .3s
 }
 
-.acard:hover {
+@media(hover:hover) and (pointer:fine){.acard:hover{
     transform:translateY(-3px);
     box-shadow:0 8px 30px rgba(0,0,0,.06)
-}
+}}
 
 .acard h3 {
     font-size:.95rem;
@@ -640,10 +640,10 @@ footer {
     white-space:nowrap
 }
 
-.nl:hover {
+@media(hover:hover) and (pointer:fine){.nl:hover{
     background:var(--l);
     color:var(--a)
-}
+}}
 
 .hb {
     display:none;
@@ -723,9 +723,9 @@ footer {
     transition:transform .3s
 }
 
-.wa-float:hover {
+@media(hover:hover) and (pointer:fine){.wa-float:hover{
     transform:scale(1.1)
-}
+}}
 
 @media(max-width:768px) {
     .sw,.sg,.sd {
@@ -845,10 +845,10 @@ footer {
     box-shadow:0 4px 20px rgba(200,16,46,.25)
 }
 
-.qf-submit:hover {
+@media(hover:hover) and (pointer:fine){.qf-submit:hover{
     background:#a00d25;
     transform:translateY(-2px)
-}
+}}
 
 .qf-submit:disabled {
     opacity:.6;
@@ -961,9 +961,9 @@ footer {
     box-shadow:0 4px 16px rgba(200,16,46,.2)
 }
 
-.hf-btn:hover {
+@media(hover:hover) and (pointer:fine){.hf-btn:hover{
     background:#a00d25
-}
+}}
 
 .hf-ok {
     display:none;
@@ -1411,14 +1411,14 @@ footer {
 
 }
 
-.mn-mega-right a:hover  {
+@media(hover:hover) and (pointer:fine){.mn-mega-right a:hover{
     
   background: var(--mn-hover-bg);
     
   color: var(--mn-red);
     
 
-}
+}}
 
 
 .mn-area-group  {
@@ -1483,10 +1483,10 @@ footer {
 
 }
 
-.mn-mega-cta a:hover  {
+@media(hover:hover) and (pointer:fine){.mn-mega-cta a:hover{
      background: #fef2f2;
      
-}
+}}
 
 .mn-mega-cta .mn-mega-phone  {
     
@@ -1551,14 +1551,14 @@ footer {
 
 }
 
-.mn-mega--company .mn-mega-col a:hover  {
+@media(hover:hover) and (pointer:fine){.mn-mega--company .mn-mega-col a:hover{
     
   background: var(--mn-hover-bg);
     
   color: var(--mn-red);
     
 
-}
+}}
 
 
 /* ── Right side CTA button ── */
@@ -1591,12 +1591,12 @@ footer {
 
 }
 
-.mn-cta-phone:hover  {
+@media(hover:hover) and (pointer:fine){.mn-cta-phone:hover{
     
   color: var(--mn-red);
     
 
-}
+}}
 
 
 .mn-cta-btn  {
@@ -1626,14 +1626,14 @@ footer {
 
 }
 
-.mn-cta-btn:hover  {
+@media(hover:hover) and (pointer:fine){.mn-cta-btn:hover{
     
   background: var(--mn-red-hover);
     
   transform: translateY(-1px);
     
 
-}
+}}
 
 
 /* ── Hamburger (mobile) ── */
@@ -2369,14 +2369,14 @@ footer {
 
 }
 
-.mn-link-item[data-mega="repair"] > button:hover  {
+@media(hover:hover) and (pointer:fine){.mn-link-item[data-mega="repair"] > button:hover{
     
   color: #b91c1c !important;
     
   background: rgba(220, 38, 38, 0.05);
     
 
-}
+}}
 
 .mn-link-item[data-mega="repair"] .mn-rpr-trigger  {
     
@@ -2438,14 +2438,14 @@ footer {
 
 }
 
-.mn-rpr-emergency-cta:hover  {
+@media(hover:hover) and (pointer:fine){.mn-rpr-emergency-cta:hover{
     
   background: linear-gradient(135deg, #b91c1c, #991b1b);
     
   color: #fff !important;
     
 
-}
+}}
 
 
 </style><style>
@@ -2728,8 +2728,12 @@ body {
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "How Abstract Enterprises Security Systems Installs Akuvox Intercoms in Queens", "description": "The seven-step process we follow on every Akuvox intercom job in Queens, from the first photos and the $250 survey through programming, resident training and the written closeout.", "totalTime": "P1D", "tool": [{"@type": "HowToTool", "name": "Low-voltage hand tools and a tone probe"}, {"@type": "HowToTool", "name": "PoE switch, cable certifier and network tester"}, {"@type": "HowToTool", "name": "Masonry anchors and door-hardware tools"}, {"@type": "HowToTool", "name": "Ladder and lift access equipment"}, {"@type": "HowToTool", "name": "Laptop for Akuvox panel and monitor programming"}, {"@type": "HowToTool", "name": "Label maker, cable ties and fire-rated cable where required"}], "step": [{"@type": "HowToStep", "position": 1, "name": "Photos, unit count and a door list", "text": "Send photos of each entrance, the apartment count, the door hardware and the room where the network equipment lives. We ask for the managing agent's name and the building's house rules at the same time, so nothing stalls later."}, {"@type": "HowToStep", "position": 2, "name": "A site visit and a written scope", "text": "We walk every door, test the existing wiring and the network path, and write a scope that names the entrance panel, the indoor monitors, the readers, the door release and the cable route. The $250 service call covers this visit and the written scope."}, {"@type": "HowToStep", "position": 3, "name": "Approvals and scheduling", "text": "The scope and our certificate of insurance go to the board, the managing agent or the owner. Once it is approved we book the work, tell residents what to expect and confirm access to any apartment we need."}, {"@type": "HowToStep", "position": 4, "name": "Network and power first", "text": "Before a panel goes on the wall we confirm the switch, the PoE budget, the cable route and the power for the door release. Anything the building's own electrician has to do is identified here, not on installation day."}, {"@type": "HowToStep", "position": 5, "name": "Panel, monitors and readers", "text": "The entrance panel, indoor monitors, handsets and access readers are fitted, wired and mounted, and the door hardware is adjusted so the release works reliably in cold weather."}, {"@type": "HowToStep", "position": 6, "name": "Programming and the directory", "text": "Apartments, names, languages, credentials and call groups are programmed, the SmartPlus account is set up, and the super or manager is shown how to add and remove a resident."}, {"@type": "HowToStep", "position": 7, "name": "Testing, training and closeout", "text": "Every door is tested from the panel, the app and a monitor, residents get a short walkthrough, and the building receives a written closeout with the device list, the account owner and the support number."}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Akuvox Intercom Installation in Queens, NY | Abstract Enterprises Security Systems", "description": "Akuvox Intercom Installation in Queens, NY by Abstract Enterprises Security Systems. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/akuvox-intercom-queens.jpg"], "uploadDate": "2026-12-04T12:00:00-05:00", "duration": "PT41S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/akuvox-intercom-queens.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-queens", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -3067,7 +3071,7 @@ body {
                                         <div class="hbadge">Licensed Low-Voltage Installer &middot; Garden Co-ops, Two-Family Houses, Walk-ups &amp; Storefronts &middot; Astoria to the Rockaways
                                         </div>
                                 </div>
-                                <div class="rv" style="transition-delay:.08s"><h1>Akuvox Intercom<br>Installation in<br><span class="ac">Queens, NY</span></h1>
+                                <div class="rv" style="transition-delay:.08s"><h1 id="main-content" tabindex="-1">Akuvox Intercom<br>Installation in<br><span class="ac">Queens, NY</span></h1>
                                 </div>
                                 <div class="rv" style="transition-delay:.12s">
                                         <p style="font-size:.85rem;font-weight:600;letter-spacing:.06em;color:rgba(17,24,39,.45);margin:16px 0 18px;text-transform:uppercase">Many Doors, Many Languages &middot; Two-Wire Retrofits &middot; Card, PIN, QR &amp; Phone Entry &middot; Work Staged Around Residents
@@ -3100,12 +3104,12 @@ body {
 <input type="checkbox" name="botcheck" style="display:none">
 
                                                 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-                                                        <input type="text" name="name" placeholder="Full Name *" required style="padding:11px 12px;font-size:.84rem">
-                                                        <input type="tel" name="phone" placeholder="Phone *" required style="padding:11px 12px;font-size:.84rem">
+                                                        <input type="text" name="name" placeholder="Full Name *" required style="padding:11px 12px;font-size:.84rem" autocomplete="name" aria-label="Full Name">
+                                                        <input type="tel" name="phone" placeholder="Phone *" required style="padding:11px 12px;font-size:.84rem" autocomplete="tel" aria-label="Phone">
                                                 </div>
                                                 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-                                                        <input type="email" name="email" placeholder="Email" style="padding:11px 12px;font-size:.84rem">
-                                                        <select name="building_type" required style="padding:11px 12px;font-size:.84rem">
+                                                        <input type="email" name="email" placeholder="Email" style="padding:11px 12px;font-size:.84rem" autocomplete="email" aria-label="Email">
+                                                        <select name="building_type" required style="padding:11px 12px;font-size:.84rem" aria-label="Your building">
                                                         <option value="" disabled selected>Your building *</option>
                                                         <option>Garden apartment co-op or village</option>
                                                         <option>Two-family or attached house</option>
@@ -3115,7 +3119,7 @@ body {
                                                         <option>New development or gut renovation</option>
                                                         </select>
                                                 </div>
-                                                <select name="service" required style="padding:11px 12px;font-size:.84rem">
+                                                <select name="service" required style="padding:11px 12px;font-size:.84rem" aria-label="What do you need?">
                                                 <option value="" disabled selected>What do you need? *</option>
                                                 <option value="Akuvox installation">Install an Akuvox system</option>
                                                 <option value="Akuvox replacement">Replace an old buzzer or intercom panel</option>
@@ -3126,7 +3130,7 @@ body {
                                                 <option value="Akuvox maintenance">Maintenance or a service agreement</option>
                                                 <option value="Other">Something else</option>
                                                 </select>
-                                                <textarea name="message" placeholder="Your building or nearest cross street, how many entrances and apartments, what is on the door now, and whether the board or managing agent has already been asked." rows="3" style="padding:11px 12px;font-size:.84rem;resize:vertical"></textarea>
+                                                <textarea name="message" placeholder="Your building or nearest cross street, how many entrances and apartments, what is on the door now, and whether the board or managing agent has already been asked." rows="3" style="padding:11px 12px;font-size:.84rem;resize:vertical" aria-label="Your building or nearest cross street, how many entrances and apartments, what is on the door now, and whether the board or managing agent has already been asked"></textarea>
                                                 <label style="display:flex;align-items:flex-start;gap:8px;font-size:.72rem;color:#6b7280;line-height:1.5;cursor:pointer;margin-top:2px">
                                                 <input type="checkbox" name="sms_consent" value="yes" required style="margin-top:2px;accent-color:#C8102E;flex-shrink:0;width:14px;height:14px">I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label>
                                                 <button type="submit" class="hf-btn" id="hf-btn" style="padding:12px;font-size:.9rem">Send Request &rarr;</button>
@@ -3676,17 +3680,17 @@ body {
                                         <div class="qf-row">
                                                 <div class="qf-field">
                                                         <label for="qf-name">Full Name *</label>
-                                                        <input id="qf-name" type="text" name="name" placeholder="Your name" required>
+                                                        <input id="qf-name" type="text" name="name" placeholder="Your name" required autocomplete="name">
                                                 </div>
                                                 <div class="qf-field">
                                                         <label for="qf-phone">Phone Number *</label>
-                                                        <input id="qf-phone" type="tel" name="phone" placeholder="Best number to reach you" required>
+                                                        <input id="qf-phone" type="tel" name="phone" placeholder="Best number to reach you" required autocomplete="tel">
                                                 </div>
                                         </div>
                                         <div class="qf-row">
                                                 <div class="qf-field">
                                                         <label for="qf-email">Email Address</label>
-                                                        <input id="qf-email" type="email" name="email" placeholder="you@example.com">
+                                                        <input id="qf-email" type="email" name="email" placeholder="you@example.com" autocomplete="email">
                                                 </div>
                                                 <div class="qf-field">
                                                         <label for="qf-service">Service Needed *</label>

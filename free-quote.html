@@ -11,7 +11,7 @@
 <style>
 :root{--a:#C8102E;--d:#111827;--bg:#0a0c12;--border:rgba(255,255,255,.08);--f:'Plus Jakarta Sans',sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:var(--f);background:var(--bg);color:#fff;min-height:100vh;-webkit-font-smoothing:antialiased}
+body{font-family:var(--f);background:var(--bg);color:#fff;min-height:100vh;min-height:100svh;-webkit-font-smoothing:antialiased}
 .nav{position:sticky;top:0;z-index:100;background:rgba(10,12,18,.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 24px}
 .nav-inner{max-width:1000px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;height:64px}
 .nav img{height:48px;width:auto;border-radius:8px;background:#fff;padding:4px 6px}
@@ -42,18 +42,18 @@ body{font-family:var(--f);background:var(--bg);color:#fff;min-height:100vh;-webk
 .opts-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media(max-width:500px){.opts-grid{grid-template-columns:1fr}}
 .opt{background:rgba(255,255,255,.04);border:1.5px solid rgba(255,255,255,.08);border-radius:12px;padding:14px 18px;cursor:pointer;display:flex;align-items:center;gap:12px;transition:all .2s;-webkit-tap-highlight-color:transparent;font-family:var(--f)}
-.opt:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.15)}
+@media(hover:hover) and (pointer:fine){.opt:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.15)}}
 .opt.selected{background:rgba(200,16,46,.12);border-color:var(--a)}
 .opt-icon{font-size:20px;flex-shrink:0;width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center}
 .opt.selected .opt-icon{background:rgba(200,16,46,.2)}
 .opt-text{font-size:.88rem;font-weight:600;color:rgba(255,255,255,.85)}.opt.selected .opt-text{color:#fff}
 .step-nav{display:flex;justify-content:space-between;align-items:center;margin-top:24px;gap:10px}
-.btn-back{background:none;border:none;cursor:pointer;font-family:var(--f);font-size:.82rem;font-weight:700;color:rgba(255,255,255,.35);padding:8px 0;transition:color .2s}.btn-back:hover{color:#fff}
-.btn-next{background:var(--a);color:#fff;font-family:var(--f);font-weight:700;font-size:.9rem;padding:12px 28px;border-radius:10px;border:none;cursor:pointer;transition:background .2s;box-shadow:0 4px 16px rgba(200,16,46,.3)}.btn-next:hover{background:#a00d25}
+.btn-back{background:none;border:none;cursor:pointer;font-family:var(--f);font-size:.82rem;font-weight:700;color:rgba(255,255,255,.35);padding:8px 0;transition:color .2s}@media(hover:hover) and (pointer:fine){.btn-back:hover{color:#fff}}
+.btn-next{background:var(--a);color:#fff;font-family:var(--f);font-weight:700;font-size:.9rem;padding:12px 28px;border-radius:10px;border:none;cursor:pointer;transition:background .2s;box-shadow:0 4px 16px rgba(200,16,46,.3)}@media(hover:hover) and (pointer:fine){.btn-next:hover{background:#a00d25}}
 .field{width:100%;background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 16px;font-family:var(--f);font-size:.92rem;font-weight:500;color:#fff;outline:none;transition:border-color .2s,box-shadow .2s;margin-bottom:10px}
 .field:focus{border-color:var(--a);box-shadow:0 0 0 3px rgba(200,16,46,.15)}.field::placeholder{color:rgba(255,255,255,.25)}
 textarea.field{min-height:90px;resize:vertical}
-.btn-submit{width:100%;background:var(--a);color:#fff;font-family:var(--f);font-weight:800;font-size:1.05rem;padding:16px;border-radius:12px;border:none;cursor:pointer;transition:background .2s;box-shadow:0 6px 24px rgba(200,16,46,.3);margin-top:12px}.btn-submit:hover{background:#a00d25}.btn-submit:disabled{opacity:.5;cursor:not-allowed}
+.btn-submit{width:100%;background:var(--a);color:#fff;font-family:var(--f);font-weight:800;font-size:1.05rem;padding:16px;border-radius:12px;border:none;cursor:pointer;transition:background .2s;box-shadow:0 6px 24px rgba(200,16,46,.3);margin-top:12px}@media(hover:hover) and (pointer:fine){.btn-submit:hover{background:#a00d25}}.btn-submit:disabled{opacity:.5;cursor:not-allowed}
 .recap{background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:12px;padding:14px 18px;margin-bottom:16px;display:none}.recap.show{display:block}
 .recap-row{display:flex;justify-content:space-between;padding:4px 0;font-size:.8rem}.recap-label{color:rgba(255,255,255,.35)}.recap-val{color:rgba(255,255,255,.7);font-weight:600;text-align:right;max-width:60%}
 .success{display:none;text-align:center;padding:60px 28px}.success.show{display:block}
@@ -82,10 +82,10 @@ textarea.field{min-height:90px;resize:vertical}
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-gray)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 30s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0;transition:background .2s,border-color .2s;cursor:default;text-decoration:none;color:inherit}
-.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}
+@media(hover:hover) and (pointer:fine){.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent);line-height:1.3}
 .spb-chip-mid{font-size:.78rem;font-weight:600;color:var(--spb-gray);line-height:1.3}
 .spb-chip-val{font-size:.85rem;font-weight:800;color:var(--spb-white);line-height:1.3}
@@ -97,20 +97,24 @@ textarea.field{min-height:90px;resize:vertical}
 .spb-chip--red .spb-chip-tag{color:var(--spb-red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--spb-accent);color:var(--spb-bg);font-family:var(--spb-font);font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}}
 .spb-btn-primary svg{width:15px;height:15px;flex-shrink:0}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--spb-white);font-family:var(--spb-font);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}}
 .spb-btn-secondary svg{width:14px;height:14px;flex-shrink:0;opacity:.7}
 .spb-dismiss{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px;transition:color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}.spb-inner{height:68px}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px;order:1;align-items:center}.spb-chip{padding:8px 12px;gap:8px;border-radius:7px}.spb-chip-tag{font-size:.65rem}.spb-chip-mid{font-size:.72rem}.spb-chip-val{font-size:.78rem}.spb-chip-div{height:20px}.spb-cta{width:100%;padding:0;gap:8px;order:2;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px;font-size:.86rem}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px;font-size:.8rem}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}
 </style>
 <link rel="stylesheet" href="/css/mega-nav.css">
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 <link rel="stylesheet" href="/css/mega-nav.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -436,7 +440,7 @@ textarea.field{min-height:90px;resize:vertical}
 <div class="wrap">
 <div class="intro">
 <div class="eyebrow">NYC &amp; SURROUNDING COUNTIES</div>
-<h1>Get a <span>Free Quote</span></h1>
+<h1 id="main-content" tabindex="-1">Get a <span>Free Quote</span></h1>
 <p>Tell us about your project and we'll get back to you within the hour with a custom quote. No obligation, no pressure.</p>
 <div class="trust-row"><span class="trust-item">🔒 Licensed &amp; Insured</span><span class="trust-item">⭐ 4.6 Google Rating</span><span class="trust-item">💰 No Monthly Fees</span></div>
 </div>
@@ -518,7 +522,7 @@ textarea.field{min-height:90px;resize:vertical}
 <div class="step" data-step="6" id="step6">
 <p class="step-q">Tell us about your project</p>
 <p class="step-hint">Any details help — skip if you're not sure yet</p>
-<textarea class="field" id="fNotes" placeholder="Anything else we should know..."></textarea>
+<textarea class="field" id="fNotes" placeholder="Anything else we should know..." aria-label="Anything else we should know"></textarea>
 <div class="step-nav"><button class="btn-back" onclick="goBack()">← Back</button><button class="btn-next" onclick="goNext()">Continue →</button></div></div>
 
 <!-- STEP 7: Contact -->
@@ -526,10 +530,10 @@ textarea.field{min-height:90px;resize:vertical}
 <p class="step-q">Where should we send your quote?</p>
 <p class="step-hint">We'll follow up same day — usually within a few hours</p>
 <div class="recap" id="recap"></div>
-<input class="field" type="text" placeholder="Full Name *" id="fName">
-<input class="field" type="tel" placeholder="Phone Number *" id="fPhone">
-<input class="field" type="email" placeholder="Email Address (optional)" id="fEmail">
-<input class="field" type="text" placeholder="Property Address (optional)" id="fAddr">
+<input class="field" type="text" placeholder="Full Name *" id="fName" autocomplete="name" aria-label="Full Name">
+<input class="field" type="tel" placeholder="Phone Number *" id="fPhone" aria-label="Phone Number">
+<input class="field" type="email" placeholder="Email Address (optional)" id="fEmail" autocomplete="email" aria-label="Email Address (optional)">
+<input class="field" type="text" placeholder="Property Address (optional)" id="fAddr" aria-label="Property Address (optional)">
 <div class="step-nav"><button class="btn-back" onclick="goBack()">← Back</button></div>
 <label style="display:flex;align-items:flex-start;gap:8px;font-size:.78rem;color:rgba(255,255,255,.5);line-height:1.5;cursor:pointer;margin-top:8px"><input type="checkbox" id="smsConsent" style="margin-top:2px;accent-color:#C8102E;flex-shrink:0;width:15px;height:15px">I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label>
 <button class="btn-submit" id="submitBtn" onclick="submitForm()">Get My Free Quote →</button>

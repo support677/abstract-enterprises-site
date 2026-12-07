@@ -64,12 +64,12 @@ a{color:inherit;text-decoration:none}
 .hero-sub{font-size:1.05rem;color:var(--g);max-width:680px;margin:0 auto 28px;line-height:1.7}
 .hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px}
 .btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#1a1208;padding:14px 28px;border-radius:50px;font-weight:800;font-size:.95rem;transition:transform .2s}
-.btn-primary:hover{transform:translateY(-2px);background:var(--accent2)}
+@media(hover:hover) and (pointer:fine){.btn-primary:hover{transform:translateY(-2px);background:var(--accent2)}}
 .btn-ghost{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--accent);border:1px solid var(--accent);padding:14px 28px;border-radius:50px;font-weight:700;font-size:.95rem}
 
 .bread{display:flex;justify-content:center;gap:8px;font-size:.78rem;margin-bottom:12px;flex-wrap:wrap}
 .bread a{color:var(--g)}
-.bread a:hover{color:var(--accent)}
+@media(hover:hover) and (pointer:fine){.bread a:hover{color:var(--accent)}}
 .bread span{color:rgba(255,255,255,.2)}
 
 .section{max-width:1180px;margin:0 auto;padding:50px 24px}
@@ -80,7 +80,7 @@ a{color:inherit;text-decoration:none}
 
 .tier-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
 .tier-card{background:var(--d2);border:1px solid var(--b);border-radius:16px;padding:30px 26px;position:relative;transition:transform .2s,border-color .2s;display:flex;flex-direction:column}
-.tier-card:hover{transform:translateY(-3px);border-color:rgba(245,166,35,.25)}
+@media(hover:hover) and (pointer:fine){.tier-card:hover{transform:translateY(-3px);border-color:rgba(245,166,35,.25)}}
 .tier-card.featured{border-color:var(--accent);box-shadow:0 0 40px rgba(245,166,35,.12)}
 .tier-card.featured::before{content:"⭐ MOST POPULAR";position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--accent);color:#1a1208;font-size:.65rem;font-weight:800;letter-spacing:.08em;padding:5px 14px;border-radius:50px}
 .tier-tag{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
@@ -94,7 +94,7 @@ a{color:inherit;text-decoration:none}
 .tier-features li{padding:8px 0;font-size:.88rem;color:var(--g);display:flex;align-items:flex-start;gap:8px;border-bottom:1px solid rgba(255,255,255,.04)}
 .tier-features li::before{content:"✓";color:var(--green);font-weight:800;flex-shrink:0}
 .tier-cta{margin-top:14px;display:block;text-align:center;background:rgba(245,166,35,.12);color:var(--accent);padding:12px;border-radius:10px;font-weight:700;font-size:.88rem;transition:background .2s}
-.tier-cta:hover{background:rgba(245,166,35,.22)}
+@media(hover:hover) and (pointer:fine){.tier-cta:hover{background:rgba(245,166,35,.22)}}
 .tier-card.featured .tier-cta{background:var(--accent);color:#1a1208}
 
 .buy-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
@@ -133,7 +133,7 @@ footer a{color:var(--accent)}
 @keyframes spb-pulse{0%,100%{opacity:1}50%{opacity:.5}}
 .spb-ticker{flex:1;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%)}
 .spb-track{display:flex;gap:12px;animation:spb-scroll 60s linear infinite;width:max-content}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spb-scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid var(--spb-border);padding:10px 14px;border-radius:8px;flex-shrink:0;color:var(--spb-white);font-size:.82rem;font-weight:600;white-space:nowrap}
 .spb-chip-tag{font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent)}
@@ -146,11 +146,11 @@ footer a{color:var(--accent)}
 .spb-chip--red{background:rgba(239,68,68,.06);border-color:rgba(239,68,68,.2)}
 .spb-cta{display:flex;gap:8px;flex-shrink:0}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:6px;background:var(--spb-accent);color:#1a1208;padding:10px 16px;border-radius:8px;font-weight:800;font-size:.84rem}
-.spb-btn-primary:hover{background:var(--spb-accent-h)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h)}}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);color:var(--spb-white);padding:10px 16px;border-radius:8px;font-weight:700;font-size:.82rem;border:1px solid var(--spb-border)}
 .spb-btn-primary svg,.spb-btn-secondary svg{width:14px;height:14px;stroke:currentColor}
 .spb-dismiss{background:transparent;border:none;color:var(--spb-gray);cursor:pointer;padding:6px;border-radius:6px;flex-shrink:0;display:flex;align-items:center;justify-content:center}
-.spb-dismiss:hover{color:var(--spb-white);background:rgba(255,255,255,.04)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:var(--spb-white);background:rgba(255,255,255,.04)}}
 .spb-dismiss svg{width:18px;height:18px}
 @media(max-width:780px){.spb-inner{flex-wrap:wrap;padding:10px 12px;gap:8px}.spb-label{order:1;width:auto}.spb-ticker{order:3;width:100%}.spb-track{animation-duration:50s}.spb-cta{order:2;flex:1;justify-content:flex-end}.spb-btn-primary,.spb-btn-secondary{padding:9px 12px;font-size:.78rem}.spb-dismiss{order:2;position:absolute;top:6px;right:8px}}
 
@@ -165,9 +165,9 @@ h1 .hl{color:var(--accent)}
 .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:50px;font-weight:800;font-size:.95rem;transition:transform .2s}
 .btn-primary{background:var(--solar);color:#000;box-shadow:0 8px 22px rgba(245,158,11,.3)}
-.btn-primary:hover{transform:translateY(-2px);background:var(--solar-soft)}
+@media(hover:hover) and (pointer:fine){.btn-primary:hover{transform:translateY(-2px);background:var(--solar-soft)}}
 .btn-secondary{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25)}
-.btn-secondary:hover{background:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.btn-secondary:hover{background:rgba(255,255,255,.2)}}
 .trust-row{display:flex;gap:24px;flex-wrap:wrap;align-items:center;margin-top:16px}
 .trust-item{display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,.75)}
 .trust-dot{width:6px;height:6px;border-radius:50%;background:var(--success);box-shadow:0 0 10px rgba(16,185,129,.6)}
@@ -179,8 +179,12 @@ h1 .hl{color:var(--accent)}
 <script src="/js/ph.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Solar Surveillance Trailer in the Bronx | Abstract Enterprises Security Systems", "description": "Solar Surveillance Trailer by Abstract Enterprises Security Systems in the Bronx. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/solar-surveillance-trailer-pricing-bronx.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT29S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/solar-surveillance-trailer-pricing-bronx.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/solar-surveillance-trailer-pricing-bronx", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <div class="topbar">
   📞 <a href="tel:+16464900629">(646) 490-0629</a> · Hudson Valley · Bronx GBP — 460 E Fordham Rd · NYS Lic. #12000287431
@@ -190,7 +194,7 @@ h1 .hl{color:var(--accent)}
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow">☀ Solar Surveillance Trailer Pricing · Bronx NY</span>
-      <h1>Solar Surveillance Trailer <span class="hl">Pricing</span> for Bronx, NY</h1>
+      <h1 id="main-content" tabindex="-1">Solar Surveillance Trailer <span class="hl">Pricing</span> for Bronx, NY</h1>
       <p class="lede">Transparent pricing for Mott Haven, Hunts Point, Port Morris, Melrose, Morrisania, South Bronx, Concourse, Highbridge, Kingsbridge, Riverdale, Fordham, Belmont, Tremont, West Farms, Soundview, Throgs Neck, Co-op City, Pelham Bay, City Island, Williamsbridge, Wakefield, Pelham Gardens, Norwood, and Mosholu. Rent month-to-month from <strong style="color:#fff">$2,750/mo</strong> or buy a permanent installed solar tower from <strong style="color:#fff">$46,200</strong>. Same-day deploy from our Bronx GBP at 460 E Fordham Rd. NYS-licensed, 4.7★ across 180+ Bronx GBP reviews.</p>
 
       <div class="cta-row">

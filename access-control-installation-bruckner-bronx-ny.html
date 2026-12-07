@@ -24,7 +24,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .lbt{font-size:.75rem;color:var(--a);letter-spacing:2.5px;font-weight:700;text-transform:uppercase}
 .bt{font-size:1.02rem;line-height:1.8;color:var(--g);max-width:760px;margin-bottom:20px}
 .bd{color:var(--d);font-weight:700}
-.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:#fff;padding-top:80px}
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;background:#fff;padding-top:80px}
 .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
 .hero-img{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
 .hero-img img{max-width:400px;width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 72%);mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 72%)}
@@ -43,7 +43,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .ctag{background:#fff;border:1px solid var(--b);border-radius:100px;padding:8px 16px;font-size:.8rem;color:#4b5563;font-weight:500}
 .sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .sc{background:#fff;border:1px solid var(--b);border-radius:14px;padding:30px 24px;transition:all .35s;cursor:default;min-height:190px}
-.sc:hover{background:var(--d);border-color:var(--d);transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.1)}
+@media(hover:hover) and (pointer:fine){.sc:hover{background:var(--d);border-color:var(--d);transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.1)}}
 .sc .si{font-size:32px;margin-bottom:14px}.sc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px;transition:color .3s}
 .sc p{font-size:.87rem;line-height:1.65;color:var(--g);transition:color .3s}
 .sc:hover h3{color:#fff}.sc:hover p{color:rgba(255,255,255,.7)}
@@ -77,7 +77,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .wi{font-size:26px;flex-shrink:0;margin-top:2px}.wt{font-weight:700;font-size:.95rem;margin-bottom:6px}.wd{font-size:.86rem;color:var(--g);line-height:1.65}
 .agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
 .acard{background:#fff;border:1px solid var(--b);border-radius:14px;padding:20px;transition:all .3s}
-.acard:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.06)}
+@media(hover:hover) and (pointer:fine){.acard:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.06)}}
 .acard h3{font-size:.95rem;font-weight:700;margin-bottom:4px}.acard p{font-size:.82rem;color:var(--g);line-height:1.5}
 .acard a{display:inline-block;margin-top:8px;color:var(--a);font-weight:700;font-size:.82rem;text-decoration:none}
 .rv{opacity:0;transform:translateY(32px);transition:opacity .65s ease,transform .65s ease}.rv.vis{opacity:1;transform:translateY(0)}
@@ -92,7 +92,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 
 .nm{display:flex;align-items:center;gap:6px;flex-wrap:nowrap}
 .nl{font-size:.72rem;font-weight:600;color:var(--d);text-decoration:none;padding:6px 8px;border-radius:6px;transition:all .2s;white-space:nowrap}
-.nl:hover{background:var(--l);color:var(--a)}
+@media(hover:hover) and (pointer:fine){.nl:hover{background:var(--l);color:var(--a)}}
 .hb{display:none;background:none;border:1px solid var(--b);border-radius:8px;font-size:20px;padding:6px 10px;cursor:pointer;color:var(--d)}
 @media(max-width:1100px){.nl{font-size:.68rem;padding:5px 5px}}
 @media(max-width:900px){
@@ -104,7 +104,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 }
 
 .wa-float{position:fixed;bottom:24px;right:24px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:999;transition:transform .3s}
-.wa-float:hover{transform:scale(1.1)}
+@media(hover:hover) and (pointer:fine){.wa-float:hover{transform:scale(1.1)}}
 @media(max-width:768px){.wa-float{bottom:16px;right:16px;width:54px;height:54px}}
 /* Quick Contact Form */
 .qf-section{padding:100px 0;background:var(--l)}
@@ -119,7 +119,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .qf-field textarea{resize:vertical;min-height:80px}
 .qf-field select{cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
 .qf-submit{font-family:var(--f);display:inline-block;background:var(--a);color:#fff;font-weight:700;font-size:1rem;padding:16px 40px;border-radius:10px;border:none;cursor:pointer;transition:background .2s,transform .2s;box-shadow:0 4px 20px rgba(200,16,46,.25)}
-.qf-submit:hover{background:#a00d25;transform:translateY(-2px)}
+@media(hover:hover) and (pointer:fine){.qf-submit:hover{background:#a00d25;transform:translateY(-2px)}}
 .qf-submit:disabled{opacity:.6;cursor:not-allowed;transform:none}
 .qf-success{display:none;text-align:center;padding:40px 20px}
 .qf-success.show{display:block}
@@ -135,7 +135,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .hf-form input:focus,.hf-form select:focus,.hf-form textarea:focus{border-color:var(--a);box-shadow:0 0 0 3px rgba(200,16,46,.08)}
 .hf-form select{cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:36px}
 .hf-btn{font-family:var(--f);width:100%;background:var(--a);color:#fff;font-weight:700;font-size:.95rem;padding:14px;border-radius:10px;border:none;cursor:pointer;transition:background .2s;box-shadow:0 4px 16px rgba(200,16,46,.2)}
-.hf-btn:hover{background:#a00d25}
+@media(hover:hover) and (pointer:fine){.hf-btn:hover{background:#a00d25}}
 .hf-ok{display:none;padding:32px 24px;text-align:center}
 .hf-ok.show{display:block}
 @media(max-width:900px){.hf-card{display:none!important}}
@@ -163,10 +163,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-gray)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 30s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0;transition:background .2s,border-color .2s;cursor:default;text-decoration:none;color:inherit}
-.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}
+@media(hover:hover) and (pointer:fine){.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent);line-height:1.3}
 .spb-chip-mid{font-size:.78rem;font-weight:600;color:var(--spb-gray);line-height:1.3}
 .spb-chip-val{font-size:.85rem;font-weight:800;color:var(--spb-white);line-height:1.3}
@@ -178,13 +178,13 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .spb-chip--red .spb-chip-tag{color:var(--spb-red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--spb-accent);color:var(--spb-bg);font-family:var(--spb-font);font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}}
 .spb-btn-primary svg{width:15px;height:15px;flex-shrink:0}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--spb-white);font-family:var(--spb-font);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}}
 .spb-btn-secondary svg{width:14px;height:14px;flex-shrink:0;opacity:.7}
 .spb-dismiss{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px;transition:color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}.spb-inner{height:68px}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px;order:1;align-items:center}.spb-chip{padding:8px 12px;gap:8px;border-radius:7px}.spb-chip-tag{font-size:.65rem}.spb-chip-mid{font-size:.72rem}.spb-chip-val{font-size:.78rem}.spb-chip-div{height:20px}.spb-cta{width:100%;padding:0;gap:8px;order:2;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px;font-size:.86rem}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px;font-size:.8rem}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}
@@ -206,8 +206,12 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Access Control Installation in Bruckner | Abstract Enterprises Security Systems", "description": "Access Control Installation by Abstract Enterprises Security Systems in Bruckner. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/access-control-installation-bruckner-bronx-ny.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT36S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/access-control-installation-bruckner-bronx-ny.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/access-control-installation-bruckner-bronx-ny", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 <link rel="stylesheet" href="/css/mega-nav.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -539,7 +543,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <div style="background:rgba(245,179,28,0.95);color:#0b1733;padding:8px 16px;border-radius:24px;font-size:14px;font-weight:600">⚡ Same-Day Bruckner Corridor</div>
 <div style="background:rgba(255,255,255,0.1);padding:8px 16px;border-radius:24px;font-size:14px">🏛️ Henry Bruckner BP 1918-1933 Heritage</div>
 </div>
-<h1 style="font-size:48px;font-weight:800;margin:0 0 24px;line-height:1.1">Access Control Installation along the <span style="color:#f5b31c">Bruckner Corridor</span></h1>
+<h1 style="font-size:48px;font-weight:800;margin:0 0 24px;line-height:1.1" id="main-content" tabindex="-1">Access Control Installation along the <span style="color:#f5b31c">Bruckner Corridor</span></h1>
 <p style="font-size:19px;line-height:1.6;max-width:900px;margin-bottom:32px;opacity:0.95">Professional access control installation along the Bruckner corridor — the major commercial / industrial / residential corridor that runs along <strong>BRUCKNER BOULEVARD</strong> and <strong>BRUCKNER EXPRESSWAY</strong> through the south + east Bronx. UNIQUE namesake heritage: <strong>HENRY BRUCKNER (1871-1942)</strong> was a Bronx-born US CONGRESSMAN (1913-1917) and BRONX BOROUGH PRESIDENT (1918-1933) — a 33-year political career. Henry Bruckner was BORN IN THE BRONX on June 17, 1871, at 410 East 161st Street. He attended NYC public schools and at age 19 took a job designing silver for the <strong>GORHAM MANUFACTURING COMPANY</strong> in Providence, Rhode Island. UNIQUE Bruckner Brothers Beverages: in 1892, Henry returned to the Bronx and helped develop <strong>BRUCKNER BROTHERS BEVERAGES</strong> at 410-412 East 161st Street — would become NYC'S LARGEST SODA WATER BOTTLER. Successors to STEPHEN GARLAND. The company registered the <strong>U-NO-US TRADEMARK</strong> in 1921 (used since 1896) — a non-alcoholic, non-cereal maltless beverage that was their big seller during PROHIBITION. UNIQUE political career: state assemblyman 1901; <strong>COMMISSIONER OF PUBLIC WORKS</strong> Borough of the Bronx 1902-1905; <strong>U.S. CONGRESS</strong> 22nd District 1913-1917 (CHAIRMAN, Committee on Railways and Canals); <strong>BRONX BOROUGH PRESIDENT 1918-1933</strong> (FOUR TERMS, 15 years). In 1916, <strong>PRESIDENT WILSON OFFERED THE POSTMASTERSHIP OF NEW YORK</strong> to Bruckner — but he declined. UNIQUE political end: a staunch Bronx Democrat affiliated with <strong>TAMMANY HALL</strong>. Following resignation of Mayor Jimmy Walker, <strong>JUDGE SAMUEL SEABURY</strong> (the SEABURY COMMISSION) ordered Henry Bruckner removed from his position as Bronx Borough President. His career ended when Bronx Democratic leader <strong>EDWARD J. FLYNN</strong> refused to support his 1933 re-election bid. Bruckner died of chronic nephritis on APRIL 14, 1942 in his Bronx home at <strong>858 GRANT AVENUE</strong>, age 70. Burial at <strong>WOODLAWN CEMETERY</strong>. Funeral at <strong>ST. ANGELA MERICI ROMAN CATHOLIC CHURCH</strong> (Morris Avenue at 163rd Street) — Mayor <strong>FIORELLO LAGUARDIA</strong> + 1,000 mourners attended. UNIQUE roadway naming heritage: in the late 1940s, <strong>EASTERN BOULEVARD</strong> (once a major thoroughfare that provided access to the Triborough Bridge) was widened and <strong>RENAMED BRUCKNER BOULEVARD</strong> in memory of Henry Bruckner. UNIQUE Robert Moses expressway heritage: in 1951, Triborough Bridge and Tunnel Authority Chairman <strong>ROBERT MOSES (1888-1981)</strong> proposed plans to transform Bruckner Boulevard into an EXPRESSWAY running from the <strong>TRIBOROUGH BRIDGE</strong> (now RFK Bridge) to <strong>PELHAM BAY PARK</strong>. Construction began in 1957; the BRUCKNER EXPRESSWAY (Interstate 278 + Interstate 95) opened in parcels through the 1960s. UNIQUE infrastructure milestone: in 1972, the completed <strong>$149 MILLION BRUCKNER INTERCHANGE</strong> replaced the antiquated BRUCKNER TRAFFIC CIRCLE at the intersection of the <strong>HUTCHINSON RIVER PARKWAY</strong>, <strong>CROSS BRONX EXPRESSWAY</strong>, and BRUCKNER EXPRESSWAY — providing important access to the <strong>THROGS NECK</strong> and <strong>BRONX-WHITESTONE BRIDGES</strong>, uniting the <strong>SHERIDAN EXPRESSWAY</strong> and <strong>THROGS NECK PARKWAY</strong>. UNIQUE traffic scope: the Bruckner Expressway handles <strong>115,000 VEHICLES PER DAY</strong> on the I-278 section and <strong>155,000 EACH DAY</strong> on its I-195 section — major truck-traffic-heavy commercial corridor. UNIQUE corridor coverage: Bruckner Boulevard + Bruckner Expressway run through <strong>MOTT HAVEN, PORT MORRIS, HUNTS POINT, LONGWOOD, SOUNDVIEW, CASTLE HILL, UNIONPORT, PARKCHESTER, WESTCHESTER SQUARE, THROGS NECK, EDGEWATER PARK</strong> — making 'Bruckner' a CORRIDOR, not a single neighborhood. UNIQUE institutional anchor: <strong>BRUCKNER PLAYGROUND</strong> adjacent to <strong>P.S. 101</strong> at Lafayette Avenue + Swinton Avenue (1955 acquisition, $157,800 construction, opened September 25, 1958, named for Henry Bruckner by Commissioner Stern). NYPD precincts: 40th (Mott Haven), 41st (Hunts Point/Longwood), 43rd (Soundview/Castle Hill), 45th (Throgs Neck). ZIP Codes 10454, 10455, 10459, 10472, 10473, 10474, 10465, 10461. NYS DOT-owned Expressway (I-278 + I-95). NYC DOT-owned Boulevard. Same-day dispatch from our Fordham office, <strong>8-25 minutes</strong> depending on corridor section. NYS Low-Voltage Electrical Contractor License #12000287431.</p>
 <div style="display:flex;gap:16px;flex-wrap:wrap">
 <a href="tel:+16464900629" style="background:#f5b31c;color:#0b1733;padding:18px 32px;border-radius:8px;font-weight:700;text-decoration:none;display:inline-block;font-size:18px">📞 Call (646) 490-0629</a>
@@ -551,7 +555,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <div><strong style="font-size:32px;color:#f5b31c;display:block">270K/day</strong><span style="opacity:0.8;font-size:14px">VEHICLES — TRUCK-TRAFFIC-HEAVY I-278 + I-195</span></div>
 <div><strong style="font-size:32px;color:#f5b31c;display:block">11+</strong><span style="opacity:0.8;font-size:14px">NEIGHBORHOODS THE CORRIDOR COVERS</span></div>
 </div>
-<div class="hv-box" data-hero-video="/v/hero/access-control-installation-bruckner-bronx-ny.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/access-control-installation-bruckner-bronx-ny.jpg" alt="Access Control Installation in Bruckner - Abstract Enterprises Security Systems video" width="1280" height="720" loading="lazy" style="display:block;width:100%;height:auto"></div>
+<div class="hv-box" data-hero-video="/v/hero/access-control-installation-bruckner-bronx-ny.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/access-control-installation-bruckner-bronx-ny.jpg" alt="Access Control Installation in Bruckner - Abstract Enterprises Security Systems video" width="1280" height="720" loading="eager" style="display:block;width:100%;height:auto" fetchpriority="high"></div>
 </div>
 </section>
 
@@ -863,10 +867,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-gray)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 30s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0;transition:background .2s,border-color .2s;cursor:default;text-decoration:none;color:inherit}
-.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}
+@media(hover:hover) and (pointer:fine){.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent);line-height:1.3}
 .spb-chip-mid{font-size:.78rem;font-weight:600;color:var(--spb-gray);line-height:1.3}
 .spb-chip-val{font-size:.85rem;font-weight:800;color:var(--spb-white);line-height:1.3}
@@ -878,13 +882,13 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .spb-chip--red .spb-chip-tag{color:var(--spb-red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--spb-accent);color:var(--spb-bg);font-family:var(--spb-font);font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}}
 .spb-btn-primary svg{width:15px;height:15px;flex-shrink:0}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--spb-white);font-family:var(--spb-font);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}}
 .spb-btn-secondary svg{width:14px;height:14px;flex-shrink:0;opacity:.7}
 .spb-dismiss{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px;transition:color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}.spb-inner{height:68px}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px;order:1;align-items:center}.spb-chip{padding:8px 12px;gap:8px;border-radius:7px}.spb-chip-tag{font-size:.65rem}.spb-chip-mid{font-size:.72rem}.spb-chip-val{font-size:.78rem}.spb-chip-div{height:20px}.spb-cta{width:100%;padding:0;gap:8px;order:2;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px;font-size:.86rem}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px;font-size:.8rem}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}

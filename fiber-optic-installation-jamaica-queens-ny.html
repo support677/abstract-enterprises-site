@@ -22,7 +22,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .lbr{width:36px;height:3px;background:var(--a);border-radius:2px}
 .lbt{font-size:.75rem;color:var(--a);letter-spacing:2.5px;font-weight:700;text-transform:uppercase}
 .bt{font-size:1.02rem;line-height:1.8;color:var(--g);max-width:760px;margin-bottom:20px}
-.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:#fff;padding-top:80px}
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;background:#fff;padding-top:80px}
 .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
 .hero-img{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
 .hero-img img{max-width:400px;width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 72%);mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 72%)}
@@ -37,7 +37,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;line-height:1.1;letter-spa
 .stn{font-size:2.5rem;font-weight:800;line-height:1}.stl{font-size:.72rem;color:#9ca3af;letter-spacing:1.2px;margin-top:6px;text-transform:uppercase;font-weight:600}
 .sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .sc{background:#fff;border:1px solid var(--b);border-radius:14px;padding:30px 24px;transition:all .35s;cursor:default;min-height:190px}
-.sc:hover{background:var(--d);border-color:var(--d);transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.1)}
+@media(hover:hover) and (pointer:fine){.sc:hover{background:var(--d);border-color:var(--d);transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.1)}}
 .sc .si{font-size:32px;margin-bottom:14px}.sc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px;transition:color .3s}
 .sc p{font-size:.87rem;line-height:1.65;color:var(--g);transition:color .3s}
 .sc:hover h3{color:#fff}.sc:hover p{color:rgba(255,255,255,.7)}
@@ -60,7 +60,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .nm.open{display:flex}
 }
 .wa-float{position:fixed;bottom:24px;right:24px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:999;transition:transform .3s}
-.wa-float:hover{transform:scale(1.1)}
+@media(hover:hover) and (pointer:fine){.wa-float:hover{transform:scale(1.1)}}
 @media(max-width:768px){.sw,.sg,.sd{padding:70px 0}.stats{gap:20px}.st{border-right:none;border-bottom:1px solid var(--b);padding-bottom:16px;margin-bottom:16px;flex:1 1 45%}.st:last-child{border-bottom:none}.wa-float{bottom:16px;right:16px;width:54px;height:54px}}
 .qf-section{padding:100px 0;background:var(--l)}
 .qf-wrap{max-width:680px;margin:0 auto}
@@ -74,7 +74,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .qf-field textarea{resize:vertical;min-height:80px}
 .qf-field select{cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
 .qf-submit{font-family:var(--f);display:inline-block;background:var(--a);color:#fff;font-weight:700;font-size:1rem;padding:16px 40px;border-radius:10px;border:none;cursor:pointer;transition:background .2s,transform .2s;box-shadow:0 4px 20px rgba(200,16,46,.25)}
-.qf-submit:hover{background:#a00d25;transform:translateY(-2px)}
+@media(hover:hover) and (pointer:fine){.qf-submit:hover{background:#a00d25;transform:translateY(-2px)}}
 .qf-submit:disabled{opacity:.6;cursor:not-allowed;transform:none}
 .qf-success{display:none;text-align:center;padding:40px 20px}
 .qf-success.show{display:block}
@@ -90,7 +90,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 .hf-form input:focus,.hf-form select:focus,.hf-form textarea:focus{border-color:var(--a);box-shadow:0 0 0 3px rgba(200,16,46,.08)}
 .hf-form select{cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:36px}
 .hf-btn{font-family:var(--f);width:100%;background:var(--a);color:#fff;font-weight:700;font-size:.9rem;padding:13px;border-radius:10px;border:none;cursor:pointer;transition:background .2s;box-shadow:0 4px 16px rgba(200,16,46,.2)}
-.hf-btn:hover{background:#a00d25}
+@media(hover:hover) and (pointer:fine){.hf-btn:hover{background:#a00d25}}
 .hf-ok{display:none;padding:32px 24px;text-align:center}
 .hf-ok.show{display:block}
 @media(max-width:900px){.hf-card{display:none!important}}
@@ -314,10 +314,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   border-radius: 6px;
   transition: background 0.12s, color 0.12s;
 }
-.mn-mega-right a:hover {
+@media(hover:hover) and (pointer:fine){.mn-mega-right a:hover{
   background: var(--mn-hover-bg);
   color: var(--mn-red);
-}
+}}
 
 .mn-area-group {
   font-size: 9px !important;
@@ -349,7 +349,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   border-radius: 6px;
   transition: background 0.12s;
 }
-.mn-mega-cta a:hover { background: #fef2f2; }
+@media(hover:hover) and (pointer:fine){.mn-mega-cta a:hover{ background: #fef2f2; }}
 .mn-mega-cta .mn-mega-phone {
   font-size: 14px;
   font-weight: 700;
@@ -381,10 +381,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   border-radius: 6px;
   transition: background 0.12s, color 0.12s;
 }
-.mn-mega--company .mn-mega-col a:hover {
+@media(hover:hover) and (pointer:fine){.mn-mega--company .mn-mega-col a:hover{
   background: var(--mn-hover-bg);
   color: var(--mn-red);
-}
+}}
 
 /* ── Right side CTA button ── */
 .mn-cta-wrap {
@@ -401,9 +401,9 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   white-space: nowrap;
   transition: color 0.15s;
 }
-.mn-cta-phone:hover {
+@media(hover:hover) and (pointer:fine){.mn-cta-phone:hover{
   color: var(--mn-red);
-}
+}}
 
 .mn-cta-btn {
   display: inline-flex;
@@ -418,10 +418,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   white-space: nowrap;
   transition: background 0.15s, transform 0.1s;
 }
-.mn-cta-btn:hover {
+@media(hover:hover) and (pointer:fine){.mn-cta-btn:hover{
   background: var(--mn-red-hover);
   transform: translateY(-1px);
-}
+}}
 
 /* ── Hamburger (mobile) ── */
 .mn-hamburger {
@@ -737,10 +737,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   margin-right: 6px;
   font-size: 0.95em;
 }
-.mn-link-item[data-mega="repair"] > button:hover {
+@media(hover:hover) and (pointer:fine){.mn-link-item[data-mega="repair"] > button:hover{
   color: #b91c1c !important;
   background: rgba(220, 38, 38, 0.05);
-}
+}}
 .mn-link-item[data-mega="repair"] .mn-rpr-trigger {
   display: flex;
   align-items: center;
@@ -770,10 +770,10 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
   text-decoration: none;
   display: block;
 }
-.mn-rpr-emergency-cta:hover {
+@media(hover:hover) and (pointer:fine){.mn-rpr-emergency-cta:hover{
   background: linear-gradient(135deg, #b91c1c, #991b1b);
   color: #fff !important;
-}
+}}
 
 </style>
 <style>
@@ -1493,8 +1493,12 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 }</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Fiber Optic Installation in Jamaica | Abstract Enterprises Security Systems", "description": "Fiber Optic Installation by Abstract Enterprises Security Systems in Jamaica. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/fiber-optic-installation-jamaica-queens-ny.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT40S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/fiber-optic-installation-jamaica-queens-ny.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-jamaica-queens-ny", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- ═══ MEGA-NAV START ═══ -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1826,7 +1830,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <div class="hero-grid">
 <div>
 <div class="rv"><div class="hbadge">Licensed Low-Voltage Contractor &middot; Sutphin Boulevard to 168th Street &middot; Avenue Buildings, Station Towers &amp; Liberty Avenue Shops</div></div>
-<div class="rv"><h1>Fiber Optic<br>Installation in<br><span class="ac">Jamaica, Queens</span></h1></div>
+<div class="rv"><h1 id="main-content" tabindex="-1">Fiber Optic<br>Installation in<br><span class="ac">Jamaica, Queens</span></h1></div>
 <div class="rv"><p style="font-size:.85rem;font-weight:600;letter-spacing:.06em;color:rgba(17,24,39,.45);margin:16px 0 18px;text-transform:uppercase">Sealed Cellar Entrances &middot; Floor-by-Floor Backbones &middot; Tower &amp; Podium Links &middot; A Loss Reading for Every Strand</p></div>
 <div class="rv"><p class="hsub">Downtown Jamaica is a railroad town that grew a skyline. Brick and limestone buildings from the age of the savings banks line Jamaica Avenue, courthouses fill the blocks off Sutphin Boulevard, a federal office building stands on the avenue, new towers rise beside the station, and under all of it the water table keeps climbing into the cellars. We install owner fiber built for that mix &mdash; entrances that keep water out, backbones that skip the soggy basement, and a record of every strand that the next tenant can read.</p></div>
 <div class="rv br"><a href="#quick-form" class="bp">Get Free Quote &rarr;</a><a href="tel:+13474346392" class="bo">Call (347) 434-6392</a></div>
@@ -1846,17 +1850,17 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <input type="hidden" name="landing_page" value="fiber-optic-installation-jamaica-queens-ny">
 <input type="checkbox" name="botcheck" style="display:none">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-<input type="text" name="name" placeholder="Full Name *" required style="padding:11px 12px;font-size:.84rem">
-<input type="tel" name="phone" placeholder="Phone *" required style="padding:11px 12px;font-size:.84rem">
+<input type="text" name="name" placeholder="Full Name *" required style="padding:11px 12px;font-size:.84rem" autocomplete="name" aria-label="Full Name">
+<input type="tel" name="phone" placeholder="Phone *" required style="padding:11px 12px;font-size:.84rem" autocomplete="tel" aria-label="Phone">
 </div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-<input type="email" name="email" placeholder="Email" style="padding:11px 12px;font-size:.84rem">
-<select name="area" required style="padding:11px 12px;font-size:.84rem">
+<input type="email" name="email" placeholder="Email" style="padding:11px 12px;font-size:.84rem" autocomplete="email" aria-label="Email">
+<select name="area" required style="padding:11px 12px;font-size:.84rem" aria-label="Part of Jamaica">
 <option value="" disabled selected>Part of Jamaica *</option>
 <option>Jamaica Avenue (Sutphin to 168th St)</option><option>Sutphin Blvd / courthouse blocks</option><option>Archer Ave / station area</option><option>Parsons / Merrick / Guy R. Brewer</option><option>Liberty Avenue / York College</option><option>Hillside Ave / Jamaica Estates side</option><option>South Jamaica / St. Albans / Hollis</option><option>Other / not sure</option>
 </select>
 </div>
-<select name="service" required style="padding:11px 12px;font-size:.84rem">
+<select name="service" required style="padding:11px 12px;font-size:.84rem" aria-label="Fiber work needed">
 <option value="" disabled selected>Fiber work needed *</option>
 <option value="Backbone for an older Jamaica Avenue building">Backbone for an older avenue building</option>
 <option value="Tower, podium or commercial condo link">Tower, podium or commercial condo link</option>
@@ -1866,7 +1870,7 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <option value="Industrial or Liberty Avenue building">Industrial / Liberty Avenue building</option>
 <option value="Other">Other / not sure</option>
 </select>
-<textarea name="message" placeholder="Address or cross streets, number of floors or tenants, and whether water ever shows up in the cellar." rows="3" style="padding:11px 12px;font-size:.84rem;resize:vertical"></textarea>
+<textarea name="message" placeholder="Address or cross streets, number of floors or tenants, and whether water ever shows up in the cellar." rows="3" style="padding:11px 12px;font-size:.84rem;resize:vertical" aria-label="Address or cross streets, number of floors or tenants, and whether water ever shows up in the cellar"></textarea>
 <label style="display:flex;align-items:flex-start;gap:8px;font-size:.72rem;color:#6b7280;line-height:1.5;cursor:pointer;margin-top:2px"><input type="checkbox" name="sms_consent" value="yes" required style="margin-top:2px;accent-color:#C8102E;flex-shrink:0;width:14px;height:14px">I consent to follow-up &amp; informational text messages. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label>
 <button type="submit" class="hf-btn" id="hf-btn" style="padding:12px;font-size:.9rem">Send Request &rarr;</button>
 <p id="hf-status" role="status" aria-live="polite" style="font-size:.72rem;color:#6b7280;margin:0"></p>
@@ -2158,9 +2162,9 @@ footer{padding:36px 24px;background:#080a0f;border-top:1px solid rgba(255,255,25
 <input type="hidden" name="from_name" value="Abstract Enterprises Website">
 <input type="hidden" name="landing_page" value="fiber-optic-installation-jamaica-queens-ny">
 <input type="checkbox" name="botcheck" style="display:none">
-<div class="qf-row"><div class="qf-field"><label for="qf-name">Full Name *</label><input id="qf-name" type="text" name="name" placeholder="Your name" required></div><div class="qf-field"><label for="qf-phone">Phone Number *</label><input id="qf-phone" type="tel" name="phone" placeholder="Best number to reach you" required></div></div>
-<div class="qf-row"><div class="qf-field"><label for="qf-email">Email Address</label><input id="qf-email" type="email" name="email" placeholder="you@company.com"></div><div class="qf-field"><label for="qf-service">Service Needed *</label><select id="qf-service" name="service" required><option value="" disabled selected>Select a service</option><option value="Avenue building backbone">Avenue building backbone</option><option value="Sealed provider entrance">Sealed provider entrance</option><option value="Move network equipment out of cellar">Move network equipment out of cellar</option><option value="Tower, podium or condo unit link">Tower, podium or condo unit link</option><option value="Office, school or clinic floor">Office, school or clinic floor</option><option value="Hotel riser inspection">Hotel riser inspection</option><option value="Industrial building or added floor">Industrial building / added floor</option><option value="Splicing, tracing or testing existing fiber">Splicing, tracing or testing existing fiber</option><option value="Other">Other / not sure</option></select></div></div>
-<div class="qf-row"><div class="qf-field"><label for="qf-addr">Address or cross streets</label><input id="qf-addr" type="text" name="address" placeholder="e.g. Jamaica Ave &amp; 160th St"></div><div class="qf-field"><label for="qf-scope">Floors / tenants / buildings</label><input id="qf-scope" type="text" name="scope" placeholder="e.g. 5 floors, 9 tenants"></div></div>
+<div class="qf-row"><div class="qf-field"><label for="qf-name">Full Name *</label><input id="qf-name" type="text" name="name" placeholder="Your name" required autocomplete="name"></div><div class="qf-field"><label for="qf-phone">Phone Number *</label><input id="qf-phone" type="tel" name="phone" placeholder="Best number to reach you" required autocomplete="tel"></div></div>
+<div class="qf-row"><div class="qf-field"><label for="qf-email">Email Address</label><input id="qf-email" type="email" name="email" placeholder="you@company.com" autocomplete="email"></div><div class="qf-field"><label for="qf-service">Service Needed *</label><select id="qf-service" name="service" required><option value="" disabled selected>Select a service</option><option value="Avenue building backbone">Avenue building backbone</option><option value="Sealed provider entrance">Sealed provider entrance</option><option value="Move network equipment out of cellar">Move network equipment out of cellar</option><option value="Tower, podium or condo unit link">Tower, podium or condo unit link</option><option value="Office, school or clinic floor">Office, school or clinic floor</option><option value="Hotel riser inspection">Hotel riser inspection</option><option value="Industrial building or added floor">Industrial building / added floor</option><option value="Splicing, tracing or testing existing fiber">Splicing, tracing or testing existing fiber</option><option value="Other">Other / not sure</option></select></div></div>
+<div class="qf-row"><div class="qf-field"><label for="qf-addr">Address or cross streets</label><input id="qf-addr" type="text" name="address" placeholder="e.g. Jamaica Ave &amp; 160th St" autocomplete="street-address"></div><div class="qf-field"><label for="qf-scope">Floors / tenants / buildings</label><input id="qf-scope" type="text" name="scope" placeholder="e.g. 5 floors, 9 tenants"></div></div>
 <div class="qf-field"><label for="qf-msg">Message (optional)</label><textarea id="qf-msg" name="message" placeholder="Which providers serve the building, where their equipment sits, whether the cellar takes water, and any lease, board or opening date we should plan around." rows="3"></textarea></div>
 <div class="qf-field"><label style="display:flex;align-items:flex-start;gap:8px;font-size:.82rem;color:#6b7280;line-height:1.5;cursor:pointer"><input type="checkbox" name="sms_consent" value="yes" required style="margin-top:3px;accent-color:#C8102E;flex-shrink:0;width:15px;height:15px">I consent to follow-up &amp; informational text messages. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="/privacy-policy" style="color:#C8102E" target="_blank">Privacy Policy</a>.</label></div>
 <div style="text-align:center"><button type="submit" class="qf-submit" id="qf-btn">Send Request &rarr;</button></div>

@@ -48,7 +48,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;color:var(--text);background:var(--bg);line-height:1.65;padding-bottom:48px}
 a{color:var(--blue);text-decoration:none}
-a:hover{text-decoration:underline}
+@media(hover:hover) and (pointer:fine){a:hover{text-decoration:underline}}
 .wrap{max-width:1200px;margin:0 auto;padding:0 20px}
 
 /* HERO */
@@ -60,11 +60,11 @@ a:hover{text-decoration:underline}
 .aer-hero-left .aer-lede{font-size:16px;color:#cbd5e1;margin-bottom:20px;line-height:1.55}
 .aer-hero-cta{display:flex;gap:12px;flex-wrap:wrap}
 .aer-btn{display:inline-block;padding:14px 24px;border-radius:8px;font-weight:700;text-align:center;transition:transform .15s ease;font-size:15px;text-decoration:none;line-height:1.2}
-.aer-btn:hover{transform:translateY(-2px);text-decoration:none}
+@media(hover:hover) and (pointer:fine){.aer-btn:hover{transform:translateY(-2px);text-decoration:none}}
 .aer-btn-primary{background:#f97316;color:#fff}
-.aer-btn-primary:hover{background:#ea6510;color:#fff}
+@media(hover:hover) and (pointer:fine){.aer-btn-primary:hover{background:#ea6510;color:#fff}}
 .aer-btn-secondary{background:transparent;color:#fff;border:2px solid #fff}
-.aer-btn-secondary:hover{color:#fff;background:rgba(255,255,255,.08)}
+@media(hover:hover) and (pointer:fine){.aer-btn-secondary:hover{color:#fff;background:rgba(255,255,255,.08)}}
 .aer-hero-form{background:#fff;color:#1a1a1a;padding:24px;border-radius:12px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
 .aer-hero-form h3{font-size:20px;margin-bottom:4px;color:#0a0e1a;font-weight:700}
 .aer-hero-form>p{font-size:13px;color:#64748b;margin-bottom:14px}
@@ -73,7 +73,7 @@ a:hover{text-decoration:underline}
 .aer-hero-form .aer-consent{display:flex;gap:8px;align-items:flex-start;margin-top:12px;font-size:11px;color:#64748b;line-height:1.4}
 .aer-hero-form .aer-consent input{width:auto;margin-top:3px}
 .aer-hero-form button{width:100%;background:#f97316;color:#fff;border:none;padding:14px;border-radius:8px;font-size:16px;font-weight:700;margin-top:14px;cursor:pointer;font-family:inherit}
-.aer-hero-form button:hover{background:#ea6510}
+@media(hover:hover) and (pointer:fine){.aer-hero-form button:hover{background:#ea6510}}
 
 /* BODY */
 section{padding:54px 0}
@@ -151,7 +151,7 @@ p{font-size:1rem;color:var(--muted);margin-bottom:14px;max-width:920px;line-heig
 .silo-inner{max-width:1200px;margin:0 auto}
 .silo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
 .silo a{display:block;color:#cbd5e1;padding:4px 0;font-size:14px;text-decoration:none}
-.silo a:hover{color:#f97316;text-decoration:underline}
+@media(hover:hover) and (pointer:fine){.silo a:hover{color:#f97316;text-decoration:underline}}
 
 /* Final CTA */
 .final-cta{background:linear-gradient(135deg,#0a0e1a 0%,#1a2333 100%);color:#fff;padding:60px 24px;text-align:center}
@@ -162,14 +162,14 @@ p{font-size:1rem;color:var(--muted);margin-bottom:14px;max-width:920px;line-heig
 /* Sticky bar (cross-link) */
 .aer-sticky-bar{position:fixed;bottom:0;left:0;right:0;background:#0f172a;color:#fff;z-index:998;padding:8px 12px;border-top:2px solid #f97316;font-size:12px;overflow-x:auto;white-space:nowrap;text-align:center}
 .aer-sticky-bar a{color:#fff;margin:0 8px;font-weight:600;text-decoration:none}
-.aer-sticky-bar a:hover{text-decoration:underline}
+@media(hover:hover) and (pointer:fine){.aer-sticky-bar a:hover{text-decoration:underline}}
 .aer-sticky-bar a.aer-cta{background:#f97316;padding:4px 12px;border-radius:4px}
 @media(max-width:760px){.aer-sticky-bar{font-size:11px}.aer-sticky-bar a{margin:0 4px}}
 
 /* Pricing table Add buttons */
 .price-tbl td.add{text-align:right;white-space:nowrap;width:78px;padding:11px 14px;border-bottom:1px solid var(--border);vertical-align:middle}
 .aer-add-btn{background:#16a34a;color:#fff;border:none;padding:7px 13px;border-radius:6px;font-size:12.5px;font-weight:700;cursor:pointer;font-family:inherit;transition:background .15s,transform .1s}
-.aer-add-btn:hover{background:#15803d;transform:translateY(-1px)}
+@media(hover:hover) and (pointer:fine){.aer-add-btn:hover{background:#15803d;transform:translateY(-1px)}}
 .aer-add-btn:active{transform:translateY(0) scale(.97)}
 .aer-add-btn.aer-added{background:#0a0e1a}
 .aer-add-btn.aer-added::after{content:" ✓"}
@@ -177,7 +177,7 @@ p{font-size:1rem;color:var(--muted);margin-bottom:14px;max-width:920px;line-heig
 
 /* Cart FAB + drawer */
 .aer-ct-fab{position:fixed;top:18px;right:18px;z-index:1002;background:#16a34a;color:#fff;border:none;border-radius:30px;padding:10px 16px;font-size:14px;font-weight:700;cursor:pointer;font-family:Inter,sans-serif;box-shadow:0 6px 20px rgba(22,163,74,.45);display:flex;align-items:center;gap:8px;transition:transform .15s,background .15s}
-.aer-ct-fab:hover{background:#15803d;transform:translateY(-2px)}
+@media(hover:hover) and (pointer:fine){.aer-ct-fab:hover{background:#15803d;transform:translateY(-2px)}}
 .aer-ct-fab .aer-ct-count{background:#fff;color:#16a34a;border-radius:11px;padding:1px 8px;font-size:12px;font-weight:800;min-width:20px;text-align:center}
 .aer-ct-fab.aer-ct-pulse{animation:aer-ct-pulse 0.5s ease-out 2}
 @keyframes aer-ct-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
@@ -190,7 +190,7 @@ p{font-size:1rem;color:var(--muted);margin-bottom:14px;max-width:920px;line-heig
 .aer-ct-head .aer-ct-sub{font-size:12px;color:#cbd5e1;margin:0}
 .aer-ct-head .aer-ct-sub strong{color:#f97316}
 .aer-ct-close{background:transparent;border:none;color:#cbd5e1;font-size:26px;cursor:pointer;padding:0 4px;line-height:1;font-family:inherit}
-.aer-ct-close:hover{color:#fff}
+@media(hover:hover) and (pointer:fine){.aer-ct-close:hover{color:#fff}}
 .aer-ct-body{flex:1;overflow-y:auto;padding:0;background:#f8fafc}
 .aer-ct-empty{padding:32px 22px;text-align:center;color:#64748b;font-size:14px}
 .aer-ct-empty p{margin:0 0 8px;color:#64748b}
@@ -198,7 +198,7 @@ p{font-size:1rem;color:var(--muted);margin-bottom:14px;max-width:920px;line-heig
 .aer-ct-item-name{font-size:13.5px;color:#0f172a;font-weight:600;line-height:1.35;grid-column:1/3}
 .aer-ct-qty{display:flex;align-items:center;gap:6px}
 .aer-ct-qty button{width:26px;height:26px;border:1px solid #cbd5e1;background:#fff;border-radius:5px;font-size:14px;font-weight:700;cursor:pointer;color:#0f172a;font-family:inherit}
-.aer-ct-qty button:hover{background:#f1f5f9}
+@media(hover:hover) and (pointer:fine){.aer-ct-qty button:hover{background:#f1f5f9}}
 .aer-ct-qty .aer-ct-qty-val{min-width:24px;text-align:center;font-size:13px;font-weight:700}
 .aer-ct-line-price{font-size:14px;font-weight:700;color:#0a0e1a;text-align:right;align-self:center}
 .aer-ct-line-price small{display:block;font-size:10px;color:#64748b;font-weight:500;text-transform:uppercase;letter-spacing:.3px}
@@ -209,10 +209,10 @@ p{font-size:1rem;color:var(--muted);margin-bottom:14px;max-width:920px;line-heig
 .aer-ct-totals .aer-ct-row.aer-ct-grand{font-size:18px;font-weight:800;color:#0a0e1a;padding-top:10px;border-top:1px solid #e2e8f0;margin-top:6px}
 .aer-ct-totals .aer-ct-row.aer-ct-grand strong{color:#16a34a}
 .aer-ct-checkout{width:100%;background:#16a34a;color:#fff;border:none;padding:15px;border-radius:8px;font-size:16px;font-weight:800;cursor:pointer;font-family:inherit;transition:background .15s}
-.aer-ct-checkout:hover{background:#15803d}
+@media(hover:hover) and (pointer:fine){.aer-ct-checkout:hover{background:#15803d}}
 .aer-ct-checkout:disabled{background:#94a3b8;cursor:not-allowed}
 .aer-ct-call{display:block;text-align:center;color:#0a0e1a;font-size:13px;font-weight:600;margin-top:10px;text-decoration:none}
-.aer-ct-call:hover{color:#f97316;text-decoration:underline}
+@media(hover:hover) and (pointer:fine){.aer-ct-call:hover{color:#f97316;text-decoration:underline}}
 .aer-ct-fineprint{margin-top:12px;font-size:11px;color:#64748b;line-height:1.5;padding-top:10px;border-top:1px solid #e2e8f0}
 @media (max-width:520px){
   .aer-ct-drawer{width:100%}
@@ -226,13 +226,17 @@ ul li{margin-bottom:6px}
 <script src="/js/ph.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Security Camera Repair in Dutchess County | Abstract Enterprises Security Systems", "description": "Security Camera Repair by Abstract Enterprises Security Systems in Dutchess County. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/security-camera-repair-prices-dutchess-county.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT33S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/security-camera-repair-prices-dutchess-county.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-dutchess-county", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- HERO -->
 <section class="aer-hero">
 <div class="aer-hero-inner">
 <div class="aer-hero-left">
-<h1>Security Camera Repair Prices in Dutchess County</h1>
+<h1 id="main-content" tabindex="-1">Security Camera Repair Prices in Dutchess County</h1>
 <p class="aer-tagline">Dutchess County Pricing (+35% from Brooklyn base) · 30-Min Diagnostic · Written Quote · $150–$2,500</p>
 <p class="aer-lede">Transparent flat pricing for security camera, DVR, NVR, and wiring repair across Dutchess County. Dutchess County pricing is +35% from our published Brooklyn base — applied transparently to every line item below. Free 30-minute on-site diagnostic (waived if you hire us same-visit). Written quote before any work starts. No monthly fees, no contracts. NYS Lic #12000287431. Most repairs land between $150 and $2,500.</p>
 <div class="aer-hero-cta">
@@ -249,11 +253,11 @@ ul li{margin-bottom:6px}
 <input type="hidden" name="from_name" value="Dutchess County Repair Pricing Lead Form">
 <input type="hidden" name="redirect" value="https://www.abstractenterprisessecuritysystems.com/thanks.html">
 <label for="hf-name">Full Name *</label>
-<input id="hf-name" type="text" name="name" required>
+<input id="hf-name" type="text" name="name" required autocomplete="name">
 <label for="hf-phone">Phone Number *</label>
-<input id="hf-phone" type="tel" name="phone" required>
+<input id="hf-phone" type="tel" name="phone" required autocomplete="tel">
 <label for="hf-email">Email Address</label>
-<input id="hf-email" type="email" name="email">
+<input id="hf-email" type="email" name="email" autocomplete="email">
 <label for="hf-issue">What's broken? *</label>
 <select id="hf-issue" name="service" required>
 <option value="">Select an issue</option>
@@ -275,7 +279,7 @@ ul li{margin-bottom:6px}
 <button type="submit">Send Request →</button>
 </form>
 </div>
-<div class="hv-box" data-hero-video="/v/hero/security-camera-repair-prices-dutchess-county.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/security-camera-repair-prices-dutchess-county.jpg" alt="Security Camera Repair in Dutchess County - Abstract Enterprises Security Systems video" width="1280" height="720" loading="lazy" style="display:block;width:100%;height:auto"></div>
+<div class="hv-box" data-hero-video="/v/hero/security-camera-repair-prices-dutchess-county.mp4" style="max-width:760px;margin:36px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)"><img src="/v/hero/security-camera-repair-prices-dutchess-county.jpg" alt="Security Camera Repair in Dutchess County - Abstract Enterprises Security Systems video" width="1280" height="720" loading="eager" style="display:block;width:100%;height:auto" fetchpriority="high"></div>
 </div>
 </section>
 
@@ -616,7 +620,7 @@ ul li{margin-bottom:6px}
 <!-- REPAIR PRICING WIDGET -->
 <style>
 .aer-pw-launch{position:fixed;right:18px;bottom:54px;z-index:999;background:#f97316;color:#fff;border:none;border-radius:30px;padding:11px 18px;font-size:13px;font-weight:700;font-family:Inter,sans-serif;cursor:pointer;box-shadow:0 6px 20px rgba(249,115,22,.45);display:flex;align-items:center;gap:8px}
-.aer-pw-launch:hover{background:#ea6510;transform:translateY(-2px)}
+@media(hover:hover) and (pointer:fine){.aer-pw-launch:hover{background:#ea6510;transform:translateY(-2px)}}
 .aer-pw-overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:1000;opacity:0;pointer-events:none;transition:opacity .25s}
 .aer-pw-overlay.aer-pw-open{opacity:1;pointer-events:auto}
 .aer-pw-drawer{position:fixed;right:0;top:0;bottom:0;width:380px;max-width:100vw;background:#0f172a;color:#fff;z-index:1001;transform:translateX(100%);transition:transform .3s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;font-family:Inter,sans-serif;box-shadow:-10px 0 40px rgba(0,0,0,.5)}
@@ -626,7 +630,7 @@ ul li{margin-bottom:6px}
 .aer-pw-head .aer-pw-sub{font-size:12px;color:#94a3b8;margin:0}
 .aer-pw-head .aer-pw-sub strong{color:#f97316}
 .aer-pw-close{background:transparent;border:none;color:#cbd5e1;font-size:24px;cursor:pointer;padding:0 4px;line-height:1}
-.aer-pw-close:hover{color:#fff}
+@media(hover:hover) and (pointer:fine){.aer-pw-close:hover{color:#fff}}
 .aer-pw-body{flex:1;overflow-y:auto;padding:8px 22px 18px}
 .aer-pw-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #1e293b;gap:12px}
 .aer-pw-name{display:flex;align-items:center;gap:10px;font-size:13.5px;color:#e2e8f0;flex:1}
@@ -637,7 +641,7 @@ ul li{margin-bottom:6px}
 .aer-pw-foot{padding:14px 22px 18px;border-top:1px solid #1e293b;background:#0a1118}
 .aer-pw-cta{display:flex;flex-direction:column;gap:8px}
 .aer-pw-cta a{display:block;background:#f97316;color:#fff;padding:13px;border-radius:8px;text-align:center;font-weight:700;font-size:15px;text-decoration:none}
-.aer-pw-cta a:hover{background:#ea6510}
+@media(hover:hover) and (pointer:fine){.aer-pw-cta a:hover{background:#ea6510}}
 .aer-pw-cta .aer-pw-quote{background:transparent;border:2px solid rgba(255,255,255,.25);color:#fff;font-size:13px;padding:11px}
 @media (max-width:520px){.aer-pw-drawer{width:100%;top:auto;bottom:0;left:0;right:0;height:80vh;transform:translateY(100%);border-radius:14px 14px 0 0}.aer-pw-drawer.aer-pw-open{transform:translateY(0)}.aer-pw-launch{padding:10px 14px;bottom:58px;right:12px}}
 </style>

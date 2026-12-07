@@ -306,8 +306,12 @@ th{background:var(--asphalt);color:var(--white);font-family:'Barlow Condensed';f
 @media(max-width:880px){.herogrid,.grid2,.grid3,.footcta .inner{grid-template-columns:1fr}h1{font-size:2.2rem}h2{font-size:1.8rem}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Parking Lot Camera Installation in Brooklyn | Abstract Enterprises Security Systems", "description": "Parking Lot Camera Installation by Abstract Enterprises Security Systems in Brooklyn. Licensed and insured, 2-hour arrival windows, 25+ years in security.", "thumbnailUrl": ["https://www.abstractenterprisessecuritysystems.com/v/hero/parking-lot-camera-installation-brooklyn.jpg"], "uploadDate": "2026-11-06T12:00:00-05:00", "duration": "PT36S", "contentUrl": "https://www.abstractenterprisessecuritysystems.com/v/hero/parking-lot-camera-installation-brooklyn.mp4", "embedUrl": "https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-brooklyn", "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "logo": {"@type": "ImageObject", "url": "https://www.abstractenterprisessecuritysystems.com/images/logo.png"}}}</script>
 <script src="/js/hero-video.js" defer></script>
+<!-- ux-fixes-20261207 -->
+<link rel="stylesheet" href="/css/ux-fixes.css?v=1">
+<script src="/js/ux-fixes.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- MEGA-NAV START -->
 <nav class="mn-wrap" role="navigation" aria-label="Main navigation">
   <div class="mn-bar">
@@ -635,7 +639,7 @@ th{background:var(--asphalt);color:var(--white);font-family:'Barlow Condensed';f
 <div class="herogrid">
 <div>
 <span class="kick">Brooklyn Parking Lot Security</span>
-<h1>Parking Lot Camera<br>Installation in<br><span class="ac">Brooklyn</span></h1>
+<h1 id="main-content" tabindex="-1">Parking Lot Camera<br>Installation in<br><span class="ac">Brooklyn</span></h1>
 <p class="sub">Camera systems for the full range of Brooklyn parking: big-box and shopping center lots, industrial and fleet yards, apartment and co-op parking, house-of-worship and school lots, dealership inventory rows, medical campus parking and structured garages &mdash; LPR entrance coverage, pole-mounted 4K cameras, trenched conduit and remote viewing, engineered from a free on-site survey.</p>
 <figure class="ph">
 <div class="hv-box" data-hero-video="/v/hero/parking-lot-camera-installation-brooklyn.mp4"><img src="/images/parking/parking-lot-camera-installation-brooklyn.webp" alt="62. parking lot PTZ camera installation Brooklyn" title="62. parking lot PTZ camera installation in Brooklyn" width="1402" height="1122" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;object-fit:contain"></div>
@@ -660,11 +664,11 @@ th{background:var(--asphalt);color:var(--white);font-family:'Barlow Condensed';f
 <input type="hidden" name="landing_page" value="/parking-lot-camera-installation-brooklyn">
 <input type="hidden" name="subject" value="Parking Lot Camera Lead — Brooklyn">
 <label for="bh-name">Name</label>
-<input type="text" id="bh-name" name="name" required>
+<input type="text" id="bh-name" name="name" required autocomplete="name">
 <label for="bh-phone">Telephone</label>
-<input type="tel" id="bh-phone" name="phone" required>
+<input type="tel" id="bh-phone" name="phone" required autocomplete="tel">
 <label for="bh-email">Email</label>
-<input type="email" id="bh-email" name="email" required>
+<input type="email" id="bh-email" name="email" required autocomplete="email">
 <label for="bh-address">Project Address</label>
 <input type="text" id="bh-address" name="project_address" required>
 <label for="bh-service">Service Needed</label>
@@ -1531,11 +1535,11 @@ th{background:var(--asphalt);color:var(--white);font-family:'Barlow Condensed';f
 <input type="hidden" name="landing_page" value="/parking-lot-camera-installation-brooklyn">
 <input type="hidden" name="subject" value="Parking Lot Camera Survey Request — Brooklyn">
 <label for="bd-name">Name</label>
-<input type="text" id="bd-name" name="name" required>
+<input type="text" id="bd-name" name="name" required autocomplete="name">
 <label for="bd-phone">Telephone</label>
-<input type="tel" id="bd-phone" name="phone" required>
+<input type="tel" id="bd-phone" name="phone" required autocomplete="tel">
 <label for="bd-email">Email</label>
-<input type="email" id="bd-email" name="email" required>
+<input type="email" id="bd-email" name="email" required autocomplete="email">
 <label for="bd-address">Project Address</label>
 <input type="text" id="bd-address" name="project_address" required>
 <label for="bd-type">Property / Parking Type</label>
@@ -1593,10 +1597,10 @@ th{background:var(--asphalt);color:var(--white);font-family:'Barlow Condensed';f
 .spb-label-text{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-gray)}
 .spb-ticker{flex:1;display:flex;align-items:center;padding:0 16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 4%,#000 92%,transparent 100%)}
 .spb-track{display:flex;align-items:center;gap:8px;animation:spbScroll 30s linear infinite;white-space:nowrap}
-.spb-track:hover{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.spb-track:hover{animation-play-state:paused}}
 @keyframes spbScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .spb-chip{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px 16px;flex-shrink:0;transition:background .2s,border-color .2s;cursor:default;text-decoration:none;color:inherit}
-.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}
+@media(hover:hover) and (pointer:fine){.spb-chip:hover{background:rgba(245,166,35,.08);border-color:rgba(245,166,35,.2)}}
 .spb-chip-tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--spb-accent);line-height:1.3}
 .spb-chip-mid{font-size:.78rem;font-weight:600;color:var(--spb-gray);line-height:1.3}
 .spb-chip-val{font-size:.85rem;font-weight:800;color:var(--spb-white);line-height:1.3}
@@ -1608,13 +1612,13 @@ th{background:var(--asphalt);color:var(--white);font-family:'Barlow Condensed';f
 .spb-chip--red .spb-chip-tag{color:var(--spb-red)}
 .spb-cta{display:flex;align-items:center;gap:10px;padding:0 14px;flex-shrink:0;height:100%}
 .spb-btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--spb-accent);color:var(--spb-bg);font-family:var(--spb-font);font-size:.82rem;font-weight:800;padding:10px 20px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}
+@media(hover:hover) and (pointer:fine){.spb-btn-primary:hover{background:var(--spb-accent-h);transform:translateY(-1px);box-shadow:0 4px 16px rgba(245,166,35,.35)}}
 .spb-btn-primary svg{width:15px;height:15px;flex-shrink:0}
 .spb-btn-secondary{display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--spb-white);font-family:var(--spb-font);font-size:.78rem;font-weight:700;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
-.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}
+@media(hover:hover) and (pointer:fine){.spb-btn-secondary:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2)}}
 .spb-btn-secondary svg{width:14px;height:14px;flex-shrink:0;opacity:.7}
 .spb-dismiss{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:none;color:rgba(255,255,255,.25);cursor:pointer;flex-shrink:0;margin-right:12px;border-radius:6px;transition:color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+@media(hover:hover) and (pointer:fine){.spb-dismiss:hover{color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}}
 .spb-dismiss svg{width:16px;height:16px}
 @media(min-width:769px){.spb-label{display:flex}.spb-inner{height:68px}}
 @media(max-width:768px){.spb-inner{flex-direction:column;height:auto;padding:10px 14px 14px;gap:10px}.spb-ticker{width:100%;padding:0;height:44px;order:1;align-items:center}.spb-chip{padding:8px 12px;gap:8px;border-radius:7px}.spb-chip-tag{font-size:.65rem}.spb-chip-mid{font-size:.72rem}.spb-chip-val{font-size:.78rem}.spb-chip-div{height:20px}.spb-cta{width:100%;padding:0;gap:8px;order:2;height:auto}.spb-btn-primary{flex:1.4;justify-content:center;padding:13px 14px;font-size:.86rem}.spb-btn-secondary{flex:1;justify-content:center;padding:13px 10px;font-size:.8rem}.spb-dismiss{position:absolute;top:6px;right:8px;margin:0;width:28px;height:28px}}
