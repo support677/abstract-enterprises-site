@@ -620,3 +620,187 @@ Sources:
 - query: "\"2N\" intercom Suffolk County installer Long Island" · web · (BBB/Angi listings only) · no Suffolk-specific 2N news or reviews found · EMPTY
 - PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Yelp / Google AI Overview for "2n intercom suffolk county" · EMPTY (not accessible in build env)
 - Not used / dropped: 2N IP Force 2.0 (IP Force line listed as discontinued June 30 2026 in repo research; left out); exact rent figures; any Suffolk permit rule for intercoms (none found); Smithtown Station status beyond "planned".
+
+## Rockland, Rockland — /2n-intercom-rockland-county (factory research, 2026-12-07)
+
+- A regional security contractor advertises 2N installation and service for Rockland County, including Clarkstown, Orangetown, Ramapo, Haverstraw, Stony Point, and the county’s villages. The page describes 2N alongside Aiphone, ButterflyMX, Comelit, and Akuvox, but it does not document a specific completed 2N project in Rockland — https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+
+- A Rockland intercom-repair page states that local service situations include multi-family lobby panels in Suffern, Monsey, and Spring Valley; estate-gate intercoms in Pomona, Wesley Hills, and Tallman; smart video doorbells in New City, Nanuet, and West Nyack; single-family video intercoms in Clarkstown; outdoor panels in Nyack and Piermont; Victorian-era residential retrofits in Nyack, Piermont, and Tappan; and mixed-use properties in Pearl River. These are contractor-described service categories, not independently verified building inventories — https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
+
+- The same page identifies legacy and competing systems that may affect a 2N retrofit or replacement: Aiphone GT, Mircom TX3, DoorKing, Linear, LiftMaster, Ring, DoorBird, and other intercom platforms — https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
+
+- A Rockland installation page describes service for single-family homes, two-to-four-unit buildings, gates, vacation rentals, apartment buildings, commercial properties, video intercoms, wireless intercoms, and smart-building entry systems — https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+
+- A contractor advertises a Rockland County service-call fee of $250. This is a contractor-specific charge, not a market-wide 2N installation price — https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+
+- A regional elevator-access page says 2N systems may be used in Rockland elevator buildings and may integrate with elevator control when the appropriate modules are used. The page specifically describes 2N as one option for developers of new rental properties — https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-rockland-county
+
+- A regional installer states that it services Rockland County from the Hudson Valley and lists 2N among the systems it installs and services. The page does not provide Rockland-specific wiring diagrams, permit records, or documented 2N addresses — https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+
+- A New York intercom installer describes 2N as an IP video-intercom platform with modular entrance panels, indoor stations, and compatible access-control equipment. The source is not Rockland-specific — https://www.imperasecurity.com/security-systems/intercom
+
+- A New York security company advertises 2N installation in the tri-state area and describes use in custom security solutions. The source does not identify a Rockland installation or local project — https://www.paragonsecurityny.com/brands/2n/
+
+- A New York installer lists 2N with audio, video, IP, and telephone-entry systems. The source does not provide Rockland-specific building, wiring, or code information — https://www.paragonsecurityny.com/security-systems/intercom/audio-intercom/
+
+- A New York City 2N installer advertises installation, repair, and maintenance but does not document Rockland-specific work — https://vertexsecurity.com/brand/2n/
+
+- A published 2N review says 2N does not publish official prices and reports third-party hardware estimates of approximately $1,000 to $4,150 or more before modules, mounting equipment, installation, and recurring My2N fees. These are broad third-party estimates, not a Rockland quote — https://butterflymx.com/blog/2n-intercom-review/
+
+- A regional comparison page states that 2N IP video-intercom installations may start at $900 installed through that provider. This is an advertised starting price, not a guaranteed Rockland price or a complete-building quote — https://www.abstractenterprisessecuritysystems.com/doorbird-vs-2n
+
+- **HPD violations:** EMPTY. No real Rockland-specific HPD violation finding was available in the gathered results. Rockland County municipalities are outside New York City HPD jurisdiction, so NYC HPD data would not ordinarily be the applicable local building-enforcement source.
+
+- **311 complaints:** EMPTY. No Rockland-specific 311 complaint concerning 2N intercoms, building entry, door systems, or related access control was found in the gathered results.
+
+- **DOB permits:** EMPTY. No Rockland-specific DOB permit record for a 2N intercom installation was found in the gathered results.
+
+- **LPC rules:** EMPTY. No Rockland-specific landmark-preservation rule concerning 2N intercom equipment, entrance panels, façade penetrations, or wiring was found in the gathered results.
+
+- **Local news:** EMPTY. No local-news report specifically discussing 2N intercoms in Rockland was found in the gathered results.
+
+- **Reddit:** EMPTY. No Reddit thread specifically asking about or discussing 2N intercoms in Rockland was found in the gathered results.
+
+- **Quora:** EMPTY. No Quora question specifically about 2N intercoms in Rockland was found in the gathered results.
+
+- **Yelp:** EMPTY. No Yelp complaint or praise specifically concerning 2N intercom service in Rockland was found in the gathered results.
+
+- **Google People Also Ask:** EMPTY. The gathered search results did not provide Google People Also Ask questions.
+
+- **Google People Also Search For / related searches:** EMPTY. The gathered search results did not provide Google related-search data.
+
+- **AnswerThePublic-style fan-out:** EMPTY. No directly observed AnswerThePublic result was available.
+
+- **Bing question results:** EMPTY. No directly observed Bing question results were available.
+
+- **DuckDuckGo question results:** EMPTY. No directly observed DuckDuckGo question results were available.
+
+- **X, YouTube, TikTok, Hacker News, and Polymarket:** EMPTY. No relevant result was found in the gathered search results.
+
+### Questions people ask — 2N Intercom in Rockland
+
+- EMPTY — PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket — No directly observed question results were available in the gathered search results.
+
+### AI Overview — 2N Intercom in Rockland
+
+- EMPTY — No Google AI Overview output or cited source was available in the gathered results for “2N intercom Rockland.”
+
+- EMPTY — No Google AI Overview output or cited source was available in the gathered results for “2N intercom cost Rockland.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://www.connextivity.com/partners/2n
+- https://www.imperasecurity.com/security-systems/intercom
+- https://www.paragonsecurityny.com/brands/2n/
+- https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-rockland-county
+- https://vertexsecurity.com/brand/2n/
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.paragonsecurityny.com/security-systems/intercom/audio-intercom/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/doorbird-vs-2n
+- https://butterflymx.com/blog/2n-intercom-review/
+
+## Westchester, Westchester — /2n-intercom-westchester-county (factory research, 2026-12-07)
+
+- Local search results identify **Westchester County** as a service area for modern 2N IP intercom systems used in offices, apartments, and facilities — https://www.connextivity.com/partners/2n
+
+- A Westchester intercom installer describes 2N as an option for buildings needing **IP-based systems with advanced access management**, alongside Aiphone, ButterflyMX, Comelit, Akuvox, DoorBird, Siedle, Urmet, and Fermax — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+
+- The same local service page identifies the relevant property types as **homes, apartment buildings, co-ops, and commercial properties** in Yonkers, White Plains, New Rochelle, Mount Vernon, Scarsdale, and other Westchester communities — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+
+- A Hudson Valley repair provider lists **2N intercom repair** for Westchester and says lower Hudson Valley calls, including Westchester, may receive same-day service when placed before noon; this is a provider claim, not independently verified service-performance data — https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+
+- A local apartment-intercom page lists 2N among systems installed and serviced for **multi-unit apartment buildings**, including buildings that may still have older Nutone, M&S Systems, or other legacy equipment requiring replacement or integration — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+
+- A Westchester residential smart-home project specifically reports **intercom and gate control by 2N systems**, showing a local residential use case involving controlled property access rather than only apartment entry — https://www.pse-av.com/portfolio/westchester-residence
+
+- A regional buyer’s guide characterizes 2N as a **premium IP intercom and access-control** option for apartment buildings and lists Westchester County among the markets served by the provider — https://www.entrypointsecurity.net/resources/best-intercom-systems-nyc-apartment-buildings
+
+- A local NYC-area security company states that **My2N cloud calling may require additional licenses**, while some management features may be available without an added charge; the page discusses 2N installation costs in the broader New York market, not a Westchester-specific quote — https://www.imperasecurity.com/blog/intercom-installation-cost-nyc
+
+- A regional installer advertises 2N services for **apartment buildings, co-ops, condos, offices, and commercial properties**; the indexed result did not establish a Westchester-specific project or price — https://www.imperasecurity.com/2n-installer-nyc
+
+- A local comparison page states that 2N IP video intercom installations begin at **$900 installed** on that provider’s NYC-area pricing page, and that building-wide systems for roughly 5–30 apartments may start around **$1,200–$5,000 or more**, depending on unit count and system. These are advertised prices, not verified Westchester bids — https://www.abstractenterprisessecuritysystems.com/doorbird-vs-2n
+
+- A separate Westchester-area intercom page gives broad advertised ranges of **$400–$900 for audio door buzzers**, **$700–$1,800 for video systems in homes and small buildings**, and **$1,200–$4,500 for multi-unit buildings**, but does not identify a 2N-specific price breakdown — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-heights-bronx-ny
+
+- Search results did not provide verified evidence about Westchester **HPD violations, 311 complaints, DOB permits, or LPC rules** specifically tied to 2N intercom installations. EMPTY — no verified source found.
+
+- Search results did not provide verified local news coverage specifically about 2N intercom systems in Westchester County. EMPTY — no verified source found.
+
+- Search results did not provide verified Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket discussions specifically asking about 2N intercom in Westchester. EMPTY — no verified source found.
+
+- Search results did not establish particular Westchester blocks or businesses with documented 2N installations beyond the general categories of homes, apartments, co-ops, offices, commercial properties, facilities, and one residential gate-control project. EMPTY — no additional verified block- or business-level finding found.
+
+### Questions people ask — 2N Intercom in Westchester
+
+- What’s the best video intercom for a Westchester apartment building? — where seen (local service-page FAQ) — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+
+- Do you serve all Westchester County towns? — where seen (local service-page FAQ) — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+
+- What intercom brands do you install in Westchester? — where seen (local service-page FAQ) — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+
+- Where do I get an intercom repaired in Westchester? — where seen (local repair-page FAQ) — https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+
+- How much does intercom installation cost in Westchester Heights? — where seen (local service-page FAQ; Westchester Heights is in the Bronx, not Westchester County) — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-heights-bronx-ny
+
+- What is the cost of a 2N intercom installation? — where seen (NYC-area cost article) — https://www.imperasecurity.com/blog/intercom-installation-cost-nyc
+
+- Does My2N require additional licenses? — where seen (NYC-area cost article) — https://www.imperasecurity.com/blog/intercom-installation-cost-nyc
+
+- How much does a 2N IP video intercom cost installed? — where seen (local comparison page) — https://www.abstractenterprisessecuritysystems.com/doorbird-vs-2n
+
+- How much does a building-wide intercom system cost for 5 to 30 apartments? — where seen (local comparison page) — https://www.abstractenterprisessecuritysystems.com/doorbird-vs-2n
+
+- What property types use 2N intercom systems? — where seen (provider service descriptions; phrased as a research question rather than a verbatim user query) — https://www.imperasecurity.com/2n-installer-nyc
+
+- Can 2N control a residential gate? — where seen (local project description; phrased as a research question rather than a verbatim user query) — https://www.pse-av.com/portfolio/westchester-residence
+
+- Can 2N be used in an apartment building, co-op, condo, office, or commercial property? — where seen (provider service description; phrased as a research question rather than a verbatim user query) — https://www.imperasecurity.com/2n-installer-nyc
+
+- Does 2N work with older intercom wiring or legacy systems? — where seen (local service-page brand and repair descriptions; no direct technical compatibility claim was verified) — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+
+- What local permits or approvals are required for a 2N intercom in Westchester? — where seen (Google PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+
+- What does Google’s People Also Ask show for “2N intercom Westchester”? — where seen (PAA) — EMPTY
+
+- What does Google’s People Also Search For show for “2N intercom Westchester”? — where seen (PASF) — EMPTY
+
+- What related questions does AnswerThePublic show for “2N intercom Westchester”? — where seen (AnswerThePublic) — EMPTY
+
+- What questions does Bing show that Google does not? — where seen (Bing) — EMPTY
+
+- What questions does DuckDuckGo show that Google does not? — where seen (DuckDuckGo) — EMPTY
+
+- Are there Reddit threads asking about 2N intercom in Westchester, r/Westchester, r/AskNYC, r/homesecurity, or r/longisland? — where seen (Reddit) — EMPTY
+
+- Are there Quora questions about 2N intercom in Westchester? — where seen (Quora) — EMPTY
+
+- Are there Yelp complaints or praise about comparable intercom installation or repair services near Westchester? — where seen (Yelp) — EMPTY
+
+### AI Overview — 2N Intercom in Westchester
+
+- Google AI Overview for “2N intercom Westchester” — EMPTY; no AI Overview text or cited source was available in the gathered results.
+
+- Google AI Overview for “2N intercom cost Westchester” — EMPTY; no AI Overview text or cited source was available in the gathered results.
+
+Sources:
+- https://www.connextivity.com/partners/2n
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://www.pse-av.com/portfolio/westchester-residence
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-heights-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-westchester-heights-bronx-ny
+- https://www.entrypointsecurity.net/resources/best-intercom-systems-nyc-apartment-buildings
+- https://www.imperasecurity.com/blog/intercom-installation-cost-nyc
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-long-island-ny
+- https://targetsecurity.net/solutions/integrated-solutions
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/doorbird-vs-2n
+- https://www.paragonsecurityny.com/brands/2n/
+- https://www.imperasecurity.com/2n-installer-nyc
