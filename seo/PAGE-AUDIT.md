@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-07 12:22 UTC)
+# Blueprint audit (2026-12-07 14:11 UTC)
 
-Checked so far: 3,215 of 3,219 service pages (sweep position 1,285).
+Checked so far: 3,215 of 3,219 service pages (sweep position 1,585).
 Pass the full blueprint check: 127. Fail: 3,088.
-Sent back to the factory for a rebuild this run: 20 (door-buzzer-repair-greenwood-heights-brooklyn-ny, door-buzzer-repair-harding-park-bronx-ny, door-buzzer-repair-highland-park-brooklyn-ny, door-buzzer-repair-homecrest-brooklyn-ny, door-buzzer-repair-hudson-hill-bronx-ny, door-buzzer-repair-indian-village-bronx-ny, door-buzzer-repair-kensington-brooklyn-ny, door-buzzer-repair-locust-point-bronx-ny, door-buzzer-repair-madison-brooklyn-ny, door-buzzer-repair-manhattan-beach-brooklyn-ny...)
+Sent back to the factory for a rebuild this run: 20 (fire-alarm-installation-east-tremont-bronx-ny, fire-alarm-installation-east-williamsburg-brooklyn-ny, fire-alarm-installation-eastchester-bronx-ny, fire-alarm-installation-edenwald-bronx-ny, fire-alarm-installation-edgewater-park-bronx-ny, fire-alarm-installation-fieldston-bronx-ny, fire-alarm-installation-fiske-terrace-brooklyn-ny, fire-alarm-installation-flatbush-brooklyn-ny, fire-alarm-installation-flatlands-brooklyn-ny, fire-alarm-installation-fort-greene-brooklyn-ny...)
 
 ## Most common failures
 
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 20 (door-buzzer-repair-greenwoo
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,678) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,684) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
