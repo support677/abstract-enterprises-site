@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-07 09:06 UTC)
+# Blueprint audit (2026-12-07 10:03 UTC)
 
-Checked so far: 3,215 of 3,216 service pages (sweep position 685).
+Checked so far: 3,215 of 3,219 service pages (sweep position 985).
 Pass the full blueprint check: 127. Fail: 3,088.
-Sent back to the factory for a rebuild this run: 20 (cctv-installation-manhattan, cctv-installation-nassau-county, cctv-installation-nyc, cctv-installation-orange-county, cctv-installation-putnam-county, cctv-installation-queens, cctv-installation-rockland-county, cctv-installation-staten-island, cctv-installation-suffolk-county, comelit-intercom-bronx...)
+Sent back to the factory for a rebuild this run: 20 (door-buzzer-installation-prospect-park-south-brooklyn-ny, door-buzzer-installation-remsen-village-brooklyn-ny, door-buzzer-installation-ridgewood-brooklyn-ny, door-buzzer-installation-sea-gate-brooklyn-ny, door-buzzer-installation-sheepshead-bay-brooklyn-ny, door-buzzer-installation-south-slope-brooklyn-ny, door-buzzer-installation-south-williamsburg-brooklyn-ny, door-buzzer-installation-spring-creek-brooklyn-ny, door-buzzer-installation-starrett-city-brooklyn-ny, door-buzzer-repair-brownsville-brooklyn-ny...)
 
 ## Most common failures
 
