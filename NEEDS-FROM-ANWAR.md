@@ -1,11 +1,11 @@
-# Waiting on Anwar (2026-12-07 00:45 UTC)
+# Waiting on Anwar (2026-12-07 03:36 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
 service | needs | queued pages
 ---|---|---
 door-buzzer-installation | keyword list | 66
-security-camera-repair | keyword list | 35
+security-camera-repair | keyword list | 39
 cat6-repair | keyword list | 31
 fiber-optic-installation | keyword list | 30
 sonos-installation | keyword list | 20
@@ -22,6 +22,7 @@ swann-camera-installation | keyword list + photos | 16
 speco-camera-installation | keyword list + photos | 16
 smart-home-installation | photos | 16
 siedle-intercom | photos | 16
+security-cameras | photos | 16
 ring-camera-installation | keyword list | 16
 reolink-camera-installation | keyword list | 16
 q-see-camera-installation | keyword list + photos | 16
