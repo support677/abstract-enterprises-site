@@ -593,3 +593,6 @@ Dec 4 2026 (Anwar): monitoring, fire alarm and maintenance phrases removed — e
 - commercial remote alarm management
 - property management alarm systems
 - alarm system takeover
+
+## Photos (Anwar, Dec 7 2026)
+Hero photo and first photos on every alarm page and alarm video: the 10 branded installer photos `images/alarm-installation/alarm-installation-branded-*.webp` (panels, keypads, motion and door sensors, siren, old-system upgrade), a different one per page in the same area. Never camera, video doorbell, intercom or fire alarm photos on alarm pages (BLUEPRINT hard rule 15). Alt text = a keyword from this list + the page's area.
