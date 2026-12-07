@@ -182,3 +182,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-07 | Arlo Camera Installation - Hudson Valley Hub, 6 Counties | https://gamma.app/docs/pucbivotjkb0rnz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/arlo-camera-installation-hudson-valley
 2026-12-07 | eufy Camera Installation Long Island hub: Nassau & Suffolk | https://gamma.app/docs/iiyag40q8eakgpm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/eufy-camera-installation-long-island
 2026-12-07 | Eufy Camera Installation NYC hub | https://gamma.app/docs/pipoy6thr2rsdpw (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/eufy-camera-installation-nyc
+2026-12-07 | GeoVision Camera Installation | https://gamma.app/docs/ftxie4owh36gj5e (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/geovision-camera-installation-hudson-valley
+2026-12-07 | Arlo Camera Installation Long Island | https://gamma.app/docs/ytf6xn2s2lxr7tr (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/arlo-camera-installation-long-island
+2026-12-07 | Elevator Access Control Installation Long Island NY | https://gamma.app/docs/p7b3mnaqzio814i (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-long-island
+2026-12-07 | Elevator Access Control Installation Hudson Valley NY | https://gamma.app/docs/md0te70acbs0c7w (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-hudson-valley
+2026-12-07 | CCTV Installation Long Island | https://gamma.app/docs/xx0x3n0bxgkc7p0 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-long-island
