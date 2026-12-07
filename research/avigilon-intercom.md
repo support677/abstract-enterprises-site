@@ -860,3 +860,108 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-westchester-county
 - https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
 - https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-nyc
+
+## Nassau, Nassau — /avigilon-intercom-nassau-county (factory research, 2026-12-07)
+
+- Local service coverage found for **Nassau County and Suffolk County**, including village downtowns, outlying commercial and industrial properties, multifamily buildings, offices, schools, childcare centers, warehouses, gated properties, and estate entrances — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-long-island
+
+- Nassau village downtowns may involve mixed-use buildings with a shop below and apartments above; the relevant intercom work can therefore include multiple entrances, tenant directories, door-release hardware, and separate residential and commercial access paths — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-long-island
+
+- **1960s garden-apartment complexes** are identified as a local building situation with several entrance doors, making entrance-by-entrance wiring, directory programming, and access-control integration relevant — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-long-island
+
+- Managed office buildings and office parks in Nassau may need video intercom, access control, mobile or cloud credentials, and integration with existing security systems — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-long-island
+
+- Schools and childcare centers are identified as properties where visitor screening is important; the service page associates these sites with Avigilon intercom and controlled entry — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-long-island
+
+- Industrial and warehouse sites may combine an intercom with a vehicle gate, long cable paths, camera coverage, and access-control equipment — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-long-island
+
+- Private Nassau properties with long driveways or estate gates may require gate intercoms and integration with other access equipment rather than a conventional lobby station — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-long-island
+
+- Avigilon’s **Video Intercom Reader Pro** is described as combining a multi-technology reader, AI intercom, and virtual directory for call routing at an entry — https://www.telecomny.com/avigilon/door-readers.htm
+
+- Avigilon access-control equipment is described as supporting video and intercom capabilities, end-to-end encryption, mobile technologies, and cloud-based operation — https://www.telecomny.com/avigilon/door-readers.htm
+
+- Avigilon access-control cloud service is described as including live video and intercom capabilities — https://www.telecomny.com/avigilon/access-control-cloud.htm
+
+- A Nassau County commercial-security service page describes video intercom as part of an integrated system with cameras, access control, and intrusion alarms for downtown retail, medical corridors, and industrial parks — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-nassau-county
+
+- The same local service page identifies Nassau applications including **turnpike retail, medical corridors, downtown properties, and industrial parks** — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-nassau-county
+
+- A Nassau access-control page identifies **Avigilon Alta**, formerly associated with Openpath, as a mobile-first cloud platform with wave-to-unlock and video integration; it specifically names Garden City and Mineola office tenants as relevant users — https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+
+- A cited retrofit example combines a legacy DoorKing telephone-entry system with HID readers, Avigilon Alta cloud access, a license-plate-recognition camera at a gate, and an Aiphone intercom at a residence — https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+
+- Existing modern camera systems may be reusable for integration with access control and intercom; the source specifically lists Hikvision, Dahua, Axis, Hanwha, Bosch, and Avigilon systems as possible existing platforms — https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+
+- A Nassau camera-repair page states that local customers often pair camera repair with intercom or access-control work during the same visit and identifies Avigilon among enterprise camera systems found in Nassau — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nassau-county
+
+- Apartment-building work may combine video intercom, CCTV, card or fob access control, and event recording so that buzz-ins and entries are recorded — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county
+
+- For federally funded, HUD, Section 8 project-based, or public-housing properties, the source recommends NDAA-compliant camera lines and identifies Avigilon among the listed compliant options; this is relevant when intercom work is integrated with building video surveillance — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county
+
+- A Nassau commercial-camera page states that CCTV can be integrated with card and fob access control and video intercom for multi-tenant, dealership, and warehouse buildings — https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-nassau-county
+
+- A local Avigilon integrator advertises integrated surveillance, analytics, access control, and intercom solutions for multifamily properties across Long Island — https://www.intelli-tec.net/avigilon/
+
+- A Long Island Avigilon integrator identifies Nassau County as part of its service area and states that Avigilon ACC software can work with existing access control, intercom, external alarms, and point-of-sale systems — https://www.goiwt.com/avigilon/index.htm
+
+- A local telecom dealer identifies itself as a Motorola-authorized Avigilon dealer serving Nassau County and describes Avigilon readers with built-in video and intercom capabilities — https://www.telecomny.com/avigilon/access-control.htm
+
+- Local Avigilon hardware, software-license, permit, inspection, and installation pricing for Nassau was not established in the gathered results. — EMPTY
+
+- Nassau County or Nassau village HPD violations relevant specifically to Avigilon intercom were not found in the gathered results. — EMPTY
+
+- Nassau County or Nassau village 311 complaints specifically concerning Avigilon intercom, apartment intercoms, or failed entry systems were not found in the gathered results. — EMPTY
+
+- Nassau County or Nassau village DOB permits specifically naming Avigilon intercom were not found in the gathered results. — EMPTY
+
+- Nassau or Nassau village LPC rules specifically addressing Avigilon intercom equipment were not found in the gathered results. — EMPTY
+
+- Local Nassau news reports specifically about Avigilon intercom were not found in the gathered results. — EMPTY
+
+- Local Reddit threads specifically asking about Avigilon intercom in Nassau were not found in the gathered results. — EMPTY
+
+- Local Quora questions specifically asking about Avigilon intercom in Nassau were not found in the gathered results. — EMPTY
+
+- Yelp complaints or praise specifically about Avigilon intercom service near Nassau were not found in the gathered results. — EMPTY
+
+### Questions people ask — Avigilon Intercom in Nassau
+
+- EMPTY — PAA — EMPTY
+
+- EMPTY — PASF — EMPTY
+
+- EMPTY — AnswerThePublic — EMPTY
+
+- EMPTY — Bing — EMPTY
+
+- EMPTY — DuckDuckGo — EMPTY
+
+- EMPTY — Reddit — EMPTY
+
+- EMPTY — Quora — EMPTY
+
+- EMPTY — Yelp — EMPTY
+
+### AI Overview — Avigilon Intercom in Nassau
+
+- No Google AI Overview result was available in the gathered search results for “avigilon intercom Nassau.” — EMPTY
+
+- No Google AI Overview result was available in the gathered search results for “avigilon intercom cost Nassau.” — EMPTY
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-long-island
+- https://www.telecomny.com/avigilon/door-readers.htm
+- https://www.telecomny.com/avigilon/access-control-cloud.htm
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-hudson-valley
+- https://www.goiwt.com/avigilon/index.htm
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-nassau-county
+- https://www.intelli-tec.net/avigilon/
+- https://www.telecomny.com/avigilon/access-control.htm
