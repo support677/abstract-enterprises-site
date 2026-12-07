@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-07 10:03 UTC)
+# Blueprint audit (2026-12-07 12:22 UTC)
 
-Checked so far: 3,215 of 3,219 service pages (sweep position 985).
+Checked so far: 3,215 of 3,219 service pages (sweep position 1,285).
 Pass the full blueprint check: 127. Fail: 3,088.
-Sent back to the factory for a rebuild this run: 20 (door-buzzer-installation-prospect-park-south-brooklyn-ny, door-buzzer-installation-remsen-village-brooklyn-ny, door-buzzer-installation-ridgewood-brooklyn-ny, door-buzzer-installation-sea-gate-brooklyn-ny, door-buzzer-installation-sheepshead-bay-brooklyn-ny, door-buzzer-installation-south-slope-brooklyn-ny, door-buzzer-installation-south-williamsburg-brooklyn-ny, door-buzzer-installation-spring-creek-brooklyn-ny, door-buzzer-installation-starrett-city-brooklyn-ny, door-buzzer-repair-brownsville-brooklyn-ny...)
+Sent back to the factory for a rebuild this run: 20 (door-buzzer-repair-greenwood-heights-brooklyn-ny, door-buzzer-repair-harding-park-bronx-ny, door-buzzer-repair-highland-park-brooklyn-ny, door-buzzer-repair-homecrest-brooklyn-ny, door-buzzer-repair-hudson-hill-bronx-ny, door-buzzer-repair-indian-village-bronx-ny, door-buzzer-repair-kensington-brooklyn-ny, door-buzzer-repair-locust-point-bronx-ny, door-buzzer-repair-madison-brooklyn-ny, door-buzzer-repair-manhattan-beach-brooklyn-ny...)
 
 ## Most common failures
 
