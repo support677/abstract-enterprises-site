@@ -211,6 +211,13 @@ def parse(path):
         p = os.path.join(SITE, src.lstrip("/"))
         if os.path.exists(p):
             imgs.append(src)
+    # Anwar (Dec 7 2026): a video only shows photos of the service it advertises. Alarm/mag lock/intercom
+    # videos had camera photos because the page borrowed them; drop any photo of another service's gear.
+    _svc = service.lower()
+    _is_cam = any(w in _svc for w in ("camera", "cctv", "surveillance", "nvr", "dvr", "video wall", "security system"))
+    _cam_words = ("camera", "cam-", "-cam", "dome", "bullet", "recorder", "nvr", "dvr", "ptz", "cctv", "surveillance", "turret")
+    imgs = [s for s in imgs if "_wrong-service" not in s and
+            (_is_cam or not any(c in s.lower() for c in _cam_words))]
     if len(imgs) < 4:   # page is short on (working) photos: borrow the best-matching real job photos from the library
         svc_words = [w for w in service.lower().replace("-", " ").split() if len(w) > 2 and w not in
                      ("installation", "install", "repair", "service", "services", "system", "systems", "and")] or service.lower().split()
@@ -229,8 +236,8 @@ def parse(path):
                 if fl.startswith(d.lower() + "-"):
                     fl = fl[len(d) + 1:]
                 sc_ = sum(2 for w in svc_words if w in fl) + sum(1 for w in svc_words if w in d)
-                if "camera" not in " ".join(svc_words) and any(c in fl for c in ("camera", "dome", "bullet", "recorder", "nvr", "ptz")):
-                    sc_ -= 4
+                if not _is_cam and any(c in fl for c in _cam_words):
+                    continue   # never borrow camera photos for a non-camera service
                 if sc_ > 0:
                     scored.append((sc_, (hash(name) ^ seed) & 0xffff, "/images/%s/%s" % (d, f)))
         for _, _, cand in sorted(scored, key=lambda x: (-x[0], x[1]))[:8]:
