@@ -141,3 +141,9 @@ Date | Page | Doc URL | Site page
 2026-12-06 | Cat6 Repair NYC | https://docs.google.com/document/d/1qk3dtWAdpy1Wp2Rhbq2iGLGfWUASNukJ-ULWsTeX250/edit | https://www.abstractenterprisessecuritysystems.com/cat6-repair-nyc
 2026-12-06 | Cat6 Repair Long Island | https://docs.google.com/document/d/1XJcD2m1No3H0GrPhE6PUL94utm4UrpFZOddx4t4kyu4/edit | https://www.abstractenterprisessecuritysystems.com/cat6-repair-long-island
 # 2026-12-06: (off-site task): no extra docs - today's 6-doc batch was already built by the page-factory run (see OFFSITE-RUNS.md). Link sharing still refused by the Drive connector.
+2026-12-07 | Soundbar Installation Long Island | https://docs.google.com/document/d/1Zr-1-AQ3hjyUQs0U6e1oNGRN4GkqWjpyfSugXphVUe0/edit | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-long-island
+2026-12-07 | Fiber Optic Installation Long Island | https://docs.google.com/document/d/1GyFSGiye6qE7IJtSSSKLoV7tigAcmmQN0ZNGMzZaMOE/edit | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-long-island
+2026-12-07 | Sonos Installation Hudson Valley | https://docs.google.com/document/d/1tEKpbADf5uKycll9VbXKLZzwSpdUOzxUYNJBVPlpiiE/edit | https://www.abstractenterprisessecuritysystems.com/sonos-installation-hudson-valley
+2026-12-07 | Cat6 Repair Hudson Valley | https://docs.google.com/document/d/1AhRWTDl45BfbwVgXRxQdm0Dnf35w5LanHkZ16lTWMXA/edit | https://www.abstractenterprisessecuritysystems.com/cat6-repair-hudson-valley
+2026-12-07 | Luminys Camera Installation, Hudson Valley Hub NY | https://docs.google.com/document/d/1seA4xIee8D1Ucqaxj_Cd2plxby8-Q5v7F4fUmqslSFU/edit | https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-hudson-valley
+2026-12-07 | Reolink Camera Installation NYC hub | https://docs.google.com/document/d/1mTyoPx9Dn19hPPm82QxnPeBuE9H1uL3NMuW5eJaNfro/edit | https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-nyc
