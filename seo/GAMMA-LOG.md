@@ -177,3 +177,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-11-28 | AVYCON camera installation Hudson Valley | https://gamma.app/docs/3s11bcnws02wzyz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/avycon-camera-installation-hudson-valley
 2026-11-28 | GeoVision camera installation Long Island | https://gamma.app/docs/07f1sm3vgq8k7uz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/geovision-camera-installation-long-island
 2026-12-07 | AVYCON Camera Installation Long Island hub, Nassau & Suffolk | https://gamma.app/docs/xd6e0xfuz1a2su3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/avycon-camera-installation-long-island
+2026-12-07 | First Alert Camera Installation | https://gamma.app/docs/nw0gwwinu0ev6ys (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/first-alert-camera-installation-long-island
+2026-12-07 | First Alert Camera Installation NYC Hub | https://gamma.app/docs/vsrtwjz1c2hexuq (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/first-alert-camera-installation-nyc
+2026-12-07 | Arlo Camera Installation - Hudson Valley Hub, 6 Counties | https://gamma.app/docs/pucbivotjkb0rnz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/arlo-camera-installation-hudson-valley
+2026-12-07 | eufy Camera Installation Long Island hub: Nassau & Suffolk | https://gamma.app/docs/iiyag40q8eakgpm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/eufy-camera-installation-long-island
+2026-12-07 | Eufy Camera Installation NYC hub | https://gamma.app/docs/pipoy6thr2rsdpw (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/eufy-camera-installation-nyc
