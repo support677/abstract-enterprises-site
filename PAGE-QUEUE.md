@@ -381,10 +381,10 @@ LIVE | security-camera-repair-stuyvesant-heights-brooklyn-ny | Security Camera R
 LIVE | security-camera-repair-sunset-park-brooklyn-ny | Security Camera Repair | Sunset Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-vinegar-hill-brooklyn-ny | Security Camera Repair | Vinegar Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-weeksville-brooklyn-ny | Security Camera Repair | Weeksville, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-williamsburg-brooklyn-ny | Security Camera Repair | Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-windsor-terrace-brooklyn-ny | Security Camera Repair | Windsor Terrace, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-wingate-brooklyn-ny | Security Camera Repair | Wingate, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-wyckoff-heights-brooklyn-ny | Security Camera Repair | Wyckoff Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-williamsburg-brooklyn-ny | Security Camera Repair | Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-windsor-terrace-brooklyn-ny | Security Camera Repair | Windsor Terrace, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-wingate-brooklyn-ny | Security Camera Repair | Wingate, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-wyckoff-heights-brooklyn-ny | Security Camera Repair | Wyckoff Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 # Anwar Nov 11 2026: rebuild every Brooklyn door buzzer repair neighborhood page with keywords/door-buzzer-repair.md (list + neighborhood as geo modifier).
 BUILDING 2026-12-06T18:24Z factory REBUILD | door-buzzer-repair-bath-beach-brooklyn-ny | Door Buzzer Repair | Bath Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-06T18:24Z factory REBUILD | door-buzzer-repair-borough-park-brooklyn-ny | Door Buzzer Repair | Borough Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -725,21 +725,21 @@ LIVE | sonos-installation-fort-greene-brooklyn-ny | Sonos Installation | Fort Gr
 REBUILD | sonos-installation-jackson-heights-queens-ny | Sonos Installation | Jackson Heights, Queens | up /sonos-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | sonos-installation-morris-park-bronx-ny | Sonos Installation | Morris Park, Bronx | up /sonos-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | sonos-installation-west-brighton-staten-island-ny | Sonos Installation | West Brighton, Staten Island | up /sonos-installation-staten-island | (347) 934-8335 | GBP Brooklyn
-LIVE | security-cameras-nyc | Security Cameras | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | security-cameras-long-island | Security Cameras | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | security-cameras-hudson-valley | Security Cameras | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | security-cameras-manhattan | Security Cameras | Manhattan | up /security-cameras-nyc | (929) 560-0737 | GBP Bronx
-LIVE | security-cameras-brooklyn | Security Cameras | Brooklyn | up /security-cameras-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | security-cameras-queens | Security Cameras | Queens | up /security-cameras-nyc | (347) 434-6392 | GBP Bronx
-LIVE | security-cameras-bronx | Security Cameras | Bronx | up /security-cameras-nyc | (646) 490-0629 | GBP Bronx
-LIVE | security-cameras-staten-island | Security Cameras | Staten Island | up /security-cameras-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | security-cameras-nassau-county | Security Cameras | Nassau | up /security-cameras-long-island | (516) 346-5778 | GBP Brooklyn
-LIVE | security-cameras-suffolk-county | Security Cameras | Suffolk | up /security-cameras-long-island | (631) 407-2884 | GBP Brooklyn
-LIVE | security-cameras-westchester-county | Security Cameras | Westchester | up /security-cameras-hudson-valley | (914) 877-2578 | GBP Bronx
-LIVE | security-cameras-rockland-county | Security Cameras | Rockland | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | security-cameras-orange-county | Security Cameras | Orange | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | security-cameras-putnam-county | Security Cameras | Putnam | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | security-cameras-dutchess-county | Security Cameras | Dutchess | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | security-cameras-nyc | Security Cameras | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | security-cameras-long-island | Security Cameras | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | security-cameras-hudson-valley | Security Cameras | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | security-cameras-manhattan | Security Cameras | Manhattan | up /security-cameras-nyc | (929) 560-0737 | GBP Bronx
+REBUILD | security-cameras-brooklyn | Security Cameras | Brooklyn | up /security-cameras-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-cameras-queens | Security Cameras | Queens | up /security-cameras-nyc | (347) 434-6392 | GBP Bronx
+REBUILD | security-cameras-bronx | Security Cameras | Bronx | up /security-cameras-nyc | (646) 490-0629 | GBP Bronx
+REBUILD | security-cameras-staten-island | Security Cameras | Staten Island | up /security-cameras-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-cameras-nassau-county | Security Cameras | Nassau | up /security-cameras-long-island | (516) 346-5778 | GBP Brooklyn
+REBUILD | security-cameras-suffolk-county | Security Cameras | Suffolk | up /security-cameras-long-island | (631) 407-2884 | GBP Brooklyn
+REBUILD | security-cameras-westchester-county | Security Cameras | Westchester | up /security-cameras-hudson-valley | (914) 877-2578 | GBP Bronx
+REBUILD | security-cameras-rockland-county | Security Cameras | Rockland | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | security-cameras-orange-county | Security Cameras | Orange | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | security-cameras-putnam-county | Security Cameras | Putnam | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | security-cameras-dutchess-county | Security Cameras | Dutchess | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | luminys-camera-installation-manhattan | Luminys Camera Installation | Manhattan | up /luminys-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 TODO | luminys-camera-installation-queens | Luminys Camera Installation | Queens | up /luminys-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 TODO | luminys-camera-installation-bronx | Luminys Camera Installation | Bronx | up /luminys-camera-installation-nyc | (646) 490-0629 | GBP Bronx
@@ -764,7 +764,7 @@ TODO | reolink-camera-installation-orange-county | Reolink Camera Installation |
 TODO | reolink-camera-installation-putnam-county | Reolink Camera Installation | Putnam | up /reolink-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | reolink-camera-installation-dutchess-county | Reolink Camera Installation | Dutchess | up /reolink-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | reolink-camera-installation-ulster-county | Reolink Camera Installation | Ulster | up /reolink-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | security-cameras-ulster-county | Security Cameras | Ulster | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | security-cameras-ulster-county | Security Cameras | Ulster | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | mag-lock-installation-nyc | Mag Lock Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | mag-lock-installation-long-island | Mag Lock Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | mag-lock-installation-hudson-valley | Mag Lock Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
