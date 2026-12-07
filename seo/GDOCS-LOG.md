@@ -147,3 +147,4 @@ Date | Page | Doc URL | Site page
 2026-12-07 | Cat6 Repair Hudson Valley | https://docs.google.com/document/d/1AhRWTDl45BfbwVgXRxQdm0Dnf35w5LanHkZ16lTWMXA/edit | https://www.abstractenterprisessecuritysystems.com/cat6-repair-hudson-valley
 2026-12-07 | Luminys Camera Installation, Hudson Valley Hub NY | https://docs.google.com/document/d/1seA4xIee8D1Ucqaxj_Cd2plxby8-Q5v7F4fUmqslSFU/edit | https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-hudson-valley
 2026-12-07 | Reolink Camera Installation NYC hub | https://docs.google.com/document/d/1mTyoPx9Dn19hPPm82QxnPeBuE9H1uL3NMuW5eJaNfro/edit | https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-nyc
+# 2026-12-07: (off-site task): no extra docs - today's 6-doc batch was already built by the page-factory run. Link sharing still refused by the Drive connector.

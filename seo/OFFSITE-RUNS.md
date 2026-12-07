@@ -8,3 +8,4 @@
 2026-12-06 (off-site task) | Pinterest +3 (today 6), Docs 0 extra (6 already today); NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Guides (repo not in task access), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)
 2026-12-07 | Docs 6, Pinterest 0, writer $0.07; NOT done: warehouse-security-camera-installation-hudson-valley: writer returned no JSON / sonos-installation-nyc: writer returned no JSON / pin AV & Sound Installation Long Island: PINTEREST_CREATE_BOARD failed: Invalid request data provided
 - String should have at most 50 characters on parameter `na / video-wall-installation-nyc: writer returned no JSON
+2026-12-07 (off-site task) | Pinterest +6 (today 6), Docs 0 extra (6 already today); NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Guides (repo not in task access), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)
