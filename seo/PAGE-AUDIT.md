@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-06 21:06 UTC)
+# Blueprint audit (2026-12-07 00:26 UTC)
 
-Checked so far: 3,214 of 3,215 service pages (sweep position 2,100).
+Checked so far: 3,214 of 3,215 service pages (sweep position 2,400).
 Pass the full blueprint check: 126. Fail: 3,088.
-Sent back to the factory for a rebuild this run: 0
+Sent back to the factory for a rebuild this run: 20 (security-camera-installation-prospect-heights-brooklyn-ny, security-camera-installation-prospect-lefferts-gardens-brooklyn-ny, security-camera-installation-prospect-park-south-brooklyn-ny, security-camera-installation-ridgewood-brooklyn-ny, security-camera-installation-riverdale-bronx-ny, security-camera-installation-sea-gate-brooklyn-ny, security-camera-installation-sheepshead-bay-brooklyn-ny, security-camera-installation-silver-beach-bronx-ny, security-camera-installation-soundview-bronx-ny, security-camera-installation-south-slope-brooklyn-ny...)
 
 ## Most common failures
 
