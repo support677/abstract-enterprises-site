@@ -804,3 +804,131 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/doorbird-vs-2n
 - https://www.paragonsecurityny.com/brands/2n/
 - https://www.imperasecurity.com/2n-installer-nyc
+
+## Nassau, Nassau — /2n-intercom-nassau-county (factory research, 2026-12-07)
+
+- Local search results identify 2N dealer and service coverage for Nassau County communities including Massapequa, Bellmore, Wantagh, and Hicksville; the result describes intercom upgrades, service, and installation. — https://sentryaudiovideo.com/2n-long-island/
+- A 2N partner page describes IP intercom installation across the New York metropolitan area, including residential and commercial properties in Nassau and Suffolk counties. — https://www.connextivity.com/partners/2n
+- A tri-state security company states that it installs 2N intercoms and serves the metropolitan area; the search result does not establish a Nassau-specific address or project. — https://www.paragonsecurityny.com/brands/2n/
+- Commercial intercom service is advertised for Nassau locations including Garden City, Great Neck, Hicksville, and Mineola, with installation, field service, and ongoing maintenance. — https://vertexsecurity.com/intercom-systems/
+- A Long Island intercom page lists Nassau communities including Garden City, Hempstead, Mineola, Great Neck, Hicksville, Levittown, Long Beach, Valley Stream, Westbury, Rockville Centre, Freeport, Manhasset, and Floral Park, and says the company services existing systems even when it did not install them. — https://vertexsecurity.com/security-systems-long-island/intercom/
+- The available results describe likely local use cases as **residential homes, apartment or multi-unit buildings, co-ops, commercial properties, and gated or estate properties**; these descriptions come from contractor marketing pages and are not independently verified building inventories. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+- One Nassau intercom contractor advertises audio door-buzzer installations, video intercoms, and multi-unit systems, with pricing affected by entry points, unit count, and whether existing wiring can be reused. These are advertised estimates, not verified market averages. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+- A Nassau door-buzzer page specifically identifies existing wiring and cable-run length as cost factors and says Long Beach co-ops and apartment buildings may require larger video-system installations. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+- A Nassau County pricing page lists 2N among the intercom brands handled by the contractor, but it does not provide a verified 2N-specific Nassau price. — https://www.abstractenterprisessecuritysystems.com/intercom-pricing
+- Nassau-specific **HPD violations**: EMPTY. Nassau County is outside New York City’s HPD jurisdiction, and no Nassau-specific HPD result was found in the available search material.
+- Nassau-specific **311 intercom complaints**: EMPTY. No verifiable Nassau 311 complaint concerning 2N intercoms, apartment buzzers, or related entry systems was found in the available search material.
+- Nassau-specific **DOB permit records for 2N intercom work**: EMPTY. No verifiable Nassau County or municipal permit record tied to a 2N intercom was found in the available search material.
+- Nassau-specific **LPC rules**: EMPTY. No verifiable Nassau-specific Landmarks Preservation Commission rule concerning 2N intercom installation was found in the available search material.
+- Local news reports about 2N intercoms in Nassau: EMPTY.
+- Nassau Reddit discussions about 2N intercoms or related installation problems: EMPTY.
+- Nassau businesses or blocks specifically documented as needing 2N intercom service: EMPTY. The available commercial-service pages name communities and towns, but do not document particular businesses, blocks, buildings, or service incidents.
+- Verified Nassau-specific wiring or AV constraints for 2N systems: EMPTY. The available pages mention reuse of existing wiring, long cable runs, entry points, and unit count as general installation factors, but do not provide site-specific Nassau technical findings. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+- Verified Nassau-specific 2N model, access-control, telephone-entry, elevator, camera, or network requirements: EMPTY.
+
+### Questions people ask — 2N Intercom in Nassau
+
+- EMPTY — no verifiable Google People Also Ask question was captured in the available search material.
+- EMPTY — no verifiable Google People Also Search For or related-search list was captured.
+- EMPTY — no verifiable AnswerThePublic question fan-out was captured.
+- EMPTY — no verifiable Bing question result was captured.
+- EMPTY — no verifiable DuckDuckGo question result was captured.
+- EMPTY — no verifiable Reddit question or thread was captured.
+- EMPTY — no verifiable Quora question was captured.
+- EMPTY — no verifiable Yelp complaint or praise about 2N or comparable intercom service near Nassau was captured.
+- EMPTY — no verifiable X, YouTube, TikTok, Hacker News, or Polymarket question was captured.
+- How much does an intercom system cost in Nassau County? — contractor FAQ/search result, not a verified 2N-specific question source — https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+- How much does a door buzzer or video doorbell cost in Nassau County? — contractor FAQ/search result — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+- What intercom brands do you install in Nassau County? — contractor FAQ/search result — https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+- Do you serve all Nassau County towns? — contractor FAQ/search result — https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+- Can existing intercom wiring be reused in Nassau County? — pricing explanation/search result; phrased as a cost factor rather than a captured PAA question — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+- Does a Nassau co-op or apartment building need a larger video-intercom installation? — pricing explanation/search result; not captured as a direct PAA question — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+
+### AI Overview — 2N Intercom in Nassau
+
+- EMPTY — no verifiable Google AI Overview for “2N intercom Nassau” was captured in the available search material.
+- EMPTY — no verifiable Google AI Overview for “2N intercom cost Nassau” was captured in the available search material.
+- EMPTY — no AI Overview claims or cited sources can be reported without inventing results.
+
+Sources:
+- https://sentryaudiovideo.com/2n-long-island/
+- https://www.connextivity.com/partners/2n
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-pricing
+- https://www.paragonsecurityny.com/brands/2n/
+- https://vertexsecurity.com/intercom-systems/
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-nassau-county
+- https://www.365securitysolution.com/intercom-systems-installation-long-island-ny.html
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-nassau-county
+- https://vertexsecurity.com/brand/2n/
+- https://vertexsecurity.com/security-systems-long-island/intercom/
+
+## Suffolk, Suffolk — /2n-intercom-suffolk-county (factory research, 2026-12-07)
+
+- Search results identify **Sentry Audio Video** as an authorized 2N dealer serving Long Island from Massapequa, with service arranged for Suffolk County properties, including homes, estates, and businesses — https://sentryaudiovideo.com/2n-long-island/
+- Sentry’s stated 2N work includes video-intercom installation, access-control upgrades, automation integration, repair assessments, and system takeovers — https://sentryaudiovideo.com/2n-long-island/
+- For estate gates and residential video entry, Sentry says the assessment considers visitor communication, panel placement, available wiring, and the gate or door interface — https://sentryaudiovideo.com/2n-long-island/
+- An installer serving Suffolk lists 2N among the intercom brands it installs and services, alongside Aiphone, Comelit, Akuvox, ButterflyMX, DoorBird, and others — https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- Suffolk service descriptions found in search cover homes, apartment buildings, commercial properties, gate and driveway intercoms, apartment door buzzers, building door buzzers, multi-tenant systems, and video door buzzers — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-suffolk-county-ny
+- A Suffolk intercom service page describes building-wide systems with per-unit handsets, a door panel, and wiring; it also targets smart intercoms, gate intercoms, estate properties, and commercial systems — https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- A New York apartment-intercom installer says retrofit work may use existing wiring and that project cost depends mainly on the number of units, whether existing wiring is retained, and whether residents receive in-unit monitors or answer calls on phones — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- That same installer publishes a broad example range of **$1,200 to $5,000 or more** for apartment intercom installations, but the result is not Suffolk-specific and should not be treated as a Suffolk quote — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- A separate 2026 pricing page advertises on-site estimates for video intercoms, audio intercoms, and multi-tenant building systems and lists 2N among supported brands; no verified Suffolk-specific 2N price was found — https://www.abstractenterprisessecuritysystems.com/intercom-pricing
+- Connextivity describes 2N IP intercom installation and integration for residential and commercial properties and states that it serves building-entry needs across Nassau and Suffolk counties — https://www.connextivity.com/partners/2n
+- Paragon Security describes 2N installations across audio, video, IP, and telephone-entry applications in New York; the search result does not establish a Suffolk-specific project or price — https://www.paragonsecurityny.com/security-systems/intercom/audio-intercom/
+- Vertex Security has a Suffolk County intercom-installation page, but the available result provides no 2N-specific technical detail, project example, price, or local building case study — https://vertexsecurity.com/intercom-systems/suffolk-county/
+- Search results did not provide verified Suffolk County **HPD violations** relevant to 2N intercoms. Suffolk County is outside New York City’s HPD jurisdiction; EMPTY.
+- Search results did not provide verified Suffolk-specific **311 complaints** about 2N intercoms or building-entry systems; EMPTY.
+- Search results did not provide verified Suffolk-specific **DOB permit** records tied to 2N intercom installations; EMPTY.
+- Search results did not provide verified **LPC rules** affecting 2N intercom work in Suffolk County; EMPTY.
+- Search results did not provide a verified local Suffolk news report about a 2N intercom installation, failure, dispute, or code change; EMPTY.
+- Search results did not provide a verified Reddit thread in r/Suffolk, r/AskNYC, r/homesecurity, or r/longisland asking about 2N intercoms in Suffolk; EMPTY.
+- Search results did not provide a verified Quora question specifically about 2N intercoms in Suffolk; EMPTY.
+- Search results did not provide a verified Yelp complaint or praise item specifically naming 2N intercom service in Suffolk; EMPTY.
+- Search results did not provide verified Suffolk businesses or blocks where a 2N system is documented as installed; EMPTY.
+- Search results did not establish whether a particular Suffolk building has legacy two-wire, coaxial, telephone-entry, Ethernet, fiber, or wireless infrastructure suitable for a 2N retrofit; an on-site wiring survey is therefore necessary. Supporting service context: https://sentryaudiovideo.com/2n-long-island/ and https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- Search results did not establish a Suffolk-specific requirement for permits, inspections, historic approvals, or landlord procedures for 2N intercom work; EMPTY.
+
+### Questions people ask — 2N Intercom in Suffolk
+
+- EMPTY — PAA — no Google People Also Ask questions were available in the gathered results.
+- EMPTY — PASF — no Google People Also Search For items were available in the gathered results.
+- EMPTY — AnswerThePublic — no AnswerThePublic-style results were available in the gathered results.
+- EMPTY — Bing — no Bing question results were available in the gathered results.
+- EMPTY — DuckDuckGo — no DuckDuckGo question results were available in the gathered results.
+- EMPTY — Reddit — no qualifying Reddit question was available in the gathered results.
+- EMPTY — Quora — no qualifying Quora question was available in the gathered results.
+- EMPTY — Yelp — no qualifying Yelp question, complaint, or praise was available in the gathered results.
+- EMPTY — X — no qualifying X question was available in the gathered results.
+- EMPTY — YouTube — no qualifying YouTube question was available in the gathered results.
+- EMPTY — TikTok — no qualifying TikTok question was available in the gathered results.
+- EMPTY — Hacker News — no qualifying Hacker News question was available in the gathered results.
+- EMPTY — Polymarket — no qualifying Polymarket question was available in the gathered results.
+- EMPTY — Google AI Overview — no AI Overview question list was available in the gathered results.
+
+### AI Overview — 2N Intercom in Suffolk
+
+- EMPTY — no Google AI Overview for **“2N intercom Suffolk”** was available in the gathered results.
+- EMPTY — no Google AI Overview for **“2N intercom cost Suffolk”** was available in the gathered results.
+- EMPTY — no AI Overview-cited source could be verified from the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-new-lots-brooklyn-ny
+- https://sentryaudiovideo.com/2n-long-island/
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.connextivity.com/partners/2n
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-suffolk-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-new-utrecht-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-pricing
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-orange-county-ny
+- https://vertexsecurity.com/intercom-systems/suffolk-county/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-staten-island-ny
+- https://www.paragonsecurityny.com/security-systems/intercom/audio-intercom/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-long-island-ny
+- https://www.imperasecurity.com/blog/intercom-installation-cost-nyc
