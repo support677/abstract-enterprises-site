@@ -36,7 +36,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 2185
+"cursor": 2485
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-07",
@@ -139097,7 +139097,7 @@
 "checked": "2026-12-07",
 "fails": 270,
 "first": [
-"rendered word count 6,120 (required 12,000-25,000)",
+"rendered word count 6,124 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for long-island"
@@ -139220,7 +139220,7 @@
 "checked": "2026-12-07",
 "fails": 186,
 "first": [
-"rendered word count 3,931 (required 12,000-25,000)",
+"rendered word count 3,935 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-manhattan-beach-brooklyn-ny', extensionless)"
@@ -139344,7 +139344,7 @@
 "checked": "2026-12-07",
 "fails": 388,
 "first": [
-"rendered word count 6,593 (required 12,000-25,000)",
+"rendered word count 6,597 (required 12,000-25,000)",
 "meta description is 131 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)",
 "visible phone (347) 934-8335 is not approved for manhattan"
@@ -139425,7 +139425,7 @@
 "checked": "2026-12-07",
 "fails": 189,
 "first": [
-"rendered word count 3,782 (required 12,000-25,000)",
+"rendered word count 3,786 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -139552,7 +139552,7 @@
 "checked": "2026-12-07",
 "fails": 162,
 "first": [
-"rendered word count 4,688 (required 12,000-25,000)",
+"rendered word count 4,692 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-marine-park-brooklyn-ny', extensionless)"
@@ -139701,7 +139701,7 @@
 "checked": "2026-12-07",
 "fails": 164,
 "first": [
-"rendered word count 4,692 (required 12,000-25,000)",
+"rendered word count 4,696 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-mill-basin-brooklyn-ny', extensionless)"
@@ -139946,7 +139946,7 @@
 "checked": "2026-12-07",
 "fails": 191,
 "first": [
-"rendered word count 4,080 (required 12,000-25,000)",
+"rendered word count 4,084 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for nassau-county (allowed: (516) 346-5778, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nassau-county",
 "visible phone (347) 934-8335 is not approved for nassau-county"
@@ -140043,7 +140043,7 @@
 "checked": "2026-12-07",
 "fails": 515,
 "first": [
-"rendered word count 5,747 (required 12,000-25,000)",
+"rendered word count 5,751 (required 12,000-25,000)",
 "meta description is 136 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nassau-county (allowed: (516) 346-5778, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nassau-county"
@@ -140120,7 +140120,7 @@
 "checked": "2026-12-07",
 "fails": 164,
 "first": [
-"rendered word count 4,679 (required 12,000-25,000)",
+"rendered word count 4,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-new-lots-brooklyn-ny', extensionless)"
@@ -140222,7 +140222,7 @@
 "checked": "2026-12-07",
 "fails": 188,
 "first": [
-"rendered word count 3,906 (required 12,000-25,000)",
+"rendered word count 3,910 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-new-utrecht-brooklyn-ny', extensionless)"
@@ -140370,7 +140370,7 @@
 "checked": "2026-12-07",
 "fails": 145,
 "first": [
-"rendered word count 5,655 (required 12,000-25,000)",
+"rendered word count 5,659 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -140452,7 +140452,7 @@
 "checked": "2026-12-07",
 "fails": 186,
 "first": [
-"rendered word count 3,919 (required 12,000-25,000)",
+"rendered word count 3,923 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-ocean-hill-brooklyn-ny', extensionless)"
@@ -140624,7 +140624,7 @@
 "checked": "2026-12-07",
 "fails": 514,
 "first": [
-"rendered word count 6,586 (required 12,000-25,000)",
+"rendered word count 6,590 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for orange-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for orange-county"
@@ -140728,7 +140728,7 @@
 "checked": "2026-12-07",
 "fails": 648,
 "first": [
-"rendered word count 6,278 (required 12,000-25,000)",
+"rendered word count 6,282 (required 12,000-25,000)",
 "meta description is 123 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -140832,7 +140832,7 @@
 "checked": "2026-12-07",
 "fails": 647,
 "first": [
-"rendered word count 6,255 (required 12,000-25,000)",
+"rendered word count 6,259 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-parkchester-bronx-ny', extensionless)"
@@ -140988,7 +140988,7 @@
 "checked": "2026-12-07",
 "fails": 648,
 "first": [
-"rendered word count 6,278 (required 12,000-25,000)",
+"rendered word count 6,282 (required 12,000-25,000)",
 "meta description is 122 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -141189,7 +141189,7 @@
 "checked": "2026-12-07",
 "fails": 515,
 "first": [
-"rendered word count 6,610 (required 12,000-25,000)",
+"rendered word count 6,614 (required 12,000-25,000)",
 "meta description is 145 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for putnam-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for putnam-county"
@@ -141271,7 +141271,7 @@
 "checked": "2026-12-07",
 "fails": 223,
 "first": [
-"rendered word count 4,228 (required 12,000-25,000)",
+"rendered word count 4,232 (required 12,000-25,000)",
 "meta description is 144 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for queens"
@@ -141372,7 +141372,7 @@
 "checked": "2026-12-07",
 "fails": 499,
 "first": [
-"rendered word count 5,706 (required 12,000-25,000)",
+"rendered word count 5,710 (required 12,000-25,000)",
 "meta description is 89 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for queens"
@@ -141452,7 +141452,7 @@
 "checked": "2026-12-07",
 "fails": 186,
 "first": [
-"rendered word count 3,858 (required 12,000-25,000)",
+"rendered word count 3,862 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-remsen-village-brooklyn-ny', extensionless)"
@@ -141625,7 +141625,7 @@
 "checked": "2026-12-07",
 "fails": 513,
 "first": [
-"rendered word count 6,569 (required 12,000-25,000)",
+"rendered word count 6,573 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for rockland-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for rockland-county",
 "visible phone (347) 934-8335 is not approved for rockland-county"
@@ -141705,7 +141705,7 @@
 "checked": "2026-12-07",
 "fails": 648,
 "first": [
-"rendered word count 6,255 (required 12,000-25,000)",
+"rendered word count 6,259 (required 12,000-25,000)",
 "meta description is 121 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -141955,7 +141955,7 @@
 "checked": "2026-12-07",
 "fails": 162,
 "first": [
-"rendered word count 4,672 (required 12,000-25,000)",
+"rendered word count 4,676 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-spring-creek-brooklyn-ny', extensionless)"
@@ -142055,7 +142055,7 @@
 "checked": "2026-12-07",
 "fails": 648,
 "first": [
-"rendered word count 6,278 (required 12,000-25,000)",
+"rendered word count 6,282 (required 12,000-25,000)",
 "meta description is 122 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -142159,7 +142159,7 @@
 "checked": "2026-12-07",
 "fails": 188,
 "first": [
-"rendered word count 3,904 (required 12,000-25,000)",
+"rendered word count 3,908 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-starrett-city-brooklyn-ny', extensionless)"
@@ -142285,7 +142285,7 @@
 "checked": "2026-12-07",
 "fails": 303,
 "first": [
-"rendered word count 6,510 (required 12,000-25,000)",
+"rendered word count 6,514 (required 12,000-25,000)",
 "approved phone (347) 934-8335 for staten-island is not tel-linked",
 "phone (718) 957-1295 is tel-linked but not approved for staten-island (allowed: (347) 934-8335, (800) 486-0943)",
 "rating 4.7 / 201 not shown in visible text"
@@ -142358,7 +142358,7 @@
 "checked": "2026-12-07",
 "fails": 185,
 "first": [
-"rendered word count 3,932 (required 12,000-25,000)",
+"rendered word count 3,936 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-stuyvesant-heights-brooklyn-ny', extensionless)"
@@ -142481,7 +142481,7 @@
 "checked": "2026-12-07",
 "fails": 191,
 "first": [
-"rendered word count 4,077 (required 12,000-25,000)",
+"rendered word count 4,081 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for suffolk-county (allowed: (631) 407-2884, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for suffolk-county",
 "visible phone (347) 934-8335 is not approved for suffolk-county"
@@ -142578,7 +142578,7 @@
 "checked": "2026-12-07",
 "fails": 507,
 "first": [
-"rendered word count 5,752 (required 12,000-25,000)",
+"rendered word count 5,756 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for suffolk-county (allowed: (631) 407-2884, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for suffolk-county",
 "visible phone (347) 934-8335 is not approved for suffolk-county"
@@ -142677,7 +142677,7 @@
 "checked": "2026-12-07",
 "fails": 647,
 "first": [
-"rendered word count 6,278 (required 12,000-25,000)",
+"rendered word count 6,282 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-the-hub-bronx-ny', extensionless)"
@@ -142830,7 +142830,7 @@
 "checked": "2026-12-07",
 "fails": 99,
 "first": [
-"rendered word count 8,219 (required 12,000-25,000)",
+"rendered word count 8,223 (required 12,000-25,000)",
 "meta description is 128 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for ulster-county (allowed: (800) 486-0943, (845) 640-3835)"
@@ -143007,7 +143007,7 @@
 "checked": "2026-12-07",
 "fails": 186,
 "first": [
-"rendered word count 3,944 (required 12,000-25,000)",
+"rendered word count 3,948 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-vinegar-hill-brooklyn-ny', extensionless)"
@@ -143181,7 +143181,7 @@
 "checked": "2026-12-07",
 "fails": 136,
 "first": [
-"rendered word count 3,187 (required 12,000-25,000)",
+"rendered word count 3,191 (required 12,000-25,000)",
 "meta description is 125 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -143276,7 +143276,7 @@
 "checked": "2026-12-07",
 "fails": 647,
 "first": [
-"rendered word count 6,278 (required 12,000-25,000)",
+"rendered word count 6,282 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-west-farms-bronx-ny', extensionless)"
@@ -143379,7 +143379,7 @@
 "checked": "2026-12-07",
 "fails": 502,
 "first": [
-"rendered word count 6,579 (required 12,000-25,000)",
+"rendered word count 6,583 (required 12,000-25,000)",
 "meta description is 104 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for westchester-county (allowed: (800) 486-0943, (914) 877-2578)",
 "visible phone (347) 934-8335 is not approved for westchester-county"
@@ -143533,7 +143533,7 @@
 "checked": "2026-12-07",
 "fails": 160,
 "first": [
-"rendered word count 4,331 (required 12,000-25,000)",
+"rendered word count 4,335 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -143654,7 +143654,7 @@
 "checked": "2026-12-07",
 "fails": 185,
 "first": [
-"rendered word count 3,762 (required 12,000-25,000)",
+"rendered word count 3,766 (required 12,000-25,000)",
 "meta description is 145 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -143777,7 +143777,7 @@
 "checked": "2026-12-07",
 "fails": 648,
 "first": [
-"rendered word count 6,278 (required 12,000-25,000)",
+"rendered word count 6,282 (required 12,000-25,000)",
 "meta description is 124 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -143906,7 +143906,7 @@
 "checked": "2026-12-07",
 "fails": 188,
 "first": [
-"rendered word count 3,865 (required 12,000-25,000)",
+"rendered word count 3,869 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-wyckoff-heights-brooklyn-ny', extensionless)"
@@ -144032,7 +144032,7 @@
 "checked": "2026-12-07",
 "fails": 19,
 "first": [
-"rendered word count 1,180 (required 12,000-25,000)",
+"rendered word count 1,184 (required 12,000-25,000)",
 "approved phone (646) 490-0629 for bronx is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for bronx (allowed: (646) 490-0629, (800) 486-0943)",
 "rating 4.7 / 201 not shown in visible text"
@@ -144063,7 +144063,7 @@
 "checked": "2026-12-07",
 "fails": 17,
 "first": [
-"rendered word count 1,202 (required 12,000-25,000)",
+"rendered word count 1,206 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -144092,7 +144092,7 @@
 "checked": "2026-12-07",
 "fails": 19,
 "first": [
-"rendered word count 1,182 (required 12,000-25,000)",
+"rendered word count 1,186 (required 12,000-25,000)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)",
 "rating 4.7 / 201 not shown in visible text"
@@ -144123,7 +144123,7 @@
 "checked": "2026-12-07",
 "fails": 21,
 "first": [
-"rendered word count 1,585 (required 12,000-25,000)",
+"rendered word count 1,589 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -144150,7 +144150,7 @@
 "checked": "2026-12-07",
 "fails": 19,
 "first": [
-"rendered word count 1,181 (required 12,000-25,000)",
+"rendered word count 1,185 (required 12,000-25,000)",
 "approved phone (347) 434-6392 for queens is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "rating 4.7 / 201 not shown in visible text"
@@ -144181,7 +144181,7 @@
 "checked": "2026-12-07",
 "fails": 17,
 "first": [
-"rendered word count 1,182 (required 12,000-25,000)",
+"rendered word count 1,186 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -144286,7 +144286,7 @@
 "checked": "2026-12-07",
 "fails": 105,
 "first": [
-"rendered word count 7,307 (required 12,000-25,000)",
+"rendered word count 7,311 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -144343,7 +144343,7 @@
 "checked": "2026-12-07",
 "fails": 106,
 "first": [
-"rendered word count 7,282 (required 12,000-25,000)",
+"rendered word count 7,286 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -144399,7 +144399,7 @@
 "checked": "2026-12-07",
 "fails": 110,
 "first": [
-"rendered word count 7,252 (required 12,000-25,000)",
+"rendered word count 7,256 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -144458,7 +144458,7 @@
 "checked": "2026-12-07",
 "fails": 106,
 "first": [
-"rendered word count 7,255 (required 12,000-25,000)",
+"rendered word count 7,259 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -144639,7 +144639,7 @@
 "checked": "2026-12-07",
 "fails": 108,
 "first": [
-"rendered word count 7,312 (required 12,000-25,000)",
+"rendered word count 7,316 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -144698,7 +144698,7 @@
 "checked": "2026-12-07",
 "fails": 106,
 "first": [
-"rendered word count 7,312 (required 12,000-25,000)",
+"rendered word count 7,316 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -144753,7 +144753,7 @@
 "checked": "2026-12-07",
 "fails": 109,
 "first": [
-"rendered word count 7,344 (required 12,000-25,000)",
+"rendered word count 7,348 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -144837,7 +144837,7 @@
 "checked": "2026-12-07",
 "fails": 59,
 "first": [
-"rendered word count 1,409 (required 12,000-25,000)",
+"rendered word count 1,413 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -144908,7 +144908,7 @@
 "checked": "2026-12-07",
 "fails": 60,
 "first": [
-"rendered word count 1,409 (required 12,000-25,000)",
+"rendered word count 1,413 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -144980,7 +144980,7 @@
 "checked": "2026-12-07",
 "fails": 64,
 "first": [
-"rendered word count 1,412 (required 12,000-25,000)",
+"rendered word count 1,416 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for dutchess-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for dutchess-county"
@@ -145054,7 +145054,7 @@
 "checked": "2026-12-07",
 "fails": 57,
 "first": [
-"rendered word count 380 (required 12,000-25,000)",
+"rendered word count 384 (required 12,000-25,000)",
 "meta description is 129 chars (required 150-160)",
 "approved phone (800) 486-0943 for hudson-valley is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
@@ -145121,7 +145121,7 @@
 "checked": "2026-12-07",
 "fails": 61,
 "first": [
-"rendered word count 285 (required 12,000-25,000)",
+"rendered word count 289 (required 12,000-25,000)",
 "meta description is 127 chars (required 150-160)",
 "approved phone (800) 486-0943 for long-island is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
@@ -145192,7 +145192,7 @@
 "checked": "2026-12-07",
 "fails": 63,
 "first": [
-"rendered word count 1,409 (required 12,000-25,000)",
+"rendered word count 1,413 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)",
 "visible phone (347) 934-8335 is not approved for manhattan",
 "visible phone (347) 934-8335 is not approved for manhattan"
@@ -145265,7 +145265,7 @@
 "checked": "2026-12-07",
 "fails": 64,
 "first": [
-"rendered word count 1,412 (required 12,000-25,000)",
+"rendered word count 1,416 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nassau-county (allowed: (516) 346-5778, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nassau-county"
@@ -145339,7 +145339,7 @@
 "checked": "2026-12-07",
 "fails": 60,
 "first": [
-"rendered word count 343 (required 12,000-25,000)",
+"rendered word count 347 (required 12,000-25,000)",
 "meta description is 129 chars (required 150-160)",
 "approved phone (800) 486-0943 for nyc is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)"
@@ -145408,7 +145408,7 @@
 "checked": "2026-12-07",
 "fails": 64,
 "first": [
-"rendered word count 1,412 (required 12,000-25,000)",
+"rendered word count 1,416 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for orange-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for orange-county"
@@ -145482,7 +145482,7 @@
 "checked": "2026-12-07",
 "fails": 64,
 "first": [
-"rendered word count 1,412 (required 12,000-25,000)",
+"rendered word count 1,416 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for putnam-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for putnam-county"
@@ -145556,7 +145556,7 @@
 "checked": "2026-12-07",
 "fails": 63,
 "first": [
-"rendered word count 1,409 (required 12,000-25,000)",
+"rendered word count 1,413 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for queens",
 "visible phone (347) 934-8335 is not approved for queens"
@@ -145629,7 +145629,7 @@
 "checked": "2026-12-07",
 "fails": 64,
 "first": [
-"rendered word count 1,412 (required 12,000-25,000)",
+"rendered word count 1,416 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for rockland-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for rockland-county"
@@ -145703,7 +145703,7 @@
 "checked": "2026-12-07",
 "fails": 62,
 "first": [
-"rendered word count 1,412 (required 12,000-25,000)",
+"rendered word count 1,416 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "approved phone (347) 934-8335 for staten-island is not tel-linked",
 "phone (718) 957-1295 is tel-linked but not approved for staten-island (allowed: (347) 934-8335, (800) 486-0943)"
@@ -145777,7 +145777,7 @@
 "checked": "2026-12-07",
 "fails": 64,
 "first": [
-"rendered word count 1,412 (required 12,000-25,000)",
+"rendered word count 1,416 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for suffolk-county (allowed: (631) 407-2884, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for suffolk-county"
@@ -145851,7 +145851,7 @@
 "checked": "2026-12-07",
 "fails": 64,
 "first": [
-"rendered word count 1,412 (required 12,000-25,000)",
+"rendered word count 1,416 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for ulster-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for ulster-county"
@@ -145925,7 +145925,7 @@
 "checked": "2026-12-07",
 "fails": 63,
 "first": [
-"rendered word count 1,412 (required 12,000-25,000)",
+"rendered word count 1,416 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for westchester-county (allowed: (800) 486-0943, (914) 877-2578)",
 "visible phone (347) 934-8335 is not approved for westchester-county",
 "visible phone (347) 934-8335 is not approved for westchester-county"
@@ -147991,7 +147991,7 @@
 "checked": "2026-12-07",
 "fails": 184,
 "first": [
-"rendered word count 4,673 (required 12,000-25,000)",
+"rendered word count 4,677 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -149298,7 +149298,7 @@
 "checked": "2026-12-07",
 "fails": 33,
 "first": [
-"rendered word count 11,632 (required 12,000-25,000)",
+"rendered word count 11,636 (required 12,000-25,000)",
 "title is 63 chars (max 60): Security Cameras Long Island | Buy 4K & 2K Cameras, NVRs & Kits",
 "meta description is 192 chars (required 150-160)",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -149343,7 +149343,7 @@
 "checked": "2026-12-07",
 "fails": 36,
 "first": [
-"rendered word count 11,664 (required 12,000-25,000)",
+"rendered word count 11,668 (required 12,000-25,000)",
 "title is 61 chars (max 60): Security Cameras Manhattan | Buy 4K & 2K Cameras, NVRs & Kits",
 "meta description is 190 chars (required 150-160)",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -149437,7 +149437,7 @@
 "checked": "2026-12-07",
 "fails": 26,
 "first": [
-"rendered word count 11,606 (required 12,000-25,000)",
+"rendered word count 11,610 (required 12,000-25,000)",
 "meta description is 184 chars (required 150-160)",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "answer-first: first sentence must give the starting price $950 from lowest of the nyc area price pages (security-camera-pricing-*): 'Security cameras in NYC: buy the equipment only and we deliver it to your home or business.'"
@@ -149842,7 +149842,7 @@
 "checked": "2026-12-07",
 "fails": 37,
 "first": [
-"rendered word count 1,317 (required 12,000-25,000)",
+"rendered word count 1,321 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "approved phone (646) 490-0629 for bronx is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for bronx (allowed: (646) 490-0629, (800) 486-0943)"
@@ -149885,7 +149885,7 @@
 "checked": "2026-12-07",
 "fails": 35,
 "first": [
-"rendered word count 1,323 (required 12,000-25,000)",
+"rendered word count 1,327 (required 12,000-25,000)",
 "meta description is 146 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -149926,7 +149926,7 @@
 "checked": "2026-12-07",
 "fails": 37,
 "first": [
-"rendered word count 1,298 (required 12,000-25,000)",
+"rendered word count 1,302 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)"
@@ -149969,7 +149969,7 @@
 "checked": "2026-12-07",
 "fails": 30,
 "first": [
-"rendered word count 1,446 (required 12,000-25,000)",
+"rendered word count 1,450 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -150006,7 +150006,7 @@
 "checked": "2026-12-07",
 "fails": 34,
 "first": [
-"rendered word count 1,306 (required 12,000-25,000)",
+"rendered word count 1,310 (required 12,000-25,000)",
 "meta description is 144 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)"
@@ -150049,7 +150049,7 @@
 "checked": "2026-12-07",
 "fails": 31,
 "first": [
-"rendered word count 1,316 (required 12,000-25,000)",
+"rendered word count 1,320 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -151234,7 +151234,7 @@
 "checked": "2026-12-07",
 "fails": 168,
 "first": [
-"rendered word count 5,248 (required 12,000-25,000)",
+"rendered word count 5,252 (required 12,000-25,000)",
 "meta description is 218 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
