@@ -401,7 +401,7 @@ REBUILD | door-buzzer-repair-east-williamsburg-brooklyn-ny | Door Buzzer Repair 
 REBUILD | door-buzzer-repair-fulton-ferry-brooklyn-ny | Door Buzzer Repair | Fulton Ferry, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-gravesend-brooklyn-ny | Door Buzzer Repair | Gravesend, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-greenwood-heights-brooklyn-ny | Door Buzzer Repair | Greenwood Heights, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-07T18:31Z factory REBUILD | door-buzzer-repair-highland-park-brooklyn-ny | Door Buzzer Repair | Highland Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-highland-park-brooklyn-ny | Door Buzzer Repair | Highland Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-07T18:31Z factory REBUILD | door-buzzer-repair-manhattan-beach-brooklyn-ny | Door Buzzer Repair | Manhattan Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-mapleton-brooklyn-ny | Door Buzzer Repair | Mapleton, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-midwood-brooklyn-ny | Door Buzzer Repair | Midwood, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -646,7 +646,7 @@ LIVE | doorbird-intercom-staten-island | DoorBird Intercom | Staten Island | up 
 LIVE | doorbird-intercom-long-island | DoorBird Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | doorbird-intercom-hudson-valley | DoorBird Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | doorbird-intercom-nassau-county | DoorBird Intercom | Nassau | up /doorbird-intercom-long-island | (516) 346-5778 | GBP Brooklyn
-BUILDING 2026-12-07T18:31Z factory | doorbird-intercom-suffolk-county | DoorBird Intercom | Suffolk | up /doorbird-intercom-long-island | (631) 407-2884 | GBP Brooklyn
+LIVE | doorbird-intercom-suffolk-county | DoorBird Intercom | Suffolk | up /doorbird-intercom-long-island | (631) 407-2884 | GBP Brooklyn
 TODO | doorbird-intercom-westchester-county | DoorBird Intercom | Westchester | up /doorbird-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
 TODO | doorbird-intercom-rockland-county | DoorBird Intercom | Rockland | up /doorbird-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | doorbird-intercom-orange-county | DoorBird Intercom | Orange | up /doorbird-intercom-hudson-valley | (845) 640-3835 | GBP Bronx

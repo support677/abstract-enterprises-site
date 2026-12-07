@@ -630,3 +630,62 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
 - https://portillo-fences.com/blog/gate-keypads-intercoms-phone-entry/
 - https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
+
+## Suffolk, Suffolk — /doorbird-intercom-suffolk-county (factory research, 2026-12-07)
+
+- A Suffolk County intercom installer advertises DoorBird alongside Aiphone, ButterflyMX, 2N, Comelit, Akuvox, and Siedle, with installation, repair, and wired door-buzzer work for apartment buildings and commercial properties — https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- A local service page specifically positions DoorBird and 2N for front-door and gated-driveway entry, including set-back properties and estate gates in the Hamptons — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-suffolk-county-ny
+- A Suffolk County repair page lists DoorBird among supported systems and describes service across Western Suffolk, Brookhaven, Smithtown, Huntington, the Hamptons, the North Fork, and Fire Island — https://www.abstractenterprisessecuritysystems.com/intercom-repair-suffolk-county
+- The same repair source identifies residential video intercoms, smart video doorbells, multi-tenant building intercoms, gate telephone-entry systems, commercial-office systems, and long-driveway estate intercoms as relevant Long Island service situations — https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
+- A local contractor advertises DoorBird replacement and repair work for residential video-intercom installations, including DoorBird monitor swaps — https://www.abstractenterprisessecuritysystems.com/intercom-repair-suffolk-county
+- A Suffolk County condominium-security page describes intercoms, access control, elevator readers, and cameras used by condominium associations, including townhouse communities, age-restricted campuses, North Shore harbor-village buildings, and East End second-home condominiums; it lists DoorBird among supported systems — https://www.abstractenterprisessecuritysystems.com/condo-security-systems-suffolk-county
+- A Suffolk County smart-home page describes Aiphone, DoorBird, and Comelit video intercoms being integrated with smart-home doorbell scenes — https://www.abstractenterprisessecuritysystems.com/home-automation-suffolk-county
+- A Long Island installer advertises DoorBird as part of its alarm, access, and intercom offerings, but the result does not establish a Suffolk-specific project, address, or service detail — https://cesarssons.com/
+- A published intercom-pricing page lists DoorBird among brands handled for new installations and repairs, but the available result does not provide a verified Suffolk-specific DoorBird price — https://www.abstractenterprisessecuritysystems.com/intercom-pricing
+- Suffolk-specific HPD violations: EMPTY — no verified source found in the gathered results. Suffolk County is not New York City, so NYC HPD data should not be assumed to apply.
+- Suffolk-specific 311 complaints concerning DoorBird intercoms: EMPTY — no verified source found in the gathered results.
+- Suffolk County DOB permit records specifically concerning DoorBird intercoms: EMPTY — no verified source found in the gathered results.
+- Suffolk County LPC rules specifically affecting DoorBird intercom installation: EMPTY — no verified source found in the gathered results.
+- Local news reports specifically about DoorBird intercoms in Suffolk County: EMPTY — no verified source found in the gathered results.
+- Reddit threads specifically asking about DoorBird intercoms in Suffolk County, Long Island, or the listed Suffolk-related communities: EMPTY — no verified thread was returned in the gathered results.
+- Verified businesses or blocks in Suffolk County where a DoorBird installation is documented: EMPTY — the available sources identify property types and broad areas, but not a verified business address or block-level installation.
+- DoorBird-specific wiring details, network requirements, retrofit constraints, weatherproofing requirements, or power arrangements for a documented Suffolk project: EMPTY — the gathered results do not provide project-level technical documentation.
+- A local page says it serves Suffolk County as a New York State licensed low-voltage contractor, but the gathered result does not independently verify the license through a government registry — https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+
+### Questions people ask — DoorBird Intercom in Suffolk
+
+- EMPTY — no verified Google People Also Ask questions were available in the gathered results.
+- EMPTY — no verified Google People Also Search For or related-search queries were available in the gathered results.
+- EMPTY — no verified AnswerThePublic-style question fan-out was available in the gathered results.
+- EMPTY — no verified Bing question results were available in the gathered results.
+- EMPTY — no verified DuckDuckGo question results were available in the gathered results.
+- EMPTY — no verified Reddit question was available in the gathered results.
+- EMPTY — no verified Quora question was available in the gathered results.
+- EMPTY — no verified Yelp complaint or praise about comparable nearby intercom services was available in the gathered results.
+- EMPTY — no verified X post was available in the gathered results.
+- EMPTY — no verified YouTube question or discussion was available in the gathered results.
+- EMPTY — no verified TikTok question or discussion was available in the gathered results.
+- EMPTY — no verified Hacker News question or discussion was available in the gathered results.
+- EMPTY — no verified Polymarket question was available in the gathered results.
+
+### AI Overview — DoorBird Intercom in Suffolk
+
+- EMPTY — no Google AI Overview result or cited source was available in the gathered results.
+- EMPTY — no Google AI Overview result for “doorbird intercom cost Suffolk” or cited source was available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-long-island-ny
+- https://www.abstractenterprisessecuritysystems.com/condo-security-systems-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-suffolk-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+- https://cesarssons.com/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-pricing
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-nassau-county
