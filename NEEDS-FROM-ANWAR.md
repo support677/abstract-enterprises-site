@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-07 10:38 UTC)
+# Waiting on Anwar (2026-12-07 14:55 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -28,7 +28,7 @@ reolink-camera-installation | keyword list | 16
 q-see-camera-installation | keyword list + photos | 16
 pa-system-installation | keyword list + photos | 16
 night-owl-camera-installation | keyword list | 16
-mag-lock-installation | keyword list + photos | 16
+mag-lock-installation | photos | 16
 luminys-camera-installation | keyword list | 16
 lilin-camera-installation | keyword list + photos | 16
 invid-tech-camera-installation | keyword list + photos | 16
