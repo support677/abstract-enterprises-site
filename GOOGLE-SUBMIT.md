@@ -3948,3 +3948,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-07 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-suffolk-county | QUEUED
 2026-12-07 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-rockland-county | QUEUED
 2026-12-07 | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-nassau-county | QUEUED
+2026-12-07 | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-staten-island | QUEUED

@@ -222,3 +222,261 @@ Angle: detached and semi-detached Queens houses, driveways and gates, garage/sid
 
 ### Images (images/doorbird-intercom/doorbird-intercom-queens-*.webp)
 - 1 DoorBird D21DKH product photo (from images/doorbird-vs-2n, official doorbird.com shop image); 10 real job-library photos from images/2n-intercom (Queens set), images/comelit-intercom (terminal blocks, rack before/after), images/alarm-installation (eave dome, generic wired video doorbell product photo). AI-looking technician photos (wrong phone number on shirts) rejected.
+
+## Long Island hub, Long Island — /doorbird-intercom-long-island (factory research, 2026-12-07)
+
+- **EMPTY** — No verifiable place named “Long Island hub” was established in the available search results; the results refer broadly to Long Island, Nassau County, Suffolk County, and New York City — EMPTY
+
+- DoorBird is marketed locally for **single-family homes, apartment buildings, commercial entrances, multi-apartment buildings, and gated-driveway or estate entrances**. — https://www.attywon.com/video-doorbell-intercom-long-island/ ; https://770doorswindows.com/brands/ ; https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-suffolk-county-ny
+
+- Local DoorBird installations may involve an **IP video door station, smartphone/app access, relay-controlled door release, and security-camera integration**. — https://securitycamerany.com/intercom-brands/doorbird/ ; https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+
+- A DoorBird retrofit requires checking the entrance’s **mounting dimensions, power, network connection, and building-automation interface** before selecting the model or installation method. — https://770doorswindows.com/brands/
+
+- Existing wiring may sometimes be reused during an intercom upgrade, but the suitability of the wiring is assessed at installation. — https://www.hulkautomation.com/intercom-systems
+
+- A local installer advertises a **flush-mounted DoorBird intercom for multi-apartment buildings** in Valley Stream, Nassau County. — https://www.mapquest.com/us/new-york/security-camera-long-island-425668137
+
+- Local service coverage found in the results includes **Nassau and Suffolk Counties** and Long Island generally; no narrower “Long Island hub” business district or block-specific DoorBird pattern was documented. — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc ; https://770doorswindows.com/intercom-installation-long-island/
+
+- Local providers describe DoorBird as one option alongside Aiphone, ButterflyMX, 2N, Comelit, Akuvox, and other intercom systems; the choice depends on the building and budget. — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc ; https://www.abstractenterprisessecuritysystems.com/intercom-pricing
+
+- **EMPTY** — No reliable search result was found for Long Island-specific HPD violations. HPD is New York City’s Housing Preservation and Development agency, so it is not generally the applicable housing-enforcement source for Nassau or Suffolk County properties. — EMPTY
+
+- **EMPTY** — No Long Island-specific 311 complaint dataset or complaint concerning DoorBird intercoms was found. — EMPTY
+
+- **EMPTY** — No specific Nassau or Suffolk County DOB permit record concerning a DoorBird installation was found. — EMPTY
+
+- **EMPTY** — No Long Island-specific LPC ruling or historic-district requirement concerning a DoorBird installation was found. — EMPTY
+
+- One local service page states that standard low-voltage intercom installations generally do not require an electrical permit in New York State, while historic districts may require architectural approval for exterior hardware; this is a contractor statement, not a verified municipal determination for a particular Long Island property. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+
+- **EMPTY** — No relevant local news report about DoorBird intercoms in Long Island was found. — EMPTY
+
+- **EMPTY** — No relevant Reddit thread specifically asking about DoorBird intercoms in Long Island was found in the available results. — EMPTY
+
+- **EMPTY** — No relevant Quora question specifically asking about DoorBird intercoms in Long Island was found. — EMPTY
+
+- **EMPTY** — No verified Yelp complaint or praise about DoorBird-specific service in Long Island was found. — EMPTY
+
+- A local provider advertises smartphone-operated intercom access for New York and Long Island properties. — https://securitycamerany.com/mobile-device-intercom/
+
+- A local provider specifically lists Long Island service coverage and DoorBird installation among its intercom offerings. — https://securitycamerany.com/intercom-brands/doorbird/
+
+- **EMPTY** — No reliable local DoorBird installation price was found in the available search results. A general intercom pricing page was found, but the available result did not expose a DoorBird-specific Long Island price. — https://www.abstractenterprisessecuritysystems.com/intercom-pricing
+
+### Questions people ask — DoorBird Intercom in Long Island hub
+
+- **EMPTY** — No Google People Also Ask questions were available in the gathered results. — EMPTY
+
+- **EMPTY** — No Google People Also Search For or related-search questions were available in the gathered results. — EMPTY
+
+- **EMPTY** — No AnswerThePublic-style question fan-out was available in the gathered results. — EMPTY
+
+- **EMPTY** — No Bing-specific questions were available in the gathered results. — EMPTY
+
+- **EMPTY** — No DuckDuckGo-specific questions were available in the gathered results. — EMPTY
+
+- **EMPTY** — No Reddit question was available in the gathered results. — EMPTY
+
+- **EMPTY** — No Quora question was available in the gathered results. — EMPTY
+
+- **EMPTY** — No Yelp question, complaint, or praise was available in the gathered results. — EMPTY
+
+- **EMPTY** — No X, YouTube, TikTok, Hacker News, or Polymarket question was available in the gathered results. — EMPTY
+
+### AI Overview — DoorBird Intercom in Long Island hub
+
+- **EMPTY** — No Google AI Overview was available in the gathered results for “doorbird intercom Long Island hub.” — EMPTY
+
+- **EMPTY** — No Google AI Overview was available in the gathered results for “doorbird intercom cost Long Island.” — EMPTY
+
+Sources:
+- https://www.attywon.com/video-doorbell-intercom-long-island/
+- https://securitycamerany.com/intercom-brands/doorbird/
+- https://www.hulkautomation.com/intercom-systems
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-suffolk-county-ny
+- https://770doorswindows.com/intercom-installation-long-island/
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-nassau-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-pricing
+- https://securitycamerany.com/intercom-system/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
+- https://770doorswindows.com/brands/
+- https://securitycamerany.com/mobile-device-intercom/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://www.mapquest.com/us/new-york/security-camera-long-island-425668137
+
+## Staten Island, Staten Island — /doorbird-intercom-staten-island (factory research, 2026-12-07)
+
+- Local intercom service pages identify **DoorBird** among the systems installed and repaired in Staten Island, alongside Aiphone, Comelit, 2N, Akuvox, ButterflyMX, Siedle, Urmet, and Fermax. The same source says older Nutone, M&S Systems, and other legacy systems are also encountered in Staten Island buildings — https://www.abstractenterprisessecuritysystems.com/intercom-installation-staten-island-ny
+
+- A Staten Island door-buzzer service page specifically lists **wired gate intercoms using Aiphone, 2N, and DoorBird**, indicating a relevant use case for detached homes, private gates, and driveway entries — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-staten-island-ny
+
+- Local service information describes IP-based replacement panels from DoorBird and other manufacturers as using a building’s internet connection instead of existing phone lines. This is relevant where an older entry system has obsolete telephone wiring or where a property wants app-based answering — https://www.abstractenterprisessecuritysystems.com/access-control-installation-staten-island
+
+- DoorBird is marketed locally for **single-family homes and brownstones**, with smartphone viewing and remote door release. A regional installer specifically includes Staten Island among its service areas — https://www.hulkautomation.com/intercom-systems
+
+- A local comparison page identifies DoorBird as a fit for a **one- or two-family house in Staten Island**, including installations commonly using D2201V or D2202V units and keypad versions for service providers such as dog walkers — https://www.abstractenterprisessecuritysystems.com/doorbird-vs-2n
+
+- The same comparison page says DoorBird pricing in New York is quoted per building after inspecting the door, rather than as one universal installed price. It lists a $250 service call for programming, repair, or takeover of an existing DoorBird or 2N system, with parts and labor quoted after inspection — https://www.abstractenterprisessecuritysystems.com/doorbird-vs-2n
+
+- Product listings show that DoorBird equipment ranges from smaller single-entry stations to multi-tenant systems designed for buildings with as many as 1,000 units. The listed products include D1101KV, D2101V, and D31TDH models, with displayed prices ranging from approximately $2,345.93 to $7,521.61 before any separately quoted local installation work — https://blvs.com/doorbird/
+
+- Staten Island service coverage includes apartment intercom installation and repair using DoorBird, Akuvox, ButterflyMX, Aiphone, Comelit, and 2N. The page describes the work as selecting equipment according to the building and budget rather than using one standard system — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+
+- A New York City intercom contractor says it services all five boroughs, including Staten Island, and installs, repairs, and services DoorBird among other intercom and access-control brands — https://www.nycintercom.com/faq
+
+- Local AV service information describes DoorBird intercoms being integrated with Sonos door chimes and AV receivers, including automatic receiver pause when the doorbell rings. This creates a relevant angle for Staten Island homes with distributed audio or home-theater systems — https://www.abstractenterprisessecuritysystems.com/av-sound-installation-staten-island
+
+- Local smart-home service information describes DoorBird integration with smart-home doorbell scenes in Staten Island — https://www.abstractenterprisessecuritysystems.com/home-automation-installation-staten-island
+
+- A New York City intercom-repair page states that DoorBird systems can be programmed and paired with tenant devices during a repair visit when the panel supports IP or smartphone integration. It lists DoorBird among systems serviced alongside Aiphone, Comelit, ButterflyMX, Akuvox, 2N, and others — https://www.abstractenterprisessecuritysystems.com/intercom-repair-nyc
+
+- A New York City installation page identifies **St. George and New Dorp** as Staten Island service areas and lists DoorBird among supported systems. It also says older Nutone, M&S Systems, and Channel Vision equipment is commonly found in pre-war and 1970s–90s New York City buildings — https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+
+- A local security company describes smart-intercom installation for residential and commercial property developers in New York City, including Staten Island, and lists DoorBird among its supported brands — https://linkedsecurityny.com/intercom-system-installation-brooklyn-enhancing-security-in-new-york-nyc/
+
+- **HPD violations:** EMPTY.
+
+- **NYC 311 complaints specifically linking DoorBird or DoorBird intercoms to Staten Island:** EMPTY.
+
+- **NYC DOB permits specifically identifying DoorBird intercom work in Staten Island:** EMPTY.
+
+- **Landmarks Preservation Commission rules specifically addressing DoorBird installations in Staten Island:** EMPTY.
+
+- **Local Staten Island news reports specifically about DoorBird intercoms:** EMPTY.
+
+- **Local Staten Island business or block-level reports specifically identifying DoorBird installations:** EMPTY.
+
+- **Reddit discussions specifically asking about DoorBird intercom in Staten Island:** EMPTY.
+
+- **Quora questions specifically about DoorBird intercom in Staten Island:** EMPTY.
+
+- **Yelp complaints or praise specifically about DoorBird intercom service in Staten Island:** EMPTY.
+
+- **Google People Also Ask results:** EMPTY.
+
+- **Google People Also Search For / related searches:** EMPTY.
+
+- **AnswerThePublic-style results:** EMPTY.
+
+- **Bing-specific questions:** EMPTY.
+
+- **DuckDuckGo-specific questions:** EMPTY.
+
+- **X, YouTube, TikTok, Hacker News, and Polymarket results specifically about DoorBird intercom in Staten Island:** EMPTY.
+
+### Questions people ask — DoorBird Intercom in Staten Island
+
+- EMPTY — PAA — source URL unavailable
+
+- EMPTY — PASF — source URL unavailable
+
+- EMPTY — AnswerThePublic — source URL unavailable
+
+- EMPTY — Bing — source URL unavailable
+
+- EMPTY — DuckDuckGo — source URL unavailable
+
+- EMPTY — Reddit — source URL unavailable
+
+- EMPTY — Quora — source URL unavailable
+
+- EMPTY — Yelp — source URL unavailable
+
+- EMPTY — X — source URL unavailable
+
+- EMPTY — YouTube — source URL unavailable
+
+- EMPTY — TikTok — source URL unavailable
+
+- EMPTY — Hacker News — source URL unavailable
+
+- EMPTY — Polymarket — source URL unavailable
+
+### AI Overview — DoorBird Intercom in Staten Island
+
+- EMPTY — no verifiable Google AI Overview result or cited AI Overview source was available.
+
+
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-staten-island-ny
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-staten-island-ny
+- https://www.hulkautomation.com/intercom-systems
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-staten-island
+- https://www.abstractenterprisessecuritysystems.com/doorbird-vs-2n
+- https://www.abstractenterprisessecuritysystems.com/av-sound-installation-staten-island
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-staten-island
+- https://blvs.com/doorbird/
+- https://www.nycintercom.com/faq
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- https://linkedsecurityny.com/intercom-system-installation-brooklyn-enhancing-security-in-new-york-nyc/
+
+## Hudson Valley hub, Hudson Valley — /doorbird-intercom-hudson-valley (factory research, 2026-12-07)
+
+- **Locality ambiguity:** “Hudson Valley hub” does not identify a recognized municipality in the available results; the relevant service area is described broadly as the Hudson Valley, including Westchester, Rockland, Orange, Putnam, Dutchess, and Ulster counties — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- DoorBird is marketed locally as an **IP video intercom** with smartphone access, camera integration, and relay-controlled door or gate release — https://www.abstractenterprisessecuritysystems.com/intercom-installation-dutchess-county-ny
+- Local DoorBird installations address **single-family homes, vacation rentals, small buildings, apartment buildings, commercial offices, estates, gates, and other controlled entries** — https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- Estate-gate installations in Rhinebeck and Millbrook may require a gate release and door release, multiple stations, and long-run cabling — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-dutchess-county-ny
+- Gate systems require protected wiring to the gate operator, power supply, and intercom equipment; installers describe conduit and weather-protected wiring as important for long-term maintenance — https://portillo-fences.com/access-control/
+- DoorBird gate installations may involve mounting and wiring for both power and the relay connection to gate or lock hardware — https://portillo-fences.com/doorbird-systems/
+- A locally advertised wireless IP approach may require power and Wi-Fi at the entry panel rather than new wiring through the building; the source recommends this primarily for single-family homes, vacation rentals, and small buildings where cable installation is difficult — https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- Apartment and multi-tenant retrofits may preserve existing wiring, while some IP systems require Cat5/Cat6 cabling to each unit; the available local source says existing 2-wire or coaxial wiring may be reusable with some modern systems, but a full rewire can be necessary for certain IP designs — https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
+- Multi-tenant buildings may need a front-door panel, per-unit handsets or app access, wiring through walls or basements, and optional key-fob access — https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- DoorBird is positioned locally as one option among Aiphone, Comelit, 2N, Akuvox, ButterflyMX, Siedle, Urmet, Fermax, Hikvision, Dahua, Elvox/Vimar, Linear, and Mircom; the appropriate choice depends on the building, existing wiring, and access-control requirements — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-hudson-valley-ny
+- Local service coverage includes repair of residential video intercoms, multi-tenant systems, IP/smart intercoms, commercial systems, and school or municipal networked intercoms — https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+- Rockland County suburban areas such as New City, Nanuet, West Nyack, Bardonia, Congers, and Valley Cottage are described by one local installer as predominantly single-family areas where DoorBird and other residential video intercoms are used — https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
+- Historic districts in places including Kingston, Cold Spring, and Rhinebeck may require architectural or historic-review approval for exterior intercom hardware, according to a local installer; this claim should be verified with the applicable municipality before publication — https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- The available results contain no verified HPD violations, 311 complaint records, DOB permit records, or LPC determinations specifically concerning DoorBird intercoms in “Hudson Valley hub” — EMPTY
+- The available results contain no verified local news report specifically about DoorBird intercoms in “Hudson Valley hub” — EMPTY
+- The available results contain no verified Reddit thread specifically asking about DoorBird intercoms in Hudson Valley or the listed Hudson Valley-related subreddits — EMPTY
+- The available results contain no verified Quora question specifically about DoorBird intercoms in Hudson Valley — EMPTY
+- The available results contain no verified Yelp complaint or praise specifically about DoorBird intercom service in the Hudson Valley — EMPTY
+- A local installer reports DoorBird Cloud Pro at $119.66 for 12 months and DoorBird Cloud Free as permanently free; this is a vendor-published price claim and not an independent regional cost survey — https://portillo-fences.com/blog/gate-keypads-intercoms-phone-entry/
+- The available results do not establish a reliable Hudson Valley installation price range for DoorBird hardware, labor, wiring, permits, network work, or gate integration — EMPTY
+- The available results do not independently verify the claim that standard low-voltage intercom installations in the Hudson Valley are generally permit-exempt; local building, electrical, historic-review, and gate requirements must be checked for the specific municipality and property — https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+
+### Questions people ask — DoorBird Intercom in Hudson Valley hub
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF / related searches — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — DoorBird Intercom in Hudson Valley hub
+
+- EMPTY — no verifiable Google AI Overview result or cited-source text was available.
+- EMPTY — no verifiable Google AI Overview result for “doorbird intercom cost Hudson Valley” was available.
+
+Sources:
+- https://portillo-fences.com/doorbird-systems/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://portillo-fences.com/smart-entry/
+- https://portillo-fences.com/services/
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-dutchess-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-dutchess-county-ny
+- https://portillo-fences.com/access-control/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nassau-county-new-york
+- https://portillo-fences.com/blog/gate-keypads-intercoms-phone-entry/
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
