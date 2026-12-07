@@ -1386,9 +1386,9 @@ REBUILD | tv-installation-manhattan-beach-brooklyn-ny | TV Installation | Manhat
 REBUILD | tv-installation-marine-park-brooklyn-ny | TV Installation | Marine Park, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | tv-installation-morrisania-bronx-ny | TV Installation | Morrisania, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | tv-installation-new-lots-brooklyn-ny | TV Installation | New Lots, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | tv-installation-park-slope-brooklyn-ny | TV Installation | Park Slope, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-park-slope-brooklyn-ny | TV Installation | Park Slope, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | tv-installation-schuylerville-bronx-ny | TV Installation | Schuylerville, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | tv-installation-south-williamsburg-brooklyn-ny | TV Installation | South Williamsburg, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | tv-installation-south-williamsburg-brooklyn-ny | TV Installation | South Williamsburg, Brooklyn | up /tv-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | tv-installation-spuyten-duyvil-bronx-ny | TV Installation | Spuyten Duyvil, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | tv-installation-throggs-neck-bronx-ny | TV Installation | Throggs Neck, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | tv-installation-unionport-bronx-ny | TV Installation | Unionport, Bronx | up /tv-installation-bronx | (646) 490-0629 | GBP Bronx
