@@ -431,20 +431,20 @@ LIVE | elevator-access-control-installation-orange-county | Elevator Access Cont
 LIVE | elevator-access-control-installation-putnam-county | Elevator Access Control Installation | Putnam | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | elevator-access-control-installation-dutchess-county | Elevator Access Control Installation | Dutchess | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | elevator-access-control-installation-ulster-county | Elevator Access Control Installation | Ulster | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | cctv-installation-nyc | CCTV Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | cctv-installation-nyc | CCTV Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | cctv-installation-long-island | CCTV Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | cctv-installation-hudson-valley | CCTV Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | cctv-installation-manhattan | CCTV Installation | Manhattan | up /cctv-installation-nyc | (929) 560-0737 | GBP Bronx
+REBUILD | cctv-installation-manhattan | CCTV Installation | Manhattan | up /cctv-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | cctv-installation-brooklyn | CCTV Installation | Brooklyn | up /cctv-installation-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | cctv-installation-queens | CCTV Installation | Queens | up /cctv-installation-nyc | (347) 434-6392 | GBP Bronx
+REBUILD | cctv-installation-queens | CCTV Installation | Queens | up /cctv-installation-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | cctv-installation-bronx | CCTV Installation | Bronx | up /cctv-installation-nyc | (646) 490-0629 | GBP Bronx
-LIVE | cctv-installation-staten-island | CCTV Installation | Staten Island | up /cctv-installation-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | cctv-installation-nassau-county | CCTV Installation | Nassau | up /cctv-installation-long-island | (516) 346-5778 | GBP Brooklyn
-LIVE | cctv-installation-suffolk-county | CCTV Installation | Suffolk | up /cctv-installation-long-island | (631) 407-2884 | GBP Brooklyn
+REBUILD | cctv-installation-staten-island | CCTV Installation | Staten Island | up /cctv-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | cctv-installation-nassau-county | CCTV Installation | Nassau | up /cctv-installation-long-island | (516) 346-5778 | GBP Brooklyn
+REBUILD | cctv-installation-suffolk-county | CCTV Installation | Suffolk | up /cctv-installation-long-island | (631) 407-2884 | GBP Brooklyn
 REBUILD | cctv-installation-westchester-county | CCTV Installation | Westchester | up /cctv-installation-hudson-valley | (914) 877-2578 | GBP Bronx
-LIVE | cctv-installation-rockland-county | CCTV Installation | Rockland | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | cctv-installation-orange-county | CCTV Installation | Orange | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | cctv-installation-putnam-county | CCTV Installation | Putnam | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | cctv-installation-rockland-county | CCTV Installation | Rockland | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | cctv-installation-orange-county | CCTV Installation | Orange | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | cctv-installation-putnam-county | CCTV Installation | Putnam | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | cctv-installation-dutchess-county | CCTV Installation | Dutchess | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | cctv-installation-ulster-county | CCTV Installation | Ulster | up /cctv-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | doorbird-vs-2n | Comparison: DoorBird vs 2N | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -557,21 +557,21 @@ TODO | butterflymx-installation-orange-county | ButterflyMX Installation | Orang
 TODO | butterflymx-installation-putnam-county | ButterflyMX Installation | Putnam | up /butterflymx-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | butterflymx-installation-dutchess-county | ButterflyMX Installation | Dutchess | up /butterflymx-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | butterflymx-installation-ulster-county | ButterflyMX Installation | Ulster | up /butterflymx-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | comelit-intercom-nyc | Comelit Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | comelit-intercom-manhattan | Comelit Intercom | Manhattan | up /comelit-intercom-nyc | (929) 560-0737 | GBP Bronx
-LIVE | comelit-intercom-brooklyn | Comelit Intercom | Brooklyn | up /comelit-intercom-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | comelit-intercom-queens | Comelit Intercom | Queens | up /comelit-intercom-nyc | (347) 434-6392 | GBP Bronx
-LIVE | comelit-intercom-bronx | Comelit Intercom | Bronx | up /comelit-intercom-nyc | (646) 490-0629 | GBP Bronx
+REBUILD | comelit-intercom-nyc | Comelit Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | comelit-intercom-manhattan | Comelit Intercom | Manhattan | up /comelit-intercom-nyc | (929) 560-0737 | GBP Bronx
+REBUILD | comelit-intercom-brooklyn | Comelit Intercom | Brooklyn | up /comelit-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | comelit-intercom-queens | Comelit Intercom | Queens | up /comelit-intercom-nyc | (347) 434-6392 | GBP Bronx
+REBUILD | comelit-intercom-bronx | Comelit Intercom | Bronx | up /comelit-intercom-nyc | (646) 490-0629 | GBP Bronx
 LIVE | comelit-intercom-staten-island | Comelit Intercom | Staten Island | up /comelit-intercom-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | comelit-intercom-long-island | Comelit Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | comelit-intercom-hudson-valley | Comelit Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | comelit-intercom-nassau-county | Comelit Intercom | Nassau | up /comelit-intercom-long-island | (516) 346-5778 | GBP Brooklyn
+REBUILD | comelit-intercom-long-island | Comelit Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | comelit-intercom-hudson-valley | Comelit Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | comelit-intercom-nassau-county | Comelit Intercom | Nassau | up /comelit-intercom-long-island | (516) 346-5778 | GBP Brooklyn
 LIVE | comelit-intercom-suffolk-county | Comelit Intercom | Suffolk | up /comelit-intercom-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | comelit-intercom-westchester-county | Comelit Intercom | Westchester | up /comelit-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
-LIVE | comelit-intercom-rockland-county | Comelit Intercom | Rockland | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | comelit-intercom-rockland-county | Comelit Intercom | Rockland | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | comelit-intercom-orange-county | Comelit Intercom | Orange | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | comelit-intercom-putnam-county | Comelit Intercom | Putnam | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | comelit-intercom-dutchess-county | Comelit Intercom | Dutchess | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | comelit-intercom-putnam-county | Comelit Intercom | Putnam | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | comelit-intercom-dutchess-county | Comelit Intercom | Dutchess | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | comelit-intercom-ulster-county | Comelit Intercom | Ulster | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | aiphone-intercom-nyc | Aiphone Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | aiphone-intercom-manhattan | Aiphone Intercom | Manhattan | up /aiphone-intercom-nyc | (929) 560-0737 | GBP Bronx

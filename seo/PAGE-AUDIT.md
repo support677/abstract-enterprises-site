@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-07 07:21 UTC)
+# Blueprint audit (2026-12-07 09:06 UTC)
 
-Checked so far: 3,214 of 3,215 service pages (sweep position 385).
-Pass the full blueprint check: 126. Fail: 3,088.
-Sent back to the factory for a rebuild this run: 0
+Checked so far: 3,215 of 3,216 service pages (sweep position 685).
+Pass the full blueprint check: 127. Fail: 3,088.
+Sent back to the factory for a rebuild this run: 20 (cctv-installation-manhattan, cctv-installation-nassau-county, cctv-installation-nyc, cctv-installation-orange-county, cctv-installation-putnam-county, cctv-installation-queens, cctv-installation-rockland-county, cctv-installation-staten-island, cctv-installation-suffolk-county, comelit-intercom-bronx...)
 
 ## Most common failures
 
