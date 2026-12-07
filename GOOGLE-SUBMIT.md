@@ -160,6 +160,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-06 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 40 indexed (cat6-installation nassau/nyc/orange/putnam/queens/rockland/staten island/suffolk/ulster/westchester; 13 commercial-security-camera-installation pages; 12 commercial-security-systems pages; construction-site brooklyn/dutchess/hudson valley/long island/manhattan/nyc; URL is on Google), 0 failed, 2670 queued. All requested URLs were Crawled - currently not indexed. "Quota Exceeded" on the 12th request (construction-site-security-camera-installation-orange-county), which stays QUEUED; next run starts there. Note: the local Windows checkout cannot pull (images/ filenames ending in "." are invalid on Windows), so this commit was built from origin/main with git plumbing.
 2026-12-06 evening (scheduled, 01:51-01:54 UTC Dec 7, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2671 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-07T01:51:42Z, 3262 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 2018 unique QUEUED URLs in 5 batches of up to 500: all 200. Inspected construction-site-security-camera-installation-orange-county (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" because the 2026-12-06 morning run already used today's allowance. It stays QUEUED; next run starts there. Note: Search Console inspect deep links now 404; use the top inspection search bar on the property overview instead.
 
+2026-12-07 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 25 indexed (construction-site putnam/queens/rockland/staten island/suffolk/ulster; dahua bronx/brooklyn/manhattan/nyc/putnam; dmss-app-support-repair bronx/brooklyn/dutchess/hudson valley/long island/manhattan/nassau/nyc/orange/queens/rockland/staten island/suffolk/westchester; URL is on Google), 0 failed, 2641 queued. All requested URLs were Crawled - currently not indexed. dahua queens's first click landed before the inspection loaded and succeeded on retry. "Quota Exceeded" on the 12th request (dmss-app-support-repair-ulster-county, Crawled - currently not indexed), which stays QUEUED; next run starts there. Note: a plain git pull fails on Windows (images/ filenames ending in "."); `git -c core.protectNTFS=false merge --ff-only origin/main` works with the existing sparse-checkout.
+
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-11-15 (Anwar): CCTV INSTALLATION HUBS GO FIRST — above every other line in this file. Big gap: 256 CCTV searches, 15,522 impressions, 4 clicks, no CCTV page. The builder adds each cctv-installation-* hub here as QUEUED the moment it ships; the morning Request-indexing run requests these before anything else. Only request a URL that returns 200. -->
@@ -1256,43 +1258,43 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-manhattan | INDEXED 2026-12-06
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-nassau-county | REQUESTED 2026-12-06
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-nyc | INDEXED 2026-12-06
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-manhattan | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-manhattan | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-suffolk-county | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-orange-county | REQUESTED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-putnam-county | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-queens | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-rockland-county | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-staten-island | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-suffolk-county | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-ulster-county | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-westchester-county | REQUESTED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-bronx | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-brooklyn | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-dutchess-county | REQUESTED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-hudson-valley | REQUESTED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-manhattan | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-nassau-county | REQUESTED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-nyc | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-putnam-county | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-queens | REQUESTED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-rockland-county | REQUESTED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-staten-island | REQUESTED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-ulster-county | REQUESTED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-westchester-county | REQUESTED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-bronx | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-brooklyn | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-dutchess-county | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-hudson-valley | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-long-island | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-manhattan | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-nassau-county | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-nyc | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-orange-county | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-putnam-county | REQUESTED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-queens | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-rockland-county | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-staten-island | INDEXED 2026-12-07
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-suffolk-county | INDEXED 2026-12-07
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-westchester-county | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-westchester-county | INDEXED 2026-12-07
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-bronx-ny | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-brooklyn-ny | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-dutchess-county-ny | QUEUED
