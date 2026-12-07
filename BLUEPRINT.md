@@ -62,6 +62,7 @@ Search all of these for the specific neighborhood/county before drafting:
 | 9 | Local news outlets (v2.1) | Recent news mentioning the neighborhood/service category |
 | 10 | Hyperlocal outlets (v2.1) | Patch, BKReader, Bronx Times, neighborhood blogs |
 | 11 | Yelp reviews (v2.1) | What residents complain about / praise re: similar services |
+| 12 | Social pulse — last 30 days, ranked by engagement (Dec 7 2026) | Reddit (upvotes/comments), X (likes/reposts), YouTube (views/likes), TikTok (views/likes), Hacker News (points/comments), Polymarket (volume) for the service + area. Mine the most-engaged posts for pain points, angles and FAQ questions people are asking right now. Never copy wording, never name posters. Pulled automatically by the Render page factory (`page-runner/pulse.py`, cached 7 days per service × borough/county) |
 
 Rule: if any of these comes back empty for the neighborhood, document it in the page draft notes — don't fabricate to fill the gap.
 
