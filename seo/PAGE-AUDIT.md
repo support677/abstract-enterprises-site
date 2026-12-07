@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-07 03:15 UTC)
+# Blueprint audit (2026-12-07 04:18 UTC)
 
-Checked so far: 3,214 of 3,215 service pages (sweep position 2,700).
+Checked so far: 3,214 of 3,215 service pages (sweep position 3,000).
 Pass the full blueprint check: 126. Fail: 3,088.
-Sent back to the factory for a rebuild this run: 20 (security-camera-repair-williamsburg-brooklyn-ny, security-camera-repair-windsor-terrace-brooklyn-ny, security-camera-repair-wingate-brooklyn-ny, security-camera-repair-wyckoff-heights-brooklyn-ny, security-cameras-bronx, security-cameras-brooklyn, security-cameras-dutchess-county, security-cameras-hudson-valley, security-cameras-long-island, security-cameras-manhattan...)
+Sent back to the factory for a rebuild this run: 9 (structured-cabling-installation-indian-village-bronx-ny, structured-cabling-installation-kingsbridge-bronx-ny, structured-cabling-installation-locust-point-bronx-ny, structured-cabling-installation-madison-brooklyn-ny, structured-cabling-installation-morris-park-bronx-ny, structured-cabling-installation-morrisania-bronx-ny, structured-cabling-installation-mount-hope-bronx-ny, tv-installation-marine-park-brooklyn-ny, tv-installation-new-lots-brooklyn-ny)
 
 ## Most common failures
 
