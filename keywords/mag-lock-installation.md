@@ -9,7 +9,7 @@ Rules that still apply (from Anwar's standing rules and research/mag-lock-instal
 - "Same day", "emergency", "24 hour", "after hours" keywords are answered truthfully: calls and texts are answered 24/7, visits are booked ahead in a 2-hour arrival window, no same-day promises.
 - Fire alarm / egress / code keywords: state only what the cited code says (see the research pack); no legal advice.
 - No DIY wiring or troubleshooting steps ("not locking", "not releasing" keywords get "we diagnose and fix it" plus how to book).
-- Photos: only `images/mag-lock-installation/mag-lock-installation-mag-lock-*.webp` (16 mag lock photos Anwar approved Dec 7 2026: "use it as long as it coincides with what we're advertising"). Never the `_wrong-service-do-not-use` folder (intercom/access control stations). Alt text = a keyword from this list + the page's area.
+- Photos: only `images/mag-lock-installation/mag-lock-installation-mag-lock-*.webp` (16 mag lock photos Anwar approved Dec 7 2026: "use it as long as it coincides with what we're advertising"). Never the `_wrong-service-do-not-use` folder (intercom/access control stations). Hero photo: use one of the 6 branded installer photos (`mag-lock-installation-mag-lock-branded-*.webp`, sent by Anwar Dec 7 2026), a different one per page in the same area. Alt text = a keyword from this list + the page's area.
 
 ## Keywords (429)
 
