@@ -965,3 +965,64 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-nassau-county
 - https://www.intelli-tec.net/avigilon/
 - https://www.telecomny.com/avigilon/access-control.htm
+
+## Ulster, Ulster — /avigilon-intercom-ulster-county (factory research, 2026-12-07)
+
+- Avigilon intercom installation and repair is marketed for offices, apartment buildings, schools, clinics, warehouses, and gated sites across Ulster County; the work includes wiring, programming, and repair. — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-hudson-valley
+- A local service page states that an Avigilon intercom service call starts at **$250**; installation is quoted after inspecting the entrance, lock, and network. — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-hudson-valley
+- Relevant site conditions include the entrance hardware, existing cable, network closet, power, door release, strike or lock, directory, call routing, and integration with access control, cameras, or alarms. — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-hudson-valley
+- Avigilon’s official Intercom Touch page directs buyers to contact Avigilon rather than publishing a retail purchase price. — https://www.avigilon.com/access-control/intercom-touch
+- A local commercial-security page identifies Avigilon Alta as one of the access-control platforms used for commercial properties in Ulster County and lists intercom-related brands including Aiphone, ButterflyMX, 2N, Akuvox, Comelit, and DoorBird. — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-ulster
+- A local intercom page gives broad, non-Avigilon comparison ranges: basic audio intercom installation at **$500–$800**, video intercom for a four- to eight-unit apartment building at **$1,200–$3,500**, and larger IP/cloud systems with smartphone access and access-control integration at **$2,500–$8,000+**. These are general intercom figures, not an Avigilon-specific price list. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- The Avigilon product page describes the product as a smart video intercom associated with access control, but the available result does not provide Ulster-specific building, wiring, or permitting details. — https://www.avigilon.com/access-control/intercom-touch
+- A local page says standard intercom installation in Ulster County generally does not require a permit and that low-voltage wiring is generally exempt from New York State electrical-permit requirements; this is a contractor statement and should be checked with the applicable authority for the specific project. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-ulster-county-ny
+- The same page states that historic districts may require architectural approval for exterior hardware. No Ulster-specific historic-district rule or approval record was found in the available results. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-ulster-county-ny
+- No verifiable Ulster-specific HPD violations, 311 complaints, DOB permits, or LPC rules concerning Avigilon intercom were found in the available search results. — EMPTY
+- No verifiable local news report about Avigilon intercom installations, failures, disputes, or projects in Ulster, New York was found in the available search results. — EMPTY
+- No verifiable Reddit thread specifically asking about Avigilon intercom in Ulster, New York was found in the available search results. — EMPTY
+- No verifiable Quora question specifically asking about Avigilon intercom in Ulster, New York was found in the available search results. — EMPTY
+- No verifiable Yelp complaint or praise specifically concerning Avigilon intercom service in Ulster, New York was found in the available search results. — EMPTY
+- No verifiable Ulster-specific business, block, school, clinic, warehouse, apartment, or gated-site project using Avigilon intercom was identified in the available search results. — EMPTY
+- No verifiable Google People Also Ask, People Also Search For, or related-search results for the exact local query were captured. — EMPTY
+- No verifiable Bing-specific question results for the query were captured. — EMPTY
+- No verifiable DuckDuckGo-specific question results for the query were captured. — EMPTY
+- No verifiable AnswerThePublic-style question results for the query were captured. — EMPTY
+- No verifiable X, YouTube, TikTok, Hacker News, or Polymarket discussion about Avigilon intercom in Ulster was found in the available search results. — EMPTY
+
+### Questions people ask — Avigilon Intercom in Ulster
+
+- How much does Avigilon intercom installation cost in Ulster? — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+- How much does an Avigilon intercom service call cost? — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+- Does Avigilon intercom work with existing access control? — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+- Can an existing intercom or buzzer system be replaced with Avigilon? — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+- Can Avigilon intercom use existing wiring? — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+- Does Avigilon intercom need a network connection or PoE? — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+- Can Avigilon intercom unlock an apartment, office, or gate remotely? — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+- Is a permit required for an Avigilon intercom in Ulster County? — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+- Is Avigilon intercom suitable for an apartment building? — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+- What is the difference between Avigilon Alta and other Avigilon intercom systems? — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+- Who installs or repairs Avigilon intercom in Ulster? — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+- Is Avigilon intercom worth it for a small commercial building? — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+
+### AI Overview — Avigilon Intercom in Ulster
+
+- Google AI Overview for “avigilon intercom Ulster” — EMPTY
+- Google AI Overview for “avigilon intercom cost Ulster” — EMPTY
+- AI Overview claims and cited sources — EMPTY
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/comelit-intercom-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-long-island
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-ulster
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-ulster-county
+- https://www.avigilon.com/access-control/intercom-touch
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-ulster-county-ny
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-westchester-county
