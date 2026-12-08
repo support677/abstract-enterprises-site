@@ -36,7 +36,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 2785
+"cursor": 3085
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-07",
@@ -174983,10 +174983,10 @@
 ]
 },
 "structured-cabling-installation-university-heights-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 2536,
 "first": [
-"rendered word count 5,846 (required 12,000-25,000)",
+"rendered word count 5,850 (required 12,000-25,000)",
 "meta description is 122 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -175201,10 +175201,10 @@
 ]
 },
 "structured-cabling-installation-van-cortlandt-village-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 2536,
 "first": [
-"rendered word count 5,854 (required 12,000-25,000)",
+"rendered word count 5,858 (required 12,000-25,000)",
 "meta description is 125 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -175419,7 +175419,7 @@
 ]
 },
 "structured-cabling-installation-van-nest-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $675 from /structured-cabling-pricing-bronx: 'Structured cabling installation in Van Nest means wiring a neighborhood of houses first and buildings second.'",
@@ -175441,10 +175441,10 @@
 ]
 },
 "structured-cabling-installation-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 117,
 "first": [
-"rendered word count 3,970 (required 12,000-25,000)",
+"rendered word count 3,974 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -175559,7 +175559,7 @@
 ]
 },
 "structured-cabling-installation-wakefield-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $675 from /structured-cabling-pricing-bronx: \"Structured cabling installation in Wakefield means working in the city's northernmost neighborhood, where most\"",
@@ -175581,10 +175581,10 @@
 ]
 },
 "structured-cabling-installation-washingtonville-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 2535,
 "first": [
-"rendered word count 5,838 (required 12,000-25,000)",
+"rendered word count 5,842 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "form 1: landing_page is None (required 'structured-cabling-installation-washingtonville-bronx-ny', extensionless)"
@@ -175798,10 +175798,10 @@
 ]
 },
 "structured-cabling-installation-weeksville-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 117,
 "first": [
-"rendered word count 3,864 (required 12,000-25,000)",
+"rendered word count 3,868 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -175916,10 +175916,10 @@
 ]
 },
 "structured-cabling-installation-west-farms-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 2535,
 "first": [
-"rendered word count 5,846 (required 12,000-25,000)",
+"rendered word count 5,850 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "form 1: landing_page is None (required 'structured-cabling-installation-west-farms-bronx-ny', extensionless)"
@@ -176133,10 +176133,10 @@
 ]
 },
 "structured-cabling-installation-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 2462,
 "first": [
-"rendered word count 5,847 (required 12,000-25,000)",
+"rendered word count 5,851 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for westchester-county (allowed: (800) 486-0943, (914) 877-2578)",
 "visible phone (347) 934-8335 is not approved for westchester-county",
 "visible phone (347) 934-8335 is not approved for westchester-county"
@@ -176317,7 +176317,7 @@
 ]
 },
 "structured-cabling-installation-westchester-heights-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $675 from /structured-cabling-pricing-bronx: 'Structured cabling installation in Westchester Heights covers the old East Bronx district whose name helped gi'",
@@ -176339,10 +176339,10 @@
 ]
 },
 "structured-cabling-installation-westchester-square-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 2536,
 "first": [
-"rendered word count 5,846 (required 12,000-25,000)",
+"rendered word count 5,850 (required 12,000-25,000)",
 "meta description is 122 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -176557,10 +176557,10 @@
 ]
 },
 "structured-cabling-installation-williamsbridge-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 2535,
 "first": [
-"rendered word count 5,838 (required 12,000-25,000)",
+"rendered word count 5,842 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "form 1: landing_page is None (required 'structured-cabling-installation-williamsbridge-bronx-ny', extensionless)"
@@ -176774,10 +176774,10 @@
 ]
 },
 "structured-cabling-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 117,
 "first": [
-"rendered word count 3,873 (required 12,000-25,000)",
+"rendered word count 3,877 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -176892,7 +176892,7 @@
 ]
 },
 "structured-cabling-installation-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in Windsor Terrace usually has less to do with the internet line than with the'",
@@ -176914,7 +176914,7 @@
 ]
 },
 "structured-cabling-installation-wingate-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: \"Structured cabling installation in Wingate, Brooklyn is the work of carrying a building's internet from the ce\"",
@@ -176936,7 +176936,7 @@
 ]
 },
 "structured-cabling-installation-woodlawn-heights-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $675 from /structured-cabling-pricing-bronx: 'Structured cabling installation in Woodlawn Heights starts with a mismatch we see on almost every survey: fibe'",
@@ -176958,10 +176958,10 @@
 ]
 },
 "structured-cabling-installation-woodstock-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 2495,
 "first": [
-"rendered word count 5,780 (required 12,000-25,000)",
+"rendered word count 5,784 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "form 1: landing_page is None (required 'structured-cabling-installation-woodstock-bronx-ny', extensionless)"
@@ -177135,10 +177135,10 @@
 ]
 },
 "structured-cabling-installation-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 117,
 "first": [
-"rendered word count 3,956 (required 12,000-25,000)",
+"rendered word count 3,960 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -177253,10 +177253,10 @@
 ]
 },
 "structured-cabling-pricing-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 66,
 "first": [
-"rendered word count 776 (required 12,000-25,000)",
+"rendered word count 780 (required 12,000-25,000)",
 "unbalanced <div>: 215 open vs 216 close",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -177331,10 +177331,10 @@
 ]
 },
 "structured-cabling-pricing-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 66,
 "first": [
-"rendered word count 776 (required 12,000-25,000)",
+"rendered word count 780 (required 12,000-25,000)",
 "unbalanced <div>: 215 open vs 216 close",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -177409,10 +177409,10 @@
 ]
 },
 "structured-cabling-pricing-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 70,
 "first": [
-"rendered word count 777 (required 12,000-25,000)",
+"rendered word count 781 (required 12,000-25,000)",
 "unbalanced <div>: 215 open vs 216 close",
 "phone (347) 934-8335 is tel-linked but not approved for dutchess-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for dutchess-county"
@@ -177489,10 +177489,10 @@
 ]
 },
 "structured-cabling-pricing-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 62,
 "first": [
-"rendered word count 2,567 (required 12,000-25,000)",
+"rendered word count 2,571 (required 12,000-25,000)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)",
 "visible phone (347) 934-8335 is not approved for manhattan"
@@ -177557,10 +177557,10 @@
 ]
 },
 "structured-cabling-pricing-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 70,
 "first": [
-"rendered word count 777 (required 12,000-25,000)",
+"rendered word count 781 (required 12,000-25,000)",
 "unbalanced <div>: 215 open vs 216 close",
 "phone (347) 934-8335 is tel-linked but not approved for nassau-county (allowed: (516) 346-5778, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nassau-county"
@@ -177637,10 +177637,10 @@
 ]
 },
 "structured-cabling-pricing-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 70,
 "first": [
-"rendered word count 777 (required 12,000-25,000)",
+"rendered word count 781 (required 12,000-25,000)",
 "unbalanced <div>: 215 open vs 216 close",
 "phone (347) 934-8335 is tel-linked but not approved for orange-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for orange-county"
@@ -177717,10 +177717,10 @@
 ]
 },
 "structured-cabling-pricing-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 70,
 "first": [
-"rendered word count 777 (required 12,000-25,000)",
+"rendered word count 781 (required 12,000-25,000)",
 "unbalanced <div>: 215 open vs 216 close",
 "phone (347) 934-8335 is tel-linked but not approved for putnam-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for putnam-county"
@@ -177797,10 +177797,10 @@
 ]
 },
 "structured-cabling-pricing-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 70,
 "first": [
-"rendered word count 776 (required 12,000-25,000)",
+"rendered word count 780 (required 12,000-25,000)",
 "unbalanced <div>: 215 open vs 216 close",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for queens"
@@ -177877,10 +177877,10 @@
 ]
 },
 "structured-cabling-pricing-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 70,
 "first": [
-"rendered word count 777 (required 12,000-25,000)",
+"rendered word count 781 (required 12,000-25,000)",
 "unbalanced <div>: 215 open vs 216 close",
 "phone (347) 934-8335 is tel-linked but not approved for rockland-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for rockland-county"
@@ -177957,10 +177957,10 @@
 ]
 },
 "structured-cabling-pricing-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 68,
 "first": [
-"rendered word count 777 (required 12,000-25,000)",
+"rendered word count 781 (required 12,000-25,000)",
 "unbalanced <div>: 215 open vs 216 close",
 "approved phone (347) 934-8335 for staten-island is not tel-linked",
 "phone (718) 957-1295 is tel-linked but not approved for staten-island (allowed: (347) 934-8335, (800) 486-0943)"
@@ -178037,10 +178037,10 @@
 ]
 },
 "structured-cabling-pricing-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 70,
 "first": [
-"rendered word count 777 (required 12,000-25,000)",
+"rendered word count 781 (required 12,000-25,000)",
 "unbalanced <div>: 215 open vs 216 close",
 "phone (347) 934-8335 is tel-linked but not approved for suffolk-county (allowed: (631) 407-2884, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for suffolk-county"
@@ -178117,10 +178117,10 @@
 ]
 },
 "structured-cabling-pricing-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 70,
 "first": [
-"rendered word count 777 (required 12,000-25,000)",
+"rendered word count 781 (required 12,000-25,000)",
 "unbalanced <div>: 215 open vs 216 close",
 "phone (347) 934-8335 is tel-linked but not approved for ulster-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for ulster-county"
@@ -178197,10 +178197,10 @@
 ]
 },
 "structured-cabling-pricing-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 70,
 "first": [
-"rendered word count 777 (required 12,000-25,000)",
+"rendered word count 781 (required 12,000-25,000)",
 "unbalanced <div>: 215 open vs 216 close",
 "phone (347) 934-8335 is tel-linked but not approved for westchester-county (allowed: (800) 486-0943, (914) 877-2578)",
 "visible phone (347) 934-8335 is not approved for westchester-county"
@@ -178277,10 +178277,10 @@
 ]
 },
 "structured-cabling-technician-jobs-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 20,
 "first": [
-"rendered word count 1,139 (required 12,000-25,000)",
+"rendered word count 1,143 (required 12,000-25,000)",
 "approved phone (646) 490-0629 for bronx is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for bronx (allowed: (646) 490-0629, (800) 486-0943)",
 "rating 4.7 / 201 not shown in visible text"
@@ -178309,10 +178309,10 @@
 ]
 },
 "structured-cabling-technician-jobs-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 18,
 "first": [
-"rendered word count 1,149 (required 12,000-25,000)",
+"rendered word count 1,153 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -178339,10 +178339,10 @@
 ]
 },
 "structured-cabling-technician-jobs-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 20,
 "first": [
-"rendered word count 1,150 (required 12,000-25,000)",
+"rendered word count 1,154 (required 12,000-25,000)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)",
 "rating 4.7 / 201 not shown in visible text"
@@ -178371,10 +178371,10 @@
 ]
 },
 "structured-cabling-technician-jobs-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 23,
 "first": [
-"rendered word count 1,490 (required 12,000-25,000)",
+"rendered word count 1,494 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "rating 4.7 / 201 not shown in visible text"
@@ -178400,10 +178400,10 @@
 ]
 },
 "structured-cabling-technician-jobs-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 20,
 "first": [
-"rendered word count 1,145 (required 12,000-25,000)",
+"rendered word count 1,149 (required 12,000-25,000)",
 "approved phone (347) 434-6392 for queens is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "rating 4.7 / 201 not shown in visible text"
@@ -178432,10 +178432,10 @@
 ]
 },
 "structured-cabling-technician-jobs-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 19,
 "first": [
-"rendered word count 1,140 (required 12,000-25,000)",
+"rendered word count 1,144 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -178463,7 +178463,7 @@
 ]
 },
 "super-live-plus-app-support-repair-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -178489,10 +178489,10 @@
 ]
 },
 "super-live-plus-app-support-repair-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 107,
 "first": [
-"rendered word count 5,134 (required 12,000-25,000)",
+"rendered word count 5,138 (required 12,000-25,000)",
 "meta description is 214 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -178552,10 +178552,10 @@
 ]
 },
 "super-live-plus-app-support-repair-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 110,
 "first": [
-"rendered word count 4,503 (required 12,000-25,000)",
+"rendered word count 4,507 (required 12,000-25,000)",
 "meta description is 206 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -178618,10 +178618,10 @@
 ]
 },
 "super-live-plus-app-support-repair-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 106,
 "first": [
-"rendered word count 4,469 (required 12,000-25,000)",
+"rendered word count 4,473 (required 12,000-25,000)",
 "meta description is 256 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -178680,7 +178680,7 @@
 ]
 },
 "super-live-plus-app-support-repair-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -178704,7 +178704,7 @@
 ]
 },
 "super-live-plus-app-support-repair-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -178729,10 +178729,10 @@
 ]
 },
 "super-live-plus-app-support-repair-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 112,
 "first": [
-"rendered word count 4,498 (required 12,000-25,000)",
+"rendered word count 4,502 (required 12,000-25,000)",
 "meta description is 202 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -178797,7 +178797,7 @@
 ]
 },
 "super-live-plus-app-support-repair-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -178822,7 +178822,7 @@
 ]
 },
 "super-live-plus-app-support-repair-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -178846,7 +178846,7 @@
 ]
 },
 "super-live-plus-app-support-repair-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -178870,7 +178870,7 @@
 ]
 },
 "super-live-plus-app-support-repair-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -178895,10 +178895,10 @@
 ]
 },
 "super-live-plus-app-support-repair-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 110,
 "first": [
-"rendered word count 4,501 (required 12,000-25,000)",
+"rendered word count 4,505 (required 12,000-25,000)",
 "meta description is 206 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -178961,7 +178961,7 @@
 ]
 },
 "super-live-plus-app-support-repair-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -178984,10 +178984,10 @@
 ]
 },
 "super-live-plus-app-support-repair-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 112,
 "first": [
-"rendered word count 4,502 (required 12,000-25,000)",
+"rendered word count 4,506 (required 12,000-25,000)",
 "meta description is 228 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -179052,7 +179052,7 @@
 ]
 },
 "super-live-plus-app-support-repair-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -179077,10 +179077,10 @@
 ]
 },
 "super-live-plus-app-support-repair-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 110,
 "first": [
-"rendered word count 4,503 (required 12,000-25,000)",
+"rendered word count 4,507 (required 12,000-25,000)",
 "meta description is 212 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -179143,10 +179143,10 @@
 ]
 },
 "swann-camera-installation-prices-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 160,
 "first": [
-"rendered word count 1,797 (required 12,000-25,000)",
+"rendered word count 1,801 (required 12,000-25,000)",
 "title is 62 chars (max 60): Swann Camera Installation Prices Bronx | 4 Cameras from $1,921",
 "meta description is 214 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -179211,10 +179211,10 @@
 ]
 },
 "swann-camera-installation-prices-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 160,
 "first": [
-"rendered word count 1,754 (required 12,000-25,000)",
+"rendered word count 1,758 (required 12,000-25,000)",
 "title is 65 chars (max 60): Swann Camera Installation Prices Brooklyn | 4 Cameras from $1,779",
 "meta description is 213 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -179279,10 +179279,10 @@
 ]
 },
 "swann-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 165,
 "first": [
-"rendered word count 1,797 (required 12,000-25,000)",
+"rendered word count 1,801 (required 12,000-25,000)",
 "title is 72 chars (max 60): Swann Camera Installation Prices Dutchess County | 4 Cameras from $2,249",
 "meta description is 220 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
@@ -179350,10 +179350,10 @@
 ]
 },
 "swann-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 150,
 "first": [
-"rendered word count 1,840 (required 12,000-25,000)",
+"rendered word count 1,844 (required 12,000-25,000)",
 "title is 70 chars (max 60): Swann Camera Installation Prices Hudson Valley | 4 Cameras from $2,045",
 "meta description is 222 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
@@ -179420,10 +179420,10 @@
 ]
 },
 "swann-camera-installation-prices-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 164,
 "first": [
-"rendered word count 1,797 (required 12,000-25,000)",
+"rendered word count 1,801 (required 12,000-25,000)",
 "title is 68 chars (max 60): Swann Camera Installation Prices Long Island | 4 Cameras from $1,969",
 "meta description is 216 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
@@ -179490,10 +179490,10 @@
 ]
 },
 "swann-camera-installation-prices-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 165,
 "first": [
-"rendered word count 1,760 (required 12,000-25,000)",
+"rendered word count 1,764 (required 12,000-25,000)",
 "title is 66 chars (max 60): Swann Camera Installation Prices Manhattan | 4 Cameras from $2,271",
 "meta description is 214 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
@@ -179561,10 +179561,10 @@
 ]
 },
 "swann-camera-installation-prices-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 165,
 "first": [
-"rendered word count 1,797 (required 12,000-25,000)",
+"rendered word count 1,801 (required 12,000-25,000)",
 "title is 70 chars (max 60): Swann Camera Installation Prices Nassau County | 4 Cameras from $1,969",
 "meta description is 218 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
@@ -179632,10 +179632,10 @@
 ]
 },
 "swann-camera-installation-prices-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 163,
 "first": [
-"rendered word count 1,776 (required 12,000-25,000)",
+"rendered word count 1,780 (required 12,000-25,000)",
 "meta description is 208 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -179701,10 +179701,10 @@
 ]
 },
 "swann-camera-installation-prices-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 165,
 "first": [
-"rendered word count 1,797 (required 12,000-25,000)",
+"rendered word count 1,801 (required 12,000-25,000)",
 "title is 70 chars (max 60): Swann Camera Installation Prices Orange County | 4 Cameras from $2,140",
 "meta description is 218 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
@@ -179772,10 +179772,10 @@
 ]
 },
 "swann-camera-installation-prices-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 165,
 "first": [
-"rendered word count 1,797 (required 12,000-25,000)",
+"rendered word count 1,801 (required 12,000-25,000)",
 "title is 70 chars (max 60): Swann Camera Installation Prices Putnam County | 4 Cameras from $2,140",
 "meta description is 218 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
@@ -179843,10 +179843,10 @@
 ]
 },
 "swann-camera-installation-prices-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 165,
 "first": [
-"rendered word count 1,754 (required 12,000-25,000)",
+"rendered word count 1,758 (required 12,000-25,000)",
 "title is 63 chars (max 60): Swann Camera Installation Prices Queens | 4 Cameras from $1,890",
 "meta description is 211 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
@@ -179914,10 +179914,10 @@
 ]
 },
 "swann-camera-installation-prices-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 165,
 "first": [
-"rendered word count 1,797 (required 12,000-25,000)",
+"rendered word count 1,801 (required 12,000-25,000)",
 "title is 72 chars (max 60): Swann Camera Installation Prices Rockland County | 4 Cameras from $2,045",
 "meta description is 220 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
@@ -179985,10 +179985,10 @@
 ]
 },
 "swann-camera-installation-prices-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 160,
 "first": [
-"rendered word count 1,797 (required 12,000-25,000)",
+"rendered word count 1,801 (required 12,000-25,000)",
 "title is 70 chars (max 60): Swann Camera Installation Prices Staten Island | 4 Cameras from $1,969",
 "meta description is 218 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -180053,10 +180053,10 @@
 ]
 },
 "swann-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 165,
 "first": [
-"rendered word count 1,797 (required 12,000-25,000)",
+"rendered word count 1,801 (required 12,000-25,000)",
 "title is 71 chars (max 60): Swann Camera Installation Prices Suffolk County | 4 Cameras from $2,053",
 "meta description is 219 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
@@ -180124,10 +180124,10 @@
 ]
 },
 "swann-camera-installation-prices-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 165,
 "first": [
-"rendered word count 1,797 (required 12,000-25,000)",
+"rendered word count 1,801 (required 12,000-25,000)",
 "title is 70 chars (max 60): Swann Camera Installation Prices Ulster County | 4 Cameras from $2,249",
 "meta description is 218 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
@@ -180195,10 +180195,10 @@
 ]
 },
 "swann-camera-installation-prices-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 165,
 "first": [
-"rendered word count 1,797 (required 12,000-25,000)",
+"rendered word count 1,801 (required 12,000-25,000)",
 "title is 75 chars (max 60): Swann Camera Installation Prices Westchester County | 4 Cameras from $2,045",
 "meta description is 223 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
@@ -180266,7 +180266,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -180292,7 +180292,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -180318,7 +180318,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -180344,10 +180344,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 167,
 "first": [
-"rendered word count 1,763 (required 12,000-25,000)",
+"rendered word count 1,767 (required 12,000-25,000)",
 "title is 61 chars (max 60): Tapo Camera Installation Prices Bronx | 4 Cameras from $1,236",
 "meta description is 169 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -180412,10 +180412,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 167,
 "first": [
-"rendered word count 1,720 (required 12,000-25,000)",
+"rendered word count 1,724 (required 12,000-25,000)",
 "title is 64 chars (max 60): Tapo Camera Installation Prices Brooklyn | 4 Cameras from $1,094",
 "meta description is 168 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -180480,10 +180480,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 172,
 "first": [
-"rendered word count 1,763 (required 12,000-25,000)",
+"rendered word count 1,767 (required 12,000-25,000)",
 "title is 71 chars (max 60): Tapo Camera Installation Prices Dutchess County | 4 Cameras from $1,564",
 "meta description is 175 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
@@ -180551,10 +180551,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 157,
 "first": [
-"rendered word count 1,806 (required 12,000-25,000)",
+"rendered word count 1,810 (required 12,000-25,000)",
 "title is 69 chars (max 60): Tapo Camera Installation Prices Hudson Valley | 4 Cameras from $1,360",
 "meta description is 177 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
@@ -180621,10 +180621,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 171,
 "first": [
-"rendered word count 1,763 (required 12,000-25,000)",
+"rendered word count 1,767 (required 12,000-25,000)",
 "title is 67 chars (max 60): Tapo Camera Installation Prices Long Island | 4 Cameras from $1,284",
 "meta description is 171 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
@@ -180691,10 +180691,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 172,
 "first": [
-"rendered word count 1,726 (required 12,000-25,000)",
+"rendered word count 1,730 (required 12,000-25,000)",
 "title is 65 chars (max 60): Tapo Camera Installation Prices Manhattan | 4 Cameras from $1,586",
 "meta description is 169 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
@@ -180762,10 +180762,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 172,
 "first": [
-"rendered word count 1,763 (required 12,000-25,000)",
+"rendered word count 1,767 (required 12,000-25,000)",
 "title is 69 chars (max 60): Tapo Camera Installation Prices Nassau County | 4 Cameras from $1,284",
 "meta description is 173 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
@@ -180833,10 +180833,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 170,
 "first": [
-"rendered word count 1,720 (required 12,000-25,000)",
+"rendered word count 1,724 (required 12,000-25,000)",
 "meta description is 163 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -180902,10 +180902,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 172,
 "first": [
-"rendered word count 1,763 (required 12,000-25,000)",
+"rendered word count 1,767 (required 12,000-25,000)",
 "title is 69 chars (max 60): Tapo Camera Installation Prices Orange County | 4 Cameras from $1,455",
 "meta description is 173 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
@@ -180973,10 +180973,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 172,
 "first": [
-"rendered word count 1,763 (required 12,000-25,000)",
+"rendered word count 1,767 (required 12,000-25,000)",
 "title is 69 chars (max 60): Tapo Camera Installation Prices Putnam County | 4 Cameras from $1,455",
 "meta description is 173 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
@@ -181044,10 +181044,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 172,
 "first": [
-"rendered word count 1,720 (required 12,000-25,000)",
+"rendered word count 1,724 (required 12,000-25,000)",
 "title is 62 chars (max 60): Tapo Camera Installation Prices Queens | 4 Cameras from $1,205",
 "meta description is 166 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
@@ -181115,10 +181115,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 172,
 "first": [
-"rendered word count 1,763 (required 12,000-25,000)",
+"rendered word count 1,767 (required 12,000-25,000)",
 "title is 71 chars (max 60): Tapo Camera Installation Prices Rockland County | 4 Cameras from $1,360",
 "meta description is 175 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
@@ -181186,10 +181186,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 167,
 "first": [
-"rendered word count 1,763 (required 12,000-25,000)",
+"rendered word count 1,767 (required 12,000-25,000)",
 "title is 69 chars (max 60): Tapo Camera Installation Prices Staten Island | 4 Cameras from $1,284",
 "meta description is 173 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -181254,10 +181254,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 172,
 "first": [
-"rendered word count 1,763 (required 12,000-25,000)",
+"rendered word count 1,767 (required 12,000-25,000)",
 "title is 70 chars (max 60): Tapo Camera Installation Prices Suffolk County | 4 Cameras from $1,368",
 "meta description is 174 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
@@ -181325,10 +181325,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 172,
 "first": [
-"rendered word count 1,763 (required 12,000-25,000)",
+"rendered word count 1,767 (required 12,000-25,000)",
 "title is 69 chars (max 60): Tapo Camera Installation Prices Ulster County | 4 Cameras from $1,564",
 "meta description is 173 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
@@ -181396,10 +181396,10 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 172,
 "first": [
-"rendered word count 1,763 (required 12,000-25,000)",
+"rendered word count 1,767 (required 12,000-25,000)",
 "title is 74 chars (max 60): Tapo Camera Installation Prices Westchester County | 4 Cameras from $1,360",
 "meta description is 178 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
@@ -181467,10 +181467,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 173,
 "first": [
-"rendered word count 1,790 (required 12,000-25,000)",
+"rendered word count 1,794 (required 12,000-25,000)",
 "title is 61 chars (max 60): VIGI Camera Installation Prices Bronx | 4 Cameras from $1,942",
 "meta description is 211 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -181535,10 +181535,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 173,
 "first": [
-"rendered word count 1,745 (required 12,000-25,000)",
+"rendered word count 1,749 (required 12,000-25,000)",
 "title is 64 chars (max 60): VIGI Camera Installation Prices Brooklyn | 4 Cameras from $1,800",
 "meta description is 210 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -181603,10 +181603,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 178,
 "first": [
-"rendered word count 1,790 (required 12,000-25,000)",
+"rendered word count 1,794 (required 12,000-25,000)",
 "title is 71 chars (max 60): VIGI Camera Installation Prices Dutchess County | 4 Cameras from $2,270",
 "meta description is 217 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
@@ -181674,10 +181674,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 163,
 "first": [
-"rendered word count 1,835 (required 12,000-25,000)",
+"rendered word count 1,839 (required 12,000-25,000)",
 "title is 69 chars (max 60): VIGI Camera Installation Prices Hudson Valley | 4 Cameras from $2,066",
 "meta description is 219 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
@@ -181744,10 +181744,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 177,
 "first": [
-"rendered word count 1,790 (required 12,000-25,000)",
+"rendered word count 1,794 (required 12,000-25,000)",
 "title is 67 chars (max 60): VIGI Camera Installation Prices Long Island | 4 Cameras from $1,990",
 "meta description is 213 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
@@ -181814,10 +181814,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 178,
 "first": [
-"rendered word count 1,751 (required 12,000-25,000)",
+"rendered word count 1,755 (required 12,000-25,000)",
 "title is 65 chars (max 60): VIGI Camera Installation Prices Manhattan | 4 Cameras from $2,292",
 "meta description is 211 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
@@ -181885,10 +181885,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 178,
 "first": [
-"rendered word count 1,790 (required 12,000-25,000)",
+"rendered word count 1,794 (required 12,000-25,000)",
 "title is 69 chars (max 60): VIGI Camera Installation Prices Nassau County | 4 Cameras from $1,990",
 "meta description is 215 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
@@ -181956,10 +181956,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 176,
 "first": [
-"rendered word count 1,745 (required 12,000-25,000)",
+"rendered word count 1,749 (required 12,000-25,000)",
 "meta description is 205 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -182025,10 +182025,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 178,
 "first": [
-"rendered word count 1,790 (required 12,000-25,000)",
+"rendered word count 1,794 (required 12,000-25,000)",
 "title is 69 chars (max 60): VIGI Camera Installation Prices Orange County | 4 Cameras from $2,161",
 "meta description is 215 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
@@ -182096,10 +182096,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 178,
 "first": [
-"rendered word count 1,790 (required 12,000-25,000)",
+"rendered word count 1,794 (required 12,000-25,000)",
 "title is 69 chars (max 60): VIGI Camera Installation Prices Putnam County | 4 Cameras from $2,161",
 "meta description is 215 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
@@ -182167,10 +182167,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 178,
 "first": [
-"rendered word count 1,745 (required 12,000-25,000)",
+"rendered word count 1,749 (required 12,000-25,000)",
 "title is 62 chars (max 60): VIGI Camera Installation Prices Queens | 4 Cameras from $1,911",
 "meta description is 208 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
@@ -182238,10 +182238,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 178,
 "first": [
-"rendered word count 1,790 (required 12,000-25,000)",
+"rendered word count 1,794 (required 12,000-25,000)",
 "title is 71 chars (max 60): VIGI Camera Installation Prices Rockland County | 4 Cameras from $2,066",
 "meta description is 217 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
@@ -182309,10 +182309,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 173,
 "first": [
-"rendered word count 1,790 (required 12,000-25,000)",
+"rendered word count 1,794 (required 12,000-25,000)",
 "title is 69 chars (max 60): VIGI Camera Installation Prices Staten Island | 4 Cameras from $1,990",
 "meta description is 215 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -182377,10 +182377,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 178,
 "first": [
-"rendered word count 1,790 (required 12,000-25,000)",
+"rendered word count 1,794 (required 12,000-25,000)",
 "title is 70 chars (max 60): VIGI Camera Installation Prices Suffolk County | 4 Cameras from $2,074",
 "meta description is 216 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
@@ -182448,10 +182448,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 178,
 "first": [
-"rendered word count 1,790 (required 12,000-25,000)",
+"rendered word count 1,794 (required 12,000-25,000)",
 "title is 69 chars (max 60): VIGI Camera Installation Prices Ulster County | 4 Cameras from $2,270",
 "meta description is 215 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
@@ -182519,10 +182519,10 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 178,
 "first": [
-"rendered word count 1,790 (required 12,000-25,000)",
+"rendered word count 1,794 (required 12,000-25,000)",
 "title is 74 chars (max 60): VIGI Camera Installation Prices Westchester County | 4 Cameras from $2,066",
 "meta description is 220 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
@@ -182590,10 +182590,10 @@
 ]
 },
 "turing-camera-installation-prices-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 237,
 "first": [
-"rendered word count 2,686 (required 12,000-25,000)",
+"rendered word count 2,690 (required 12,000-25,000)",
 "title is 63 chars (max 60): Turing Camera Installation Prices Bronx | 4 Cameras from $1,993",
 "meta description is 217 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -182658,10 +182658,10 @@
 ]
 },
 "turing-camera-installation-prices-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 237,
 "first": [
-"rendered word count 2,641 (required 12,000-25,000)",
+"rendered word count 2,645 (required 12,000-25,000)",
 "title is 66 chars (max 60): Turing Camera Installation Prices Brooklyn | 4 Cameras from $1,851",
 "meta description is 216 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -182726,10 +182726,10 @@
 ]
 },
 "turing-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 242,
 "first": [
-"rendered word count 2,686 (required 12,000-25,000)",
+"rendered word count 2,690 (required 12,000-25,000)",
 "title is 73 chars (max 60): Turing Camera Installation Prices Dutchess County | 4 Cameras from $2,321",
 "meta description is 223 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
@@ -182797,10 +182797,10 @@
 ]
 },
 "turing-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 227,
 "first": [
-"rendered word count 2,731 (required 12,000-25,000)",
+"rendered word count 2,735 (required 12,000-25,000)",
 "title is 71 chars (max 60): Turing Camera Installation Prices Hudson Valley | 4 Cameras from $2,117",
 "meta description is 225 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
@@ -182867,10 +182867,10 @@
 ]
 },
 "turing-camera-installation-prices-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 241,
 "first": [
-"rendered word count 2,686 (required 12,000-25,000)",
+"rendered word count 2,690 (required 12,000-25,000)",
 "title is 69 chars (max 60): Turing Camera Installation Prices Long Island | 4 Cameras from $2,041",
 "meta description is 219 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
@@ -182937,10 +182937,10 @@
 ]
 },
 "turing-camera-installation-prices-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 242,
 "first": [
-"rendered word count 2,647 (required 12,000-25,000)",
+"rendered word count 2,651 (required 12,000-25,000)",
 "title is 67 chars (max 60): Turing Camera Installation Prices Manhattan | 4 Cameras from $2,343",
 "meta description is 217 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
@@ -183008,10 +183008,10 @@
 ]
 },
 "turing-camera-installation-prices-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 242,
 "first": [
-"rendered word count 2,686 (required 12,000-25,000)",
+"rendered word count 2,690 (required 12,000-25,000)",
 "title is 71 chars (max 60): Turing Camera Installation Prices Nassau County | 4 Cameras from $2,041",
 "meta description is 221 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
@@ -183079,10 +183079,10 @@
 ]
 },
 "turing-camera-installation-prices-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 241,
 "first": [
-"rendered word count 2,641 (required 12,000-25,000)",
+"rendered word count 2,645 (required 12,000-25,000)",
 "title is 61 chars (max 60): Turing Camera Installation Prices NYC | 4 Cameras from $1,851",
 "meta description is 211 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)"
@@ -183149,10 +183149,10 @@
 ]
 },
 "turing-camera-installation-prices-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 242,
 "first": [
-"rendered word count 2,686 (required 12,000-25,000)",
+"rendered word count 2,690 (required 12,000-25,000)",
 "title is 71 chars (max 60): Turing Camera Installation Prices Orange County | 4 Cameras from $2,212",
 "meta description is 221 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
@@ -183220,10 +183220,10 @@
 ]
 },
 "turing-camera-installation-prices-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 242,
 "first": [
-"rendered word count 2,686 (required 12,000-25,000)",
+"rendered word count 2,690 (required 12,000-25,000)",
 "title is 71 chars (max 60): Turing Camera Installation Prices Putnam County | 4 Cameras from $2,212",
 "meta description is 221 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
@@ -183291,10 +183291,10 @@
 ]
 },
 "turing-camera-installation-prices-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 242,
 "first": [
-"rendered word count 2,641 (required 12,000-25,000)",
+"rendered word count 2,645 (required 12,000-25,000)",
 "title is 64 chars (max 60): Turing Camera Installation Prices Queens | 4 Cameras from $1,962",
 "meta description is 214 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
@@ -183362,10 +183362,10 @@
 ]
 },
 "turing-camera-installation-prices-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 242,
 "first": [
-"rendered word count 2,686 (required 12,000-25,000)",
+"rendered word count 2,690 (required 12,000-25,000)",
 "title is 73 chars (max 60): Turing Camera Installation Prices Rockland County | 4 Cameras from $2,117",
 "meta description is 223 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
@@ -183433,10 +183433,10 @@
 ]
 },
 "turing-camera-installation-prices-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 237,
 "first": [
-"rendered word count 2,686 (required 12,000-25,000)",
+"rendered word count 2,690 (required 12,000-25,000)",
 "title is 71 chars (max 60): Turing Camera Installation Prices Staten Island | 4 Cameras from $2,041",
 "meta description is 221 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -183501,10 +183501,10 @@
 ]
 },
 "turing-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 242,
 "first": [
-"rendered word count 2,686 (required 12,000-25,000)",
+"rendered word count 2,690 (required 12,000-25,000)",
 "title is 72 chars (max 60): Turing Camera Installation Prices Suffolk County | 4 Cameras from $2,125",
 "meta description is 222 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
@@ -183572,10 +183572,10 @@
 ]
 },
 "turing-camera-installation-prices-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 242,
 "first": [
-"rendered word count 2,686 (required 12,000-25,000)",
+"rendered word count 2,690 (required 12,000-25,000)",
 "title is 71 chars (max 60): Turing Camera Installation Prices Ulster County | 4 Cameras from $2,321",
 "meta description is 221 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
@@ -183643,10 +183643,10 @@
 ]
 },
 "turing-camera-installation-prices-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 242,
 "first": [
-"rendered word count 2,686 (required 12,000-25,000)",
+"rendered word count 2,690 (required 12,000-25,000)",
 "title is 76 chars (max 60): Turing Camera Installation Prices Westchester County | 4 Cameras from $2,117",
 "meta description is 226 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
@@ -183714,10 +183714,10 @@
 ]
 },
 "tv-installation-allerton-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -183978,10 +183978,10 @@
 ]
 },
 "tv-installation-bath-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 64,
 "first": [
-"rendered word count 4,031 (required 12,000-25,000)",
+"rendered word count 4,035 (required 12,000-25,000)",
 "meta description is 117 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -184051,10 +184051,10 @@
 ]
 },
 "tv-installation-bathgate-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -184315,7 +184315,7 @@
 ]
 },
 "tv-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -184337,10 +184337,10 @@
 ]
 },
 "tv-installation-baychester-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 86,
 "first": [
-"rendered word count 6,743 (required 12,000-25,000)",
+"rendered word count 6,747 (required 12,000-25,000)",
 "meta description is 351 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -184411,10 +184411,10 @@
 ]
 },
 "tv-installation-bedford-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 83,
 "first": [
-"rendered word count 7,102 (required 12,000-25,000)",
+"rendered word count 7,106 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -184484,7 +184484,7 @@
 ]
 },
 "tv-installation-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -184505,7 +184505,7 @@
 ]
 },
 "tv-installation-belmont-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "answer-first: first sentence must give the starting price $209 from /tv-mounting-prices-bronx: 'TV installation in Belmont means old walls: gypsum block, plaster and brick in walk-ups built before 1939, man'",
@@ -184528,7 +184528,7 @@
 ]
 },
 "tv-installation-bensonhurst-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -184550,7 +184550,7 @@
 ]
 },
 "tv-installation-bergen-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -184572,7 +184572,7 @@
 ]
 },
 "tv-installation-beverley-square-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -184593,10 +184593,10 @@
 ]
 },
 "tv-installation-boerum-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 92,
 "first": [
-"rendered word count 3,443 (required 12,000-25,000)",
+"rendered word count 3,447 (required 12,000-25,000)",
 "meta description is 136 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -184665,7 +184665,7 @@
 ]
 },
 "tv-installation-borough-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -184686,7 +184686,7 @@
 ]
 },
 "tv-installation-brighton-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -184707,10 +184707,10 @@
 ]
 },
 "tv-installation-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1864,
 "first": [
-"rendered word count 3,533 (required 12,000-25,000)",
+"rendered word count 3,537 (required 12,000-25,000)",
 "meta description is 97 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -184907,10 +184907,10 @@
 ]
 },
 "tv-installation-bronx-river-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "meta description is 137 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -185172,7 +185172,7 @@
 ]
 },
 "tv-installation-bronxdale-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185194,7 +185194,7 @@
 ]
 },
 "tv-installation-bronxwood-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -185219,10 +185219,10 @@
 ]
 },
 "tv-installation-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 782,
 "first": [
-"rendered word count 5,591 (required 12,000-25,000)",
+"rendered word count 5,595 (required 12,000-25,000)",
 "meta description is 103 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -185412,7 +185412,7 @@
 ]
 },
 "tv-installation-brooklyn-chinatown-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185434,7 +185434,7 @@
 ]
 },
 "tv-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185455,7 +185455,7 @@
 ]
 },
 "tv-installation-brooklyn-navy-yard-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185477,7 +185477,7 @@
 ]
 },
 "tv-installation-brownsville-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185499,7 +185499,7 @@
 ]
 },
 "tv-installation-bruckner-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -185525,7 +185525,7 @@
 ]
 },
 "tv-installation-bushwick-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185547,7 +185547,7 @@
 ]
 },
 "tv-installation-cadman-plaza-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185569,7 +185569,7 @@
 ]
 },
 "tv-installation-canarsie-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185591,7 +185591,7 @@
 ]
 },
 "tv-installation-carroll-gardens-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185613,7 +185613,7 @@
 ]
 },
 "tv-installation-castle-hill-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -185639,10 +185639,10 @@
 ]
 },
 "tv-installation-city-island-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -185903,7 +185903,7 @@
 ]
 },
 "tv-installation-city-line-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185925,10 +185925,10 @@
 ]
 },
 "tv-installation-claremont-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -186189,7 +186189,7 @@
 ]
 },
 "tv-installation-clason-point-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -186215,10 +186215,10 @@
 ]
 },
 "tv-installation-clinton-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 58,
 "first": [
-"rendered word count 4,115 (required 12,000-25,000)",
+"rendered word count 4,119 (required 12,000-25,000)",
 "meta description is 139 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -186285,10 +186285,10 @@
 ]
 },
 "tv-installation-co-op-city-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -186549,10 +186549,10 @@
 ]
 },
 "tv-installation-cobble-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 42,
 "first": [
-"rendered word count 2,680 (required 12,000-25,000)",
+"rendered word count 2,684 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -186603,7 +186603,7 @@
 ]
 },
 "tv-installation-columbia-street-waterfront-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -186628,10 +186628,10 @@
 ]
 },
 "tv-installation-concourse-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -186892,7 +186892,7 @@
 ]
 },
 "tv-installation-coney-island-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -186914,10 +186914,10 @@
 ]
 },
 "tv-installation-country-club-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -187178,10 +187178,10 @@
 ]
 },
 "tv-installation-crotona-park-east-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,693 (required 12,000-25,000)",
+"rendered word count 3,697 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -187443,7 +187443,7 @@
 ]
 },
 "tv-installation-crown-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -187469,10 +187469,10 @@
 ]
 },
 "tv-installation-cypress-hills-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 66,
 "first": [
-"rendered word count 4,014 (required 12,000-25,000)",
+"rendered word count 4,018 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -187543,7 +187543,7 @@
 ]
 },
 "tv-installation-ditmas-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -187564,10 +187564,10 @@
 ]
 },
 "tv-installation-downtown-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 41,
 "first": [
-"rendered word count 3,212 (required 12,000-25,000)",
+"rendered word count 3,216 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -187617,7 +187617,7 @@
 ]
 },
 "tv-installation-dumbo-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -187638,10 +187638,10 @@
 ]
 },
 "tv-installation-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 751,
 "first": [
-"rendered word count 6,390 (required 12,000-25,000)",
+"rendered word count 6,394 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for dutchess-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for dutchess-county"
@@ -187776,10 +187776,10 @@
 ]
 },
 "tv-installation-dyker-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 121,
 "first": [
-"rendered word count 3,446 (required 12,000-25,000)",
+"rendered word count 3,450 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -187852,7 +187852,7 @@
 ]
 },
 "tv-installation-east-flatbush-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -187874,7 +187874,7 @@
 ]
 },
 "tv-installation-east-new-york-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $179 from /tv-mounting-prices-brooklyn: 'TV installation in East New York starts with one question: what is the wall behind your screen made of?'",
@@ -187897,10 +187897,10 @@
 ]
 },
 "tv-installation-east-tremont-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -188161,7 +188161,7 @@
 ]
 },
 "tv-installation-east-williamsburg-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -188183,10 +188183,10 @@
 ]
 },
 "tv-installation-eastchester-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -188447,10 +188447,10 @@
 ]
 },
 "tv-installation-edenwald-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -188711,10 +188711,10 @@
 ]
 },
 "tv-installation-edgewater-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -188976,10 +188976,10 @@
 ]
 },
 "tv-installation-fairmount-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -189240,10 +189240,10 @@
 ]
 },
 "tv-installation-fieldston-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -189504,7 +189504,7 @@
 ]
 },
 "tv-installation-fiske-terrace-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -189525,7 +189525,7 @@
 ]
 },
 "tv-installation-flatbush-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -189547,7 +189547,7 @@
 ]
 },
 "tv-installation-flatlands-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -189569,10 +189569,10 @@
 ]
 },
 "tv-installation-fordham-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -189833,7 +189833,7 @@
 ]
 },
 "tv-installation-fort-greene-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -189854,7 +189854,7 @@
 ]
 },
 "tv-installation-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -189876,10 +189876,10 @@
 ]
 },
 "tv-installation-foxhurst-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -190140,7 +190140,7 @@
 ]
 },
 "tv-installation-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -190162,10 +190162,10 @@
 ]
 },
 "tv-installation-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 200,
 "first": [
-"rendered word count 2,982 (required 12,000-25,000)",
+"rendered word count 2,986 (required 12,000-25,000)",
 "meta description is 99 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -190248,10 +190248,10 @@
 ]
 },
 "tv-installation-gowanus-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 114,
 "first": [
-"rendered word count 3,477 (required 12,000-25,000)",
+"rendered word count 3,481 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -190323,10 +190323,10 @@
 ]
 },
 "tv-installation-gravesend-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 80,
 "first": [
-"rendered word count 6,308 (required 12,000-25,000)",
+"rendered word count 6,312 (required 12,000-25,000)",
 "meta description is 145 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -190386,10 +190386,10 @@
 ]
 },
 "tv-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 41,
 "first": [
-"rendered word count 4,950 (required 12,000-25,000)",
+"rendered word count 4,954 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -190439,10 +190439,10 @@
 ]
 },
 "tv-installation-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 47,
 "first": [
-"rendered word count 3,487 (required 12,000-25,000)",
+"rendered word count 3,491 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -190494,10 +190494,10 @@
 ]
 },
 "tv-installation-harding-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -190758,10 +190758,10 @@
 ]
 },
 "tv-installation-highbridge-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -191022,10 +191022,10 @@
 ]
 },
 "tv-installation-highland-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 196,
 "first": [
-"rendered word count 3,107 (required 12,000-25,000)",
+"rendered word count 3,111 (required 12,000-25,000)",
 "meta description is 97 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -191104,10 +191104,10 @@
 ]
 },
 "tv-installation-homecrest-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 195,
 "first": [
-"rendered word count 2,767 (required 12,000-25,000)",
+"rendered word count 2,771 (required 12,000-25,000)",
 "meta description is 93 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -191185,10 +191185,10 @@
 ]
 },
 "tv-installation-hudson-hill-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -191449,10 +191449,10 @@
 ]
 },
 "tv-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 206,
 "first": [
-"rendered word count 4,173 (required 12,000-25,000)",
+"rendered word count 4,177 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for hudson-valley"
@@ -191575,10 +191575,10 @@
 ]
 },
 "tv-installation-hunts-point-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -191839,10 +191839,10 @@
 ]
 },
 "tv-installation-indian-village-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -192104,10 +192104,10 @@
 ]
 },
 "tv-installation-jerome-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -192368,7 +192368,7 @@
 ]
 },
 "tv-installation-kensington-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -192390,7 +192390,7 @@
 ]
 },
 "tv-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "answer-first: first sentence must give the starting price $209 from /tv-mounting-prices-bronx: 'TV installation in Kingsbridge means mounting a screen in one of the most mixed pockets of housing in the Bron'",
@@ -192413,10 +192413,10 @@
 ]
 },
 "tv-installation-kingsbridge-heights-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 52,
 "first": [
-"rendered word count 3,698 (required 12,000-25,000)",
+"rendered word count 3,702 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -192477,10 +192477,10 @@
 ]
 },
 "tv-installation-laconia-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -192741,10 +192741,10 @@
 ]
 },
 "tv-installation-locust-point-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -193005,10 +193005,10 @@
 ]
 },
 "tv-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 496,
 "first": [
-"rendered word count 3,606 (required 12,000-25,000)",
+"rendered word count 3,610 (required 12,000-25,000)",
 "meta description is 105 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for long-island"
@@ -193144,10 +193144,10 @@
 ]
 },
 "tv-installation-longwood-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -193408,10 +193408,10 @@
 ]
 },
 "tv-installation-madison-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 199,
 "first": [
-"rendered word count 2,927 (required 12,000-25,000)",
+"rendered word count 2,931 (required 12,000-25,000)",
 "meta description is 91 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -193493,10 +193493,10 @@
 ]
 },
 "tv-installation-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1102,
 "first": [
-"rendered word count 3,455 (required 12,000-25,000)",
+"rendered word count 3,459 (required 12,000-25,000)",
 "meta description is 105 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)",
 "visible phone (347) 934-8335 is not approved for manhattan"
@@ -193701,7 +193701,7 @@
 ]
 },
 "tv-installation-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -193722,10 +193722,10 @@
 ]
 },
 "tv-installation-mapleton-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 197,
 "first": [
-"rendered word count 3,105 (required 12,000-25,000)",
+"rendered word count 3,109 (required 12,000-25,000)",
 "meta description is 92 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -193805,7 +193805,7 @@
 ]
 },
 "tv-installation-marine-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('tv installation'): 'Marine Park is a neighborhood of houses, not apartment towers: brick Tudors and semi-detached rows from the 19'",
@@ -193829,10 +193829,10 @@
 ]
 },
 "tv-installation-melrose-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -194093,10 +194093,10 @@
 ]
 },
 "tv-installation-midwood-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 195,
 "first": [
-"rendered word count 2,786 (required 12,000-25,000)",
+"rendered word count 2,790 (required 12,000-25,000)",
 "meta description is 130 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -194174,10 +194174,10 @@
 ]
 },
 "tv-installation-mill-basin-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 200,
 "first": [
-"rendered word count 2,982 (required 12,000-25,000)",
+"rendered word count 2,986 (required 12,000-25,000)",
 "meta description is 94 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -194260,10 +194260,10 @@
 ]
 },
 "tv-installation-morris-heights-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -194525,10 +194525,10 @@
 ]
 },
 "tv-installation-morris-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -194789,10 +194789,10 @@
 ]
 },
 "tv-installation-morrisania-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -195053,10 +195053,10 @@
 ]
 },
 "tv-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -195317,10 +195317,10 @@
 ]
 },
 "tv-installation-mount-eden-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -195581,10 +195581,10 @@
 ]
 },
 "tv-installation-mount-hope-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -195845,10 +195845,10 @@
 ]
 },
 "tv-installation-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 741,
 "first": [
-"rendered word count 5,978 (required 12,000-25,000)",
+"rendered word count 5,982 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for nassau-county (allowed: (516) 346-5778, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nassau-county",
 "visible phone (347) 934-8335 is not approved for nassau-county"
@@ -195990,7 +195990,7 @@
 ]
 },
 "tv-installation-new-lots-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -196011,10 +196011,10 @@
 ]
 },
 "tv-installation-new-utrecht-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 196,
 "first": [
-"rendered word count 3,197 (required 12,000-25,000)",
+"rendered word count 3,201 (required 12,000-25,000)",
 "meta description is 95 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -196093,10 +196093,10 @@
 ]
 },
 "tv-installation-norwood-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -196357,10 +196357,10 @@
 ]
 },
 "tv-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 335,
 "first": [
-"rendered word count 4,317 (required 12,000-25,000)",
+"rendered word count 4,321 (required 12,000-25,000)",
 "meta description is 145 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -196484,10 +196484,10 @@
 ]
 },
 "tv-installation-ocean-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 80,
 "first": [
-"rendered word count 6,765 (required 12,000-25,000)",
+"rendered word count 6,769 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -196546,10 +196546,10 @@
 ]
 },
 "tv-installation-ocean-parkway-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 64,
 "first": [
-"rendered word count 3,945 (required 12,000-25,000)",
+"rendered word count 3,949 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -196619,10 +196619,10 @@
 ]
 },
 "tv-installation-olinville-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -196883,10 +196883,10 @@
 ]
 },
 "tv-installation-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 778,
 "first": [
-"rendered word count 5,401 (required 12,000-25,000)",
+"rendered word count 5,405 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for orange-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for orange-county",
 "visible phone (347) 934-8335 is not approved for orange-county"
@@ -197017,7 +197017,7 @@
 ]
 },
 "tv-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -197039,10 +197039,10 @@
 ]
 },
 "tv-installation-park-versailles-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "meta description is 141 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -197304,10 +197304,10 @@
 ]
 },
 "tv-installation-parkchester-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -197568,10 +197568,10 @@
 ]
 },
 "tv-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -197832,10 +197832,10 @@
 ]
 },
 "tv-installation-pelham-gardens-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -198097,10 +198097,10 @@
 ]
 },
 "tv-installation-pelham-parkway-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -198362,10 +198362,10 @@
 ]
 },
 "tv-installation-port-morris-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -198626,10 +198626,10 @@
 ]
 },
 "tv-installation-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 40,
 "first": [
-"rendered word count 2,977 (required 12,000-25,000)",
+"rendered word count 2,981 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -198678,10 +198678,10 @@
 ]
 },
 "tv-installation-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 194,
 "first": [
-"rendered word count 3,164 (required 12,000-25,000)",
+"rendered word count 3,168 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -198758,10 +198758,10 @@
 ]
 },
 "tv-installation-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 121,
 "first": [
-"rendered word count 3,155 (required 12,000-25,000)",
+"rendered word count 3,159 (required 12,000-25,000)",
 "meta description is 103 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -198834,10 +198834,10 @@
 ]
 },
 "tv-installation-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 738,
 "first": [
-"rendered word count 7,096 (required 12,000-25,000)",
+"rendered word count 7,100 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for putnam-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for putnam-county"
@@ -198970,10 +198970,10 @@
 ]
 },
 "tv-installation-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1231,
 "first": [
-"rendered word count 3,287 (required 12,000-25,000)",
+"rendered word count 3,291 (required 12,000-25,000)",
 "meta description is 99 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for queens"
@@ -199177,10 +199177,10 @@
 ]
 },
 "tv-installation-remsen-village-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 87,
 "first": [
-"rendered word count 2,697 (required 12,000-25,000)",
+"rendered word count 2,701 (required 12,000-25,000)",
 "meta description is 98 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -199252,10 +199252,10 @@
 ]
 },
 "tv-installation-ridgewood-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 42,
 "first": [
-"rendered word count 5,537 (required 12,000-25,000)",
+"rendered word count 5,541 (required 12,000-25,000)",
 "meta description is 93 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -199306,10 +199306,10 @@
 ]
 },
 "tv-installation-riverdale-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -199570,10 +199570,10 @@
 ]
 },
 "tv-installation-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 271,
 "first": [
-"rendered word count 6,515 (required 12,000-25,000)",
+"rendered word count 6,519 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for rockland-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for rockland-county"
@@ -199705,10 +199705,10 @@
 ]
 },
 "tv-installation-schuylerville-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -199969,10 +199969,10 @@
 ]
 },
 "tv-installation-sea-gate-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 195,
 "first": [
-"rendered word count 2,757 (required 12,000-25,000)",
+"rendered word count 2,761 (required 12,000-25,000)",
 "meta description is 92 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -200050,10 +200050,10 @@
 ]
 },
 "tv-installation-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 196,
 "first": [
-"rendered word count 2,815 (required 12,000-25,000)",
+"rendered word count 2,819 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -200132,10 +200132,10 @@
 ]
 },
 "tv-installation-silver-beach-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -200396,10 +200396,10 @@
 ]
 },
 "tv-installation-soundview-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -200660,10 +200660,10 @@
 ]
 },
 "tv-installation-south-slope-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 47,
 "first": [
-"rendered word count 3,487 (required 12,000-25,000)",
+"rendered word count 3,491 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -200715,7 +200715,7 @@
 ]
 },
 "tv-installation-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -200737,10 +200737,10 @@
 ]
 },
 "tv-installation-spring-creek-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 196,
 "first": [
-"rendered word count 3,107 (required 12,000-25,000)",
+"rendered word count 3,111 (required 12,000-25,000)",
 "meta description is 96 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -200819,10 +200819,10 @@
 ]
 },
 "tv-installation-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -201084,10 +201084,10 @@
 ]
 },
 "tv-installation-starrett-city-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 3,136 (required 12,000-25,000)",
+"rendered word count 3,140 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -201147,10 +201147,10 @@
 ]
 },
 "tv-installation-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 903,
 "first": [
-"rendered word count 3,310 (required 12,000-25,000)",
+"rendered word count 3,314 (required 12,000-25,000)",
 "meta description is 113 chars (required 150-160)",
 "approved phone (347) 934-8335 for staten-island is not tel-linked",
 "phone (718) 957-1295 is tel-linked but not approved for staten-island (allowed: (347) 934-8335, (800) 486-0943)"
@@ -201354,10 +201354,10 @@
 ]
 },
 "tv-installation-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 43,
 "first": [
-"rendered word count 4,540 (required 12,000-25,000)",
+"rendered word count 4,544 (required 12,000-25,000)",
 "meta description is 102 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -201409,10 +201409,10 @@
 ]
 },
 "tv-installation-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 741,
 "first": [
-"rendered word count 5,922 (required 12,000-25,000)",
+"rendered word count 5,926 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for suffolk-county (allowed: (631) 407-2884, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for suffolk-county",
 "visible phone (347) 934-8335 is not approved for suffolk-county"
@@ -201554,10 +201554,10 @@
 ]
 },
 "tv-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 112,
 "first": [
-"rendered word count 3,360 (required 12,000-25,000)",
+"rendered word count 3,364 (required 12,000-25,000)",
 "meta description is 115 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -201629,10 +201629,10 @@
 ]
 },
 "tv-installation-the-hub-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -201893,10 +201893,10 @@
 ]
 },
 "tv-installation-throggs-neck-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -202157,10 +202157,10 @@
 ]
 },
 "tv-installation-tremont-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -202421,10 +202421,10 @@
 ]
 },
 "tv-installation-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 750,
 "first": [
-"rendered word count 6,392 (required 12,000-25,000)",
+"rendered word count 6,396 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for ulster-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for ulster-county",
 "visible phone (347) 934-8335 is not approved for ulster-county"
@@ -202558,10 +202558,10 @@
 ]
 },
 "tv-installation-unionport-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -202822,10 +202822,10 @@
 ]
 },
 "tv-installation-university-heights-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "meta description is 144 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -203087,10 +203087,10 @@
 ]
 },
 "tv-installation-van-cortlandt-village-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,693 (required 12,000-25,000)",
+"rendered word count 3,697 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -203352,10 +203352,10 @@
 ]
 },
 "tv-installation-van-nest-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -203616,10 +203616,10 @@
 ]
 },
 "tv-installation-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 87,
 "first": [
-"rendered word count 2,681 (required 12,000-25,000)",
+"rendered word count 2,685 (required 12,000-25,000)",
 "meta description is 96 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -203691,10 +203691,10 @@
 ]
 },
 "tv-installation-wakefield-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -203955,10 +203955,10 @@
 ]
 },
 "tv-installation-washingtonville-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "meta description is 141 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -204220,10 +204220,10 @@
 ]
 },
 "tv-installation-weeksville-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 41,
 "first": [
-"rendered word count 4,487 (required 12,000-25,000)",
+"rendered word count 4,491 (required 12,000-25,000)",
 "meta description is 94 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -204273,10 +204273,10 @@
 ]
 },
 "tv-installation-west-farms-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -204537,10 +204537,10 @@
 ]
 },
 "tv-installation-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1171,
 "first": [
-"rendered word count 3,306 (required 12,000-25,000)",
+"rendered word count 3,310 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for westchester-county (allowed: (800) 486-0943, (914) 877-2578)",
 "visible phone (347) 934-8335 is not approved for westchester-county",
 "visible phone (347) 934-8335 is not approved for westchester-county"
@@ -204738,10 +204738,10 @@
 ]
 },
 "tv-installation-westchester-heights-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "meta description is 145 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -205003,10 +205003,10 @@
 ]
 },
 "tv-installation-westchester-square-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,679 (required 12,000-25,000)",
+"rendered word count 3,683 (required 12,000-25,000)",
 "meta description is 144 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -205268,10 +205268,10 @@
 ]
 },
 "tv-installation-williamsbridge-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1929,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -205533,10 +205533,10 @@
 ]
 },
 "tv-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 77,
 "first": [
-"rendered word count 6,248 (required 12,000-25,000)",
+"rendered word count 6,252 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -205596,7 +205596,7 @@
 ]
 },
 "tv-installation-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -205623,7 +205623,7 @@
 ]
 },
 "tv-installation-wingate-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -205649,7 +205649,7 @@
 ]
 },
 "tv-installation-woodlawn-heights-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -205675,10 +205675,10 @@
 ]
 },
 "tv-installation-woodstock-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 1928,
 "first": [
-"rendered word count 3,665 (required 12,000-25,000)",
+"rendered word count 3,669 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -205939,7 +205939,7 @@
 ]
 },
 "tv-installation-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -205961,10 +205961,10 @@
 ]
 },
 "tv-mounting-prices-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 43,
 "first": [
-"rendered word count 10,709 (required 12,000-25,000)",
+"rendered word count 10,713 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'tv-mounting-prices-bronx', extensionless)"
@@ -206016,10 +206016,10 @@
 ]
 },
 "tv-mounting-prices-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 44,
 "first": [
-"rendered word count 9,838 (required 12,000-25,000)",
+"rendered word count 9,842 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'tv-mounting-prices-brooklyn', extensionless)"
@@ -206072,10 +206072,10 @@
 ]
 },
 "tv-mounting-prices-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 46,
 "first": [
-"rendered word count 10,534 (required 12,000-25,000)",
+"rendered word count 10,538 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for dutchess-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for dutchess-county"
@@ -206128,10 +206128,10 @@
 ]
 },
 "tv-mounting-prices-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 43,
 "first": [
-"rendered word count 9,476 (required 12,000-25,000)",
+"rendered word count 9,480 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for hudson-valley",
 "visible phone (347) 934-8335 is not approved for hudson-valley"
@@ -206181,10 +206181,10 @@
 ]
 },
 "tv-mounting-prices-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 52,
 "first": [
-"rendered word count 9,565 (required 12,000-25,000)",
+"rendered word count 9,569 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for long-island",
 "visible phone (347) 934-8335 is not approved for long-island"
@@ -206243,10 +206243,10 @@
 ]
 },
 "tv-mounting-prices-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 49,
 "first": [
-"rendered word count 9,748 (required 12,000-25,000)",
+"rendered word count 9,752 (required 12,000-25,000)",
 "meta description is 129 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)"
@@ -206302,10 +206302,10 @@
 ]
 },
 "tv-mounting-prices-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 55,
 "first": [
-"rendered word count 10,327 (required 12,000-25,000)",
+"rendered word count 10,331 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for nassau-county (allowed: (516) 346-5778, (800) 486-0943)"
@@ -206367,10 +206367,10 @@
 ]
 },
 "tv-mounting-prices-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 46,
 "first": [
-"rendered word count 9,643 (required 12,000-25,000)",
+"rendered word count 9,647 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -206423,10 +206423,10 @@
 ]
 },
 "tv-mounting-prices-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 47,
 "first": [
-"rendered word count 10,497 (required 12,000-25,000)",
+"rendered word count 10,501 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for orange-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for orange-county"
@@ -206480,10 +206480,10 @@
 ]
 },
 "tv-mounting-prices-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 46,
 "first": [
-"rendered word count 10,286 (required 12,000-25,000)",
+"rendered word count 10,290 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for putnam-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for putnam-county"
@@ -206536,10 +206536,10 @@
 ]
 },
 "tv-mounting-prices-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 47,
 "first": [
-"rendered word count 10,457 (required 12,000-25,000)",
+"rendered word count 10,461 (required 12,000-25,000)",
 "approved phone (347) 434-6392 for queens is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for queens"
@@ -206593,10 +206593,10 @@
 ]
 },
 "tv-mounting-prices-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 47,
 "first": [
-"rendered word count 10,178 (required 12,000-25,000)",
+"rendered word count 10,182 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for rockland-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for rockland-county"
@@ -206649,10 +206649,10 @@
 ]
 },
 "tv-mounting-prices-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 44,
 "first": [
-"rendered word count 10,076 (required 12,000-25,000)",
+"rendered word count 10,080 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'tv-mounting-prices-staten-island', extensionless)"
@@ -206704,10 +206704,10 @@
 ]
 },
 "tv-mounting-prices-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 53,
 "first": [
-"rendered word count 10,006 (required 12,000-25,000)",
+"rendered word count 10,010 (required 12,000-25,000)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for suffolk-county (allowed: (631) 407-2884, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for suffolk-county"
@@ -206767,10 +206767,10 @@
 ]
 },
 "tv-mounting-prices-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 45,
 "first": [
-"rendered word count 10,964 (required 12,000-25,000)",
+"rendered word count 10,968 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for ulster-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for ulster-county"
@@ -206822,10 +206822,10 @@
 ]
 },
 "tv-mounting-prices-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 46,
 "first": [
-"rendered word count 9,472 (required 12,000-25,000)",
+"rendered word count 9,476 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for westchester-county (allowed: (800) 486-0943, (914) 877-2578)"
@@ -206878,10 +206878,10 @@
 ]
 },
 "ubiquiti-camera-installation-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 204,
 "first": [
-"rendered word count 5,375 (required 12,000-25,000)",
+"rendered word count 5,379 (required 12,000-25,000)",
 "meta description is 211 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -206941,10 +206941,10 @@
 ]
 },
 "ubiquiti-camera-installation-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 191,
 "first": [
-"rendered word count 5,352 (required 12,000-25,000)",
+"rendered word count 5,356 (required 12,000-25,000)",
 "meta description is 219 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"

@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-08 00:21 UTC)
+# Blueprint audit (2026-12-08 03:18 UTC)
 
-Checked so far: 3,215 of 3,228 service pages (sweep position 2,785).
+Checked so far: 3,215 of 3,228 service pages (sweep position 3,085).
 Pass the full blueprint check: 127. Fail: 3,088.
-Sent back to the factory for a rebuild this run: 20 (sonos-installation-astoria-queens-ny, sonos-installation-battery-park-city-manhattan-ny, sonos-installation-bayside-queens-ny, sonos-installation-bronx, sonos-installation-brooklyn-heights-brooklyn-ny, sonos-installation-brooklyn, sonos-installation-chelsea-manhattan-ny, sonos-installation-city-island-bronx-ny, sonos-installation-cobble-hill-brooklyn-ny, sonos-installation-country-club-bronx-ny...)
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 20 (sonos-installation-astoria-
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,684) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,678) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
