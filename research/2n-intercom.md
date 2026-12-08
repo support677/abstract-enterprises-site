@@ -932,3 +932,56 @@ Sources:
 - https://www.paragonsecurityny.com/security-systems/intercom/audio-intercom/
 - https://www.abstractenterprisessecuritysystems.com/intercom-installation-long-island-ny
 - https://www.imperasecurity.com/blog/intercom-installation-cost-nyc
+
+## Sullivan, Sullivan County — /2n-intercom-sullivan-county (factory research, 2026-12-08)
+
+- **Intercom and access-control contractors serving Sullivan County:** BBB’s regional directory lists SecureWire Technologies, LLC under security systems, access-control systems, and intercom systems, with Sullivan County shown in its service area — https://www.bbb.org/us/ny/south-apalachin/category/intercom-systems
+- **Regional low-voltage provider with Sullivan coverage:** Rockland & Orange Security describes intercom, entry, access control, networking, audio, and other low-voltage services; it says Sullivan County projects may be considered depending on scope, travel, installation requirements, and support needs — https://rockland-orange-security.com/
+- **Hudson Valley intercom conditions relevant to Sullivan properties:** Abstract Enterprises says its work is selected according to building type, existing wiring, and budget, including apartment buzzers, audio door intercoms, cloud-based IP video intercoms, smartphone access, wired systems, and wireless systems — https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- **2N-specific installation capability found regionally:** Alarm Systems, Inc. describes itself as a certified 2N installer for design, installation, and maintenance of IP-based intercom and access-control systems, including 2N IP Verso, Indoor Touch 2.0, and SIP Speaker products. The source does not establish that the company is located in or serves Sullivan County — https://www.alarmsystemsinc.com/brands/2n
+- **Likely technical fit for multifamily and managed properties:** A regional 2N service description identifies IP video, SIP compatibility, access logs, mobile-app access, HD video, card/fob integration, and multi-tenant management as relevant capabilities. The source describes coverage across the Hudson Valley and nearby counties but does not specifically identify a Sullivan installation — https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- **Local corporate-record result:** New York’s business database contains an entity named “2N TECHNOLOGIES, LTD.” registered in Thompsonville, Sullivan County, with an initial filing date of August 15, 2005. The result does not show that this entity manufactures, installs, or services 2N intercom products — https://data.ny.gov/resource/n9v6-gdp6.json?dos_id=3243699
+- **Building types, entry conditions, wiring situations, AV situations, businesses, blocks, local news, Reddit, HPD violations, 311 complaints, DOB permits, LPC rules, Yelp reviews, Quora questions, and local 2N-specific service examples:** EMPTY
+- **Sullivan city-government data:** The available results do not establish that Sullivan County contains a municipality officially named “Sullivan” with New York City-style HPD, 311, DOB, or LPC datasets. No relevant Sullivan-specific records were found in the available search results: EMPTY
+- **Local news concerning 2N intercom in Sullivan or Sullivan County:** EMPTY
+- **Local Reddit discussions concerning 2N intercom in Sullivan or Sullivan County:** EMPTY
+- **Local Yelp complaints or praise concerning 2N intercom or comparable intercom service:** EMPTY
+
+### Questions people ask — 2N Intercom in Sullivan
+
+- **Google People Also Ask questions for “2N intercom Sullivan” or “2N intercom Sullivan County”:** EMPTY
+- **Google People Also Search For / related searches:** EMPTY
+- **AnswerThePublic-style who/what/why/how/cost/can/is/vs questions:** EMPTY
+- **Bing questions or related searches not shown by Google:** EMPTY
+- **DuckDuckGo questions or related searches not shown by Google:** EMPTY
+- **Reddit questions in r/Sullivan, r/SullivanCounty, r/AskNYC, r/homesecurity, or r/longisland:** EMPTY
+- **Quora questions:** EMPTY
+- **Yelp questions, complaints, or praise:** EMPTY
+- **X questions or discussions:** EMPTY
+- **YouTube questions or discussions:** EMPTY
+- **TikTok questions or discussions:** EMPTY
+- **Hacker News questions or discussions:** EMPTY
+- **Polymarket questions or discussions:** EMPTY
+
+### AI Overview — 2N Intercom in Sullivan
+
+- **Google AI Overview for “2N intercom Sullivan”:** EMPTY
+- **Google AI Overview for “2N intercom cost Sullivan County”:** EMPTY
+- **AI Overview claims and cited sources:** EMPTY
+
+Sources:
+- https://www.bbb.org/us/ny/south-apalachin/category/intercom-systems
+- https://data.ny.gov/resource/n9v6-gdp6.json?dos_id=3243699
+- https://rockland-orange-security.com/
+- https://www.bbb.org/us/nj/north-hanover/category/intercom-systems
+- https://www.bbb.org/us/ct/blue-hills/category/intercom-systems
+- https://www.bbb.org/us/ny/pine-air/category/intercom-systems
+- https://www.bbb.org/us/ct/south-britain/category/intercom-systems
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://www.bbb.org/us/ny/brooklyn/category/intercom-systems
+- https://www.bbb.org/us/ny/cottekill/category/intercom-systems
+- https://www.alarmsystemsinc.com/brands/2n
+- https://www.bbb.org/us/pa/hop-bottom/category/intercom-systems
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.bbb.org/us/pa/spring-brook-township/category/intercom-systems
+- https://www.bbb.org/us/ny/hyde-park/category/intercom-systems
