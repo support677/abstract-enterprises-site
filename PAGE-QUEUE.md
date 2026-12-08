@@ -436,17 +436,17 @@ REBUILD | door-buzzer-repair-spring-creek-brooklyn-ny | Door Buzzer Repair | Spr
 REBUILD | door-buzzer-repair-starrett-city-brooklyn-ny | Door Buzzer Repair | Starrett City, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-sunset-park-brooklyn-ny | Door Buzzer Repair | Sunset Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-vinegar-hill-brooklyn-ny | Door Buzzer Repair | Vinegar Hill, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-repair-williamsburg-brooklyn-ny | Door Buzzer Repair | Williamsburg, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-williamsburg-brooklyn-ny | Door Buzzer Repair | Williamsburg, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | unifi-protect-vs-hikvision | Comparison: UniFi Protect vs Hikvision | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | adt-vs-simplisafe-vs-local-installer | Comparison: ADT vs SimpliSafe vs Local Licensed Installer | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | 2gig-vs-qolsys | Comparison: 2GIG vs Qolsys | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | elevator-access-control-installation-nyc | Elevator Access Control Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | elevator-access-control-installation-long-island | Elevator Access Control Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | elevator-access-control-installation-hudson-valley | Elevator Access Control Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | elevator-access-control-installation-long-island | Elevator Access Control Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | elevator-access-control-installation-hudson-valley | Elevator Access Control Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | elevator-access-control-installation-manhattan | Elevator Access Control Installation | Manhattan | up /elevator-access-control-installation-nyc | (929) 560-0737 | GBP Bronx
-LIVE | elevator-access-control-installation-brooklyn | Elevator Access Control Installation | Brooklyn | up /elevator-access-control-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | elevator-access-control-installation-brooklyn | Elevator Access Control Installation | Brooklyn | up /elevator-access-control-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | elevator-access-control-installation-queens | Elevator Access Control Installation | Queens | up /elevator-access-control-installation-nyc | (347) 434-6392 | GBP Bronx
-LIVE | elevator-access-control-installation-bronx | Elevator Access Control Installation | Bronx | up /elevator-access-control-installation-nyc | (646) 490-0629 | GBP Bronx
+REBUILD | elevator-access-control-installation-bronx | Elevator Access Control Installation | Bronx | up /elevator-access-control-installation-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | elevator-access-control-installation-staten-island | Elevator Access Control Installation | Staten Island | up /elevator-access-control-installation-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | elevator-access-control-installation-nassau-county | Elevator Access Control Installation | Nassau | up /elevator-access-control-installation-long-island | (516) 346-5778 | GBP Brooklyn
 REBUILD | elevator-access-control-installation-suffolk-county | Elevator Access Control Installation | Suffolk | up /elevator-access-control-installation-long-island | (631) 407-2884 | GBP Brooklyn
@@ -454,7 +454,7 @@ REBUILD | elevator-access-control-installation-westchester-county | Elevator Acc
 REBUILD | elevator-access-control-installation-rockland-county | Elevator Access Control Installation | Rockland | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | elevator-access-control-installation-orange-county | Elevator Access Control Installation | Orange | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | elevator-access-control-installation-putnam-county | Elevator Access Control Installation | Putnam | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | elevator-access-control-installation-dutchess-county | Elevator Access Control Installation | Dutchess | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | elevator-access-control-installation-dutchess-county | Elevator Access Control Installation | Dutchess | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | elevator-access-control-installation-ulster-county | Elevator Access Control Installation | Ulster | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | cctv-installation-nyc | CCTV Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | cctv-installation-long-island | CCTV Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -662,12 +662,12 @@ TODO | 2n-intercom-orange-county | 2N Intercom | Orange | up /2n-intercom-hudson
 TODO | 2n-intercom-putnam-county | 2N Intercom | Putnam | up /2n-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | 2n-intercom-dutchess-county | 2N Intercom | Dutchess | up /2n-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | 2n-intercom-ulster-county | 2N Intercom | Ulster | up /2n-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | doorbird-intercom-nyc | DoorBird Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | doorbird-intercom-manhattan | DoorBird Intercom | Manhattan | up /doorbird-intercom-nyc | (929) 560-0737 | GBP Bronx
-LIVE | doorbird-intercom-brooklyn | DoorBird Intercom | Brooklyn | up /doorbird-intercom-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | doorbird-intercom-queens | DoorBird Intercom | Queens | up /doorbird-intercom-nyc | (347) 434-6392 | GBP Bronx
-LIVE | doorbird-intercom-bronx | DoorBird Intercom | Bronx | up /doorbird-intercom-nyc | (646) 490-0629 | GBP Bronx
-LIVE | doorbird-intercom-staten-island | DoorBird Intercom | Staten Island | up /doorbird-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | doorbird-intercom-nyc | DoorBird Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | doorbird-intercom-manhattan | DoorBird Intercom | Manhattan | up /doorbird-intercom-nyc | (929) 560-0737 | GBP Bronx
+REBUILD | doorbird-intercom-brooklyn | DoorBird Intercom | Brooklyn | up /doorbird-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | doorbird-intercom-queens | DoorBird Intercom | Queens | up /doorbird-intercom-nyc | (347) 434-6392 | GBP Bronx
+REBUILD | doorbird-intercom-bronx | DoorBird Intercom | Bronx | up /doorbird-intercom-nyc | (646) 490-0629 | GBP Bronx
+REBUILD | doorbird-intercom-staten-island | DoorBird Intercom | Staten Island | up /doorbird-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | doorbird-intercom-long-island | DoorBird Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | doorbird-intercom-hudson-valley | DoorBird Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | doorbird-intercom-nassau-county | DoorBird Intercom | Nassau | up /doorbird-intercom-long-island | (516) 346-5778 | GBP Brooklyn
@@ -1208,13 +1208,13 @@ REBUILD | door-buzzer-repair-unionport-bronx-ny | Door Buzzer Repair | Unionport
 REBUILD | door-buzzer-repair-university-heights-bronx-ny | Door Buzzer Repair | University Heights, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
 REBUILD | door-buzzer-repair-van-cortlandt-village-bronx-ny | Door Buzzer Repair | Van Cortlandt Village, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
 REBUILD | door-buzzer-repair-wakefield-bronx-ny | Door Buzzer Repair | Wakefield, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
-LIVE | door-buzzer-repair-weeksville-brooklyn-ny | Door Buzzer Repair | Weeksville, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-repair-westchester-heights-bronx-ny | Door Buzzer Repair | Westchester Heights, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
-LIVE | door-buzzer-repair-westchester-square-bronx-ny | Door Buzzer Repair | Westchester Square, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
-LIVE | door-buzzer-repair-williamsbridge-bronx-ny | Door Buzzer Repair | Williamsbridge, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
-LIVE | door-buzzer-repair-wingate-brooklyn-ny | Door Buzzer Repair | Wingate, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-LIVE | door-buzzer-repair-woodstock-bronx-ny | Door Buzzer Repair | Woodstock, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
-LIVE | door-buzzer-repair-wyckoff-heights-brooklyn-ny | Door Buzzer Repair | Wyckoff Heights, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-weeksville-brooklyn-ny | Door Buzzer Repair | Weeksville, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-westchester-heights-bronx-ny | Door Buzzer Repair | Westchester Heights, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
+REBUILD | door-buzzer-repair-westchester-square-bronx-ny | Door Buzzer Repair | Westchester Square, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
+REBUILD | door-buzzer-repair-williamsbridge-bronx-ny | Door Buzzer Repair | Williamsbridge, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
+REBUILD | door-buzzer-repair-wingate-brooklyn-ny | Door Buzzer Repair | Wingate, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-woodstock-bronx-ny | Door Buzzer Repair | Woodstock, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
+REBUILD | door-buzzer-repair-wyckoff-heights-brooklyn-ny | Door Buzzer Repair | Wyckoff Heights, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | fire-alarm-installation-allerton-bronx-ny | Fire Alarm Installation | Allerton, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | fire-alarm-installation-bergen-beach-brooklyn-ny | Fire Alarm Installation | Bergen Beach, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 LIVE | fire-alarm-installation-bronx-river-bronx-ny | Fire Alarm Installation | Bronx River, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
@@ -1522,7 +1522,7 @@ REBUILD | door-buzzer-repair-prospect-heights-brooklyn-ny | Door Buzzer Repair |
 REBUILD | door-buzzer-repair-prospect-park-south-brooklyn-ny | Door Buzzer Repair | Prospect Park South, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-van-nest-bronx-ny | Door Buzzer Repair | Van Nest, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
 REBUILD | door-buzzer-repair-washingtonville-bronx-ny | Door Buzzer Repair | Washingtonville, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
-LIVE | door-buzzer-repair-windsor-terrace-brooklyn-ny | Door Buzzer Repair | Windsor Terrace, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-windsor-terrace-brooklyn-ny | Door Buzzer Repair | Windsor Terrace, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | fire-alarm-installation-bath-beach-brooklyn-ny | Fire Alarm Installation | Bath Beach, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | fire-alarm-installation-baychester-bronx-ny | Fire Alarm Installation | Baychester, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | fire-alarm-installation-bedford-stuyvesant-brooklyn-ny | Fire Alarm Installation | Bedford Stuyvesant, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn

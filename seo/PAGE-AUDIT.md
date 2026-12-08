@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-08 13:51 UTC)
+# Blueprint audit (2026-12-08 15:20 UTC)
 
-Checked so far: 3,224 of 3,230 service pages (sweep position 1,057).
-Pass the full blueprint check: 131. Fail: 3,093.
-Sent back to the factory for a rebuild this run: 7 (door-buzzer-repair-parkchester-bronx-ny, door-buzzer-repair-pelham-gardens-bronx-ny, door-buzzer-repair-pelham-parkway-bronx-ny, door-buzzer-repair-prospect-heights-brooklyn-ny, door-buzzer-repair-prospect-lefferts-gardens-brooklyn-ny, door-buzzer-repair-prospect-park-south-brooklyn-ny, door-buzzer-repair-remsen-village-brooklyn-ny)
+Checked so far: 3,229 of 3,233 service pages (sweep position 1,357).
+Pass the full blueprint check: 130. Fail: 3,099.
+Sent back to the factory for a rebuild this run: 20 (door-buzzer-repair-weeksville-brooklyn-ny, door-buzzer-repair-westchester-heights-bronx-ny, door-buzzer-repair-westchester-square-bronx-ny, door-buzzer-repair-williamsbridge-bronx-ny, door-buzzer-repair-williamsburg-brooklyn-ny, door-buzzer-repair-windsor-terrace-brooklyn-ny, door-buzzer-repair-wingate-brooklyn-ny, door-buzzer-repair-woodstock-bronx-ny, door-buzzer-repair-wyckoff-heights-brooklyn-ny, doorbird-intercom-bronx...)
 
 ## Most common failures
 
