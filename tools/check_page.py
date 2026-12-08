@@ -82,6 +82,8 @@ AREAS = {
     "putnam-county":      (("Putnam",), "child", "hudson-valley", "bronx", "8456403835", CHILD),
     "dutchess-county":    (("Dutchess",), "child", "hudson-valley", "bronx", "8456403835", CHILD),
     "ulster-county":      (("Ulster",), "child", "hudson-valley", "bronx", "8456403835", CHILD),
+    # Dec 8 2026 (Anwar): Sullivan County added to the service area - every service, at the Sullivan rate.
+    "sullivan-county":    (("Sullivan County",), "child", "hudson-valley", "bronx", "8456403835", CHILD),
 }
 BOROUGHS = ("staten-island", "manhattan", "brooklyn", "queens", "bronx")
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -484,13 +486,16 @@ START_PRICES = {s: {a: 250 for a in (
     "nyc", "manhattan", "brooklyn", "queens", "bronx", "staten-island", "long-island", "hudson-valley",
     "nassau-county", "suffolk-county", "westchester-county", "rockland-county", "orange-county",
     "putnam-county", "dutchess-county", "ulster-county")} for s in _SERVICE_CALL_SILOS}
+# Dec 8 2026 (Anwar): Sullivan County gets ALL services at its own rate, $400 (Orange $250 + $150 for the drive).
+for _s in _SERVICE_CALL_SILOS:
+    START_PRICES[_s]["sullivan-county"] = 400
 # Dec 2 2026 (Anwar): camera repair and camera-app support/setup start at ONE HOUR of the area's labor rate
 # (the 3-hour minimum broken down to the first hour). Area hourly rates from Airtable Labor Rates; a hub
 # starts at its lowest area. NVR installation starts at $550 everywhere (his cheapest NVR job).
 AREA_HOURLY = {"brooklyn": 195, "queens": 195, "bronx": 225, "staten-island": 225, "manhattan": 265,
                "nassau-county": 225, "suffolk-county": 250, "westchester-county": 235, "rockland-county": 235,
                "orange-county": 250, "putnam-county": 250, "dutchess-county": 275, "ulster-county": 275,
-               "nyc": 195, "long-island": 225, "hudson-valley": 235}
+               "sullivan-county": 400, "nyc": 195, "long-island": 225, "hudson-valley": 235}
 for _s in ("security-camera-repair", "dmss-app-support-repair", "hik-connect-app-support-repair",
            "guarding-vision-app-support-repair", "super-live-plus-app-support-repair", "smart-pss-support-setup"):
     START_PRICES[_s] = dict(AREA_HOURLY)
@@ -502,7 +507,7 @@ START_PRICES["nvr-installation"] = {a: 550 for a in AREA_HOURLY}
 SERVICE_CALL_INTERCOM = {"brooklyn": 250, "queens": 250, "bronx": 290, "staten-island": 290, "manhattan": 340,
                          "nassau-county": 290, "suffolk-county": 320, "westchester-county": 300,
                          "rockland-county": 300, "orange-county": 320, "putnam-county": 320,
-                         "dutchess-county": 355, "ulster-county": 355, "nyc": 250, "long-island": 290,
+                         "dutchess-county": 355, "ulster-county": 355, "sullivan-county": 400, "nyc": 250, "long-island": 290,
                          "hudson-valley": 300}
 for _s in ("security-camera-maintenance", "dvr-upgrade", "doorbell-camera-installation",
            "floodlight-camera-installation", "wireless-camera-installation", "cat6-installation", "cat6-repair",
@@ -515,7 +520,7 @@ for _s in ("alarm-installation", "burglar-alarm-installation", "home-security-sy
            "door-buzzer-installation", "door-buzzer-repair", "access-control-installation"):
     START_PRICES.setdefault(_s, dict(SERVICE_CALL_INTERCOM))
 START_PRICES.setdefault("elevator-access-control-installation", {a: 1500 for a in AREA_HOURLY})
-START_PRICES.setdefault("sonos-installation", {a: (400 if a == "manhattan" else 250) for a in AREA_HOURLY})
+START_PRICES.setdefault("sonos-installation", {a: (400 if a in ("manhattan", "sullivan-county") else 250) for a in AREA_HOURLY})
 # Starting prices Anwar set that the price page doesn't show yet. They win over the price page.
 #   Brooklyn $950 (Anwar, Nov 19 2026). security-camera-pricing-brooklyn.html still starts at $850
 #   (A Series) until he decides on the A Series. Remove this line once that page starts at $950.

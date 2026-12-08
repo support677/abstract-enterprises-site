@@ -3,6 +3,31 @@
 # Anwar request Dec 4 2026 (GSC 8+ word report): East Meadow camera + alarm — build next, one topic per page
 TODO | security-camera-installation-east-meadow-nassau-county-ny | Security Camera Installation | East Meadow, Nassau | up /security-camera-installation-nassau-county | (516) 346-5778 | GBP Brooklyn
 TODO | alarm-installation-east-meadow-nassau-county-ny | Alarm Installation | East Meadow, Nassau | up /alarm-installation-nassau-county | (516) 346-5778 | GBP Brooklyn
+# Anwar Dec 8 2026: Sullivan County added to the service area (all services, $400 rate) - build these today, county pages ahead of neighborhoods
+TODO | 2n-intercom-sullivan-county | 2N Intercom | Sullivan | up /2n-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | aiphone-intercom-sullivan-county | Aiphone Intercom | Sullivan | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | apartment-building-security-systems-sullivan-county | Apartment Building Security Systems | Sullivan | up /apartment-building-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | avigilon-intercom-sullivan-county | Avigilon Intercom | Sullivan | up /avigilon-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | brivo-access-control-sullivan-county | Brivo Access Control | Sullivan | up /brivo-access-control-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | burglar-alarm-installation-sullivan-county | Burglar Alarm Installation | Sullivan | up /burglar-alarm-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | butterflymx-installation-sullivan-county | ButterflyMX Installation | Sullivan | up /butterflymx-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | cat6-repair-sullivan-county | Cat6 Repair | Sullivan | up /cat6-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | comelit-intercom-sullivan-county | Comelit Intercom | Sullivan | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | condo-security-systems-sullivan-county | Condo Security Systems | Sullivan | up /condo-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | doorbird-intercom-sullivan-county | DoorBird Intercom | Sullivan | up /doorbird-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | elevator-access-control-installation-sullivan-county | Elevator Access Control Installation | Sullivan | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | fiber-optic-installation-sullivan-county | Fiber Optic Installation | Sullivan | up /fiber-optic-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | home-automation-installation-sullivan-county | Home Automation Installation | Sullivan | up /home-automation-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | home-security-system-installation-sullivan-county | Home Security System Installation | Sullivan | up /home-security-system-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | intercom-repair-sullivan-county | Intercom Repair | Sullivan | up /intercom-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | pa-system-installation-sullivan-county | PA System Installation | Sullivan | up /pa-system-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | property-management-security-sullivan-county | Property Management Security | Sullivan | up /property-management-security-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | siedle-intercom-sullivan-county | Siedle Intercom | Sullivan | up /siedle-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | smart-lock-installation-sullivan-county | Smart Lock Installation | Sullivan | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | sonos-installation-sullivan-county | Sonos Installation | Sullivan | up /sonos-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | soundbar-installation-sullivan-county | Soundbar Installation | Sullivan | up /soundbar-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | swiftlane-access-control-sullivan-county | Swiftlane Access Control | Sullivan | up /swiftlane-access-control-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | unifi-access-control-sullivan-county | UniFi Access Control | Sullivan | up /unifi-access-control-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | pa-system-installation-nyc | PA System Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | pa-system-installation-long-island | PA System Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | pa-system-installation-hudson-valley | PA System Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
