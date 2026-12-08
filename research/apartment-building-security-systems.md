@@ -1689,3 +1689,67 @@ Sources:
 - https://www.lowvoltagenation.com/posts/new-york-intercom-permit-requirements
 - https://www.lowvoltagenation.com/posts/nassau-county-new-york-structured-cabling-permit-requirements
 - https://www.abstractenterprisessecuritysystems.com/condo-security-systems-nassau-county
+
+## Sullivan, Sullivan County — /apartment-building-security-systems-sullivan-county (factory research, 2026-12-08)
+
+- A provider explicitly markets **multifamily security systems in Sullivan County** for apartment buildings, condominiums, and multi-unit communities, including access control, video intercoms, resident directories, live video monitoring, remote access, vehicle access, and elevator control — https://beaconprotection.com/county/sullivan-new-york/
+- The available local-service evidence supports apartment-building systems that combine **keyless entry, video intercoms, cameras, remote management, and controlled vehicle or elevator access**, rather than cameras alone — https://beaconprotection.com/county/sullivan-new-york/
+- N.A.S. Security states that it serves Sullivan County and offers surveillance-camera systems that can work with access control, alarms, and fire systems — https://nassecurity.com/security/surveillance-camera-system/
+- N.A.S. Security advertises access-control services for its Sullivan County service territory — https://nassecurity.com/security/access-control-systems/
+- Phantom Security & Fire states that it works with general contractors, property managers, and building owners in Sullivan County and installs commercial security systems, cameras, and access control; it also describes taking over existing systems for inspections, service, and future changes — https://www.linkedin.com/company/phantomsecurityandfire
+- Sentry Alarms LLC is listed by the Sullivan County Chamber of Commerce as a residential and commercial security-systems and monitoring provider — https://business.catskills.com/member-directory/Details/sentry-alarms-llc-4349839
+- Safe & Sound identifies itself as a locally owned, full-service security-system supplier based in the Cornwall, New York area; the available result does not establish a Sullivan County apartment-building specialization — https://www.safeandsoundny.com/
+- Rockland & Orange Security describes Sullivan County as a territory for suitable projects and lists security, intercom, audio, data, and low-voltage services; the available result does not provide apartment-specific Sullivan project details — https://rockland-orange-security.com/
+- A Hudson Valley apartment-building security-camera provider describes planning systems for owners and managing agents across multifamily properties and emphasizes that building age, construction type, county requirements, and existing infrastructure affect system design; the page is regional rather than Sullivan-specific — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-hudson-valley
+- A regional security-camera provider states that larger properties and commercial CCTV systems vary with camera count, building complexity, and whether intercom or access control is included; it gives a published regional example of $1,500 to $5,000 or more for larger properties and commercial CCTV systems, not a Sullivan-specific quote — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- The same regional provider states that installing intercoms and cameras together can reduce duplicated labor and wiring because both use similar low-voltage infrastructure; this is regional contractor guidance, not a Sullivan municipal requirement — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- A regional co-op security page says building-wide upgrades are priced after an on-site assessment and describes hallway camera placement intended to view corridors and stair doors without looking into apartments; this is Hudson Valley guidance, not Sullivan-specific evidence — https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-hudson-valley
+- The available search results did not provide verified Sullivan County or Sullivan city data for HPD violations, 311 complaints, DOB permits, or LPC rules specifically bearing on apartment-building security systems — EMPTY
+- The available search results did not provide a verified Sullivan-specific local-news report about apartment-building security systems, access-control failures, intercoms, surveillance, or related building-security projects — EMPTY
+- The available search results did not provide verified Reddit threads from r/Sullivan, r/SullivanCounty, r/AskNYC, r/homesecurity, or r/longisland about apartment-building security systems in Sullivan or Sullivan County — EMPTY
+- The available search results did not establish specific Sullivan businesses, apartment complexes, commercial blocks, or named neighborhoods where apartment-building security-system work is documented — EMPTY
+- The available search results did not establish Sullivan-specific building construction, entry, riser, wiring, broadband, intercom, elevator, or audiovisual conditions beyond the general multifamily-system descriptions above — EMPTY
+- The available search results did not establish Sullivan-specific licensing, permitting, historic-preservation, fire-code, or landlord-tenant rules governing apartment-building security-system installation — EMPTY
+- No verified Quora questions, Yelp complaints or praise, X posts, YouTube questions, TikTok questions, Hacker News discussions, or Polymarket discussions concerning apartment-building security systems in Sullivan or Sullivan County were found in the available results — EMPTY
+- Google People Also Ask results for the exact Sullivan apartment-building-security query were not available in the gathered results — EMPTY
+- Google People Also Search For or related-search results for the exact Sullivan apartment-building-security query were not available in the gathered results — EMPTY
+- Bing question results for the exact Sullivan apartment-building-security query were not available in the gathered results — EMPTY
+- DuckDuckGo question results for the exact Sullivan apartment-building-security query were not available in the gathered results — EMPTY
+- AnswerThePublic-style fan-out results for the exact Sullivan apartment-building-security query were not available in the gathered results — EMPTY
+
+### Questions people ask — Apartment Building Security Systems in Sullivan
+
+- EMPTY — PAA — no verified Google People Also Ask question was available in the gathered results
+- EMPTY — PASF — no verified Google People Also Search For question was available in the gathered results
+- EMPTY — AnswerThePublic — no verified AnswerThePublic-style question was available in the gathered results
+- EMPTY — Bing — no verified Bing question was available in the gathered results
+- EMPTY — DuckDuckGo — no verified DuckDuckGo question was available in the gathered results
+- EMPTY — Reddit — no verified Reddit question was available in the gathered results
+- EMPTY — Quora — no verified Quora question was available in the gathered results
+- EMPTY — Yelp — no verified Yelp question was available in the gathered results
+- EMPTY — X — no verified X question was available in the gathered results
+- EMPTY — YouTube — no verified YouTube question was available in the gathered results
+- EMPTY — TikTok — no verified TikTok question was available in the gathered results
+- EMPTY — Hacker News — no verified Hacker News question was available in the gathered results
+- EMPTY — Polymarket — no verified Polymarket question was available in the gathered results
+
+### AI Overview — Apartment Building Security Systems in Sullivan
+
+- EMPTY — no Google AI Overview result or cited-source claim was available in the gathered results.
+
+Sources:
+- https://beaconprotection.com/county/sullivan-new-york/
+- https://nassecurity.com/security/surveillance-camera-system/
+- https://www.linkedin.com/company/phantomsecurityandfire
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-hudson-valley
+- https://nassecurity.com/about/
+- https://nassecurity.com/
+- https://nassecurity.com/security/access-control-systems/
+- https://business.catskills.com/member-directory/Details/sentry-alarms-llc-4349839
+- https://hometheaterreview.com/home-security-systems/home-security-system-sullivan-ny/
+- https://www.safeandsoundny.com/
+- https://rockland-orange-security.com/
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- https://www.geoarm.com/sullivan-county-new-york.html
+- https://www.bbb.org/us/ny/category/surveillance-equipment
