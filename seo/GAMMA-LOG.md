@@ -242,3 +242,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-08 | Security Camera Installation Queens NY | https://gamma.app/docs/nrkcxi5jsg68736 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens
 2026-12-08 | Security Camera Installation Suffolk County NY | https://gamma.app/docs/ox5y0hgej1a03td (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county
 2026-12-08 | Structured Cabling Installation Bronx NY | https://gamma.app/docs/9y1nvbhppz2vng6 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-bronx
+2026-12-08 | Structured Cabling Installation Brooklyn NY | https://gamma.app/docs/57kryy13s8olhlu (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-brooklyn
+2026-12-08 | Structured Cabling Installation Dutchess County NY | https://gamma.app/docs/fpsmd4zzbhqex3n (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-dutchess-county
+2026-12-08 | Structured Cabling Installation Manhattan NY | https://gamma.app/docs/kd69snxztlaph7p (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-manhattan
+2026-12-08 | Structured Cabling Installation Nassau County NY | https://gamma.app/docs/r54ggeqkusxik3w (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-nassau-county
+2026-12-08 | Structured Cabling Installation Orange County NY | https://gamma.app/docs/n6v3gql84rs947x (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-orange-county
