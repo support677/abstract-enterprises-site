@@ -227,3 +227,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-08 | Alarm Installation Brooklyn NY | https://gamma.app/docs/i0huu8yor3gciwk (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/alarm-installation-brooklyn
 2026-12-08 | Alarm Installation Dutchess County NY | https://gamma.app/docs/50h2m98ot1cd3pl (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/alarm-installation-dutchess-county
 2026-12-08 | Alarm Installation Manhattan NY | https://gamma.app/docs/6fznhvmjg1ec03i (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/alarm-installation-manhattan
+2026-12-08 | Alarm Installation Nassau County NY | https://gamma.app/docs/ecjvpczp9ddlkat (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/alarm-installation-nassau-county
+2026-12-08 | Alarm Installation Orange County NY | https://gamma.app/docs/j1jpndy74hr1fss (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/alarm-installation-orange-county
+2026-12-08 | Alarm Installation Putnam County NY | https://gamma.app/docs/1olsm6a8i9hy8pb (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/alarm-installation-putnam-county
+2026-12-08 | Alarm Installation Queens NY | https://gamma.app/docs/l189opr8kp8oymv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/alarm-installation-queens
+2026-12-08 | Alarm Installation Rockland County NY | https://gamma.app/docs/ps8xlqm5gofxskq (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/alarm-installation-rockland-county
