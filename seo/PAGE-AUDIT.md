@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-08 12:06 UTC)
+# Blueprint audit (2026-12-08 13:51 UTC)
 
-Checked so far: 3,224 of 3,228 service pages (sweep position 757).
+Checked so far: 3,224 of 3,230 service pages (sweep position 1,057).
 Pass the full blueprint check: 131. Fail: 3,093.
-Sent back to the factory for a rebuild this run: 3 (comelit-intercom-staten-island, comelit-intercom-suffolk-county, comelit-intercom-westchester-county)
+Sent back to the factory for a rebuild this run: 7 (door-buzzer-repair-parkchester-bronx-ny, door-buzzer-repair-pelham-gardens-bronx-ny, door-buzzer-repair-pelham-parkway-bronx-ny, door-buzzer-repair-prospect-heights-brooklyn-ny, door-buzzer-repair-prospect-lefferts-gardens-brooklyn-ny, door-buzzer-repair-prospect-park-south-brooklyn-ny, door-buzzer-repair-remsen-village-brooklyn-ny)
 
 ## Most common failures
 
