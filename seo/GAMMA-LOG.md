@@ -237,3 +237,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-08 | Alarm Installation Ulster County NY | https://gamma.app/docs/p33tv4lozrqxxof (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/alarm-installation-ulster-county
 2026-12-08 | Alarm Installation Westchester County NY | https://gamma.app/docs/c968vo3unn3fwwg (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/alarm-installation-westchester-county
 2026-12-08 | Door Buzzer Repair Rockland County NY | https://gamma.app/docs/vcpjjx68vkw7g2q (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-rockland-county
+2026-12-08 | Door Buzzer Repair Westchester County | https://gamma.app/docs/0h6z2qkuix0obpm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-westchester-county
+2026-12-08 | Security Camera Installation Nassau County NY | https://gamma.app/docs/00nedaq6ewph6lc (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nassau-county
+2026-12-08 | Security Camera Installation Queens NY | https://gamma.app/docs/nrkcxi5jsg68736 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens
+2026-12-08 | Security Camera Installation Suffolk County NY | https://gamma.app/docs/ox5y0hgej1a03td (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county
+2026-12-08 | Structured Cabling Installation Bronx NY | https://gamma.app/docs/9y1nvbhppz2vng6 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-bronx
