@@ -217,3 +217,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-08 | Access Control Installation Dutchess County NY | https://gamma.app/docs/x00xduv49b332fm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-dutchess-county
 2026-12-08 | Access Control Installation Manhattan NY | https://gamma.app/docs/xaive4w2uv3xzvr (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-manhattan
 2026-12-08 | Access Control Installation Orange County NY | https://gamma.app/docs/lne299mcl1apb6q (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-orange-county
+2026-12-08 | Access Control Installation Putnam County NY | https://gamma.app/docs/jvhw7b3nn57mkyk (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-putnam-county
+2026-12-08 | Access Control Installation Queens NY | https://gamma.app/docs/nmziqo0iztphcq3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-queens
+2026-12-08 | Access Control Installation Rockland County NY | https://gamma.app/docs/xbmi2tt86r2v678 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-rockland-county
+2026-12-08 | Access Control Installation Staten Island NY | https://gamma.app/docs/a8vnv4dgpsk34ni (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-staten-island
+2026-12-08 | Access Control Installation Suffolk County NY | https://gamma.app/docs/gs41sdqbdth070z (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-suffolk-county
