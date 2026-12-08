@@ -1065,3 +1065,61 @@ Sources:
 
 ### Questions people ask — Aiphone Intercom in Ulster
 - EMPTY — no Ulster-specific PAA/Reddit/Yelp questions found in this pass; FAQ built from the keyword list's informational and voice phrases applied to Ulster building types.
+
+## Sullivan, Sullivan County — /aiphone-intercom-sullivan-county (factory research, 2026-12-08)
+
+- A search result for “Aiphone intercom Sullivan County NY” did **not** identify a Sullivan County, New York Aiphone installer or service page. The visible Sullivan-branded result refers to **Sullivan Street in Manhattan**, not Sullivan County, New York — https://sullivanlocksmithservices.com/products
+- A Hudson Valley intercom provider advertises Aiphone installation and repair across the Hudson Valley, but its listed service-area snippet names Westchester, Rockland, Orange, Putnam, Dutchess, and Ulster counties; **Sullivan County is not shown in the retrieved snippet** — https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+- The same provider describes relevant system categories as gate telephone entry, residential video intercom, multi-tenant building intercoms, IP/smart intercoms, commercial office systems, and school/municipal networked intercoms. The page specifically lists Aiphone among the brands repaired — https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+- A Hudson Valley installation page says it handles Aiphone, ButterflyMX, Comelit, 2N, Akuvox, and DoorBird installations, including video, wireless, apartment-building, and smart-building entry systems. The retrieved result does not establish Sullivan County coverage — https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- A regional apartment-intercom page describes service for buildings ranging from two-family homes to large multi-unit buildings and lists Aiphone among the brands installed and serviced. The retrieved result lists other New York regions but does not name Sullivan County — https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- A regional pricing page states that the contractor handles audio, video, key-fob, and smart intercom systems for all building types and lists Aiphone among its brands. The result does not provide Sullivan County-specific pricing or conditions — https://www.abstractenterprisessecuritysystems.com/intercom-pricing
+- One Hudson Valley result states a typical installation range of **$1,800–$3,500 for a single-family conversion**. This is a provider-published regional estimate, not verified Sullivan County pricing — https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+- A separate county page gives a **$250 starting service-call price** for Aiphone repair in Ulster County. This is not a Sullivan County price and should not be presented as one — https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-ulster-county
+- **Sullivan County building types, entry conditions, wiring conditions, AV conditions, businesses or blocks specifically documented as needing Aiphone intercom service:** EMPTY.
+- **Sullivan County HPD violations, 311 complaints, DOB permits, LPC rules, or other municipal records specifically tied to Aiphone/intercom work:** EMPTY.
+- **Sullivan County local news reporting specifically about Aiphone intercoms:** EMPTY.
+- **Sullivan County Reddit discussions specifically about Aiphone intercoms:** EMPTY.
+- **Sullivan County Quora questions specifically about Aiphone intercoms:** EMPTY.
+- **Sullivan County Yelp complaints or praise specifically about Aiphone/intercom services:** EMPTY.
+- **Sullivan County-specific changes affecting Aiphone installation, wiring, entry hardware, video/audio requirements, or permitting:** EMPTY.
+
+### Questions people ask — Aiphone Intercom in Sullivan
+
+- EMPTY — PAA — no Google People Also Ask results were available in the retrieved search material — EMPTY
+- EMPTY — PASF — no Google People Also Search For results were available in the retrieved search material — EMPTY
+- EMPTY — AnswerThePublic — no AnswerThePublic results were available in the retrieved search material — EMPTY
+- EMPTY — Bing — no Bing results were available in the retrieved search material — EMPTY
+- EMPTY — DuckDuckGo — no DuckDuckGo results were available in the retrieved search material — EMPTY
+- EMPTY — Reddit — no relevant Reddit thread was available in the retrieved search material — EMPTY
+- EMPTY — Quora — no relevant Quora question was available in the retrieved search material — EMPTY
+- EMPTY — Yelp — no relevant Yelp complaint or praise was available in the retrieved search material — EMPTY
+- EMPTY — X — no relevant X post was available in the retrieved search material — EMPTY
+- EMPTY — YouTube — no relevant YouTube question or discussion was available in the retrieved search material — EMPTY
+- EMPTY — TikTok — no relevant TikTok question or discussion was available in the retrieved search material — EMPTY
+- EMPTY — Hacker News — no relevant Hacker News discussion was available in the retrieved search material — EMPTY
+- EMPTY — Polymarket — no relevant Polymarket question or discussion was available in the retrieved search material — EMPTY
+- “How much does Aiphone intercom installation cost?” — inferred from a regional pricing result, **not recorded as a verified PAA/PASF or related-search question** — https://www.abstractenterprisessecuritysystems.com/intercom-pricing
+- “How much does Aiphone intercom repair cost?” — inferred from a regional repair result, **not recorded as a verified PAA/PASF or related-search question** — https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-ulster-county
+
+### AI Overview — Aiphone Intercom in Sullivan
+
+- **“Aiphone intercom Sullivan” AI Overview:** EMPTY. No AI Overview text or cited source was available in the retrieved search material.
+- **“Aiphone intercom cost Sullivan County” AI Overview:** EMPTY. No AI Overview text or cited source was available in the retrieved search material.
+
+Sources:
+- https://sullivanlocksmithservices.com/products
+- https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-dutchess-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-ulster-county-ny
+- https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/apartment-intercom-system-nyc
+- https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-long-island
+- https://www.abstractenterprisessecuritysystems.com/intercom-pricing
