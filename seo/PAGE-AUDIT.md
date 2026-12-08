@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-07 21:20 UTC)
+# Blueprint audit (2026-12-08 00:21 UTC)
 
-Checked so far: 3,215 of 3,226 service pages (sweep position 2,485).
+Checked so far: 3,215 of 3,228 service pages (sweep position 2,785).
 Pass the full blueprint check: 127. Fail: 3,088.
-Sent back to the factory for a rebuild this run: 20 (security-camera-repair-canarsie-brooklyn-ny, security-camera-repair-carroll-gardens-brooklyn-ny, security-camera-repair-city-line-brooklyn-ny, security-camera-repair-clinton-hill-brooklyn-ny, security-camera-repair-cobble-hill-brooklyn-ny, security-camera-repair-columbia-street-waterfront-brooklyn-ny, security-camera-repair-coney-island-brooklyn-ny, security-camera-repair-crown-heights-brooklyn-ny, security-camera-repair-cypress-hills-brooklyn-ny, security-camera-repair-kensington-brooklyn-ny...)
+Sent back to the factory for a rebuild this run: 20 (sonos-installation-astoria-queens-ny, sonos-installation-battery-park-city-manhattan-ny, sonos-installation-bayside-queens-ny, sonos-installation-bronx, sonos-installation-brooklyn-heights-brooklyn-ny, sonos-installation-brooklyn, sonos-installation-chelsea-manhattan-ny, sonos-installation-city-island-bronx-ny, sonos-installation-cobble-hill-brooklyn-ny, sonos-installation-country-club-bronx-ny...)
 
 ## Most common failures
 
