@@ -1026,3 +1026,37 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
 - https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-nassau-county
 - https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-westchester-county
+
+## Sullivan, Sullivan County — /avigilon-intercom-sullivan-county (factory research, 2026-12-08)
+
+- A search result describes Avigilon Intercom Reader Pro as combining live video, two-way audio, smart call routing, a virtual directory, and touchless access. The result does not establish that this product is installed in Sullivan County: https://www.mcintoshcomm.com/avigilon/video-intercom-reader-pro.htm
+- Avigilon describes commercial video intercoms as a way to see, speak with, and verify visitors before granting access; this is general product context, not Sullivan-specific evidence: https://www.avigilon.com/industry/commercial
+- Avigilon’s New York access-control page discusses intercoms and access control for buildings, campuses, commercial properties, offices, and small businesses, but does not identify Sullivan County projects: https://www.avigilon.com/access-control-new-york
+- Sullivan County building types, local entry/wiring/AV conditions, relevant HPD/311/DOB/LPC data, local news, Reddit discussions, and businesses or blocks specifically tied to Avigilon intercom: EMPTY.
+- Google, Bing, DuckDuckGo, AnswerThePublic-style question fan-out, People Also Ask, related searches, Quora, Yelp, and other platform results: EMPTY. The available search results did not provide verifiable question listings or local reviews.
+- Local Avigilon intercom pricing or a Sullivan County service quote: EMPTY. A search result gives a $250 service-call figure for Long Island, not Sullivan County, so it cannot establish local pricing: https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-long-island
+
+### Questions people ask — Avigilon Intercom in Sullivan
+
+- EMPTY — PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket — EMPTY
+
+### AI Overview — Avigilon Intercom in Sullivan
+
+- EMPTY — no Google AI Overview claims or cited sources were available in the gathered results.
+
+Sources:
+- https://sullivanlocksmithservices.com/products
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-ulster-county
+- https://www.easternsecurity.net/avigilon/
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-bronx
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-long-island
+- https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-sullivan-county
+- https://www.bbb.org/us/ny/fallsburg/category/intercom-systems
+- https://www.avigilon.com/access-control/intercom-touch
+- https://www.avigilon.com/industry/commercial
+- https://www.mcintoshcomm.com/avigilon/video-intercom-reader-pro.htm
+- https://www.avigilon.com/access-control-new-york

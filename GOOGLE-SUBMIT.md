@@ -3966,3 +3966,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-08 | https://www.abstractenterprisessecuritysystems.com/2n-intercom-sullivan-county | QUEUED
 2026-12-08 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-sullivan-county | QUEUED
 2026-12-08 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-sullivan-county | QUEUED
+2026-12-08 | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-sullivan-county | QUEUED
