@@ -3921,6 +3921,8 @@
 # B2: True 404s — add 301 to canonical
 /copy-of-new-about-us  /about-us  301
 /copy-of-contact-us  /warranty  301
+# (Anwar, Dec 8 2026): "fix it" - n49 Manhattan listing (136 Madison Ave, 213 reviews) links here
+/copy-of-security-camera-installation-newyork-ny  /security-camera-installation-manhattan-ny  301!
 /blank-6-1  /  301
 /security-camera-williamsburg-bk  /security-camera-installation-williamsburg-brooklyn-ny  301
 # B3: Query params + old blog URLs
