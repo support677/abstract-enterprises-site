@@ -172,3 +172,5 @@ UTC time | cost | summary
 2026-12-08T03:47Z | $0.55 | (factory) audit 300 pages (127/3215 pass so far), 0 queued for rebuild; Perplexity research: 4 passes ($0.12 so far); FAIL dateModified 2026-12-08 is in the future; same image file used twice: /images/akuvox-intercom/akuvox-intercom-westchester-county-c313-indoor-monitor.webp; FAIL BreadcrumbList must be / > 
 2026-12-08T06:34Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-08T06:57Z | $0.62 | (factory) audit 300 pages (131/3219 pass so far), 0 queued for rebuild; Perplexity research: 4 passes ($0.12 so far); FAIL meta description is 166 chars (required 150-160); 10 figure images (exactly 11 required); same image file used twice: /images/akuvox-intercom/akuvox-intercom-westchester-county-c313-indoo
+2026-12-08T09:41Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-08T10:05Z | $0.70 | (factory) audit 300 pages (129/3222 pass so far), 5 queued for rebuild; Perplexity research: 4 passes ($0.14 so far); FAIL same image file used twice: /images/akuvox-intercom/akuvox-intercom-westchester-county-c313-indoor-monitor.webp; bad output: Expecting ',' delimiter: line 1 column 2931 (char 2930); FAIL 
