@@ -176,3 +176,5 @@ UTC time | cost | summary
 2026-12-08T10:05Z | $0.70 | (factory) audit 300 pages (129/3222 pass so far), 5 queued for rebuild; Perplexity research: 4 passes ($0.14 so far); FAIL same image file used twice: /images/akuvox-intercom/akuvox-intercom-westchester-county-c313-indoor-monitor.webp; bad output: Expecting ',' delimiter: line 1 column 2931 (char 2930); FAIL 
 2026-12-08T12:20Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-08T12:44Z | $0.61 | (factory) audit 300 pages (131/3224 pass so far), 3 queued for rebuild; door-buzzer-repair-bath-beach-brooklyn-ny prep failed: '/opt/render/project/site/images/door-buzzer-repair/door-buzzer-repair-bath-beach-2u-rack-video-server-product-photo.webp' and '/opt/render/project/site/images/door-buzzer-repair/door
+2026-12-08T14:05Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-08T14:27Z | $0.60 | (factory) audit 300 pages (131/3224 pass so far), 7 queued for rebuild; door-buzzer-repair-bath-beach-brooklyn-ny prep failed: '/opt/render/project/site/images/door-buzzer-repair/door-buzzer-repair-bath-beach-2u-rack-video-server-product-photo.webp' and '/opt/render/project/site/images/door-buzzer-repair/door
