@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-08 15:20 UTC)
+# Blueprint audit (2026-12-08 18:15 UTC)
 
-Checked so far: 3,229 of 3,233 service pages (sweep position 1,357).
+Checked so far: 3,229 of 3,233 service pages (sweep position 1,657).
 Pass the full blueprint check: 130. Fail: 3,099.
-Sent back to the factory for a rebuild this run: 20 (door-buzzer-repair-weeksville-brooklyn-ny, door-buzzer-repair-westchester-heights-bronx-ny, door-buzzer-repair-westchester-square-bronx-ny, door-buzzer-repair-williamsbridge-bronx-ny, door-buzzer-repair-williamsburg-brooklyn-ny, door-buzzer-repair-windsor-terrace-brooklyn-ny, door-buzzer-repair-wingate-brooklyn-ny, door-buzzer-repair-woodstock-bronx-ny, door-buzzer-repair-wyckoff-heights-brooklyn-ny, doorbird-intercom-bronx...)
+Sent back to the factory for a rebuild this run: 1 (fire-alarm-installation-port-morris-bronx-ny)
 
 ## Most common failures
 
