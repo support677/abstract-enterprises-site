@@ -212,3 +212,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-07 | Property Management Security Long Island | https://gamma.app/docs/pmfbgs0b230uw5t (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/property-management-security-long-island
 2026-12-07 | Property Management Security NYC | https://gamma.app/docs/8wiv40h3ywovxx5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/property-management-security-nyc
 2026-12-07 | Access Control Installation Bronx NY | https://gamma.app/docs/qws8k13qd3ul1v7 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bronx
+2026-12-08 | Access Control Installation Brooklyn NY | https://gamma.app/docs/124uv7jr2rj4czz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-brooklyn
+2026-12-08 | Access Control Installation Nassau County | https://gamma.app/docs/su813s4iwg4gk7l (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+2026-12-08 | Access Control Installation Dutchess County NY | https://gamma.app/docs/x00xduv49b332fm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-dutchess-county
+2026-12-08 | Access Control Installation Manhattan NY | https://gamma.app/docs/xaive4w2uv3xzvr (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-manhattan
+2026-12-08 | Access Control Installation Orange County NY | https://gamma.app/docs/lne299mcl1apb6q (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-orange-county
