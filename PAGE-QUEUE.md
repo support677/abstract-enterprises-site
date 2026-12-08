@@ -562,12 +562,12 @@ REBUILD | comelit-intercom-manhattan | Comelit Intercom | Manhattan | up /comeli
 REBUILD | comelit-intercom-brooklyn | Comelit Intercom | Brooklyn | up /comelit-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | comelit-intercom-queens | Comelit Intercom | Queens | up /comelit-intercom-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | comelit-intercom-bronx | Comelit Intercom | Bronx | up /comelit-intercom-nyc | (646) 490-0629 | GBP Bronx
-LIVE | comelit-intercom-staten-island | Comelit Intercom | Staten Island | up /comelit-intercom-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | comelit-intercom-staten-island | Comelit Intercom | Staten Island | up /comelit-intercom-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | comelit-intercom-long-island | Comelit Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | comelit-intercom-hudson-valley | Comelit Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 REBUILD | comelit-intercom-nassau-county | Comelit Intercom | Nassau | up /comelit-intercom-long-island | (516) 346-5778 | GBP Brooklyn
-LIVE | comelit-intercom-suffolk-county | Comelit Intercom | Suffolk | up /comelit-intercom-long-island | (631) 407-2884 | GBP Brooklyn
-LIVE | comelit-intercom-westchester-county | Comelit Intercom | Westchester | up /comelit-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
+REBUILD | comelit-intercom-suffolk-county | Comelit Intercom | Suffolk | up /comelit-intercom-long-island | (631) 407-2884 | GBP Brooklyn
+REBUILD | comelit-intercom-westchester-county | Comelit Intercom | Westchester | up /comelit-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
 REBUILD | comelit-intercom-rockland-county | Comelit Intercom | Rockland | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | comelit-intercom-orange-county | Comelit Intercom | Orange | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | comelit-intercom-putnam-county | Comelit Intercom | Putnam | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx

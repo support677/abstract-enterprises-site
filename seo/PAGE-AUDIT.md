@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-08 09:25 UTC)
+# Blueprint audit (2026-12-08 12:06 UTC)
 
-Checked so far: 3,222 of 3,228 service pages (sweep position 457).
-Pass the full blueprint check: 129. Fail: 3,093.
-Sent back to the factory for a rebuild this run: 5 (aiphone-intercom-dutchess-county, aiphone-intercom-orange-county, aiphone-intercom-rockland-county, aiphone-intercom-suffolk-county, aiphone-intercom-ulster-county)
+Checked so far: 3,224 of 3,228 service pages (sweep position 757).
+Pass the full blueprint check: 131. Fail: 3,093.
+Sent back to the factory for a rebuild this run: 3 (comelit-intercom-staten-island, comelit-intercom-suffolk-county, comelit-intercom-westchester-county)
 
 ## Most common failures
 
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 5 (aiphone-intercom-dutchess-co
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,678) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,679) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
