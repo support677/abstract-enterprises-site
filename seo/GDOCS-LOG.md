@@ -154,3 +154,4 @@ Date | Page | Doc URL | Site page
 2026-12-08 | Luminys Camera Installation Long Island hub NY | https://docs.google.com/document/d/1Uw5KSvpZtZi9j6eEEYyypD9m8G9iv2Zr5bF-HXKst5g/edit | https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-long-island
 2026-12-08 | Reolink Camera Installation Long Island Hub, NY | https://docs.google.com/document/d/1NPeJfvQ6n8b8GJUy_obbPrtZvFNpYxff8rjR_cGJJbk/edit | https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-long-island
 2026-12-08 | Google Nest Camera Installation Long Island Hub NY | https://docs.google.com/document/d/1Ao6pWbwWhouRdz6s5FPJ8iubhW_n75QjYWhFuj_3GjQ/edit | https://www.abstractenterprisessecuritysystems.com/google-nest-camera-installation-long-island
+# 2026-12-08: (off-site task): no extra docs - today's 6-doc batch was already built by the page-factory run. Link sharing still refused by the Drive connector.
