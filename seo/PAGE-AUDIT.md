@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-08 06:19 UTC)
+# Blueprint audit (2026-12-08 09:25 UTC)
 
-Checked so far: 3,219 of 3,228 service pages (sweep position 157).
-Pass the full blueprint check: 131. Fail: 3,088.
-Sent back to the factory for a rebuild this run: 0
+Checked so far: 3,222 of 3,228 service pages (sweep position 457).
+Pass the full blueprint check: 129. Fail: 3,093.
+Sent back to the factory for a rebuild this run: 5 (aiphone-intercom-dutchess-county, aiphone-intercom-orange-county, aiphone-intercom-rockland-county, aiphone-intercom-suffolk-county, aiphone-intercom-ulster-county)
 
 ## Most common failures
 
@@ -15,7 +15,7 @@ Sent back to the factory for a rebuild this run: 0
 - 2,484 pages: schema AggregateRating is not ratingValue N / reviewCount N
 - 2,474 pages: rating N / N not shown in visible text
 - 2,000 pages: missing <meta> og:description
-- 1,802 pages: rendered word count N (required N-N)
+- 1,803 pages: rendered word count N (required N-N)
 - 1,793 pages: N figure images (exactly N required)
 - 1,761 pages: no dateModified in schema
 - 1,551 pages: missing <meta> og:image

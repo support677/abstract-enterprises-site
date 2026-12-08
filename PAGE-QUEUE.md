@@ -582,13 +582,13 @@ REBUILD | aiphone-intercom-staten-island | Aiphone Intercom | Staten Island | up
 REBUILD | aiphone-intercom-long-island | Aiphone Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | aiphone-intercom-hudson-valley | Aiphone Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 REBUILD | aiphone-intercom-nassau-county | Aiphone Intercom | Nassau | up /aiphone-intercom-long-island | (516) 346-5778 | GBP Brooklyn
-LIVE | aiphone-intercom-suffolk-county | Aiphone Intercom | Suffolk | up /aiphone-intercom-long-island | (631) 407-2884 | GBP Brooklyn
+REBUILD | aiphone-intercom-suffolk-county | Aiphone Intercom | Suffolk | up /aiphone-intercom-long-island | (631) 407-2884 | GBP Brooklyn
 REBUILD | aiphone-intercom-westchester-county | Aiphone Intercom | Westchester | up /aiphone-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
-LIVE | aiphone-intercom-rockland-county | Aiphone Intercom | Rockland | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | aiphone-intercom-orange-county | Aiphone Intercom | Orange | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | aiphone-intercom-rockland-county | Aiphone Intercom | Rockland | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | aiphone-intercom-orange-county | Aiphone Intercom | Orange | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-07T12:37Z factory | aiphone-intercom-putnam-county | Aiphone Intercom | Putnam | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | aiphone-intercom-dutchess-county | Aiphone Intercom | Dutchess | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | aiphone-intercom-ulster-county | Aiphone Intercom | Ulster | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | aiphone-intercom-dutchess-county | Aiphone Intercom | Dutchess | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | aiphone-intercom-ulster-county | Aiphone Intercom | Ulster | up /aiphone-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | akuvox-intercom-nyc | Akuvox Intercom | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | akuvox-intercom-manhattan | Akuvox Intercom | Manhattan | up /akuvox-intercom-nyc | (929) 560-0737 | GBP Bronx
 LIVE | akuvox-intercom-brooklyn | Akuvox Intercom | Brooklyn | up /akuvox-intercom-nyc | (347) 934-8335 | GBP Brooklyn
