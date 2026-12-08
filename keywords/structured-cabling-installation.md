@@ -1,0 +1,109 @@
+# Structured cabling installation — keyword list (Anwar)
+
+Anwar pasted this list in chat in early April 2026; copied into the repo Dec 4 2026. Copied word for word (duplicates dropped). Do not edit or add to it — Anwar writes all keyword lists himself.
+
+- structured cabling
+- structured cabling installation
+- structured cabling services
+- network cabling installation
+- data cabling installation
+- low voltage cabling installation
+- ethernet cabling installation
+- cat5 cabling installation
+- cat5e cabling installation
+- cat6 cabling installation
+- cat6a cabling installation
+- cat7 cabling installation
+- fiber optic cabling installation
+- fiber cable installation
+- voice and data cabling
+- commercial structured cabling
+- residential structured cabling
+- office cabling installation
+- business network cabling
+- warehouse cabling installation
+- retail cabling installation
+- building cabling installation
+- data network wiring installation
+- network wiring services
+- structured cabling system setup
+- cabling infrastructure installation
+- server room cabling installation
+- rack and patch panel installation
+- patch panel wiring
+- network rack installation
+- cable management installation
+- cable tray installation
+- conduit cabling installation
+- riser cabling installation
+- backbone cabling installation
+- horizontal cabling installation
+- data drop installation
+- network drop installation
+- ethernet port installation
+- internet wiring installation
+- lan wiring installation
+- wan cabling installation
+- structured wiring installation
+- structured cabling upgrade
+- replace old network cabling
+- expand network cabling system
+- add network drops
+- structured cabling maintenance
+- network cabling repair
+- data cabling repair
+- ethernet cable repair
+- troubleshoot network wiring
+- structured cabling troubleshooting
+- structured cabling testing and certification
+- cable testing services
+- network certification services
+- cabling audit services
+- structured cabling design and installation
+- custom cabling solutions
+- scalable cabling infrastructure
+- high speed network cabling installation
+- gigabit network cabling
+- 10 gig network cabling installation
+- future proof cabling installation
+- structured cabling for security systems
+- cabling for security cameras
+- cabling for access control systems
+- cabling for intercom systems
+- cabling for wifi access points
+- wireless access point cabling
+- poe cabling installation
+- power over ethernet cabling
+- smart building cabling installation
+- av cabling installation
+- audio video wiring installation
+- conference room cabling installation
+- office relocation cabling services
+- new construction cabling installation
+- retrofit cabling installation
+- clean cabling installation services
+- organized network wiring
+- professional cabling installation
+- licensed cabling contractor
+- insured cabling company
+- best structured cabling company
+- top rated cabling installer
+- affordable structured cabling
+- cheap network cabling installation
+- same day cabling installation
+- emergency cabling services
+- 24 hour cabling services
+- weekend cabling services
+- fast network cabling installation
+- structured cabling quote
+- get quote cabling installation
+- book cabling service
+- hire cabling contractor
+- structured cabling service near me
+- who installs network cabling
+- can someone install ethernet wiring today
+- how to install structured cabling professionally
+- benefits of structured cabling
+- why structured cabling is important
+- best structured cabling systems
+- structured cabling and network setup

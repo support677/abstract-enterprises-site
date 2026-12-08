@@ -1,0 +1,25 @@
+name: Rebuild llms.txt
+# GEO audit (Dec 1 2026): keeps /llms.txt and /llms-full.txt (the page maps AI tools like ChatGPT read)
+# in step with the pages the factory adds. Runs nightly; only commits when the files actually changed.
+# Reads pages only — never edits one.
+on:
+  schedule:
+    - cron: "17 7 * * *"   # ~2:17 AM Eastern
+  workflow_dispatch:
+concurrency: { group: llms-txt, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 tools/build_llms.py
+      - name: Commit if changed
+        run: |
+          git add llms.txt llms-full.txt
+          if git diff --cached --quiet; then echo "llms.txt unchanged"; exit 0; fi
+          git config user.name "llms-txt-bot"; git config user.email "llms-txt-bot@users.noreply.github.com"
+          git commit -m "Nightly llms.txt rebuild"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 5; done
