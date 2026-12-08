@@ -1,48 +1,72 @@
 {
 "2n-intercom-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
+"fails": 0,
+"first": [],
+"kinds": []
+},
+"2n-intercom-hudson-valley": {
+"checked": "2026-12-08",
+"fails": 0,
+"first": [],
+"kinds": []
+},
+"2n-intercom-long-island": {
+"checked": "2026-12-08",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
+"fails": 0,
+"first": [],
+"kinds": []
+},
+"2n-intercom-nassau-county": {
+"checked": "2026-12-08",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
+"fails": 0,
+"first": [],
+"kinds": []
+},
+"2n-intercom-rockland-county": {
+"checked": "2026-12-08",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "_": {
-"cursor": 3085
+"cursor": 157
 },
 "access-control-installation-allerton-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 53,
 "first": [
-"rendered word count 4,135 (required 12,000-25,000)",
+"rendered word count 4,139 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -104,7 +128,7 @@
 ]
 },
 "access-control-installation-bath-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Bath Beach usually starts with a door that already exists and a key that has be'",
@@ -126,10 +150,10 @@
 ]
 },
 "access-control-installation-bathgate-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,337 (required 12,000-25,000)",
+"rendered word count 4,341 (required 12,000-25,000)",
 "meta description is 135 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -189,7 +213,7 @@
 ]
 },
 "access-control-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -213,10 +237,10 @@
 ]
 },
 "access-control-installation-baychester-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 49,
 "first": [
-"rendered word count 5,503 (required 12,000-25,000)",
+"rendered word count 5,507 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -274,7 +298,7 @@
 ]
 },
 "access-control-installation-bedford-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -298,7 +322,7 @@
 ]
 },
 "access-control-installation-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Bedford Stuyvesant is mostly about old doors that now have more people behind t'",
@@ -320,10 +344,10 @@
 ]
 },
 "access-control-installation-belmont-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 49,
 "first": [
-"rendered word count 6,072 (required 12,000-25,000)",
+"rendered word count 6,076 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -381,7 +405,7 @@
 ]
 },
 "access-control-installation-bensonhurst-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -405,7 +429,7 @@
 ]
 },
 "access-control-installation-bergen-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Bergen Beach is mostly a house job.'",
@@ -427,10 +451,10 @@
 ]
 },
 "access-control-installation-beverley-square-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 130,
 "first": [
-"rendered word count 7,180 (required 12,000-25,000)",
+"rendered word count 7,184 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -529,7 +553,7 @@
 ]
 },
 "access-control-installation-boerum-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -555,7 +579,7 @@
 ]
 },
 "access-control-installation-borough-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Borough Park is mostly about institutions and big households.'",
@@ -577,7 +601,7 @@
 ]
 },
 "access-control-installation-brighton-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -603,10 +627,10 @@
 ]
 },
 "access-control-installation-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 38,
 "first": [
-"rendered word count 6,554 (required 12,000-25,000)",
+"rendered word count 6,558 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -653,10 +677,10 @@
 ]
 },
 "access-control-installation-bronx-river-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 52,
 "first": [
-"rendered word count 4,070 (required 12,000-25,000)",
+"rendered word count 4,074 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -717,10 +741,10 @@
 ]
 },
 "access-control-installation-bronxdale-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 52,
 "first": [
-"rendered word count 4,383 (required 12,000-25,000)",
+"rendered word count 4,387 (required 12,000-25,000)",
 "meta description is 135 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -781,10 +805,10 @@
 ]
 },
 "access-control-installation-bronxwood-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 50,
 "first": [
-"rendered word count 4,449 (required 12,000-25,000)",
+"rendered word count 4,453 (required 12,000-25,000)",
 "meta description is 144 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -843,10 +867,10 @@
 ]
 },
 "access-control-installation-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 99,
 "first": [
-"rendered word count 6,710 (required 12,000-25,000)",
+"rendered word count 6,714 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -914,7 +938,7 @@
 ]
 },
 "access-control-installation-brooklyn-chinatown-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Brooklyn Chinatown is a door-by-door decision about who gets in along the Eight'",
@@ -936,7 +960,7 @@
 ]
 },
 "access-control-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Brooklyn Heights is mostly a question of where things are allowed to go.'",
@@ -958,10 +982,10 @@
 ]
 },
 "access-control-installation-brooklyn-navy-yard-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 130,
 "first": [
-"rendered word count 7,202 (required 12,000-25,000)",
+"rendered word count 7,206 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -1060,10 +1084,10 @@
 ]
 },
 "access-control-installation-brownsville-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,158 (required 12,000-25,000)",
+"rendered word count 7,162 (required 12,000-25,000)",
 "meta description is 146 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -1163,10 +1187,10 @@
 ]
 },
 "access-control-installation-bruckner-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 49,
 "first": [
-"rendered word count 5,734 (required 12,000-25,000)",
+"rendered word count 5,738 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -1224,7 +1248,7 @@
 ]
 },
 "access-control-installation-bushwick-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Bushwick starts at the street door, because that is where the trouble reported '",
@@ -1246,10 +1270,10 @@
 ]
 },
 "access-control-installation-cadman-plaza-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,180 (required 12,000-25,000)",
+"rendered word count 7,184 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -1349,10 +1373,10 @@
 ]
 },
 "access-control-installation-canarsie-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,158 (required 12,000-25,000)",
+"rendered word count 7,162 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -1452,7 +1476,7 @@
 ]
 },
 "access-control-installation-carroll-gardens-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Carroll Gardens usually starts at the top of a stoop, in front of a pair of tal'",
@@ -1474,10 +1498,10 @@
 ]
 },
 "access-control-installation-castle-hill-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 49,
 "first": [
-"rendered word count 5,199 (required 12,000-25,000)",
+"rendered word count 5,203 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -1535,10 +1559,10 @@
 ]
 },
 "access-control-installation-city-island-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 49,
 "first": [
-"rendered word count 5,425 (required 12,000-25,000)",
+"rendered word count 5,429 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -1596,7 +1620,7 @@
 ]
 },
 "access-control-installation-city-line-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -1621,10 +1645,10 @@
 ]
 },
 "access-control-installation-claremont-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 6,472 (required 12,000-25,000)",
+"rendered word count 6,476 (required 12,000-25,000)",
 "meta description is 133 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -1684,7 +1708,7 @@
 ]
 },
 "access-control-installation-clason-point-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -1708,7 +1732,7 @@
 ]
 },
 "access-control-installation-clinton-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Clinton Hill starts with a door that was never built for it: a tall pair of woo'",
@@ -1730,10 +1754,10 @@
 ]
 },
 "access-control-installation-co-op-city-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 52,
 "first": [
-"rendered word count 4,817 (required 12,000-25,000)",
+"rendered word count 4,821 (required 12,000-25,000)",
 "meta description is 141 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -1794,7 +1818,7 @@
 ]
 },
 "access-control-installation-cobble-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -1819,7 +1843,7 @@
 ]
 },
 "access-control-installation-columbia-street-waterfront-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Columbia Street Waterfront is mostly about shared doors with many owners behind'",
@@ -1841,10 +1865,10 @@
 ]
 },
 "access-control-installation-concourse-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 49,
 "first": [
-"rendered word count 6,674 (required 12,000-25,000)",
+"rendered word count 6,678 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -1902,7 +1926,7 @@
 ]
 },
 "access-control-installation-coney-island-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Coney Island is mostly a question of scale and water.'",
@@ -1924,7 +1948,7 @@
 ]
 },
 "access-control-installation-country-club-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -1948,10 +1972,10 @@
 ]
 },
 "access-control-installation-crotona-park-east-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,612 (required 12,000-25,000)",
+"rendered word count 4,616 (required 12,000-25,000)",
 "meta description is 136 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -2011,7 +2035,7 @@
 ]
 },
 "access-control-installation-crown-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Crown Heights starts with one plain fact: most entrances here are shared.'",
@@ -2033,10 +2057,10 @@
 ]
 },
 "access-control-installation-cypress-hills-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,180 (required 12,000-25,000)",
+"rendered word count 7,184 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -2136,7 +2160,7 @@
 ]
 },
 "access-control-installation-ditmas-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Ditmas Park starts with a fact most installers miss: this is a neighborhood of '",
@@ -2158,7 +2182,7 @@
 ]
 },
 "access-control-installation-downtown-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Downtown Brooklyn is mostly about doors you share with someone else.'",
@@ -2180,7 +2204,7 @@
 ]
 },
 "access-control-installation-dumbo-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -2207,10 +2231,10 @@
 ]
 },
 "access-control-installation-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 54,
 "first": [
-"rendered word count 5,230 (required 12,000-25,000)",
+"rendered word count 5,234 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for dutchess-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for dutchess-county"
@@ -2267,10 +2291,10 @@
 ]
 },
 "access-control-installation-dyker-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,180 (required 12,000-25,000)",
+"rendered word count 7,184 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -2370,7 +2394,7 @@
 ]
 },
 "access-control-installation-east-flatbush-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in East Flatbush starts with a plain test: does the street door close and lock by '",
@@ -2392,7 +2416,7 @@
 ]
 },
 "access-control-installation-east-new-york-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in East New York means three quite different jobs.'",
@@ -2414,10 +2438,10 @@
 ]
 },
 "access-control-installation-east-tremont-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,696 (required 12,000-25,000)",
+"rendered word count 4,700 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -2477,7 +2501,7 @@
 ]
 },
 "access-control-installation-east-williamsburg-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in East Williamsburg is mostly about one problem: a single street door that dozens'",
@@ -2499,7 +2523,7 @@
 ]
 },
 "access-control-installation-eastchester-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -2523,7 +2547,7 @@
 ]
 },
 "access-control-installation-edenwald-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -2547,10 +2571,10 @@
 ]
 },
 "access-control-installation-edgewater-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 50,
 "first": [
-"rendered word count 5,837 (required 12,000-25,000)",
+"rendered word count 5,841 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -2609,10 +2633,10 @@
 ]
 },
 "access-control-installation-fairmount-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 49,
 "first": [
-"rendered word count 6,564 (required 12,000-25,000)",
+"rendered word count 6,568 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -2670,7 +2694,7 @@
 ]
 },
 "access-control-installation-fieldston-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -2695,10 +2719,10 @@
 ]
 },
 "access-control-installation-fiske-terrace-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,180 (required 12,000-25,000)",
+"rendered word count 7,184 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -2798,7 +2822,7 @@
 ]
 },
 "access-control-installation-flatbush-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Flatbush starts with a street door that actually locks.'",
@@ -2820,7 +2844,7 @@
 ]
 },
 "access-control-installation-flatlands-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Flatlands starts with the door, not the reader.'",
@@ -2842,10 +2866,10 @@
 ]
 },
 "access-control-installation-fordham-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 50,
 "first": [
-"rendered word count 7,402 (required 12,000-25,000)",
+"rendered word count 7,406 (required 12,000-25,000)",
 "meta description is 137 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -2904,7 +2928,7 @@
 ]
 },
 "access-control-installation-fort-greene-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Fort Greene starts with a door most of the city never sees: a tall pair of wood'",
@@ -2926,10 +2950,10 @@
 ]
 },
 "access-control-installation-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,180 (required 12,000-25,000)",
+"rendered word count 7,184 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -3029,10 +3053,10 @@
 ]
 },
 "access-control-installation-foxhurst-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 49,
 "first": [
-"rendered word count 6,437 (required 12,000-25,000)",
+"rendered word count 6,441 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -3090,7 +3114,7 @@
 ]
 },
 "access-control-installation-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -3116,7 +3140,7 @@
 ]
 },
 "access-control-installation-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Gerritsen Beach is mostly about houses, not lobbies.'",
@@ -3138,7 +3162,7 @@
 ]
 },
 "access-control-installation-gowanus-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -3164,7 +3188,7 @@
 ]
 },
 "access-control-installation-gravesend-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Gravesend is mostly about deciding who holds the keys to doors that a lot of pe'",
@@ -3186,7 +3210,7 @@
 ]
 },
 "access-control-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Greenpoint means fob, card, keypad or phone entry fitted to three very differen'",
@@ -3208,7 +3232,7 @@
 ]
 },
 "access-control-installation-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Greenwood Heights is mostly about small doors used by many people over many yea'",
@@ -3230,7 +3254,7 @@
 ]
 },
 "access-control-installation-harding-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -3254,10 +3278,10 @@
 ]
 },
 "access-control-installation-highbridge-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 50,
 "first": [
-"rendered word count 7,620 (required 12,000-25,000)",
+"rendered word count 7,624 (required 12,000-25,000)",
 "meta description is 141 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -3316,10 +3340,10 @@
 ]
 },
 "access-control-installation-highland-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,180 (required 12,000-25,000)",
+"rendered word count 7,184 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -3419,7 +3443,7 @@
 ]
 },
 "access-control-installation-homecrest-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Homecrest means replacing keys nobody can count with fobs, codes, cards and pho'",
@@ -3441,10 +3465,10 @@
 ]
 },
 "access-control-installation-hudson-hill-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,535 (required 12,000-25,000)",
+"rendered word count 4,539 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -3504,10 +3528,10 @@
 ]
 },
 "access-control-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 41,
 "first": [
-"rendered word count 6,967 (required 12,000-25,000)",
+"rendered word count 6,971 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for hudson-valley",
 "visible phone (347) 934-8335 is not approved for hudson-valley"
@@ -3555,10 +3579,10 @@
 ]
 },
 "access-control-installation-hunts-point-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 49,
 "first": [
-"rendered word count 7,552 (required 12,000-25,000)",
+"rendered word count 7,556 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -3616,7 +3640,7 @@
 ]
 },
 "access-control-installation-indian-village-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -3640,10 +3664,10 @@
 ]
 },
 "access-control-installation-jerome-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,623 (required 12,000-25,000)",
+"rendered word count 4,627 (required 12,000-25,000)",
 "meta description is 139 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -3703,7 +3727,7 @@
 ]
 },
 "access-control-installation-kensington-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('access control installation'): 'Fobs, codes, phone keys and video entry for Kensington doors that dozens of people use every day, built on a d'",
@@ -3726,10 +3750,10 @@
 ]
 },
 "access-control-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,562 (required 12,000-25,000)",
+"rendered word count 4,566 (required 12,000-25,000)",
 "meta description is 131 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -3789,7 +3813,7 @@
 ]
 },
 "access-control-installation-kingsbridge-heights-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -3812,7 +3836,7 @@
 ]
 },
 "access-control-installation-laconia-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -3835,10 +3859,10 @@
 ]
 },
 "access-control-installation-locust-point-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 52,
 "first": [
-"rendered word count 3,950 (required 12,000-25,000)",
+"rendered word count 3,954 (required 12,000-25,000)",
 "meta description is 136 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -3899,10 +3923,10 @@
 ]
 },
 "access-control-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 47,
 "first": [
-"rendered word count 9,424 (required 12,000-25,000)",
+"rendered word count 9,428 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for long-island",
 "visible phone (347) 934-8335 is not approved for long-island"
@@ -3950,10 +3974,10 @@
 ]
 },
 "access-control-installation-longwood-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,604 (required 12,000-25,000)",
+"rendered word count 4,608 (required 12,000-25,000)",
 "meta description is 141 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -4013,7 +4037,7 @@
 ]
 },
 "access-control-installation-madison-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Madison, Brooklyn usually starts with a building that has more entrances than i'",
@@ -4035,10 +4059,10 @@
 ]
 },
 "access-control-installation-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 70,
 "first": [
-"rendered word count 8,594 (required 12,000-25,000)",
+"rendered word count 8,598 (required 12,000-25,000)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)",
 "visible phone (347) 934-8335 is not approved for manhattan"
@@ -4110,7 +4134,7 @@
 ]
 },
 "access-control-installation-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Manhattan Beach covers two very different kinds of entrance on one small penins'",
@@ -4132,10 +4156,10 @@
 ]
 },
 "access-control-installation-mapleton-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,158 (required 12,000-25,000)",
+"rendered word count 7,162 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -4235,7 +4259,7 @@
 ]
 },
 "access-control-installation-marine-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -4260,7 +4284,7 @@
 ]
 },
 "access-control-installation-melrose-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -4283,7 +4307,7 @@
 ]
 },
 "access-control-installation-midwood-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Midwood starts with the door people really use.'",
@@ -4305,7 +4329,7 @@
 ]
 },
 "access-control-installation-mill-basin-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Mill Basin is mostly about houses with more than one way in: the front door gue'",
@@ -4327,7 +4351,7 @@
 ]
 },
 "access-control-installation-morris-heights-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -4350,7 +4374,7 @@
 ]
 },
 "access-control-installation-morris-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -4374,10 +4398,10 @@
 ]
 },
 "access-control-installation-morrisania-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 49,
 "first": [
-"rendered word count 7,234 (required 12,000-25,000)",
+"rendered word count 7,238 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -4435,10 +4459,10 @@
 ]
 },
 "access-control-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,787 (required 12,000-25,000)",
+"rendered word count 4,791 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -4498,10 +4522,10 @@
 ]
 },
 "access-control-installation-mount-eden-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 6,507 (required 12,000-25,000)",
+"rendered word count 6,511 (required 12,000-25,000)",
 "meta description is 134 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -4561,10 +4585,10 @@
 ]
 },
 "access-control-installation-mount-hope-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,647 (required 12,000-25,000)",
+"rendered word count 4,651 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -4624,10 +4648,10 @@
 ]
 },
 "access-control-installation-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 69,
 "first": [
-"rendered word count 6,555 (required 12,000-25,000)",
+"rendered word count 6,559 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for nassau-county (allowed: (516) 346-5778, (800) 486-0943)"
@@ -4701,10 +4725,10 @@
 ]
 },
 "access-control-installation-new-lots-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,180 (required 12,000-25,000)",
+"rendered word count 7,184 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -4804,7 +4828,7 @@
 ]
 },
 "access-control-installation-new-utrecht-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -4830,10 +4854,10 @@
 ]
 },
 "access-control-installation-norwood-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 52,
 "first": [
-"rendered word count 4,131 (required 12,000-25,000)",
+"rendered word count 4,135 (required 12,000-25,000)",
 "meta description is 138 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -4894,10 +4918,10 @@
 ]
 },
 "access-control-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 40,
 "first": [
-"rendered word count 7,419 (required 12,000-25,000)",
+"rendered word count 7,423 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -4944,7 +4968,7 @@
 ]
 },
 "access-control-installation-ocean-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Ocean Hill starts with a street door that closes and latches on its own, then a'",
@@ -4966,7 +4990,7 @@
 ]
 },
 "access-control-installation-ocean-parkway-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Ocean Parkway is mostly about the six-story apartment houses that line the serv'",
@@ -4988,7 +5012,7 @@
 ]
 },
 "access-control-installation-olinville-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -5011,10 +5035,10 @@
 ]
 },
 "access-control-installation-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 56,
 "first": [
-"rendered word count 5,607 (required 12,000-25,000)",
+"rendered word count 5,611 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for orange-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for orange-county"
@@ -5072,7 +5096,7 @@
 ]
 },
 "access-control-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -5098,10 +5122,10 @@
 ]
 },
 "access-control-installation-park-versailles-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 50,
 "first": [
-"rendered word count 6,688 (required 12,000-25,000)",
+"rendered word count 6,692 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -5160,7 +5184,7 @@
 ]
 },
 "access-control-installation-parkchester-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -5183,7 +5207,7 @@
 ]
 },
 "access-control-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -5206,7 +5230,7 @@
 ]
 },
 "access-control-installation-pelham-gardens-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -5229,7 +5253,7 @@
 ]
 },
 "access-control-installation-pelham-parkway-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -5252,10 +5276,10 @@
 ]
 },
 "access-control-installation-port-morris-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,618 (required 12,000-25,000)",
+"rendered word count 4,622 (required 12,000-25,000)",
 "meta description is 145 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -5315,10 +5339,10 @@
 ]
 },
 "access-control-installation-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 130,
 "first": [
-"rendered word count 7,180 (required 12,000-25,000)",
+"rendered word count 7,184 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -5417,7 +5441,7 @@
 ]
 },
 "access-control-installation-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Prospect Lefferts Gardens means fobs, keypads, phone keys and electric locks on'",
@@ -5439,7 +5463,7 @@
 ]
 },
 "access-control-installation-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -5465,10 +5489,10 @@
 ]
 },
 "access-control-installation-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 55,
 "first": [
-"rendered word count 4,518 (required 12,000-25,000)",
+"rendered word count 4,522 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for putnam-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for putnam-county"
@@ -5526,10 +5550,10 @@
 ]
 },
 "access-control-installation-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 69,
 "first": [
-"rendered word count 6,080 (required 12,000-25,000)",
+"rendered word count 6,084 (required 12,000-25,000)",
 "approved phone (347) 434-6392 for queens is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for queens"
@@ -5600,10 +5624,10 @@
 ]
 },
 "access-control-installation-remsen-village-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,180 (required 12,000-25,000)",
+"rendered word count 7,184 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -5703,7 +5727,7 @@
 ]
 },
 "access-control-installation-ridgewood-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -5729,10 +5753,10 @@
 ]
 },
 "access-control-installation-riverdale-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 49,
 "first": [
-"rendered word count 5,035 (required 12,000-25,000)",
+"rendered word count 5,039 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "0 /api/contact forms (hero + detail required)"
@@ -5790,10 +5814,10 @@
 ]
 },
 "access-control-installation-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 57,
 "first": [
-"rendered word count 5,536 (required 12,000-25,000)",
+"rendered word count 5,540 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for rockland-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for rockland-county"
@@ -5852,10 +5876,10 @@
 ]
 },
 "access-control-installation-schuylerville-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 52,
 "first": [
-"rendered word count 4,067 (required 12,000-25,000)",
+"rendered word count 4,071 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -5916,10 +5940,10 @@
 ]
 },
 "access-control-installation-sea-gate-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,180 (required 12,000-25,000)",
+"rendered word count 7,184 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -6019,7 +6043,7 @@
 ]
 },
 "access-control-installation-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Sheepshead Bay means putting encrypted fobs, personal codes and phone keys on t'",
@@ -6041,10 +6065,10 @@
 ]
 },
 "access-control-installation-silver-beach-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,757 (required 12,000-25,000)",
+"rendered word count 4,761 (required 12,000-25,000)",
 "meta description is 133 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -6104,7 +6128,7 @@
 ]
 },
 "access-control-installation-soundview-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -6127,7 +6151,7 @@
 ]
 },
 "access-control-installation-south-slope-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in South Slope starts with a street door that closes and locks by itself, because '",
@@ -6149,7 +6173,7 @@
 ]
 },
 "access-control-installation-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -6175,10 +6199,10 @@
 ]
 },
 "access-control-installation-spring-creek-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,180 (required 12,000-25,000)",
+"rendered word count 7,184 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -6278,10 +6302,10 @@
 ]
 },
 "access-control-installation-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,744 (required 12,000-25,000)",
+"rendered word count 4,748 (required 12,000-25,000)",
 "meta description is 137 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -6341,7 +6365,7 @@
 ]
 },
 "access-control-installation-starrett-city-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -6370,10 +6394,10 @@
 ]
 },
 "access-control-installation-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 42,
 "first": [
-"rendered word count 6,585 (required 12,000-25,000)",
+"rendered word count 6,589 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "approved phone (347) 934-8335 for staten-island is not tel-linked",
 "phone (718) 957-1295 is tel-linked but not approved for staten-island (allowed: (347) 934-8335, (800) 486-0943)"
@@ -6424,7 +6448,7 @@
 ]
 },
 "access-control-installation-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Stuyvesant Heights means fitting fob readers, keypads, electric strikes and vid'",
@@ -6446,10 +6470,10 @@
 ]
 },
 "access-control-installation-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 52,
 "first": [
-"rendered word count 4,741 (required 12,000-25,000)",
+"rendered word count 4,745 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for suffolk-county (allowed: (631) 407-2884, (800) 486-0943)"
@@ -6504,10 +6528,10 @@
 ]
 },
 "access-control-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 131,
 "first": [
-"rendered word count 7,180 (required 12,000-25,000)",
+"rendered word count 7,184 (required 12,000-25,000)",
 "meta description is 146 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -6607,10 +6631,10 @@
 ]
 },
 "access-control-installation-the-hub-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 50,
 "first": [
-"rendered word count 7,360 (required 12,000-25,000)",
+"rendered word count 7,364 (required 12,000-25,000)",
 "meta description is 131 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -6669,7 +6693,7 @@
 ]
 },
 "access-control-installation-throggs-neck-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -6692,7 +6716,7 @@
 ]
 },
 "access-control-installation-tremont-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -6715,10 +6739,10 @@
 ]
 },
 "access-control-installation-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 52,
 "first": [
-"rendered word count 4,267 (required 12,000-25,000)",
+"rendered word count 4,271 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for ulster-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for ulster-county"
@@ -6773,10 +6797,10 @@
 ]
 },
 "access-control-installation-unionport-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,603 (required 12,000-25,000)",
+"rendered word count 4,607 (required 12,000-25,000)",
 "meta description is 139 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -6836,10 +6860,10 @@
 ]
 },
 "access-control-installation-university-heights-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 53,
 "first": [
-"rendered word count 7,879 (required 12,000-25,000)",
+"rendered word count 7,883 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -6901,10 +6925,10 @@
 ]
 },
 "access-control-installation-van-cortlandt-village-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 54,
 "first": [
-"rendered word count 8,097 (required 12,000-25,000)",
+"rendered word count 8,101 (required 12,000-25,000)",
 "meta description is 145 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -6967,10 +6991,10 @@
 ]
 },
 "access-control-installation-van-nest-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 51,
 "first": [
-"rendered word count 4,877 (required 12,000-25,000)",
+"rendered word count 4,881 (required 12,000-25,000)",
 "meta description is 137 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -207005,10 +207029,10 @@
 ]
 },
 "ubiquiti-camera-installation-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 245,
 "first": [
-"rendered word count 5,525 (required 12,000-25,000)",
+"rendered word count 5,529 (required 12,000-25,000)",
 "meta description is 217 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -207067,10 +207091,10 @@
 ]
 },
 "ubiquiti-camera-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 204,
 "first": [
-"rendered word count 5,646 (required 12,000-25,000)",
+"rendered word count 5,650 (required 12,000-25,000)",
 "meta description is 231 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -207122,10 +207146,10 @@
 ]
 },
 "ubiquiti-camera-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 195,
 "first": [
-"rendered word count 5,644 (required 12,000-25,000)",
+"rendered word count 5,648 (required 12,000-25,000)",
 "meta description is 219 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -207183,10 +207207,10 @@
 ]
 },
 "ubiquiti-camera-installation-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 175,
 "first": [
-"rendered word count 5,225 (required 12,000-25,000)",
+"rendered word count 5,229 (required 12,000-25,000)",
 "meta description is 200 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -207243,10 +207267,10 @@
 ]
 },
 "ubiquiti-camera-installation-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 235,
 "first": [
-"rendered word count 5,339 (required 12,000-25,000)",
+"rendered word count 5,343 (required 12,000-25,000)",
 "meta description is 208 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -207307,10 +207331,10 @@
 ]
 },
 "ubiquiti-camera-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 157,
 "first": [
-"rendered word count 5,836 (required 12,000-25,000)",
+"rendered word count 5,840 (required 12,000-25,000)",
 "meta description is 195 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -207362,10 +207386,10 @@
 ]
 },
 "ubiquiti-camera-installation-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 229,
 "first": [
-"rendered word count 5,524 (required 12,000-25,000)",
+"rendered word count 5,528 (required 12,000-25,000)",
 "meta description is 214 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -207428,10 +207452,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 226,
 "first": [
-"rendered word count 2,236 (required 12,000-25,000)",
+"rendered word count 2,240 (required 12,000-25,000)",
 "title is 62 chars (max 60): UniFi Camera Installation Prices Bronx | 4 Cameras from $2,253",
 "meta description is 214 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -207532,10 +207556,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 226,
 "first": [
-"rendered word count 2,190 (required 12,000-25,000)",
+"rendered word count 2,194 (required 12,000-25,000)",
 "title is 65 chars (max 60): UniFi Camera Installation Prices Brooklyn | 4 Cameras from $2,111",
 "meta description is 213 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -207636,10 +207660,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 231,
 "first": [
-"rendered word count 2,236 (required 12,000-25,000)",
+"rendered word count 2,240 (required 12,000-25,000)",
 "title is 72 chars (max 60): UniFi Camera Installation Prices Dutchess County | 4 Cameras from $2,581",
 "meta description is 220 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
@@ -207743,10 +207767,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 216,
 "first": [
-"rendered word count 2,282 (required 12,000-25,000)",
+"rendered word count 2,286 (required 12,000-25,000)",
 "title is 70 chars (max 60): UniFi Camera Installation Prices Hudson Valley | 4 Cameras from $2,377",
 "meta description is 222 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
@@ -207849,10 +207873,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 230,
 "first": [
-"rendered word count 2,236 (required 12,000-25,000)",
+"rendered word count 2,240 (required 12,000-25,000)",
 "title is 68 chars (max 60): UniFi Camera Installation Prices Long Island | 4 Cameras from $2,301",
 "meta description is 216 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
@@ -207955,10 +207979,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 231,
 "first": [
-"rendered word count 2,196 (required 12,000-25,000)",
+"rendered word count 2,200 (required 12,000-25,000)",
 "title is 66 chars (max 60): UniFi Camera Installation Prices Manhattan | 4 Cameras from $2,603",
 "meta description is 214 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
@@ -208062,10 +208086,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 231,
 "first": [
-"rendered word count 2,236 (required 12,000-25,000)",
+"rendered word count 2,240 (required 12,000-25,000)",
 "title is 70 chars (max 60): UniFi Camera Installation Prices Nassau County | 4 Cameras from $2,301",
 "meta description is 218 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
@@ -208169,10 +208193,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 229,
 "first": [
-"rendered word count 2,190 (required 12,000-25,000)",
+"rendered word count 2,194 (required 12,000-25,000)",
 "meta description is 208 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -208274,10 +208298,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 231,
 "first": [
-"rendered word count 2,236 (required 12,000-25,000)",
+"rendered word count 2,240 (required 12,000-25,000)",
 "title is 70 chars (max 60): UniFi Camera Installation Prices Orange County | 4 Cameras from $2,472",
 "meta description is 218 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
@@ -208381,10 +208405,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 231,
 "first": [
-"rendered word count 2,236 (required 12,000-25,000)",
+"rendered word count 2,240 (required 12,000-25,000)",
 "title is 70 chars (max 60): UniFi Camera Installation Prices Putnam County | 4 Cameras from $2,472",
 "meta description is 218 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
@@ -208488,10 +208512,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 231,
 "first": [
-"rendered word count 2,190 (required 12,000-25,000)",
+"rendered word count 2,194 (required 12,000-25,000)",
 "title is 63 chars (max 60): UniFi Camera Installation Prices Queens | 4 Cameras from $2,222",
 "meta description is 211 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
@@ -208595,10 +208619,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 231,
 "first": [
-"rendered word count 2,236 (required 12,000-25,000)",
+"rendered word count 2,240 (required 12,000-25,000)",
 "title is 72 chars (max 60): UniFi Camera Installation Prices Rockland County | 4 Cameras from $2,377",
 "meta description is 220 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
@@ -208702,10 +208726,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 226,
 "first": [
-"rendered word count 2,236 (required 12,000-25,000)",
+"rendered word count 2,240 (required 12,000-25,000)",
 "title is 70 chars (max 60): UniFi Camera Installation Prices Staten Island | 4 Cameras from $2,301",
 "meta description is 218 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -208806,10 +208830,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 231,
 "first": [
-"rendered word count 2,236 (required 12,000-25,000)",
+"rendered word count 2,240 (required 12,000-25,000)",
 "title is 71 chars (max 60): UniFi Camera Installation Prices Suffolk County | 4 Cameras from $2,385",
 "meta description is 219 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
@@ -208913,10 +208937,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 231,
 "first": [
-"rendered word count 2,236 (required 12,000-25,000)",
+"rendered word count 2,240 (required 12,000-25,000)",
 "title is 70 chars (max 60): UniFi Camera Installation Prices Ulster County | 4 Cameras from $2,581",
 "meta description is 218 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
@@ -209020,10 +209044,10 @@
 ]
 },
 "ubiquiti-camera-installation-prices-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 231,
 "first": [
-"rendered word count 2,236 (required 12,000-25,000)",
+"rendered word count 2,240 (required 12,000-25,000)",
 "title is 75 chars (max 60): UniFi Camera Installation Prices Westchester County | 4 Cameras from $2,377",
 "meta description is 223 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
@@ -209127,7 +209151,7 @@
 ]
 },
 "ubiquiti-camera-installation-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -209152,10 +209176,10 @@
 ]
 },
 "ubiquiti-camera-installation-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 212,
 "first": [
-"rendered word count 5,461 (required 12,000-25,000)",
+"rendered word count 5,465 (required 12,000-25,000)",
 "meta description is 227 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -209216,10 +209240,10 @@
 ]
 },
 "ubiquiti-camera-installation-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 243,
 "first": [
-"rendered word count 5,347 (required 12,000-25,000)",
+"rendered word count 5,351 (required 12,000-25,000)",
 "meta description is 213 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -209281,10 +209305,10 @@
 ]
 },
 "ubiquiti-camera-installation-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 191,
 "first": [
-"rendered word count 5,513 (required 12,000-25,000)",
+"rendered word count 5,517 (required 12,000-25,000)",
 "meta description is 205 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -209346,10 +209370,10 @@
 ]
 },
 "ubiquiti-camera-installation-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 208,
 "first": [
-"rendered word count 5,608 (required 12,000-25,000)",
+"rendered word count 5,612 (required 12,000-25,000)",
 "meta description is 224 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -209411,10 +209435,10 @@
 ]
 },
 "ubiquiti-camera-installation-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 223,
 "first": [
-"rendered word count 5,606 (required 12,000-25,000)",
+"rendered word count 5,610 (required 12,000-25,000)",
 "meta description is 217 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -209470,10 +209494,10 @@
 ]
 },
 "ubiquiti-camera-installation-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 243,
 "first": [
-"rendered word count 5,352 (required 12,000-25,000)",
+"rendered word count 5,356 (required 12,000-25,000)",
 "meta description is 220 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -209535,10 +209559,10 @@
 ]
 },
 "uniview-camera-installation-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 168,
 "first": [
-"rendered word count 5,718 (required 12,000-25,000)",
+"rendered word count 5,722 (required 12,000-25,000)",
 "meta description is 214 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -209594,10 +209618,10 @@
 ]
 },
 "uniview-camera-installation-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 158,
 "first": [
-"rendered word count 5,654 (required 12,000-25,000)",
+"rendered word count 5,658 (required 12,000-25,000)",
 "meta description is 222 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -209654,7 +209678,7 @@
 ]
 },
 "uniview-camera-installation-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -209679,10 +209703,10 @@
 ]
 },
 "uniview-camera-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 169,
 "first": [
-"rendered word count 5,913 (required 12,000-25,000)",
+"rendered word count 5,917 (required 12,000-25,000)",
 "meta description is 234 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -209732,10 +209756,10 @@
 ]
 },
 "uniview-camera-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 162,
 "first": [
-"rendered word count 5,844 (required 12,000-25,000)",
+"rendered word count 5,848 (required 12,000-25,000)",
 "meta description is 222 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -209791,7 +209815,7 @@
 ]
 },
 "uniview-camera-installation-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -209815,7 +209839,7 @@
 ]
 },
 "uniview-camera-installation-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -209839,10 +209863,10 @@
 ]
 },
 "uniview-camera-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 125,
 "first": [
-"rendered word count 6,882 (required 12,000-25,000)",
+"rendered word count 6,886 (required 12,000-25,000)",
 "meta description is 181 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -209891,10 +209915,10 @@
 ]
 },
 "uniview-camera-installation-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 190,
 "first": [
-"rendered word count 5,808 (required 12,000-25,000)",
+"rendered word count 5,812 (required 12,000-25,000)",
 "meta description is 217 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -209952,10 +209976,10 @@
 ]
 },
 "uniview-camera-installation-prices-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 431,
 "first": [
-"rendered word count 6,189 (required 12,000-25,000)",
+"rendered word count 6,193 (required 12,000-25,000)",
 "title is 64 chars (max 60): Uniview Camera Installation Prices Bronx | 4 Cameras from $2,476",
 "meta description is 220 chars (required 150-160)",
 "approved phone (646) 490-0629 for bronx is not tel-linked"
@@ -210024,10 +210048,10 @@
 ]
 },
 "uniview-camera-installation-prices-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 426,
 "first": [
-"rendered word count 6,143 (required 12,000-25,000)",
+"rendered word count 6,147 (required 12,000-25,000)",
 "title is 67 chars (max 60): Uniview Camera Installation Prices Brooklyn | 4 Cameras from $2,334",
 "meta description is 219 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -210093,10 +210117,10 @@
 ]
 },
 "uniview-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 431,
 "first": [
-"rendered word count 6,189 (required 12,000-25,000)",
+"rendered word count 6,193 (required 12,000-25,000)",
 "title is 74 chars (max 60): Uniview Camera Installation Prices Dutchess County | 4 Cameras from $2,804",
 "meta description is 226 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
@@ -210165,10 +210189,10 @@
 ]
 },
 "uniview-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 416,
 "first": [
-"rendered word count 6,235 (required 12,000-25,000)",
+"rendered word count 6,239 (required 12,000-25,000)",
 "title is 72 chars (max 60): Uniview Camera Installation Prices Hudson Valley | 4 Cameras from $2,600",
 "meta description is 228 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
@@ -210236,10 +210260,10 @@
 ]
 },
 "uniview-camera-installation-prices-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 430,
 "first": [
-"rendered word count 6,189 (required 12,000-25,000)",
+"rendered word count 6,193 (required 12,000-25,000)",
 "title is 70 chars (max 60): Uniview Camera Installation Prices Long Island | 4 Cameras from $2,524",
 "meta description is 222 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
@@ -210307,10 +210331,10 @@
 ]
 },
 "uniview-camera-installation-prices-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 431,
 "first": [
-"rendered word count 6,149 (required 12,000-25,000)",
+"rendered word count 6,153 (required 12,000-25,000)",
 "title is 68 chars (max 60): Uniview Camera Installation Prices Manhattan | 4 Cameras from $2,826",
 "meta description is 220 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
@@ -210379,10 +210403,10 @@
 ]
 },
 "uniview-camera-installation-prices-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 431,
 "first": [
-"rendered word count 6,189 (required 12,000-25,000)",
+"rendered word count 6,193 (required 12,000-25,000)",
 "title is 72 chars (max 60): Uniview Camera Installation Prices Nassau County | 4 Cameras from $2,524",
 "meta description is 224 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
@@ -210451,10 +210475,10 @@
 ]
 },
 "uniview-camera-installation-prices-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 430,
 "first": [
-"rendered word count 6,143 (required 12,000-25,000)",
+"rendered word count 6,147 (required 12,000-25,000)",
 "title is 62 chars (max 60): Uniview Camera Installation Prices NYC | 4 Cameras from $2,334",
 "meta description is 214 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)"
@@ -210522,10 +210546,10 @@
 ]
 },
 "uniview-camera-installation-prices-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 431,
 "first": [
-"rendered word count 6,189 (required 12,000-25,000)",
+"rendered word count 6,193 (required 12,000-25,000)",
 "title is 72 chars (max 60): Uniview Camera Installation Prices Orange County | 4 Cameras from $2,695",
 "meta description is 224 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
@@ -210594,10 +210618,10 @@
 ]
 },
 "uniview-camera-installation-prices-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 431,
 "first": [
-"rendered word count 6,189 (required 12,000-25,000)",
+"rendered word count 6,193 (required 12,000-25,000)",
 "title is 72 chars (max 60): Uniview Camera Installation Prices Putnam County | 4 Cameras from $2,695",
 "meta description is 224 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
@@ -210666,10 +210690,10 @@
 ]
 },
 "uniview-camera-installation-prices-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 431,
 "first": [
-"rendered word count 6,143 (required 12,000-25,000)",
+"rendered word count 6,147 (required 12,000-25,000)",
 "title is 65 chars (max 60): Uniview Camera Installation Prices Queens | 4 Cameras from $2,445",
 "meta description is 217 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
@@ -210738,10 +210762,10 @@
 ]
 },
 "uniview-camera-installation-prices-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 431,
 "first": [
-"rendered word count 6,189 (required 12,000-25,000)",
+"rendered word count 6,193 (required 12,000-25,000)",
 "title is 74 chars (max 60): Uniview Camera Installation Prices Rockland County | 4 Cameras from $2,600",
 "meta description is 226 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
@@ -210810,10 +210834,10 @@
 ]
 },
 "uniview-camera-installation-prices-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 426,
 "first": [
-"rendered word count 6,189 (required 12,000-25,000)",
+"rendered word count 6,193 (required 12,000-25,000)",
 "title is 72 chars (max 60): Uniview Camera Installation Prices Staten Island | 4 Cameras from $2,524",
 "meta description is 224 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -210879,10 +210903,10 @@
 ]
 },
 "uniview-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 431,
 "first": [
-"rendered word count 6,189 (required 12,000-25,000)",
+"rendered word count 6,193 (required 12,000-25,000)",
 "title is 73 chars (max 60): Uniview Camera Installation Prices Suffolk County | 4 Cameras from $2,608",
 "meta description is 225 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
@@ -210951,10 +210975,10 @@
 ]
 },
 "uniview-camera-installation-prices-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 431,
 "first": [
-"rendered word count 6,189 (required 12,000-25,000)",
+"rendered word count 6,193 (required 12,000-25,000)",
 "title is 72 chars (max 60): Uniview Camera Installation Prices Ulster County | 4 Cameras from $2,804",
 "meta description is 224 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
@@ -211023,10 +211047,10 @@
 ]
 },
 "uniview-camera-installation-prices-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 431,
 "first": [
-"rendered word count 6,189 (required 12,000-25,000)",
+"rendered word count 6,193 (required 12,000-25,000)",
 "title is 77 chars (max 60): Uniview Camera Installation Prices Westchester County | 4 Cameras from $2,600",
 "meta description is 229 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
@@ -211095,10 +211119,10 @@
 ]
 },
 "uniview-camera-installation-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 195,
 "first": [
-"rendered word count 5,800 (required 12,000-25,000)",
+"rendered word count 5,804 (required 12,000-25,000)",
 "meta description is 218 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -211155,10 +211179,10 @@
 ]
 },
 "uniview-camera-installation-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 173,
 "first": [
-"rendered word count 5,729 (required 12,000-25,000)",
+"rendered word count 5,733 (required 12,000-25,000)",
 "meta description is 230 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -211214,10 +211238,10 @@
 ]
 },
 "uniview-camera-installation-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 200,
 "first": [
-"rendered word count 5,633 (required 12,000-25,000)",
+"rendered word count 5,637 (required 12,000-25,000)",
 "meta description is 216 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -211274,7 +211298,7 @@
 ]
 },
 "uniview-camera-installation-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -211299,10 +211323,10 @@
 ]
 },
 "uniview-camera-installation-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 173,
 "first": [
-"rendered word count 5,809 (required 12,000-25,000)",
+"rendered word count 5,813 (required 12,000-25,000)",
 "meta description is 227 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -211360,10 +211384,10 @@
 ]
 },
 "uniview-camera-installation-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 183,
 "first": [
-"rendered word count 5,958 (required 12,000-25,000)",
+"rendered word count 5,962 (required 12,000-25,000)",
 "meta description is 220 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -211415,10 +211439,10 @@
 ]
 },
 "uniview-camera-installation-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 200,
 "first": [
-"rendered word count 5,639 (required 12,000-25,000)",
+"rendered word count 5,643 (required 12,000-25,000)",
 "meta description is 223 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -211475,10 +211499,10 @@
 ]
 },
 "video-wall-installation-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 83,
 "first": [
-"rendered word count 3,645 (required 12,000-25,000)",
+"rendered word count 3,649 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -211527,10 +211551,10 @@
 ]
 },
 "video-wall-installation-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 82,
 "first": [
-"rendered word count 3,783 (required 12,000-25,000)",
+"rendered word count 3,787 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -211578,10 +211602,10 @@
 ]
 },
 "video-wall-installation-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 94,
 "first": [
-"rendered word count 3,805 (required 12,000-25,000)",
+"rendered word count 3,809 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for dutchess-county (allowed: (800) 486-0943, (845) 640-3835)"
@@ -211637,10 +211661,10 @@
 ]
 },
 "video-wall-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 77,
 "first": [
-"rendered word count 3,568 (required 12,000-25,000)",
+"rendered word count 3,572 (required 12,000-25,000)",
 "approved phone (800) 486-0943 for hudson-valley is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for hudson-valley"
@@ -211696,7 +211720,7 @@
 ]
 },
 "video-wall-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -211721,10 +211745,10 @@
 ]
 },
 "video-wall-installation-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 76,
 "first": [
-"rendered word count 4,183 (required 12,000-25,000)",
+"rendered word count 4,187 (required 12,000-25,000)",
 "meta description is 132 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)"
@@ -211778,7 +211802,7 @@
 ]
 },
 "video-wall-installation-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -211803,10 +211827,10 @@
 ]
 },
 "video-wall-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 44,
 "first": [
-"rendered word count 4,527 (required 12,000-25,000)",
+"rendered word count 4,531 (required 12,000-25,000)",
 "approved phone (800) 486-0943 for nyc is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -211853,10 +211877,10 @@
 ]
 },
 "video-wall-installation-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 90,
 "first": [
-"rendered word count 3,760 (required 12,000-25,000)",
+"rendered word count 3,764 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for orange-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for orange-county"
@@ -211912,7 +211936,7 @@
 ]
 },
 "video-wall-installation-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -211936,7 +211960,7 @@
 ]
 },
 "video-wall-installation-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -211960,7 +211984,7 @@
 ]
 },
 "video-wall-installation-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -211984,10 +212008,10 @@
 ]
 },
 "video-wall-installation-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 85,
 "first": [
-"rendered word count 3,770 (required 12,000-25,000)",
+"rendered word count 3,774 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "approved phone (347) 934-8335 for staten-island is not tel-linked",
 "phone (718) 957-1295 is tel-linked but not approved for staten-island (allowed: (347) 934-8335, (800) 486-0943)"
@@ -212040,7 +212064,7 @@
 ]
 },
 "video-wall-installation-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212064,7 +212088,7 @@
 ]
 },
 "video-wall-installation-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212088,7 +212112,7 @@
 ]
 },
 "video-wall-installation-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212112,10 +212136,10 @@
 ]
 },
 "warehouse-security-camera-installation-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 276,
 "first": [
-"rendered word count 11,360 (required 12,000-25,000)",
+"rendered word count 11,364 (required 12,000-25,000)",
 "meta description is 144 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -212149,10 +212173,10 @@
 ]
 },
 "warehouse-security-camera-installation-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 282,
 "first": [
-"rendered word count 11,136 (required 12,000-25,000)",
+"rendered word count 11,140 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -212187,7 +212211,7 @@
 ]
 },
 "warehouse-security-camera-installation-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212212,10 +212236,10 @@
 ]
 },
 "warehouse-security-camera-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 223,
 "first": [
-"rendered word count 11,108 (required 12,000-25,000)",
+"rendered word count 11,112 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "form 1: landing_page is '/warehouse-security-camera-installation-hudson-valley' (required 'warehouse-security-camera-installation-hudson-valley', extensionless)"
@@ -212248,10 +212272,10 @@
 ]
 },
 "warehouse-security-camera-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 52,
 "first": [
-"rendered word count 11,478 (required 12,000-25,000)",
+"rendered word count 11,482 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "form 1: landing_page is '/warehouse-security-camera-installation-long-island' (required 'warehouse-security-camera-installation-long-island', extensionless)"
@@ -212284,7 +212308,7 @@
 ]
 },
 "warehouse-security-camera-installation-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212308,7 +212332,7 @@
 ]
 },
 "warehouse-security-camera-installation-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212332,7 +212356,7 @@
 ]
 },
 "warehouse-security-camera-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 75,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212368,10 +212392,10 @@
 ]
 },
 "warehouse-security-camera-installation-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 269,
 "first": [
-"rendered word count 11,642 (required 12,000-25,000)",
+"rendered word count 11,646 (required 12,000-25,000)",
 "meta description is 144 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -212405,10 +212429,10 @@
 ]
 },
 "warehouse-security-camera-installation-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 280,
 "first": [
-"rendered word count 11,776 (required 12,000-25,000)",
+"rendered word count 11,780 (required 12,000-25,000)",
 "meta description is 136 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -212442,7 +212466,7 @@
 ]
 },
 "warehouse-security-camera-installation-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212466,10 +212490,10 @@
 ]
 },
 "warehouse-security-camera-installation-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 279,
 "first": [
-"rendered word count 11,588 (required 12,000-25,000)",
+"rendered word count 11,592 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -212503,10 +212527,10 @@
 ]
 },
 "warehouse-security-camera-installation-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 242,
 "first": [
-"rendered word count 11,300 (required 12,000-25,000)",
+"rendered word count 11,304 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -212540,10 +212564,10 @@
 ]
 },
 "warehouse-security-camera-installation-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 276,
 "first": [
-"rendered word count 11,555 (required 12,000-25,000)",
+"rendered word count 11,559 (required 12,000-25,000)",
 "meta description is 139 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -212577,10 +212601,10 @@
 ]
 },
 "warehouse-security-camera-installation-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 268,
 "first": [
-"rendered word count 11,868 (required 12,000-25,000)",
+"rendered word count 11,872 (required 12,000-25,000)",
 "meta description is 136 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -212614,10 +212638,10 @@
 ]
 },
 "warehouse-security-camera-installation-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 276,
 "first": [
-"rendered word count 11,472 (required 12,000-25,000)",
+"rendered word count 11,476 (required 12,000-25,000)",
 "meta description is 137 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -212651,10 +212675,10 @@
 ]
 },
 "wireless-camera-installation-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 66,
 "first": [
-"rendered word count 11,561 (required 12,000-25,000)",
+"rendered word count 11,565 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "form 1: landing_page is None (required 'wireless-camera-installation-bronx-ny', extensionless)"
@@ -212694,10 +212718,10 @@
 ]
 },
 "wireless-camera-installation-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 50,
 "first": [
-"rendered word count 230 (required 12,000-25,000)",
+"rendered word count 234 (required 12,000-25,000)",
 "title is 63 chars (max 60): Wireless Camera Installation Brooklyn NY | Abstract Enterprises",
 "meta description is 121 chars (required 150-160)",
 "approved phone (347) 934-8335 for brooklyn is not tel-linked"
@@ -212756,10 +212780,10 @@
 ]
 },
 "wireless-camera-installation-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 70,
 "first": [
-"rendered word count 9,395 (required 12,000-25,000)",
+"rendered word count 9,399 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "form 1: landing_page is None (required 'wireless-camera-installation-brooklyn-ny', extensionless)"
@@ -212804,10 +212828,10 @@
 ]
 },
 "wireless-camera-installation-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 156,
 "first": [
-"rendered word count 6,837 (required 12,000-25,000)",
+"rendered word count 6,841 (required 12,000-25,000)",
 "title is 61 chars (max 60): Wireless Camera Install Dutchess County | Battery, Solar, LTE",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -212857,7 +212881,7 @@
 ]
 },
 "wireless-camera-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212883,10 +212907,10 @@
 ]
 },
 "wireless-camera-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 38,
 "first": [
-"rendered word count 9,242 (required 12,000-25,000)",
+"rendered word count 9,246 (required 12,000-25,000)",
 "meta description is 189 chars (required 150-160)",
 "approved phone (800) 486-0943 for long-island is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
@@ -212921,10 +212945,10 @@
 ]
 },
 "wireless-camera-installation-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 26,
 "first": [
-"rendered word count 6,815 (required 12,000-25,000)",
+"rendered word count 6,819 (required 12,000-25,000)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -212959,7 +212983,7 @@
 ]
 },
 "wireless-camera-installation-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212983,7 +213007,7 @@
 ]
 },
 "wireless-camera-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 19,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -213009,10 +213033,10 @@
 ]
 },
 "wireless-camera-installation-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 157,
 "first": [
-"rendered word count 7,004 (required 12,000-25,000)",
+"rendered word count 7,008 (required 12,000-25,000)",
 "title is 62 chars (max 60): Wireless Camera Install Orange County NY | Battery, Solar, LTE",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -213063,10 +213087,10 @@
 ]
 },
 "wireless-camera-installation-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 154,
 "first": [
-"rendered word count 6,829 (required 12,000-25,000)",
+"rendered word count 6,833 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -213114,10 +213138,10 @@
 ]
 },
 "wireless-camera-installation-queens-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 67,
 "first": [
-"rendered word count 10,980 (required 12,000-25,000)",
+"rendered word count 10,984 (required 12,000-25,000)",
 "meta description is 141 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -213158,10 +213182,10 @@
 ]
 },
 "wireless-camera-installation-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 156,
 "first": [
-"rendered word count 6,814 (required 12,000-25,000)",
+"rendered word count 6,818 (required 12,000-25,000)",
 "title is 61 chars (max 60): Wireless Camera Install Rockland County | Battery, Solar, LTE",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -213211,10 +213235,10 @@
 ]
 },
 "wireless-camera-installation-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 154,
 "first": [
-"rendered word count 6,891 (required 12,000-25,000)",
+"rendered word count 6,895 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -213262,10 +213286,10 @@
 ]
 },
 "wireless-camera-installation-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 150,
 "first": [
-"rendered word count 7,031 (required 12,000-25,000)",
+"rendered word count 7,035 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -213310,10 +213334,10 @@
 ]
 },
 "wireless-camera-installation-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 155,
 "first": [
-"rendered word count 7,057 (required 12,000-25,000)",
+"rendered word count 7,061 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -213362,7 +213386,7 @@
 ]
 },
 "wireless-camera-installation-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -213386,10 +213410,10 @@
 ]
 },
 "wyze-camera-installation-prices-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 159,
 "first": [
-"rendered word count 1,501 (required 12,000-25,000)",
+"rendered word count 1,505 (required 12,000-25,000)",
 "title is 61 chars (max 60): Wyze Camera Installation Prices Bronx | 4 Cameras from $1,212",
 "meta description is 169 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -213454,10 +213478,10 @@
 ]
 },
 "wyze-camera-installation-prices-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 159,
 "first": [
-"rendered word count 1,458 (required 12,000-25,000)",
+"rendered word count 1,462 (required 12,000-25,000)",
 "title is 64 chars (max 60): Wyze Camera Installation Prices Brooklyn | 4 Cameras from $1,070",
 "meta description is 168 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -213522,10 +213546,10 @@
 ]
 },
 "wyze-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 164,
 "first": [
-"rendered word count 1,501 (required 12,000-25,000)",
+"rendered word count 1,505 (required 12,000-25,000)",
 "title is 71 chars (max 60): Wyze Camera Installation Prices Dutchess County | 4 Cameras from $1,540",
 "meta description is 175 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
@@ -213593,10 +213617,10 @@
 ]
 },
 "wyze-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 149,
 "first": [
-"rendered word count 1,544 (required 12,000-25,000)",
+"rendered word count 1,548 (required 12,000-25,000)",
 "title is 69 chars (max 60): Wyze Camera Installation Prices Hudson Valley | 4 Cameras from $1,336",
 "meta description is 177 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
@@ -213663,10 +213687,10 @@
 ]
 },
 "wyze-camera-installation-prices-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 163,
 "first": [
-"rendered word count 1,501 (required 12,000-25,000)",
+"rendered word count 1,505 (required 12,000-25,000)",
 "title is 67 chars (max 60): Wyze Camera Installation Prices Long Island | 4 Cameras from $1,260",
 "meta description is 171 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
@@ -213733,10 +213757,10 @@
 ]
 },
 "wyze-camera-installation-prices-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 164,
 "first": [
-"rendered word count 1,464 (required 12,000-25,000)",
+"rendered word count 1,468 (required 12,000-25,000)",
 "title is 65 chars (max 60): Wyze Camera Installation Prices Manhattan | 4 Cameras from $1,562",
 "meta description is 169 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
@@ -213804,10 +213828,10 @@
 ]
 },
 "wyze-camera-installation-prices-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 164,
 "first": [
-"rendered word count 1,501 (required 12,000-25,000)",
+"rendered word count 1,505 (required 12,000-25,000)",
 "title is 69 chars (max 60): Wyze Camera Installation Prices Nassau County | 4 Cameras from $1,260",
 "meta description is 173 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
@@ -213875,10 +213899,10 @@
 ]
 },
 "wyze-camera-installation-prices-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 162,
 "first": [
-"rendered word count 1,458 (required 12,000-25,000)",
+"rendered word count 1,462 (required 12,000-25,000)",
 "meta description is 163 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -213944,10 +213968,10 @@
 ]
 },
 "wyze-camera-installation-prices-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 164,
 "first": [
-"rendered word count 1,501 (required 12,000-25,000)",
+"rendered word count 1,505 (required 12,000-25,000)",
 "title is 69 chars (max 60): Wyze Camera Installation Prices Orange County | 4 Cameras from $1,431",
 "meta description is 173 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
@@ -214015,10 +214039,10 @@
 ]
 },
 "wyze-camera-installation-prices-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 164,
 "first": [
-"rendered word count 1,501 (required 12,000-25,000)",
+"rendered word count 1,505 (required 12,000-25,000)",
 "title is 69 chars (max 60): Wyze Camera Installation Prices Putnam County | 4 Cameras from $1,431",
 "meta description is 173 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
@@ -214086,10 +214110,10 @@
 ]
 },
 "wyze-camera-installation-prices-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 164,
 "first": [
-"rendered word count 1,458 (required 12,000-25,000)",
+"rendered word count 1,462 (required 12,000-25,000)",
 "title is 62 chars (max 60): Wyze Camera Installation Prices Queens | 4 Cameras from $1,181",
 "meta description is 166 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
@@ -214157,10 +214181,10 @@
 ]
 },
 "wyze-camera-installation-prices-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 164,
 "first": [
-"rendered word count 1,501 (required 12,000-25,000)",
+"rendered word count 1,505 (required 12,000-25,000)",
 "title is 71 chars (max 60): Wyze Camera Installation Prices Rockland County | 4 Cameras from $1,336",
 "meta description is 175 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
@@ -214228,10 +214252,10 @@
 ]
 },
 "wyze-camera-installation-prices-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 159,
 "first": [
-"rendered word count 1,501 (required 12,000-25,000)",
+"rendered word count 1,505 (required 12,000-25,000)",
 "title is 69 chars (max 60): Wyze Camera Installation Prices Staten Island | 4 Cameras from $1,260",
 "meta description is 173 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -214296,10 +214320,10 @@
 ]
 },
 "wyze-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 164,
 "first": [
-"rendered word count 1,501 (required 12,000-25,000)",
+"rendered word count 1,505 (required 12,000-25,000)",
 "title is 70 chars (max 60): Wyze Camera Installation Prices Suffolk County | 4 Cameras from $1,344",
 "meta description is 174 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
@@ -214367,10 +214391,10 @@
 ]
 },
 "wyze-camera-installation-prices-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 164,
 "first": [
-"rendered word count 1,501 (required 12,000-25,000)",
+"rendered word count 1,505 (required 12,000-25,000)",
 "title is 69 chars (max 60): Wyze Camera Installation Prices Ulster County | 4 Cameras from $1,540",
 "meta description is 173 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
@@ -214438,10 +214462,10 @@
 ]
 },
 "wyze-camera-installation-prices-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 164,
 "first": [
-"rendered word count 1,501 (required 12,000-25,000)",
+"rendered word count 1,505 (required 12,000-25,000)",
 "title is 74 chars (max 60): Wyze Camera Installation Prices Westchester County | 4 Cameras from $1,336",
 "meta description is 178 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
@@ -214509,10 +214533,10 @@
 ]
 },
 "zosi-camera-installation-prices-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 245,
 "first": [
-"rendered word count 3,559 (required 12,000-25,000)",
+"rendered word count 3,563 (required 12,000-25,000)",
 "title is 61 chars (max 60): ZOSI Camera Installation Prices Bronx | 4 Cameras from $1,522",
 "meta description is 211 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -214578,10 +214602,10 @@
 ]
 },
 "zosi-camera-installation-prices-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 245,
 "first": [
-"rendered word count 3,514 (required 12,000-25,000)",
+"rendered word count 3,518 (required 12,000-25,000)",
 "title is 64 chars (max 60): ZOSI Camera Installation Prices Brooklyn | 4 Cameras from $1,380",
 "meta description is 210 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -214647,10 +214671,10 @@
 ]
 },
 "zosi-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 250,
 "first": [
-"rendered word count 3,559 (required 12,000-25,000)",
+"rendered word count 3,563 (required 12,000-25,000)",
 "title is 71 chars (max 60): ZOSI Camera Installation Prices Dutchess County | 4 Cameras from $1,850",
 "meta description is 217 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
@@ -214719,10 +214743,10 @@
 ]
 },
 "zosi-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 235,
 "first": [
-"rendered word count 3,604 (required 12,000-25,000)",
+"rendered word count 3,608 (required 12,000-25,000)",
 "title is 69 chars (max 60): ZOSI Camera Installation Prices Hudson Valley | 4 Cameras from $1,646",
 "meta description is 219 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
@@ -214790,10 +214814,10 @@
 ]
 },
 "zosi-camera-installation-prices-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 249,
 "first": [
-"rendered word count 3,559 (required 12,000-25,000)",
+"rendered word count 3,563 (required 12,000-25,000)",
 "title is 67 chars (max 60): ZOSI Camera Installation Prices Long Island | 4 Cameras from $1,570",
 "meta description is 213 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
@@ -214861,10 +214885,10 @@
 ]
 },
 "zosi-camera-installation-prices-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 250,
 "first": [
-"rendered word count 3,520 (required 12,000-25,000)",
+"rendered word count 3,524 (required 12,000-25,000)",
 "title is 65 chars (max 60): ZOSI Camera Installation Prices Manhattan | 4 Cameras from $1,872",
 "meta description is 211 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
@@ -214933,10 +214957,10 @@
 ]
 },
 "zosi-camera-installation-prices-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 250,
 "first": [
-"rendered word count 3,559 (required 12,000-25,000)",
+"rendered word count 3,563 (required 12,000-25,000)",
 "title is 69 chars (max 60): ZOSI Camera Installation Prices Nassau County | 4 Cameras from $1,570",
 "meta description is 215 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
@@ -215005,10 +215029,10 @@
 ]
 },
 "zosi-camera-installation-prices-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 248,
 "first": [
-"rendered word count 3,514 (required 12,000-25,000)",
+"rendered word count 3,518 (required 12,000-25,000)",
 "meta description is 205 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -215075,10 +215099,10 @@
 ]
 },
 "zosi-camera-installation-prices-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 250,
 "first": [
-"rendered word count 3,559 (required 12,000-25,000)",
+"rendered word count 3,563 (required 12,000-25,000)",
 "title is 69 chars (max 60): ZOSI Camera Installation Prices Orange County | 4 Cameras from $1,741",
 "meta description is 215 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
@@ -215147,10 +215171,10 @@
 ]
 },
 "zosi-camera-installation-prices-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 250,
 "first": [
-"rendered word count 3,559 (required 12,000-25,000)",
+"rendered word count 3,563 (required 12,000-25,000)",
 "title is 69 chars (max 60): ZOSI Camera Installation Prices Putnam County | 4 Cameras from $1,741",
 "meta description is 215 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
@@ -215219,10 +215243,10 @@
 ]
 },
 "zosi-camera-installation-prices-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 250,
 "first": [
-"rendered word count 3,514 (required 12,000-25,000)",
+"rendered word count 3,518 (required 12,000-25,000)",
 "title is 62 chars (max 60): ZOSI Camera Installation Prices Queens | 4 Cameras from $1,491",
 "meta description is 208 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
@@ -215291,10 +215315,10 @@
 ]
 },
 "zosi-camera-installation-prices-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 250,
 "first": [
-"rendered word count 3,559 (required 12,000-25,000)",
+"rendered word count 3,563 (required 12,000-25,000)",
 "title is 71 chars (max 60): ZOSI Camera Installation Prices Rockland County | 4 Cameras from $1,646",
 "meta description is 217 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
@@ -215363,10 +215387,10 @@
 ]
 },
 "zosi-camera-installation-prices-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 245,
 "first": [
-"rendered word count 3,559 (required 12,000-25,000)",
+"rendered word count 3,563 (required 12,000-25,000)",
 "title is 69 chars (max 60): ZOSI Camera Installation Prices Staten Island | 4 Cameras from $1,570",
 "meta description is 215 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -215432,10 +215456,10 @@
 ]
 },
 "zosi-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 250,
 "first": [
-"rendered word count 3,559 (required 12,000-25,000)",
+"rendered word count 3,563 (required 12,000-25,000)",
 "title is 70 chars (max 60): ZOSI Camera Installation Prices Suffolk County | 4 Cameras from $1,654",
 "meta description is 216 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
@@ -215504,10 +215528,10 @@
 ]
 },
 "zosi-camera-installation-prices-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 250,
 "first": [
-"rendered word count 3,559 (required 12,000-25,000)",
+"rendered word count 3,563 (required 12,000-25,000)",
 "title is 69 chars (max 60): ZOSI Camera Installation Prices Ulster County | 4 Cameras from $1,850",
 "meta description is 215 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
@@ -215576,10 +215600,10 @@
 ]
 },
 "zosi-camera-installation-prices-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-08",
 "fails": 250,
 "first": [
-"rendered word count 3,559 (required 12,000-25,000)",
+"rendered word count 3,563 (required 12,000-25,000)",
 "title is 74 chars (max 60): ZOSI Camera Installation Prices Westchester County | 4 Cameras from $1,646",
 "meta description is 220 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
