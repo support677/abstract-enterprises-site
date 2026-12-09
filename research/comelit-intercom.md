@@ -1136,3 +1136,51 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
 - https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-ulster-county
 - https://www.abstractenterprisessecuritysystems.com/intercom-repair-hudson-valley
+
+## Sullivan, Sullivan County — /comelit-intercom-sullivan-county (factory research, 2026-12-09)
+
+- A search result for Sullivan Locksmith Services lists Comelit among video-intercom brands it stocks and services, but its address is 229 Sullivan Street in Manhattan—not Sullivan County. It does not establish local Sullivan County service. — https://sullivanlocksmithservices.com/products
+- A New York security company describes itself as a Comelit installer serving NYC and beyond, but the result does not specifically identify Sullivan County. — https://adrny.com/brands/comelit-intercoms/
+- A Hudson Valley service page names Sullivan County among the counties in its regional coverage, but the result does not provide Sullivan-specific building, wiring, or entry-system evidence. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- The search results did not establish Sullivan County-specific building types, Comelit installations, entry or wiring conditions, or local businesses and blocks where this service matters. — EMPTY
+- No relevant Sullivan County HPD violations, 311 complaints, DOB permits, or LPC rules were found. The results did not establish that those New York City datasets or agencies apply to Sullivan County. — EMPTY
+- No relevant local news or Reddit threads about Comelit intercoms in Sullivan County were found. — EMPTY
+- No Sullivan County-specific Yelp complaints or praise about Comelit or comparable intercom services were found. — EMPTY
+- Google People Also Ask, People Also Search For, related searches, Bing, DuckDuckGo, AnswerThePublic-style questions, Quora, and other requested platform results were not available in the search results gathered. — EMPTY
+
+### Questions people ask — Comelit Intercom in Sullivan
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — Comelit Intercom in Sullivan
+
+- EMPTY — No Google AI Overview claims or cited sources were available in the gathered results.
+
+Sources:
+- https://sullivanlocksmithservices.com/products
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-suffolk-county-new-york
+- https://adrny.com/brands/comelit-intercoms/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/comelit-intercom-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-ulster-county-ny
+- https://sos.city/zh-tw/place/us-in-sullivan-county
+- https://www.abstractenterprisessecuritysystems.com/comelit-intercom-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/comelit-intercom-ulster-county
+- https://vertexsecurity.com/intercom-systems/suffolk-county/
+- https://www.abstractenterprisessecuritysystems.com/comelit-intercom-long-island
+- https://www.totalsecurityny.com/intercom-systems/comelit-intercom-installations/
+- https://www.abstractenterprisessecuritysystems.com/comelit-intercom-westchester-county
+- https://securitycamerany.com/intercom-brands/comelit/

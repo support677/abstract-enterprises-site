@@ -12,7 +12,7 @@ TODO | brivo-access-control-sullivan-county | Brivo Access Control | Sullivan | 
 TODO | burglar-alarm-installation-sullivan-county | Burglar Alarm Installation | Sullivan | up /burglar-alarm-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | butterflymx-installation-sullivan-county | ButterflyMX Installation | Sullivan | up /butterflymx-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | cat6-repair-sullivan-county | Cat6 Repair | Sullivan | up /cat6-repair-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-09T12:28Z factory | comelit-intercom-sullivan-county | Comelit Intercom | Sullivan | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | comelit-intercom-sullivan-county | Comelit Intercom | Sullivan | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-09T12:28Z factory | condo-security-systems-sullivan-county | Condo Security Systems | Sullivan | up /condo-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-09T12:28Z factory | doorbird-intercom-sullivan-county | DoorBird Intercom | Sullivan | up /doorbird-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | elevator-access-control-installation-sullivan-county | Elevator Access Control Installation | Sullivan | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -650,7 +650,7 @@ REBUILD | security-camera-repair-windsor-terrace-brooklyn-ny | Security Camera R
 REBUILD | security-camera-repair-wingate-brooklyn-ny | Security Camera Repair | Wingate, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-wyckoff-heights-brooklyn-ny | Security Camera Repair | Wyckoff Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 # Anwar Nov 11 2026: rebuild every Brooklyn door buzzer repair neighborhood page with keywords/door-buzzer-repair.md (list + neighborhood as geo modifier).
-BUILDING 2026-12-09T12:28Z factory REBUILD | door-buzzer-repair-bath-beach-brooklyn-ny | Door Buzzer Repair | Bath Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-bath-beach-brooklyn-ny | Door Buzzer Repair | Bath Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-09T12:28Z factory REBUILD | door-buzzer-repair-borough-park-brooklyn-ny | Door Buzzer Repair | Borough Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-09T12:28Z factory REBUILD | door-buzzer-repair-cadman-plaza-brooklyn-ny | Door Buzzer Repair | Cadman Plaza, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-09T12:28Z factory REBUILD | door-buzzer-repair-canarsie-brooklyn-ny | Door Buzzer Repair | Canarsie, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -863,7 +863,7 @@ LIVE | akuvox-intercom-long-island | Akuvox Intercom | Long Island hub | up / | 
 LIVE | akuvox-intercom-hudson-valley | Akuvox Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | akuvox-intercom-nassau-county | Akuvox Intercom | Nassau | up /akuvox-intercom-long-island | (516) 346-5778 | GBP Brooklyn
 BUILDING 2026-12-09T12:28Z factory | akuvox-intercom-suffolk-county | Akuvox Intercom | Suffolk | up /akuvox-intercom-long-island | (631) 407-2884 | GBP Brooklyn
-BUILDING 2026-12-09T12:28Z factory | akuvox-intercom-westchester-county | Akuvox Intercom | Westchester | up /akuvox-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
+TODO | akuvox-intercom-westchester-county | Akuvox Intercom | Westchester | up /akuvox-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
 BUILDING 2026-12-09T12:28Z factory | akuvox-intercom-rockland-county | Akuvox Intercom | Rockland | up /akuvox-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | akuvox-intercom-orange-county | Akuvox Intercom | Orange | up /akuvox-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | akuvox-intercom-putnam-county | Akuvox Intercom | Putnam | up /akuvox-intercom-hudson-valley | (845) 640-3835 | GBP Bronx

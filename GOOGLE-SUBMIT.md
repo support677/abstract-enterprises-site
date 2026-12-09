@@ -4014,3 +4014,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-08 | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-sullivan-county | QUEUED
 2026-12-08 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-sullivan-county | QUEUED
 2026-12-08 | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-sullivan-county | QUEUED
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-sullivan-county | QUEUED
