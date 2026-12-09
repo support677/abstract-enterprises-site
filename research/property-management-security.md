@@ -1380,3 +1380,55 @@ Not rendered at 390px in this run (no browser in build env); layout uses only th
 
 ### Back-links needed (main run)
 All 14 live PM siblings + HV hub (flip any Ulster FLIP comment to /property-management-security-ulster-county), parallel Dutchess page; one contextual link back from /condo-security-systems-ulster-county and optionally /intercom-installation-ulster-county-ny and /door-buzzer-repair-ulster-county-new-york.
+
+## Sullivan, Sullivan County — /property-management-security-sullivan-county (factory research, 2026-12-09)
+
+- **Geography/date limitation:** The available search results concern both the Town of Sullivan in Madison County and Sullivan County, New York. They do not establish that the Town of Sullivan is in Sullivan County. The requested date, December 9, 2026, is later than the current date available to me, so I can’t verify findings as of that date.
+- A local security-provider page describes multifamily security needs in Sullivan County, including apartment buildings, condominiums, and multi-unit communities, and lists access control, video intercoms, resident directories, remote access, vehicle access, and elevator control. This is a provider’s marketing description, not independent evidence of local installations — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-sullivan-county
+- The same provider describes storefronts with apartments above as a situation where separate shop and residential entry needs may matter. This is a provider’s description, not a verified inventory of local building types — https://www.abstractenterprisessecuritysystems.com/comelit-intercom-sullivan-county
+- The provider says some buildings use two-wire intercom wiring, but the available result does not verify how common that wiring is in Sullivan County — https://www.abstractenterprisessecuritysystems.com/comelit-intercom-sullivan-county
+- The Town of Sullivan, NY, lists a Building, Planning, and Zoning office and a Code Enforcement Officer. This is the Town of Sullivan in Chittenango, not evidence about Sullivan County — https://www.townofsullivanny.gov/217/Building-Planning-and-Zoning
+- The Town of Sullivan’s permit page provides building-permit information; it does not establish countywide permit requirements or identify security-system permits — https://www.townofsullivanny.gov/218/Building-Permits
+- A Town of Sullivan local law describes code enforcement and building-permit review for work subject to the state Uniform Code or Energy Code. The available result does not say whether a particular security installation requires a permit — https://www.townofsullivanny.gov/DocumentCenter/View/472/Local-Law-B-2025-Updating-Code-Enforcement-Program
+- **HPD violations, 311 complaints, DOB permits, and LPC rules:** EMPTY. The available results do not establish these as applicable Sullivan County datasets or provide relevant records.
+- **Local news, Reddit, Quora, Yelp, and other social/search-platform findings:** EMPTY. No relevant threads, questions, reviews, or news findings were available in the gathered results.
+- **Google/Bing/DuckDuckGo questions, related searches, and AnswerThePublic-style fan-out:** EMPTY. Search-result evidence for these specific question features was not available.
+- **Local businesses and blocks where service matters:** EMPTY. The available results do not verify specific properties, blocks, or independent local businesses needing this service.
+- **Costs:** A provider page says there is no universal per-unit access-control cost and that per-door planning figures vary widely; no Sullivan County-specific price was verified — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-sullivan-county
+
+### Questions people ask — Property Management Security in Sullivan
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — Property Management Security in Sullivan
+
+- EMPTY — No Google AI Overview text or cited source was available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/comelit-intercom-sullivan-county
+- https://www.townofsullivanny.gov/217/Building-Planning-and-Zoning
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-sullivan-county
+- https://www.binghamton-ny.gov/government/departments/building-construction-code-enforcement
+- https://www.townofsullivanny.gov/DocumentCenter/View/400/Why-Apply-for-a-Building-Permit_
+- https://211midyork.org/detail.php?id=85916108
+- https://www.sullivanny.gov/sites/default/files/departments/BOL/Directory/2026%20county%20directory_a.pdf
+- https://www.sullivanny.gov/departments
+- https://www.townofsullivanny.gov/DocumentCenter/View/472/Local-Law-B-2025-Updating-Code-Enforcement-Program
+- https://www.townofsullivanny.gov/218/Building-Permits
+- https://www.sullivanny.gov/Departments/PublicWorks
+- https://www.sullivanny.gov/Departments/Legislature/County-Code
+- https://www.cityofnewburgh-ny.gov/DocumentCenter/View/141/What-is-Code-Enforcement-PDF
+- https://www.sullivanny.gov/Departments/PlanningEnvironmental/AboutPlanning
+- https://www.townofsullivanny.gov/m/directory/department?did=16
