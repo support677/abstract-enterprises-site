@@ -847,3 +847,41 @@ Prices used: Level 1 from $2,295 per elevator car, Level 2 (biometrics) from $3,
 - Our Ellenville building is far from most service companies. What can our own staff handle without waiting for a technician?
 - What signage and instructions should riders see so they know how to use the elevator reader?
 (No other headings on the page end in "?".)
+
+## Sullivan, Sullivan County — /elevator-access-control-installation-sullivan-county (factory research, 2026-12-09)
+
+- Sullivan County is not a single city: building and code matters can vary by town and village. A local service page should identify the specific municipality before making permit or historic-review claims. Source: https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-sullivan-county
+- The New York State Department of Labor’s Industry Inspection Bureau lists Sullivan among counties in its Binghamton District and describes elevator inspections and plan review for elevators in factory and mercantile establishments. This is elevator regulation context, not evidence of a local access-control permit requirement. Source: https://dol.ny.gov/industry-inspection-bureau
+- Sullivan County public records state that the County Division of Public Works operates passenger elevators in various county buildings. The record does not identify access-control systems or specific buildings. Source: https://sullivancountyny.legistar.com/View.ashx?M=PA&ID=1114887&GUID=A1B22D32-7C55-48CB-BDED-AC986A580DC0
+- A local apartment-security provider describes multifamily buildings, condominiums, and multi-unit communities as potential settings for elevator control, video intercoms, readers, and remote access. This is a provider’s service description, not a verified inventory of Sullivan County installations. Source: https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-sullivan-county
+- Elevator-floor access integration is coordinated work: the access-control installer connects to contacts supplied by the elevator contractor, while work inside the elevator controller is handled by the elevator contractor. Source: https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-nyc
+- A Sullivan County intercom provider describes low-voltage elevator intercom station wiring as separate from elevator-controller work and emergency-phone requirements, which remain with the elevator contractor and building engineer. Source: https://www.abstractenterprisessecuritysystems.com/2n-intercom-sullivan-county
+- A local provider states that New York does not require an electrical permit for certain wiring below 50 volts used for signaling, communication, alarm, and data, with life-safety systems excepted; it also notes that new outlets and circuits remain electrical work. Verify applicability with the relevant municipality and project professionals before publishing this as job-specific guidance. Source: https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-sullivan-county
+- EMPTY — Sullivan-specific HPD violations, 311 complaints, DOB permits, or LPC rules relevant to elevator access control were not found in the available search results.
+- EMPTY — Sullivan-specific local news, Reddit threads, Quora questions, Yelp reviews, and business/block-level evidence about elevator access-control installation were not found in the available search results.
+- EMPTY — Google People Also Ask, People Also Search For, related searches, Bing and DuckDuckGo question results, and AnswerThePublic-style results were not captured in the available search results.
+
+### Questions people ask — Elevator Access Control Installation in Sullivan
+
+EMPTY — No real PAA, PASF, related-search, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured in the available search results.
+
+### AI Overview — Elevator Access Control Installation in Sullivan
+
+EMPTY — No Google AI Overview result or its cited sources were captured for either requested query.
+
+Sources:
+- https://dol.ny.gov/industry-inspection-bureau
+- https://nwliftsny.com/home-elevators-dutchess-putnam-ny/
+- https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-hudson-valley
+- https://www.bbb.org/us/ny/munnsville/category/stair-lift
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-sullivan-county
+- https://nwliftsny.com/home-elevators-ulster-sullivan-ny/
+- https://www.bbb.org/us/ny/keuka-park/category/home-elevator
+- https://www.bbb.org/us/ny/category/home-elevator
+- https://sullivancountyny.legistar.com/View.ashx?M=PA&ID=1114887&GUID=A1B22D32-7C55-48CB-BDED-AC986A580DC0
+- https://www.bbb.org/us/ny/munnsville/category/home-elevator
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-nyc
+- https://www.abstractenterprisessecuritysystems.com/2n-intercom-sullivan-county
+- https://www.abstractenterprisessecuritysystems.com/2n-intercom-rockland-county
+- https://www.bbb.org/us/ny/fair-haven/category/home-elevator
+- https://www.bbb.org/us/ny/oaks-corners/category/home-elevator

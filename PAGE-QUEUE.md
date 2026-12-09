@@ -15,7 +15,7 @@ TODO | cat6-repair-sullivan-county | Cat6 Repair | Sullivan | up /cat6-repair-hu
 LIVE | comelit-intercom-sullivan-county | Comelit Intercom | Sullivan | up /comelit-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | condo-security-systems-sullivan-county | Condo Security Systems | Sullivan | up /condo-security-systems-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | doorbird-intercom-sullivan-county | DoorBird Intercom | Sullivan | up /doorbird-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-09T15:45Z factory | elevator-access-control-installation-sullivan-county | Elevator Access Control Installation | Sullivan | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | elevator-access-control-installation-sullivan-county | Elevator Access Control Installation | Sullivan | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | fiber-optic-installation-sullivan-county | Fiber Optic Installation | Sullivan | up /fiber-optic-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | home-automation-installation-sullivan-county | Home Automation Installation | Sullivan | up /home-automation-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | home-security-system-installation-sullivan-county | Home Security System Installation | Sullivan | up /home-security-system-installation-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -653,7 +653,7 @@ REBUILD | security-camera-repair-wyckoff-heights-brooklyn-ny | Security Camera R
 REBUILD | door-buzzer-repair-bath-beach-brooklyn-ny | Door Buzzer Repair | Bath Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-borough-park-brooklyn-ny | Door Buzzer Repair | Borough Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-cadman-plaza-brooklyn-ny | Door Buzzer Repair | Cadman Plaza, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-09T15:45Z factory REBUILD | door-buzzer-repair-canarsie-brooklyn-ny | Door Buzzer Repair | Canarsie, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-canarsie-brooklyn-ny | Door Buzzer Repair | Canarsie, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-09T15:45Z factory REBUILD | door-buzzer-repair-city-line-brooklyn-ny | Door Buzzer Repair | City Line, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-clinton-hill-brooklyn-ny | Door Buzzer Repair | Clinton Hill, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-columbia-street-waterfront-brooklyn-ny | Door Buzzer Repair | Columbia Street Waterfront, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
