@@ -247,3 +247,4 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-08 | Structured Cabling Installation Manhattan NY | https://gamma.app/docs/kd69snxztlaph7p (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-manhattan
 2026-12-08 | Structured Cabling Installation Nassau County NY | https://gamma.app/docs/r54ggeqkusxik3w (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-nassau-county
 2026-12-08 | Structured Cabling Installation Orange County NY | https://gamma.app/docs/n6v3gql84rs947x (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-orange-county
+2026-12-08 | Structured Cabling Installation Putnam County NY | https://gamma.app/docs/n12vxz0395o7qip (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-putnam-county
