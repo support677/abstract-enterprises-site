@@ -125,3 +125,92 @@ Sources:
 - https://business.google.com/v/_/AKsrIN1Gx6454Lc9LNmrVQNefSF5BUfBzh_acptIkjgkH6j9DHEJGQuRL3Y/118b/_
 - https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-bronx
 - https://www.uasecurity.com/security-camera-systems.htm
+
+## Queens, Queens — /cctv-repair-queens (factory research, 2026-12-09)
+
+- A Queens-focused CCTV repair provider advertises troubleshooting for camera outages, connectivity problems, image distortion, and recording failures. — https://queenssecuritysystems.com/cctv-security-cameras
+- A Queens Village provider advertises CCTV installation, maintenance, and repair for residential and commercial systems. — https://www.3aservices.net/professional-installation-services/cctv
+- A Queens service page lists two-family homes, apartment buildings, retail stores, offices, warehouses, restaurants, medical offices, and commercial properties as camera-system settings. — https://www.uasecurity.com/security-camera-system-installation-queens-new-york.htm
+- A Queens-area provider advertises repair and troubleshooting for apartment buildings, homes, storefronts, offices, warehouses, and managed properties. — https://www.uasecurity.com/security-camera-systems-queens-new-york.htm
+- A Queens repair page advertises a $250 diagnostic service call, payable after the visit. This is one provider’s published price, not a verified market-wide rate. — https://www.imperasecurity.com/security-camera-repair-queens
+- A citywide repair page says its technicians coordinate access with property owners, managing agents, supers, co-op and condo boards, and businesses, including access to recorders, network rooms, and camera locations. — https://www.imperasecurity.com/security-camera-repair
+- A Queens installation page identifies storefront coverage needs such as registers, entrances, stockrooms, and back doors in Flushing, Astoria, and Elmhurst, and along Jamaica Avenue. — https://www.uasecurity.com/security-camera-system-installation-queens-new-york.htm
+- A Queens-focused provider names Roosevelt Avenue, Jamaica Avenue, Northern Boulevard, and Steinway Street as commercial corridors where businesses use surveillance cameras. This is a provider’s claim, not independent evidence of local camera prevalence. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens-ny
+- A Queens repair-pricing page advertises pricing for camera, DVR, NVR, and wiring repairs, but the available search result does not provide enough detail to verify individual repair prices. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- HPD violations, 311 complaints, DOB permits, and LPC rules specifically bearing on CCTV repair in Queens: EMPTY.
+- Local news or Reddit threads about CCTV repair in Queens: EMPTY. A provider page claims Reddit recommendations, but the search result does not establish that claim with identifiable threads. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- Yelp complaints or praise about nearby CCTV repair services: EMPTY.
+- Google, Bing, and DuckDuckGo question results, including People Also Ask, related searches, and AnswerThePublic-style results: EMPTY.
+- Quora questions about CCTV repair in Queens: EMPTY.
+
+### Questions people ask — CCTV Repair in Queens
+
+- EMPTY — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+
+### AI Overview — CCTV Repair in Queens
+
+- EMPTY
+
+Sources:
+- https://www.imperasecurity.com/security-camera-repair-queens
+- https://www.3aservices.net/professional-installation-services/cctv
+- https://queenssecuritysystems.com/cctv-security-cameras
+- https://www.uasecurity.com/security-camera-system-installation-queens-new-york.htm
+- https://www.imperasecurity.com/security-camera-repair
+- https://www.uasecurity.com/security-camera-systems-queens-new-york.htm
+- https://www.uasecurity.com/security-camera-systems.htm
+- https://www.sabreintegrated.com/security-cameras/nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens-ny
+- https://www.homeadvisor.com/tloc/Queens-NY/Surveillance-Cameras-Install-or-Repair/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- https://security-systems.nyc/service/security-camera-repair/
+- https://adrny.com/locations/queens-security-systems/
+- https://www.abstractenterprisessecuritysystems.com/
+
+## Long Island hub, Long Island — /cctv-repair-long-island (factory research, 2026-12-09)
+
+- Search results identify CCTV repair providers serving **Long Island, New York**, but do not establish “Long Island hub” as a distinct locality. Treat that phrase as unverified rather than a neighborhood or municipality. — https://www.callthecameraguy.com/
+- A Long Island electronics repair business advertises component-level service for DVRs, NVRs, PTZ dome cameras, and IP surveillance cameras. — https://www.pagetvcctv.com/
+- A Long Island repair-service page lists wired-system issues including coax/BNC and Cat6/Ethernet wiring, cable re-pulls, flickering images, vandalized cameras, lightning damage, IP conflicts, and recorders that fail to detect cameras or record footage. These are provider claims, not independently verified local incident data. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- A Long Island security provider describes troubleshooting cameras, recorders, cabling, credentials, and system connectivity, as well as CCTV and access-control support. — https://avmsecuritysystems.com/
+- A Long Island installation page mentions repair and maintenance of existing systems, DVR upgrades, hard-drive replacement, recording-schedule resets, and firmware updates. — https://www.abstractenterprisessecuritysystems.com/cctv-installation-long-island
+- Search results did not provide verifiable Long Island hub-specific building types, business blocks, HPD violations, 311 complaints, DOB permits, LPC rules, local news, or Reddit reports relevant to CCTV repair. — EMPTY
+- Search results did not establish local Yelp complaints or praise about CCTV repair businesses. — EMPTY
+
+### Questions people ask — CCTV Repair in Long Island hub
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — CCTV Repair in Long Island hub
+
+- EMPTY — No Google AI Overview text or cited sources were available in the gathered results.
+
+Sources:
+- https://www.callthecameraguy.com/
+- https://www.pagetvcctv.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://avmsecuritysystems.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nassau-county-ny
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-long-island-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://www.sabreintegrated.com/security-cameras/long-island
+- http://www.longislandnysecuritysystem.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+- https://lockcity.nyc/security-cameras-cctv/
+- https://centraltechli.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan-beach-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/annke-camera-installation-long-island

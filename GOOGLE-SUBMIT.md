@@ -4028,3 +4028,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-sullivan-county | QUEUED
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-queens | QUEUED
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/property-management-security-sullivan-county | QUEUED
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-long-island | QUEUED
