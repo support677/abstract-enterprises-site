@@ -158,3 +158,33 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
 - https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-bronx
 - https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+
+## Queens, Queens — /blink-camera-repair-queens (factory research, 2026-12-09)
+
+**Scope note:** "Queens, Queens" is the whole borough. Searches run Dec 9 2026 (WebSearch + WebFetch). Google People Also Ask / PASF, Bing, DuckDuckGo panels and AI Overview are not visible to the search tool and are marked EMPTY. Nothing was invented.
+
+- Sync Module XR: up to 10 Blink devices; Extended Range uses Blink's 900 MHz network, Outdoor 4 only, US and Canada only, up to 2 XRs per account on Extended Range; does not act as a Wi-Fi extender; microSD local storage up to 256 GB (exFAT recommended, FAT32, FAT); powered by USB-C from a 5V 1A USB-A adapter; Sync Module not required for Wired Floodlight, Video Doorbell or Mini — https://support.blinkforhome.com/en_US/sync-module-xr-faq
+- Cold and batteries (general, not Blink-specific): battery chemistry slows as temperature falls; at 32°F charge retention drops; between 14°F and -5°F many batteries enter a protective mode; below -5°F a battery may shut down until it warms (Techlicious, Feb 21 2025) — https://www.techlicious.com/tip/why-your-video-doorbell-may-stop-working-in-the-cold-and-how-to-fix-it/
+- Blink Outdoor 4 operating range -4 to 113°F, lithium AA recommended (already in silo research) — https://support.blinkforhome.com/en_US/outdoor4-camera-tech-specs
+- Southeast Queens heat-wave outage, June 23 2025: over 6,200 customers still out after 1,600+ restored, in Bellaire, Bellerose, Cambria Heights, Floral Park, Glen Oaks, Hollis, Holliswood, Jamaica, Jamaica Hills, Laurelton, Queens Village, Springfield Gardens, St. Albans and South Jamaica; area of about 166,000 customers; voltage cut 8 percent — https://www.coned.com/en/about-us/media-center/news/2025/06-23/coned-restoring-power-in-queens-due-to-heatwave ; https://qns.com/2025/06/power-southeast-queens-con-edison/
+- Northern Queens, July 2 2026: Con Edison asked about 127,000 customers in Auburndale, Bayside, Bay Terrace, Beechurst, College Point, Flushing, Douglaston, Douglaston Manor, Little Neck, Linden Hill, Murray Hill, Queensborough Hill, Whitestone and Willets Point to conserve energy; voltage lowered 8 percent; equipment problems — https://www.coned.com/en/about-us/media-center/news/2026/07-02/con-edison-asks-customers-in-areas-of-northern-queens-to-conserve-energy
+- Feb 7-9 2026 cold snap ("coldest weather in years", subzero wind chills): outages in Flushing, Jamaica and Richmond Hill, restoration expected by 3 p.m. Monday Feb 9 — https://www.cbsnews.com/amp/newyork/news/brooklyn-power-outage-extreme-cold-weather-con-edison
+- Package theft, Queens: homeowner Carlos Mejia (neighborhood not named) said he'd been hit dozens of times; his camera recorded a sneakers theft and the later decoy-package arrest (ABC7, Apr 4 2024) — https://abc7ny.com/porch-pirate-new-york-trap-fake-package/14616063/
+- Ozone Park: home surveillance video showed a young boy sent to take a birthday-gift package from a porch (ABC7, May 13 2019) — https://abc7ny.com/child-porch-pirate-caught-on-camera-in-queens/5298023/
+- Belle Harbor, Beach 139th St: thief looked straight into a surveillance camera before taking a package from a stoop; owner's camera covered two houses down (CBS New York, Dec 6 2017) — https://www.cbsnews.com/amp/newyork/news/queens-package-thief
+- Queens building stock: one-family 150,594 lots and two-family 96,359 lots, about 76% of 324,444 lots (NYC PLUTO, existing research pack) — https://data.cityofnewyork.us/resource/64uk-42ks.json
+- Reddit threads on Blink repair in Queens: EMPTY
+- Yelp reviews for Blink repair in Queens: EMPTY
+
+### Questions people ask — Blink Camera Repair in Queens
+
+- PAA / PASF / Bing / DuckDuckGo / AnswerThePublic: EMPTY (not visible in build env)
+- Why does my Blink camera stop working in cold weather? — Techlicious, Blink battery guide — https://www.techlicious.com/tip/why-your-video-doorbell-may-stop-working-in-the-cold-and-how-to-fix-it/
+- Do I need a Sync Module for a Blink doorbell, floodlight or Mini? — Blink Sync Module XR FAQ — https://support.blinkforhome.com/en_US/sync-module-xr-faq
+- Does the Sync Module XR extend my Wi-Fi? — Blink Sync Module XR FAQ — https://support.blinkforhome.com/en_US/sync-module-xr-faq
+- Why did my Blink system go offline after a power outage? — Blink Sync Module troubleshooting — https://support.blinkforhome.com/en_US/how-to-reconfigure-your-sync-module
+- Blink camera cold weather problems — search result title (scos.co.uk) — https://scos.co.uk/troubleshooting/blink/blink-cold-weather-problems
+
+### AI Overview — Blink Camera Repair in Queens
+
+- EMPTY — no AI Overview output visible in the build environment.

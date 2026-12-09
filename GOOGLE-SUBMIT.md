@@ -4024,3 +4024,6 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-bronx | QUEUED
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-sullivan-county | QUEUED
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-brooklyn | QUEUED
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-westchester-county | QUEUED
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-sullivan-county | QUEUED
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-queens | QUEUED

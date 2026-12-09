@@ -689,3 +689,30 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-suffolk-county
 - https://www.abstractenterprisessecuritysystems.com/intercom-pricing
 - https://www.abstractenterprisessecuritysystems.com/intercom-repair-nassau-county
+
+## Sullivan, Sullivan County — /doorbird-intercom-sullivan-county (factory research, 2026-12-09)
+
+- Seasonal housing: 17,018 housing units in Sullivan County were vacant "for seasonal, recreational, or occasional use" in 2020, about 33.4% of 50,966 units (14,240, about 28.9%, in 2010). Towns with the most seasonal units in 2020: Fallsburg 3,656; Bethel 2,468; Thompson 2,138; Liberty 1,379; Rockland 1,215; Mamakating 1,144 (the narrative text gives a conflicting 22,204; table figure used) — https://www.sullivanny.gov/sites/default/files/departments/Planning/8.19.2026%20-%20Housing%20Section.pdf
+- 2008 Second Home Owner Study (county planning): primary homes mostly New York City (Queens, Brooklyn, Manhattan, Staten Island, Bronx listed, plus Long Island, New Jersey, Florida); days of use per year 120+ (28.2%), 60-119 (34.7%), 15-59 (29.1%), 14 or fewer (8.0%); 58.4% arrive Friday, 60.4% leave Sunday; 58.7% rated cell phone service "Poor" or "Needs Improvement", the top concern — https://sullivanny.gov/sites/default/files/departments/DPEM/Resources/secondhomeownerstudysynopsis.pdf
+- Broadband: $29.9 million ConnectALL Municipal Infrastructure Program project, 253 miles of fiber plus tower expansion (county has 11 existing towers), more than 22,000 homes and businesses in "rural and mountainous terrain"; Archtop Fiber is the provider, county owns the infrastructure; groundbreaking announced June 12, 2025 — https://www.governor.ny.gov/news/governor-hochul-announces-groundbreaking-299-million-sullivan-county-broadband-project-connect
+- WAMC/Radio Catskill, Sept 28 2026: first customers connected in Liberty in May 2026; more than 210 miles of conduit installed; vibratory plow laying conduit 24-30 inches underground in Bethel; ground conditions forced more poles than planned; frozen ground made restoration messier; Archtop aims to finish by December 2026, county extension to June 2027; coverage check at connectsullivan.com — https://www.wamc.org/news/2026-09-28/completely-transformational-inside-sullivan-countys-high-speed-internet-buildout
+- Short-term rentals: since a March 2021 update to the county Hotel and Motel Room Occupancy Tax Law, all short-term rentals must register with the county and file quarterly even when no tax is owed; room tax 5% (2021) — https://riverreporter.com/stories/short-term-rentals-encouraged-to-register,45350
+- Town rules (River Reporter, Mar 1 2023): Highland adopted STR rules in 2021 (special use permit, fire safety inspection, property management plan, "24-hour turnaround on fixing any issues"); Cochecton consultant draft wanted a local contact able to "respond within an hour"; Bethel drafting rules in early 2023 — https://riverreporter.com/stories/short-term-rental-roundup,85637
+- Bungalow colonies: owners control their own bungalow but belong to a cooperative that shares land and amenities; season Memorial Day to Labor Day; bungalows strictly seasonal, not livable year-round; colonies named include Buffalo Colony (Woodbourne, 105 acres, co-op board) and Spring Glen Woods (21 units), Lake Huntington Summer Community — https://www.brickunderground.com/blog/2015/05/everything_you_need_to_know_about_the_catskills_bungalow_community.md
+- Monticello: Strong Building, 418 and 430 Broadway, owned by Sullivan County Land Bank, restoration into 16 affordable apartments plus 9,925 sq ft of retail, in the Monticello Broadway Historic District; vacant for decades — https://rupco.org/?p=8200
+- DoorBird FAQ 184 (confirmed Dec 9 2026): DoorBird recommends network cable for stability and push-notification timing; D10x/D11x/D20x/D30x/A106x/A108x/A11x have Wi-Fi, D21x/D22x cable only; A1072 carries network and PoE over two bell wires up to 80 m, receiver needs space behind the unit or a small outdoor housing; startup tones 3 = no network, 2 = no internet, 1 = connected; no manual static IP, use DHCP reservation; device needs internet to *.doorbird.net ports 80/443 — https://www.doorbird.com/en/faq-single?faq=184
+- doorbird.com/series-comparison: fetch blocked Dec 9 (permission timeout); series facts used from the Dec 4 silo research above.
+- Local news / Reddit about DoorBird specifically in Sullivan County: EMPTY. Contractors: none checked beyond the 2N background file.
+
+### Questions people ask — DoorBird Intercom in Sullivan
+
+- Google PAA for "DoorBird Sullivan County": EMPTY (not accessible).
+- Search themes found: "does DoorBird work without internet" (iobroker forum thread "Was kann DoorBird ohne Internet-Zugang", DoorBird FAQ 184) — https://forum.iobroker.net/topic/84557/was-kann-doorbird-ohne-internet-zugang
+- "Video doorbell / camera at a second home with satellite or 5G internet", Starlink standby mode when away — https://5gstore.com/blog/2026/01/22/starlink-standby-mode/ ; https://www.satelliteinternet.com/resources/how-to-secure-your-rural-property-with-satellite-and-5g-internet/
+- "Smart intercom / keypad for Airbnb guest self check-in" — https://www.guesty.com/blog/airbnb-self-check-in-buzzer-options/ ; DoorBird residential solutions page https://www.doorbird.com/en/solutions-residential
+- Reddit r/Catskills or r/SullivanCounty threads on DoorBird: EMPTY.
+
+### AI Overview — DoorBird Intercom in Sullivan
+
+- Google AI Overview for "DoorBird Sullivan County": EMPTY (not accessible in build env).
+- General AI-answer claims seen in search snippets: smart video doorbells "need Wi-Fi"; DoorBird "works with any internet" — corrected by DoorBird FAQ 184 (cable recommended; D21x/D22x have no Wi-Fi; cloud needs internet to *.doorbird.net).

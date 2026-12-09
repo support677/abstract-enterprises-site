@@ -906,3 +906,30 @@ Sources:
 - HCR: more than 9,000 affordable homes created or preserved in the Hudson Valley under Hochul, incl. 1,000+ in Dutchess; $147M affordable development starting construction in Poughkeepsie — https://hcr.ny.gov/news/governor-hochul-announces-construction-starting-147-million-affordable-development
 - HCR 2025 9% RFP awards: Ridgeview Apartments, Town of Crawford (Orange County), 42 units — https://hcr.ny.gov/multifamily-finance-2025-9-rfp-project-awards
 - Own-site prices (intercom-installation-hudson-valley-ny, read 2026-12-05): residential $500–$2,500; multi-unit building $1,200–$5,000; commercial / IP system $2,500–$8,000+; $250 book & pay service call (parts and labor quoted after inspection). START_PRICES akuvox-intercom = $250.
+
+## Westchester, Westchester — /akuvox-intercom-westchester-county (factory research, 2026-12-09)
+
+- Sadore Lane Gardens in Yonkers is described as the largest co-op in Westchester: 778 units in five buildings, no doormen. Shareholders reported intercom glitches; the intercom company opened the panel and found an unauthorized Amazon Key for Business box wired inside; a similar box turned up at 270 North Broadway, Yonkers (same managing agent). Service agreements had been signed "by somebody with no authority to sign such a contract" (David Amster, Prime Locations). Published Feb 17 2022 — https://www.habitatmag.com/Publication-Content/Building-Operations/2022/2022-February/Westchester-s-Biggest-Co-op-Tackles-a-Security-Breach
+- Habitat (Feb 26 2024): State Multiple Dwelling Law — buildings built/converted after 1968 with 8+ units need a two-way voice intercom; courts have found failing to maintain an intercom breaches the warranty of habitability (state law). Article is about a Manhattan co-op; Westchester not mentioned — https://habitatmag.com/Publication-Content/Building-Operations/2024/February-2024/A-Working-Intercom-Isn-t-an-Amenity.-It-s-Required-by-Law
+- Westchester County consumer protection page lists 42 local building departments (Mamaroneck Town and Village separate; Ossining Town/Village one entry); permits are handled locally, page does not say so directly — https://consumer.westchestercountyny.gov/local-building-dept-contacts
+- Akuvox E16 / E16C: 5" IPS 1280x720, 2 MP WDR camera, visible-light face recognition with anti-spoofing (photo/video), 20,000 faces, 13.56 MHz + NFC, Bluetooth, PoE 802.3af or 12 V DC, IP65, wall-mounted — https://au.akuvox.com/productsDispParameter?pid=39
+- Akuvox R20B: compact SIP video door phone for villas, houses and apartment buildings, up to 5 call buttons with name plate, 2 MP camera with automatic lighting, 110° horizontal view, 13.56 MHz & 125 kHz card reader, PoE 802.3af or 12 V DC, IP65, flush or wall mount, "certified for outdoor usage" — https://au.akuvox.com/productsDispParameter?pid=35
+- Akuvox C313 (C313S specs): 7" capacitive touchscreen 800x480, Wi-Fi 802.11 b/g/n 2.4 GHz, PoE 802.3af or 12 V DC, wall or desktop, US or EU wall box, 1 relay out, 8 I/O, RS485 — https://au.akuvox.com/productsDispParameter?pid=20
+- Akuvox S562: 7" Linux SIP indoor monitor (S562W Wi-Fi; S562W-2 two-wire listed on akuvox.com per silo research) — third-party listing https://www.alloys.com.au/security-and-automation/intercom-systems/ip-audio-and-video/7-SIP-INDOOR-MONITOR(LINUX-VERSION)-AK-S562 ; akuvox.com 2-wire family per silo research above
+- Akuvox X912 and R20A-2: confirmed in silo research above (pid=53; pid=56 / press release aid=18)
+- Local news: News 12 Westchester coverage of Mount Vernon (Randy Daniels Towers) and White Plains buildings concerns elevators, not intercoms; no Westchester intercom-specific news story found — EMPTY for intercom news
+- Reddit r/Westchester intercom threads: EMPTY (none found)
+
+### Questions people ask — Akuvox Intercom in Westchester
+- Can a large co-op tell what is wired inside its intercom panel, and who is allowed to add devices to it? (from the Sadore Lane Gardens story)
+- Does a Westchester building have to have an intercom by law? (MDL 50-a / Habitat)
+- Do I need a village or city building permit to replace an intercom panel in Westchester? (county building-department list)
+- Can Akuvox use face recognition at a co-op entrance with no doorman?
+- How many name buttons can a small Akuvox door station hold?
+- Can an indoor monitor work on Wi-Fi instead of new cable?
+- Can delivery drivers be let in without a stranger's box in the panel?
+- Can one system cover several buildings in a garden co-op?
+- Google PAA / AI Overview for "Akuvox intercom Westchester": EMPTY (not accessible in build env)
+
+### AI Overview — Akuvox Intercom in Westchester
+- EMPTY (no AI Overview text accessible in build env). Generic claims seen in vendor blogs (subscription required, NYC-only rules) are checked against sources above on the page.
