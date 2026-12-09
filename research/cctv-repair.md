@@ -50,3 +50,78 @@
 
 - EMPTY — no Google AI Overview visible in the build environment for "CCTV repair NYC".
 - EMPTY — no Google AI Overview visible for "CCTV repair cost NYC".
+
+## Brooklyn, Brooklyn — /cctv-repair-brooklyn (factory research, 2026-12-09)
+
+- A Brooklyn repair-service page describes troubleshooting for analog CCTV, HD-TVI, HD-CVI, AHD, IP cameras, DVRs/NVRs, remote viewing, video loss, weak images, power problems, and low-voltage wiring. This is a service provider’s description, not independent evidence of local demand — https://www.uasecurity.com/security-camera-system-repair-brooklyn-new-york.htm
+- A Brooklyn service page lists RG59 coax/BNC and Cat6/Ethernet wiring repairs, including cable re-pulls through plaster, conduit, and riser closets. Treat these as provider-claimed service scenarios, not verified building-specific findings — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- A Brooklyn security-camera repair provider advertises service for homes, buildings, and businesses, including CCTV, DVR/NVR, and IP-camera repair — https://www.imperasecurity.com/security-camera-repair-brooklyn
+- A New York City repair provider says it diagnoses analog and IP/PoE cameras, recorders, hard drives, power supplies, network connections, and remote viewing, including systems installed by other contractors — https://www.imperasecurity.com/security-camera-repair
+- A Brooklyn service page claims CCTV repair costs of $150–$1,500 and annual maintenance contracts of $250–$400. These are provider-published figures, not independently verified market averages — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- EMPTY — no verified Brooklyn-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news reports, Reddit threads, or block/business-area evidence was found in the available search results.
+- EMPTY — no Google People Also Ask, People Also Search For/related searches, AnswerThePublic-style results, Bing or DuckDuckGo questions, Quora questions, Yelp complaints or praise, or other platform questions were returned.
+- EMPTY — no Google AI Overview result or cited AI Overview sources were returned.
+
+### Questions people ask — CCTV Repair in Brooklyn
+
+EMPTY — no real questions from the requested search features or platforms were returned.
+
+### AI Overview — CCTV Repair in Brooklyn
+
+EMPTY — no AI Overview showed.
+
+Sources:
+- https://www.uasecurity.com/security-camera-system-repair-brooklyn-new-york.htm
+- https://www.imperasecurity.com/security-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-homecrest-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-east-new-york-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-sea-gate-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-new-utrecht-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-downtown-brooklyn-ny
+- https://www.imperasecurity.com/security-camera-repair
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-starrett-city-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-spring-creek-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-gerritsen-beach-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-clinton-hill-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-marine-park-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-coney-island-brooklyn-ny
+
+## Bronx, Bronx — /cctv-repair-bronx (factory research, 2026-12-09)
+
+- A Bronx repair-service page describes wired CCTV work including RG59 coax and BNC connector repair, Cat6/Ethernet camera wiring, and cable re-pulls through plaster, conduit, or riser closets. This is a provider’s description of its services, not independent evidence about how common each issue is locally — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- A Bronx installation page lists homes, apartments, co-ops, condos, offices, retail stores, restaurants, and mixed-use buildings as CCTV settings. It also describes DVR/NVR repair, wiring, intercoms, and access control — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- A NYC CCTV page describes wired systems using cameras, cable, and an owner-operated recorder, and lists storefronts, walk-ups, co-ops, and offices among its service contexts. It gives a broad repair/troubleshooting range of $150–$800; this is the provider’s published estimate, not an independently verified Bronx market average — https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc
+- A Bronx maintenance page lists a same-day repair visit at $190–$900 and describes issues including a system down, recording failure, or remote-viewing failure. These are provider-published prices and examples — https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-bronx
+- A Bronx repair-pricing page advertises a $150–$2,500 range for security-camera, DVR/NVR, and wiring repair. The search result does not provide enough detail to verify what jobs or parts the range covers — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+- Midwestern Security Services says it provides CCTV repair and upgrades in the Bronx — https://midwesternsecurityservices.com/
+- Atlantic Intercoms advertises surveillance-equipment installation and repair in the Bronx and nearby areas — https://www.atlanticintercomny.com/security-cameras/
+- EMPTY — no verified HPD violation, 311 complaint, DOB permit, or LPC rule specifically bearing on CCTV repair in the Bronx was found in the available search results.
+- EMPTY — no independently verified Bronx local-news report, Reddit thread, Quora question, or Yelp review about CCTV repair was found in the available search results.
+- EMPTY — no Google, Bing, or DuckDuckGo question results, related searches, or AnswerThePublic-style question fan-out were captured. The available results do not establish People Also Ask or People Also Search For entries.
+- EMPTY — no verified local business or block-level evidence beyond the provider listings above was found.
+
+### Questions people ask — CCTV Repair in Bronx
+
+- EMPTY — no real questions from Google PAA/PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were captured in the available search results.
+
+### AI Overview — CCTV Repair in Bronx
+
+- EMPTY — no Google AI Overview was captured for “cctv repair Bronx” or “cctv repair cost Bronx”; therefore no AI Overview claims or cited sources can be reported.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://midwesternsecurityservices.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/affordable-security-cameras-new-york
+- https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://www.uasecurity.com/contact-us.htm
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+- https://www.atlanticintercomny.com/security-cameras/
+- https://business.google.com/v/_/AKsrIN1Gx6454Lc9LNmrVQNefSF5BUfBzh_acptIkjgkH6j9DHEJGQuRL3Y/118b/_
+- https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-bronx
+- https://www.uasecurity.com/security-camera-systems.htm
