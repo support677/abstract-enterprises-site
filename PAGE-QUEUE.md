@@ -86,7 +86,7 @@ TODO | blink-camera-repair-dutchess-county | Blink Camera Repair | Dutchess | up
 TODO | blink-camera-repair-ulster-county | Blink Camera Repair | Ulster | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | blink-camera-repair-sullivan-county | Blink Camera Repair | Sullivan | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | cctv-repair-manhattan | CCTV Repair | Manhattan | up /cctv-repair-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-09T18:15Z factory | cctv-repair-brooklyn | CCTV Repair | Brooklyn | up /cctv-repair-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | cctv-repair-brooklyn | CCTV Repair | Brooklyn | up /cctv-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | cctv-repair-queens | CCTV Repair | Queens | up /cctv-repair-nyc | (347) 434-6392 | GBP Bronx
 LIVE | cctv-repair-bronx | CCTV Repair | Bronx | up /cctv-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | cctv-repair-staten-island | CCTV Repair | Staten Island | up /cctv-repair-nyc | (347) 934-8335 | GBP Brooklyn
