@@ -273,3 +273,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-09 | Smart Home Installation Manhattan | https://gamma.app/docs/qzz7q7cdr5m1eex (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-manhattan
 2026-12-09 | Smart Home Installation Nassau County | https://gamma.app/docs/gtr4ccr2bf4smx5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-nassau-county
 2026-12-09 | Smart Home Installation Orange County | https://gamma.app/docs/2bztvzxz0abgj8t (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-orange-county
+2026-12-09 | Smart Home Installation Bronx | https://gamma.app/docs/xrxfx58xtga1gkp (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-bronx
+2026-12-09 | Smart Home Installation Putnam County | https://gamma.app/docs/w4paqgfkruqgeeo (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-putnam-county
+2026-12-09 | Smart Home Installation Queens | https://gamma.app/docs/mxfyzxhaksog5sh (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-queens
+2026-12-09 | Smart Home Installation Rockland County | https://gamma.app/docs/5c31xir3dngftzm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-rockland-county
+2026-12-09 | Smart Home Installation Staten Island | https://gamma.app/docs/cerjswohgkf067r (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-staten-island
