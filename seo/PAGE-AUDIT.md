@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-09 06:22 UTC)
+# Blueprint audit (2026-12-09 09:16 UTC)
 
-Checked so far: 3,229 of 3,234 service pages (sweep position 2,857).
+Checked so far: 3,229 of 3,234 service pages (sweep position 3,157).
 Pass the full blueprint check: 130. Fail: 3,099.
-Sent back to the factory for a rebuild this run: 20 (sonos-installation-ulster-county, sonos-installation-upper-east-side-manhattan-ny, sonos-installation-upper-west-side-manhattan-ny, sonos-installation-west-brighton-staten-island-ny, sonos-installation-westchester-county, sonos-installation-williamsburg-brooklyn-ny, soundbar-installation-astoria-queens-ny, soundbar-installation-bay-ridge-brooklyn-ny, soundbar-installation-bayside-queens-ny, soundbar-installation-bronx...)
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
