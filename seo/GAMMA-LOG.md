@@ -268,3 +268,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-09 | TV Installation Ulster County NY | https://gamma.app/docs/ukoj9t6hwx4wt4f (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/tv-installation-ulster-county
 2026-12-09 | TV Installation Westchester County NY | https://gamma.app/docs/03xkesn0bdh6g97 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/tv-installation-westchester-county
 2026-12-09 | Smart Home Installation Dutchess County | https://gamma.app/docs/igqnr31k07cf4qc (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-dutchess-county
+2026-12-09 | Smart Home Installation Ulster County | https://gamma.app/docs/imtqxiqdv1v8vi1 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-ulster-county
+2026-12-09 | Smart Home Installation Brooklyn | https://gamma.app/docs/s5eqbd2vhyflepq (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-brooklyn
+2026-12-09 | Smart Home Installation Manhattan | https://gamma.app/docs/qzz7q7cdr5m1eex (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-manhattan
+2026-12-09 | Smart Home Installation Nassau County | https://gamma.app/docs/gtr4ccr2bf4smx5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-nassau-county
+2026-12-09 | Smart Home Installation Orange County | https://gamma.app/docs/2bztvzxz0abgj8t (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-orange-county
