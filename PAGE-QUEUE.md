@@ -146,13 +146,13 @@ REBUILD | smart-lock-installation-flushing-queens-ny | Smart Lock Installation |
 LIVE | smart-lock-installation-throgs-neck-bronx-ny | Smart Lock Installation | Throgs Neck, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | smart-lock-installation-todt-hill-staten-island-ny | Smart Lock Installation | Todt Hill, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-chelsea-manhattan-ny | Smart Lock Installation | Chelsea, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
-LIVE | smart-lock-installation-bedford-stuyvesant-brooklyn-ny | Smart Lock Installation | Bedford-Stuyvesant, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | smart-lock-installation-bedford-stuyvesant-brooklyn-ny | Smart Lock Installation | Bedford-Stuyvesant, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-jackson-heights-queens-ny | Smart Lock Installation | Jackson Heights, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | smart-lock-installation-kingsbridge-bronx-ny | Smart Lock Installation | Kingsbridge, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | smart-lock-installation-new-dorp-staten-island-ny | Smart Lock Installation | New Dorp, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 LIVE | smart-lock-installation-washington-heights-manhattan-ny | Smart Lock Installation | Washington Heights, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | smart-lock-installation-greenpoint-brooklyn-ny | Smart Lock Installation | Greenpoint, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | smart-lock-installation-bayside-queens-ny | Smart Lock Installation | Bayside, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
+REBUILD | smart-lock-installation-bayside-queens-ny | Smart Lock Installation | Bayside, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | smart-lock-installation-morris-park-bronx-ny | Smart Lock Installation | Morris Park, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | smart-lock-installation-west-brighton-staten-island-ny | Smart Lock Installation | West Brighton, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 LIVE | fiber-optic-installation-financial-district-manhattan-ny | Fiber Optic Installation | Financial District, Manhattan | up /fiber-optic-installation-manhattan | (929) 560-0737 | GBP Bronx
@@ -217,7 +217,7 @@ REBUILD | cat6-repair-mott-haven-bronx-ny | Cat6 Repair | Mott Haven, Bronx | up
 REBUILD | cat6-repair-tottenville-staten-island-ny | Cat6 Repair | Tottenville, Staten Island | up /cat6-repair-staten-island | (347) 934-8335 | GBP Brooklyn
 LIVE | smart-lock-installation-upper-west-side-manhattan-ny | Smart Lock Installation | Upper West Side, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | smart-lock-installation-park-slope-brooklyn-ny | Smart Lock Installation | Park Slope, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | smart-lock-installation-astoria-queens-ny | Smart Lock Installation | Astoria, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
+REBUILD | smart-lock-installation-astoria-queens-ny | Smart Lock Installation | Astoria, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
 LIVE | smart-lock-installation-riverdale-bronx-ny | Smart Lock Installation | Riverdale, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | smart-lock-installation-st-george-staten-island-ny | Smart Lock Installation | St. George, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 LIVE | smart-lock-installation-tribeca-manhattan-ny | Smart Lock Installation | Tribeca, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
@@ -226,7 +226,7 @@ REBUILD | smart-lock-installation-forest-hills-queens-ny | Smart Lock Installati
 LIVE | smart-lock-installation-pelham-bay-bronx-ny | Smart Lock Installation | Pelham Bay, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | smart-lock-installation-tottenville-staten-island-ny | Smart Lock Installation | Tottenville, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-harlem-manhattan-ny | Smart Lock Installation | Harlem, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
-LIVE | smart-lock-installation-bay-ridge-brooklyn-ny | Smart Lock Installation | Bay Ridge, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | smart-lock-installation-bay-ridge-brooklyn-ny | Smart Lock Installation | Bay Ridge, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-long-island-city-queens-ny | Smart Lock Installation | Long Island City, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | smart-lock-installation-mott-haven-bronx-ny | Smart Lock Installation | Mott Haven, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | smart-lock-installation-great-kills-staten-island-ny | Smart Lock Installation | Great Kills, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
@@ -390,22 +390,22 @@ REBUILD | security-camera-repair-new-lots-brooklyn-ny | Security Camera Repair |
 REBUILD | security-camera-repair-new-utrecht-brooklyn-ny | Security Camera Repair | New Utrecht, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-ocean-hill-brooklyn-ny | Security Camera Repair | Ocean Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-ocean-parkway-brooklyn-ny | Security Camera Repair | Ocean Parkway, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-park-slope-brooklyn-ny | Security Camera Repair | Park Slope, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-prospect-heights-brooklyn-ny | Security Camera Repair | Prospect Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-prospect-lefferts-gardens-brooklyn-ny | Security Camera Repair | Prospect Lefferts Gardens, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-prospect-park-south-brooklyn-ny | Security Camera Repair | Prospect Park South, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-remsen-village-brooklyn-ny | Security Camera Repair | Remsen Village, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-ridgewood-brooklyn-ny | Security Camera Repair | Ridgewood, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-sea-gate-brooklyn-ny | Security Camera Repair | Sea Gate, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-sheepshead-bay-brooklyn-ny | Security Camera Repair | Sheepshead Bay, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-south-slope-brooklyn-ny | Security Camera Repair | South Slope, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-south-williamsburg-brooklyn-ny | Security Camera Repair | South Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-spring-creek-brooklyn-ny | Security Camera Repair | Spring Creek, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-starrett-city-brooklyn-ny | Security Camera Repair | Starrett City, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-stuyvesant-heights-brooklyn-ny | Security Camera Repair | Stuyvesant Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-sunset-park-brooklyn-ny | Security Camera Repair | Sunset Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-vinegar-hill-brooklyn-ny | Security Camera Repair | Vinegar Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-weeksville-brooklyn-ny | Security Camera Repair | Weeksville, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-park-slope-brooklyn-ny | Security Camera Repair | Park Slope, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-prospect-heights-brooklyn-ny | Security Camera Repair | Prospect Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-prospect-lefferts-gardens-brooklyn-ny | Security Camera Repair | Prospect Lefferts Gardens, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-prospect-park-south-brooklyn-ny | Security Camera Repair | Prospect Park South, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-remsen-village-brooklyn-ny | Security Camera Repair | Remsen Village, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-ridgewood-brooklyn-ny | Security Camera Repair | Ridgewood, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-sea-gate-brooklyn-ny | Security Camera Repair | Sea Gate, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-sheepshead-bay-brooklyn-ny | Security Camera Repair | Sheepshead Bay, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-south-slope-brooklyn-ny | Security Camera Repair | South Slope, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-south-williamsburg-brooklyn-ny | Security Camera Repair | South Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-spring-creek-brooklyn-ny | Security Camera Repair | Spring Creek, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-starrett-city-brooklyn-ny | Security Camera Repair | Starrett City, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-stuyvesant-heights-brooklyn-ny | Security Camera Repair | Stuyvesant Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-sunset-park-brooklyn-ny | Security Camera Repair | Sunset Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-vinegar-hill-brooklyn-ny | Security Camera Repair | Vinegar Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-weeksville-brooklyn-ny | Security Camera Repair | Weeksville, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-williamsburg-brooklyn-ny | Security Camera Repair | Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-windsor-terrace-brooklyn-ny | Security Camera Repair | Windsor Terrace, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-wingate-brooklyn-ny | Security Camera Repair | Wingate, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
