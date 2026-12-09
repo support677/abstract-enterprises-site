@@ -167,6 +167,52 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-08 evening (scheduled, 01:51-01:57 UTC Dec 9, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2638 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-09T01:51:10Z, 3274 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1986 unique QUEUED URLs in 4 batches of up to 500: all 200. Inspected doorbell-camera-installation-bronx (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" because the 2026-12-08 morning run's 11 requests (from about 15:26 UTC) are still inside Google's rolling 24-hour window. It stays QUEUED; next run starts there.
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
+<!-- 2026-12-09 (Anwar: "Yes" to requesting the new repair hubs first): REPAIR-INTENT HUBS GO FIRST - above every other line in this file, CCTV block included. These 42 hub pages are queued in PAGE-QUEUE.md (built by the Render factory). Lines start as WAITING: the Request-indexing run skips a WAITING line until its URL returns 200 (page is LIVE), then treats it as QUEUED and requests it before anything else. Only request a URL that returns 200. Borough/county pages of these silos go to the normal main queue. -->
+<!-- REPAIR-PRIORITY-START -->
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-hudson-valley | WAITING
+<!-- REPAIR-PRIORITY-END -->
+
 <!-- 2026-11-15 (Anwar): CCTV INSTALLATION HUBS GO FIRST — above every other line in this file. Big gap: 256 CCTV searches, 15,522 impressions, 4 clicks, no CCTV page. The builder adds each cctv-installation-* hub here as QUEUED the moment it ships; the morning Request-indexing run requests these before anything else. Only request a URL that returns 200. -->
 <!-- CCTV-PRIORITY-START -->
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc | REQUESTED 2026-11-16
