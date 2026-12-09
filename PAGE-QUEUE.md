@@ -29,8 +29,8 @@ TODO | soundbar-installation-sullivan-county | Soundbar Installation | Sullivan 
 TODO | swiftlane-access-control-sullivan-county | Swiftlane Access Control | Sullivan | up /swiftlane-access-control-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | unifi-access-control-sullivan-county | UniFi Access Control | Sullivan | up /unifi-access-control-hudson-valley | (845) 640-3835 | GBP Bronx
 # Anwar Dec 9 2026: repair-intent gap silos from Google Keyword Planner ("take these ... build pages for all of these ... I can get free traffic") - keyword lists in keywords/<silo>.md, photos in images/<silo>/. Hubs for every silo first, then boroughs/counties silo by silo (highest search volume first); neighborhood spokes later per PAGE PRIORITY.
-BUILDING 2026-12-09T13:52Z max-burn | blink-camera-repair-nyc | Blink Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-09T13:52Z max-burn | cctv-repair-nyc | CCTV Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+LIVE | blink-camera-repair-nyc | Blink Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+LIVE | cctv-repair-nyc | CCTV Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | adt-camera-replacement-nyc | ADT Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | vivint-camera-replacement-nyc | Vivint Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | lorex-camera-repair-nyc | Lorex Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -72,7 +72,7 @@ TODO | simplisafe-camera-replacement-hudson-valley | SimpliSafe Camera Replaceme
 TODO | hikvision-camera-repair-hudson-valley | Hikvision Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | dahua-camera-repair-hudson-valley | Dahua Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | blink-camera-repair-manhattan | Blink Camera Repair | Manhattan | up /blink-camera-repair-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-09T13:52Z max-burn | blink-camera-repair-brooklyn | Blink Camera Repair | Brooklyn | up /blink-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | blink-camera-repair-brooklyn | Blink Camera Repair | Brooklyn | up /blink-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | blink-camera-repair-queens | Blink Camera Repair | Queens | up /blink-camera-repair-nyc | (347) 434-6392 | GBP Bronx
 TODO | blink-camera-repair-bronx | Blink Camera Repair | Bronx | up /blink-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | blink-camera-repair-staten-island | Blink Camera Repair | Staten Island | up /blink-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
