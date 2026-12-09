@@ -1271,3 +1271,41 @@ DAILY-LOG note: `images: 11 reused from images/social/, security-cameras/, super
 
 ### Mobile
 390px check: headless Chrome (old mode), page in a 390px iframe (file://, mega-nav.js not loaded): scrollWidth = clientWidth (375), no element past the viewport (after shortening form select options).
+
+## Sullivan, Sullivan County — /condo-security-systems-sullivan-county (factory research, 2026-12-09)
+
+- A provider markets multifamily security systems in Sullivan County for apartments, condominiums, and multi-unit communities, including access control, video intercoms, resident directories, remote access, vehicle access, and elevator control. This is a provider’s service description, not independent evidence of local building demand — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-sullivan-county
+- The same provider says its apartment-building projects start at $400 and are quoted after a site walk-through; this is a vendor claim, not a verified countywide price — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-sullivan-county
+- A Sullivan County intercom provider describes checking the entrance, cable route, and equipment location before quoting, and says permit requirements depend on the municipality — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-sullivan-county
+- N.A.S. Security lists Sullivan County among its New York service areas and advertises access-control systems — https://nassecurity.com/ ; https://nassecurity.com/security/access-control-systems/
+- Phantom Security & Fire lists Sullivan County among its Hudson Valley service areas — https://www.phantomsecurityandfire.com/commercial/service-area
+- Search results did not establish Sullivan-specific condo building types, entry or wiring conditions, HPD violations, 311 complaints, DOB permits, LPC rules, local news or Reddit discussions, or relevant business blocks. **EMPTY**.
+- Search results did not establish Sullivan-specific Yelp reviews or complaints about condo security services. **EMPTY**.
+
+### Questions people ask — Condo Security Systems in Sullivan
+
+- **EMPTY** — no verifiable Google People Also Ask, People Also Search For, or related-search questions were available in the gathered results.
+- **EMPTY** — no verifiable AnswerThePublic-style question fan-out was available.
+- **EMPTY** — no verifiable Bing or DuckDuckGo question results were available.
+- **EMPTY** — no relevant Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were available in the gathered results.
+
+### AI Overview — Condo Security Systems in Sullivan
+
+- **EMPTY** — no Google AI Overview text or cited sources were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-sullivan-county
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-sullivan-county
+- https://www.abstractenterprisessecuritysystems.com/2n-intercom-hudson-valley
+- https://nassecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-ulster-county
+- https://nassecurity.com/security/access-control-systems/
+- https://rockland-orange-security.com/
+- https://www.yellowpages.com/sullivan-ny/security-control-systems-monitoring
+- https://www.abstractenterprisessecuritysystems.com/2n-intercom-westchester-county
+- https://beaconprotection.com/county/sullivan-pennsylvania/
+- https://www.phantomsecurityandfire.com/commercial/service-area
+- https://www.abstractenterprisessecuritysystems.com/2n-intercom-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/2n-intercom-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- https://www.godoyle.com/fishkill-ny-security-systems
