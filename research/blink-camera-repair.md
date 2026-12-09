@@ -120,3 +120,41 @@
 
 ### AI Overview — Blink Camera Repair in Brooklyn
 - EMPTY (AI Overview not visible to the search tool)
+
+## Bronx, Bronx — /blink-camera-repair-bronx (factory research, 2026-12-09)
+
+- A Bronx wireless-camera installer lists Blink Outdoor 4 and Mini 2 as budget options and describes no-drill adhesive mounting as an option for renters who cannot drill into walls. This is a local provider’s description, not independent reporting: https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
+- The same provider advertises same-day wireless-camera diagnostics and repair in Bronx neighborhoods, but the page does not establish Blink-specific repair outcomes: https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
+- A Bronx camera-installation page says standard camera installation generally does not require a permit and notes that exterior hardware in landmark districts may require LPC approval. Treat this as the provider’s guidance; verify requirements for the specific building and work: https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- A Bronx apartment-building security page says low-voltage signaling/data wiring under 50 volts does not require an electrical permit under the cited city code, while new 120-volt circuits and fire-alarm work do. This is provider-published guidance, not a city record: https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+- Bronx-specific HPD violations, 311 complaints, DOB permits, and LPC records directly tied to Blink camera repair: EMPTY.
+- Local news or Reddit threads about Blink camera repair in the Bronx: EMPTY.
+- Bronx businesses or blocks with independently verified Blink-camera repair demand: EMPTY.
+- Nearby Yelp complaints or praise about comparable camera-repair services: EMPTY.
+- Google PAA/PASF, AnswerThePublic-style results, Bing and DuckDuckGo question results, Quora questions, and other platform questions: EMPTY. The available search results did not provide these results.
+- Pricing: a local provider publishes general Bronx security-camera repair ranges, but not a Blink-specific repair price. Do not present those general-system prices as Blink repair quotes: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+
+### Questions people ask — Blink Camera Repair in Bronx
+
+- EMPTY — source URL unavailable
+
+### AI Overview — Blink Camera Repair in Bronx
+
+- EMPTY — no AI Overview claims or cited sources were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-canarsie-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-spring-creek-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-starrett-city-brooklyn-ny
+- https://repairrama.com/camera-repair
+- https://senecasecurity.com/repair/security-cameras/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/repair
+- https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-homecrest-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx

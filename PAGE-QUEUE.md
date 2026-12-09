@@ -74,7 +74,7 @@ TODO | dahua-camera-repair-hudson-valley | Dahua Camera Repair | Hudson Valley h
 TODO | blink-camera-repair-manhattan | Blink Camera Repair | Manhattan | up /blink-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | blink-camera-repair-brooklyn | Blink Camera Repair | Brooklyn | up /blink-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | blink-camera-repair-queens | Blink Camera Repair | Queens | up /blink-camera-repair-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-09T15:45Z factory | blink-camera-repair-bronx | Blink Camera Repair | Bronx | up /blink-camera-repair-nyc | (646) 490-0629 | GBP Bronx
+LIVE | blink-camera-repair-bronx | Blink Camera Repair | Bronx | up /blink-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | blink-camera-repair-staten-island | Blink Camera Repair | Staten Island | up /blink-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | blink-camera-repair-nassau-county | Blink Camera Repair | Nassau | up /blink-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | blink-camera-repair-suffolk-county | Blink Camera Repair | Suffolk | up /blink-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
@@ -650,7 +650,7 @@ REBUILD | security-camera-repair-windsor-terrace-brooklyn-ny | Security Camera R
 REBUILD | security-camera-repair-wingate-brooklyn-ny | Security Camera Repair | Wingate, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-wyckoff-heights-brooklyn-ny | Security Camera Repair | Wyckoff Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 # Anwar Nov 11 2026: rebuild every Brooklyn door buzzer repair neighborhood page with keywords/door-buzzer-repair.md (list + neighborhood as geo modifier).
-BUILDING 2026-12-09T15:45Z factory REBUILD | door-buzzer-repair-bath-beach-brooklyn-ny | Door Buzzer Repair | Bath Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-bath-beach-brooklyn-ny | Door Buzzer Repair | Bath Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-09T15:45Z factory REBUILD | door-buzzer-repair-borough-park-brooklyn-ny | Door Buzzer Repair | Borough Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-09T15:45Z factory REBUILD | door-buzzer-repair-cadman-plaza-brooklyn-ny | Door Buzzer Repair | Cadman Plaza, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-09T15:45Z factory REBUILD | door-buzzer-repair-canarsie-brooklyn-ny | Door Buzzer Repair | Canarsie, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
