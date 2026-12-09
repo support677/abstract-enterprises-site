@@ -60,7 +60,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 1957
+"cursor": 2257
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-08",
@@ -125426,7 +125426,7 @@
 ]
 },
 "night-owl-camera-installation-prices-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 249,
 "first": [
 "rendered word count 3,716 (required 12,000-25,000)",
@@ -125496,7 +125496,7 @@
 ]
 },
 "night-owl-camera-installation-prices-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 250,
 "first": [
 "rendered word count 3,677 (required 12,000-25,000)",
@@ -125567,7 +125567,7 @@
 ]
 },
 "night-owl-camera-installation-prices-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 250,
 "first": [
 "rendered word count 3,716 (required 12,000-25,000)",
@@ -125638,7 +125638,7 @@
 ]
 },
 "night-owl-camera-installation-prices-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 249,
 "first": [
 "rendered word count 3,671 (required 12,000-25,000)",
@@ -125708,7 +125708,7 @@
 ]
 },
 "night-owl-camera-installation-prices-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 250,
 "first": [
 "rendered word count 3,716 (required 12,000-25,000)",
@@ -125779,7 +125779,7 @@
 ]
 },
 "night-owl-camera-installation-prices-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 250,
 "first": [
 "rendered word count 3,716 (required 12,000-25,000)",
@@ -125850,7 +125850,7 @@
 ]
 },
 "night-owl-camera-installation-prices-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 250,
 "first": [
 "rendered word count 3,671 (required 12,000-25,000)",
@@ -125921,7 +125921,7 @@
 ]
 },
 "night-owl-camera-installation-prices-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 250,
 "first": [
 "rendered word count 3,716 (required 12,000-25,000)",
@@ -125992,7 +125992,7 @@
 ]
 },
 "night-owl-camera-installation-prices-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 245,
 "first": [
 "rendered word count 3,716 (required 12,000-25,000)",
@@ -126060,7 +126060,7 @@
 ]
 },
 "night-owl-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 250,
 "first": [
 "rendered word count 3,716 (required 12,000-25,000)",
@@ -126131,7 +126131,7 @@
 ]
 },
 "night-owl-camera-installation-prices-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 250,
 "first": [
 "rendered word count 3,716 (required 12,000-25,000)",
@@ -126202,7 +126202,7 @@
 ]
 },
 "night-owl-camera-installation-prices-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 250,
 "first": [
 "rendered word count 3,716 (required 12,000-25,000)",
@@ -126273,7 +126273,7 @@
 ]
 },
 "nvr-installation-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -126299,7 +126299,7 @@
 ]
 },
 "nvr-installation-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 142,
 "first": [
 "rendered word count 6,852 (required 12,000-25,000)",
@@ -126365,7 +126365,7 @@
 ]
 },
 "nvr-installation-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 143,
 "first": [
 "rendered word count 7,019 (required 12,000-25,000)",
@@ -126432,7 +126432,7 @@
 ]
 },
 "nvr-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -126459,7 +126459,7 @@
 ]
 },
 "nvr-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -126483,7 +126483,7 @@
 ]
 },
 "nvr-installation-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 143,
 "first": [
 "rendered word count 7,073 (required 12,000-25,000)",
@@ -126550,7 +126550,7 @@
 ]
 },
 "nvr-installation-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 143,
 "first": [
 "rendered word count 6,976 (required 12,000-25,000)",
@@ -126617,7 +126617,7 @@
 ]
 },
 "nvr-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 133,
 "first": [
 "rendered word count 6,622 (required 12,000-25,000)",
@@ -126674,7 +126674,7 @@
 ]
 },
 "nvr-installation-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 144,
 "first": [
 "rendered word count 7,010 (required 12,000-25,000)",
@@ -126742,7 +126742,7 @@
 ]
 },
 "nvr-installation-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -126768,7 +126768,7 @@
 ]
 },
 "nvr-installation-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 143,
 "first": [
 "rendered word count 6,841 (required 12,000-25,000)",
@@ -126835,7 +126835,7 @@
 ]
 },
 "nvr-installation-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 144,
 "first": [
 "rendered word count 6,983 (required 12,000-25,000)",
@@ -126903,7 +126903,7 @@
 ]
 },
 "nvr-installation-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -126927,7 +126927,7 @@
 ]
 },
 "nvr-installation-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 143,
 "first": [
 "rendered word count 7,041 (required 12,000-25,000)",
@@ -126994,7 +126994,7 @@
 ]
 },
 "nvr-installation-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127018,7 +127018,7 @@
 ]
 },
 "nvr-installation-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127044,7 +127044,7 @@
 ]
 },
 "parking-lot-camera-installation-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 20,
 "first": [
 "rendered word count 11,556 (required 12,000-25,000)",
@@ -127076,7 +127076,7 @@
 ]
 },
 "parking-lot-camera-installation-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 18,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127106,7 +127106,7 @@
 ]
 },
 "parking-lot-camera-installation-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 153,
 "first": [
 "meta description is 243 chars (required 150-160)",
@@ -127148,7 +127148,7 @@
 ]
 },
 "parking-lot-camera-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127184,7 +127184,7 @@
 ]
 },
 "parking-lot-camera-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 18,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127214,7 +127214,7 @@
 ]
 },
 "parking-lot-camera-installation-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 18,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127244,7 +127244,7 @@
 ]
 },
 "parking-lot-camera-installation-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 43,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127278,7 +127278,7 @@
 ]
 },
 "parking-lot-camera-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 19,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127309,7 +127309,7 @@
 ]
 },
 "parking-lot-camera-installation-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 144,
 "first": [
 "meta description is 233 chars (required 150-160)",
@@ -127351,7 +127351,7 @@
 ]
 },
 "parking-lot-camera-installation-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 146,
 "first": [
 "meta description is 241 chars (required 150-160)",
@@ -127393,7 +127393,7 @@
 ]
 },
 "parking-lot-camera-installation-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127419,7 +127419,7 @@
 ]
 },
 "parking-lot-camera-installation-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 156,
 "first": [
 "meta description is 219 chars (required 150-160)",
@@ -127461,7 +127461,7 @@
 ]
 },
 "parking-lot-camera-installation-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 40,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127493,7 +127493,7 @@
 ]
 },
 "parking-lot-camera-installation-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 21,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127525,7 +127525,7 @@
 ]
 },
 "parking-lot-camera-installation-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 153,
 "first": [
 "meta description is 245 chars (required 150-160)",
@@ -127567,7 +127567,7 @@
 ]
 },
 "parking-lot-camera-installation-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 156,
 "first": [
 "rendered word count 11,935 (required 12,000-25,000)",
@@ -127609,103 +127609,103 @@
 ]
 },
 "property-management-security-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "property-management-security-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "q-see-camera-installation-prices-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 144,
 "first": [
 "rendered word count 1,560 (required 12,000-25,000)",
@@ -127773,7 +127773,7 @@
 ]
 },
 "q-see-camera-installation-prices-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 144,
 "first": [
 "rendered word count 1,515 (required 12,000-25,000)",
@@ -127841,7 +127841,7 @@
 ]
 },
 "q-see-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 149,
 "first": [
 "rendered word count 1,560 (required 12,000-25,000)",
@@ -127912,7 +127912,7 @@
 ]
 },
 "q-see-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 134,
 "first": [
 "rendered word count 1,605 (required 12,000-25,000)",
@@ -127982,7 +127982,7 @@
 ]
 },
 "q-see-camera-installation-prices-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 148,
 "first": [
 "rendered word count 1,560 (required 12,000-25,000)",
@@ -128052,7 +128052,7 @@
 ]
 },
 "q-see-camera-installation-prices-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 149,
 "first": [
 "rendered word count 1,521 (required 12,000-25,000)",
@@ -128123,7 +128123,7 @@
 ]
 },
 "q-see-camera-installation-prices-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 149,
 "first": [
 "rendered word count 1,560 (required 12,000-25,000)",
@@ -128194,7 +128194,7 @@
 ]
 },
 "q-see-camera-installation-prices-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 147,
 "first": [
 "rendered word count 1,515 (required 12,000-25,000)",
@@ -128263,7 +128263,7 @@
 ]
 },
 "q-see-camera-installation-prices-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 149,
 "first": [
 "rendered word count 1,560 (required 12,000-25,000)",
@@ -128334,7 +128334,7 @@
 ]
 },
 "q-see-camera-installation-prices-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 149,
 "first": [
 "rendered word count 1,560 (required 12,000-25,000)",
@@ -128405,7 +128405,7 @@
 ]
 },
 "q-see-camera-installation-prices-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 149,
 "first": [
 "rendered word count 1,515 (required 12,000-25,000)",
@@ -128476,7 +128476,7 @@
 ]
 },
 "q-see-camera-installation-prices-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 149,
 "first": [
 "rendered word count 1,560 (required 12,000-25,000)",
@@ -128547,7 +128547,7 @@
 ]
 },
 "q-see-camera-installation-prices-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 144,
 "first": [
 "rendered word count 1,560 (required 12,000-25,000)",
@@ -128615,7 +128615,7 @@
 ]
 },
 "q-see-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 149,
 "first": [
 "rendered word count 1,560 (required 12,000-25,000)",
@@ -128686,7 +128686,7 @@
 ]
 },
 "q-see-camera-installation-prices-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 149,
 "first": [
 "rendered word count 1,560 (required 12,000-25,000)",
@@ -128757,7 +128757,7 @@
 ]
 },
 "q-see-camera-installation-prices-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 149,
 "first": [
 "rendered word count 1,560 (required 12,000-25,000)",
@@ -128828,7 +128828,7 @@
 ]
 },
 "reolink-camera-installation-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -128852,7 +128852,7 @@
 ]
 },
 "reolink-camera-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -128877,7 +128877,7 @@
 ]
 },
 "reolink-camera-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -128903,7 +128903,7 @@
 ]
 },
 "reolink-camera-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -128929,7 +128929,7 @@
 ]
 },
 "reolink-camera-installation-prices-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 270,
 "first": [
 "rendered word count 2,731 (required 12,000-25,000)",
@@ -128999,7 +128999,7 @@
 ]
 },
 "reolink-camera-installation-prices-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 270,
 "first": [
 "rendered word count 2,686 (required 12,000-25,000)",
@@ -129069,7 +129069,7 @@
 ]
 },
 "reolink-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 275,
 "first": [
 "rendered word count 2,731 (required 12,000-25,000)",
@@ -129142,7 +129142,7 @@
 ]
 },
 "reolink-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 260,
 "first": [
 "rendered word count 2,776 (required 12,000-25,000)",
@@ -129214,7 +129214,7 @@
 ]
 },
 "reolink-camera-installation-prices-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 274,
 "first": [
 "rendered word count 2,731 (required 12,000-25,000)",
@@ -129286,7 +129286,7 @@
 ]
 },
 "reolink-camera-installation-prices-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 275,
 "first": [
 "rendered word count 2,692 (required 12,000-25,000)",
@@ -129359,7 +129359,7 @@
 ]
 },
 "reolink-camera-installation-prices-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 275,
 "first": [
 "rendered word count 2,731 (required 12,000-25,000)",
@@ -129432,7 +129432,7 @@
 ]
 },
 "reolink-camera-installation-prices-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 274,
 "first": [
 "rendered word count 2,706 (required 12,000-25,000)",
@@ -129504,7 +129504,7 @@
 ]
 },
 "reolink-camera-installation-prices-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 275,
 "first": [
 "rendered word count 2,731 (required 12,000-25,000)",
@@ -129577,7 +129577,7 @@
 ]
 },
 "reolink-camera-installation-prices-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 275,
 "first": [
 "rendered word count 2,731 (required 12,000-25,000)",
@@ -129650,7 +129650,7 @@
 ]
 },
 "reolink-camera-installation-prices-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 275,
 "first": [
 "rendered word count 2,686 (required 12,000-25,000)",
@@ -129723,7 +129723,7 @@
 ]
 },
 "reolink-camera-installation-prices-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 275,
 "first": [
 "rendered word count 2,731 (required 12,000-25,000)",
@@ -129796,7 +129796,7 @@
 ]
 },
 "reolink-camera-installation-prices-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 270,
 "first": [
 "rendered word count 2,731 (required 12,000-25,000)",
@@ -129866,7 +129866,7 @@
 ]
 },
 "reolink-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 275,
 "first": [
 "rendered word count 2,731 (required 12,000-25,000)",
@@ -129939,7 +129939,7 @@
 ]
 },
 "reolink-camera-installation-prices-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 275,
 "first": [
 "rendered word count 2,731 (required 12,000-25,000)",
@@ -130012,7 +130012,7 @@
 ]
 },
 "reolink-camera-installation-prices-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 275,
 "first": [
 "rendered word count 2,731 (required 12,000-25,000)",
@@ -130085,7 +130085,7 @@
 ]
 },
 "residential-security-camera-installation-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 116,
 "first": [
 "rendered word count 5,889 (required 12,000-25,000)",
@@ -130161,7 +130161,7 @@
 ]
 },
 "residential-security-camera-installation-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 132,
 "first": [
 "rendered word count 5,657 (required 12,000-25,000)",
@@ -130236,7 +130236,7 @@
 ]
 },
 "residential-security-camera-installation-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 134,
 "first": [
 "rendered word count 6,706 (required 12,000-25,000)",
@@ -130313,7 +130313,7 @@
 ]
 },
 "residential-security-camera-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 113,
 "first": [
 "rendered word count 5,773 (required 12,000-25,000)",
@@ -130381,7 +130381,7 @@
 ]
 },
 "residential-security-camera-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 123,
 "first": [
 "rendered word count 5,491 (required 12,000-25,000)",
@@ -130458,7 +130458,7 @@
 ]
 },
 "residential-security-camera-installation-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 90,
 "first": [
 "rendered word count 5,652 (required 12,000-25,000)",
@@ -130535,7 +130535,7 @@
 ]
 },
 "residential-security-camera-installation-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 17,
 "first": [
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -130559,7 +130559,7 @@
 ]
 },
 "residential-security-camera-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 126,
 "first": [
 "rendered word count 5,708 (required 12,000-25,000)",
@@ -130628,7 +130628,7 @@
 ]
 },
 "residential-security-camera-installation-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 133,
 "first": [
 "rendered word count 6,489 (required 12,000-25,000)",
@@ -130705,7 +130705,7 @@
 ]
 },
 "residential-security-camera-installation-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 133,
 "first": [
 "rendered word count 6,661 (required 12,000-25,000)",
@@ -130783,7 +130783,7 @@
 ]
 },
 "residential-security-camera-installation-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 133,
 "first": [
 "rendered word count 5,832 (required 12,000-25,000)",
@@ -130860,7 +130860,7 @@
 ]
 },
 "residential-security-camera-installation-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 134,
 "first": [
 "rendered word count 6,345 (required 12,000-25,000)",
@@ -130937,7 +130937,7 @@
 ]
 },
 "residential-security-camera-installation-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 121,
 "first": [
 "rendered word count 5,872 (required 12,000-25,000)",
@@ -131012,7 +131012,7 @@
 ]
 },
 "residential-security-camera-installation-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 127,
 "first": [
 "rendered word count 6,413 (required 12,000-25,000)",
@@ -131088,7 +131088,7 @@
 ]
 },
 "residential-security-camera-installation-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 127,
 "first": [
 "rendered word count 7,105 (required 12,000-25,000)",
@@ -131164,7 +131164,7 @@
 ]
 },
 "residential-security-camera-installation-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 135,
 "first": [
 "rendered word count 6,161 (required 12,000-25,000)",
@@ -131242,7 +131242,7 @@
 ]
 },
 "ring-camera-installation-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -131267,7 +131267,7 @@
 ]
 },
 "ring-camera-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -131293,7 +131293,7 @@
 ]
 },
 "ring-camera-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -131319,7 +131319,7 @@
 ]
 },
 "ring-camera-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -131345,7 +131345,7 @@
 ]
 },
 "ring-camera-installation-prices-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 209,
 "first": [
 "rendered word count 2,070 (required 12,000-25,000)",
@@ -131455,7 +131455,7 @@
 ]
 },
 "ring-camera-installation-prices-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 209,
 "first": [
 "rendered word count 2,027 (required 12,000-25,000)",
@@ -131565,7 +131565,7 @@
 ]
 },
 "ring-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 214,
 "first": [
 "rendered word count 2,070 (required 12,000-25,000)",
@@ -131678,7 +131678,7 @@
 ]
 },
 "ring-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 199,
 "first": [
 "rendered word count 2,113 (required 12,000-25,000)",
@@ -131790,7 +131790,7 @@
 ]
 },
 "ring-camera-installation-prices-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 213,
 "first": [
 "rendered word count 2,070 (required 12,000-25,000)",
@@ -131902,7 +131902,7 @@
 ]
 },
 "ring-camera-installation-prices-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 214,
 "first": [
 "rendered word count 2,033 (required 12,000-25,000)",
@@ -132015,7 +132015,7 @@
 ]
 },
 "ring-camera-installation-prices-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 214,
 "first": [
 "rendered word count 2,070 (required 12,000-25,000)",
@@ -132128,7 +132128,7 @@
 ]
 },
 "ring-camera-installation-prices-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 212,
 "first": [
 "rendered word count 2,079 (required 12,000-25,000)",
@@ -132239,7 +132239,7 @@
 ]
 },
 "ring-camera-installation-prices-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 214,
 "first": [
 "rendered word count 2,070 (required 12,000-25,000)",
@@ -132352,7 +132352,7 @@
 ]
 },
 "ring-camera-installation-prices-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 214,
 "first": [
 "rendered word count 2,070 (required 12,000-25,000)",
@@ -132465,7 +132465,7 @@
 ]
 },
 "ring-camera-installation-prices-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 214,
 "first": [
 "rendered word count 2,027 (required 12,000-25,000)",
@@ -132578,7 +132578,7 @@
 ]
 },
 "ring-camera-installation-prices-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 214,
 "first": [
 "rendered word count 2,070 (required 12,000-25,000)",
@@ -132691,7 +132691,7 @@
 ]
 },
 "ring-camera-installation-prices-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 209,
 "first": [
 "rendered word count 2,070 (required 12,000-25,000)",
@@ -132801,7 +132801,7 @@
 ]
 },
 "ring-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 214,
 "first": [
 "rendered word count 2,070 (required 12,000-25,000)",
@@ -132914,7 +132914,7 @@
 ]
 },
 "ring-camera-installation-prices-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 214,
 "first": [
 "rendered word count 2,070 (required 12,000-25,000)",
@@ -133027,7 +133027,7 @@
 ]
 },
 "ring-camera-installation-prices-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 214,
 "first": [
 "rendered word count 2,070 (required 12,000-25,000)",
@@ -133140,7 +133140,7 @@
 ]
 },
 "school-security-camera-installation-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 45,
 "first": [
 "rendered word count 8,717 (required 12,000-25,000)",
@@ -133176,7 +133176,7 @@
 ]
 },
 "school-security-camera-installation-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -133202,7 +133202,7 @@
 ]
 },
 "school-security-camera-installation-dutchess-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 56,
 "first": [
 "rendered word count 9,097 (required 12,000-25,000)",
@@ -133239,7 +133239,7 @@
 ]
 },
 "school-security-camera-installation-hudson-valley": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 28,
 "first": [
 "rendered word count 9,375 (required 12,000-25,000)",
@@ -133271,7 +133271,7 @@
 ]
 },
 "school-security-camera-installation-long-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -133296,7 +133296,7 @@
 ]
 },
 "school-security-camera-installation-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -133321,7 +133321,7 @@
 ]
 },
 "school-security-camera-installation-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 58,
 "first": [
 "rendered word count 9,123 (required 12,000-25,000)",
@@ -133355,7 +133355,7 @@
 ]
 },
 "school-security-camera-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 24,
 "first": [
 "rendered word count 11,642 (required 12,000-25,000)",
@@ -133385,7 +133385,7 @@
 ]
 },
 "school-security-camera-installation-orange-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -133410,7 +133410,7 @@
 ]
 },
 "school-security-camera-installation-putnam-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 59,
 "first": [
 "rendered word count 8,933 (required 12,000-25,000)",
@@ -133446,7 +133446,7 @@
 ]
 },
 "school-security-camera-installation-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 28,
 "first": [
 "rendered word count 8,570 (required 12,000-25,000)",
@@ -133480,7 +133480,7 @@
 ]
 },
 "school-security-camera-installation-rockland-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 57,
 "first": [
 "rendered word count 8,895 (required 12,000-25,000)",
@@ -133516,7 +133516,7 @@
 ]
 },
 "school-security-camera-installation-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 17,
 "first": [
 "rendered word count 9,034 (required 12,000-25,000)",
@@ -133544,7 +133544,7 @@
 ]
 },
 "school-security-camera-installation-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 37,
 "first": [
 "rendered word count 9,175 (required 12,000-25,000)",
@@ -133581,7 +133581,7 @@
 ]
 },
 "school-security-camera-installation-ulster-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 36,
 "first": [
 "rendered word count 9,121 (required 12,000-25,000)",
@@ -133616,7 +133616,7 @@
 ]
 },
 "school-security-camera-installation-westchester-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 65,
 "first": [
 "rendered word count 9,027 (required 12,000-25,000)",
@@ -133654,7 +133654,7 @@
 ]
 },
 "security-alarm-installer-jobs-bronx": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 19,
 "first": [
 "rendered word count 1,196 (required 12,000-25,000)",
@@ -133685,7 +133685,7 @@
 ]
 },
 "security-alarm-installer-jobs-brooklyn": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 17,
 "first": [
 "rendered word count 1,203 (required 12,000-25,000)",
@@ -133714,7 +133714,7 @@
 ]
 },
 "security-alarm-installer-jobs-manhattan": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 19,
 "first": [
 "rendered word count 1,185 (required 12,000-25,000)",
@@ -133745,7 +133745,7 @@
 ]
 },
 "security-alarm-installer-jobs-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 21,
 "first": [
 "rendered word count 1,605 (required 12,000-25,000)",
@@ -133772,7 +133772,7 @@
 ]
 },
 "security-alarm-installer-jobs-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 19,
 "first": [
 "rendered word count 1,197 (required 12,000-25,000)",
@@ -133803,7 +133803,7 @@
 ]
 },
 "security-alarm-installer-jobs-staten-island": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 17,
 "first": [
 "rendered word count 1,179 (required 12,000-25,000)",
@@ -133832,7 +133832,7 @@
 ]
 },
 "security-camera-installation-allerton-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -133858,7 +133858,7 @@
 ]
 },
 "security-camera-installation-bath-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -133884,7 +133884,7 @@
 ]
 },
 "security-camera-installation-bathgate-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -133910,7 +133910,7 @@
 ]
 },
 "security-camera-installation-bay-ridge-brooklyn-new-york": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 120,
 "first": [
 "rendered word count 2,558 (required 12,000-25,000)",
@@ -133976,7 +133976,7 @@
 ]
 },
 "security-camera-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 177,
 "first": [
 "rendered word count 4,403 (required 12,000-25,000)",
@@ -134078,7 +134078,7 @@
 ]
 },
 "security-camera-installation-baychester-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -134103,7 +134103,7 @@
 ]
 },
 "security-camera-installation-bedford-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 648,
 "first": [
 "rendered word count 6,282 (required 12,000-25,000)",
@@ -134207,7 +134207,7 @@
 ]
 },
 "security-camera-installation-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 133,
 "first": [
 "rendered word count 3,227 (required 12,000-25,000)",
@@ -134299,7 +134299,7 @@
 ]
 },
 "security-camera-installation-belmont-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -134324,7 +134324,7 @@
 ]
 },
 "security-camera-installation-bensonhurst-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 162,
 "first": [
 "rendered word count 4,326 (required 12,000-25,000)",
@@ -134424,7 +134424,7 @@
 ]
 },
 "security-camera-installation-bergen-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 162,
 "first": [
 "rendered word count 4,660 (required 12,000-25,000)",
@@ -134524,7 +134524,7 @@
 ]
 },
 "security-camera-installation-beverley-square-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -134550,7 +134550,7 @@
 ]
 },
 "security-camera-installation-boerum-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 186,
 "first": [
 "rendered word count 3,974 (required 12,000-25,000)",
@@ -134674,7 +134674,7 @@
 ]
 },
 "security-camera-installation-borough-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 164,
 "first": [
 "rendered word count 4,412 (required 12,000-25,000)",
@@ -134776,7 +134776,7 @@
 ]
 },
 "security-camera-installation-brighton-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 187,
 "first": [
 "rendered word count 3,938 (required 12,000-25,000)",
@@ -134901,7 +134901,7 @@
 ]
 },
 "security-camera-installation-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 622,
 "first": [
 "rendered word count 6,083 (required 12,000-25,000)",
@@ -134974,7 +134974,7 @@
 ]
 },
 "security-camera-installation-bronx-river-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -135000,7 +135000,7 @@
 ]
 },
 "security-camera-installation-bronxdale-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 648,
 "first": [
 "rendered word count 6,259 (required 12,000-25,000)",
@@ -135104,7 +135104,7 @@
 ]
 },
 "security-camera-installation-bronxwood-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -135130,7 +135130,7 @@
 ]
 },
 "security-camera-installation-brooklyn-chinatown-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 187,
 "first": [
 "rendered word count 3,922 (required 12,000-25,000)",
@@ -135255,7 +135255,7 @@
 ]
 },
 "security-camera-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -135281,7 +135281,7 @@
 ]
 },
 "security-camera-installation-brooklyn-navy-yard-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 188,
 "first": [
 "rendered word count 3,964 (required 12,000-25,000)",
@@ -135407,7 +135407,7 @@
 ]
 },
 "security-camera-installation-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 257,
 "first": [
 "rendered word count 7,755 (required 12,000-25,000)",
@@ -135481,7 +135481,7 @@
 ]
 },
 "security-camera-installation-brownsville-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 162,
 "first": [
 "rendered word count 4,313 (required 12,000-25,000)",
@@ -135581,7 +135581,7 @@
 ]
 },
 "security-camera-installation-bruckner-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 647,
 "first": [
 "rendered word count 6,259 (required 12,000-25,000)",
@@ -135684,7 +135684,7 @@
 ]
 },
 "security-camera-installation-bushwick-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -135710,7 +135710,7 @@
 ]
 },
 "security-camera-installation-cadman-plaza-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 186,
 "first": [
 "rendered word count 3,876 (required 12,000-25,000)",
@@ -135834,7 +135834,7 @@
 ]
 },
 "security-camera-installation-canarsie-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -135860,7 +135860,7 @@
 ]
 },
 "security-camera-installation-carroll-gardens-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -135886,7 +135886,7 @@
 ]
 },
 "security-camera-installation-castle-hill-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -135912,7 +135912,7 @@
 ]
 },
 "security-camera-installation-city-island-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 647,
 "first": [
 "rendered word count 6,282 (required 12,000-25,000)",
@@ -136015,7 +136015,7 @@
 ]
 },
 "security-camera-installation-city-line-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -136041,7 +136041,7 @@
 ]
 },
 "security-camera-installation-claremont-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -136067,7 +136067,7 @@
 ]
 },
 "security-camera-installation-clason-point-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -136093,7 +136093,7 @@
 ]
 },
 "security-camera-installation-clinton-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -136119,7 +136119,7 @@
 ]
 },
 "security-camera-installation-co-op-city-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -136145,7 +136145,7 @@
 ]
 },
 "security-camera-installation-cobble-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -136170,7 +136170,7 @@
 ]
 },
 "security-camera-installation-columbia-street-waterfront-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 186,
 "first": [
 "rendered word count 3,968 (required 12,000-25,000)",
@@ -136294,7 +136294,7 @@
 ]
 },
 "security-camera-installation-concourse-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -136320,7 +136320,7 @@
 ]
 },
 "security-camera-installation-coney-island-brooklyn-new-york": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 123,
 "first": [
 "rendered word count 2,534 (required 12,000-25,000)",
@@ -136388,7 +136388,7 @@
 ]
 },
 "security-camera-installation-coney-island-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 153,
 "first": [
 "rendered word count 3,227 (required 12,000-25,000)",
@@ -136486,7 +136486,7 @@
 ]
 },
 "security-camera-installation-country-club-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 648,
 "first": [
 "rendered word count 6,282 (required 12,000-25,000)",
@@ -136590,7 +136590,7 @@
 ]
 },
 "security-camera-installation-crotona-park-east-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -136616,7 +136616,7 @@
 ]
 },
 "security-camera-installation-crown-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 161,
 "first": [
 "rendered word count 4,398 (required 12,000-25,000)",
@@ -136715,7 +136715,7 @@
 ]
 },
 "security-camera-installation-cypress-hills-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 139,
 "first": [
 "rendered word count 3,244 (required 12,000-25,000)",
@@ -136813,7 +136813,7 @@
 ]
 },
 "security-camera-installation-ditmas-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 186,
 "first": [
 "rendered word count 3,991 (required 12,000-25,000)",
@@ -136937,7 +136937,7 @@
 ]
 },
 "security-camera-installation-downtown-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -136963,7 +136963,7 @@
 ]
 },
 "security-camera-installation-dumbo-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -136989,7 +136989,7 @@
 ]
 },
 "security-camera-installation-dutchess-county-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 514,
 "first": [
 "rendered word count 6,604 (required 12,000-25,000)",
@@ -137070,7 +137070,7 @@
 ]
 },
 "security-camera-installation-dyker-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -137095,7 +137095,7 @@
 ]
 },
 "security-camera-installation-east-flatbush-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -137120,7 +137120,7 @@
 ]
 },
 "security-camera-installation-east-new-york-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -137146,7 +137146,7 @@
 ]
 },
 "security-camera-installation-east-tremont-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -137173,7 +137173,7 @@
 ]
 },
 "security-camera-installation-east-williamsburg-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -137198,7 +137198,7 @@
 ]
 },
 "security-camera-installation-eastchester-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 647,
 "first": [
 "rendered word count 6,259 (required 12,000-25,000)",
@@ -137301,7 +137301,7 @@
 ]
 },
 "security-camera-installation-edenwald-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -137326,7 +137326,7 @@
 ]
 },
 "security-camera-installation-edgewater-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -137351,7 +137351,7 @@
 ]
 },
 "security-camera-installation-fairmount-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -137376,7 +137376,7 @@
 ]
 },
 "security-camera-installation-fieldston-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -137401,7 +137401,7 @@
 ]
 },
 "security-camera-installation-fiske-terrace-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 187,
 "first": [
 "rendered word count 3,866 (required 12,000-25,000)",
@@ -137526,7 +137526,7 @@
 ]
 },
 "security-camera-installation-flatbush-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 158,
 "first": [
 "rendered word count 4,316 (required 12,000-25,000)",
@@ -137622,7 +137622,7 @@
 ]
 },
 "security-camera-installation-flatlands-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 187,
 "first": [
 "rendered word count 3,821 (required 12,000-25,000)",
@@ -137747,7 +137747,7 @@
 ]
 },
 "security-camera-installation-fordham-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -137772,7 +137772,7 @@
 ]
 },
 "security-camera-installation-fort-greene-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -137797,7 +137797,7 @@
 ]
 },
 "security-camera-installation-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 186,
 "first": [
 "rendered word count 3,886 (required 12,000-25,000)",
@@ -137921,7 +137921,7 @@
 ]
 },
 "security-camera-installation-foxhurst-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -137947,7 +137947,7 @@
 ]
 },
 "security-camera-installation-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 188,
 "first": [
 "rendered word count 3,868 (required 12,000-25,000)",
@@ -138073,7 +138073,7 @@
 ]
 },
 "security-camera-installation-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 187,
 "first": [
 "rendered word count 3,924 (required 12,000-25,000)",
@@ -138198,7 +138198,7 @@
 ]
 },
 "security-camera-installation-gowanus-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 186,
 "first": [
 "rendered word count 3,892 (required 12,000-25,000)",
@@ -138322,7 +138322,7 @@
 ]
 },
 "security-camera-installation-gravesend-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 165,
 "first": [
 "rendered word count 4,538 (required 12,000-25,000)",
@@ -138425,7 +138425,7 @@
 ]
 },
 "security-camera-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 136,
 "first": [
 "rendered word count 3,185 (required 12,000-25,000)",
@@ -138520,7 +138520,7 @@
 ]
 },
 "security-camera-installation-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -138545,7 +138545,7 @@
 ]
 },
 "security-camera-installation-harding-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -138570,7 +138570,7 @@
 ]
 },
 "security-camera-installation-highbridge-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -138595,7 +138595,7 @@
 ]
 },
 "security-camera-installation-highland-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 188,
 "first": [
 "rendered word count 3,871 (required 12,000-25,000)",
@@ -138721,7 +138721,7 @@
 ]
 },
 "security-camera-installation-homecrest-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 187,
 "first": [
 "rendered word count 3,779 (required 12,000-25,000)",
@@ -138846,7 +138846,7 @@
 ]
 },
 "security-camera-installation-hudson-hill-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -138871,7 +138871,7 @@
 ]
 },
 "security-camera-installation-hudson-valley-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 204,
 "first": [
 "rendered word count 6,274 (required 12,000-25,000)",
@@ -138946,7 +138946,7 @@
 ]
 },
 "security-camera-installation-hunts-point-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -138971,7 +138971,7 @@
 ]
 },
 "security-camera-installation-indian-village-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 648,
 "first": [
 "rendered word count 6,282 (required 12,000-25,000)",
@@ -139075,7 +139075,7 @@
 ]
 },
 "security-camera-installation-jerome-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -139100,7 +139100,7 @@
 ]
 },
 "security-camera-installation-kensington-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -139125,7 +139125,7 @@
 ]
 },
 "security-camera-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -139150,7 +139150,7 @@
 ]
 },
 "security-camera-installation-kingsbridge-heights-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 648,
 "first": [
 "rendered word count 6,282 (required 12,000-25,000)",
@@ -139254,7 +139254,7 @@
 ]
 },
 "security-camera-installation-laconia-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -139279,7 +139279,7 @@
 ]
 },
 "security-camera-installation-locust-point-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -139305,7 +139305,7 @@
 ]
 },
 "security-camera-installation-long-island-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 270,
 "first": [
 "rendered word count 6,124 (required 12,000-25,000)",
@@ -139379,7 +139379,7 @@
 ]
 },
 "security-camera-installation-longwood-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -139405,7 +139405,7 @@
 ]
 },
 "security-camera-installation-madison-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Madison, Brooklyn is mostly a question of distance.'",
@@ -139428,7 +139428,7 @@
 ]
 },
 "security-camera-installation-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 186,
 "first": [
 "rendered word count 3,935 (required 12,000-25,000)",
@@ -139552,7 +139552,7 @@
 ]
 },
 "security-camera-installation-manhattan-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 388,
 "first": [
 "rendered word count 6,597 (required 12,000-25,000)",
@@ -139633,7 +139633,7 @@
 ]
 },
 "security-camera-installation-mapleton-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 189,
 "first": [
 "rendered word count 3,786 (required 12,000-25,000)",
@@ -139760,7 +139760,7 @@
 ]
 },
 "security-camera-installation-marine-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 162,
 "first": [
 "rendered word count 4,692 (required 12,000-25,000)",
@@ -139860,7 +139860,7 @@
 ]
 },
 "security-camera-installation-melrose-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -139886,7 +139886,7 @@
 ]
 },
 "security-camera-installation-midwood-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Midwood has to start at the back of the house, because that is where the local'",
@@ -139909,7 +139909,7 @@
 ]
 },
 "security-camera-installation-mill-basin-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 164,
 "first": [
 "rendered word count 4,696 (required 12,000-25,000)",
@@ -140011,7 +140011,7 @@
 ]
 },
 "security-camera-installation-morris-heights-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -140036,7 +140036,7 @@
 ]
 },
 "security-camera-installation-morris-park-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -140061,7 +140061,7 @@
 ]
 },
 "security-camera-installation-morrisania-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -140086,7 +140086,7 @@
 ]
 },
 "security-camera-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 12,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-bronx: 'Security camera installation in Mott Haven covers a wider spread of buildings than almost any other corner of '",
@@ -140109,7 +140109,7 @@
 ]
 },
 "security-camera-installation-mount-eden-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-bronx: 'Security camera installation in Mount Eden works best when it is planned backward from the clip.'",
@@ -140131,7 +140131,7 @@
 ]
 },
 "security-camera-installation-mount-hope-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-bronx: 'Security camera installation in Mount Hope is mostly about the small, repeated losses that never make the news'",
@@ -140154,7 +140154,7 @@
 ]
 },
 "security-camera-installation-nassau-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 191,
 "first": [
 "rendered word count 4,084 (required 12,000-25,000)",
@@ -140251,7 +140251,7 @@
 ]
 },
 "security-camera-installation-nassau-county-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 515,
 "first": [
 "rendered word count 5,751 (required 12,000-25,000)",
@@ -140328,7 +140328,7 @@
 ]
 },
 "security-camera-installation-new-lots-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 164,
 "first": [
 "rendered word count 4,683 (required 12,000-25,000)",
@@ -140430,7 +140430,7 @@
 ]
 },
 "security-camera-installation-new-utrecht-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 188,
 "first": [
 "rendered word count 3,910 (required 12,000-25,000)",
@@ -140556,7 +140556,7 @@
 ]
 },
 "security-camera-installation-norwood-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-bronx: 'Security camera installation in Norwood is mostly about the hours between midnight and morning.'",
@@ -140578,7 +140578,7 @@
 ]
 },
 "security-camera-installation-nyc": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 145,
 "first": [
 "rendered word count 5,659 (required 12,000-25,000)",
@@ -140660,7 +140660,7 @@
 ]
 },
 "security-camera-installation-ocean-hill-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 186,
 "first": [
 "rendered word count 3,923 (required 12,000-25,000)",
@@ -140784,7 +140784,7 @@
 ]
 },
 "security-camera-installation-ocean-parkway-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 12,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Ocean Parkway means planning for a property with two very different faces: the'",
@@ -140807,7 +140807,7 @@
 ]
 },
 "security-camera-installation-olinville-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -140832,7 +140832,7 @@
 ]
 },
 "security-camera-installation-orange-county-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 514,
 "first": [
 "rendered word count 6,590 (required 12,000-25,000)",
@@ -140913,7 +140913,7 @@
 ]
 },
 "security-camera-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Park Slope is mostly about one doorway and one problem: getting a clear face a'",
@@ -140936,7 +140936,7 @@
 ]
 },
 "security-camera-installation-park-versailles-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 648,
 "first": [
 "rendered word count 6,282 (required 12,000-25,000)",
@@ -141040,7 +141040,7 @@
 ]
 },
 "security-camera-installation-parkchester-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 647,
 "first": [
 "rendered word count 6,259 (required 12,000-25,000)",
@@ -141143,7 +141143,7 @@
 ]
 },
 "security-camera-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -141170,7 +141170,7 @@
 ]
 },
 "security-camera-installation-pelham-gardens-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -141196,7 +141196,7 @@
 ]
 },
 "security-camera-installation-pelham-parkway-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 648,
 "first": [
 "rendered word count 6,282 (required 12,000-25,000)",
@@ -141300,7 +141300,7 @@
 ]
 },
 "security-camera-installation-port-morris-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -141325,7 +141325,7 @@
 ]
 },
 "security-camera-installation-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -141351,7 +141351,7 @@
 ]
 },
 "security-camera-installation-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Prospect Lefferts Gardens starts inside the building and behind it, not at the'",
@@ -141374,7 +141374,7 @@
 ]
 },
 "security-camera-installation-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Prospect Park South means covering a freestanding house from every side, not j'",
@@ -141397,7 +141397,7 @@
 ]
 },
 "security-camera-installation-putnam-county-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 515,
 "first": [
 "rendered word count 6,614 (required 12,000-25,000)",
@@ -141479,7 +141479,7 @@
 ]
 },
 "security-camera-installation-queens": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 223,
 "first": [
 "rendered word count 4,232 (required 12,000-25,000)",
@@ -141580,7 +141580,7 @@
 ]
 },
 "security-camera-installation-queens-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 499,
 "first": [
 "rendered word count 5,710 (required 12,000-25,000)",
@@ -141660,7 +141660,7 @@
 ]
 },
 "security-camera-installation-remsen-village-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 186,
 "first": [
 "rendered word count 3,862 (required 12,000-25,000)",
@@ -141784,7 +141784,7 @@
 ]
 },
 "security-camera-installation-ridgewood-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Ridgewood works best when it starts on the inside of the street door, because '",
@@ -141807,7 +141807,7 @@
 ]
 },
 "security-camera-installation-riverdale-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -141833,7 +141833,7 @@
 ]
 },
 "security-camera-installation-rockland-county-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 513,
 "first": [
 "rendered word count 6,573 (required 12,000-25,000)",
@@ -141913,7 +141913,7 @@
 ]
 },
 "security-camera-installation-schuylerville-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 648,
 "first": [
 "rendered word count 6,259 (required 12,000-25,000)",
@@ -142017,7 +142017,7 @@
 ]
 },
 "security-camera-installation-sea-gate-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Sea Gate starts from a fact most buyers overlook: the gate checks cars and vis'",
@@ -142040,7 +142040,7 @@
 ]
 },
 "security-camera-installation-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -142066,7 +142066,7 @@
 ]
 },
 "security-camera-installation-silver-beach-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -142092,7 +142092,7 @@
 ]
 },
 "security-camera-installation-soundview-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -142117,7 +142117,7 @@
 ]
 },
 "security-camera-installation-south-slope-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in South Slope starts at the street door, because that is where the local record '",
@@ -142140,7 +142140,7 @@
 ]
 },
 "security-camera-installation-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in South Williamsburg is mostly about one stretch of ground: the few yards of sid'",
@@ -142163,7 +142163,7 @@
 ]
 },
 "security-camera-installation-spring-creek-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 162,
 "first": [
 "rendered word count 4,676 (required 12,000-25,000)",
@@ -142263,7 +142263,7 @@
 ]
 },
 "security-camera-installation-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 648,
 "first": [
 "rendered word count 6,282 (required 12,000-25,000)",
@@ -142367,7 +142367,7 @@
 ]
 },
 "security-camera-installation-starrett-city-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 188,
 "first": [
 "rendered word count 3,908 (required 12,000-25,000)",
@@ -142493,7 +142493,7 @@
 ]
 },
 "security-camera-installation-staten-island-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 303,
 "first": [
 "rendered word count 6,514 (required 12,000-25,000)",
@@ -142566,7 +142566,7 @@
 ]
 },
 "security-camera-installation-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 185,
 "first": [
 "rendered word count 3,936 (required 12,000-25,000)",
@@ -142689,7 +142689,7 @@
 ]
 },
 "security-camera-installation-suffolk-county": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 191,
 "first": [
 "rendered word count 4,081 (required 12,000-25,000)",
@@ -142786,7 +142786,7 @@
 ]
 },
 "security-camera-installation-suffolk-county-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 507,
 "first": [
 "rendered word count 5,756 (required 12,000-25,000)",
@@ -142862,7 +142862,7 @@
 ]
 },
 "security-camera-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Sunset Park is mostly ground-floor work.'",
@@ -142885,7 +142885,7 @@
 ]
 },
 "security-camera-installation-the-hub-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 647,
 "first": [
 "rendered word count 6,282 (required 12,000-25,000)",
@@ -142988,7 +142988,7 @@
 ]
 },
 "security-camera-installation-throggs-neck-bronx-ny": {
-"checked": "2026-12-07",
+"checked": "2026-12-09",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
