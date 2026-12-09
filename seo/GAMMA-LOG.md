@@ -248,3 +248,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-08 | Structured Cabling Installation Nassau County NY | https://gamma.app/docs/r54ggeqkusxik3w (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-nassau-county
 2026-12-08 | Structured Cabling Installation Orange County NY | https://gamma.app/docs/n6v3gql84rs947x (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-orange-county
 2026-12-08 | Structured Cabling Installation Putnam County NY | https://gamma.app/docs/n12vxz0395o7qip (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-putnam-county
+2026-12-09 | Structured Cabling Installation Queens NY | https://gamma.app/docs/j4texgjvl70k9s8 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-queens
+2026-12-09 | Structured Cabling Installation Rockland County NY | https://gamma.app/docs/5dg0s4qzj87kud1 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-rockland-county
+2026-12-09 | Structured Cabling Installation Staten Island NY | https://gamma.app/docs/2w2mivqt3r4co0l (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-staten-island
+2026-12-09 | Structured Cabling Installation Suffolk County NY | https://gamma.app/docs/fue8vefpu0cnwmi (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-suffolk-county
+2026-12-09 | Structured Cabling Installation Ulster County NY | https://gamma.app/docs/q5u2hx93lbnm1hj (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-ulster-county
