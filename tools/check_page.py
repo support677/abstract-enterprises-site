@@ -499,6 +499,14 @@ AREA_HOURLY = {"brooklyn": 195, "queens": 195, "bronx": 225, "staten-island": 22
 for _s in ("security-camera-repair", "dmss-app-support-repair", "hik-connect-app-support-repair",
            "guarding-vision-app-support-repair", "super-live-plus-app-support-repair", "smart-pss-support-setup"):
     START_PRICES[_s] = dict(AREA_HOURLY)
+# Dec 9 2026 (Anwar: "take these ... and build pages for all of these ... I can get free traffic"):
+# repair-intent gap silos from Google Keyword Planner start at the same first hour of the area labor rate as
+# security camera repair; the ADT/Vivint/SimpliSafe replacement pages start at the one-hour assessment visit.
+for _s in ("lorex-camera-repair", "night-owl-camera-repair", "swann-camera-repair", "reolink-camera-repair",
+           "arlo-camera-repair", "eufy-camera-repair", "blink-camera-repair", "hikvision-camera-repair",
+           "dahua-camera-repair", "dvr-nvr-repair", "cctv-repair",
+           "adt-camera-replacement", "vivint-camera-replacement", "simplisafe-camera-replacement"):
+    START_PRICES[_s] = dict(AREA_HOURLY)
 START_PRICES["nvr-installation"] = {a: 550 for a in AREA_HOURLY}
 # Dec 2 2026 (Anwar): every other service starts with an assessment visit at ONE HOUR of the area rate, credited
 # toward the scope of work. Services that already have a visit price Anwar set keep it:
