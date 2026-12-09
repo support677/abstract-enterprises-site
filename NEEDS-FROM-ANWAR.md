@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-09 12:52 UTC)
+# Waiting on Anwar (2026-12-09 16:11 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -24,10 +24,8 @@ hikvision-camera-repair | photos | 17
 eufy-camera-repair | photos | 17
 dvr-nvr-repair | photos | 17
 dahua-camera-repair | photos | 17
-cctv-repair | photos | 17
 butterflymx-installation | photos | 17
 brivo-access-control | photos | 17
-blink-camera-repair | photos | 17
 arlo-camera-repair | photos | 17
 adt-camera-replacement | photos | 17
 zosi-camera-installation | keyword list + photos | 16
