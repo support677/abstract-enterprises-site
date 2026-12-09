@@ -196,3 +196,5 @@ UTC time | cost | summary
 2026-12-09T12:52Z | $0.49 | (factory) audit 300 pages (133/3232 pass so far), 0 queued for rebuild; door-buzzer-repair-bath-beach-brooklyn-ny prep failed: '/opt/render/project/site/images/door-buzzer-repair/door-buzzer-repair-bath-beach-2u-rack-video-server-product-photo.webp' and '/opt/render/project/site/images/door-buzzer-repair/door
 2026-12-09T15:45Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-09T16:11Z | $0.54 | (factory) audit 300 pages (135/3234 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); FAIL og:image must be the hero job photo used on the page (not found among page images): https://www.abstractenterprisessecuritysystems.com/images/cctv-repair/cctv-repair-brooklyn-bullet-camer
+2026-12-09T18:15Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-09T18:33Z | $0.48 | (factory) audit 300 pages (142/3241 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); cctv-repair-brooklyn $0.03; FAIL BreadcrumbList must be / > /door-buzzer-repair-nyc > /door-buzzer-repair-brooklyn-new-york > /door-buzzer-repair-east-new-york-brooklyn-ny (found / > /door-buz
