@@ -190,3 +190,5 @@ UTC time | cost | summary
 2026-12-09T03:16Z | $0.00 | (factory) audit 300 pages (130/3229 pass so far), 20 queued for rebuild; door-buzzer-repair-bath-beach-brooklyn-ny prep failed: '/opt/render/project/site/images/door-buzzer-repair/door-buzzer-repair-bath-beach-2u-rack-video-server-product-photo.webp' and '/opt/render/project/site/images/door-buzzer-repair/doo
 2026-12-09T06:30Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-09T06:31Z | $0.00 | (factory) audit 300 pages (130/3229 pass so far), 20 queued for rebuild; door-buzzer-repair-bath-beach-brooklyn-ny prep failed: '/opt/render/project/site/images/door-buzzer-repair/door-buzzer-repair-bath-beach-2u-rack-video-server-product-photo.webp' and '/opt/render/project/site/images/door-buzzer-repair/doo
+2026-12-09T09:24Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-09T09:25Z | $0.00 | (factory) audit 300 pages (130/3229 pass so far), 0 queued for rebuild; door-buzzer-repair-bath-beach-brooklyn-ny prep failed: '/opt/render/project/site/images/door-buzzer-repair/door-buzzer-repair-bath-beach-2u-rack-video-server-product-photo.webp' and '/opt/render/project/site/images/door-buzzer-repair/door
