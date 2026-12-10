@@ -225,3 +225,6 @@ UTC time | cost | summary
 2026-12-10T17:01Z | $0.39 | (factory) resource pages: 2 built
 2026-12-10T17:03Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-10T17:25Z | $0.34 | (factory) audit 300 pages (148/3252 pass so far), 0 queued for rebuild; Perplexity research: 2 passes ($0.03 so far); FAIL 10 figure images (exactly 11 required); question duplicated on sibling blink-camera-repair-hudson-valley: 'Ready to Get the Blink System Working Again, or Find Out Which Cameras Should Go
+2026-12-10T18:26Z | $0.43 | (factory) resource pages: 2 built
+2026-12-10T18:26Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-10T18:51Z | $0.42 | (factory) audit 300 pages (148/3252 pass so far), 20 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); FAIL broken internal link: /blink-camera-repair-nassau-county; question duplicated on sibling blink-camera-repair-hudson-valley: 'Ready to Get the Blink System Working Again, or Find Out Whic
