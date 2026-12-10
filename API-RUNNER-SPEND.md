@@ -213,3 +213,5 @@ UTC time | cost | summary
 2026-12-10T08:34Z | $0.18 | (factory) resource pages: 0 built
 2026-12-10T08:41Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-10T09:05Z | $0.42 | (factory) audit 300 pages (145/3244 pass so far), 20 queued for rebuild; Perplexity research: 1 passes ($0.02 so far); FAIL 10 figure images (exactly 11 required); question duplicated on sibling blink-camera-repair-hudson-valley: 'Ready to Get the Blink System Working Again, or Find Out Which Cameras Should G
+2026-12-10T09:39Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-10T10:01Z | $0.32 | (factory) audit 300 pages (145/3244 pass so far), 0 queued for rebuild; Perplexity research: 1 passes ($0.02 so far); FAIL question duplicated on sibling blink-camera-repair-nyc: 'Ready to Get Your Westchester County Blink System Working Again, or Find Out Which Cameras'; FAIL BreadcrumbList must be / > /door
