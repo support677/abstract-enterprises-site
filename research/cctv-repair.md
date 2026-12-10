@@ -214,3 +214,76 @@ Sources:
 - https://centraltechli.com/
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan-beach-brooklyn-ny
 - https://www.abstractenterprisessecuritysystems.com/annke-camera-installation-long-island
+
+## Suffolk, Suffolk — /cctv-repair-suffolk-county (factory research, 2026-12-10)
+
+- **Geography note:** The available results describe **Suffolk County, New York**, not a city named Suffolk. One local service-area page specifically lists CCTV repair in Middle Island, Suffolk County. — https://770doorswindows.com/service-areas/suffolk/middle-island/
+- A Suffolk County repair provider advertises troubleshooting for cameras, DVRs/NVRs, and wiring, including service across the Hamptons, East End, North Fork, Fire Island, and Shelter Island; these are provider claims, not independently verified coverage. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- A Long Island provider says its repair work includes troubleshooting and maintenance for homes and businesses across Nassau and Suffolk counties. — https://www.callthecameraguy.com/
+- Another provider describes diagnosing cameras, recorders, cabling, credentials, and connectivity for residential and commercial systems in Suffolk and Nassau counties. — https://avmsecuritysystems.com/
+- A Suffolk County installation page lists homes, commercial properties, retail centers, offices, restaurants, wineries, and waterfront estates as customer/property types; it also advertises DVR/NVR troubleshooting and analog-to-digital upgrades. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+- A Suffolk apartment-building page mentions repair scenarios including a dead lobby camera, a foggy dome, and a recorder that stopped recording. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-suffolk-county
+- A provider lists camera, DVR/NVR, wiring, and system repair, but the available search results do not establish local building-code, permit, historic-preservation, HPD, 311, or DOB findings relevant to CCTV repair. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- **Local news, Reddit, Quora, Yelp, and municipal-record findings:** EMPTY — no relevant results were established in the available search results.
+- **Google PAA/PASF, AnswerThePublic-style fan-out, Bing, and DuckDuckGo findings:** EMPTY — the available results do not show those search features or their questions.
+- **Businesses and blocks where repair matters:** Provider pages identify service areas and property types, but no independently verified block-level evidence was found. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+
+### Questions people ask — CCTV Repair in Suffolk
+
+- EMPTY — no real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were established in the available results.
+
+### AI Overview — CCTV Repair in Suffolk
+
+- EMPTY — no Google AI Overview or its cited sources were available in the search results.
+
+Sources:
+- https://770doorswindows.com/service-areas/suffolk/middle-island/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-suffolk-county
+- https://www.callthecameraguy.com/
+- https://avmsecuritysystems.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-williamsburg-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/arlo-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-suffolk-county
+- https://www.sabreintegrated.com/security-cameras/long-island
+- https://abstractcameranewyork.net/
+
+## Hudson Valley hub, Hudson Valley — /cctv-repair-hudson-valley (factory research, 2026-12-10)
+
+- “Hudson Valley hub” does not appear to identify a specific city in the search results. The local service pages found describe the Hudson Valley as a multi-county region, including Westchester, Rockland, Orange, Putnam, Dutchess, and Ulster counties. https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- A local Ulster County contractor says it installs and repairs analog and IP surveillance systems for commercial, residential, and industrial settings across the Hudson Valley. https://arc-tech.biz/
+- A regional repair page lists camera, DVR/NVR, and wiring repair, but its pricing and service claims are the business’s own statements, not independently verified findings. https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-hudson-valley
+- A Westchester Reddit post asks for recommendations to upgrade an outdated analog camera system at a commercial property; a commenter recommends a named provider. This is one local discussion, not evidence of a broader consensus. https://www.reddit.com/r/Westchester/comments/1xhyy4l/security_camera_company_recommendations_in/
+- EMPTY — no verified Hudson Valley-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news reports, or Yelp reviews about CCTV repair were found in the available search results.
+- EMPTY — no verified local building-type, entry/wiring/AV, or block-specific findings beyond the commercial-property example above were found.
+- EMPTY — no Google, Bing, DuckDuckGo, AnswerThePublic, Quora, or platform-specific question results were captured in the available search results.
+
+### Questions people ask — CCTV Repair in Hudson Valley hub
+
+- EMPTY — no actual PAA, PASF, related-search, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured. The Reddit result is a recommendation request, not a question specifically about CCTV repair.
+
+### AI Overview — CCTV Repair in Hudson Valley hub
+
+EMPTY — no Google AI Overview or cited source for either requested query was captured.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://abstractcameranewyork.net/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/affordable-security-cameras-new-york
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-dutchess-county-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://arc-tech.biz/
+- https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan-beach-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.reddit.com/r/Westchester/comments/1xhyy4l/security_camera_company_recommendations_in/
