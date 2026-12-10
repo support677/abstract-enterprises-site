@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-10 08:25 UTC)
+# Blueprint audit (2026-12-10 09:20 UTC)
 
-Checked so far: 3,244 of 3,251 service pages (sweep position 2,923).
+Checked so far: 3,244 of 3,251 service pages (sweep position 3,223).
 Pass the full blueprint check: 145. Fail: 3,099.
-Sent back to the factory for a rebuild this run: 20 (soundbar-installation-morris-park-bronx-ny, soundbar-installation-mott-haven-bronx-ny, soundbar-installation-nassau-county, soundbar-installation-new-dorp-staten-island-ny, soundbar-installation-nyc, soundbar-installation-orange-county, soundbar-installation-park-slope-brooklyn-ny, soundbar-installation-pelham-bay-bronx-ny, soundbar-installation-putnam-county, soundbar-installation-queens...)
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
