@@ -200,3 +200,5 @@ UTC time | cost | summary
 2026-12-09T18:33Z | $0.48 | (factory) audit 300 pages (142/3241 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); cctv-repair-brooklyn $0.03; FAIL BreadcrumbList must be / > /door-buzzer-repair-nyc > /door-buzzer-repair-brooklyn-new-york > /door-buzzer-repair-east-new-york-brooklyn-ny (found / > /door-buz
 2026-12-09T21:35Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-09T22:00Z | $0.53 | (factory) audit 300 pages (142/3241 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); cctv-repair-queens writer failed: empty reply; FAIL BreadcrumbList must be / > /door-buzzer-repair-nyc > /door-buzzer-repair-brooklyn-new-york > /door-buzzer-repair-east-new-york-brooklyn-ny (
+2026-12-10T00:24Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-10T00:46Z | $0.47 | (factory) audit 300 pages (144/3243 pass so far), 20 queued for rebuild; bing sitemap 200; Perplexity research: 5 passes ($0.09 so far); FAIL schema dateModified values disagree: 2026-10-17, 2026-12-10; 10 figure images (exactly 11 required); FAIL meta description is 165 chars (required 150-160); BreadcrumbLi
