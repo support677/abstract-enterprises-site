@@ -284,3 +284,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-09 | AV & Sound Installation Queens | https://gamma.app/docs/72gpq6mscy8fo7s (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-queens
 2026-12-09 | AV & Sound Installation Bronx | https://gamma.app/docs/km35hjfhgtzx9w9 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-bronx
 2026-12-09 | AV & Sound Installation Brooklyn | https://gamma.app/docs/zuki7rafosvzhvy (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-brooklyn
+2026-12-10 | AV & Sound Installation Staten Island | https://gamma.app/docs/x7p69hjiiibfmhy (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-staten-island
+2026-12-10 | AV & Sound Installation Suffolk County | https://gamma.app/docs/ho7kfztml8zypjn (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-suffolk-county
+2026-12-10 | AV & Sound Installation Nassau County | https://gamma.app/docs/p6yrl3l3h5jb0y0 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-nassau-county
+2026-12-10 | AV & Sound Installation Westchester County | https://gamma.app/docs/gpnqsm5o2dif967 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-westchester-county
+2026-12-10 | AV & Sound Installation Rockland County | https://gamma.app/docs/mgynlbsveocwm0r (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-rockland-county
