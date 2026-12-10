@@ -283,3 +283,4 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-09 | AV & Sound Installation Manhattan | https://gamma.app/docs/vdwuqhhuaiixwha (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-manhattan
 2026-12-09 | AV & Sound Installation Queens | https://gamma.app/docs/72gpq6mscy8fo7s (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-queens
 2026-12-09 | AV & Sound Installation Bronx | https://gamma.app/docs/km35hjfhgtzx9w9 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-bronx
+2026-12-09 | AV & Sound Installation Brooklyn | https://gamma.app/docs/zuki7rafosvzhvy (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-brooklyn
