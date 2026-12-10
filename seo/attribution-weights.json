@@ -5,7 +5,7 @@
   "bayside": 1.0,
   "briarwood": 524.16,
   "bronx": 4315.52,
-  "brooklyn": 31810.04,
+  "brooklyn": 36029.439999999995,
   "centereach": 308.41,
   "congers": 300.28,
   "flushing": 154.5,
@@ -16,10 +16,11 @@
   "new-york": 1197.63,
   "queens": 336.02,
   "rockland": 1.0,
+  "springfield-gardens": 2392.37,
   "suffolk-county": 1.0,
   "westchester": 465.46000000000004
  },
- "generated": "2026-12-09T08:15:00.000791+00:00",
+ "generated": "2026-12-10T08:14:59.999882+00:00",
  "service": {
   "intercom-repair": 280.36,
   "security-camera-installation": 1.0
