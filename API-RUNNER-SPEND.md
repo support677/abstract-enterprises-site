@@ -220,3 +220,5 @@ UTC time | cost | summary
 2026-12-10T13:02Z | $0.39 | (factory) audit 300 pages (146/3245 pass so far), 0 queued for rebuild; Perplexity research: 1 passes ($0.02 so far); FAIL 10 figure images (exactly 11 required); question duplicated on sibling blink-camera-repair-hudson-valley: 'Ready to Get the Blink System Working Again, or Find Out Which Cameras Should Go
 2026-12-10T15:22Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-10T15:49Z | $0.46 | (factory) audit 300 pages (150/3249 pass so far), 0 queued for rebuild; Perplexity research: 2 passes ($0.03 so far); FAIL 10 figure images (exactly 11 required); question duplicated on sibling blink-camera-repair-hudson-valley: 'Ready to Get the Blink System Working Again, or Find Out Which Cameras Should Go
+2026-12-10T16:05Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-10T16:26Z | $0.33 | (factory) audit 300 pages (148/3252 pass so far), 5 queued for rebuild; Perplexity research: 2 passes ($0.03 so far); FAIL question duplicated on sibling blink-camera-repair-hudson-valley: 'Ready to Get the Blink System Working Again, or Find Out Which Cameras Should Go Wired?'; FAIL meta description is 164 c
