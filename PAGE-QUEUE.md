@@ -326,17 +326,17 @@ REBUILD | smart-lock-installation-orange-county | Smart Lock Installation | Oran
 LIVE | smart-lock-installation-putnam-county | Smart Lock Installation | Putnam | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | smart-lock-installation-dutchess-county | Smart Lock Installation | Dutchess | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | smart-lock-installation-ulster-county | Smart Lock Installation | Ulster | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | fiber-optic-installation-queens | Fiber Optic Installation | Queens | up /fiber-optic-installation-nyc | (347) 434-6392 | GBP Bronx
+REBUILD | fiber-optic-installation-queens | Fiber Optic Installation | Queens | up /fiber-optic-installation-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | fiber-optic-installation-bronx | Fiber Optic Installation | Bronx | up /fiber-optic-installation-nyc | (646) 490-0629 | GBP Bronx
-LIVE | fiber-optic-installation-staten-island | Fiber Optic Installation | Staten Island | up /fiber-optic-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | fiber-optic-installation-staten-island | Fiber Optic Installation | Staten Island | up /fiber-optic-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | fiber-optic-installation-nassau-county | Fiber Optic Installation | Nassau | up /fiber-optic-installation-long-island | (516) 346-5778 | GBP Brooklyn
-LIVE | fiber-optic-installation-suffolk-county | Fiber Optic Installation | Suffolk | up /fiber-optic-installation-long-island | (631) 407-2884 | GBP Brooklyn
-LIVE | fiber-optic-installation-westchester-county | Fiber Optic Installation | Westchester | up /fiber-optic-installation-hudson-valley | (914) 877-2578 | GBP Bronx
-LIVE | fiber-optic-installation-rockland-county | Fiber Optic Installation | Rockland | up /fiber-optic-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | fiber-optic-installation-suffolk-county | Fiber Optic Installation | Suffolk | up /fiber-optic-installation-long-island | (631) 407-2884 | GBP Brooklyn
+REBUILD | fiber-optic-installation-westchester-county | Fiber Optic Installation | Westchester | up /fiber-optic-installation-hudson-valley | (914) 877-2578 | GBP Bronx
+REBUILD | fiber-optic-installation-rockland-county | Fiber Optic Installation | Rockland | up /fiber-optic-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | fiber-optic-installation-orange-county | Fiber Optic Installation | Orange | up /fiber-optic-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | fiber-optic-installation-putnam-county | Fiber Optic Installation | Putnam | up /fiber-optic-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | fiber-optic-installation-dutchess-county | Fiber Optic Installation | Dutchess | up /fiber-optic-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | fiber-optic-installation-ulster-county | Fiber Optic Installation | Ulster | up /fiber-optic-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | fiber-optic-installation-dutchess-county | Fiber Optic Installation | Dutchess | up /fiber-optic-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | fiber-optic-installation-ulster-county | Fiber Optic Installation | Ulster | up /fiber-optic-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | sonos-installation-manhattan | Sonos Installation | Manhattan | up /sonos-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | sonos-installation-brooklyn | Sonos Installation | Brooklyn | up /sonos-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | sonos-installation-queens | Sonos Installation | Queens | up /sonos-installation-nyc | (347) 434-6392 | GBP Bronx
@@ -394,7 +394,7 @@ REBUILD | smart-lock-installation-greenpoint-brooklyn-ny | Smart Lock Installati
 REBUILD | smart-lock-installation-bayside-queens-ny | Smart Lock Installation | Bayside, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | smart-lock-installation-morris-park-bronx-ny | Smart Lock Installation | Morris Park, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
 LIVE | smart-lock-installation-west-brighton-staten-island-ny | Smart Lock Installation | West Brighton, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
-LIVE | fiber-optic-installation-financial-district-manhattan-ny | Fiber Optic Installation | Financial District, Manhattan | up /fiber-optic-installation-manhattan | (929) 560-0737 | GBP Bronx
+REBUILD | fiber-optic-installation-financial-district-manhattan-ny | Fiber Optic Installation | Financial District, Manhattan | up /fiber-optic-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | fiber-optic-installation-dumbo-brooklyn-ny | Fiber Optic Installation | DUMBO, Brooklyn | up /fiber-optic-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | fiber-optic-installation-long-island-city-queens-ny | Fiber Optic Installation | Long Island City, Queens | up /fiber-optic-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | fiber-optic-installation-hunts-point-bronx-ny | Fiber Optic Installation | Hunts Point, Bronx | up /fiber-optic-installation-bronx | (646) 490-0629 | GBP Bronx
@@ -403,12 +403,12 @@ REBUILD | fiber-optic-installation-chelsea-manhattan-ny | Fiber Optic Installati
 REBUILD | fiber-optic-installation-brooklyn-navy-yard-brooklyn-ny | Fiber Optic Installation | Brooklyn Navy Yard, Brooklyn | up /fiber-optic-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | fiber-optic-installation-jamaica-queens-ny | Fiber Optic Installation | Jamaica, Queens | up /fiber-optic-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | fiber-optic-installation-port-morris-bronx-ny | Fiber Optic Installation | Port Morris, Bronx | up /fiber-optic-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | fiber-optic-installation-st-george-staten-island-ny | Fiber Optic Installation | St. George, Staten Island | up /fiber-optic-installation-staten-island | (347) 934-8335 | GBP Brooklyn
+REBUILD | fiber-optic-installation-st-george-staten-island-ny | Fiber Optic Installation | St. George, Staten Island | up /fiber-optic-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | fiber-optic-installation-midtown-manhattan-ny | Fiber Optic Installation | Midtown, Manhattan | up /fiber-optic-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | fiber-optic-installation-downtown-brooklyn-ny | Fiber Optic Installation | Downtown Brooklyn, Brooklyn | up /fiber-optic-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | fiber-optic-installation-flushing-queens-ny | Fiber Optic Installation | Flushing, Queens | up /fiber-optic-installation-queens | (347) 434-6392 | GBP Bronx
-LIVE | fiber-optic-installation-fordham-bronx-ny | Fiber Optic Installation | Fordham, Bronx | up /fiber-optic-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | fiber-optic-installation-stapleton-staten-island-ny | Fiber Optic Installation | Stapleton, Staten Island | up /fiber-optic-installation-staten-island | (347) 934-8335 | GBP Brooklyn
+REBUILD | fiber-optic-installation-flushing-queens-ny | Fiber Optic Installation | Flushing, Queens | up /fiber-optic-installation-queens | (347) 434-6392 | GBP Bronx
+REBUILD | fiber-optic-installation-fordham-bronx-ny | Fiber Optic Installation | Fordham, Bronx | up /fiber-optic-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | fiber-optic-installation-stapleton-staten-island-ny | Fiber Optic Installation | Stapleton, Staten Island | up /fiber-optic-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | sonos-installation-upper-east-side-manhattan-ny | Sonos Installation | Upper East Side, Manhattan | up /sonos-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | sonos-installation-park-slope-brooklyn-ny | Sonos Installation | Park Slope, Brooklyn | up /sonos-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | sonos-installation-forest-hills-queens-ny | Sonos Installation | Forest Hills, Queens | up /sonos-installation-queens | (347) 434-6392 | GBP Bronx
@@ -470,11 +470,11 @@ REBUILD | smart-lock-installation-long-island-city-queens-ny | Smart Lock Instal
 REBUILD | smart-lock-installation-mott-haven-bronx-ny | Smart Lock Installation | Mott Haven, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | smart-lock-installation-great-kills-staten-island-ny | Smart Lock Installation | Great Kills, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | fiber-optic-installation-hudson-square-manhattan-ny | Fiber Optic Installation | Hudson Square, Manhattan | up /fiber-optic-installation-manhattan | (929) 560-0737 | GBP Bronx
-LIVE | fiber-optic-installation-sunset-park-brooklyn-ny | Fiber Optic Installation | Sunset Park, Brooklyn | up /fiber-optic-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | fiber-optic-installation-sunset-park-brooklyn-ny | Fiber Optic Installation | Sunset Park, Brooklyn | up /fiber-optic-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | fiber-optic-installation-astoria-queens-ny | Fiber Optic Installation | Astoria, Queens | up /fiber-optic-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | fiber-optic-installation-mott-haven-bronx-ny | Fiber Optic Installation | Mott Haven, Bronx | up /fiber-optic-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | fiber-optic-installation-port-richmond-staten-island-ny | Fiber Optic Installation | Port Richmond, Staten Island | up /fiber-optic-installation-staten-island | (347) 934-8335 | GBP Brooklyn
-LIVE | fiber-optic-installation-flatiron-manhattan-ny | Fiber Optic Installation | Flatiron, Manhattan | up /fiber-optic-installation-manhattan | (929) 560-0737 | GBP Bronx
+REBUILD | fiber-optic-installation-flatiron-manhattan-ny | Fiber Optic Installation | Flatiron, Manhattan | up /fiber-optic-installation-manhattan | (929) 560-0737 | GBP Bronx
 LIVE | fiber-optic-installation-williamsburg-brooklyn-ny | Fiber Optic Installation | Williamsburg, Brooklyn | up /fiber-optic-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | fiber-optic-installation-maspeth-queens-ny | Fiber Optic Installation | Maspeth, Queens | up /fiber-optic-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | fiber-optic-installation-parkchester-bronx-ny | Fiber Optic Installation | Parkchester, Bronx | up /fiber-optic-installation-bronx | (646) 490-0629 | GBP Bronx
@@ -482,7 +482,7 @@ REBUILD | fiber-optic-installation-new-springville-staten-island-ny | Fiber Opti
 REBUILD | fiber-optic-installation-harlem-manhattan-ny | Fiber Optic Installation | Harlem, Manhattan | up /fiber-optic-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | fiber-optic-installation-gowanus-brooklyn-ny | Fiber Optic Installation | Gowanus, Brooklyn | up /fiber-optic-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | fiber-optic-installation-college-point-queens-ny | Fiber Optic Installation | College Point, Queens | up /fiber-optic-installation-queens | (347) 434-6392 | GBP Bronx
-LIVE | fiber-optic-installation-riverdale-bronx-ny | Fiber Optic Installation | Riverdale, Bronx | up /fiber-optic-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | fiber-optic-installation-riverdale-bronx-ny | Fiber Optic Installation | Riverdale, Bronx | up /fiber-optic-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | fiber-optic-installation-charleston-staten-island-ny | Fiber Optic Installation | Charleston, Staten Island | up /fiber-optic-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | sonos-installation-tribeca-manhattan-ny | Sonos Installation | Tribeca, Manhattan | up /sonos-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | sonos-installation-brooklyn-heights-brooklyn-ny | Sonos Installation | Brooklyn Heights, Brooklyn | up /sonos-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
@@ -679,20 +679,20 @@ REBUILD | door-buzzer-repair-williamsburg-brooklyn-ny | Door Buzzer Repair | Wil
 LIVE | unifi-protect-vs-hikvision | Comparison: UniFi Protect vs Hikvision | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | adt-vs-simplisafe-vs-local-installer | Comparison: ADT vs SimpliSafe vs Local Licensed Installer | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | 2gig-vs-qolsys | Comparison: 2GIG vs Qolsys | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | elevator-access-control-installation-nyc | Elevator Access Control Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | elevator-access-control-installation-nyc | Elevator Access Control Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | elevator-access-control-installation-long-island | Elevator Access Control Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | elevator-access-control-installation-hudson-valley | Elevator Access Control Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | elevator-access-control-installation-manhattan | Elevator Access Control Installation | Manhattan | up /elevator-access-control-installation-nyc | (929) 560-0737 | GBP Bronx
+REBUILD | elevator-access-control-installation-manhattan | Elevator Access Control Installation | Manhattan | up /elevator-access-control-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | elevator-access-control-installation-brooklyn | Elevator Access Control Installation | Brooklyn | up /elevator-access-control-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | elevator-access-control-installation-queens | Elevator Access Control Installation | Queens | up /elevator-access-control-installation-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | elevator-access-control-installation-bronx | Elevator Access Control Installation | Bronx | up /elevator-access-control-installation-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | elevator-access-control-installation-staten-island | Elevator Access Control Installation | Staten Island | up /elevator-access-control-installation-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | elevator-access-control-installation-nassau-county | Elevator Access Control Installation | Nassau | up /elevator-access-control-installation-long-island | (516) 346-5778 | GBP Brooklyn
+REBUILD | elevator-access-control-installation-nassau-county | Elevator Access Control Installation | Nassau | up /elevator-access-control-installation-long-island | (516) 346-5778 | GBP Brooklyn
 REBUILD | elevator-access-control-installation-suffolk-county | Elevator Access Control Installation | Suffolk | up /elevator-access-control-installation-long-island | (631) 407-2884 | GBP Brooklyn
 REBUILD | elevator-access-control-installation-westchester-county | Elevator Access Control Installation | Westchester | up /elevator-access-control-installation-hudson-valley | (914) 877-2578 | GBP Bronx
 REBUILD | elevator-access-control-installation-rockland-county | Elevator Access Control Installation | Rockland | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | elevator-access-control-installation-orange-county | Elevator Access Control Installation | Orange | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | elevator-access-control-installation-putnam-county | Elevator Access Control Installation | Putnam | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | elevator-access-control-installation-orange-county | Elevator Access Control Installation | Orange | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | elevator-access-control-installation-putnam-county | Elevator Access Control Installation | Putnam | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | elevator-access-control-installation-dutchess-county | Elevator Access Control Installation | Dutchess | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | elevator-access-control-installation-ulster-county | Elevator Access Control Installation | Ulster | up /elevator-access-control-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | cctv-installation-nyc | CCTV Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
