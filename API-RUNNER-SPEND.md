@@ -204,3 +204,5 @@ UTC time | cost | summary
 2026-12-10T00:46Z | $0.47 | (factory) audit 300 pages (144/3243 pass so far), 20 queued for rebuild; bing sitemap 200; Perplexity research: 5 passes ($0.09 so far); FAIL schema dateModified values disagree: 2026-10-17, 2026-12-10; 10 figure images (exactly 11 required); FAIL meta description is 165 chars (required 150-160); BreadcrumbLi
 2026-12-10T03:04Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-10T03:29Z | $0.58 | (factory) audit 300 pages (144/3243 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); FAIL phone (134) 743-6392 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943); schema dateModified values disagree: 2026-10-17, 2026-12-10; FAIL BreadcrumbList 
+2026-12-10T03:46Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-10T04:07Z | $0.49 | (factory) audit 300 pages (144/3243 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); FAIL unbalanced <section>: 23 open vs 22 close; unbalanced <div>: 382 open vs 380 close; schema dateModified values disagree: 2026-10-17, 2026-12-10; FAIL BreadcrumbList must be / > /door-buzz
