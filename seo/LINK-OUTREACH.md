@@ -26,3 +26,19 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Status: waiting on Anwar OK
 - Note: Hi - your page links to familyhandyman.com's page on what is a smart doorbell and how does it work (https://www.familyhandyman.com/article/what-is-a-smart-doorbell/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/what-is-a-smart-doorbell-and-how-does-it-work/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
+## How to Increase Door and Garage Door Security (2026 Guide)
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/how-to-increase-door-and-garage-door-security/
+- Replaces dead page: https://www.thisoldhouse.com/garages/how-to-increase-door-security
+- Sites to write (7): https://grokipedia.com/page/Door_security, https://www.melaniejadedesign.com/does-your-garage-door-needs-replacing/, https://homelysolve.com/what-to-do-when-your-owensboro-garage-becomes-a-storage-nightmare/, https://wd-door.com/2021/12/02/6-garage-door-safety-tips/, https://www.mistergaragedoorrepair.com/garage-door-spring/common-garage-door-spring-issues/, https://patiofixes.com/how-to-program-a-sears-garage-door-opener/, https://funsivly.com/how-changing-your-garage-door-can-boost-your-homes-security-and-curb-appeal/
+- Status: waiting on Anwar OK
+- Note: Hi - your page links to thisoldhouse.com's page on how to increase door and garage door security (https://www.thisoldhouse.com/garages/how-to-increase-door-security), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-increase-door-and-garage-door-security/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
+## Home Alarm Systems: How They Work, Types and Running Costs
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/home-alarm-systems-how-they-work-types-and-what-they-cost-to-run/
+- Replaces dead page: https://www.thisoldhouse.com/home-safety/21332404/home-alarm-systems
+- Sites to write (7): https://www.techdigest.tv/2020/10/benefits-from-a-home-alarm-system.html, https://luxatic.com/10-ways-smart-technology-will-make-your-home-more-luxurious/, https://p.eurekster.com/?id=ODAoPyI&apdiv=Submit&search=House%20Alarm%20Systems, https://www.aptgadget.com/home-alarm-systems-you-need-to-know/, https://www.wanderingeducators.com/best/traveling/how-to-prepare-for-long-trip, https://www.homeinside.net/essential-considerations-in-home-security/, https://amprorealty.com/5-tips-for-first-time-florida-homeowners/
+- Status: waiting on Anwar OK
+- Note: Hi - your page links to thisoldhouse.com's page on home alarm systems: how they work, types and what they cost to run (https://www.thisoldhouse.com/home-safety/21332404/home-alarm-systems), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-alarm-systems-how-they-work-types-and-what-they-cost-to-run/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+

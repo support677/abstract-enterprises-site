@@ -81,10 +81,12 @@
    "https://patiofixes.com/how-to-program-a-sears-garage-door-opener/",
    "https://funsivly.com/how-changing-your-garage-door-can-boost-your-homes-security-and-curb-appeal/"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-10",
+  "title": "How to Increase Door and Garage Door Security (2026 Guide)"
  },
  {
   "topic": "Home alarm systems: how they work, types and what they cost to run",
@@ -101,10 +103,12 @@
    "https://www.homeinside.net/essential-considerations-in-home-security/",
    "https://amprorealty.com/5-tips-for-first-time-florida-homeowners/"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-10",
+  "title": "Home Alarm Systems: How They Work, Types and Running Costs"
  },
  {
   "topic": "15 things to consider before buying a home security system",
