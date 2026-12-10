@@ -167,6 +167,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-08 evening (scheduled, 01:51-01:57 UTC Dec 9, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2638 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-09T01:51:10Z, 3274 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1986 unique QUEUED URLs in 4 batches of up to 500: all 200. Inspected doorbell-camera-installation-bronx (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" because the 2026-12-08 morning run's 11 requests (from about 15:26 UTC) are still inside Google's rolling 24-hour window. It stays QUEUED; next run starts there.
 2026-12-09 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 10 indexed (doorbell-camera-installation brooklyn/hudson valley/manhattan/nassau/nyc/queens/staten island; dvr-upgrade bronx/long island/rockland; URL is on Google), 0 failed, 2623 queued. Requested the 2 repair hubs that are live (blink-camera-repair-nyc, cctv-repair-nyc: URL is unknown to Google) first; the other 40 REPAIR-PRIORITY hubs still return 404 and stay WAITING. Then doorbell-camera-installation bronx/dutchess/long island/orange/putnam/rockland/suffolk/ulster/westchester. A first try at 14:52 UTC returned "Quota Exceeded" (rolling 24-hour window from yesterday's 15:26 UTC start); requests went through from 15:31 UTC. orange and putnam's confirmation screenshots were lost to a tool timeout, but the run continued and rockland right after them confirmed "Indexing requested". "Quota Exceeded" on the 12th request (dvr-upgrade-dutchess), which stays QUEUED; next run starts there. Pre-screened not indexed and next in line: dvr-upgrade dutchess/hudson valley/manhattan/nyc/orange/suffolk county. Note: the local checkout had yesterday's uncommitted GOOGLE-SUBMIT.md edit (already on origin via 03234af), discarded before merging.
 2026-12-09 evening (scheduled, 01:52-01:58 UTC Dec 10, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2633 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-10T01:52:54Z, 3288 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1981 unique QUEUED URLs in 4 batches of up to 500: all 200. Inspected dvr-upgrade-dutchess (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" because the 2026-12-09 morning run's 11 requests (from about 15:31 UTC) are still inside Google's rolling 24-hour window. It stays QUEUED; next run starts there.
+2026-12-10 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 2 indexed (repair hubs cctv-repair-long-island and blink-camera-repair-hudson-valley went live and were already "URL is on Google"), 0 failed, 2624 queued. 3 REPAIR-PRIORITY hubs now return 200 (blink-camera-repair-long-island, cctv-repair-long-island, blink-camera-repair-hudson-valley); the other 37 still returned 404 at 14:50 UTC and stay WAITING. A first try at 14:53 UTC returned "Quota Exceeded" (rolling 24-hour window from yesterday's 15:31 UTC start); requests went through from about 15:32 UTC: blink-camera-repair-long-island (URL is unknown to Google), dvr-upgrade dutchess/hudson-valley/manhattan/nyc/orange/suffolk-county, floodlight-camera-installation bronx/dutchess-county/long-island/manhattan. nyc and orange's confirmation screenshots were lost to a tool timeout, but the run continued and suffolk-county right after them confirmed "Indexing requested". "Quota Exceeded" on the 12th request (floodlight-camera-installation-nassau-county, Crawled - currently not indexed), which stays QUEUED; next run starts there.
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-12-09 (Anwar: "Yes" to requesting the new repair hubs first): REPAIR-INTENT HUBS GO FIRST - above every other line in this file, CCTV block included. These 42 hub pages are queued in PAGE-QUEUE.md (built by the Render factory). Lines start as WAITING: the Request-indexing run skips a WAITING line until its URL returns 200 (page is LIVE), then treats it as QUEUED and requests it before anything else. Only request a URL that returns 200. Borough/county pages of these silos go to the normal main queue. -->
@@ -185,8 +186,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-nyc | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-nyc | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-nyc | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-long-island | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-long-island | REQUESTED 2026-12-10
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-long-island | INDEXED 2026-12-10
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-long-island | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-long-island | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-long-island | WAITING
@@ -199,7 +200,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-long-island | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-long-island | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-long-island | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-hudson-valley | INDEXED 2026-12-10
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-hudson-valley | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-hudson-valley | WAITING
@@ -1377,18 +1378,18 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-ulster-county | REQUESTED 2026-12-09
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-westchester-county | REQUESTED 2026-12-09
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-bronx | INDEXED 2026-12-09
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-dutchess | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-hudson-valley | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-dutchess | REQUESTED 2026-12-10
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-hudson-valley | REQUESTED 2026-12-10
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-long-island | INDEXED 2026-12-09
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-manhattan | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-orange | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-manhattan | REQUESTED 2026-12-10
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-nyc | REQUESTED 2026-12-10
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-orange | REQUESTED 2026-12-10
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-rockland | INDEXED 2026-12-09
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-manhattan | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-suffolk-county | REQUESTED 2026-12-10
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-bronx | REQUESTED 2026-12-10
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-dutchess-county | REQUESTED 2026-12-10
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-long-island | REQUESTED 2026-12-10
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-manhattan | REQUESTED 2026-12-10
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-nassau-county | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-nyc | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-queens | QUEUED
@@ -4029,8 +4030,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-sullivan-county | QUEUED
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-queens | QUEUED
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/property-management-security-sullivan-county | QUEUED
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-long-island | QUEUED
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-long-island | INDEXED 2026-12-10
 2026-12-10 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-suffolk-county | QUEUED
-2026-12-10 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-hudson-valley | QUEUED
+2026-12-10 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-hudson-valley | INDEXED 2026-12-10
 2026-12-10 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-rockland-county | QUEUED
-2026-12-10 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-long-island | QUEUED
+2026-12-10 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-long-island | REQUESTED 2026-12-10
