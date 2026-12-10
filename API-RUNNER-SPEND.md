@@ -210,3 +210,6 @@ UTC time | cost | summary
 2026-12-10T05:59Z | $0.46 | (factory) audit 300 pages (145/3244 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); FAIL schema dateModified values disagree: 2026-10-17, 2026-12-10; FAIL unbalanced <section>: 21 open vs 20 close; unbalanced <div>: 334 open vs 329 close; BreadcrumbList must be / > /door-buzz
 2026-12-10T06:26Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-10T06:49Z | $0.45 | (factory) audit 300 pages (145/3244 pass so far), 20 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); FAIL rendered word count 9,216 (required 12,000-25,000); unbalanced <section>: 12 open vs 11 close; unbalanced <div>: 203 open vs 201 close; FAIL BreadcrumbList must be / > /door-buzzer-repai
+2026-12-10T08:34Z | $0.18 | (factory) resource pages: 0 built
+2026-12-10T08:41Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-10T09:05Z | $0.42 | (factory) audit 300 pages (145/3244 pass so far), 20 queued for rebuild; Perplexity research: 1 passes ($0.02 so far); FAIL 10 figure images (exactly 11 required); question duplicated on sibling blink-camera-repair-hudson-valley: 'Ready to Get the Blink System Working Again, or Find Out Which Cameras Should G

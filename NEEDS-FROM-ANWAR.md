@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-10 06:49 UTC)
+# Waiting on Anwar (2026-12-10 09:05 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -9,6 +9,7 @@ door-buzzer-installation | keyword list | 75
 sonos-installation | keyword list | 47
 fiber-optic-installation | keyword list | 46
 smart-lock-installation | keyword list | 45
+soundbar-installation | keyword list | 35
 cat6-repair | keyword list | 32
 vivint-camera-replacement | photos | 17
 unifi-access-control | photos | 17
@@ -67,7 +68,6 @@ arlo-camera-installation | keyword list | 16
 annke-camera-installation | keyword list | 16
 amcrest-camera-installation | keyword list | 16
 alarm-com-camera-installation | keyword list | 16
-soundbar-installation | keyword list | 15
 home-automation-installation | keyword list + photos | 5
 intercom-repair | keyword list | 2
 commercial-security-camera-installation | keyword list | 1
