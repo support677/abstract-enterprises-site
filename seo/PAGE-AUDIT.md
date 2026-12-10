@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-10 06:12 UTC)
+# Blueprint audit (2026-12-10 08:25 UTC)
 
-Checked so far: 3,244 of 3,250 service pages (sweep position 2,623).
+Checked so far: 3,244 of 3,251 service pages (sweep position 2,923).
 Pass the full blueprint check: 145. Fail: 3,099.
-Sent back to the factory for a rebuild this run: 20 (smart-lock-installation-bronx, smart-lock-installation-brooklyn-heights-brooklyn-ny, smart-lock-installation-brooklyn, smart-lock-installation-pelham-bay-bronx-ny, smart-lock-installation-putnam-county, smart-lock-installation-queens, smart-lock-installation-riverdale-bronx-ny, smart-lock-installation-rockland-county, smart-lock-installation-st-george-staten-island-ny, smart-lock-installation-staten-island...)
+Sent back to the factory for a rebuild this run: 20 (soundbar-installation-morris-park-bronx-ny, soundbar-installation-mott-haven-bronx-ny, soundbar-installation-nassau-county, soundbar-installation-new-dorp-staten-island-ny, soundbar-installation-nyc, soundbar-installation-orange-county, soundbar-installation-park-slope-brooklyn-ny, soundbar-installation-pelham-bay-bronx-ny, soundbar-installation-putnam-county, soundbar-installation-queens...)
 
 ## Most common failures
 
