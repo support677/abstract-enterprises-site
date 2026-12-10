@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-10 00:23 UTC)
+# Blueprint audit (2026-12-10 02:46 UTC)
 
-Checked so far: 3,243 of 3,248 service pages (sweep position 1,423).
+Checked so far: 3,243 of 3,248 service pages (sweep position 1,723).
 Pass the full blueprint check: 144. Fail: 3,099.
-Sent back to the factory for a rebuild this run: 20 (elevator-access-control-installation-manhattan, elevator-access-control-installation-nassau-county, elevator-access-control-installation-nyc, elevator-access-control-installation-orange-county, elevator-access-control-installation-putnam-county, fiber-optic-installation-dutchess-county, fiber-optic-installation-financial-district-manhattan-ny, fiber-optic-installation-flatiron-manhattan-ny, fiber-optic-installation-flushing-queens-ny, fiber-optic-installation-fordham-bronx-ny...)
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
