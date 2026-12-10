@@ -14,3 +14,7 @@
 2026-12-09 | Docs 6, Pinterest 0, writer $0.05; NOT done: google-nest-camera-installation-hudson-valley: writer returned no JSON / google-nest-camera-installation-nyc: writer returned no JSON / tp-link-tapo-camera-installation-nyc: writer returned no JSON / pin Cat6 Installation Hudson Valley: PINTEREST_CREATE_BOARD failed: Invalid request data provided
 - String should have at most 50 characters on parameter `na
 2026-12-09 (off-site task) | Pinterest +6 (today 6), Docs 0 extra (6 already today by page-factory run); NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Guides (repo not in task access), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)
+2026-12-10 | Docs 6, Pinterest 1, writer $0.03; NOT done: pin Access Control Installation Brooklyn NY: PINTEREST_CREATE_BOARD failed: Invalid request data provided
+- String should have at most 50 characters on parameter `na / access-control-installation-queens: writer returned no JSON / pin Alarm Installation Brooklyn NY: PINTEREST_CREATE_BOARD failed: Invalid request data provided
+- String should have at most 50 characters on parameter `na / pin Alarm Installation Manhattan NY: PINTEREST_CREATE_BOARD failed: Invalid request data provided
+- String should have at most 50 characters on parameter `na
