@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-10 16:59 UTC)
+# Blueprint audit (2026-12-10 18:23 UTC)
 
-Checked so far: 3,252 of 3,252 service pages (sweep position 1,172).
+Checked so far: 3,252 of 3,255 service pages (sweep position 1,472).
 Pass the full blueprint check: 148. Fail: 3,104.
-Sent back to the factory for a rebuild this run: 0
+Sent back to the factory for a rebuild this run: 20 (fiber-optic-installation-williamsburg-brooklyn-ny, fire-alarm-installation-allerton-bronx-ny, fire-alarm-installation-bath-beach-brooklyn-ny, fire-alarm-installation-bathgate-bronx-ny, fire-alarm-installation-bay-ridge-brooklyn-ny, fire-alarm-installation-bedford-park-bronx-ny, fire-alarm-installation-bedford-stuyvesant-brooklyn-ny, fire-alarm-installation-bergen-beach-brooklyn-ny, fire-alarm-installation-borough-park-brooklyn-ny, fire-alarm-installation-brighton-beach-brooklyn-ny...)
 
 ## Most common failures
 
