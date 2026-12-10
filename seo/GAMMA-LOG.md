@@ -319,3 +319,4 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-10 | AV & Sound Installation Putnam County | https://gamma.app/docs/r8xqaw31sidnnzc (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-putnam-county
 2026-12-10 | AV & Sound Installation Ulster County | https://gamma.app/docs/djkz26l14il5neb (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-ulster-county
 2026-12-10 | Video Wall Installation Nassau County NY | https://gamma.app/docs/lp9tszr6bjxk0t5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/video-wall-installation-nassau-county
+2026-12-10 | Video Wall Installation Queens NY | https://gamma.app/docs/cr7ppfe1e3d7xim (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/video-wall-installation-queens
