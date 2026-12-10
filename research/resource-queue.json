@@ -15,10 +15,12 @@
    "https://ubuntu-guia.com/i-ship-ups-store",
    "https://theemuparadise.com/i-sign-ups-package-online"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-10",
-  "tries": 1,
-  "v": 2
+  "tries": 0,
+  "v": 4,
+  "built": "2026-12-10",
+  "title": "Package Theft Statistics 2026 and How to Stop Porch Pirates"
  },
  {
   "topic": "Best home security setup for pet owners (pet-friendly sensors and cameras)",
@@ -38,7 +40,7 @@
   "status": "built",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2,
+  "v": 4,
   "built": "2026-12-10",
   "title": "Pet-Friendly Home Security: Sensors & Cameras (2026)"
  },
@@ -57,10 +59,12 @@
    "https://wayssay.com/how-to-install-a-doorbell/",
    "https://www.orangemarigolds.com/the-best-tech-for-a-smart-home/"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-10",
-  "tries": 1,
-  "v": 2
+  "tries": 0,
+  "v": 4,
+  "built": "2026-12-10",
+  "title": "What Is a Smart Doorbell and How Does It Work? (2026 Guide)"
  },
  {
   "topic": "How to increase door and garage door security",
@@ -79,8 +83,8 @@
   ],
   "status": "todo",
   "added": "2026-12-10",
-  "tries": 1,
-  "v": 2
+  "tries": 0,
+  "v": 4
  },
  {
   "topic": "Home alarm systems: how they work, types and what they cost to run",
@@ -100,7 +104,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "15 things to consider before buying a home security system",
@@ -120,7 +124,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "Home insurance discounts for security systems",
@@ -138,7 +142,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "How to install outdoor surveillance cameras",
@@ -156,7 +160,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "Carbon monoxide detectors: types, placement and what the law requires",
@@ -173,7 +177,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "Netatmo Welcome indoor camera: buyer's guide and alternatives",
@@ -190,7 +194,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "How to protect your home while you're on vacation",
@@ -207,7 +211,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "Night Owl security cameras: buyer's guide and common problems",
@@ -224,7 +228,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "Smart home buying guide: home automation basics",
@@ -240,7 +244,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "Wyze cameras: buyer's guide and alternatives",
@@ -256,7 +260,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "ADT Blue cameras: buyer's guide and alternatives",
@@ -272,7 +276,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "Holiday home security dos and don'ts",
@@ -288,7 +292,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "Home security guide: systems, cameras and monitoring explained",
@@ -304,7 +308,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "Security camera storage: edge (local) vs cloud recording",
@@ -320,7 +324,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "Home security statistics",
@@ -336,7 +340,7 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  },
  {
   "topic": "Smart lock buyer's guide",
@@ -352,6 +356,6 @@
   "status": "todo",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 2
+  "v": 4
  }
 ]
