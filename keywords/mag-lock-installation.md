@@ -1,0 +1,444 @@
+# Mag Lock Installation — Anwar's Keyword List (Dec 7 2026)
+
+Applies to EVERY mag lock installation page, in every area: the NYC / Long Island / Hudson Valley hubs, every borough and county page, and every neighborhood page.
+
+Structure (same as every service, Anwar Nov 11 2026): this list + the page's own area. Each page weaves in every keyword that fits its area and intent naturally (title, H2/H3s, body, FAQ, alt text), using that page's neighborhood, borough or county as the geo modifier. Never a keyword block.
+
+Rules that still apply (from Anwar's standing rules and research/mag-lock-installation.md):
+- Price: the $1,350 installed package in research/mag-lock-installation.md is the only price. "Cost" / "price" / "quote" keywords are answered with it; never invent other prices.
+- "Same day", "emergency", "24 hour", "after hours" keywords are answered truthfully: calls and texts are answered 24/7, visits are booked ahead in a 2-hour arrival window, no same-day promises.
+- Fire alarm / egress / code keywords: state only what the cited code says (see the research pack); no legal advice.
+- No DIY wiring or troubleshooting steps ("not locking", "not releasing" keywords get "we diagnose and fix it" plus how to book).
+- Photos: only `images/mag-lock-installation/mag-lock-installation-mag-lock-*.webp` (16 mag lock photos Anwar approved Dec 7 2026: "use it as long as it coincides with what we're advertising"). Never the `_wrong-service-do-not-use` folder (intercom/access control stations). Hero photo: use one of the 6 branded installer photos (`mag-lock-installation-mag-lock-branded-*.webp`, sent by Anwar Dec 7 2026), a different one per page in the same area. Alt text = a keyword from this list + the page's area.
+
+## Keywords (429)
+
+- Mag lock installation
+- magnetic lock installation
+- electromagnetic lock installation
+- magnetic door lock installation
+- maglock installation
+- mag lock installer
+- magnetic lock installer
+- electromagnetic lock installer
+- magnetic door lock installer
+- mag lock installation company
+- magnetic lock installation company
+- mag lock installation services
+- magnetic lock installation services
+- electromagnetic lock installation services
+- professional mag lock installation
+- professional magnetic lock installation
+- commercial mag lock installation
+- residential mag lock installation
+- commercial magnetic door lock installation
+- residential magnetic door lock installation
+- electric magnetic lock installation
+- electronic magnetic lock installation
+- electromagnetic door lock installation
+- mag lock system installation
+- magnetic locking system installation
+- magnetic door security system installation
+- magnetic security lock installation
+- magnetic access control installation
+- magnetic door access control installation
+- mag lock access control installation
+- commercial electromagnetic lock installation
+- commercial magnetic locking systems
+- mag lock installation near me
+- magnetic lock installation near me
+- electromagnetic lock installation near me
+- magnetic door lock installation near me
+- mag lock installers near me
+- magnetic lock contractors near me
+- local mag lock installation
+- local magnetic lock installer
+- licensed magnetic lock installer
+- licensed mag lock contractor
+- magnetic lock installation contractor
+- magnetic lock installation specialist
+- magnetic door lock technician
+- electromagnetic lock technician
+- magnetic lock service company
+- magnetic lock security company
+- affordable mag lock installation
+- affordable magnetic lock installation
+- best mag lock installation company
+- best magnetic lock installers
+- magnetic lock installation estimate
+- mag lock installation quote
+- magnetic door lock installation quote
+- free magnetic lock installation estimate
+- mag lock installation cost
+- magnetic lock installation cost
+- electromagnetic lock installation cost
+- magnetic door lock installation price
+- commercial mag lock installation cost
+- cost to install a magnetic door lock
+- cost to replace a magnetic door lock
+- mag lock installation pricing
+- magnetic lock installation labor cost
+- mag lock equipment and installation
+- turnkey magnetic lock installation
+- mag lock repair
+- magnetic lock repair
+- electromagnetic lock repair
+- magnetic door lock repair
+- maglock repair
+- mag lock repair services
+- magnetic lock repair services
+- emergency mag lock repair
+- emergency magnetic door lock repair
+- commercial mag lock repair
+- residential mag lock repair
+- magnetic lock repair near me
+- mag lock repair near me
+- magnetic door lock repair near me
+- magnetic lock troubleshooting
+- mag lock troubleshooting
+- electromagnetic lock troubleshooting
+- magnetic door lock troubleshooting
+- magnetic lock maintenance
+- mag lock maintenance
+- magnetic door lock maintenance
+- preventive magnetic lock maintenance
+- commercial magnetic lock maintenance
+- magnetic lock replacement
+- mag lock replacement
+- electromagnetic lock replacement
+- magnetic door lock replacement
+- commercial magnetic lock replacement
+- magnetic lock replacement services
+- mag lock replacement near me
+- magnetic door lock replacement near me
+- magnetic lock upgrade
+- mag lock upgrade
+- magnetic door lock upgrade
+- electromagnetic lock upgrade
+- magnetic lock retrofit
+- mag lock retrofit
+- existing door magnetic lock installation
+- replacement magnetic door security system
+- magnetic door lock system upgrade
+- broken magnetic door lock repair
+- magnetic lock not working
+- mag lock not locking
+- mag lock not releasing
+- magnetic door lock not opening
+- magnetic door lock not closing
+- magnetic lock losing power
+- magnetic door lock malfunction
+- weak magnetic door lock
+- magnetic lock power supply repair
+- magnetic lock wiring repair
+- magnetic door lock alignment
+- magnetic lock armature plate replacement
+- magnetic lock bracket installation
+- magnetic lock power supply installation
+- mag lock battery backup installation
+- magnetic lock controller installation
+- magnetic lock relay installation
+- magnetic lock timer installation
+- magnetic lock door sensor installation
+- magnetic lock request to exit installation
+- magnetic lock exit button installation
+- magnetic lock motion sensor installation
+- magnetic lock emergency release installation
+- push to exit magnetic lock installation
+- touchless exit button magnetic lock installation
+- magnetic lock with keypad installation
+- magnetic lock with card reader installation
+- magnetic lock with key fob installation
+- magnetic lock with biometric reader installation
+- magnetic lock with fingerprint reader installation
+- magnetic lock with facial recognition installation
+- magnetic lock with mobile access installation
+- magnetic lock with smartphone access
+- magnetic lock with remote access installation
+- magnetic lock with video intercom installation
+- magnetic lock with intercom installation
+- magnetic lock with door buzzer installation
+- magnetic door buzzer system installation
+- magnetic lock door release system installation
+- magnetic lock with remote door release
+- magnetic lock with proximity reader installation
+- magnetic lock with RFID reader installation
+- magnetic lock with cloud access control
+- magnetic lock with Bluetooth access control
+- magnetic lock with wireless credentials
+- magnetic lock with visitor management system
+- magnetic lock with access control panel installation
+- magnetic lock with fire alarm integration
+- fire alarm magnetic lock release
+- magnetic lock fire alarm interface installation
+- fire alarm integrated magnetic door lock
+- code compliant magnetic lock installation
+- fire code compliant mag lock installation
+- building code compliant magnetic lock installation
+- commercial door egress magnetic lock
+- emergency exit magnetic lock installation
+- fail safe magnetic lock installation
+- life safety magnetic lock installation
+- magnetic lock emergency egress system
+- access controlled egress door installation
+- magnetic lock inspection
+- magnetic lock compliance inspection
+- magnetic door lock safety inspection
+- magnetic lock system testing
+- magnetic lock system assessment
+- magnetic lock system design
+- magnetic lock system integration
+- commercial door access control installation
+- electronic door locking system installation
+- electric door locking system installation
+- keyless entry magnetic lock installation
+- keyless magnetic door lock installation
+- commercial keyless entry installation
+- magnetic security door installation
+- automatic magnetic door locking system
+- smart magnetic door lock installation
+- smart commercial door lock installation
+- remotely controlled magnetic door lock
+- centralized magnetic door locking system
+- single door magnetic lock installation
+- double door magnetic lock installation
+- dual magnetic lock installation
+- single mag lock installation
+- double mag lock installation
+- indoor magnetic lock installation
+- outdoor magnetic lock installation
+- weatherproof mag lock installation
+- waterproof magnetic lock installation
+- heavy duty magnetic lock installation
+- high security magnetic lock installation
+- surface mounted magnetic lock installation
+- concealed magnetic lock installation
+- recessed magnetic lock installation
+- mortise electromagnetic lock installation
+- shear magnetic lock installation
+- 600 pound magnetic lock installation
+- 1200 pound magnetic lock installation
+- 600 lb mag lock installation
+- 1200 lb mag lock installation
+- 300 lb magnetic lock installation
+- high holding force magnetic lock installation
+- glass door magnetic lock installation
+- frameless glass door magnetic lock installation
+- storefront glass door magnetic lock installation
+- aluminum door magnetic lock installation
+- metal door magnetic lock installation
+- steel door magnetic lock installation
+- wooden door magnetic lock installation
+- double glass door magnetic lock installation
+- commercial entrance magnetic lock installation
+- office entrance magnetic lock installation
+- building entrance magnetic lock installation
+- lobby door magnetic lock installation
+- rear entrance magnetic lock installation
+- side entrance magnetic lock installation
+- interior door magnetic lock installation
+- exterior door magnetic lock installation
+- security gate magnetic lock installation
+- pedestrian gate magnetic lock installation
+- outdoor gate magnetic lock installation
+- commercial gate magnetic lock installation
+- magnetic lock for glass doors
+- magnetic lock for metal doors
+- magnetic lock for aluminum doors
+- magnetic lock for wooden doors
+- magnetic lock for commercial doors
+- magnetic lock for office doors
+- magnetic lock for apartment buildings
+- magnetic lock for building entrances
+- magnetic lock for storefronts
+- magnetic lock for security gates
+- apartment building mag lock installation
+- apartment building magnetic lock installation
+- multifamily building magnetic lock installation
+- residential building magnetic lock installation
+- condominium magnetic lock installation
+- condo building mag lock installation
+- co-op magnetic lock installation
+- cooperative building magnetic lock installation
+- co-op board magnetic lock installation
+- HOA magnetic lock installation
+- property management magnetic lock installation
+- landlord magnetic lock installation
+- rental property magnetic lock installation
+- commercial building magnetic lock installation
+- office building magnetic lock installation
+- office magnetic lock installation
+- corporate office magnetic lock installation
+- executive office magnetic lock installation
+- medical office magnetic lock installation
+- dental office magnetic lock installation
+- hospital magnetic lock installation
+- healthcare facility magnetic lock installation
+- nursing home magnetic lock installation
+- assisted living facility magnetic lock installation
+- school magnetic lock installation
+- private school magnetic lock installation
+- university magnetic lock installation
+- college magnetic lock installation
+- daycare magnetic lock installation
+- childcare facility magnetic lock installation
+- retail store magnetic lock installation
+- storefront magnetic lock installation
+- shopping center magnetic lock installation
+- shopping mall magnetic lock installation
+- warehouse magnetic lock installation
+- industrial building magnetic lock installation
+- manufacturing facility magnetic lock installation
+- factory magnetic lock installation
+- distribution center magnetic lock installation
+- logistics facility magnetic lock installation
+- hotel magnetic lock installation
+- motel magnetic lock installation
+- restaurant magnetic lock installation
+- bar magnetic lock installation
+- nightclub magnetic lock installation
+- beauty salon magnetic lock installation
+- barber shop magnetic lock installation
+- gym magnetic lock installation
+- fitness center magnetic lock installation
+- bank magnetic lock installation
+- financial institution magnetic lock installation
+- government building magnetic lock installation
+- municipal building magnetic lock installation
+- religious facility magnetic lock installation
+- church magnetic lock installation
+- synagogue magnetic lock installation
+- mosque magnetic lock installation
+- community center magnetic lock installation
+- data center magnetic lock installation
+- server room magnetic lock installation
+- IT room magnetic lock installation
+- storage facility magnetic lock installation
+- self storage magnetic lock installation
+- parking garage magnetic lock installation
+- mixed use building magnetic lock installation
+- luxury apartment magnetic lock installation
+- high rise building magnetic lock installation
+- commercial property magnetic lock installation
+- property management company magnetic lock services
+- building management magnetic lock services
+- commercial landlord magnetic lock installation
+- tenant magnetic lock installation
+- tenant access control magnetic lock
+- commercial tenant magnetic lock upgrade
+- office renovation magnetic lock installation
+- new construction magnetic lock installation
+- building renovation magnetic lock installation
+- commercial building security upgrades
+- apartment building door security upgrades
+- office door security upgrades
+- storefront door security upgrades
+- magnetic lock access control solutions
+- commercial magnetic door security solutions
+- magnetic door entry systems
+- electronic building entry systems
+- controlled door entry systems
+- restricted access door locking systems
+- magnetic door access systems
+- electronic access control contractors
+- low voltage magnetic lock installation
+- low voltage magnetic lock contractor
+- low voltage door security installation
+- commercial security system magnetic locks
+- integrated security system magnetic locks
+- magnetic lock and security camera integration
+- magnetic lock and alarm system integration
+- magnetic lock and intercom integration
+- magnetic lock and visitor access integration
+- magnetic lock and elevator access control integration
+- magnetic lock installation for property managers
+- magnetic lock installation for landlords
+- magnetic lock installation for business owners
+- magnetic lock installation for building owners
+- magnetic lock installation for general contractors
+- magnetic lock installation for commercial properties
+- magnetic lock installation for office buildings
+- magnetic lock installation for apartment entrances
+- magnetic lock installation for retail entrances
+- magnetic lock installation for restricted areas
+- magnetic lock installation for employee entrances
+- magnetic lock installation for tenant entrances
+- magnetic lock installation for reception areas
+- magnetic lock installation for secure facilities
+- same day mag lock installation
+- same day magnetic lock repair
+- emergency magnetic lock service
+- urgent magnetic lock repair
+- 24 hour magnetic lock repair
+- after hours magnetic lock repair
+- scheduled magnetic lock maintenance
+- annual magnetic lock maintenance
+- magnetic lock service agreement
+- commercial magnetic lock service contract
+- magnetic lock maintenance contract
+- magnetic lock inspection services
+- magnetic lock service and support
+- magnetic lock installation consultation
+- commercial door security assessment
+- magnetic lock security assessment
+- magnetic lock installation recommendations
+- magnetic lock installation experts
+- magnetic lock installation professionals
+- magnetic lock installation providers
+- magnetic lock installation companies
+- magnetic door lock suppliers and installers
+- magnetic lock equipment installation
+- customer supplied magnetic lock installation
+- labor only magnetic lock installation
+- magnetic lock system replacement services
+- complete magnetic lock installation
+- complete magnetic door access control system
+- commercial electromagnetic door locking system
+- how much does mag lock installation cost
+- how much does magnetic lock installation cost
+- how much does a commercial magnetic door lock cost
+- who installs magnetic door locks
+- who repairs magnetic door locks
+- who installs mag locks near me
+- where to find a magnetic lock installer
+- where to get a magnetic door lock repaired
+- what is a magnetic door lock
+- how does a magnetic door lock work
+- how does a mag lock work
+- what is an electromagnetic lock
+- are magnetic door locks secure
+- are magnetic locks suitable for commercial buildings
+- are magnetic locks suitable for apartment buildings
+- what happens to a magnetic lock during a power outage
+- do magnetic locks need battery backup
+- do magnetic locks need fire alarm integration
+- what are the requirements for commercial magnetic locks
+- what is the best magnetic lock for a commercial door
+- what is the best magnetic lock for a glass door
+- what is the best magnetic lock for an office
+- magnetic lock versus electric strike
+- mag lock versus electric strike
+- electromagnetic lock versus electric strike
+- magnetic lock versus traditional door lock
+- magnetic lock versus electronic door lock
+- magnetic lock versus smart lock
+- magnetic lock versus mechanical lock
+- 600 lb versus 1200 lb magnetic lock
+- magnetic lock advantages and disadvantages
+- commercial magnetic lock buying guide
+- magnetic lock installation requirements
+- magnetic lock installation options
+- magnetic lock installation benefits
+- commercial magnetic lock solutions
+- professional electromagnetic door security
+- magnetic door lock security solutions
+- apartment building magnetic locks
+- co-op and condo magnetic locks
+- office building magnetic locks
+- storefront magnetic locks
+- glass door magnetic locks
+- magnetic lock access control systems
+- magnetic lock and fire alarm integration
+- outdoor gate magnetic locks
+- keyless entry magnetic locks
+- magnetic lock code compliance

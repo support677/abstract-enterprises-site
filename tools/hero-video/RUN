@@ -1,0 +1,4 @@
+shards=20
+limit=0
+only=@redo-alarm-photos.txt
+force=1

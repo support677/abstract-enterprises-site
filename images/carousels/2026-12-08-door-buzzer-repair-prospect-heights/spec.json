@@ -1,0 +1,9 @@
+{"slides":[
+ {"type":"cover","kicker":"DOOR BUZZER REPAIR · PROSPECT HEIGHTS","title":"Your intercom died again. The law says it has to work.","photo":"/home/claude/abstract-enterprises-site/images/social/door-buzzer-repair-prospect-heights-brooklyn-ny-20261208.jpg"},
+ {"type":"point","n":1,"title":"Know the rule","body":"Under state law, apartment buildings with 8 or more units built or converted after 1968 must have an intercom, and owners must maintain it."},
+ {"type":"point","n":2,"title":"Test the door release","body":"Tenants press DOOR and nothing clicks? Check the strike and the door alignment before blaming the panel."},
+ {"type":"point","n":3,"title":"Check the power supply","body":"A tired transformer in the cellar makes a buzzer work some days and die on others."},
+ {"type":"point","n":4,"title":"Trace the wiring","body":"Loose terminals and one broken riser wire can kill a whole stack of apartments."},
+ {"type":"photo","photo":"/tmp/claude-0/2060bd4a-8c81-5310-aa82-dbd8407d0036/scratchpad/terminals.jpg","label":"The wiring behind the panel"},
+ {"type":"cta","title":"Fix it once, not every month","body":"Call us for door buzzer repair. Written quote before any big work."}],
+ "show_phone":true}

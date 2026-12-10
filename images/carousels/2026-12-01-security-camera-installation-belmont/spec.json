@@ -1,0 +1,9 @@
+{"slides":[
+ {"type":"cover","kicker":"SECURITY CAMERAS · BELMONT","title":"The break-in happened. Nothing recorded.","photo":"/home/claude/abstract-enterprises-site/images/social/security-camera-installation-belmont-bronx-ny-20261201.jpg"},
+ {"type":"point","n":1,"title":"Wire the cameras","body":"A cable to the recorder does not drop off Wi-Fi when the router restarts or the signal fades."},
+ {"type":"point","n":2,"title":"Check playback, not live view","body":"Once a month, pull up yesterday's video. If it is there, the recorder and hard drive are doing their job."},
+ {"type":"point","n":3,"title":"Lock up the recorder","body":"Keep it out of reach, not on the counter by the register, so nobody can walk out with your footage."},
+ {"type":"point","n":4,"title":"Aim for faces at each door","body":"One camera at face height on every entrance shows who came in, not the top of a hat."},
+ {"type":"photo","photo":"/home/claude/abstract-enterprises-site/gbp-photos/security-camera-installation-sheepshead-bay-brooklyn-ny-20261201.jpg","label":"Wired dome, aimed at the room"},
+ {"type":"cta","title":"Save this for later","body":"Call us to set up cameras that record. Written quote before any big work."}],
+ "show_phone":true}

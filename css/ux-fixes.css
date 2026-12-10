@@ -1,0 +1,23 @@
+/* Dec 7 2026 — UX fixes Anwar approved (phones + accessibility). Code only: no wording or layout changes.
+   Linked from every page right before </head>, so it loads after each page's own styles. */
+
+/* Phones: no gray/blue flash on tap, and taps fire right away (no double-tap zoom wait). */
+html{-webkit-tap-highlight-color:transparent}
+a,button,input,select,textarea,label,summary,[role="button"],[onclick]{touch-action:manipulation}
+
+/* iPhones zoom into any form field under 16px and stay zoomed. Touch screens only; desktop unchanged. */
+@media (pointer:coarse){input,select,textarea{font-size:16px!important}}
+
+/* Keyboard users: "Skip to main content" link, hidden until tabbed to. */
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:100000;background:#111827;color:#fff;padding:10px 16px;border-radius:8px;font:700 15px/1.2 'Plus Jakarta Sans',system-ui,sans-serif;text-decoration:none}
+.skip-link:focus{left:8px}
+#main-content:focus{outline:none}
+
+/* Keyboard users: a visible ring on whatever has focus (shows for keyboard only, never on click/tap). */
+a:focus-visible,button:focus-visible,[role="button"]:focus-visible,summary:focus-visible{outline:2px solid #C8102E;outline-offset:2px}
+
+/* Visitors whose phone/computer is set to "reduce motion": stop decorative animation.
+   Content still appears; the hero video script already respects this setting. */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+}

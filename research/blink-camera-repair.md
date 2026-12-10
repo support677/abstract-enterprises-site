@@ -1,0 +1,190 @@
+
+## NYC hub, NYC — /blink-camera-repair-nyc (factory research, 2026-12-09)
+
+- All Blink cameras need 2.4 GHz Wi-Fi (802.11 b/g/n); they cannot join 5 GHz, even on merged band-steered networks; Wi-Fi 6 (802.11ax) and 802.11w are listed as not compatible (routers still work backward-compatibly) — https://support.blinkforhome.com/en_US/1862642
+- Blink requires 2 Mbps of upload speed available to the system at all times; streaming or gaming can interfere — https://support.blinkforhome.com/en_US/1862642
+- Blink says aim for 3 bars at the Sync Module and each camera; fewer than 3 bars can cause intermittent issues; check in app under More > Device Settings > General Settings > Network — https://support.blinkforhome.com/en_US/1862642
+- Cameras talk to the Sync Module over Low Frequency Radio (LFR) and to the router over 2.4 GHz Wi-Fi — https://support.blinkforhome.com/en_US/1862642
+- Sync Module reaches cameras up to 100 ft (30-33 m) "assuming a single building with standard construction" — https://support.blinkforhome.com/en_US/1862642
+- Brick, stone, concrete, steel and aluminum weaken the signal, even on 2.4 GHz; microwaves and garage door openers share 2.4 GHz and can interfere — https://support.blinkforhome.com/en_US/1862642
+- Blink placement guidance: Sync Module no less than 3 ft and no more than 10 ft from the router; poor spots are behind a TV, inside a closed cabinet, on top of the router, or in a basement — https://support.blinkforhome.com/en_US/1862642
+- Satellite internet not supported (latency); routers under 5 years old recommended; disable VPNs; disconnect extenders/pods during Sync Module setup; duplicate SSIDs to be avoided; security WEP/WPA/WPA2, DHCP — https://support.blinkforhome.com/en_US/1862642
+- Cameras should be within 100 ft of the Sync Module and at least 10 ft from the router; avoid thick walls, concrete, brick, stone or metal; don't put the router in closets, behind TVs or near dense materials — https://support.blinkforhome.com/en_US/improving-wi-fi-performance-for-your-blink-cameras
+- Sync Module 2 / XR LED patterns: solid blue = starting up; blinking blue + solid green = pairing mode; solid blue + blinking green = offline, trying to reconnect to previous network; solid red = can't connect or wrong Wi-Fi password; solid blue + solid green = online; no lights = power problem — https://support.blinkforhome.com/2258854
+- Sync Module offline causes per Blink: power interruptions (outages or unplugged a long time), changed Wi-Fi settings such as a new password, interference from pods or extenders; app shows "Sync Module is Offline" banner and blurred thumbnails — https://support.blinkforhome.com/en_US/how-to-reconfigure-your-sync-module
+- If still offline after power cycling and re-entering the password, Blink's last step is to delete and re-add the Sync Module; for XR, a MicroSD card that keeps taking it offline is likely faulty — https://support.blinkforhome.com/en_US/how-to-reconfigure-your-sync-module
+- Sync Module 2 supports up to ten Blink devices; needs always-on 2.4 GHz with at least 2 Mbps upload — https://support.blinkforhome.com/en_US/faq-sync-module-2
+- Sync Module 2 local storage: USB-A drive 1 GB to 256 GB with more than 375 MB free; drives over 256 GB or under 1 GB aren't recognized; below 375 MB free it is "Full"; eligible cameras include Wired Floodlight, Video Doorbell, Outdoor 4, Outdoor and Indoor (3rd Gen), Mini; if power is interrupted during saving the clip is lost — https://support.blinkforhome.com/en_US/faq-sync-module-2
+- Supported USB formats exFAT (recommended), FAT32, FAT; unsupported NTFS, APFS, HFS+, macOS Extended, EXT; app messages "USB Drive Not Compatible", "Format USB Drive", "USB Drive Full"; reformatting erases everything; legacy cameras and Sync Module Core don't support Local Storage or Clip Backup — https://support.blinkforhome.com/en_US/troubleshooting-usb-drive
+- Camera not responding causes: Sync Module can't talk to camera ("Camera Busy", "Thumbnail Failed"), fewer than 3 bars, distance beyond 100 ft, mesh problems, 2.4 GHz/Wi-Fi password change, upload bandwidth under 2 Mbps, power (dead outlet, wall switch, tripped breaker, faulty charger, damaged USB cable) — https://support.blinkforhome.com/en_US/one-camera-isnt-responding
+- Camera offline message appears when a camera can't talk to its Sync Module; causes include Sync Module offline, batteries, router/internet outage, changed Wi-Fi password, interference or distance; Blink recommends 1.5V lithium AA batteries — https://support.blinkforhome.com/en_US/issues-with-your-camera/camera-offline-message
+- Setup failures to connect to Sync Module: interference from smart thermostats, baby monitors, microwaves; keep Sync Module at least 3 ft from router; turn off mobile data, disable VPN/antivirus, disconnect extenders/mesh points; enable Local Network permission for the Blink app — https://support.blinkforhome.com/en_US/unable-to-connect-to-sync-module-when-setting-up-devices
+- Wired Floodlight: 100-240VAC, 45W, hardwired, no batteries; needs a 4-inch round UL-listed weatherproof electrical box (not included); connects directly to home Wi-Fi, no Sync Module required; USB local storage via Sync Module 2; 2600 lumens; Blink says permits and professional installation may be required by local law — https://support.blinkforhome.com/en_US/wired-floodlight-camera-faq
+- Wired Floodlight troubleshooting: needs a ground wire to operate; if it won't power on check the correct breaker and other devices on the circuit; consult a licensed electrician for wiring issues — https://support.blinkforhome.com/en_US/wired-floodlight-camera-troubleshooting
+- Live View without a Blink plan on Wired Floodlight and Mini: tap Continue every 60 seconds, capped at 5 minutes; Extended Live View with a plan runs up to 90 minutes, app only (not Alexa) — https://support.blinkforhome.com/en_US/extended-live-view
+- Live view failure causes (Asurion): weak Wi-Fi or interference, app settings/permissions, outdated firmware, camera busy recording/syncing, weak signal from thick walls or metal, low batteries (Blink disables Live View to save power) — https://www.asurion.com/connect/tech-tips/blink-live-view-not-working/
+- Blink app outage Friday Sept 26, 2025: reports from about 4:54 PM ET, 503 server errors, new sign-ups got 403; Amazon said recordings and notifications still worked and asked users to check for app updates; fix rolled out that evening — https://www.techbuzz.ai/articles/amazon-s-blink-app-crashes-nationwide-with-503-errors ; https://www.hashe.com/tech-news/the-blink-security-camera-app-was-down-but-amazon-rolled-out-a-fix
+- AWS outage Monday Oct 20, 2025: Ring and Blink owners reported widespread issues from about 3 a.m. Eastern; AWS appeared to be recovering by 9 a.m.; Blink was still coming back online when PCWorld wrote — https://www.pcworld.com/article/2947084/the-aws-outage-took-down-my-ring-cam-and-everyone-elses-too.html
+- Downdetector flagged Blink user reports "since 11:34 AM EDT" in a report dated Aug 26, 2026 (IBTimes AU); other monitors gave mixed signals; no Amazon statement at the time. Exact day unclear in the article — https://www.ibtimes.com.au/blink-security-connectivity-issues-mixed-reports-1874560
+- Co-op/condo: no NYC law prohibits hallway doorbell cameras, but a shareholder can't put one in a common area without board permission; some boards restrict angle, recording and retention (Habitat, Feb 20, 2023) — https://www.habitatmag.com/Publication-Content/Board-Operations/2023/2023-February/Video-Doorbells-Present-a-Conundrum-for-Co-op-and-Condo-Boards
+- Mott Haven (Bronx) building management told tenants to remove door cameras by a deadline (News 12, May 15, 2024) — https://bronx.news12.com/2024/05/15/mott-haven-tenants-forced-to-remove-door-cameras-say-theyre-already-feeling-less-safe/3tafOiumigGWzyWZxfSRoC
+- NYCHA tenants may use a video doorbell only if wireless and placed over the peephole or affixed with adhesive, no holes or alterations (from existing silo research) — research/blink-camera-installation.md (Brooklyn section)
+- iFixit Blink questions include "Blink won't connect with sync Module", "Two cameras stop connecting at the same time", "Outdoor camera full of rain water", "Foggy doorbell camera lens after rain", "My charging port broke" — https://www.ifixit.com/Answers/Device/Blink_Cameras/All
+- Reddit (r/blinkcameras, r/AskNYC, r/homesecurity) threads on Blink repair in NYC: EMPTY (no threads returned by search)
+- Yelp complaints for Blink repair in NYC: EMPTY
+- Local news about Blink failures specific to NYC: EMPTY (only national outage coverage found)
+
+### Questions people ask — Blink Camera Repair in NYC hub
+
+- PAA / PASF / Bing / DuckDuckGo / AnswerThePublic: EMPTY (not accessible in build env)
+- Reddit: EMPTY
+- Why does my Blink Sync Module keep going offline? — Blink support (Sync Module Troubleshooting) — https://support.blinkforhome.com/en_US/how-to-reconfigure-your-sync-module
+- Why can't my Blink connect to the Sync Module during setup? — Blink support — https://support.blinkforhome.com/en_US/unable-to-connect-to-sync-module-when-setting-up-devices
+- Blink won't connect with sync Module — iFixit Answers — https://www.ifixit.com/Answers/Device/Blink_Cameras/All
+- Two cameras stop connecting at the same time — iFixit Answers — https://www.ifixit.com/Answers/Device/Blink_Cameras/All
+- Why is Blink live view not working? — Asurion tech tips — https://www.asurion.com/connect/tech-tips/blink-live-view-not-working/
+- Why does my USB drive say not compatible / full? — Blink support — https://support.blinkforhome.com/en_US/troubleshooting-usb-drive
+- Is Blink down? / Why can't I get into the Blink app? — news coverage of Sept 26 2025 outage — https://www.techbuzz.ai/articles/amazon-s-blink-app-crashes-nationwide-with-503-errors
+- Does my Blink work on 5 GHz Wi-Fi? — Blink support Wi-Fi guide — https://support.blinkforhome.com/en_US/1862642
+- Blink Wired Floodlight won't power on — Blink support — https://support.blinkforhome.com/en_US/wired-floodlight-camera-troubleshooting
+- How do I get my Blink camera fixed? — versusguy (search result title) — https://versusguy.com/how-do-i-get-my-blink-camera-fixed/
+- Blink camera repair NYC — search returned HomeAdvisor/Thumbtack category listings, no Blink-specific repair shop — https://www.homeadvisor.com/tloc/New_York-NY/Surveillance-Cameras-Install-or-Repair
+
+### AI Overview — Blink Camera Repair in NYC hub
+
+- EMPTY — no Google AI Overview output for "Blink camera repair NYC" or "Blink camera not working" was visible in the build environment.
+
+## Brooklyn, Brooklyn — /blink-camera-repair-brooklyn (factory research, 2026-12-09)
+
+**Scope note:** "Brooklyn, Brooklyn" is the whole borough. Searches run Dec 9 2026 (WebSearch + WebFetch). The search tool returns web results only; Google People Also Ask / People Also Search For, Bing and DuckDuckGo SERP panels and AI Overview are not visible to it and are marked EMPTY. Nothing was invented to fill them.
+
+### Blink device behaviour (manufacturer support pages)
+- Outdoor and Indoor (3rd Gen), XT2 and XT flash a red LED every 3 seconds when disconnected from the internet; fresh batteries should give 5 long flashes, then a short flash every 3 seconds until connected; 5-6 red flashes after the blue recording light goes out = low batteries; a brief red flash during motion is normal; a red LED that stays on = contact Blink support — https://support.blinkforhome.com/en_US/issues-with-your-camera/red-light-on-a-camera
+- Outdoor 4 flashes red in setup mode or when changing systems or Wi-Fi; Video Doorbell's red ring flashes while seeking a connection; for both, remove batteries five seconds and reinsert if the LED does not behave as expected — same URL
+- Mini / Mini 2: red light = not connected to the internet; unplug and replug, then reset with a thin (not sharp) object; if red does not change within 120 seconds contact support — same URL
+- Video Doorbell wired power: chime system must provide 16-24 VAC at 50-60 Hz, 40 VA maximum; corroded or weathered wiring can affect voltage ("connect only bare, clean wires"); turn power off at the breaker and "consult a qualified electrician" — https://support.blinkforhome.com/en_US/troubleshooting-doorbell/troubleshoot-doorbell
+- "Wired power not supported" alert = existing chime wiring not compatible; doorbell defaults to Event Response mode: chime still sounds but on-demand Live View and manual thumbnail updates are unavailable — same URL
+- Doorbell offline steps per Blink: reboot router 30 s, check password, check signal under Device Settings > General Settings > Network, disable VPN, 2 Mbps upload minimum, move Sync Module closer if two bars or less; battery: remove 5 s, if no red LED replace with two new AA 1.5-volt lithium non-rechargeable batteries; if LED flashes hold Reset 5 s — same URL
+- Wired Doorbell 2K+: power problem signs = won't power on or flashing red, loses power at night or after the button is pressed, features can't be toggled, poor power rating in Device Health ("check your transformer and wiring"); transformer 12-24 V (US), 10-40 VA; non-approved power sources can damage the device; continuous or spontaneous ringing usually = bypass wire; buzzing or humming = power mismatch; reset = hold 30 s until LED flashes red and blue — https://support.blinkforhome.com/en_US/blink-wired-doorbell-2k-troubleshooting
+- One camera not responding: Sync Module reaches cameras up to 100 feet "assuming standard construction techniques (single building, no unusually dense construction materials)"; need 3 bars for camera-to-Wi-Fi and camera-to-Sync Module, fewer than 3 bars creates intermittent issues; power cycle by removing batteries 10 seconds; 2 Mb/s upload at all times; changed Wi-Fi password stops the system — https://support.blinkforhome.com/en_GB/issues-with-your-camera/one-camera-isnt-responding
+- Battery guide: Blink recommends Energizer lithium 1.5-volt non-rechargeable batteries; lithium "maintain performance in extreme temperatures"; replace on a low-battery alert or when the camera goes offline and the network is ruled out — https://support.blinkforhome.com/en_US/using-your-camera/battery-guide-for-your-blink-cameras
+- Outdoor 4 specs: operating temperature -4 to 113°F (-20°C to 45°C); 2 AA 1.5V lithium non-rechargeable; up to 2 years battery with default settings; Wi-Fi 2.4 GHz 802.11b/g/n — https://support.blinkforhome.com/en_US/outdoor4-camera-tech-specs
+- Retrigger time = time between end of a motion capture and start of a new one, during which the camera does not record; adjustable 10-60 s, default 30 s; default clip five seconds — https://support.blinkforhome.com/en_US/motion-detection/how-to-adjust-retrigger-time
+- Sync Module LEDs: solid blue = starting; solid blue + blinking green = offline, trying to reconnect; solid red = can't connect / password may be wrong; no LEDs = not plugged in or power issue; outages or long unplug can take it offline; steps: router 30 s, Sync Module 10 s, disconnect pods/extenders — https://support.blinkforhome.com/en_US/troubleshooting-sm/how-to-reconfigure-your-sync-module
+- Blink operating temperature FAQ page (support.blinkforhome.com/f-a-q): EMPTY (fetch blocked)
+- Asurion: camera not responding after a battery change = power issue or bug; not connecting = settings or out of range — https://asurion.com/connect/tech-tips/fix-blink-camera-not-working/
+- Earlier factory research (installation silo, Nov 2026) — Brick, concrete, stone and metal obstruct Sync Module signal; a second Sync Module can help — https://support.blinkforhome.com/troubleshooting-sm/improving-camera-connectivity-with-your-sync-modu ; Wireless chimes not compatible with Video Doorbell — Best Buy Q&A https://www.bestbuy.com/site/questions/blink-smart-wifi-video-doorbell--wired-battery-operated-white/6481226/question/257f44cd-eb6e-3bde-8536-180c5f5dbc8b ; Wired Doorbell 2K+ does not support mechanical chimes — https://support.blinkforhome.com/faq-doorbell/blink-video-doorbell-faq
+
+### Brooklyn buildings and rules
+- Brownstones were brick houses with a 4-to-6-inch brownstone facing on the street front — https://www.brownstoner.com/architecture/brownstone-brooklyn-architecture-charles-lockwood/
+- Rowhouses typically two to five stories, one or two families, some converted to more apartments — https://www.brownstoner.com/architecture/what-is-a-row-house-brooklyn-townhouse-architecture-history/
+- Brownstoner "Ask Brownstoner" Jul 8 2019: brownstone owner's doorbell wiring beyond repair; electrician warned "the thick walls of their brownstone might present an issue for some systems" — https://www.brownstoner.com/ask-brownstoner/wireless-doorbell-system-pros-cons
+- LPC designated Beverley Square West (118 houses, c.1894-1910, between Beverley and Cortelyou Roads) and Ditmas Park West (127 houses, mostly 1902-1910, between Dorchester Road and Ditmas Avenue) historic districts on Nov 25 2025; Queen Anne, Colonial Revival, Shingle styles; free-standing homes — https://www.nyc.gov/site/lpc/about/pr2025/lpc-designates-two-new-historic-districts-in-flatbush.page
+- LPC Permit Guidebook ch. 11: staff can permit security cameras meeting criteria; cameras well spaced; limited number per 25 ft of street frontage (two on small buildings per research pack); attach at mortar joints, plain masonry, wood or metalwork, never through cast iron or decorative surfaces; conduit concealed where possible, visible conduit up to about ten inches painted to match; doorbells within or adjacent to the door opening — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- Brooklyn Heights Historic District, Nov 23 1965, NYC's first — https://hdc.org/?p=34123
+- MapPLUTO Brooklyn: two-family lots 94,738; walk-ups 63,045; one-family 61,353; mixed with stores 18,260; elevator 4,026; pre-1940 recorded: B 65,735, C 50,793, A 44,781 — https://data.cityofnewyork.us/resource/64uk-42ks.json (research pack)
+- NYCHA house rules: tenant video doorbell must be wireless and over the peephole or adhered to the door, no holes — https://www.nyc.gov/assets/nycha/downloads/pdf/pp/house-rules-040821.pdf (earlier factory research)
+- Brick Underground: landlord permission needed for equipment in common areas, including hallway — https://www.brickunderground.com/live/creepy-neighbor-security-camera (earlier factory research)
+- Connextivity: co-ops/condos vary; many have never addressed it; hallway audio unsettled — https://www.connextivity.com/insights/nyc-apartment-security-safety-camera-laws (earlier factory research)
+
+### Package theft (local news)
+- Crown Heights, 240 Crown St (135 units): man used a child in a stroller to get buzzed in, took two packages from the lobby floor; reported Aug 14 2025 — https://brooklyn.news12.com/man-appears-to-use-child-in-a-stroller-to-get-inside-crown-heights-building-and-steal-package
+- Flatlands, Apr 16 2023: porch pirate stole a 2-year-old's birthday presents, caught on camera — https://brooklyn.news12.com/caught-on-camera-porch-pirate-in-flatlands-stole-2-year-olds-birthday-presents
+- Park Slope: thieves cut open packages inside the lobby — https://cbsnews.com/newyork/news/park-slope-package-thieves-caught-on-camera-nypd-brooklyn
+- Sheepshead Bay: porch theft on a home camera, gifts worth more than $700 — https://pix11.com/news/local-news/brooklyn/masked-man-caught-on-camera-stealing-packages-in-brooklyn/
+- NYPD / 311 package-theft counts for Brooklyn: EMPTY (not found)
+
+### Power outages (Con Edison, News 12 Brooklyn)
+- Jun 25 2025 heat: about 2,200 Brooklyn customers with power issues; Borough Park, Bay Ridge, Dyker Heights, Sunset Park, Williamsburg hardest hit; Con Ed lowered voltage in some areas — https://brooklyn.news12.com/2025/06/25/thousands-of-families-experiencing-power-issues-in-southwest-brooklyn/50AaFmoZ1Hp2QwkP9kJqLW
+- Aug 14 2025: over 5,600 customers in Midwood lost service just after 7 p.m., restored by 10:37 p.m.; downed lines — https://brooklyn.news12.com/2025/08/14/con-edison-restores-service-to-thousands-of-brooklyn-homes-after-power-outage/7eA3AQFKfA2O6eCXQoveUV
+- Dec 29 2025: 852 customers (530 by Monday night) out after a winter storm; melting snow and road salt seeping into underground equipment — https://brooklyn.news12.com/2025/12/30/weather-related-outages-keep-hundreds-of-brooklyn-households-in-the-dark/6jH9bZKGrtGANj6DOZo5qO
+- National Grid (gas) outages: not relevant to cameras; EMPTY
+
+### Reddit / forums
+- r/Brooklyn, r/blinkcameras, r/AskNYC threads on Blink in Brooklyn: EMPTY (no threads returned)
+- Social pulse last 30 days: EMPTY (research pack)
+
+### Questions people ask — Blink Camera Repair in Brooklyn
+- Google PAA / PASF, Bing, DuckDuckGo: EMPTY (not visible to the search tool)
+- Why is my Blink doorbell not working / unresponsive? — iFixit Blink Video Doorbell troubleshooting — https://www.ifixit.com/Troubleshooting/Blink_Video_Doorbell
+- Unresponsive video doorbell after battery change — iFixit community — same URL
+- Why does my Blink doorbell say "Wired power not supported"? — Blink support — https://support.blinkforhome.com/en_US/troubleshooting-doorbell/troubleshoot-doorbell
+- Why does my wired Blink doorbell ring by itself or hum? — Blink support — https://support.blinkforhome.com/en_US/blink-wired-doorbell-2k-troubleshooting
+- What does the red light on my Blink camera mean? — Blink support — https://support.blinkforhome.com/en_US/issues-with-your-camera/red-light-on-a-camera
+- Why is one camera not responding? — Blink support — https://support.blinkforhome.com/en_GB/issues-with-your-camera/one-camera-isnt-responding
+- Which batteries should go in a Blink camera / do they work in cold? — Blink battery guide — https://support.blinkforhome.com/en_US/using-your-camera/battery-guide-for-your-blink-cameras
+- Why did my Blink camera miss the motion? (retrigger) — Blink support — https://support.blinkforhome.com/en_US/motion-detection/how-to-adjust-retrigger-time
+- Can a wireless doorbell work through a brownstone's thick walls? — Brownstoner forum — https://www.brownstoner.com/ask-brownstoner/wireless-doorbell-system-pros-cons
+- Can my landlord stop my doorbell camera? — JustAnswer (earlier research) — https://www.justanswer.com/law/omn0j-live-rental-building-nyc-installed-blink.html
+- Do I need landmarks approval for a camera on a brownstone in a historic district? — LPC guidebook — URL above
+
+### AI Overview — Blink Camera Repair in Brooklyn
+- EMPTY (AI Overview not visible to the search tool)
+
+## Bronx, Bronx — /blink-camera-repair-bronx (factory research, 2026-12-09)
+
+- A Bronx wireless-camera installer lists Blink Outdoor 4 and Mini 2 as budget options and describes no-drill adhesive mounting as an option for renters who cannot drill into walls. This is a local provider’s description, not independent reporting: https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
+- The same provider advertises same-day wireless-camera diagnostics and repair in Bronx neighborhoods, but the page does not establish Blink-specific repair outcomes: https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
+- A Bronx camera-installation page says standard camera installation generally does not require a permit and notes that exterior hardware in landmark districts may require LPC approval. Treat this as the provider’s guidance; verify requirements for the specific building and work: https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- A Bronx apartment-building security page says low-voltage signaling/data wiring under 50 volts does not require an electrical permit under the cited city code, while new 120-volt circuits and fire-alarm work do. This is provider-published guidance, not a city record: https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+- Bronx-specific HPD violations, 311 complaints, DOB permits, and LPC records directly tied to Blink camera repair: EMPTY.
+- Local news or Reddit threads about Blink camera repair in the Bronx: EMPTY.
+- Bronx businesses or blocks with independently verified Blink-camera repair demand: EMPTY.
+- Nearby Yelp complaints or praise about comparable camera-repair services: EMPTY.
+- Google PAA/PASF, AnswerThePublic-style results, Bing and DuckDuckGo question results, Quora questions, and other platform questions: EMPTY. The available search results did not provide these results.
+- Pricing: a local provider publishes general Bronx security-camera repair ranges, but not a Blink-specific repair price. Do not present those general-system prices as Blink repair quotes: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+
+### Questions people ask — Blink Camera Repair in Bronx
+
+- EMPTY — source URL unavailable
+
+### AI Overview — Blink Camera Repair in Bronx
+
+- EMPTY — no AI Overview claims or cited sources were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-canarsie-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-spring-creek-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-starrett-city-brooklyn-ny
+- https://repairrama.com/camera-repair
+- https://senecasecurity.com/repair/security-cameras/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/repair
+- https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-homecrest-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+
+## Queens, Queens — /blink-camera-repair-queens (factory research, 2026-12-09)
+
+**Scope note:** "Queens, Queens" is the whole borough. Searches run Dec 9 2026 (WebSearch + WebFetch). Google People Also Ask / PASF, Bing, DuckDuckGo panels and AI Overview are not visible to the search tool and are marked EMPTY. Nothing was invented.
+
+- Sync Module XR: up to 10 Blink devices; Extended Range uses Blink's 900 MHz network, Outdoor 4 only, US and Canada only, up to 2 XRs per account on Extended Range; does not act as a Wi-Fi extender; microSD local storage up to 256 GB (exFAT recommended, FAT32, FAT); powered by USB-C from a 5V 1A USB-A adapter; Sync Module not required for Wired Floodlight, Video Doorbell or Mini — https://support.blinkforhome.com/en_US/sync-module-xr-faq
+- Cold and batteries (general, not Blink-specific): battery chemistry slows as temperature falls; at 32°F charge retention drops; between 14°F and -5°F many batteries enter a protective mode; below -5°F a battery may shut down until it warms (Techlicious, Feb 21 2025) — https://www.techlicious.com/tip/why-your-video-doorbell-may-stop-working-in-the-cold-and-how-to-fix-it/
+- Blink Outdoor 4 operating range -4 to 113°F, lithium AA recommended (already in silo research) — https://support.blinkforhome.com/en_US/outdoor4-camera-tech-specs
+- Southeast Queens heat-wave outage, June 23 2025: over 6,200 customers still out after 1,600+ restored, in Bellaire, Bellerose, Cambria Heights, Floral Park, Glen Oaks, Hollis, Holliswood, Jamaica, Jamaica Hills, Laurelton, Queens Village, Springfield Gardens, St. Albans and South Jamaica; area of about 166,000 customers; voltage cut 8 percent — https://www.coned.com/en/about-us/media-center/news/2025/06-23/coned-restoring-power-in-queens-due-to-heatwave ; https://qns.com/2025/06/power-southeast-queens-con-edison/
+- Northern Queens, July 2 2026: Con Edison asked about 127,000 customers in Auburndale, Bayside, Bay Terrace, Beechurst, College Point, Flushing, Douglaston, Douglaston Manor, Little Neck, Linden Hill, Murray Hill, Queensborough Hill, Whitestone and Willets Point to conserve energy; voltage lowered 8 percent; equipment problems — https://www.coned.com/en/about-us/media-center/news/2026/07-02/con-edison-asks-customers-in-areas-of-northern-queens-to-conserve-energy
+- Feb 7-9 2026 cold snap ("coldest weather in years", subzero wind chills): outages in Flushing, Jamaica and Richmond Hill, restoration expected by 3 p.m. Monday Feb 9 — https://www.cbsnews.com/amp/newyork/news/brooklyn-power-outage-extreme-cold-weather-con-edison
+- Package theft, Queens: homeowner Carlos Mejia (neighborhood not named) said he'd been hit dozens of times; his camera recorded a sneakers theft and the later decoy-package arrest (ABC7, Apr 4 2024) — https://abc7ny.com/porch-pirate-new-york-trap-fake-package/14616063/
+- Ozone Park: home surveillance video showed a young boy sent to take a birthday-gift package from a porch (ABC7, May 13 2019) — https://abc7ny.com/child-porch-pirate-caught-on-camera-in-queens/5298023/
+- Belle Harbor, Beach 139th St: thief looked straight into a surveillance camera before taking a package from a stoop; owner's camera covered two houses down (CBS New York, Dec 6 2017) — https://www.cbsnews.com/amp/newyork/news/queens-package-thief
+- Queens building stock: one-family 150,594 lots and two-family 96,359 lots, about 76% of 324,444 lots (NYC PLUTO, existing research pack) — https://data.cityofnewyork.us/resource/64uk-42ks.json
+- Reddit threads on Blink repair in Queens: EMPTY
+- Yelp reviews for Blink repair in Queens: EMPTY
+
+### Questions people ask — Blink Camera Repair in Queens
+
+- PAA / PASF / Bing / DuckDuckGo / AnswerThePublic: EMPTY (not visible in build env)
+- Why does my Blink camera stop working in cold weather? — Techlicious, Blink battery guide — https://www.techlicious.com/tip/why-your-video-doorbell-may-stop-working-in-the-cold-and-how-to-fix-it/
+- Do I need a Sync Module for a Blink doorbell, floodlight or Mini? — Blink Sync Module XR FAQ — https://support.blinkforhome.com/en_US/sync-module-xr-faq
+- Does the Sync Module XR extend my Wi-Fi? — Blink Sync Module XR FAQ — https://support.blinkforhome.com/en_US/sync-module-xr-faq
+- Why did my Blink system go offline after a power outage? — Blink Sync Module troubleshooting — https://support.blinkforhome.com/en_US/how-to-reconfigure-your-sync-module
+- Blink camera cold weather problems — search result title (scos.co.uk) — https://scos.co.uk/troubleshooting/blink/blink-cold-weather-problems
+
+### AI Overview — Blink Camera Repair in Queens
+
+- EMPTY — no AI Overview output visible in the build environment.
