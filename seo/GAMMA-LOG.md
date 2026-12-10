@@ -278,3 +278,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-09 | Smart Home Installation Queens | https://gamma.app/docs/mxfyzxhaksog5sh (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-queens
 2026-12-09 | Smart Home Installation Rockland County | https://gamma.app/docs/5c31xir3dngftzm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-rockland-county
 2026-12-09 | Smart Home Installation Staten Island | https://gamma.app/docs/cerjswohgkf067r (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-staten-island
+2026-12-09 | Smart Home Installation Suffolk County | https://gamma.app/docs/4mtlk3dnnw3q9cd (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-suffolk-county
+2026-12-09 | Home Automation Westchester County | https://gamma.app/docs/8wserqjzznw5rtr (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-westchester-county
+2026-12-09 | AV & Sound Installation Manhattan | https://gamma.app/docs/vdwuqhhuaiixwha (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-manhattan
+2026-12-09 | AV & Sound Installation Queens | https://gamma.app/docs/72gpq6mscy8fo7s (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-queens
+2026-12-09 | AV & Sound Installation Bronx | https://gamma.app/docs/km35hjfhgtzx9w9 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-bronx
