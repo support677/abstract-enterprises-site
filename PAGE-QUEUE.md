@@ -30,7 +30,7 @@ TODO | swiftlane-access-control-sullivan-county | Swiftlane Access Control | Sul
 TODO | unifi-access-control-sullivan-county | UniFi Access Control | Sullivan | up /unifi-access-control-hudson-valley | (845) 640-3835 | GBP Bronx
 # Anwar Dec 9 2026: repair-intent gap silos from Google Keyword Planner ("take these ... build pages for all of these ... I can get free traffic") - keyword lists in keywords/<silo>.md, photos in images/<silo>/. Hubs for every silo first, then boroughs/counties silo by silo (highest search volume first); neighborhood spokes later per PAGE PRIORITY.
 LIVE | blink-camera-repair-nyc | Blink Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | cctv-repair-nyc | CCTV Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | cctv-repair-nyc | CCTV Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | adt-camera-replacement-nyc | ADT Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | vivint-camera-replacement-nyc | Vivint Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | lorex-camera-repair-nyc | Lorex Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -44,7 +44,7 @@ TODO | simplisafe-camera-replacement-nyc | SimpliSafe Camera Replacement | NYC h
 TODO | hikvision-camera-repair-nyc | Hikvision Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | dahua-camera-repair-nyc | Dahua Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | blink-camera-repair-long-island | Blink Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | cctv-repair-long-island | CCTV Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | cctv-repair-long-island | CCTV Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | adt-camera-replacement-long-island | ADT Camera Replacement | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | vivint-camera-replacement-long-island | Vivint Camera Replacement | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | lorex-camera-repair-long-island | Lorex Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -86,12 +86,12 @@ TODO | blink-camera-repair-dutchess-county | Blink Camera Repair | Dutchess | up
 TODO | blink-camera-repair-ulster-county | Blink Camera Repair | Ulster | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | blink-camera-repair-sullivan-county | Blink Camera Repair | Sullivan | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | cctv-repair-manhattan | CCTV Repair | Manhattan | up /cctv-repair-nyc | (929) 560-0737 | GBP Bronx
-LIVE | cctv-repair-brooklyn | CCTV Repair | Brooklyn | up /cctv-repair-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | cctv-repair-brooklyn | CCTV Repair | Brooklyn | up /cctv-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | cctv-repair-queens | CCTV Repair | Queens | up /cctv-repair-nyc | (347) 434-6392 | GBP Bronx
-LIVE | cctv-repair-bronx | CCTV Repair | Bronx | up /cctv-repair-nyc | (646) 490-0629 | GBP Bronx
+REBUILD | cctv-repair-bronx | CCTV Repair | Bronx | up /cctv-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | cctv-repair-staten-island | CCTV Repair | Staten Island | up /cctv-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | cctv-repair-nassau-county | CCTV Repair | Nassau | up /cctv-repair-long-island | (516) 346-5778 | GBP Brooklyn
-LIVE | cctv-repair-suffolk-county | CCTV Repair | Suffolk | up /cctv-repair-long-island | (631) 407-2884 | GBP Brooklyn
+REBUILD | cctv-repair-suffolk-county | CCTV Repair | Suffolk | up /cctv-repair-long-island | (631) 407-2884 | GBP Brooklyn
 TODO | cctv-repair-westchester-county | CCTV Repair | Westchester | up /cctv-repair-hudson-valley | (914) 877-2578 | GBP Bronx
 TODO | cctv-repair-rockland-county | CCTV Repair | Rockland | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | cctv-repair-orange-county | CCTV Repair | Orange | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx

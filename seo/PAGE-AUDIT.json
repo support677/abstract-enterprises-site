@@ -72,7 +72,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 572
+"cursor": 872
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-10",
@@ -39383,7 +39383,7 @@
 ]
 },
 "butterflymx-installation-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 35,
 "first": [
 "rendered word count 1,189 (required 12,000-25,000)",
@@ -39428,7 +39428,7 @@
 ]
 },
 "capture-camera-installation-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "meta description is 187 chars (required 150-160)",
@@ -39452,7 +39452,7 @@
 ]
 },
 "capture-camera-installation-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -39479,7 +39479,7 @@
 ]
 },
 "capture-camera-installation-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -39506,7 +39506,7 @@
 ]
 },
 "capture-camera-installation-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -39531,7 +39531,7 @@
 ]
 },
 "capture-camera-installation-prices-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 220,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
@@ -39599,7 +39599,7 @@
 ]
 },
 "capture-camera-installation-prices-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 220,
 "first": [
 "rendered word count 2,315 (required 12,000-25,000)",
@@ -39667,7 +39667,7 @@
 ]
 },
 "capture-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
@@ -39738,7 +39738,7 @@
 ]
 },
 "capture-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 210,
 "first": [
 "rendered word count 2,405 (required 12,000-25,000)",
@@ -39808,7 +39808,7 @@
 ]
 },
 "capture-camera-installation-prices-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
@@ -39878,7 +39878,7 @@
 ]
 },
 "capture-camera-installation-prices-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 225,
 "first": [
 "rendered word count 2,321 (required 12,000-25,000)",
@@ -39949,7 +39949,7 @@
 ]
 },
 "capture-camera-installation-prices-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
@@ -40020,7 +40020,7 @@
 ]
 },
 "capture-camera-installation-prices-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 2,315 (required 12,000-25,000)",
@@ -40090,7 +40090,7 @@
 ]
 },
 "capture-camera-installation-prices-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
@@ -40161,7 +40161,7 @@
 ]
 },
 "capture-camera-installation-prices-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
@@ -40232,7 +40232,7 @@
 ]
 },
 "capture-camera-installation-prices-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 225,
 "first": [
 "rendered word count 2,315 (required 12,000-25,000)",
@@ -40303,7 +40303,7 @@
 ]
 },
 "capture-camera-installation-prices-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
@@ -40374,7 +40374,7 @@
 ]
 },
 "capture-camera-installation-prices-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 220,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
@@ -40442,7 +40442,7 @@
 ]
 },
 "capture-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
@@ -40513,7 +40513,7 @@
 ]
 },
 "capture-camera-installation-prices-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
@@ -40584,7 +40584,7 @@
 ]
 },
 "capture-camera-installation-prices-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
@@ -40655,7 +40655,7 @@
 ]
 },
 "cat6-installation-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 103,
 "first": [
 "rendered word count 6,645 (required 12,000-25,000)",
@@ -40721,7 +40721,7 @@
 ]
 },
 "cat6-installation-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 97,
 "first": [
 "rendered word count 6,741 (required 12,000-25,000)",
@@ -40786,7 +40786,7 @@
 ]
 },
 "cat6-installation-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 67,
 "first": [
 "rendered word count 5,822 (required 12,000-25,000)",
@@ -40855,7 +40855,7 @@
 ]
 },
 "cat6-installation-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 100,
 "first": [
 "rendered word count 7,237 (required 12,000-25,000)",
@@ -40921,7 +40921,7 @@
 ]
 },
 "cat6-installation-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 95,
 "first": [
 "rendered word count 7,906 (required 12,000-25,000)",
@@ -40988,7 +40988,7 @@
 ]
 },
 "cat6-installation-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 90,
 "first": [
 "rendered word count 7,231 (required 12,000-25,000)",
@@ -41055,7 +41055,7 @@
 ]
 },
 "cat6-installation-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 107,
 "first": [
 "rendered word count 7,218 (required 12,000-25,000)",
@@ -41126,7 +41126,7 @@
 ]
 },
 "cat6-installation-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 80,
 "first": [
 "meta description is 191 chars (required 150-160)",
@@ -41183,7 +41183,7 @@
 ]
 },
 "cat6-installation-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 89,
 "first": [
 "rendered word count 6,936 (required 12,000-25,000)",
@@ -41252,7 +41252,7 @@
 ]
 },
 "cat6-installation-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 47,
 "first": [
 "rendered word count 5,864 (required 12,000-25,000)",
@@ -41309,7 +41309,7 @@
 ]
 },
 "cat6-installation-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 109,
 "first": [
 "rendered word count 6,348 (required 12,000-25,000)",
@@ -41376,7 +41376,7 @@
 ]
 },
 "cat6-installation-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 87,
 "first": [
 "rendered word count 6,615 (required 12,000-25,000)",
@@ -41445,7 +41445,7 @@
 ]
 },
 "cat6-installation-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 96,
 "first": [
 "rendered word count 6,596 (required 12,000-25,000)",
@@ -41514,7 +41514,7 @@
 ]
 },
 "cat6-installation-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 70,
 "first": [
 "rendered word count 7,069 (required 12,000-25,000)",
@@ -41584,7 +41584,7 @@
 ]
 },
 "cat6-installation-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 68,
 "first": [
 "rendered word count 6,143 (required 12,000-25,000)",
@@ -41653,7 +41653,7 @@
 ]
 },
 "cat6-installation-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 108,
 "first": [
 "rendered word count 6,856 (required 12,000-25,000)",
@@ -41719,7 +41719,7 @@
 ]
 },
 "cat6-repair-astoria-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 18,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -41744,7 +41744,7 @@
 ]
 },
 "cat6-repair-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 22,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -41769,7 +41769,7 @@
 ]
 },
 "cat6-repair-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 20,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -41795,7 +41795,7 @@
 ]
 },
 "cat6-repair-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 18,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -41821,7 +41821,7 @@
 ]
 },
 "cat6-repair-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -41847,7 +41847,7 @@
 ]
 },
 "cat6-repair-financial-district-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -41873,7 +41873,7 @@
 ]
 },
 "cat6-repair-flushing-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -41898,7 +41898,7 @@
 ]
 },
 "cat6-repair-fordham-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -41923,7 +41923,7 @@
 ]
 },
 "cat6-repair-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 18,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -41950,7 +41950,7 @@
 ]
 },
 "cat6-repair-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -41977,7 +41977,7 @@
 ]
 },
 "cat6-repair-long-island-city-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 18,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42003,7 +42003,7 @@
 ]
 },
 "cat6-repair-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42029,7 +42029,7 @@
 ]
 },
 "cat6-repair-midtown-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42054,7 +42054,7 @@
 ]
 },
 "cat6-repair-mott-haven-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 18,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42079,7 +42079,7 @@
 ]
 },
 "cat6-repair-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42105,7 +42105,7 @@
 ]
 },
 "cat6-repair-new-dorp-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 23,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42130,7 +42130,7 @@
 ]
 },
 "cat6-repair-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 21,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42157,7 +42157,7 @@
 ]
 },
 "cat6-repair-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42183,7 +42183,7 @@
 ]
 },
 "cat6-repair-park-slope-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42203,7 +42203,7 @@
 ]
 },
 "cat6-repair-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42229,7 +42229,7 @@
 ]
 },
 "cat6-repair-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 19,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42255,7 +42255,7 @@
 ]
 },
 "cat6-repair-riverdale-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 20,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42280,7 +42280,7 @@
 ]
 },
 "cat6-repair-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42306,7 +42306,7 @@
 ]
 },
 "cat6-repair-st-george-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 19,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42331,7 +42331,7 @@
 ]
 },
 "cat6-repair-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 20,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42357,7 +42357,7 @@
 ]
 },
 "cat6-repair-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42383,7 +42383,7 @@
 ]
 },
 "cat6-repair-tottenville-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42407,7 +42407,7 @@
 ]
 },
 "cat6-repair-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42432,7 +42432,7 @@
 ]
 },
 "cat6-repair-upper-west-side-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42458,7 +42458,7 @@
 ]
 },
 "cat6-repair-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42484,7 +42484,7 @@
 ]
 },
 "cat6-repair-williamsburg-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -42509,7 +42509,7 @@
 ]
 },
 "cctv-installation-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 7,
 "first": [
 "Service schema: no offers (Offer with the area's starting price)",
@@ -42528,7 +42528,7 @@
 ]
 },
 "cctv-installation-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 16,
 "first": [
 "Service schema: no offers (Offer with the area's starting price)",
@@ -42548,7 +42548,7 @@
 ]
 },
 "cctv-installation-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 7,
 "first": [
 "answer-first: first sentence must give the starting price $1,299 from /security-camera-pricing-dutchess-county: 'CCTV installation in Dutchess County, NY means a wired camera system whose recorder sits on your property, wri'",
@@ -42567,7 +42567,7 @@
 ]
 },
 "cctv-installation-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 7,
 "first": [
 "answer-first: first sentence must give the starting price $1,099 from lowest of the hudson-valley area price pages (security-camera-pricing-*): 'CCTV installation Hudson Valley owners can count on starts with one honest fact: the properties here are bigge'",
@@ -42586,7 +42586,7 @@
 ]
 },
 "cctv-installation-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 9,
 "first": [
 "answer-first: first sentence must give the starting price $999 from lowest of the long-island area price pages (security-camera-pricing-*): 'CCTV installation Long Island jobs start with distance, because properties here are spread out.'",
@@ -42607,7 +42607,7 @@
 ]
 },
 "cctv-installation-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 6,
 "first": [
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -42625,7 +42625,7 @@
 ]
 },
 "cctv-installation-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 8,
 "first": [
 "answer-first: first sentence must give the starting price $999 from /security-camera-pricing-nassau-county: 'CCTV installation in Nassau County means a wired camera system, recorded on a DVR or NVR inside your own house'",
@@ -42645,7 +42645,7 @@
 ]
 },
 "cctv-installation-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 15,
 "first": [
 "Service schema: no offers (Offer with the area's starting price)",
@@ -42665,7 +42665,7 @@
 ]
 },
 "cctv-installation-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 6,
 "first": [
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -42683,7 +42683,7 @@
 ]
 },
 "cctv-installation-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 7,
 "first": [
 "answer-first: first sentence must give the starting price $1,199 from /security-camera-pricing-putnam-county: 'CCTV installation in Putnam County NY is mostly about the private stretch between the public road and your fro'",
@@ -42702,7 +42702,7 @@
 ]
 },
 "cctv-installation-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 7,
 "first": [
 "Service schema: no offers (Offer with the area's starting price)",
@@ -42721,7 +42721,7 @@
 ]
 },
 "cctv-installation-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 7,
 "first": [
 "answer-first: first sentence must give the starting price $1,099 from /security-camera-pricing-rockland-county: 'CCTV installation in Rockland County means a wired camera system, with the cameras, the cable and a DVR or NVR'",
@@ -42740,7 +42740,7 @@
 ]
 },
 "cctv-installation-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 8,
 "first": [
 "answer-first: first sentence must give the starting price $999 from /security-camera-pricing-staten-island: 'CCTV installation in Staten Island means a wired camera system that records to a recorder you own, sized for h'",
@@ -42760,7 +42760,7 @@
 ]
 },
 "cctv-installation-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 8,
 "first": [
 "answer-first: first sentence must give the starting price $1,099 from /security-camera-pricing-suffolk-county: 'CCTV installation in Suffolk County is mostly a problem of distance.'",
@@ -42780,13 +42780,13 @@
 ]
 },
 "cctv-installation-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "cctv-installation-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 6,
 "first": [
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -42804,187 +42804,232 @@
 ]
 },
 "cctv-repair-bronx": {
-"checked": "2026-12-09",
-"fails": 0,
-"first": [],
-"kinds": []
+"checked": "2026-12-10",
+"fails": 1,
+"first": [
+"no cross-link to live sibling /cctv-repair-suffolk-county"
+],
+"kinds": [
+"no cross-link to live sibling /cctv-repair-suffolk-county"
+]
+},
+"cctv-repair-brooklyn": {
+"checked": "2026-12-10",
+"fails": 1,
+"first": [
+"no cross-link to live sibling /cctv-repair-suffolk-county"
+],
+"kinds": [
+"no cross-link to live sibling /cctv-repair-suffolk-county"
+]
+},
+"cctv-repair-long-island": {
+"checked": "2026-12-10",
+"fails": 1,
+"first": [
+"no cross-link to live sibling /cctv-repair-suffolk-county"
+],
+"kinds": [
+"no cross-link to live sibling /cctv-repair-suffolk-county"
+]
 },
 "cctv-repair-nyc": {
-"checked": "2026-12-09",
-"fails": 0,
-"first": [],
-"kinds": []
+"checked": "2026-12-10",
+"fails": 1,
+"first": [
+"no cross-link to live sibling /cctv-repair-suffolk-county"
+],
+"kinds": [
+"no cross-link to live sibling /cctv-repair-suffolk-county"
+]
+},
+"cctv-repair-suffolk-county": {
+"checked": "2026-12-10",
+"fails": 5,
+"first": [
+"live sibling cctv-repair-bronx doesn't link back to /cctv-repair-suffolk-county",
+"live sibling cctv-repair-brooklyn doesn't link back to /cctv-repair-suffolk-county",
+"live sibling cctv-repair-long-island doesn't link back to /cctv-repair-suffolk-county",
+"live sibling cctv-repair-nyc doesn't link back to /cctv-repair-suffolk-county"
+],
+"kinds": [
+"live sibling cctv-repair-bronx doesn't link back to /cctv-repair-suffolk-county",
+"live sibling cctv-repair-brooklyn doesn't link back to /cctv-repair-suffolk-county",
+"live sibling cctv-repair-long-island doesn't link back to /cctv-repair-suffolk-county",
+"live sibling cctv-repair-nyc doesn't link back to /cctv-repair-suffolk-county",
+"parent hub cctv-repair-long-island doesn't link down to /cctv-repair-suffolk-county"
+]
 },
 "co-op-board-intercom-upgrade": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-camera-installation-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-camera-installation-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-camera-installation-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-camera-installation-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-camera-installation-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-camera-installation-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-camera-installation-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-camera-installation-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-camera-installation-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-camera-installation-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-camera-installation-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-camera-installation-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "co-op-security-systems-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "comelit-intercom-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 4,
 "first": [
 "no cross-link to live sibling /comelit-intercom-dutchess-county",
@@ -43000,7 +43045,7 @@
 ]
 },
 "comelit-intercom-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 4,
 "first": [
 "no cross-link to live sibling /comelit-intercom-dutchess-county",
@@ -43016,7 +43061,7 @@
 ]
 },
 "comelit-intercom-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "live sibling comelit-intercom-bronx doesn't link back to /comelit-intercom-dutchess-county",
@@ -43042,7 +43087,7 @@
 ]
 },
 "comelit-intercom-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 4,
 "first": [
 "no cross-link to live sibling /comelit-intercom-dutchess-county",
@@ -43058,7 +43103,7 @@
 ]
 },
 "comelit-intercom-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 4,
 "first": [
 "no cross-link to live sibling /comelit-intercom-dutchess-county",
@@ -43074,7 +43119,7 @@
 ]
 },
 "comelit-intercom-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 4,
 "first": [
 "no cross-link to live sibling /comelit-intercom-dutchess-county",
@@ -43090,7 +43135,7 @@
 ]
 },
 "comelit-intercom-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 3,
 "first": [
 "no cross-link to live sibling /comelit-intercom-dutchess-county",
@@ -43104,7 +43149,7 @@
 ]
 },
 "comelit-intercom-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 4,
 "first": [
 "no cross-link to live sibling /comelit-intercom-dutchess-county",
@@ -43120,13 +43165,13 @@
 ]
 },
 "comelit-intercom-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "comelit-intercom-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "live sibling comelit-intercom-bronx doesn't link back to /comelit-intercom-putnam-county",
@@ -43152,7 +43197,7 @@
 ]
 },
 "comelit-intercom-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 4,
 "first": [
 "no cross-link to live sibling /comelit-intercom-dutchess-county",
@@ -43168,7 +43213,7 @@
 ]
 },
 "comelit-intercom-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 3,
 "first": [
 "no cross-link to live sibling /comelit-intercom-dutchess-county",
@@ -43182,7 +43227,7 @@
 ]
 },
 "comelit-intercom-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 4,
 "first": [
 "no cross-link to live sibling /comelit-intercom-dutchess-county",
@@ -43198,7 +43243,7 @@
 ]
 },
 "comelit-intercom-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "live sibling comelit-intercom-bronx doesn't link back to /comelit-intercom-suffolk-county",
@@ -43224,19 +43269,19 @@
 ]
 },
 "comelit-intercom-sullivan-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "comelit-intercom-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "comelit-intercom-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "live sibling comelit-intercom-bronx doesn't link back to /comelit-intercom-westchester-county",
@@ -43260,7 +43305,7 @@
 ]
 },
 "commercial-security-camera-installation-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 192,
 "first": [
 "rendered word count 4,912 (required 12,000-25,000)",
@@ -43340,7 +43385,7 @@
 ]
 },
 "commercial-security-camera-installation-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 190,
 "first": [
 "rendered word count 4,805 (required 12,000-25,000)",
@@ -43417,7 +43462,7 @@
 ]
 },
 "commercial-security-camera-installation-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -43441,7 +43486,7 @@
 ]
 },
 "commercial-security-camera-installation-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 175,
 "first": [
 "rendered word count 4,699 (required 12,000-25,000)",
@@ -43517,7 +43562,7 @@
 ]
 },
 "commercial-security-camera-installation-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 177,
 "first": [
 "rendered word count 4,712 (required 12,000-25,000)",
@@ -43594,7 +43639,7 @@
 ]
 },
 "commercial-security-camera-installation-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 177,
 "first": [
 "rendered word count 4,886 (required 12,000-25,000)",
@@ -43677,7 +43722,7 @@
 ]
 },
 "commercial-security-camera-installation-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 192,
 "first": [
 "rendered word count 4,860 (required 12,000-25,000)",
@@ -43760,7 +43805,7 @@
 ]
 },
 "commercial-security-camera-installation-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 176,
 "first": [
 "rendered word count 4,719 (required 12,000-25,000)",
@@ -43826,7 +43871,7 @@
 ]
 },
 "commercial-security-camera-installation-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 184,
 "first": [
 "rendered word count 4,938 (required 12,000-25,000)",
@@ -43907,7 +43952,7 @@
 ]
 },
 "commercial-security-camera-installation-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 173,
 "first": [
 "rendered word count 4,984 (required 12,000-25,000)",
@@ -43989,7 +44034,7 @@
 ]
 },
 "commercial-security-camera-installation-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 193,
 "first": [
 "rendered word count 4,781 (required 12,000-25,000)",
@@ -44069,7 +44114,7 @@
 ]
 },
 "commercial-security-camera-installation-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 184,
 "first": [
 "rendered word count 4,958 (required 12,000-25,000)",
@@ -44150,7 +44195,7 @@
 ]
 },
 "commercial-security-camera-installation-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 176,
 "first": [
 "rendered word count 4,895 (required 12,000-25,000)",
@@ -44229,7 +44274,7 @@
 ]
 },
 "commercial-security-camera-installation-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 177,
 "first": [
 "rendered word count 5,100 (required 12,000-25,000)",
@@ -44306,7 +44351,7 @@
 ]
 },
 "commercial-security-camera-installation-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 168,
 "first": [
 "rendered word count 5,063 (required 12,000-25,000)",
@@ -44386,7 +44431,7 @@
 ]
 },
 "commercial-security-camera-installation-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 193,
 "first": [
 "rendered word count 4,950 (required 12,000-25,000)",
@@ -44467,7 +44512,7 @@
 ]
 },
 "commercial-security-systems-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 108,
 "first": [
 "rendered word count 11,764 (required 12,000-25,000)",
@@ -44516,7 +44561,7 @@
 ]
 },
 "commercial-security-systems-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 102,
 "first": [
 "rendered word count 11,304 (required 12,000-25,000)",
@@ -44565,7 +44610,7 @@
 ]
 },
 "commercial-security-systems-dutchess": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 46,
 "first": [
 "rendered word count 11,765 (required 12,000-25,000)",
@@ -44612,7 +44657,7 @@
 ]
 },
 "commercial-security-systems-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 40,
 "first": [
 "rendered word count 11,743 (required 12,000-25,000)",
@@ -44655,7 +44700,7 @@
 ]
 },
 "commercial-security-systems-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 30,
 "first": [
 "rendered word count 11,428 (required 12,000-25,000)",
@@ -44692,7 +44737,7 @@
 ]
 },
 "commercial-security-systems-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 88,
 "first": [
 "rendered word count 11,279 (required 12,000-25,000)",
@@ -44741,7 +44786,7 @@
 ]
 },
 "commercial-security-systems-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 122,
 "first": [
 "rendered word count 11,844 (required 12,000-25,000)",
@@ -44794,7 +44839,7 @@
 ]
 },
 "commercial-security-systems-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 45,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -44836,7 +44881,7 @@
 ]
 },
 "commercial-security-systems-orange": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 61,
 "first": [
 "meta description is 199 chars (required 150-160)",
@@ -44877,7 +44922,7 @@
 ]
 },
 "commercial-security-systems-putnam": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 54,
 "first": [
 "rendered word count 11,840 (required 12,000-25,000)",
@@ -44923,7 +44968,7 @@
 ]
 },
 "commercial-security-systems-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 98,
 "first": [
 "rendered word count 11,341 (required 12,000-25,000)",
@@ -44971,7 +45016,7 @@
 ]
 },
 "commercial-security-systems-rockland": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 85,
 "first": [
 "rendered word count 11,774 (required 12,000-25,000)",
@@ -45020,7 +45065,7 @@
 ]
 },
 "commercial-security-systems-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 62,
 "first": [
 "rendered word count 11,772 (required 12,000-25,000)",
@@ -45069,7 +45114,7 @@
 ]
 },
 "commercial-security-systems-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 85,
 "first": [
 "rendered word count 11,483 (required 12,000-25,000)",
@@ -45120,7 +45165,7 @@
 ]
 },
 "commercial-security-systems-ulster": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 47,
 "first": [
 "meta description is 220 chars (required 150-160)",
@@ -45161,7 +45206,7 @@
 ]
 },
 "commercial-security-systems-westchester": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 77,
 "first": [
 "rendered word count 11,669 (required 12,000-25,000)",
@@ -45208,193 +45253,193 @@
 ]
 },
 "condo-intercom-replacement": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-camera-installation-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-camera-installation-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-camera-installation-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-camera-installation-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-camera-installation-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-camera-installation-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-camera-installation-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-camera-installation-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-camera-installation-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-camera-installation-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-camera-installation-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-camera-installation-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-camera-installation-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-sullivan-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "condo-security-systems-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "construction-site-security-camera-installation-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 33,
 "first": [
 "rendered word count 9,086 (required 12,000-25,000)",
@@ -45436,7 +45481,7 @@
 ]
 },
 "construction-site-security-camera-installation-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 33,
 "first": [
 "rendered word count 9,299 (required 12,000-25,000)",
@@ -45479,7 +45524,7 @@
 ]
 },
 "construction-site-security-camera-installation-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 59,
 "first": [
 "rendered word count 7,371 (required 12,000-25,000)",
@@ -45523,7 +45568,7 @@
 ]
 },
 "construction-site-security-camera-installation-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 34,
 "first": [
 "rendered word count 9,273 (required 12,000-25,000)",
@@ -45568,7 +45613,7 @@
 ]
 },
 "construction-site-security-camera-installation-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 35,
 "first": [
 "rendered word count 9,383 (required 12,000-25,000)",
@@ -45614,7 +45659,7 @@
 ]
 },
 "construction-site-security-camera-installation-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 33,
 "first": [
 "rendered word count 9,187 (required 12,000-25,000)",
@@ -45658,7 +45703,7 @@
 ]
 },
 "construction-site-security-camera-installation-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 62,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -45699,7 +45744,7 @@
 ]
 },
 "construction-site-security-camera-installation-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 25,
 "first": [
 "rendered word count 10,420 (required 12,000-25,000)",
@@ -45734,7 +45779,7 @@
 ]
 },
 "construction-site-security-camera-installation-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 62,
 "first": [
 "rendered word count 7,514 (required 12,000-25,000)",
@@ -45778,7 +45823,7 @@
 ]
 },
 "construction-site-security-camera-installation-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 59,
 "first": [
 "rendered word count 7,546 (required 12,000-25,000)",
@@ -45822,7 +45867,7 @@
 ]
 },
 "construction-site-security-camera-installation-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 35,
 "first": [
 "rendered word count 9,064 (required 12,000-25,000)",
@@ -45867,7 +45912,7 @@
 ]
 },
 "construction-site-security-camera-installation-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 62,
 "first": [
 "rendered word count 7,484 (required 12,000-25,000)",
@@ -45911,7 +45956,7 @@
 ]
 },
 "construction-site-security-camera-installation-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 34,
 "first": [
 "rendered word count 8,894 (required 12,000-25,000)",
@@ -45955,7 +46000,7 @@
 ]
 },
 "construction-site-security-camera-installation-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 63,
 "first": [
 "title is 64 chars (max 60): Construction Site Security Camera Installation Suffolk County NY",
@@ -45997,7 +46042,7 @@
 ]
 },
 "construction-site-security-camera-installation-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 58,
 "first": [
 "rendered word count 7,449 (required 12,000-25,000)",
@@ -46040,7 +46085,7 @@
 ]
 },
 "construction-site-security-camera-installation-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 36,
 "first": [
 "rendered word count 8,002 (required 12,000-25,000)",
@@ -46079,7 +46124,7 @@
 ]
 },
 "d-link-camera-installation-prices-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 130,
 "first": [
 "rendered word count 1,173 (required 12,000-25,000)",
@@ -46146,7 +46191,7 @@
 ]
 },
 "d-link-camera-installation-prices-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 130,
 "first": [
 "rendered word count 1,131 (required 12,000-25,000)",
@@ -46213,7 +46258,7 @@
 ]
 },
 "d-link-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 136,
 "first": [
 "rendered word count 1,173 (required 12,000-25,000)",
@@ -46284,7 +46329,7 @@
 ]
 },
 "d-link-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 121,
 "first": [
 "rendered word count 1,215 (required 12,000-25,000)",
@@ -46354,7 +46399,7 @@
 ]
 },
 "d-link-camera-installation-prices-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 135,
 "first": [
 "rendered word count 1,173 (required 12,000-25,000)",
@@ -46424,7 +46469,7 @@
 ]
 },
 "d-link-camera-installation-prices-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 135,
 "first": [
 "rendered word count 1,137 (required 12,000-25,000)",
@@ -46494,7 +46539,7 @@
 ]
 },
 "d-link-camera-installation-prices-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 136,
 "first": [
 "rendered word count 1,173 (required 12,000-25,000)",
@@ -46565,7 +46610,7 @@
 ]
 },
 "d-link-camera-installation-prices-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 134,
 "first": [
 "rendered word count 1,131 (required 12,000-25,000)",
@@ -46634,7 +46679,7 @@
 ]
 },
 "d-link-camera-installation-prices-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 136,
 "first": [
 "rendered word count 1,173 (required 12,000-25,000)",
@@ -46705,7 +46750,7 @@
 ]
 },
 "d-link-camera-installation-prices-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 136,
 "first": [
 "rendered word count 1,173 (required 12,000-25,000)",
@@ -46776,7 +46821,7 @@
 ]
 },
 "d-link-camera-installation-prices-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 135,
 "first": [
 "rendered word count 1,131 (required 12,000-25,000)",
@@ -46846,7 +46891,7 @@
 ]
 },
 "d-link-camera-installation-prices-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 136,
 "first": [
 "rendered word count 1,173 (required 12,000-25,000)",
@@ -46917,7 +46962,7 @@
 ]
 },
 "d-link-camera-installation-prices-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 131,
 "first": [
 "rendered word count 1,173 (required 12,000-25,000)",
@@ -46985,7 +47030,7 @@
 ]
 },
 "d-link-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 136,
 "first": [
 "rendered word count 1,173 (required 12,000-25,000)",
@@ -47056,7 +47101,7 @@
 ]
 },
 "d-link-camera-installation-prices-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 136,
 "first": [
 "rendered word count 1,173 (required 12,000-25,000)",
@@ -47127,7 +47172,7 @@
 ]
 },
 "d-link-camera-installation-prices-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 136,
 "first": [
 "rendered word count 1,173 (required 12,000-25,000)",
@@ -47198,7 +47243,7 @@
 ]
 },
 "dahua-camera-installation-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 180,
 "first": [
 "rendered word count 5,754 (required 12,000-25,000)",
@@ -47266,7 +47311,7 @@
 ]
 },
 "dahua-camera-installation-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 167,
 "first": [
 "rendered word count 5,735 (required 12,000-25,000)",
@@ -47334,7 +47379,7 @@
 ]
 },
 "dahua-camera-installation-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 223,
 "first": [
 "rendered word count 5,884 (required 12,000-25,000)",
@@ -47408,7 +47453,7 @@
 ]
 },
 "dahua-camera-installation-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 170,
 "first": [
 "rendered word count 6,019 (required 12,000-25,000)",
@@ -47464,7 +47509,7 @@
 ]
 },
 "dahua-camera-installation-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -47489,7 +47534,7 @@
 ]
 },
 "dahua-camera-installation-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 153,
 "first": [
 "rendered word count 5,608 (required 12,000-25,000)",
@@ -47553,7 +47598,7 @@
 ]
 },
 "dahua-camera-installation-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 212,
 "first": [
 "rendered word count 5,705 (required 12,000-25,000)",
@@ -47634,7 +47679,7 @@
 ]
 },
 "dahua-camera-installation-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 139,
 "first": [
 "rendered word count 6,189 (required 12,000-25,000)",
@@ -47696,7 +47741,7 @@
 ]
 },
 "dahua-camera-installation-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -47720,7 +47765,7 @@
 ]
 },
 "dahua-camera-installation-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 209,
 "first": [
 "rendered word count 5,876 (required 12,000-25,000)",
@@ -47795,7 +47840,7 @@
 ]
 },
 "dahua-camera-installation-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 190,
 "first": [
 "rendered word count 5,837 (required 12,000-25,000)",
@@ -47867,7 +47912,7 @@
 ]
 },
 "dahua-camera-installation-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 221,
 "first": [
 "rendered word count 5,712 (required 12,000-25,000)",
@@ -47942,7 +47987,7 @@
 ]
 },
 "dahua-camera-installation-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 166,
 "first": [
 "rendered word count 5,879 (required 12,000-25,000)",
@@ -48015,7 +48060,7 @@
 ]
 },
 "dahua-camera-installation-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -48040,7 +48085,7 @@
 ]
 },
 "dahua-camera-installation-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 197,
 "first": [
 "rendered word count 5,965 (required 12,000-25,000)",
@@ -48110,7 +48155,7 @@
 ]
 },
 "dahua-camera-installation-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 220,
 "first": [
 "rendered word count 5,718 (required 12,000-25,000)",
@@ -48184,7 +48229,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 307,
 "first": [
 "rendered word count 4,592 (required 12,000-25,000)",
@@ -48252,7 +48297,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 307,
 "first": [
 "rendered word count 4,548 (required 12,000-25,000)",
@@ -48320,7 +48365,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 312,
 "first": [
 "rendered word count 4,592 (required 12,000-25,000)",
@@ -48391,7 +48436,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 297,
 "first": [
 "rendered word count 4,636 (required 12,000-25,000)",
@@ -48461,7 +48506,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 311,
 "first": [
 "rendered word count 4,592 (required 12,000-25,000)",
@@ -48531,7 +48576,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 312,
 "first": [
 "rendered word count 4,554 (required 12,000-25,000)",
@@ -48602,7 +48647,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 312,
 "first": [
 "rendered word count 4,592 (required 12,000-25,000)",
@@ -48673,7 +48718,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 311,
 "first": [
 "rendered word count 4,548 (required 12,000-25,000)",
@@ -48743,7 +48788,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 312,
 "first": [
 "rendered word count 4,592 (required 12,000-25,000)",
@@ -48814,7 +48859,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 312,
 "first": [
 "rendered word count 4,592 (required 12,000-25,000)",
@@ -48885,7 +48930,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 312,
 "first": [
 "rendered word count 4,548 (required 12,000-25,000)",
@@ -48956,7 +49001,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 312,
 "first": [
 "rendered word count 4,592 (required 12,000-25,000)",
@@ -49027,7 +49072,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 307,
 "first": [
 "rendered word count 4,592 (required 12,000-25,000)",
@@ -49095,7 +49140,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 312,
 "first": [
 "rendered word count 4,592 (required 12,000-25,000)",
@@ -49166,7 +49211,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 312,
 "first": [
 "rendered word count 4,592 (required 12,000-25,000)",
@@ -49237,7 +49282,7 @@
 ]
 },
 "digital-watchdog-camera-installation-prices-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 312,
 "first": [
 "rendered word count 4,592 (required 12,000-25,000)",
@@ -49308,7 +49353,7 @@
 ]
 },
 "dmss-app-support-repair-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 4,031 (required 12,000-25,000)",
@@ -49409,7 +49454,7 @@
 ]
 },
 "dmss-app-support-repair-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 4,017 (required 12,000-25,000)",
@@ -49510,7 +49555,7 @@
 ]
 },
 "dmss-app-support-repair-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 4,026 (required 12,000-25,000)",
@@ -49611,7 +49656,7 @@
 ]
 },
 "dmss-app-support-repair-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 212,
 "first": [
 "rendered word count 4,030 (required 12,000-25,000)",
@@ -49700,7 +49745,7 @@
 ]
 },
 "dmss-app-support-repair-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 220,
 "first": [
 "rendered word count 4,023 (required 12,000-25,000)",
@@ -49797,7 +49842,7 @@
 ]
 },
 "dmss-app-support-repair-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 4,007 (required 12,000-25,000)",
@@ -49898,7 +49943,7 @@
 ]
 },
 "dmss-app-support-repair-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 223,
 "first": [
 "rendered word count 4,028 (required 12,000-25,000)",
@@ -49998,7 +50043,7 @@
 ]
 },
 "dmss-app-support-repair-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 212,
 "first": [
 "rendered word count 4,028 (required 12,000-25,000)",
@@ -50087,7 +50132,7 @@
 ]
 },
 "dmss-app-support-repair-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 4,030 (required 12,000-25,000)",
@@ -50188,7 +50233,7 @@
 ]
 },
 "dmss-app-support-repair-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 4,024 (required 12,000-25,000)",
@@ -50289,7 +50334,7 @@
 ]
 },
 "dmss-app-support-repair-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 3,999 (required 12,000-25,000)",
@@ -50390,7 +50435,7 @@
 ]
 },
 "dmss-app-support-repair-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 4,026 (required 12,000-25,000)",
@@ -50491,7 +50536,7 @@
 ]
 },
 "dmss-app-support-repair-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 4,025 (required 12,000-25,000)",
@@ -50592,7 +50637,7 @@
 ]
 },
 "dmss-app-support-repair-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 4,026 (required 12,000-25,000)",
@@ -50693,7 +50738,7 @@
 ]
 },
 "dmss-app-support-repair-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 4,030 (required 12,000-25,000)",
@@ -50794,7 +50839,7 @@
 ]
 },
 "dmss-app-support-repair-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 224,
 "first": [
 "rendered word count 4,026 (required 12,000-25,000)",
@@ -50895,7 +50940,7 @@
 ]
 },
 "door-buzzer-installation-bath-beach-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Bath Beach runs about $400 to $900 for an audio system with a door release on a sm'",
@@ -50917,7 +50962,7 @@
 ]
 },
 "door-buzzer-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Bay Ridge, Brooklyn usually starts with one of two very different requests.'",
@@ -50940,7 +50985,7 @@
 ]
 },
 "door-buzzer-installation-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the area (Brooklyn/bedford stuyvesant): 'Door buzzer installation in Bedford-Stuyvesant usually means one of three jobs: putting the first buzzer into '",
@@ -50963,7 +51008,7 @@
 ]
 },
 "door-buzzer-installation-bensonhurst-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Bensonhurst is mostly a job about how many doors a house has, not how many apartme'",
@@ -50985,7 +51030,7 @@
 ]
 },
 "door-buzzer-installation-bergen-beach-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Bergen Beach is mostly a house job, not an apartment-building job.'",
@@ -51007,7 +51052,7 @@
 ]
 },
 "door-buzzer-installation-beverley-square-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Beverley Square is mostly a house job.'",
@@ -51029,7 +51074,7 @@
 ]
 },
 "door-buzzer-installation-boerum-hill-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Boerum Hill is mostly small-building work: a two-family or three-family rowhouse f'",
@@ -51051,7 +51096,7 @@
 ]
 },
 "door-buzzer-installation-borough-park-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Borough Park usually means wiring a house that is larger than it was when its firs'",
@@ -51073,7 +51118,7 @@
 ]
 },
 "door-buzzer-installation-brighton-beach-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Brighton Beach is mostly lobby work in big buildings.'",
@@ -51095,7 +51140,7 @@
 ]
 },
 "door-buzzer-installation-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 205,
 "first": [
 "rendered word count 7,111 (required 12,000-25,000)",
@@ -51158,7 +51203,7 @@
 ]
 },
 "door-buzzer-installation-brooklyn-chinatown-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Brooklyn Chinatown is three jobs that have to agree with each other: a low-voltage'",
@@ -51180,7 +51225,7 @@
 ]
 },
 "door-buzzer-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Brooklyn Heights is shaped by one fact before any other: almost every doorway here'",
@@ -51202,7 +51247,7 @@
 ]
 },
 "door-buzzer-installation-brooklyn-navy-yard-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): \"Door buzzer installation in the Brooklyn Navy Yard starts where the Yard's own security stops.\"",
@@ -51224,7 +51269,7 @@
 ]
 },
 "door-buzzer-installation-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 210,
 "first": [
 "rendered word count 6,985 (required 12,000-25,000)",
@@ -51288,7 +51333,7 @@
 ]
 },
 "door-buzzer-installation-brownsville-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Brownsville starts with a question most neighborhoods never have to ask: who owns '",
@@ -51310,7 +51355,7 @@
 ]
 },
 "door-buzzer-installation-bushwick-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Bushwick is very often a first installation, not a swap.'",
@@ -51332,7 +51377,7 @@
 ]
 },
 "door-buzzer-installation-cadman-plaza-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Cadman Plaza is rarely the plain lobby-panel job people picture.'",
@@ -51354,7 +51399,7 @@
 ]
 },
 "door-buzzer-installation-canarsie-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Canarsie is mostly about one question: when somebody rings, does the right househo'",
@@ -51376,7 +51421,7 @@
 ]
 },
 "door-buzzer-installation-carroll-gardens-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Carroll Gardens is mostly small-building work done on old doorways.'",
@@ -51398,7 +51443,7 @@
 ]
 },
 "door-buzzer-installation-city-line-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in City Line is mostly about houses that hold more than one household.'",
@@ -51420,7 +51465,7 @@
 ]
 },
 "door-buzzer-installation-clinton-hill-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Clinton Hill usually means fitting a modern entry system to a nineteenth-century f'",
@@ -51442,7 +51487,7 @@
 ]
 },
 "door-buzzer-installation-cobble-hill-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Cobble Hill starts with a question most neighborhoods never ask: how many househol'",
@@ -51464,7 +51509,7 @@
 ]
 },
 "door-buzzer-installation-columbia-street-waterfront-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer installation in Columbia Street Waterfront means working in a neighborhood that was largely rebuil'",
