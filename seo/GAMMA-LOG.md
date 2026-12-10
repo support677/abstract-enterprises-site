@@ -289,3 +289,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-10 | AV & Sound Installation Nassau County | https://gamma.app/docs/p6yrl3l3h5jb0y0 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-nassau-county
 2026-12-10 | AV & Sound Installation Westchester County | https://gamma.app/docs/gpnqsm5o2dif967 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-westchester-county
 2026-12-10 | AV & Sound Installation Rockland County | https://gamma.app/docs/mgynlbsveocwm0r (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-rockland-county
+2026-12-10 | AV & Sound Installation Dutchess County | https://gamma.app/docs/8o0afecexb31mi8 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-dutchess-county
+2026-12-10 | Security Camera Repair Manhattan | https://gamma.app/docs/srhkko7075a3ibt (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+2026-12-10 | Commercial Security Camera Installation Bronx NY | https://gamma.app/docs/tyzprsv1jcoog8y (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-bronx
+2026-12-10 | Construction Site Security Camera Installation Queens | https://gamma.app/docs/gic5iu2lguy328p (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-queens
+2026-12-10 | Construction Site Security Cameras Westchester County NY | https://gamma.app/docs/117t57qdi56si69 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-westchester-county
