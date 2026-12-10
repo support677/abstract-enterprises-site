@@ -314,3 +314,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-10 | Hikvision Camera Installation Hudson Valley NY | https://gamma.app/docs/ow2lpl4i2la34xh (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-hudson-valley-ny
 2026-12-10 | Security System Installation NYC | https://gamma.app/docs/2z4qp066es5wuyn (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/index
 2026-12-10 | Best Security Camera Brands | https://gamma.app/docs/ou6srwhyxeixpql (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/best-security-camera-brands
+2026-12-10 | Security Camera Repair Marine Park Brooklyn NY | https://gamma.app/docs/jeij7q8oxp5clgj (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-marine-park-brooklyn-ny
+2026-12-10 | AV & Sound Installation Orange County | https://gamma.app/docs/kb0s1p9c3y5gzzj (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-orange-county
+2026-12-10 | AV & Sound Installation Putnam County | https://gamma.app/docs/r8xqaw31sidnnzc (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-putnam-county
+2026-12-10 | AV & Sound Installation Ulster County | https://gamma.app/docs/djkz26l14il5neb (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-ulster-county
+2026-12-10 | Video Wall Installation Nassau County NY | https://gamma.app/docs/lp9tszr6bjxk0t5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/video-wall-installation-nassau-county
