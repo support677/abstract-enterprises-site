@@ -42,3 +42,11 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Status: waiting on Anwar OK
 - Note: Hi - your page links to thisoldhouse.com's page on home alarm systems: how they work, types and what they cost to run (https://www.thisoldhouse.com/home-safety/21332404/home-alarm-systems), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-alarm-systems-how-they-work-types-and-what-they-cost-to-run/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
+## 15 Things to Consider Before Buying a Home Security System 2026
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/15-things-to-consider-before-buying-a-home-security-system/
+- Replaces dead page: https://www.familyhandyman.com/list/15-things-to-consider-before-buying-a-home-security-system/
+- Sites to write (7): https://consciouslifenews.com/protecting-yourself-in-a-dangerous-world/11173397/, https://wikileaks.info/lifestyle/8-benefits-to-owning-a-home-alarm-system/, https://www.homeheartcraft.com/5-best-buy-home-security-systems/, https://ampac-us.com/improving-house-security-5-tips-for-protecting-your-home.html, https://www.eaglecountryradio.com/happier-home, https://homesafetyhub.org/home-safety-measures-every-family-should-heed/, https://www.aisprotect.com/home-security-system-should-you-diy-or-hire-professionals/
+- Status: waiting on Anwar OK
+- Note: Hi - your page links to familyhandyman.com's page on 15 things to consider before buying a home security system (https://www.familyhandyman.com/list/15-things-to-consider-before-buying-a-home-security-system/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/15-things-to-consider-before-buying-a-home-security-system/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
