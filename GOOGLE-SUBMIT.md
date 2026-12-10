@@ -4031,3 +4031,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/property-management-security-sullivan-county | QUEUED
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-long-island | QUEUED
 2026-12-10 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-suffolk-county | QUEUED
+2026-12-10 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-hudson-valley | QUEUED
