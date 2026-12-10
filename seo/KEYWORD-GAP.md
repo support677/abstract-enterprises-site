@@ -1,70 +1,70 @@
 # Big-site keyword gap - weekly
 
-_Generated 2026-12-10 by page-runner/keyword_gap.py (Render) from Google Keyword Planner (New York State searches, seeded with our services + angi.com, thumbtack.com, homeadvisor.com, yelp.com, bark.com, fixr.com and others)._
+_Generated 2026-12-10 by page-runner/keyword_gap.py (Render) from Ahrefs (what the big sites rank top 20 for) + Google Keyword Planner (New York State searches, seeded with our services + angi.com, thumbtack.com, homeadvisor.com, yelp.com, bark.com, fixr.com and others)._
 
 Search patterns the big sites serve in our services that our site has NO page for. Report only - nothing gets queued. Send your keyword list for any pattern you want built and the factory builds it to the blueprint (hubs, then counties/boroughs).
 
-73 service searches found; 67 have no page on our site.
+2,739 service searches found; 2,413 have no page on our site.
 
-| # | Pattern ([AREA] = any town, [BRAND] = any brand) | NY searches / mo | Example searches | Seeded from |
+| # | Pattern ([AREA] = any town, [BRAND] = any brand) | Searches / mo | Example searches | Source ("ranks" = the site is top 20 for it) |
 |---:|---|---:|---|---|
-| 1 | door entry | 1,000 | door entry (1,000) | angi.com, bark.com, bestbuy.com |
-| 2 | wifi setup | 210 | wifi setup (210) | angi.com, bark.com, bestbuy.com |
-| 3 | it structured cabling | 170 | it structured cabling (170) | angi.com, bark.com, bestbuy.com |
-| 4 | keypad door | 140 | keypad door (140) | angi.com, bark.com, bestbuy.com |
-| 5 | wifi installation | 90 | wifi installation (90) | angi.com, bark.com, bestbuy.com |
-| 6 | network cabling | 50 | network cabling (50) | angi.com, bark.com, bestbuy.com |
-| 7 | keypad door entry | 30 | keypad door entry (30) | angi.com, bark.com, bestbuy.com |
-| 8 | access control system installation | 30 | access control system installation (30) | angi.com, bark.com, bestbuy.com |
-| 9 | key pad door entry | 30 | key pad door entry (30) | angi.com, bark.com, bestbuy.com |
-| 10 | network cabling services | 30 | network cabling services (30) | angi.com, bark.com, bestbuy.com |
-| 11 | keypad entry | 20 | keypad entry (20) | angi.com, bark.com, bestbuy.com |
-| 12 | maglock installation | 20 | maglock installation (20) | angi.com, bark.com, bestbuy.com |
-| 13 | wifi installation service | 20 | wifi installation service (20) | angi.com, bark.com, bestbuy.com |
-| 14 | structured cabling system | 20 | structured cabling system (20) | angi.com, bark.com, bestbuy.com |
-| 15 | network cabling system | 20 | network cabling system (20) | angi.com, bark.com, bestbuy.com |
-| 16 | mag lock installation | 10 | mag lock installation (10) | angi.com, bark.com, bestbuy.com |
-| 17 | door entry system | 10 | door entry system (10) | angi.com, bark.com, bestbuy.com |
-| 18 | intercom door entry system | 10 | intercom door entry system (10) | angi.com, bark.com, bestbuy.com |
-| 19 | door entry systems for offices | 10 | door entry systems for offices (10) | angi.com, bark.com, bestbuy.com |
-| 20 | intercom entry system | 10 | intercom entry system (10) | angi.com, bark.com, bestbuy.com |
-| 21 | security door entry systems | 10 | security door entry systems (10) | angi.com, bark.com, bestbuy.com |
-| 22 | mag lock installation [NEAR ME] | 10 | mag lock installation near me (10) | angi.com, bark.com, bestbuy.com |
-| 23 | door access control system installation | 10 | door access control system installation (10) | angi.com, bark.com, bestbuy.com |
-| 24 | door access control installation | 10 | door access control installation (10) | angi.com, bark.com, bestbuy.com |
-| 25 | door entry intercom | 10 | door entry intercom (10) | angi.com, bark.com, bestbuy.com |
-| 26 | intercom for door entry | 10 | intercom for door entry (10) | angi.com, bark.com, bestbuy.com |
-| 27 | pin pad door entry | 10 | pin pad door entry (10) | angi.com, bark.com, bestbuy.com |
-| 28 | keypad entry for door | 10 | keypad entry for door (10) | angi.com, bark.com, bestbuy.com |
-| 29 | touchpad door entry | 10 | touchpad door entry (10) | angi.com, bark.com, bestbuy.com |
-| 30 | entry intercom | 10 | entry intercom (10) | angi.com, bark.com, bestbuy.com |
-| 31 | entry door intercom | 10 | entry door intercom (10) | angi.com, bark.com, bestbuy.com |
-| 32 | door entry pad | 10 | door entry pad (10) | angi.com, bark.com, bestbuy.com |
-| 33 | door entry unit | 10 | door entry unit (10) | angi.com, bark.com, bestbuy.com |
-| 34 | door security intercom | 10 | door security intercom (10) | angi.com, bark.com, bestbuy.com |
-| 35 | entrance door security systems | 10 | entrance door security systems (10) | angi.com, bark.com, bestbuy.com |
-| 36 | entrance keypad | 10 | entrance keypad (10) | angi.com, bark.com, bestbuy.com |
-| 37 | intercom entry | 10 | intercom entry (10) | angi.com, bark.com, bestbuy.com |
-| 38 | keypad entrance | 10 | keypad entrance (10) | angi.com, bark.com, bestbuy.com |
-| 39 | front door security system | 10 | front door security system (10) | safewise.com |
-| 40 | best front door security system | 10 | best front door security system (10) | safewise.com |
-| 41 | front door intercom | 10 | front door intercom (10) | safewise.com |
-| 42 | front door entry systems | 10 | front door entry systems (10) | safewise.com |
-| 43 | front door intercom system | 10 | front door intercom system (10) | safewise.com |
-| 44 | front door intercom systems for home | 10 | front door intercom systems for home (10) | safewise.com |
-| 45 | security system for front door | 10 | security system for front door (10) | safewise.com |
-| 46 | home door entry system | 10 | home door entry system (10) | safewise.com |
-| 47 | home entry system | 10 | home entry system (10) | safewise.com |
-| 48 | wifi network setup | 10 | wifi network setup (10) | angi.com, bark.com, bestbuy.com |
-| 49 | wifi set up [NEAR ME] | 10 | wifi set up near me (10) | angi.com, bark.com, bestbuy.com |
-| 50 | it cabling | 10 | it cabling (10) | angi.com, bark.com, bestbuy.com |
-| 51 | set up my wifi | 10 | set up my wifi (10) | angi.com, bark.com, bestbuy.com |
-| 52 | set up wifi network | 10 | set up wifi network (10) | angi.com, bark.com, bestbuy.com |
-| 53 | cat6 cable installation | 10 | cat6 cable installation (10) | angi.com, bark.com, bestbuy.com |
-| 54 | cat 6 cable installation | 10 | cat 6 cable installation (10) | angi.com, bark.com, bestbuy.com |
-| 55 | structured network cabling | 10 | structured network cabling (10) | angi.com, bark.com, bestbuy.com |
-| 56 | network cabling infrastructure | 10 | network cabling infrastructure (10) | angi.com, bark.com, bestbuy.com |
-| 57 | structured data cabling | 10 | structured data cabling (10) | angi.com, bark.com, bestbuy.com |
-| 58 | wifi network installation | 10 | wifi network installation (10) | angi.com, bark.com, bestbuy.com |
-| 59 | wifi connection setup | 10 | wifi connection setup (10) | angi.com, bark.com, bestbuy.com |
-| 60 | install cat 6 cable | 10 | install cat 6 cable (10) | angi.com, bark.com, bestbuy.com |
+| 1 | wifi router | 335,000 | wifi router (335,000) | bestbuy.com (ranks) |
+| 2 | alarm clock | 307,000 | alarm clock (307,000) | bestbuy.com (ranks) |
+| 3 | smart home devices | 132,000 | smart home devices (132,000) | security.org (ranks) |
+| 4 | wifi extender | 127,000 | wifi extender (127,000) | bestbuy.com (ranks) |
+| 5 | [BRAND] doorbell camera | 70,400 | ring doorbell camera (47,000); eufy doorbell camera (6,600); arlo doorbell camera (5,900) | bestbuy.com (ranks), safewise.com (ranks), security.org (ranks) |
+| 6 | [BRAND] security system | 67,900 | ring security system (46,000); vivint security system (3,700); blink security system (3,600) | safewise.com (ranks), security.org (ranks), yelp.com (ranks) |
+| 7 | sony camera | 65,000 | sony camera (65,000) | bestbuy.com (ranks) |
+| 8 | canon cameras | 60,000 | canon cameras (60,000) | bestbuy.com (ranks) |
+| 9 | camp snap camera | 60,000 | camp snap camera (60,000) | bestbuy.com (ranks) |
+| 10 | [BRAND] doorbell | 58,200 | nest doorbell (23,000); eufy doorbell (17,000); arlo doorbell (9,300) | bestbuy.com (ranks), safewise.com (ranks), security.org (ranks) |
+| 11 | drone with camera | 55,000 | drone with camera (55,000) | bestbuy.com (ranks) |
+| 12 | 360 camera | 53,000 | 360 camera (53,000) | bestbuy.com (ranks) |
+| 13 | kodak camera | 48,000 | kodak camera (48,000) | bestbuy.com (ranks) |
+| 14 | [BRAND] camera system | 44,800 | blink camera system (26,000); ring camera system (17,000); arlo camera system (1,800) | bestbuy.com (ranks), security.org (ranks) |
+| 15 | eero wifi | 43,000 | eero wifi (43,000) | bestbuy.com (ranks) |
+| 16 | home security systems | 42,000 | home security systems (42,000) | safewise.com (ranks), security.org (ranks) |
+| 17 | mirrorless camera | 42,000 | mirrorless camera (42,000) | bestbuy.com (ranks) |
+| 18 | canon camera | 41,000 | canon camera (41,000) | bestbuy.com (ranks) |
+| 19 | [BRAND] outdoor camera | 37,900 | blink outdoor camera (23,000); simplisafe outdoor camera (10,000); nest outdoor camera (3,600) | bestbuy.com (ranks), safewise.com (ranks), security.org (ranks) |
+| 20 | camera store [NEAR ME] | 37,000 | camera store near me (37,000) | bestbuy.com (ranks), yelp.com (ranks) |
+| 21 | video camera | 32,000 | video camera (32,000) | bestbuy.com (ranks) |
+| 22 | [BRAND] security cameras | 31,400 | blink security cameras (14,000); arlo security cameras (12,000); lorex security cameras (2,900) | bestbuy.com (ranks), security.org (ranks) |
+| 23 | wifi booster | 30,000 | wifi booster (30,000) | bestbuy.com (ranks) |
+| 24 | dslr camera | 29,000 | dslr camera (29,000) | bestbuy.com (ranks) |
+| 25 | best home security cameras | 28,000 | best home security cameras (28,000) | security.org (ranks) |
+| 26 | g7x camera | 28,000 | g7x camera (28,000) | bestbuy.com (ranks) |
+| 27 | home security cameras | 27,000 | home security cameras (27,000) | bestbuy.com (ranks), security.org (ranks) |
+| 28 | vlogging camera | 27,000 | vlogging camera (27,000) | bestbuy.com (ranks) |
+| 29 | [BRAND] indoor camera | 26,300 | ring indoor camera (19,000); blink indoor camera (5,000); nest indoor camera (2,300) | bestbuy.com (ranks), security.org (ranks) |
+| 30 | best cameras for vlogging | 26,000 | best cameras for vlogging (26,000) | bestbuy.com (ranks) |
+| 31 | fujifilm camera | 26,000 | fujifilm camera (26,000) | bestbuy.com (ranks) |
+| 32 | best wifi extender | 25,000 | best wifi extender (25,000) | bestbuy.com (ranks) |
+| 33 | google [BRAND] doorbell | 24,000 | google nest doorbell (24,000) | security.org (ranks) |
+| 34 | best smart home devices | 24,000 | best smart home devices (24,000) | bestbuy.com (ranks), security.org (ranks) |
+| 35 | camera glasses | 24,000 | camera glasses (24,000) | bestbuy.com (ranks) |
+| 36 | [BRAND] security camera | 23,100 | ring security camera (9,000); arlo security camera (4,800); blink security camera (4,200) | bestbuy.com (ranks), security.org (ranks) |
+| 37 | best home security system | 22,000 | best home security system (22,000) | security.org (ranks) |
+| 38 | ps5 camera | 20,000 | ps5 camera (20,000) | bestbuy.com (ranks) |
+| 39 | nikon camera | 20,000 | nikon camera (20,000) | bestbuy.com (ranks) |
+| 40 | smart home installation | 19,000 | smart home installation (19,000) | angi.com, bark.com, bestbuy.com |
+| 41 | wifi [NEAR ME] | 19,000 | wifi near me (19,000) | yelp.com (ranks) |
+| 42 | digital camera canon | 19,000 | digital camera canon (19,000) | bestbuy.com (ranks) |
+| 43 | action camera | 19,000 | action camera (19,000) | bestbuy.com (ranks) |
+| 44 | drone camera | 19,000 | drone camera (19,000) | bestbuy.com (ranks) |
+| 45 | car camera | 18,000 | car camera (18,000) | bestbuy.com (ranks) |
+| 46 | canon digital camera | 18,000 | canon digital camera (18,000) | bestbuy.com (ranks) |
+| 47 | video doorbell | 17,000 | video doorbell (17,000) | bestbuy.com (ranks), security.org (ranks) |
+| 48 | wifi camera | 17,000 | wifi camera (17,000) | security.org (ranks) |
+| 49 | best mesh wifi system | 17,000 | best mesh wifi system (17,000) | bestbuy.com (ranks) |
+| 50 | netgear wifi extender | 17,000 | netgear wifi extender (17,000) | bestbuy.com (ranks) |
+| 51 | drones with cameras | 17,000 | drones with cameras (17,000) | bestbuy.com (ranks) |
+| 52 | wifi adapter for pc | 17,000 | wifi adapter for pc (17,000) | bestbuy.com (ranks) |
+| 53 | home security system | 16,000 | home security system (16,000) | security.org (ranks) |
+| 54 | outdoor camera | 16,000 | outdoor camera (16,000) | bestbuy.com (ranks), security.org (ranks) |
+| 55 | wireless security cameras | 16,000 | wireless security cameras (16,000) | bestbuy.com (ranks), security.org (ranks) |
+| 56 | glasses with camera | 16,000 | glasses with camera (16,000) | bestbuy.com (ranks) |
+| 57 | best wifi router | 16,000 | best wifi router (16,000) | bestbuy.com (ranks) |
+| 58 | home theater | 16,000 | home theater (16,000) | bestbuy.com (ranks) |
+| 59 | spy camera | 16,000 | spy camera (16,000) | bestbuy.com (ranks) |
+| 60 | best camera for photography | 16,000 | best camera for photography (16,000) | bestbuy.com (ranks) |
