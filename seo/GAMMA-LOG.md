@@ -299,3 +299,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-10 | Parking Lot Camera Installation Queens NY | https://gamma.app/docs/byvjups0yu5zlqt (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-queens
 2026-12-10 | Security Cameras Westchester County | https://gamma.app/docs/97g89hxpewe0xee (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-cameras-westchester-county
 2026-12-10 | Access Control Installation Fulton Ferry Brooklyn NY | https://gamma.app/docs/6s4uh0cf4443vht (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/access-control-installation-fulton-ferry-brooklyn-ny
+2026-12-10 | CCTV Installation Westchester County | https://gamma.app/docs/elkjyrb24j89ify (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-westchester-county
+2026-12-10 | Fire Alarm Installation East Williamsburg Brooklyn NY | https://gamma.app/docs/zz1615se58no3i7 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-east-williamsburg-brooklyn-ny
+2026-12-10 | Fire Alarm Installation Morris Park Bronx NY | https://gamma.app/docs/iseezb0opaso5ye (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-morris-park-bronx-ny
+2026-12-10 | Structured Cabling Norwood Bronx NY | https://gamma.app/docs/jaqydbzg8ig6sys (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-norwood-bronx-ny
+2026-12-10 | Structured Cabling Parkchester Bronx NY | https://gamma.app/docs/ru0eauqzcegqmlz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-parkchester-bronx-ny
