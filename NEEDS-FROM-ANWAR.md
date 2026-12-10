@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-10 13:02 UTC)
+# Waiting on Anwar (2026-12-10 15:49 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -15,6 +15,8 @@ vivint-camera-replacement | photos | 17
 unifi-access-control | photos | 17
 swiftlane-access-control | photos | 17
 swann-camera-repair | photos | 17
+smart-home-installation | photos | 17
+smart-home-device-installation | photos | 17
 simplisafe-camera-replacement | photos | 17
 siedle-intercom | photos | 17
 reolink-camera-repair | photos | 17
@@ -37,7 +39,6 @@ tp-link-vigi-camera-installation | keyword list + photos | 16
 tp-link-tapo-camera-installation | keyword list | 16
 swann-camera-installation | keyword list + photos | 16
 speco-camera-installation | keyword list + photos | 16
-smart-home-installation | photos | 16
 security-cameras | photos | 16
 ring-camera-installation | keyword list | 16
 reolink-camera-installation | keyword list | 16
