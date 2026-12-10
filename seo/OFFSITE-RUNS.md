@@ -18,3 +18,4 @@
 - String should have at most 50 characters on parameter `na / access-control-installation-queens: writer returned no JSON / pin Alarm Installation Brooklyn NY: PINTEREST_CREATE_BOARD failed: Invalid request data provided
 - String should have at most 50 characters on parameter `na / pin Alarm Installation Manhattan NY: PINTEREST_CREATE_BOARD failed: Invalid request data provided
 - String should have at most 50 characters on parameter `na
+2026-12-10 (off-site task) | Pinterest +5 (today 6), Docs 0 extra (6 already today by page-factory run); NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Guides (repo not in task access), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)
