@@ -206,3 +206,5 @@ UTC time | cost | summary
 2026-12-10T03:29Z | $0.58 | (factory) audit 300 pages (144/3243 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); FAIL phone (134) 743-6392 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943); schema dateModified values disagree: 2026-10-17, 2026-12-10; FAIL BreadcrumbList 
 2026-12-10T03:46Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-10T04:07Z | $0.49 | (factory) audit 300 pages (144/3243 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); FAIL unbalanced <section>: 23 open vs 22 close; unbalanced <div>: 382 open vs 380 close; schema dateModified values disagree: 2026-10-17, 2026-12-10; FAIL BreadcrumbList must be / > /door-buzz
+2026-12-10T05:36Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-10T05:59Z | $0.46 | (factory) audit 300 pages (145/3244 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); FAIL schema dateModified values disagree: 2026-10-17, 2026-12-10; FAIL unbalanced <section>: 21 open vs 20 close; unbalanced <div>: 334 open vs 329 close; BreadcrumbList must be / > /door-buzz
