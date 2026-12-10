@@ -2555,6 +2555,25 @@ TODO | smart-home-installation-orange-county | Smart Home Installation | Orange 
 TODO | smart-home-installation-putnam-county | Smart Home Installation | Putnam | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | smart-home-installation-dutchess-county | Smart Home Installation | Dutchess | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | smart-home-installation-ulster-county | Smart Home Installation | Ulster | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | smart-home-installation-sullivan-county | Smart Home Installation | Sullivan | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+# Anwar Dec 10 2026: his "Smart home devices" keyword list (keywords/smart-home-device-installation.md) - from the big-site keyword gap report (smart home devices, 132,000 searches/mo). Device wording only; smart-home-installation and home-automation pages keep their own wording.
+TODO | smart-home-device-installation-nyc | Smart Home Device Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | smart-home-device-installation-long-island | Smart Home Device Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | smart-home-device-installation-hudson-valley | Smart Home Device Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+TODO | smart-home-device-installation-manhattan | Smart Home Device Installation | Manhattan | up /smart-home-device-installation-nyc | (929) 560-0737 | GBP Bronx
+TODO | smart-home-device-installation-brooklyn | Smart Home Device Installation | Brooklyn | up /smart-home-device-installation-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | smart-home-device-installation-queens | Smart Home Device Installation | Queens | up /smart-home-device-installation-nyc | (347) 434-6392 | GBP Bronx
+TODO | smart-home-device-installation-bronx | Smart Home Device Installation | Bronx | up /smart-home-device-installation-nyc | (646) 490-0629 | GBP Bronx
+TODO | smart-home-device-installation-staten-island | Smart Home Device Installation | Staten Island | up /smart-home-device-installation-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | smart-home-device-installation-nassau-county | Smart Home Device Installation | Nassau | up /smart-home-device-installation-long-island | (516) 346-5778 | GBP Brooklyn
+TODO | smart-home-device-installation-suffolk-county | Smart Home Device Installation | Suffolk | up /smart-home-device-installation-long-island | (631) 407-2884 | GBP Brooklyn
+TODO | smart-home-device-installation-westchester-county | Smart Home Device Installation | Westchester | up /smart-home-device-installation-hudson-valley | (914) 877-2578 | GBP Bronx
+TODO | smart-home-device-installation-rockland-county | Smart Home Device Installation | Rockland | up /smart-home-device-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | smart-home-device-installation-orange-county | Smart Home Device Installation | Orange | up /smart-home-device-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | smart-home-device-installation-putnam-county | Smart Home Device Installation | Putnam | up /smart-home-device-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | smart-home-device-installation-dutchess-county | Smart Home Device Installation | Dutchess | up /smart-home-device-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | smart-home-device-installation-ulster-county | Smart Home Device Installation | Ulster | up /smart-home-device-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | smart-home-device-installation-sullivan-county | Smart Home Device Installation | Sullivan | up /smart-home-device-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
