@@ -72,7 +72,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 2323
+"cursor": 2623
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-09",
@@ -145780,7 +145780,7 @@
 ]
 },
 "security-camera-pricing-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 64,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -145854,7 +145854,7 @@
 ]
 },
 "security-camera-pricing-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 63,
 "first": [
 "rendered word count 1,413 (required 12,000-25,000)",
@@ -145927,7 +145927,7 @@
 ]
 },
 "security-camera-pricing-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 64,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -146001,7 +146001,7 @@
 ]
 },
 "security-camera-pricing-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 62,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -146075,7 +146075,7 @@
 ]
 },
 "security-camera-pricing-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 64,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -146149,7 +146149,7 @@
 ]
 },
 "security-camera-pricing-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 64,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -146223,7 +146223,7 @@
 ]
 },
 "security-camera-pricing-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 63,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -146296,7 +146296,7 @@
 ]
 },
 "security-camera-repair-bath-beach-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Bath Beach starts with a $150 service call on our Brooklyn list, and the $150 is app'",
@@ -146318,7 +146318,7 @@
 ]
 },
 "security-camera-repair-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Bay Ridge, Brooklyn starts with a $150 service call: a licensed technician tests the'",
@@ -146340,7 +146340,7 @@
 ]
 },
 "security-camera-repair-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Bedford-Stuyvesant, Brooklyn, starts with a $150 service call that is applied to the'",
@@ -146362,7 +146362,7 @@
 ]
 },
 "security-camera-repair-bensonhurst-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Bensonhurst starts with a $150 Brooklyn service call that covers the on-site diagnos'",
@@ -146385,7 +146385,7 @@
 ]
 },
 "security-camera-repair-bergen-beach-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Bergen Beach starts with our $150 Brooklyn service call, which covers the on-site di'",
@@ -146408,7 +146408,7 @@
 ]
 },
 "security-camera-repair-beverley-square-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Beverley Square begins with our $150 Brooklyn service call, which pays for the on-si'",
@@ -146431,7 +146431,7 @@
 ]
 },
 "security-camera-repair-boerum-hill-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Boerum Hill begins with a $150 Brooklyn service call that pays for the on-site diagn'",
@@ -146453,7 +146453,7 @@
 ]
 },
 "security-camera-repair-borough-park-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Borough Park starts with a $150 Brooklyn service call that covers finding the fault '",
@@ -146476,7 +146476,7 @@
 ]
 },
 "security-camera-repair-brighton-beach-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Brighton Beach begins with our $150 Brooklyn service call, which pays for the on-sit'",
@@ -146499,7 +146499,7 @@
 ]
 },
 "security-camera-repair-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 771,
 "first": [
 "meta description is 133 chars (required 150-160)",
@@ -146574,7 +146574,7 @@
 ]
 },
 "security-camera-repair-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 767,
 "first": [
 "meta description is 147 chars (required 150-160)",
@@ -146651,7 +146651,7 @@
 ]
 },
 "security-camera-repair-brooklyn-chinatown-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Brooklyn Chinatown starts with our $150 Brooklyn service call, which pays for the on'",
@@ -146673,7 +146673,7 @@
 ]
 },
 "security-camera-repair-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Brooklyn Heights starts with our $150 Brooklyn service call, which covers the on-sit'",
@@ -146695,7 +146695,7 @@
 ]
 },
 "security-camera-repair-brooklyn-navy-yard-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in the Brooklyn Navy Yard starts with our $150 Brooklyn service call, which covers the '",
@@ -146717,7 +146717,7 @@
 ]
 },
 "security-camera-repair-brownsville-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Brownsville starts with our $150 Brooklyn service call, which pays for the on-site d'",
@@ -146740,7 +146740,7 @@
 ]
 },
 "security-camera-repair-bushwick-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Bushwick starts with our $150 Brooklyn service call: a licensed technician comes out'",
@@ -146762,7 +146762,7 @@
 ]
 },
 "security-camera-repair-cadman-plaza-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Cadman Plaza starts with our $150 Brooklyn service call, which covers the on-site di'",
@@ -146785,7 +146785,7 @@
 ]
 },
 "security-camera-repair-canarsie-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Canarsie starts with our $150 Brooklyn service call, which pays for the on-site diag'",
@@ -146807,7 +146807,7 @@
 ]
 },
 "security-camera-repair-carroll-gardens-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Carroll Gardens starts with our $150 Brooklyn service call, which pays for the on-si'",
@@ -146829,7 +146829,7 @@
 ]
 },
 "security-camera-repair-city-line-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in City Line starts with our $150 Brooklyn service call, which pays for the on-site dia'",
@@ -146851,7 +146851,7 @@
 ]
 },
 "security-camera-repair-clinton-hill-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Clinton Hill starts with our $150 Brooklyn service call, which pays for the on-site '",
@@ -146873,7 +146873,7 @@
 ]
 },
 "security-camera-repair-cobble-hill-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Cobble Hill starts with our $150 Brooklyn service call, which pays for the on-site d'",
@@ -146895,7 +146895,7 @@
 ]
 },
 "security-camera-repair-columbia-street-waterfront-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Columbia Street Waterfront starts with our $150 Brooklyn service call, which covers '",
@@ -146917,7 +146917,7 @@
 ]
 },
 "security-camera-repair-coney-island-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Coney Island starts with our $150 Brooklyn service call: a technician comes out, fin'",
@@ -146939,7 +146939,7 @@
 ]
 },
 "security-camera-repair-crown-heights-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Crown Heights begins with our $150 Brooklyn service call: a licensed technician come'",
@@ -146961,7 +146961,7 @@
 ]
 },
 "security-camera-repair-cypress-hills-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Cypress Hills begins with our $150 Brooklyn service call: a licensed technician come'",
@@ -146983,7 +146983,7 @@
 ]
 },
 "security-camera-repair-ditmas-park-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Ditmas Park begins with our $150 Brooklyn service call: a licensed technician comes '",
@@ -147005,7 +147005,7 @@
 ]
 },
 "security-camera-repair-downtown-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Downtown Brooklyn starts with our $150 Brooklyn service call: a licensed technician '",
@@ -147027,7 +147027,7 @@
 ]
 },
 "security-camera-repair-dumbo-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in DUMBO begins with our $150 Brooklyn service call: a licensed technician finds the fa'",
@@ -147049,7 +147049,7 @@
 ]
 },
 "security-camera-repair-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 802,
 "first": [
 "meta description is 128 chars (required 150-160)",
@@ -147132,7 +147132,7 @@
 ]
 },
 "security-camera-repair-dyker-heights-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Dyker Heights begins with our $150 Brooklyn service call, which pays for the on-site'",
@@ -147155,7 +147155,7 @@
 ]
 },
 "security-camera-repair-east-flatbush-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in East Flatbush starts with our $150 Brooklyn service call, which pays for the on-site'",
@@ -147177,7 +147177,7 @@
 ]
 },
 "security-camera-repair-east-new-york-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in East New York means finding the one part that actually failed: a connector at the ca'",
@@ -147199,7 +147199,7 @@
 ]
 },
 "security-camera-repair-east-williamsburg-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in East Williamsburg begins with a $150 Brooklyn service call that pays for finding the'",
@@ -147221,7 +147221,7 @@
 ]
 },
 "security-camera-repair-fiske-terrace-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Fiske Terrace starts with our $150 Brooklyn service call, which covers the on-site d'",
@@ -147243,7 +147243,7 @@
 ]
 },
 "security-camera-repair-flatbush-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Flatbush costs $150 to start: that Brooklyn service call pays for a licensed technic'",
@@ -147266,7 +147266,7 @@
 ]
 },
 "security-camera-repair-flatlands-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Flatlands begins with a $150 Brooklyn service call that covers the on-site diagnosis'",
@@ -147288,7 +147288,7 @@
 ]
 },
 "security-camera-repair-fort-greene-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Fort Greene begins with our $150 Brooklyn service call, which covers the on-site dia'",
@@ -147310,7 +147310,7 @@
 ]
 },
 "security-camera-repair-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Fort Hamilton begins with our $150 Brooklyn service call: a technician finds the fau'",
@@ -147332,7 +147332,7 @@
 ]
 },
 "security-camera-repair-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Fulton Ferry starts with our $150 Brooklyn service call, which pays for the on-site '",
@@ -147354,7 +147354,7 @@
 ]
 },
 "security-camera-repair-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Gerritsen Beach costs the same as anywhere else in Brooklyn: a $150 service call cov'",
@@ -147376,7 +147376,7 @@
 ]
 },
 "security-camera-repair-gowanus-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Gowanus begins with our $150 Brooklyn service call, which covers the on-site diagnos'",
@@ -147398,7 +147398,7 @@
 ]
 },
 "security-camera-repair-gravesend-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Gravesend begins with our $150 Brooklyn service call, which pays for the on-site dia'",
@@ -147420,7 +147420,7 @@
 ]
 },
 "security-camera-repair-greenpoint-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Greenpoint costs $150 to start: that is our Brooklyn service call, which covers the '",
@@ -147442,7 +147442,7 @@
 ]
 },
 "security-camera-repair-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Greenwood Heights starts with our $150 Brooklyn service call, which pays for the on-'",
@@ -147464,7 +147464,7 @@
 ]
 },
 "security-camera-repair-highland-park-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Highland Park starts with our $150 Brooklyn service call, which covers the on-site d'",
@@ -147486,7 +147486,7 @@
 ]
 },
 "security-camera-repair-homecrest-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Homecrest starts with our $150 Brooklyn service call, which covers the on-site diagn'",
@@ -147508,7 +147508,7 @@
 ]
 },
 "security-camera-repair-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 698,
 "first": [
 "meta description is 133 chars (required 150-160)",
@@ -147570,7 +147570,7 @@
 ]
 },
 "security-camera-repair-kensington-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Kensington starts with our $150 Brooklyn service call, which pays for the on-site di'",
@@ -147592,7 +147592,7 @@
 ]
 },
 "security-camera-repair-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 736,
 "first": [
 "meta description is 140 chars (required 150-160)",
@@ -147664,7 +147664,7 @@
 ]
 },
 "security-camera-repair-madison-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Madison starts with our $150 Brooklyn service call, which covers the on-site diagnos'",
@@ -147686,7 +147686,7 @@
 ]
 },
 "security-camera-repair-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 768,
 "first": [
 "meta description is 143 chars (required 150-160)",
@@ -147763,7 +147763,7 @@
 ]
 },
 "security-camera-repair-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Manhattan Beach starts with our $150 Brooklyn service call, which covers the on-site'",
@@ -147785,7 +147785,7 @@
 ]
 },
 "security-camera-repair-mapleton-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Mapleton starts with our $150 Brooklyn service call, which pays for the on-site diag'",
@@ -147807,7 +147807,7 @@
 ]
 },
 "security-camera-repair-marine-park-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Marine Park starts with our $150 Brooklyn service call, which pays for the on-site d'",
@@ -147829,7 +147829,7 @@
 ]
 },
 "security-camera-repair-midwood-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Midwood starts with our $150 Brooklyn service call, which pays for the on-site diagn'",
@@ -147851,7 +147851,7 @@
 ]
 },
 "security-camera-repair-mill-basin-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Mill Basin starts with our $150 Brooklyn service call, which pays for the on-site di'",
@@ -147873,7 +147873,7 @@
 ]
 },
 "security-camera-repair-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 782,
 "first": [
 "meta description is 127 chars (required 150-160)",
@@ -147952,7 +147952,7 @@
 ]
 },
 "security-camera-repair-new-lots-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in New Lots starts with our $150 Brooklyn service call, which pays for the on-site diag'",
@@ -147975,7 +147975,7 @@
 ]
 },
 "security-camera-repair-new-utrecht-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in New Utrecht starts with our $150 Brooklyn service call, which pays for the on-site d'",
@@ -147997,7 +147997,7 @@
 ]
 },
 "security-camera-repair-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 726,
 "first": [
 "meta description is 149 chars (required 150-160)",
@@ -148067,7 +148067,7 @@
 ]
 },
 "security-camera-repair-ocean-hill-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Ocean Hill costs a $150 Brooklyn service call to diagnose, and the $150 is credited '",
@@ -148089,7 +148089,7 @@
 ]
 },
 "security-camera-repair-ocean-parkway-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Ocean Parkway starts with our $150 Brooklyn service call, which pays for the on-site'",
@@ -148112,7 +148112,7 @@
 ]
 },
 "security-camera-repair-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 802,
 "first": [
 "meta description is 130 chars (required 150-160)",
@@ -148196,7 +148196,7 @@
 ]
 },
 "security-camera-repair-park-slope-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Park Slope starts with our $150 Brooklyn service call, which pays for the on-site di'",
@@ -148219,7 +148219,7 @@
 ]
 },
 "security-camera-repair-prices-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148229,7 +148229,7 @@
 ]
 },
 "security-camera-repair-prices-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148239,7 +148239,7 @@
 ]
 },
 "security-camera-repair-prices-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148249,7 +148249,7 @@
 ]
 },
 "security-camera-repair-prices-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148259,7 +148259,7 @@
 ]
 },
 "security-camera-repair-prices-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148269,7 +148269,7 @@
 ]
 },
 "security-camera-repair-prices-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148279,7 +148279,7 @@
 ]
 },
 "security-camera-repair-prices-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148289,7 +148289,7 @@
 ]
 },
 "security-camera-repair-prices-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 184,
 "first": [
 "rendered word count 4,677 (required 12,000-25,000)",
@@ -148356,7 +148356,7 @@
 ]
 },
 "security-camera-repair-prices-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148366,7 +148366,7 @@
 ]
 },
 "security-camera-repair-prices-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148376,7 +148376,7 @@
 ]
 },
 "security-camera-repair-prices-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148386,7 +148386,7 @@
 ]
 },
 "security-camera-repair-prices-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148396,7 +148396,7 @@
 ]
 },
 "security-camera-repair-prices-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148406,7 +148406,7 @@
 ]
 },
 "security-camera-repair-prices-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148416,7 +148416,7 @@
 ]
 },
 "security-camera-repair-prices-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148426,7 +148426,7 @@
 ]
 },
 "security-camera-repair-prices-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -148436,7 +148436,7 @@
 ]
 },
 "security-camera-repair-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Prospect Heights starts with our $150 Brooklyn service call, which covers the on-sit'",
@@ -148459,7 +148459,7 @@
 ]
 },
 "security-camera-repair-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Prospect Lefferts Gardens begins with our $150 Brooklyn service call, which pays for'",
@@ -148481,7 +148481,7 @@
 ]
 },
 "security-camera-repair-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Prospect Park South starts with our $150 Brooklyn service call, which covers the on-'",
@@ -148504,7 +148504,7 @@
 ]
 },
 "security-camera-repair-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 803,
 "first": [
 "meta description is 119 chars (required 150-160)",
@@ -148589,7 +148589,7 @@
 ]
 },
 "security-camera-repair-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 770,
 "first": [
 "meta description is 134 chars (required 150-160)",
@@ -148666,7 +148666,7 @@
 ]
 },
 "security-camera-repair-remsen-village-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Remsen Village begins with our $150 Brooklyn service call, which pays for the on-sit'",
@@ -148688,7 +148688,7 @@
 ]
 },
 "security-camera-repair-ridgewood-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Ridgewood starts with a $150 service call from our Brooklyn list, which pays for the'",
@@ -148710,7 +148710,7 @@
 ]
 },
 "security-camera-repair-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 803,
 "first": [
 "meta description is 129 chars (required 150-160)",
@@ -148795,7 +148795,7 @@
 ]
 },
 "security-camera-repair-sea-gate-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Sea Gate starts with our $150 Brooklyn service call, which covers the on-site diagno'",
@@ -148817,7 +148817,7 @@
 ]
 },
 "security-camera-repair-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Sheepshead Bay starts with our $150 Brooklyn service call, which covers the on-site '",
@@ -148839,7 +148839,7 @@
 ]
 },
 "security-camera-repair-south-slope-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in South Slope begins with our $150 Brooklyn service call, which covers the on-site dia'",
@@ -148861,7 +148861,7 @@
 ]
 },
 "security-camera-repair-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in South Williamsburg starts with our $150 Brooklyn service call, which pays for the on'",
@@ -148883,7 +148883,7 @@
 ]
 },
 "security-camera-repair-spring-creek-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Spring Creek starts with our $150 Brooklyn service call, which covers the on-site di'",
@@ -148905,7 +148905,7 @@
 ]
 },
 "security-camera-repair-starrett-city-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Starrett City starts with our $150 Brooklyn service call, which pays for the on-site'",
@@ -148927,7 +148927,7 @@
 ]
 },
 "security-camera-repair-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 751,
 "first": [
 "meta description is 137 chars (required 150-160)",
@@ -149001,7 +149001,7 @@
 ]
 },
 "security-camera-repair-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Stuyvesant Heights starts with our $150 Brooklyn service call, which pays for the on'",
@@ -149023,7 +149023,7 @@
 ]
 },
 "security-camera-repair-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 758,
 "first": [
 "meta description is 129 chars (required 150-160)",
@@ -149106,7 +149106,7 @@
 ]
 },
 "security-camera-repair-sunset-park-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Sunset Park starts with our $150 Brooklyn service call, which pays for the on-site d'",
@@ -149128,7 +149128,7 @@
 ]
 },
 "security-camera-repair-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 802,
 "first": [
 "meta description is 126 chars (required 150-160)",
@@ -149211,7 +149211,7 @@
 ]
 },
 "security-camera-repair-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Vinegar Hill starts with our $150 Brooklyn service call, which pays for the on-site '",
@@ -149233,7 +149233,7 @@
 ]
 },
 "security-camera-repair-weeksville-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Weeksville starts with our $150 Brooklyn service call, which pays for the on-site di'",
@@ -149255,7 +149255,7 @@
 ]
 },
 "security-camera-repair-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 786,
 "first": [
 "meta description is 132 chars (required 150-160)",
@@ -149335,7 +149335,7 @@
 ]
 },
 "security-camera-repair-williamsburg-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Williamsburg starts with our $150 Brooklyn service call: a technician finds the faul'",
@@ -149357,7 +149357,7 @@
 ]
 },
 "security-camera-repair-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Windsor Terrace starts with our $150 Brooklyn service call, which pays for the on-si'",
@@ -149379,7 +149379,7 @@
 ]
 },
 "security-camera-repair-wingate-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Wingate starts with our $150 Brooklyn service call, which covers the on-site diagnos'",
@@ -149401,7 +149401,7 @@
 ]
 },
 "security-camera-repair-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Wyckoff Heights starts with our $150 Brooklyn service call, which pays for the on-si'",
@@ -149423,7 +149423,7 @@
 ]
 },
 "security-cameras-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 33,
 "first": [
 "meta description is 190 chars (required 150-160)",
@@ -149468,7 +149468,7 @@
 ]
 },
 "security-cameras-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 33,
 "first": [
 "meta description is 189 chars (required 150-160)",
@@ -149513,7 +149513,7 @@
 ]
 },
 "security-cameras-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 35,
 "first": [
 "title is 67 chars (max 60): Security Cameras Dutchess County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -149560,7 +149560,7 @@
 ]
 },
 "security-cameras-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 24,
 "first": [
 "title is 65 chars (max 60): Security Cameras Hudson Valley | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -149596,7 +149596,7 @@
 ]
 },
 "security-cameras-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 33,
 "first": [
 "rendered word count 11,636 (required 12,000-25,000)",
@@ -149641,7 +149641,7 @@
 ]
 },
 "security-cameras-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 36,
 "first": [
 "rendered word count 11,668 (required 12,000-25,000)",
@@ -149689,7 +149689,7 @@
 ]
 },
 "security-cameras-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 34,
 "first": [
 "title is 65 chars (max 60): Security Cameras Nassau County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -149735,7 +149735,7 @@
 ]
 },
 "security-cameras-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 26,
 "first": [
 "rendered word count 11,610 (required 12,000-25,000)",
@@ -149773,7 +149773,7 @@
 ]
 },
 "security-cameras-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 34,
 "first": [
 "title is 68 chars (max 60): Security Cameras Orange County NY | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -149819,7 +149819,7 @@
 ]
 },
 "security-cameras-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 34,
 "first": [
 "title is 65 chars (max 60): Security Cameras Putnam County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -149865,7 +149865,7 @@
 ]
 },
 "security-cameras-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 33,
 "first": [
 "meta description is 187 chars (required 150-160)",
@@ -149910,7 +149910,7 @@
 ]
 },
 "security-cameras-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 34,
 "first": [
 "title is 67 chars (max 60): Security Cameras Rockland County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -149956,7 +149956,7 @@
 ]
 },
 "security-cameras-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 34,
 "first": [
 "title is 65 chars (max 60): Security Cameras Staten Island | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150002,7 +150002,7 @@
 ]
 },
 "security-cameras-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 34,
 "first": [
 "title is 66 chars (max 60): Security Cameras Suffolk County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150048,7 +150048,7 @@
 ]
 },
 "security-cameras-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 34,
 "first": [
 "title is 65 chars (max 60): Security Cameras Ulster County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150094,7 +150094,7 @@
 ]
 },
 "security-cameras-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 34,
 "first": [
 "title is 70 chars (max 60): Security Cameras Westchester County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150140,7 +150140,7 @@
 ]
 },
 "security-sales-jobs-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 37,
 "first": [
 "rendered word count 1,321 (required 12,000-25,000)",
@@ -150183,7 +150183,7 @@
 ]
 },
 "security-sales-jobs-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 35,
 "first": [
 "rendered word count 1,327 (required 12,000-25,000)",
@@ -150224,7 +150224,7 @@
 ]
 },
 "security-sales-jobs-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 37,
 "first": [
 "rendered word count 1,302 (required 12,000-25,000)",
@@ -150267,7 +150267,7 @@
 ]
 },
 "security-sales-jobs-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 30,
 "first": [
 "rendered word count 1,450 (required 12,000-25,000)",
@@ -150304,7 +150304,7 @@
 ]
 },
 "security-sales-jobs-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 34,
 "first": [
 "rendered word count 1,310 (required 12,000-25,000)",
@@ -150347,7 +150347,7 @@
 ]
 },
 "security-sales-jobs-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 31,
 "first": [
 "rendered word count 1,320 (required 12,000-25,000)",
@@ -150387,7 +150387,7 @@
 ]
 },
 "smart-lock-installation-astoria-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150411,7 +150411,7 @@
 ]
 },
 "smart-lock-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150434,7 +150434,7 @@
 ]
 },
 "smart-lock-installation-bayside-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150458,7 +150458,7 @@
 ]
 },
 "smart-lock-installation-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150483,7 +150483,7 @@
 ]
 },
 "smart-lock-installation-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150508,7 +150508,7 @@
 ]
 },
 "smart-lock-installation-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150533,7 +150533,7 @@
 ]
 },
 "smart-lock-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150557,7 +150557,7 @@
 ]
 },
 "smart-lock-installation-chelsea-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150580,7 +150580,7 @@
 ]
 },
 "smart-lock-installation-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150605,7 +150605,7 @@
 ]
 },
 "smart-lock-installation-flushing-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150629,7 +150629,7 @@
 ]
 },
 "smart-lock-installation-forest-hills-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150653,7 +150653,7 @@
 ]
 },
 "smart-lock-installation-great-kills-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150677,7 +150677,7 @@
 ]
 },
 "smart-lock-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150701,7 +150701,7 @@
 ]
 },
 "smart-lock-installation-harlem-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150725,7 +150725,7 @@
 ]
 },
 "smart-lock-installation-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150751,7 +150751,7 @@
 ]
 },
 "smart-lock-installation-jackson-heights-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150775,7 +150775,7 @@
 ]
 },
 "smart-lock-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150799,7 +150799,7 @@
 ]
 },
 "smart-lock-installation-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150825,7 +150825,7 @@
 ]
 },
 "smart-lock-installation-long-island-city-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150849,7 +150849,7 @@
 ]
 },
 "smart-lock-installation-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150874,7 +150874,7 @@
 ]
 },
 "smart-lock-installation-morris-park-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150898,7 +150898,7 @@
 ]
 },
 "smart-lock-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150922,7 +150922,7 @@
 ]
 },
 "smart-lock-installation-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150947,7 +150947,7 @@
 ]
 },
 "smart-lock-installation-new-dorp-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150971,7 +150971,7 @@
 ]
 },
 "smart-lock-installation-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -150997,7 +150997,7 @@
 ]
 },
 "smart-lock-installation-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151022,7 +151022,7 @@
 ]
 },
 "smart-lock-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151046,7 +151046,7 @@
 ]
 },
 "smart-lock-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151070,7 +151070,7 @@
 ]
 },
 "smart-lock-installation-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151095,7 +151095,7 @@
 ]
 },
 "smart-lock-installation-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151120,7 +151120,7 @@
 ]
 },
 "smart-lock-installation-riverdale-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151145,7 +151145,7 @@
 ]
 },
 "smart-lock-installation-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151170,7 +151170,7 @@
 ]
 },
 "smart-lock-installation-st-george-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151194,7 +151194,7 @@
 ]
 },
 "smart-lock-installation-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151219,7 +151219,7 @@
 ]
 },
 "smart-lock-installation-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151244,7 +151244,7 @@
 ]
 },
 "smart-lock-installation-throgs-neck-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 8,
 "first": [
 "meta description is 192 chars (required 150-160)",
@@ -151264,7 +151264,7 @@
 ]
 },
 "smart-lock-installation-todt-hill-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151288,7 +151288,7 @@
 ]
 },
 "smart-lock-installation-tottenville-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151311,7 +151311,7 @@
 ]
 },
 "smart-lock-installation-tribeca-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151335,7 +151335,7 @@
 ]
 },
 "smart-lock-installation-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151360,7 +151360,7 @@
 ]
 },
 "smart-lock-installation-upper-east-side-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151385,7 +151385,7 @@
 ]
 },
 "smart-lock-installation-upper-west-side-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151410,7 +151410,7 @@
 ]
 },
 "smart-lock-installation-washington-heights-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151435,7 +151435,7 @@
 ]
 },
 "smart-lock-installation-west-brighton-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151458,7 +151458,7 @@
 ]
 },
 "smart-lock-installation-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151483,7 +151483,7 @@
 ]
 },
 "smart-lock-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151507,7 +151507,7 @@
 ]
 },
 "smart-pss-support-setup-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151532,7 +151532,7 @@
 ]
 },
 "smart-pss-support-setup-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 168,
 "first": [
 "rendered word count 5,252 (required 12,000-25,000)",
@@ -151616,7 +151616,7 @@
 ]
 },
 "smart-pss-support-setup-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 168,
 "first": [
 "rendered word count 5,289 (required 12,000-25,000)",
@@ -151700,7 +151700,7 @@
 ]
 },
 "smart-pss-support-setup-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 158,
 "first": [
 "rendered word count 5,269 (required 12,000-25,000)",
@@ -151774,7 +151774,7 @@
 ]
 },
 "smart-pss-support-setup-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 164,
 "first": [
 "rendered word count 5,247 (required 12,000-25,000)",
@@ -151854,7 +151854,7 @@
 ]
 },
 "smart-pss-support-setup-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151878,7 +151878,7 @@
 ]
 },
 "smart-pss-support-setup-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 168,
 "first": [
 "rendered word count 5,290 (required 12,000-25,000)",
@@ -151962,7 +151962,7 @@
 ]
 },
 "smart-pss-support-setup-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 161,
 "first": [
 "rendered word count 5,210 (required 12,000-25,000)",
@@ -152039,7 +152039,7 @@
 ]
 },
 "smart-pss-support-setup-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 168,
 "first": [
 "rendered word count 5,281 (required 12,000-25,000)",
@@ -152123,7 +152123,7 @@
 ]
 },
 "smart-pss-support-setup-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 168,
 "first": [
 "rendered word count 5,267 (required 12,000-25,000)",
@@ -152207,7 +152207,7 @@
 ]
 },
 "smart-pss-support-setup-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 168,
 "first": [
 "rendered word count 5,266 (required 12,000-25,000)",
@@ -152291,7 +152291,7 @@
 ]
 },
 "smart-pss-support-setup-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 168,
 "first": [
 "rendered word count 5,263 (required 12,000-25,000)",
@@ -152375,7 +152375,7 @@
 ]
 },
 "smart-pss-support-setup-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 168,
 "first": [
 "rendered word count 5,289 (required 12,000-25,000)",
@@ -152459,7 +152459,7 @@
 ]
 },
 "smart-pss-support-setup-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 168,
 "first": [
 "rendered word count 5,290 (required 12,000-25,000)",
@@ -152543,7 +152543,7 @@
 ]
 },
 "smart-pss-support-setup-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152567,7 +152567,7 @@
 ]
 },
 "smart-pss-support-setup-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 168,
 "first": [
 "rendered word count 5,296 (required 12,000-25,000)",
@@ -152651,7 +152651,7 @@
 ]
 },
 "solar-surveillance-trailer-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 45,
 "first": [
 "rendered word count 10,066 (required 12,000-25,000)",
@@ -152698,7 +152698,7 @@
 ]
 },
 "solar-surveillance-trailer-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 44,
 "first": [
 "rendered word count 9,526 (required 12,000-25,000)",
@@ -152744,7 +152744,7 @@
 ]
 },
 "solar-surveillance-trailer-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -152754,7 +152754,7 @@
 ]
 },
 "solar-surveillance-trailer-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 36,
 "first": [
 "rendered word count 9,403 (required 12,000-25,000)",
@@ -152802,7 +152802,7 @@
 ]
 },
 "solar-surveillance-trailer-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 57,
 "first": [
 "rendered word count 9,686 (required 12,000-25,000)",
@@ -152859,7 +152859,7 @@
 ]
 },
 "solar-surveillance-trailer-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 61,
 "first": [
 "rendered word count 11,517 (required 12,000-25,000)",
@@ -152911,7 +152911,7 @@
 ]
 },
 "solar-surveillance-trailer-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 66,
 "first": [
 "rendered word count 10,802 (required 12,000-25,000)",
@@ -152967,7 +152967,7 @@
 ]
 },
 "solar-surveillance-trailer-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 58,
 "first": [
 "rendered word count 8,392 (required 12,000-25,000)",
@@ -153016,7 +153016,7 @@
 ]
 },
 "solar-surveillance-trailer-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 49,
 "first": [
 "rendered word count 10,828 (required 12,000-25,000)",
@@ -153067,7 +153067,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 128,
 "first": [
 "rendered word count 1,234 (required 12,000-25,000)",
@@ -153158,7 +153158,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 129,
 "first": [
 "rendered word count 1,220 (required 12,000-25,000)",
@@ -153248,7 +153248,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 133,
 "first": [
 "rendered word count 1,291 (required 12,000-25,000)",
@@ -153343,7 +153343,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 57,
 "first": [
 "rendered word count 430 (required 12,000-25,000)",
@@ -153410,7 +153410,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 61,
 "first": [
 "rendered word count 325 (required 12,000-25,000)",
@@ -153481,7 +153481,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 134,
 "first": [
 "rendered word count 1,256 (required 12,000-25,000)",
@@ -153575,7 +153575,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 134,
 "first": [
 "rendered word count 1,259 (required 12,000-25,000)",
@@ -153669,7 +153669,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 58,
 "first": [
 "rendered word count 360 (required 12,000-25,000)",
@@ -153737,7 +153737,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 134,
 "first": [
 "rendered word count 1,244 (required 12,000-25,000)",
@@ -153831,7 +153831,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 130,
 "first": [
 "rendered word count 1,165 (required 12,000-25,000)",
@@ -153924,7 +153924,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 131,
 "first": [
 "rendered word count 1,219 (required 12,000-25,000)",
@@ -154017,7 +154017,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 134,
 "first": [
 "rendered word count 1,255 (required 12,000-25,000)",
@@ -154111,7 +154111,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 132,
 "first": [
 "rendered word count 1,269 (required 12,000-25,000)",
@@ -154204,7 +154204,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 134,
 "first": [
 "rendered word count 1,267 (required 12,000-25,000)",
@@ -154298,7 +154298,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 133,
 "first": [
 "rendered word count 1,379 (required 12,000-25,000)",
@@ -154393,7 +154393,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 130,
 "first": [
 "rendered word count 1,248 (required 12,000-25,000)",
@@ -154484,7 +154484,7 @@
 ]
 },
 "solar-surveillance-trailer-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -154494,7 +154494,7 @@
 ]
 },
 "solar-surveillance-trailer-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 61,
 "first": [
 "rendered word count 9,822 (required 12,000-25,000)",
@@ -154545,7 +154545,7 @@
 ]
 },
 "solar-surveillance-trailer-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 51,
 "first": [
 "rendered word count 10,527 (required 12,000-25,000)",
@@ -154598,7 +154598,7 @@
 ]
 },
 "solar-surveillance-trailer-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 51,
 "first": [
 "rendered word count 11,007 (required 12,000-25,000)",
@@ -154651,7 +154651,7 @@
 ]
 },
 "solar-surveillance-trailer-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 71,
 "first": [
 "rendered word count 10,994 (required 12,000-25,000)",
@@ -154711,7 +154711,7 @@
 ]
 },
 "solar-surveillance-trailer-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 1,
 "first": [
 "CHECKER ERROR AttributeError: 'list' object has no attribute 'get'"
@@ -154721,7 +154721,7 @@
 ]
 },
 "solar-surveillance-trailer-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 51,
 "first": [
 "rendered word count 10,677 (required 12,000-25,000)",
@@ -154773,7 +154773,7 @@
 ]
 },
 "sonos-installation-astoria-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -154796,7 +154796,7 @@
 ]
 },
 "sonos-installation-battery-park-city-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -154820,7 +154820,7 @@
 ]
 },
 "sonos-installation-bayside-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 30,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -154862,7 +154862,7 @@
 ]
 },
 "sonos-installation-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -154886,7 +154886,7 @@
 ]
 },
 "sonos-installation-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -154910,7 +154910,7 @@
 ]
 },
 "sonos-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -154934,7 +154934,7 @@
 ]
 },
 "sonos-installation-chelsea-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 29,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -154975,7 +154975,7 @@
 ]
 },
 "sonos-installation-city-island-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155000,7 +155000,7 @@
 ]
 },
 "sonos-installation-cobble-hill-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155025,7 +155025,7 @@
 ]
 },
 "sonos-installation-country-club-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155050,7 +155050,7 @@
 ]
 },
 "sonos-installation-ditmas-park-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155075,7 +155075,7 @@
 ]
 },
 "sonos-installation-douglaston-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155098,7 +155098,7 @@
 ]
 },
 "sonos-installation-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155123,7 +155123,7 @@
 ]
 },
 "sonos-installation-forest-hills-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155146,7 +155146,7 @@
 ]
 },
 "sonos-installation-fort-greene-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155188,7 +155188,7 @@
 ]
 },
 "sonos-installation-great-kills-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155213,7 +155213,7 @@
 ]
 },
 "sonos-installation-greenwich-village-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155237,7 +155237,7 @@
 ]
 },
 "sonos-installation-grymes-hill-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155262,7 +155262,7 @@
 ]
 },
 "sonos-installation-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155287,7 +155287,7 @@
 ]
 },
 "sonos-installation-jackson-heights-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155330,7 +155330,7 @@
 ]
 },
 "sonos-installation-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155355,7 +155355,7 @@
 ]
 },
 "sonos-installation-long-island-city-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155378,7 +155378,7 @@
 ]
 },
 "sonos-installation-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "meta description is 145 chars (required 150-160)",
@@ -155403,7 +155403,7 @@
 ]
 },
 "sonos-installation-morris-park-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 9,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Sonos installation in Morris Park starts with a question most installers never ask: what kind of internet does'",
@@ -155424,7 +155424,7 @@
 ]
 },
 "sonos-installation-nassau-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155449,7 +155449,7 @@
 ]
 },
 "sonos-installation-nyc": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155475,7 +155475,7 @@
 ]
 },
 "sonos-installation-orange-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155499,7 +155499,7 @@
 ]
 },
 "sonos-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155523,7 +155523,7 @@
 ]
 },
 "sonos-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 29,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155564,7 +155564,7 @@
 ]
 },
 "sonos-installation-putnam-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155588,7 +155588,7 @@
 ]
 },
 "sonos-installation-queens": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155613,7 +155613,7 @@
 ]
 },
 "sonos-installation-riverdale-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155638,7 +155638,7 @@
 ]
 },
 "sonos-installation-rockland-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155662,7 +155662,7 @@
 ]
 },
 "sonos-installation-st-george-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155688,7 +155688,7 @@
 ]
 },
 "sonos-installation-staten-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155713,7 +155713,7 @@
 ]
 },
 "sonos-installation-suffolk-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155737,7 +155737,7 @@
 ]
 },
 "sonos-installation-throgs-neck-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155762,7 +155762,7 @@
 ]
 },
 "sonos-installation-todt-hill-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155787,7 +155787,7 @@
 ]
 },
 "sonos-installation-tottenville-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 32,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155830,7 +155830,7 @@
 ]
 },
 "sonos-installation-tribeca-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155854,7 +155854,7 @@
 ]
 },
 "sonos-installation-ulster-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155878,7 +155878,7 @@
 ]
 },
 "sonos-installation-upper-east-side-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155903,7 +155903,7 @@
 ]
 },
 "sonos-installation-upper-west-side-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155928,7 +155928,7 @@
 ]
 },
 "sonos-installation-west-brighton-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Sonos installation in West Brighton, Staten Island usually starts at the router, not the speaker.'",
@@ -155950,7 +155950,7 @@
 ]
 },
 "sonos-installation-westchester-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155974,7 +155974,7 @@
 ]
 },
 "sonos-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155999,7 +155999,7 @@
 ]
 },
 "soundbar-installation-astoria-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156024,7 +156024,7 @@
 ]
 },
 "soundbar-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156048,7 +156048,7 @@
 ]
 },
 "soundbar-installation-bayside-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156072,7 +156072,7 @@
 ]
 },
 "soundbar-installation-bronx": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156096,7 +156096,7 @@
 ]
 },
 "soundbar-installation-brooklyn": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156121,7 +156121,7 @@
 ]
 },
 "soundbar-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156145,7 +156145,7 @@
 ]
 },
 "soundbar-installation-chelsea-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 15,
 "first": [
 "meta description is 142 chars (required 150-160)",
@@ -156172,7 +156172,7 @@
 ]
 },
 "soundbar-installation-dumbo-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156196,7 +156196,7 @@
 ]
 },
 "soundbar-installation-dutchess-county": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156221,7 +156221,7 @@
 ]
 },
 "soundbar-installation-flushing-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156245,7 +156245,7 @@
 ]
 },
 "soundbar-installation-forest-hills-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156269,7 +156269,7 @@
 ]
 },
 "soundbar-installation-great-kills-staten-island-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156293,7 +156293,7 @@
 ]
 },
 "soundbar-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156318,7 +156318,7 @@
 ]
 },
 "soundbar-installation-greenwich-village-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "meta description is 143 chars (required 150-160)",
@@ -156344,7 +156344,7 @@
 ]
 },
 "soundbar-installation-harlem-manhattan-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 15,
 "first": [
 "meta description is 132 chars (required 150-160)",
@@ -156370,7 +156370,7 @@
 ]
 },
 "soundbar-installation-hudson-valley": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156395,7 +156395,7 @@
 ]
 },
 "soundbar-installation-jackson-heights-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156419,7 +156419,7 @@
 ]
 },
 "soundbar-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156444,7 +156444,7 @@
 ]
 },
 "soundbar-installation-long-island": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156470,7 +156470,7 @@
 ]
 },
 "soundbar-installation-long-island-city-queens-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156495,7 +156495,7 @@
 ]
 },
 "soundbar-installation-manhattan": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 15,
 "first": [
 "meta description is 136 chars (required 150-160)",
@@ -156521,7 +156521,7 @@
 ]
 },
 "soundbar-installation-morris-park-bronx-ny": {
-"checked": "2026-12-09",
+"checked": "2026-12-10",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",

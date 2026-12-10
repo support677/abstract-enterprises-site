@@ -314,18 +314,18 @@ LIVE | soundbar-installation-putnam-county | Soundbar Installation | Putnam | up
 REBUILD | soundbar-installation-dutchess-county | Soundbar Installation | Dutchess | up /soundbar-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | soundbar-installation-ulster-county | Soundbar Installation | Ulster | up /soundbar-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | smart-lock-installation-manhattan | Smart Lock Installation | Manhattan | up /smart-lock-installation-nyc | (929) 560-0737 | GBP Bronx
-LIVE | smart-lock-installation-brooklyn | Smart Lock Installation | Brooklyn | up /smart-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | smart-lock-installation-queens | Smart Lock Installation | Queens | up /smart-lock-installation-nyc | (347) 434-6392 | GBP Bronx
-LIVE | smart-lock-installation-bronx | Smart Lock Installation | Bronx | up /smart-lock-installation-nyc | (646) 490-0629 | GBP Bronx
-LIVE | smart-lock-installation-staten-island | Smart Lock Installation | Staten Island | up /smart-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | smart-lock-installation-brooklyn | Smart Lock Installation | Brooklyn | up /smart-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | smart-lock-installation-queens | Smart Lock Installation | Queens | up /smart-lock-installation-nyc | (347) 434-6392 | GBP Bronx
+REBUILD | smart-lock-installation-bronx | Smart Lock Installation | Bronx | up /smart-lock-installation-nyc | (646) 490-0629 | GBP Bronx
+REBUILD | smart-lock-installation-staten-island | Smart Lock Installation | Staten Island | up /smart-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-nassau-county | Smart Lock Installation | Nassau | up /smart-lock-installation-long-island | (516) 346-5778 | GBP Brooklyn
-LIVE | smart-lock-installation-suffolk-county | Smart Lock Installation | Suffolk | up /smart-lock-installation-long-island | (631) 407-2884 | GBP Brooklyn
+REBUILD | smart-lock-installation-suffolk-county | Smart Lock Installation | Suffolk | up /smart-lock-installation-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | smart-lock-installation-westchester-county | Smart Lock Installation | Westchester | up /smart-lock-installation-hudson-valley | (914) 877-2578 | GBP Bronx
-LIVE | smart-lock-installation-rockland-county | Smart Lock Installation | Rockland | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | smart-lock-installation-rockland-county | Smart Lock Installation | Rockland | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | smart-lock-installation-orange-county | Smart Lock Installation | Orange | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | smart-lock-installation-putnam-county | Smart Lock Installation | Putnam | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | smart-lock-installation-putnam-county | Smart Lock Installation | Putnam | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | smart-lock-installation-dutchess-county | Smart Lock Installation | Dutchess | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-LIVE | smart-lock-installation-ulster-county | Smart Lock Installation | Ulster | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+REBUILD | smart-lock-installation-ulster-county | Smart Lock Installation | Ulster | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | fiber-optic-installation-queens | Fiber Optic Installation | Queens | up /fiber-optic-installation-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | fiber-optic-installation-bronx | Fiber Optic Installation | Bronx | up /fiber-optic-installation-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | fiber-optic-installation-staten-island | Fiber Optic Installation | Staten Island | up /fiber-optic-installation-nyc | (347) 934-8335 | GBP Brooklyn
@@ -379,21 +379,21 @@ REBUILD | soundbar-installation-bay-ridge-brooklyn-ny | Soundbar Installation | 
 LIVE | soundbar-installation-long-island-city-queens-ny | Soundbar Installation | Long Island City, Queens | up /soundbar-installation-queens | (347) 434-6392 | GBP Bronx
 LIVE | soundbar-installation-mott-haven-bronx-ny | Soundbar Installation | Mott Haven, Bronx | up /soundbar-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | soundbar-installation-great-kills-staten-island-ny | Soundbar Installation | Great Kills, Staten Island | up /soundbar-installation-staten-island | (347) 934-8335 | GBP Brooklyn
-LIVE | smart-lock-installation-upper-east-side-manhattan-ny | Smart Lock Installation | Upper East Side, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
-LIVE | smart-lock-installation-brooklyn-heights-brooklyn-ny | Smart Lock Installation | Brooklyn Heights, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | smart-lock-installation-upper-east-side-manhattan-ny | Smart Lock Installation | Upper East Side, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
+REBUILD | smart-lock-installation-brooklyn-heights-brooklyn-ny | Smart Lock Installation | Brooklyn Heights, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-flushing-queens-ny | Smart Lock Installation | Flushing, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
-LIVE | smart-lock-installation-throgs-neck-bronx-ny | Smart Lock Installation | Throgs Neck, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | smart-lock-installation-todt-hill-staten-island-ny | Smart Lock Installation | Todt Hill, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
+REBUILD | smart-lock-installation-throgs-neck-bronx-ny | Smart Lock Installation | Throgs Neck, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | smart-lock-installation-todt-hill-staten-island-ny | Smart Lock Installation | Todt Hill, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-chelsea-manhattan-ny | Smart Lock Installation | Chelsea, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | smart-lock-installation-bedford-stuyvesant-brooklyn-ny | Smart Lock Installation | Bedford-Stuyvesant, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-jackson-heights-queens-ny | Smart Lock Installation | Jackson Heights, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | smart-lock-installation-kingsbridge-bronx-ny | Smart Lock Installation | Kingsbridge, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | smart-lock-installation-new-dorp-staten-island-ny | Smart Lock Installation | New Dorp, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
-LIVE | smart-lock-installation-washington-heights-manhattan-ny | Smart Lock Installation | Washington Heights, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
+REBUILD | smart-lock-installation-washington-heights-manhattan-ny | Smart Lock Installation | Washington Heights, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | smart-lock-installation-greenpoint-brooklyn-ny | Smart Lock Installation | Greenpoint, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-bayside-queens-ny | Smart Lock Installation | Bayside, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | smart-lock-installation-morris-park-bronx-ny | Smart Lock Installation | Morris Park, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | smart-lock-installation-west-brighton-staten-island-ny | Smart Lock Installation | West Brighton, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
+REBUILD | smart-lock-installation-west-brighton-staten-island-ny | Smart Lock Installation | West Brighton, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | fiber-optic-installation-financial-district-manhattan-ny | Fiber Optic Installation | Financial District, Manhattan | up /fiber-optic-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | fiber-optic-installation-dumbo-brooklyn-ny | Fiber Optic Installation | DUMBO, Brooklyn | up /fiber-optic-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | fiber-optic-installation-long-island-city-queens-ny | Fiber Optic Installation | Long Island City, Queens | up /fiber-optic-installation-queens | (347) 434-6392 | GBP Bronx
@@ -454,16 +454,16 @@ REBUILD | cat6-repair-bay-ridge-brooklyn-ny | Cat6 Repair | Bay Ridge, Brooklyn 
 REBUILD | cat6-repair-astoria-queens-ny | Cat6 Repair | Astoria, Queens | up /cat6-repair-queens | (347) 434-6392 | GBP Bronx
 REBUILD | cat6-repair-mott-haven-bronx-ny | Cat6 Repair | Mott Haven, Bronx | up /cat6-repair-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | cat6-repair-tottenville-staten-island-ny | Cat6 Repair | Tottenville, Staten Island | up /cat6-repair-staten-island | (347) 934-8335 | GBP Brooklyn
-LIVE | smart-lock-installation-upper-west-side-manhattan-ny | Smart Lock Installation | Upper West Side, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
+REBUILD | smart-lock-installation-upper-west-side-manhattan-ny | Smart Lock Installation | Upper West Side, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | smart-lock-installation-park-slope-brooklyn-ny | Smart Lock Installation | Park Slope, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-astoria-queens-ny | Smart Lock Installation | Astoria, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
-LIVE | smart-lock-installation-riverdale-bronx-ny | Smart Lock Installation | Riverdale, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | smart-lock-installation-st-george-staten-island-ny | Smart Lock Installation | St. George, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
-LIVE | smart-lock-installation-tribeca-manhattan-ny | Smart Lock Installation | Tribeca, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
+REBUILD | smart-lock-installation-riverdale-bronx-ny | Smart Lock Installation | Riverdale, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | smart-lock-installation-st-george-staten-island-ny | Smart Lock Installation | St. George, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
+REBUILD | smart-lock-installation-tribeca-manhattan-ny | Smart Lock Installation | Tribeca, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
 LIVE | smart-lock-installation-williamsburg-brooklyn-ny | Smart Lock Installation | Williamsburg, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-forest-hills-queens-ny | Smart Lock Installation | Forest Hills, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
-LIVE | smart-lock-installation-pelham-bay-bronx-ny | Smart Lock Installation | Pelham Bay, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | smart-lock-installation-tottenville-staten-island-ny | Smart Lock Installation | Tottenville, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
+REBUILD | smart-lock-installation-pelham-bay-bronx-ny | Smart Lock Installation | Pelham Bay, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | smart-lock-installation-tottenville-staten-island-ny | Smart Lock Installation | Tottenville, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-harlem-manhattan-ny | Smart Lock Installation | Harlem, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | smart-lock-installation-bay-ridge-brooklyn-ny | Smart Lock Installation | Bay Ridge, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-long-island-city-queens-ny | Smart Lock Installation | Long Island City, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx

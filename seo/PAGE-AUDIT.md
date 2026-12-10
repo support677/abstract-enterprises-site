@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-10 05:27 UTC)
+# Blueprint audit (2026-12-10 06:12 UTC)
 
-Checked so far: 3,244 of 3,248 service pages (sweep position 2,323).
+Checked so far: 3,244 of 3,250 service pages (sweep position 2,623).
 Pass the full blueprint check: 145. Fail: 3,099.
-Sent back to the factory for a rebuild this run: 0
+Sent back to the factory for a rebuild this run: 20 (smart-lock-installation-bronx, smart-lock-installation-brooklyn-heights-brooklyn-ny, smart-lock-installation-brooklyn, smart-lock-installation-pelham-bay-bronx-ny, smart-lock-installation-putnam-county, smart-lock-installation-queens, smart-lock-installation-riverdale-bronx-ny, smart-lock-installation-rockland-county, smart-lock-installation-st-george-staten-island-ny, smart-lock-installation-staten-island...)
 
 ## Most common failures
 
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 0
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,672) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,673) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
