@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-11 18:13 UTC)
+# Blueprint audit (2026-12-11 21:09 UTC)
 
-Checked so far: 3,254 of 3,256 service pages (sweep position 616).
-Pass the full blueprint check: 150. Fail: 3,104.
-Sent back to the factory for a rebuild this run: 0
+Checked so far: 3,256 of 3,256 service pages (sweep position 916).
+Pass the full blueprint check: 154. Fail: 3,102.
+Sent back to the factory for a rebuild this run: 3 (cctv-repair-hudson-valley, cctv-repair-nyc, cctv-repair-westchester-county)
 
 ## Most common failures
 
