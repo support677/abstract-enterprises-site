@@ -625,6 +625,78 @@ def _is_modified(root, path):
         return False
 
 
+def _is_new(root, path):
+    """True when the page isn't in git yet (a brand-new page, not a rebuild of an existing one)."""
+    import subprocess
+    rel = os.path.relpath(path, root)
+    try:
+        return subprocess.run(["git", "-C", root, "ls-files", "--error-unmatch", rel],
+                              capture_output=True).returncode != 0
+    except OSError:
+        return False
+
+
+COMPANY = "Abstract Enterprises Security Systems"
+
+
+def check_new_page_ai_items(root, path, page, nodes, text, fail):
+    """BLUEPRINT §15.7-15.9 (Anwar, Dec 10 2026): question H2s, company byline + datePublished,
+    alt text on every image. NEW pages only - existing pages are never edited (Nov 28 rule)."""
+    import datetime
+    raw = open(path, encoding="utf-8", errors="replace").read()
+
+    # §15.7 at least 40% of body H2s are questions (FAQ question elements don't count)
+    h2s = [norm_space(html.unescape(re.sub(r"<[^>]+>", " ", m)))
+           for m in re.findall(r"<h2\b[^>]*>(.*?)</h2>", raw, re.S | re.I)]
+    h2s = [h for h in h2s if h and not re.search(r"(?i)frequently asked|^faqs?\b", h)]
+    if h2s:
+        q = sum(1 for h in h2s if h.rstrip().endswith("?"))
+        if q / len(h2s) < 0.4:
+            fail(f"§15.7 only {q} of {len(h2s)} body H2s are questions (at least 40% must be the question people ask, ending in '?')")
+
+    # §15.8 visible byline + Published date, schema WebPage datePublished + Organization author
+    if not re.search(r"By\s+" + re.escape(COMPANY), text):
+        fail(f'§15.8 no visible byline "By {COMPANY}"')
+    m = re.search(r"Published:?\s+([A-Z][a-z]+ \d{1,2}, \d{4})", text)
+    shown = None
+    if not m:
+        fail('§15.8 no visible "Published <Month D, YYYY>" date')
+    else:
+        try:
+            shown = datetime.datetime.strptime(m.group(1), "%B %d, %Y").date().isoformat()
+        except ValueError:
+            fail(f'§15.8 "Published" date is not a real date: {m.group(1)!r}')
+    pubs = sorted({str(n["datePublished"])[:10] for n in nodes
+                   if n.get("datePublished") and "WebPage" in types_of(n)})
+    if not pubs:
+        fail("§15.8 no WebPage node with datePublished in schema")
+    elif len(pubs) > 1:
+        fail(f"§15.8 WebPage datePublished values disagree: {', '.join(pubs)}")
+    elif shown and pubs[0] != shown:
+        fail(f'§15.8 visible "Published" {shown} != schema datePublished {pubs[0]}')
+    def _org_ok(v):
+        vs = v if isinstance(v, list) else [v]
+        return any(isinstance(x, dict) and "Organization" in types_of(x)
+                   and norm_space(x.get("name", "")) == COMPANY for x in vs)
+    webpages = [n for n in nodes if "WebPage" in types_of(n)]
+    if not any(_org_ok(n.get("author")) for n in webpages):
+        fail(f"§15.8 WebPage author must be Organization '{COMPANY}'")
+    if not any(_org_ok(n.get("publisher")) for n in webpages):
+        fail(f"§15.8 WebPage publisher must be Organization '{COMPANY}'")
+
+    # §15.9 every non-decorative <img> has alt text
+    missing = []
+    for tag in re.findall(r"<img\b[^>]*>", raw, re.I):
+        if re.search(r'aria-hidden\s*=\s*"true"|role\s*=\s*"(?:presentation|none)"', tag, re.I):
+            continue
+        am = re.search(r'\balt\s*=\s*"([^"]*)"', tag, re.I)
+        if not am or not am.group(1).strip():
+            src = re.search(r'\bsrc\s*=\s*"([^"]*)"', tag, re.I)
+            missing.append((src.group(1) if src else "?")[:80])
+    for s in missing:
+        fail(f"§15.9 image with no alt text: {s}")
+
+
 def check_ai_search(root, slug, silo, area, kind, page, nodes, local, text, path, fail):
     import datetime
     try:
@@ -936,6 +1008,8 @@ def check(root, slug, registration=True, stats=False, ai_search=True):
     # --- AI-search items (Nov 19 2026): answer first, Service/Breadcrumb detail, Last updated, OG/Twitter, prices
     if ai_search:
         check_ai_search(root, slug, silo, area, kind, page, nodes, local, text, path, fail)
+        if _is_new(root, path):
+            check_new_page_ai_items(root, path, page, nodes, text, fail)
 
     # --- images
     figs = [imgs[0] for imgs in page.figures if imgs]

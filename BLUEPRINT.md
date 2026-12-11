@@ -410,7 +410,31 @@ One of each in `<head>`:
 - **Keep** add-ons and extras: PTZ cameras, LPR / plate-reader cameras, UPS backup, LTE/cellular failover, service-call prices, and every FAQ. "If somebody wants to add a PTZ or a plate reader, why not?"
 - If a package-only FAQ mentions a package, reword the one sentence; never delete the FAQ.
 
+### 15.7 Question headings (Anwar, Dec 10 2026, NEW pages only)
+- **At least 40% of the body H2s are written as the question a person types into ChatGPT or Google**, ending in "?", e.g. "How much does a 2N intercom cost in Brooklyn?", "Can you add a 2N station to an old buzzer panel?". Take the questions from the §3 research (People Also Ask, AI Overview, Answer the Public, Reddit, the 30-day pulse), not made up.
+- **The first 1–2 sentences under every question H2 answer it directly** (the number, the yes/no, the who), then the detail. AI answer engines lift a heading plus the sentence under it as one answer.
+- FAQ questions don't count toward the 40% (they're already questions); the rest of the H2s stay plain statements.
+- Existing pages are never edited to add this (Nov 28 rule). The checker applies it only to pages that aren't in git yet.
+
+### 15.8 Company byline + published date (Anwar, Dec 10 2026, NEW pages only)
+- The page stamp (`p.pg-stamp`) reads: **"By Abstract Enterprises Security Systems · Published Month D, YYYY · Last updated Month D, YYYY"**. The byline is always the company, never Anwar's name (Nov 9 2026 rule) and never "AESS".
+- Schema: a `WebPage` node with `datePublished` (ISO, same date as the visible "Published"), `dateModified` (§15.3), and `author` + `publisher` = `{"@type": "Organization", "name": "Abstract Enterprises Security Systems", "url": "https://www.abstractenterprisessecuritysystems.com/"}`.
+- `datePublished` never changes after the page first ships. Only "Last updated"/`dateModified` move.
+
+```json
+{"@type": "WebPage", "@id": "https://www.abstractenterprisessecuritysystems.com/<slug>#webpage",
+ "url": "https://www.abstractenterprisessecuritysystems.com/<slug>", "name": "<title>",
+ "datePublished": "2026-12-10", "dateModified": "2026-12-10",
+ "author": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "url": "https://www.abstractenterprisessecuritysystems.com/"},
+ "publisher": {"@type": "Organization", "name": "Abstract Enterprises Security Systems", "url": "https://www.abstractenterprisessecuritysystems.com/"}}
+```
+
+### 15.9 Every image has alt text (Anwar, Dec 10 2026, NEW pages only)
+- Every `<img>` on the page carries a non-empty `alt` (keyword + area, Dec 4 2026 rule), not just the 11 figure photos: hero, badges, logos, product shots, video posters.
+- Only purely decorative images marked `aria-hidden="true"` or `role="presentation"` may use `alt=""` (e.g. the Google preferred-source widget icon).
+- A page with an image missing alt doesn't ship.
+
 ### 15.6 Checker
-- `python3 tools/check_page.py <slug>` runs all of §15 by default.
+- `python3 tools/check_page.py <slug>` runs all of §15 by default. §15.7–15.9 run only on new pages (files not yet in git), so existing pages are never failed or touched for them.
 - `--legacy` skips §15. Use it **only** for small edits (title, meta, a link) to a page that hasn't been rebuilt yet, such as the daily GSC keyword task. Never use it for a new page or a rebuild.
 
