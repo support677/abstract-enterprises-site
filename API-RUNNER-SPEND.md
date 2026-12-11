@@ -231,3 +231,6 @@ UTC time | cost | summary
 2026-12-10T21:26Z | $0.23 | (factory) resource pages: 1 built
 2026-12-10T21:26Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-10T21:50Z | $0.41 | (factory) audit 300 pages (148/3252 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); FAIL 10 figure images (exactly 11 required); broken internal link: /blink-camera-repair-nassau-county; question duplicated on sibling blink-camera-repair-hudson-valley: 'Ready to Get the Blink
+2026-12-11T00:12Z | $0.47 | (factory) resource pages: 2 built
+2026-12-11T00:12Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-11T00:42Z | $0.55 | (factory) audit 300 pages (148/3252 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 2 passes ($0.03 so far); FAIL dateModified 2026-12-11 is in the future; FAIL BreadcrumbList must be / > /door-buzzer-repair-nyc > /door-buzzer-repair-brooklyn-new-york > /door-buzzer-repair-east-new-
