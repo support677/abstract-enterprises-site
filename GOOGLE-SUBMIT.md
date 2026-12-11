@@ -169,6 +169,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 evening (scheduled, 01:52-01:58 UTC Dec 10, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2633 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-10T01:52:54Z, 3288 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1981 unique QUEUED URLs in 4 batches of up to 500: all 200. Inspected dvr-upgrade-dutchess (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" because the 2026-12-09 morning run's 11 requests (from about 15:31 UTC) are still inside Google's rolling 24-hour window. It stays QUEUED; next run starts there.
 2026-12-10 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 2 indexed (repair hubs cctv-repair-long-island and blink-camera-repair-hudson-valley went live and were already "URL is on Google"), 0 failed, 2624 queued. 3 REPAIR-PRIORITY hubs now return 200 (blink-camera-repair-long-island, cctv-repair-long-island, blink-camera-repair-hudson-valley); the other 37 still returned 404 at 14:50 UTC and stay WAITING. A first try at 14:53 UTC returned "Quota Exceeded" (rolling 24-hour window from yesterday's 15:31 UTC start); requests went through from about 15:32 UTC: blink-camera-repair-long-island (URL is unknown to Google), dvr-upgrade dutchess/hudson-valley/manhattan/nyc/orange/suffolk-county, floodlight-camera-installation bronx/dutchess-county/long-island/manhattan. nyc and orange's confirmation screenshots were lost to a tool timeout, but the run continued and suffolk-county right after them confirmed "Indexing requested". "Quota Exceeded" on the 12th request (floodlight-camera-installation-nassau-county, Crawled - currently not indexed), which stays QUEUED; next run starts there.
 2026-12-10 evening (scheduled, 01:53-02:05 UTC Dec 11, Claude in Chrome, account /u/1): 0 requested, 1 indexed (repair hub cctv-repair-hudson-valley went live and was already "URL is on Google"), 0 failed, 2629 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-11T01:53:03Z, 3306 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1975 unique QUEUED URLs in 4 batches of up to 500: all 200. The other 36 REPAIR-PRIORITY hubs still return 404 and stay WAITING. Inspected floodlight-camera-installation-nassau-county (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance (rolling 24-hour window from about 15:32 UTC). Note: the default Chrome account (/u/0) asked for "Verify it's you" (password), which was not entered; /u/1 was signed in and worked. Queue unchanged; next run starts at floodlight-camera-installation-nassau-county.
+2026-12-11 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 28 indexed (floodlight-camera-installation-nyc; guarding-vision-app-support-repair x15; hik-connect-app-support-repair x10; hikvision-security-camera-installation bronx-ny/brooklyn-ny; URL is on Google), 1 failed (googleb71cfc9ca1a95ac4 is the Google site-verification file, not a page; skipped), 2591 queued. All 11 requested were Crawled - currently not indexed. None of the 37 WAITING repair hubs return 200 yet. A first try at 14:55 UTC returned "Quota Exceeded" (rolling 24-hour window); URLs were pre-inspected while waiting and requests went through from 15:34 UTC: floodlight-camera-installation nassau/queens/rockland/suffolk/ulster/westchester, guarding-vision suffolk, hik-connect dutchess/long-island/nassau/putnam. "Quota Exceeded" on the 12th request (hik-connect-app-support-repair-suffolk-county, Crawled - currently not indexed), which stays QUEUED; next run starts there, then hikvision-security-camera-installation-dutchess-county-ny (pre-inspected: not on Google).
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-12-09 (Anwar: "Yes" to requesting the new repair hubs first): REPAIR-INTENT HUBS GO FIRST - above every other line in this file, CCTV block included. These 42 hub pages are queued in PAGE-QUEUE.md (built by the Render factory). Lines start as WAITING: the Request-indexing run skips a WAITING line until its URL returns 200 (page is LIVE), then treats it as QUEUED and requests it before anything else. Only request a URL that returns 200. Borough/county pages of these silos go to the normal main queue. -->
@@ -1391,47 +1392,47 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-dutchess-county | REQUESTED 2026-12-10
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-long-island | REQUESTED 2026-12-10
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-manhattan | REQUESTED 2026-12-10
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/googleb71cfc9ca1a95ac4 | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-manhattan | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-staten-island | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-nassau-county | REQUESTED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-nyc | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-queens | REQUESTED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-rockland-county | REQUESTED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-suffolk-county | REQUESTED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-ulster-county | REQUESTED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-westchester-county | REQUESTED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/googleb71cfc9ca1a95ac4 | FAILED Google site-verification file, not a page
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-bronx | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-brooklyn | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-dutchess-county | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-hudson-valley | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-long-island | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-manhattan | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-nassau-county | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-nyc | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-orange-county | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-putnam-county | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-queens | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-rockland-county | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-staten-island | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-suffolk-county | REQUESTED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-ulster-county | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-westchester-county | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-bronx | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-brooklyn | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-dutchess-county | REQUESTED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-hudson-valley | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-long-island | REQUESTED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-nassau-county | REQUESTED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-nyc | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-orange-county | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-putnam-county | REQUESTED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-queens | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-rockland-county | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-staten-island | INDEXED 2026-12-11
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-bronx-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-brooklyn-ny | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-ulster-county | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-westchester-county | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-bronx-ny | INDEXED 2026-12-11
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-brooklyn-ny | INDEXED 2026-12-11
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-dutchess-county-ny | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-hudson-valley-ny | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-manhattan-ny | QUEUED
