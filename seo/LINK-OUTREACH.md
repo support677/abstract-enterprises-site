@@ -82,3 +82,19 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Status: waiting on Anwar OK
 - Note: Hi - your page links to security.org's page on how to protect your home while you're on vacation (https://www.security.org/home-security-systems/best/vacation/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-protect-your-home-while-you-re-on-vacation/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
+## Smart Home Buying Guide 2026: Home Automation Basics
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/smart-home-buying-guide-home-automation-basics/
+- Replaces dead page: https://www.cnet.com/news/smart-homebuying-guide-home-automation/
+- Sites to write (3): https://aem.dropbox.com/cms/content/dam/dropbox/blog/files/2018/01/carpenter-amicus-brief.pdf, https://www.supremecourt.gov/DocketPDF/23/23-7462/309259/20240507165602920_Combined%20Appendices%20A-H%20-%20Bates.pdf, https://assets.aclu.org/live/uploads/legal-documents/No._16-402_ac_Technology_Companies.pdf
+- Status: waiting on Anwar OK
+- Note: Hi - your page links to cnet.com's page on smart home buying guide: home automation basics (https://www.cnet.com/news/smart-homebuying-guide-home-automation/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/smart-home-buying-guide-home-automation-basics/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
+## Wyze Cameras 2026: Buyer's Guide, Plan Costs and Alternatives
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/wyze-cameras-buyer-s-guide-and-alternatives/
+- Replaces dead page: https://www.safehome.org/homesecurity-cameras/wyze/
+- Sites to write (3): https://www.cs.princeton.edu/~ravian/publications/reducto_sigcomm20.pdf, https://web.cs.ucla.edu/~harryxu/papers/li-sigcomm20.pdf, https://d-nb.info/1318036089/34
+- Status: waiting on Anwar OK
+- Note: Hi - your page links to safehome.org's page on wyze cameras: buyer's guide and alternatives (https://www.safehome.org/homesecurity-cameras/wyze/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/wyze-cameras-buyer-s-guide-and-alternatives/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
