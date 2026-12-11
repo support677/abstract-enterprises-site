@@ -50,3 +50,19 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Status: waiting on Anwar OK
 - Note: Hi - your page links to familyhandyman.com's page on 15 things to consider before buying a home security system (https://www.familyhandyman.com/list/15-things-to-consider-before-buying-a-home-security-system/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/15-things-to-consider-before-buying-a-home-security-system/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
+## Home Insurance Discounts for Security Systems in New York (2026)
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/home-insurance-discounts-for-security-systems/
+- Replaces dead page: https://www.safehome.org/news/home-security-home-insurance-discount/
+- Sites to write (5): https://www.resideo.com/us/en/corporate/newsroom/featured-articles/de-mystifying-the-smart-home-4-myths-that-shouldnt-trip-you-up/, https://p.eurekster.com/?id=&apdiv=Submit&search=Discount%20Home%20Security, https://dyezz.com/home-security-systems/, https://nicrisinsurance.com/how-protecting-your-home-can-lower-insurance-rates/, https://panorama-ins.com/securing-your-second-home-with-the-right-insurance/
+- Status: waiting on Anwar OK
+- Note: Hi - your page links to safehome.org's page on home insurance discounts for security systems (https://www.safehome.org/news/home-security-home-insurance-discount/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-insurance-discounts-for-security-systems/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
+## How to Install Outdoor Surveillance Cameras (NY Guide, 2026)
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/how-to-install-outdoor-surveillance-cameras/
+- Replaces dead page: https://www.familyhandyman.com/project/how-to-install-outdoor-surveillance-cameras/
+- Sites to write (5): https://staysafe.org/how-outdoor-security-cameras-can-protect-your-home-and-family/, https://www.jenreviews.com/best-surveillance-camera/, https://maktechblog.com/3-crucial-things-to-consider-when-buying-a-security-camera-system/, https://thegreatdevice.com/arlo-q-plus-review/, https://www.healthyliving.com.ua/19568-yak-vstanoviti-v-budinku-kameri-sposterezhennya-dlya-sistemi-bezpeki.html
+- Status: waiting on Anwar OK
+- Note: Hi - your page links to familyhandyman.com's page on how to install outdoor surveillance cameras (https://www.familyhandyman.com/project/how-to-install-outdoor-surveillance-cameras/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-install-outdoor-surveillance-cameras/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
