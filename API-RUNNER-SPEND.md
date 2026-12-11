@@ -234,3 +234,6 @@ UTC time | cost | summary
 2026-12-11T00:12Z | $0.47 | (factory) resource pages: 2 built
 2026-12-11T00:12Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-11T00:42Z | $0.55 | (factory) audit 300 pages (148/3252 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 2 passes ($0.03 so far); FAIL dateModified 2026-12-11 is in the future; FAIL BreadcrumbList must be / > /door-buzzer-repair-nyc > /door-buzzer-repair-brooklyn-new-york > /door-buzzer-repair-east-new-
+2026-12-11T03:28Z | $0.71 | (factory) resource pages: 2 built
+2026-12-11T03:28Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-11T03:53Z | $0.53 | (factory) audit 300 pages (148/3252 pass so far), 0 queued for rebuild; Perplexity research: 2 passes ($0.04 so far); FAIL dateModified 2026-12-11 is in the future; 9 figure images (exactly 11 required); FAIL rendered word count 11,017 (required 12,000-25,000); unbalanced <section>: 13 open vs 12 close; unbal
