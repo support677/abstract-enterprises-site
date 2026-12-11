@@ -33,3 +33,4 @@ Date | Page | Guide URL | Site page | Status
 # 2026-12-06: NOT BUILT. support677/nyc-security-guides still not in this scheduled task's repo access (GitHub 403). Add the guides repo to the task's GitHub access.
 # 2026-12-07: NOT BUILT. support677/nyc-security-guides still not in this scheduled task's repo access (git proxy 403 on push). Add the guides repo to the task's GitHub access.
 # 2026-12-08: NOT BUILT. support677/nyc-security-guides readable but not in this scheduled task's repo access (push denied in prior runs; no add_repo tool in this run). Add the guides repo to the task's GitHub access.
+# 2026-12-11: NOT BUILT. support677/nyc-security-guides not in this scheduled task's repo access (only abstract-enterprises-site and aess-housecall-connector). Add the guides repo to the task's GitHub access.
