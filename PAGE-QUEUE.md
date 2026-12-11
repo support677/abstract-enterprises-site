@@ -1608,10 +1608,10 @@ REBUILD | structured-cabling-installation-east-flatbush-brooklyn-ny | Structured
 REBUILD | structured-cabling-installation-east-williamsburg-brooklyn-ny | Structured Cabling Installation | East Williamsburg, Brooklyn | up /structured-cabling-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | structured-cabling-installation-edenwald-bronx-ny | Structured Cabling Installation | Edenwald, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | structured-cabling-installation-edgewater-park-bronx-ny | Structured Cabling Installation | Edgewater Park, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | structured-cabling-installation-fieldston-bronx-ny | Structured Cabling Installation | Fieldston, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | structured-cabling-installation-fiske-terrace-brooklyn-ny | Structured Cabling Installation | Fiske Terrace, Brooklyn | up /structured-cabling-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | structured-cabling-installation-foxhurst-bronx-ny | Structured Cabling Installation | Foxhurst, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | structured-cabling-installation-greenwood-heights-brooklyn-ny | Structured Cabling Installation | Greenwood Heights, Brooklyn | up /structured-cabling-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | structured-cabling-installation-fieldston-bronx-ny | Structured Cabling Installation | Fieldston, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | structured-cabling-installation-fiske-terrace-brooklyn-ny | Structured Cabling Installation | Fiske Terrace, Brooklyn | up /structured-cabling-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | structured-cabling-installation-foxhurst-bronx-ny | Structured Cabling Installation | Foxhurst, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | structured-cabling-installation-greenwood-heights-brooklyn-ny | Structured Cabling Installation | Greenwood Heights, Brooklyn | up /structured-cabling-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | structured-cabling-installation-indian-village-bronx-ny | Structured Cabling Installation | Indian Village, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | structured-cabling-installation-kingsbridge-bronx-ny | Structured Cabling Installation | Kingsbridge, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | structured-cabling-installation-locust-point-bronx-ny | Structured Cabling Installation | Locust Point, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
@@ -1899,10 +1899,10 @@ REBUILD | structured-cabling-installation-bedford-park-bronx-ny | Structured Cab
 REBUILD | structured-cabling-installation-boerum-hill-brooklyn-ny | Structured Cabling Installation | Boerum Hill, Brooklyn | up /structured-cabling-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | structured-cabling-installation-brighton-beach-brooklyn-ny | Structured Cabling Installation | Brighton Beach, Brooklyn | up /structured-cabling-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | structured-cabling-installation-city-island-bronx-ny | Structured Cabling Installation | City Island, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | structured-cabling-installation-flatbush-brooklyn-ny | Structured Cabling Installation | Flatbush, Brooklyn | up /structured-cabling-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | structured-cabling-installation-flatbush-brooklyn-ny | Structured Cabling Installation | Flatbush, Brooklyn | up /structured-cabling-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | structured-cabling-installation-fordham-bronx-ny | Structured Cabling Installation | Fordham, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | structured-cabling-installation-fort-hamilton-brooklyn-ny | Structured Cabling Installation | Fort Hamilton, Brooklyn | up /structured-cabling-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | structured-cabling-installation-gowanus-brooklyn-ny | Structured Cabling Installation | Gowanus, Brooklyn | up /structured-cabling-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | structured-cabling-installation-fort-hamilton-brooklyn-ny | Structured Cabling Installation | Fort Hamilton, Brooklyn | up /structured-cabling-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | structured-cabling-installation-gowanus-brooklyn-ny | Structured Cabling Installation | Gowanus, Brooklyn | up /structured-cabling-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | structured-cabling-installation-harding-park-bronx-ny | Structured Cabling Installation | Harding Park, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | structured-cabling-installation-highbridge-bronx-ny | Structured Cabling Installation | Highbridge, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | structured-cabling-installation-hudson-hill-bronx-ny | Structured Cabling Installation | Hudson Hill, Bronx | up /structured-cabling-installation-bronx | (646) 490-0629 | GBP Bronx
