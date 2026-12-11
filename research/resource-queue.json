@@ -184,10 +184,12 @@
    "https://www.colorfil.com/blogs/articles/how-to-test-air-quality-in-your-home",
    "https://firesafetysupport.com/blinking-green-light-on-first-alert-smoke-detector/"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-11",
+  "title": "Carbon Monoxide Detectors: Types, Placement and NY Law (2026)"
  },
  {
   "topic": "Netatmo Welcome indoor camera: buyer's guide and alternatives",
@@ -203,7 +205,7 @@
   ],
   "status": "todo",
   "added": "2026-12-10",
-  "tries": 0,
+  "tries": 1,
   "v": 4
  },
  {
@@ -218,10 +220,12 @@
    "https://www.pmisolisproperties.com/blog/screening-guests-for-your-vacation-rental-dos-and-donts-in-phoenix-az",
    "https://itscabintime.blog/tag/real-estate/"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-11",
+  "title": "How to Protect Your Home While You're on Vacation (2026)"
  },
  {
   "topic": "Night Owl security cameras: buyer's guide and common problems",

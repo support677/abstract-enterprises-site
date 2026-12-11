@@ -66,3 +66,19 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Status: waiting on Anwar OK
 - Note: Hi - your page links to familyhandyman.com's page on how to install outdoor surveillance cameras (https://www.familyhandyman.com/project/how-to-install-outdoor-surveillance-cameras/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-install-outdoor-surveillance-cameras/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
+## Carbon Monoxide Detectors: Types, Placement and NY Law (2026)
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/carbon-monoxide-detectors-types-placement-and-what-the-law-requires/
+- Replaces dead page: https://www.thisoldhouse.com/home-safety/22813597/best-carbon-monoxide-detector
+- Sites to write (4): https://www.cinchhomeservices.com/homeowners/blog/guide-to-hvac-inspections, https://www.urdesignmag.com/enhancing-interior-design-with-smart-fire-safety-solutions/, https://www.colorfil.com/blogs/articles/how-to-test-air-quality-in-your-home, https://firesafetysupport.com/blinking-green-light-on-first-alert-smoke-detector/
+- Status: waiting on Anwar OK
+- Note: Hi - your page links to thisoldhouse.com's page on carbon monoxide detectors: types, placement and what the law requires (https://www.thisoldhouse.com/home-safety/22813597/best-carbon-monoxide-detector), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/carbon-monoxide-detectors-types-placement-and-what-the-law-requires/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
+## How to Protect Your Home While You're on Vacation (2026)
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/how-to-protect-your-home-while-you-re-on-vacation/
+- Replaces dead page: https://www.security.org/home-security-systems/best/vacation/
+- Sites to write (4): https://itsmynest.com/buying-a-second-home-in-usa/, https://blog.rentaltrader.com/improved-guest-experience-amenities/, https://www.pmisolisproperties.com/blog/screening-guests-for-your-vacation-rental-dos-and-donts-in-phoenix-az, https://itscabintime.blog/tag/real-estate/
+- Status: waiting on Anwar OK
+- Note: Hi - your page links to security.org's page on how to protect your home while you're on vacation (https://www.security.org/home-security-systems/best/vacation/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-protect-your-home-while-you-re-on-vacation/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
