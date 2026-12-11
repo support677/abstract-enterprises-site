@@ -1,0 +1,9 @@
+{"slides": [
+ {"type": "cover", "kicker": "NORWOOD, BRONX", "title": "ONE CAT6 DROP, CLOSET TO DESK. GUESS THE PRICE", "photo": "/home/claude/abstract-enterprises-site/images/social/network-cabling-installation-norwood-bronx-ny-20261211.jpg"},
+ {"type": "photo", "photo": "(rack crop of images/network-installation/network-installation-suffolk-county-cable-bundles-dropping-into-rack-side.webp)", "label": "Real job: cables dressed into the rack"},
+ {"type": "guess", "title": "GUESS THE PRICE", "body": "Cat6 cable from the closet to the desk, jack and wall plate, patch panel punch-down, tested and labeled at both ends", "photo": "/home/claude/abstract-enterprises-site/images/social/network-cabling-installation-norwood-bronx-ny-20261211.jpg"},
+ {"type": "reveal", "title": "$175", "body": "Per Cat6 drop, installed. $500 minimum per job. Cat6A (10-gig ready) is $250 and up per drop."},
+ {"type": "point", "n": 1, "title": "The cable is the cheap part", "body": "You pay for the run through walls and ceilings, the jack and plate, the punch-down at the panel, and the test."},
+ {"type": "point", "n": 2, "title": "Why wire one desk", "body": "The register, front desk or office phone never moves. Give it its own line instead of sharing Wi-Fi with every phone."},
+ {"type": "cta", "title": "SAVE THIS FOR LATER", "body": "Call for a written quote. Licensed NYS low-voltage contractor."}],
+ "show_phone": true}
