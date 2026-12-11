@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-11 03:53 UTC)
+# Waiting on Anwar (2026-12-11 06:48 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -6,10 +6,10 @@ service | needs | queued pages
 ---|---|---
 security-camera-repair | keyword list | 75
 door-buzzer-installation | keyword list | 75
+soundbar-installation | keyword list | 47
 sonos-installation | keyword list | 47
+smart-lock-installation | keyword list | 47
 fiber-optic-installation | keyword list | 47
-smart-lock-installation | keyword list | 45
-soundbar-installation | keyword list | 35
 cat6-repair | keyword list | 32
 vivint-camera-replacement | photos | 17
 unifi-access-control | photos | 17
