@@ -11,14 +11,15 @@
   "flushing": 154.5,
   "glendale": 1.0,
   "harriman": 211.61,
-  "long-island-city": 546.69,
+  "long-island-city": 1217.66,
   "mamaroneck": 251.16,
   "new-york": 1197.63,
-  "queens": 336.02,
+  "queens": 1612.95,
   "rockland": 1.0,
+  "springfield-gardens": 2392.37,
   "westchester": 464.46000000000004
  },
- "generated": "2026-12-10T08:14:59.999882+00:00",
+ "generated": "2026-12-11T08:14:59.999985+00:00",
  "service": {
   "intercom-repair": 280.36,
   "security-camera-installation": 1.0
