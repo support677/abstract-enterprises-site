@@ -287,8 +287,8 @@ REBUILD | fiber-optic-installation-nyc | Fiber Optic Installation | NYC hub | up
 REBUILD | fiber-optic-installation-manhattan | Fiber Optic Installation | Manhattan | up /fiber-optic-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | fiber-optic-installation-brooklyn | Fiber Optic Installation | Brooklyn | up /fiber-optic-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | soundbar-installation-nyc | Soundbar Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | soundbar-installation-long-island | Soundbar Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | soundbar-installation-hudson-valley | Soundbar Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | soundbar-installation-long-island | Soundbar Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | soundbar-installation-hudson-valley | Soundbar Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 REBUILD | smart-lock-installation-nyc | Smart Lock Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | smart-lock-installation-long-island | Smart Lock Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | smart-lock-installation-hudson-valley | Smart Lock Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
@@ -300,14 +300,14 @@ REBUILD | sonos-installation-hudson-valley | Sonos Installation | Hudson Valley 
 REBUILD | cat6-repair-nyc | Cat6 Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | cat6-repair-long-island | Cat6 Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | cat6-repair-hudson-valley | Cat6 Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | soundbar-installation-manhattan | Soundbar Installation | Manhattan | up /soundbar-installation-nyc | (929) 560-0737 | GBP Bronx
+REBUILD | soundbar-installation-manhattan | Soundbar Installation | Manhattan | up /soundbar-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | soundbar-installation-brooklyn | Soundbar Installation | Brooklyn | up /soundbar-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | soundbar-installation-queens | Soundbar Installation | Queens | up /soundbar-installation-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | soundbar-installation-bronx | Soundbar Installation | Bronx | up /soundbar-installation-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | soundbar-installation-staten-island | Soundbar Installation | Staten Island | up /soundbar-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | soundbar-installation-nassau-county | Soundbar Installation | Nassau | up /soundbar-installation-long-island | (516) 346-5778 | GBP Brooklyn
 REBUILD | soundbar-installation-suffolk-county | Soundbar Installation | Suffolk | up /soundbar-installation-long-island | (631) 407-2884 | GBP Brooklyn
-LIVE | soundbar-installation-westchester-county | Soundbar Installation | Westchester | up /soundbar-installation-hudson-valley | (914) 877-2578 | GBP Bronx
+REBUILD | soundbar-installation-westchester-county | Soundbar Installation | Westchester | up /soundbar-installation-hudson-valley | (914) 877-2578 | GBP Bronx
 REBUILD | soundbar-installation-rockland-county | Soundbar Installation | Rockland | up /soundbar-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | soundbar-installation-orange-county | Soundbar Installation | Orange | up /soundbar-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | soundbar-installation-putnam-county | Soundbar Installation | Putnam | up /soundbar-installation-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -320,7 +320,7 @@ REBUILD | smart-lock-installation-bronx | Smart Lock Installation | Bronx | up /
 REBUILD | smart-lock-installation-staten-island | Smart Lock Installation | Staten Island | up /smart-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-nassau-county | Smart Lock Installation | Nassau | up /smart-lock-installation-long-island | (516) 346-5778 | GBP Brooklyn
 REBUILD | smart-lock-installation-suffolk-county | Smart Lock Installation | Suffolk | up /smart-lock-installation-long-island | (631) 407-2884 | GBP Brooklyn
-LIVE | smart-lock-installation-westchester-county | Smart Lock Installation | Westchester | up /smart-lock-installation-hudson-valley | (914) 877-2578 | GBP Bronx
+REBUILD | smart-lock-installation-westchester-county | Smart Lock Installation | Westchester | up /smart-lock-installation-hudson-valley | (914) 877-2578 | GBP Bronx
 REBUILD | smart-lock-installation-rockland-county | Smart Lock Installation | Rockland | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | smart-lock-installation-orange-county | Smart Lock Installation | Orange | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | smart-lock-installation-putnam-county | Smart Lock Installation | Putnam | up /smart-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -364,19 +364,19 @@ REBUILD | cat6-repair-putnam-county | Cat6 Repair | Putnam | up /cat6-repair-hud
 REBUILD | cat6-repair-dutchess-county | Cat6 Repair | Dutchess | up /cat6-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | cat6-repair-ulster-county | Cat6 Repair | Ulster | up /cat6-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 
-LIVE | soundbar-installation-upper-west-side-manhattan-ny | Soundbar Installation | Upper West Side, Manhattan | up /soundbar-installation-manhattan | (929) 560-0737 | GBP Bronx
+REBUILD | soundbar-installation-upper-west-side-manhattan-ny | Soundbar Installation | Upper West Side, Manhattan | up /soundbar-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | soundbar-installation-park-slope-brooklyn-ny | Soundbar Installation | Park Slope, Brooklyn | up /soundbar-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | soundbar-installation-astoria-queens-ny | Soundbar Installation | Astoria, Queens | up /soundbar-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | soundbar-installation-riverdale-bronx-ny | Soundbar Installation | Riverdale, Bronx | up /soundbar-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | soundbar-installation-st-george-staten-island-ny | Soundbar Installation | St. George, Staten Island | up /soundbar-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | soundbar-installation-tribeca-manhattan-ny | Soundbar Installation | Tribeca, Manhattan | up /soundbar-installation-manhattan | (929) 560-0737 | GBP Bronx
-LIVE | soundbar-installation-williamsburg-brooklyn-ny | Soundbar Installation | Williamsburg, Brooklyn | up /soundbar-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | soundbar-installation-williamsburg-brooklyn-ny | Soundbar Installation | Williamsburg, Brooklyn | up /soundbar-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | soundbar-installation-forest-hills-queens-ny | Soundbar Installation | Forest Hills, Queens | up /soundbar-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | soundbar-installation-pelham-bay-bronx-ny | Soundbar Installation | Pelham Bay, Bronx | up /soundbar-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | soundbar-installation-tottenville-staten-island-ny | Soundbar Installation | Tottenville, Staten Island | up /soundbar-installation-staten-island | (347) 934-8335 | GBP Brooklyn
-LIVE | soundbar-installation-harlem-manhattan-ny | Soundbar Installation | Harlem, Manhattan | up /soundbar-installation-manhattan | (929) 560-0737 | GBP Bronx
+REBUILD | soundbar-installation-harlem-manhattan-ny | Soundbar Installation | Harlem, Manhattan | up /soundbar-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | soundbar-installation-bay-ridge-brooklyn-ny | Soundbar Installation | Bay Ridge, Brooklyn | up /soundbar-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | soundbar-installation-long-island-city-queens-ny | Soundbar Installation | Long Island City, Queens | up /soundbar-installation-queens | (347) 434-6392 | GBP Bronx
+REBUILD | soundbar-installation-long-island-city-queens-ny | Soundbar Installation | Long Island City, Queens | up /soundbar-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | soundbar-installation-mott-haven-bronx-ny | Soundbar Installation | Mott Haven, Bronx | up /soundbar-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | soundbar-installation-great-kills-staten-island-ny | Soundbar Installation | Great Kills, Staten Island | up /soundbar-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-upper-east-side-manhattan-ny | Smart Lock Installation | Upper East Side, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
@@ -424,7 +424,7 @@ REBUILD | sonos-installation-ditmas-park-brooklyn-ny | Sonos Installation | Ditm
 REBUILD | sonos-installation-douglaston-queens-ny | Sonos Installation | Douglaston, Queens | up /sonos-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | sonos-installation-country-club-bronx-ny | Sonos Installation | Country Club, Bronx | up /sonos-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | sonos-installation-great-kills-staten-island-ny | Sonos Installation | Great Kills, Staten Island | up /sonos-installation-staten-island | (347) 934-8335 | GBP Brooklyn
-LIVE | soundbar-installation-upper-east-side-manhattan-ny | Soundbar Installation | Upper East Side, Manhattan | up /soundbar-installation-manhattan | (929) 560-0737 | GBP Bronx
+REBUILD | soundbar-installation-upper-east-side-manhattan-ny | Soundbar Installation | Upper East Side, Manhattan | up /soundbar-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | soundbar-installation-brooklyn-heights-brooklyn-ny | Soundbar Installation | Brooklyn Heights, Brooklyn | up /soundbar-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | soundbar-installation-flushing-queens-ny | Soundbar Installation | Flushing, Queens | up /soundbar-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | soundbar-installation-throgs-neck-bronx-ny | Soundbar Installation | Throgs Neck, Bronx | up /soundbar-installation-bronx | (646) 490-0629 | GBP Bronx
@@ -432,13 +432,13 @@ REBUILD | soundbar-installation-todt-hill-staten-island-ny | Soundbar Installati
 REBUILD | soundbar-installation-chelsea-manhattan-ny | Soundbar Installation | Chelsea, Manhattan | up /soundbar-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | soundbar-installation-greenpoint-brooklyn-ny | Soundbar Installation | Greenpoint, Brooklyn | up /soundbar-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | soundbar-installation-bayside-queens-ny | Soundbar Installation | Bayside, Queens | up /soundbar-installation-queens | (347) 434-6392 | GBP Bronx
-LIVE | soundbar-installation-kingsbridge-bronx-ny | Soundbar Installation | Kingsbridge, Bronx | up /soundbar-installation-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | soundbar-installation-kingsbridge-bronx-ny | Soundbar Installation | Kingsbridge, Bronx | up /soundbar-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | soundbar-installation-new-dorp-staten-island-ny | Soundbar Installation | New Dorp, Staten Island | up /soundbar-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | soundbar-installation-greenwich-village-manhattan-ny | Soundbar Installation | Greenwich Village, Manhattan | up /soundbar-installation-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | soundbar-installation-dumbo-brooklyn-ny | Soundbar Installation | DUMBO, Brooklyn | up /soundbar-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | soundbar-installation-jackson-heights-queens-ny | Soundbar Installation | Jackson Heights, Queens | up /soundbar-installation-queens | (347) 434-6392 | GBP Bronx
+REBUILD | soundbar-installation-jackson-heights-queens-ny | Soundbar Installation | Jackson Heights, Queens | up /soundbar-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | soundbar-installation-morris-park-bronx-ny | Soundbar Installation | Morris Park, Bronx | up /soundbar-installation-bronx | (646) 490-0629 | GBP Bronx
-LIVE | soundbar-installation-west-brighton-staten-island-ny | Soundbar Installation | West Brighton, Staten Island | up /soundbar-installation-staten-island | (347) 934-8335 | GBP Brooklyn
+REBUILD | soundbar-installation-west-brighton-staten-island-ny | Soundbar Installation | West Brighton, Staten Island | up /soundbar-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | cat6-repair-midtown-manhattan-ny | Cat6 Repair | Midtown, Manhattan | up /cat6-repair-manhattan | (929) 560-0737 | GBP Bronx
 REBUILD | cat6-repair-williamsburg-brooklyn-ny | Cat6 Repair | Williamsburg, Brooklyn | up /cat6-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | cat6-repair-long-island-city-queens-ny | Cat6 Repair | Long Island City, Queens | up /cat6-repair-queens | (347) 434-6392 | GBP Bronx
@@ -460,7 +460,7 @@ REBUILD | smart-lock-installation-astoria-queens-ny | Smart Lock Installation | 
 REBUILD | smart-lock-installation-riverdale-bronx-ny | Smart Lock Installation | Riverdale, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | smart-lock-installation-st-george-staten-island-ny | Smart Lock Installation | St. George, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-tribeca-manhattan-ny | Smart Lock Installation | Tribeca, Manhattan | up /smart-lock-installation-manhattan | (929) 560-0737 | GBP Bronx
-LIVE | smart-lock-installation-williamsburg-brooklyn-ny | Smart Lock Installation | Williamsburg, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | smart-lock-installation-williamsburg-brooklyn-ny | Smart Lock Installation | Williamsburg, Brooklyn | up /smart-lock-installation-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-lock-installation-forest-hills-queens-ny | Smart Lock Installation | Forest Hills, Queens | up /smart-lock-installation-queens | (347) 434-6392 | GBP Bronx
 REBUILD | smart-lock-installation-pelham-bay-bronx-ny | Smart Lock Installation | Pelham Bay, Bronx | up /smart-lock-installation-bronx | (646) 490-0629 | GBP Bronx
 REBUILD | smart-lock-installation-tottenville-staten-island-ny | Smart Lock Installation | Tottenville, Staten Island | up /smart-lock-installation-staten-island | (347) 934-8335 | GBP Brooklyn

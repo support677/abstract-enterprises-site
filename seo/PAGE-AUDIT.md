@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-11 03:24 UTC)
+# Blueprint audit (2026-12-11 06:15 UTC)
 
-Checked so far: 3,252 of 3,256 service pages (sweep position 2,372).
+Checked so far: 3,252 of 3,256 service pages (sweep position 2,672).
 Pass the full blueprint check: 148. Fail: 3,104.
-Sent back to the factory for a rebuild this run: 0
+Sent back to the factory for a rebuild this run: 14 (smart-lock-installation-westchester-county, smart-lock-installation-williamsburg-brooklyn-ny, soundbar-installation-harlem-manhattan-ny, soundbar-installation-hudson-valley, soundbar-installation-jackson-heights-queens-ny, soundbar-installation-kingsbridge-bronx-ny, soundbar-installation-long-island-city-queens-ny, soundbar-installation-long-island, soundbar-installation-manhattan, soundbar-installation-upper-east-side-manhattan-ny...)
 
 ## Most common failures
 
