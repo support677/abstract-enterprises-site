@@ -335,3 +335,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-11 | Solar Surveillance Trailer Queens | https://gamma.app/docs/mfmsnyua26nh7xz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/solar-surveillance-trailer-queens
 2026-12-11 | Solar Surveillance Trailer Bronx | https://gamma.app/docs/ktbucsiw4enzx4z (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/solar-surveillance-trailer-bronx
 2026-12-11 | Solar Surveillance Trailer Manhattan | https://gamma.app/docs/3moz7e8awqk4zcv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/solar-surveillance-trailer-manhattan
+2026-12-11 | Solar Surveillance Trailer Staten Island | https://gamma.app/docs/5v99etgddl214ue (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/solar-surveillance-trailer-staten-island
+2026-12-11 | Solar Surveillance Trailer Suffolk County | https://gamma.app/docs/aag13wtwsfs1l92 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/solar-surveillance-trailer-suffolk-county
+2026-12-11 | Solar Surveillance Trailer Nassau County | https://gamma.app/docs/tze8rsr8tr73kv7 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/solar-surveillance-trailer-nassau-county
+2026-12-11 | Solar Surveillance Trailer Westchester County NY | https://gamma.app/docs/d1lk8zkbs9z5xoz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/solar-surveillance-trailer-westchester-county
+2026-12-11 | Solar Surveillance Trailer Rockland County | https://gamma.app/docs/uhihohmo4dvorru (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/solar-surveillance-trailer-rockland-county
