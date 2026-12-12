@@ -350,3 +350,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-11 | Security Camera Repair Orange County | https://gamma.app/docs/x79x9gdk7y5f2to (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-orange-county
 2026-12-11 | Security Camera Repair Putnam County NY | https://gamma.app/docs/gfgfdzdmo43xwk3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-putnam-county
 2026-12-11 | Security Camera Repair Rockland County NY | https://gamma.app/docs/hnd8uhc8dbayawn (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-rockland-county
+2026-12-11 | Security Camera Repair Dutchess County | https://gamma.app/docs/3wi2qwi2nhk4ouk (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-dutchess-county
+2026-12-11 | Security Camera Repair Ulster County | https://gamma.app/docs/q1f7h24pagsnihf (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-ulster-county
+2026-12-11 | Security Camera Repair Brooklyn | https://gamma.app/docs/8uxhsc4s8vud8vl (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+2026-12-11 | Security Camera Repair Queens | https://gamma.app/docs/kgms983f757awzc (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+2026-12-11 | Security Camera Repair Bronx | https://gamma.app/docs/dxj04lli6oiolu5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
