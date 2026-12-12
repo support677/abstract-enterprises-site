@@ -240,10 +240,12 @@
    "http://www.yumichan-fx.jp/thank-you/night-owl-motion-detection-notification",
    "https://www.ucalybooks.com/jeguh0g/night-owl-motion-detection-notification"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-10",
   "tries": 1,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-12",
+  "title": "Night Owl Security Cameras: Buyer's Guide and Common Problems"
  },
  {
   "topic": "Smart home buying guide: home automation basics",
@@ -292,10 +294,12 @@
    "http://gbppr.net/mil/irdefeat/2026-s1454-paper.pdf",
    "http://www.savemycs.com/ndss.pdf"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-12",
+  "title": "ADT Blue (Blu) Cameras: Buyer's Guide and Alternatives (2026)"
  },
  {
   "topic": "Holiday home security dos and don'ts",

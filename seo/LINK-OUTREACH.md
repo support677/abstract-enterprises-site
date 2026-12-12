@@ -82,6 +82,14 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Status: waiting on Anwar OK
 - Note: Hi - your page links to security.org's page on how to protect your home while you're on vacation (https://www.security.org/home-security-systems/best/vacation/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-protect-your-home-while-you-re-on-vacation/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
+## Night Owl Security Cameras: Buyer's Guide and Common Problems
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/night-owl-security-cameras-buyer-s-guide-and-common-problems/
+- Replaces dead page: https://www.safehome.org/home-security-cameras/night-owl/reviews/
+- Sites to write (4): https://cyberfights2.com/app/webroot/albumimage/ei368b/4k-ultra-hd-wired-security-system-night-owl.html, http://www.holzkuenstler.at/ccp66/night-owl-motion-detection-notification, http://www.yumichan-fx.jp/thank-you/night-owl-motion-detection-notification, https://www.ucalybooks.com/jeguh0g/night-owl-motion-detection-notification
+- Status: waiting on Anwar OK
+- Note: Hi - your page links to safehome.org's page on night owl security cameras: buyer's guide and common problems (https://www.safehome.org/home-security-cameras/night-owl/reviews/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/night-owl-security-cameras-buyer-s-guide-and-common-problems/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
 ## Smart Home Buying Guide 2026: Home Automation Basics
 
 - Our new page: https://www.abstractenterprisessecuritysystems.com/resources/smart-home-buying-guide-home-automation-basics/
@@ -97,4 +105,12 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Sites to write (3): https://www.cs.princeton.edu/~ravian/publications/reducto_sigcomm20.pdf, https://web.cs.ucla.edu/~harryxu/papers/li-sigcomm20.pdf, https://d-nb.info/1318036089/34
 - Status: waiting on Anwar OK
 - Note: Hi - your page links to safehome.org's page on wyze cameras: buyer's guide and alternatives (https://www.safehome.org/homesecurity-cameras/wyze/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/wyze-cameras-buyer-s-guide-and-alternatives/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
+## ADT Blue (Blu) Cameras: Buyer's Guide and Alternatives (2026)
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/adt-blue-cameras-buyer-s-guide-and-alternatives/
+- Replaces dead page: https://www.safewise.com/adt-bluecamera-review/
+- Sites to write (3): https://www.ndss-symposium.org/wp-content/uploads/2026-s1454-paper.pdf, http://gbppr.net/mil/irdefeat/2026-s1454-paper.pdf, http://www.savemycs.com/ndss.pdf
+- Status: waiting on Anwar OK
+- Note: Hi - your page links to safewise.com's page on adt blue cameras: buyer's guide and alternatives (https://www.safewise.com/adt-bluecamera-review/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/adt-blue-cameras-buyer-s-guide-and-alternatives/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
