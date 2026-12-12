@@ -6,9 +6,10 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 
 - Our new page: https://www.abstractenterprisessecuritysystems.com/resources/package-theft-statistics-and-how-to-stop-porch-pirates/
 - Replaces dead page: https://www.safewise.com/blog/package-theft-report/
-- Sites to write (8): https://www.iies.gusec.edu.in/how-to-make-a-porch-pirate-exploding-box, https://dotnetliberty.com/mail-boxes-at-home-depot-hcn7wpn, https://blog.gremi.app/i-ship-ups-store, https://elearning.asc.edu.ag/mail-boxes-home-depot, https://trueartists.com/make-porch-pirate-exploding-box, https://papai.org.br/i-sign-ups-package-online, https://ubuntu-guia.com/i-ship-ups-store, https://theemuparadise.com/i-sign-ups-package-online
+- Sites to write (0): 
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to safewise.com's page on package theft statistics and how to stop porch pirates (https://www.safewise.com/blog/package-theft-report/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/package-theft-statistics-and-how-to-stop-porch-pirates/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to safewise.com's page on package theft statistics and how to stop porch pirates (https://www.safewise.com/blog/package-theft-report/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/package-theft-statistics-and-how-to-stop-porch-pirates/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## Pet-Friendly Home Security: Sensors & Cameras (2026)
 
@@ -16,55 +17,62 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Replaces dead page: https://www.security.org/home-security-systems/best/pet-owners/
 - Sites to write (7): https://blogs.ubc.ca/technut/author/man-luu/page/2/, https://infolific.com/pets/dogs/security-alarms-for-dog-heres-what-you-need-to-know/, https://ipuppee.com/blogs/news/dog-alert-options-guide-2025, https://www.dogowner.co.uk/index.html@p=4310.html, https://houstonsuburb.com/real-estate-blog/pet-approved-home-security-protecting-your-property-and-your-furry-friend/, https://www.varmahomes.com/blogs/pet-friendly-features-apartment, https://www.hallandnixon.com/smart-home-features-2025-elizabeth-city-realty/
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to security.org's page on best home security setup for pet owners (pet-friendly sensors and cameras) (https://www.security.org/home-security-systems/best/pet-owners/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/best-home-security-setup-for-pet-owners-pet-friendly-sensors-and-cameras/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to security.org's page on best home security setup for pet owners (pet-friendly sensors and cameras) (https://www.security.org/home-security-systems/best/pet-owners/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/best-home-security-setup-for-pet-owners-pet-friendly-sensors-and-cameras/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## What Is a Smart Doorbell and How Does It Work? (2026 Guide)
 
 - Our new page: https://www.abstractenterprisessecuritysystems.com/resources/what-is-a-smart-doorbell-and-how-does-it-work/
 - Replaces dead page: https://www.familyhandyman.com/article/what-is-a-smart-doorbell/
-- Sites to write (7): https://www.theseus.fi/server/api/core/bitstreams/c924751a-34c0-4ddf-bb77-c1fd59c1b464/content, https://www.thepinnaclelist.com/articles/secure-your-peace-of-mind-top-smart-video-doorbells-unveiled/, https://technewsenglish.com/how-to-improve-your-home/, https://www.thebraggingmommy.com/empower-your-entryway-tips-for-picking-the-best-smart-video-doorbell/, https://adorable-home.com/smart-home/4-safety-tips-to-protect-your-home-74529/, https://wayssay.com/how-to-install-a-doorbell/, https://www.orangemarigolds.com/the-best-tech-for-a-smart-home/
+- Sites to write (6): https://www.thepinnaclelist.com/articles/secure-your-peace-of-mind-top-smart-video-doorbells-unveiled/, https://technewsenglish.com/how-to-improve-your-home/, https://www.thebraggingmommy.com/empower-your-entryway-tips-for-picking-the-best-smart-video-doorbell/, https://adorable-home.com/smart-home/4-safety-tips-to-protect-your-home-74529/, https://wayssay.com/how-to-install-a-doorbell/, https://www.orangemarigolds.com/the-best-tech-for-a-smart-home/
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to familyhandyman.com's page on what is a smart doorbell and how does it work (https://www.familyhandyman.com/article/what-is-a-smart-doorbell/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/what-is-a-smart-doorbell-and-how-does-it-work/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to familyhandyman.com's page on what is a smart doorbell and how does it work (https://www.familyhandyman.com/article/what-is-a-smart-doorbell/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/what-is-a-smart-doorbell-and-how-does-it-work/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## How to Increase Door and Garage Door Security (2026 Guide)
 
 - Our new page: https://www.abstractenterprisessecuritysystems.com/resources/how-to-increase-door-and-garage-door-security/
 - Replaces dead page: https://www.thisoldhouse.com/garages/how-to-increase-door-security
-- Sites to write (7): https://grokipedia.com/page/Door_security, https://www.melaniejadedesign.com/does-your-garage-door-needs-replacing/, https://homelysolve.com/what-to-do-when-your-owensboro-garage-becomes-a-storage-nightmare/, https://wd-door.com/2021/12/02/6-garage-door-safety-tips/, https://www.mistergaragedoorrepair.com/garage-door-spring/common-garage-door-spring-issues/, https://patiofixes.com/how-to-program-a-sears-garage-door-opener/, https://funsivly.com/how-changing-your-garage-door-can-boost-your-homes-security-and-curb-appeal/
+- Sites to write (6): https://www.melaniejadedesign.com/does-your-garage-door-needs-replacing/, https://homelysolve.com/what-to-do-when-your-owensboro-garage-becomes-a-storage-nightmare/, https://wd-door.com/2021/12/02/6-garage-door-safety-tips/, https://www.mistergaragedoorrepair.com/garage-door-spring/common-garage-door-spring-issues/, https://patiofixes.com/how-to-program-a-sears-garage-door-opener/, https://funsivly.com/how-changing-your-garage-door-can-boost-your-homes-security-and-curb-appeal/
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to thisoldhouse.com's page on how to increase door and garage door security (https://www.thisoldhouse.com/garages/how-to-increase-door-security), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-increase-door-and-garage-door-security/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to thisoldhouse.com's page on how to increase door and garage door security (https://www.thisoldhouse.com/garages/how-to-increase-door-security), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-increase-door-and-garage-door-security/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## Home Alarm Systems: How They Work, Types and Running Costs
 
 - Our new page: https://www.abstractenterprisessecuritysystems.com/resources/home-alarm-systems-how-they-work-types-and-what-they-cost-to-run/
 - Replaces dead page: https://www.thisoldhouse.com/home-safety/21332404/home-alarm-systems
-- Sites to write (7): https://www.techdigest.tv/2020/10/benefits-from-a-home-alarm-system.html, https://luxatic.com/10-ways-smart-technology-will-make-your-home-more-luxurious/, https://p.eurekster.com/?id=ODAoPyI&apdiv=Submit&search=House%20Alarm%20Systems, https://www.aptgadget.com/home-alarm-systems-you-need-to-know/, https://www.wanderingeducators.com/best/traveling/how-to-prepare-for-long-trip, https://www.homeinside.net/essential-considerations-in-home-security/, https://amprorealty.com/5-tips-for-first-time-florida-homeowners/
+- Sites to write (6): https://www.techdigest.tv/2020/10/benefits-from-a-home-alarm-system.html, https://luxatic.com/10-ways-smart-technology-will-make-your-home-more-luxurious/, https://www.aptgadget.com/home-alarm-systems-you-need-to-know/, https://www.wanderingeducators.com/best/traveling/how-to-prepare-for-long-trip, https://www.homeinside.net/essential-considerations-in-home-security/, https://amprorealty.com/5-tips-for-first-time-florida-homeowners/
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to thisoldhouse.com's page on home alarm systems: how they work, types and what they cost to run (https://www.thisoldhouse.com/home-safety/21332404/home-alarm-systems), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-alarm-systems-how-they-work-types-and-what-they-cost-to-run/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to thisoldhouse.com's page on home alarm systems: how they work, types and what they cost to run (https://www.thisoldhouse.com/home-safety/21332404/home-alarm-systems), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-alarm-systems-how-they-work-types-and-what-they-cost-to-run/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## 15 Things to Consider Before Buying a Home Security System 2026
 
 - Our new page: https://www.abstractenterprisessecuritysystems.com/resources/15-things-to-consider-before-buying-a-home-security-system/
 - Replaces dead page: https://www.familyhandyman.com/list/15-things-to-consider-before-buying-a-home-security-system/
-- Sites to write (7): https://consciouslifenews.com/protecting-yourself-in-a-dangerous-world/11173397/, https://wikileaks.info/lifestyle/8-benefits-to-owning-a-home-alarm-system/, https://www.homeheartcraft.com/5-best-buy-home-security-systems/, https://ampac-us.com/improving-house-security-5-tips-for-protecting-your-home.html, https://www.eaglecountryradio.com/happier-home, https://homesafetyhub.org/home-safety-measures-every-family-should-heed/, https://www.aisprotect.com/home-security-system-should-you-diy-or-hire-professionals/
+- Sites to write (6): https://consciouslifenews.com/protecting-yourself-in-a-dangerous-world/11173397/, https://www.homeheartcraft.com/5-best-buy-home-security-systems/, https://ampac-us.com/improving-house-security-5-tips-for-protecting-your-home.html, https://www.eaglecountryradio.com/happier-home, https://homesafetyhub.org/home-safety-measures-every-family-should-heed/, https://www.aisprotect.com/home-security-system-should-you-diy-or-hire-professionals/
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to familyhandyman.com's page on 15 things to consider before buying a home security system (https://www.familyhandyman.com/list/15-things-to-consider-before-buying-a-home-security-system/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/15-things-to-consider-before-buying-a-home-security-system/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to familyhandyman.com's page on 15 things to consider before buying a home security system (https://www.familyhandyman.com/list/15-things-to-consider-before-buying-a-home-security-system/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/15-things-to-consider-before-buying-a-home-security-system/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## Home Insurance Discounts for Security Systems in New York (2026)
 
 - Our new page: https://www.abstractenterprisessecuritysystems.com/resources/home-insurance-discounts-for-security-systems/
 - Replaces dead page: https://www.safehome.org/news/home-security-home-insurance-discount/
-- Sites to write (5): https://www.resideo.com/us/en/corporate/newsroom/featured-articles/de-mystifying-the-smart-home-4-myths-that-shouldnt-trip-you-up/, https://p.eurekster.com/?id=&apdiv=Submit&search=Discount%20Home%20Security, https://dyezz.com/home-security-systems/, https://nicrisinsurance.com/how-protecting-your-home-can-lower-insurance-rates/, https://panorama-ins.com/securing-your-second-home-with-the-right-insurance/
+- Sites to write (4): https://www.resideo.com/us/en/corporate/newsroom/featured-articles/de-mystifying-the-smart-home-4-myths-that-shouldnt-trip-you-up/, https://dyezz.com/home-security-systems/, https://nicrisinsurance.com/how-protecting-your-home-can-lower-insurance-rates/, https://panorama-ins.com/securing-your-second-home-with-the-right-insurance/
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to safehome.org's page on home insurance discounts for security systems (https://www.safehome.org/news/home-security-home-insurance-discount/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-insurance-discounts-for-security-systems/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to safehome.org's page on home insurance discounts for security systems (https://www.safehome.org/news/home-security-home-insurance-discount/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-insurance-discounts-for-security-systems/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## How to Install Outdoor Surveillance Cameras (NY Guide, 2026)
 
 - Our new page: https://www.abstractenterprisessecuritysystems.com/resources/how-to-install-outdoor-surveillance-cameras/
 - Replaces dead page: https://www.familyhandyman.com/project/how-to-install-outdoor-surveillance-cameras/
-- Sites to write (5): https://staysafe.org/how-outdoor-security-cameras-can-protect-your-home-and-family/, https://www.jenreviews.com/best-surveillance-camera/, https://maktechblog.com/3-crucial-things-to-consider-when-buying-a-security-camera-system/, https://thegreatdevice.com/arlo-q-plus-review/, https://www.healthyliving.com.ua/19568-yak-vstanoviti-v-budinku-kameri-sposterezhennya-dlya-sistemi-bezpeki.html
+- Sites to write (4): https://staysafe.org/how-outdoor-security-cameras-can-protect-your-home-and-family/, https://www.jenreviews.com/best-surveillance-camera/, https://maktechblog.com/3-crucial-things-to-consider-when-buying-a-security-camera-system/, https://thegreatdevice.com/arlo-q-plus-review/
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to familyhandyman.com's page on how to install outdoor surveillance cameras (https://www.familyhandyman.com/project/how-to-install-outdoor-surveillance-cameras/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-install-outdoor-surveillance-cameras/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to familyhandyman.com's page on how to install outdoor surveillance cameras (https://www.familyhandyman.com/project/how-to-install-outdoor-surveillance-cameras/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-install-outdoor-surveillance-cameras/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## Carbon Monoxide Detectors: Types, Placement and NY Law (2026)
 
@@ -72,7 +80,8 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Replaces dead page: https://www.thisoldhouse.com/home-safety/22813597/best-carbon-monoxide-detector
 - Sites to write (4): https://www.cinchhomeservices.com/homeowners/blog/guide-to-hvac-inspections, https://www.urdesignmag.com/enhancing-interior-design-with-smart-fire-safety-solutions/, https://www.colorfil.com/blogs/articles/how-to-test-air-quality-in-your-home, https://firesafetysupport.com/blinking-green-light-on-first-alert-smoke-detector/
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to thisoldhouse.com's page on carbon monoxide detectors: types, placement and what the law requires (https://www.thisoldhouse.com/home-safety/22813597/best-carbon-monoxide-detector), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/carbon-monoxide-detectors-types-placement-and-what-the-law-requires/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to thisoldhouse.com's page on carbon monoxide detectors: types, placement and what the law requires (https://www.thisoldhouse.com/home-safety/22813597/best-carbon-monoxide-detector), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/carbon-monoxide-detectors-types-placement-and-what-the-law-requires/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## How to Protect Your Home While You're on Vacation (2026)
 
@@ -80,7 +89,8 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Replaces dead page: https://www.security.org/home-security-systems/best/vacation/
 - Sites to write (4): https://itsmynest.com/buying-a-second-home-in-usa/, https://blog.rentaltrader.com/improved-guest-experience-amenities/, https://www.pmisolisproperties.com/blog/screening-guests-for-your-vacation-rental-dos-and-donts-in-phoenix-az, https://itscabintime.blog/tag/real-estate/
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to security.org's page on how to protect your home while you're on vacation (https://www.security.org/home-security-systems/best/vacation/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-protect-your-home-while-you-re-on-vacation/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to security.org's page on how to protect your home while you're on vacation (https://www.security.org/home-security-systems/best/vacation/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-protect-your-home-while-you-re-on-vacation/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## Night Owl Security Cameras: Buyer's Guide and Common Problems
 
@@ -88,7 +98,8 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Replaces dead page: https://www.safehome.org/home-security-cameras/night-owl/reviews/
 - Sites to write (4): https://cyberfights2.com/app/webroot/albumimage/ei368b/4k-ultra-hd-wired-security-system-night-owl.html, http://www.holzkuenstler.at/ccp66/night-owl-motion-detection-notification, http://www.yumichan-fx.jp/thank-you/night-owl-motion-detection-notification, https://www.ucalybooks.com/jeguh0g/night-owl-motion-detection-notification
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to safehome.org's page on night owl security cameras: buyer's guide and common problems (https://www.safehome.org/home-security-cameras/night-owl/reviews/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/night-owl-security-cameras-buyer-s-guide-and-common-problems/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to safehome.org's page on night owl security cameras: buyer's guide and common problems (https://www.safehome.org/home-security-cameras/night-owl/reviews/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/night-owl-security-cameras-buyer-s-guide-and-common-problems/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## Smart Home Buying Guide 2026: Home Automation Basics
 
@@ -96,7 +107,8 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Replaces dead page: https://www.cnet.com/news/smart-homebuying-guide-home-automation/
 - Sites to write (3): https://aem.dropbox.com/cms/content/dam/dropbox/blog/files/2018/01/carpenter-amicus-brief.pdf, https://www.supremecourt.gov/DocketPDF/23/23-7462/309259/20240507165602920_Combined%20Appendices%20A-H%20-%20Bates.pdf, https://assets.aclu.org/live/uploads/legal-documents/No._16-402_ac_Technology_Companies.pdf
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to cnet.com's page on smart home buying guide: home automation basics (https://www.cnet.com/news/smart-homebuying-guide-home-automation/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/smart-home-buying-guide-home-automation-basics/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to cnet.com's page on smart home buying guide: home automation basics (https://www.cnet.com/news/smart-homebuying-guide-home-automation/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/smart-home-buying-guide-home-automation-basics/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## Wyze Cameras 2026: Buyer's Guide, Plan Costs and Alternatives
 
@@ -104,7 +116,8 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Replaces dead page: https://www.safehome.org/homesecurity-cameras/wyze/
 - Sites to write (3): https://www.cs.princeton.edu/~ravian/publications/reducto_sigcomm20.pdf, https://web.cs.ucla.edu/~harryxu/papers/li-sigcomm20.pdf, https://d-nb.info/1318036089/34
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to safehome.org's page on wyze cameras: buyer's guide and alternatives (https://www.safehome.org/homesecurity-cameras/wyze/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/wyze-cameras-buyer-s-guide-and-alternatives/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to safehome.org's page on wyze cameras: buyer's guide and alternatives (https://www.safehome.org/homesecurity-cameras/wyze/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/wyze-cameras-buyer-s-guide-and-alternatives/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## ADT Blue (Blu) Cameras: Buyer's Guide and Alternatives (2026)
 
@@ -112,7 +125,8 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Replaces dead page: https://www.safewise.com/adt-bluecamera-review/
 - Sites to write (3): https://www.ndss-symposium.org/wp-content/uploads/2026-s1454-paper.pdf, http://gbppr.net/mil/irdefeat/2026-s1454-paper.pdf, http://www.savemycs.com/ndss.pdf
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to safewise.com's page on adt blue cameras: buyer's guide and alternatives (https://www.safewise.com/adt-bluecamera-review/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/adt-blue-cameras-buyer-s-guide-and-alternatives/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to safewise.com's page on adt blue cameras: buyer's guide and alternatives (https://www.safewise.com/adt-bluecamera-review/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/adt-blue-cameras-buyer-s-guide-and-alternatives/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## Holiday Home Security Dos and Don'ts for New York Homes (2026)
 
@@ -120,13 +134,33 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Replaces dead page: https://www.thisoldhouse.com/ideas/holiday-home-security-dos-and-donts
 - Sites to write (3): https://mouthsofmums.com.au/5-ways-to-get-your-home-prepared-for-christmas/, https://unlimitedsecurity.net/safety-tips-ensuring-santas-the-only-one-sneaking-in-this-christmas/, https://www.cowartinsurance.com/blog/2019/how-to-prevent-holiday-break-ins-and-keep-your-home-secure-this-season
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to thisoldhouse.com's page on holiday home security dos and don'ts (https://www.thisoldhouse.com/ideas/holiday-home-security-dos-and-donts), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/holiday-home-security-dos-and-don-ts/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to thisoldhouse.com's page on holiday home security dos and don'ts (https://www.thisoldhouse.com/ideas/holiday-home-security-dos-and-donts), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/holiday-home-security-dos-and-don-ts/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
 ## Home Security Guide: Systems, Cameras and Monitoring (NY, 2026)
 
 - Our new page: https://www.abstractenterprisessecuritysystems.com/resources/home-security-guide-systems-cameras-and-monitoring-explained/
 - Replaces dead page: https://www.security.org/home-security/
-- Sites to write (3): https://7km-online.in.ua/slovnyk/ryhel, https://www.liobio.com/blogs/2199/Exploring-the-Versatility-of-Reolink-Go-PT-Sim-Card-A, https://gunsafesecurity.com/can-i-use-a-home-alarm-system-without-a-subscription/
+- Sites to write (2): https://www.liobio.com/blogs/2199/Exploring-the-Versatility-of-Reolink-Go-PT-Sim-Card-A, https://gunsafesecurity.com/can-i-use-a-home-alarm-system-without-a-subscription/
 - Status: waiting on Anwar OK
-- Note: Hi - your page links to security.org's page on home security guide: systems, cameras and monitoring explained (https://www.security.org/home-security/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-security-guide-systems-cameras-and-monitoring-explained/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to security.org's page on home security guide: systems, cameras and monitoring explained (https://www.security.org/home-security/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-security-guide-systems-cameras-and-monitoring-explained/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
+
+## Security Camera Storage: Local (Edge) vs Cloud Recording in 2026
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/security-camera-storage-edge-local-vs-cloud-recording/
+- Replaces dead page: https://www.safehome.org/home-security-cameras/edge-vs-cloud/
+- Sites to write (3): https://video2ppt.com/guides/video-to-powerpoint-conversion-with-video2ppt-for-professionals, https://thetechtrends.tech/future-of-smart-home-technology-innovations-2025/, https://www.sacramentocctvtechs.com/can-cctv-cameras-work-without-the-internet/
+- Status: waiting on Anwar OK
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to safehome.org's page on security camera storage: edge (local) vs cloud recording (https://www.safehome.org/home-security-cameras/edge-vs-cloud/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/security-camera-storage-edge-local-vs-cloud-recording/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
+
+## Home Security Statistics 2026: U.S. and New York Burglary Data
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/home-security-statistics/
+- Replaces dead page: https://www.safehome.org/home-security-statistics/
+- Sites to write (3): https://www.unforgettablegadgets.com/clean/duckvac.php, https://www.techtowntony.com/smart-home-installation-cedar-park-tx/, https://hacksinsider.com/walmart-deals/mini-camera/
+- Status: waiting on Anwar OK
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to safehome.org's page on home security statistics (https://www.safehome.org/home-security-statistics/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-security-statistics/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 

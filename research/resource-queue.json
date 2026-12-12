@@ -348,10 +348,12 @@
    "https://thetechtrends.tech/future-of-smart-home-technology-innovations-2025/",
    "https://www.sacramentocctvtechs.com/can-cctv-cameras-work-without-the-internet/"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-12",
+  "title": "Security Camera Storage: Local (Edge) vs Cloud Recording in 2026"
  },
  {
   "topic": "Home security statistics",
@@ -364,10 +366,12 @@
    "https://www.techtowntony.com/smart-home-installation-cedar-park-tx/",
    "https://hacksinsider.com/walmart-deals/mini-camera/"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-12",
+  "title": "Home Security Statistics 2026: U.S. and New York Burglary Data"
  },
  {
   "topic": "Smart lock buyer's guide",
