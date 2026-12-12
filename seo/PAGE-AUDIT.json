@@ -72,7 +72,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 2716
+"cursor": 3016
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-11",
@@ -163208,7 +163208,7 @@
 ]
 },
 "structured-cabling-installation-dyker-heights-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,977 (required 12,000-25,000)",
@@ -163326,7 +163326,7 @@
 ]
 },
 "structured-cabling-installation-east-flatbush-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -163352,7 +163352,7 @@
 ]
 },
 "structured-cabling-installation-east-new-york-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 4,043 (required 12,000-25,000)",
@@ -163470,7 +163470,7 @@
 ]
 },
 "structured-cabling-installation-east-tremont-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -163687,7 +163687,7 @@
 ]
 },
 "structured-cabling-installation-east-williamsburg-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -163713,7 +163713,7 @@
 ]
 },
 "structured-cabling-installation-eastchester-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -163930,7 +163930,7 @@
 ]
 },
 "structured-cabling-installation-edenwald-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -163956,7 +163956,7 @@
 ]
 },
 "structured-cabling-installation-edgewater-park-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -163983,7 +163983,7 @@
 ]
 },
 "structured-cabling-installation-fairmount-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -164200,7 +164200,7 @@
 ]
 },
 "structured-cabling-installation-fieldston-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -164226,7 +164226,7 @@
 ]
 },
 "structured-cabling-installation-fiske-terrace-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -164252,7 +164252,7 @@
 ]
 },
 "structured-cabling-installation-flatbush-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in Flatbush means carrying a fast connection from the point where it enters a '",
@@ -164274,7 +164274,7 @@
 ]
 },
 "structured-cabling-installation-flatlands-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,878 (required 12,000-25,000)",
@@ -164392,7 +164392,7 @@
 ]
 },
 "structured-cabling-installation-fordham-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -164609,7 +164609,7 @@
 ]
 },
 "structured-cabling-installation-fort-greene-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,979 (required 12,000-25,000)",
@@ -164727,7 +164727,7 @@
 ]
 },
 "structured-cabling-installation-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in Fort Hamilton means getting a fast line from where it lands, usually a cell'",
@@ -164749,7 +164749,7 @@
 ]
 },
 "structured-cabling-installation-foxhurst-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -164776,7 +164776,7 @@
 ]
 },
 "structured-cabling-installation-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,968 (required 12,000-25,000)",
@@ -164894,7 +164894,7 @@
 ]
 },
 "structured-cabling-installation-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,981 (required 12,000-25,000)",
@@ -165012,7 +165012,7 @@
 ]
 },
 "structured-cabling-installation-gowanus-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in Gowanus means getting a tested, labeled network from the point where your p'",
@@ -165034,7 +165034,7 @@
 ]
 },
 "structured-cabling-installation-gravesend-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,863 (required 12,000-25,000)",
@@ -165152,7 +165152,7 @@
 ]
 },
 "structured-cabling-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,877 (required 12,000-25,000)",
@@ -165270,7 +165270,7 @@
 ]
 },
 "structured-cabling-installation-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -165296,7 +165296,7 @@
 ]
 },
 "structured-cabling-installation-harding-park-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -165513,7 +165513,7 @@
 ]
 },
 "structured-cabling-installation-highbridge-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -165730,7 +165730,7 @@
 ]
 },
 "structured-cabling-installation-highland-park-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,960 (required 12,000-25,000)",
@@ -165848,7 +165848,7 @@
 ]
 },
 "structured-cabling-installation-homecrest-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,866 (required 12,000-25,000)",
@@ -165966,7 +165966,7 @@
 ]
 },
 "structured-cabling-installation-hudson-hill-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -166183,7 +166183,7 @@
 ]
 },
 "structured-cabling-installation-hudson-valley": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2451,
 "first": [
 "rendered word count 5,853 (required 12,000-25,000)",
@@ -166354,7 +166354,7 @@
 ]
 },
 "structured-cabling-installation-hunts-point-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -166571,7 +166571,7 @@
 ]
 },
 "structured-cabling-installation-indian-village-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -166597,7 +166597,7 @@
 ]
 },
 "structured-cabling-installation-jerome-park-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -166814,7 +166814,7 @@
 ]
 },
 "structured-cabling-installation-kensington-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,868 (required 12,000-25,000)",
@@ -166932,7 +166932,7 @@
 ]
 },
 "structured-cabling-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -166959,7 +166959,7 @@
 ]
 },
 "structured-cabling-installation-kingsbridge-heights-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2536,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -167177,7 +167177,7 @@
 ]
 },
 "structured-cabling-installation-laconia-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -167394,7 +167394,7 @@
 ]
 },
 "structured-cabling-installation-locust-point-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -167420,7 +167420,7 @@
 ]
 },
 "structured-cabling-installation-long-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2460,
 "first": [
 "rendered word count 5,834 (required 12,000-25,000)",
@@ -167600,7 +167600,7 @@
 ]
 },
 "structured-cabling-installation-longwood-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -167817,7 +167817,7 @@
 ]
 },
 "structured-cabling-installation-madison-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in Madison, Brooklyn means carrying a fast internet line from the spot where i'",
@@ -167839,7 +167839,7 @@
 ]
 },
 "structured-cabling-installation-manhattan": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2454,
 "first": [
 "rendered word count 5,840 (required 12,000-25,000)",
@@ -168015,7 +168015,7 @@
 ]
 },
 "structured-cabling-installation-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,938 (required 12,000-25,000)",
@@ -168133,7 +168133,7 @@
 ]
 },
 "structured-cabling-installation-mapleton-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 116,
 "first": [
 "rendered word count 3,866 (required 12,000-25,000)",
@@ -168250,7 +168250,7 @@
 ]
 },
 "structured-cabling-installation-marine-park-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,978 (required 12,000-25,000)",
@@ -168368,7 +168368,7 @@
 ]
 },
 "structured-cabling-installation-melrose-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -168585,7 +168585,7 @@
 ]
 },
 "structured-cabling-installation-midwood-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 116,
 "first": [
 "rendered word count 3,877 (required 12,000-25,000)",
@@ -168702,7 +168702,7 @@
 ]
 },
 "structured-cabling-installation-mill-basin-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 118,
 "first": [
 "rendered word count 3,958 (required 12,000-25,000)",
@@ -168821,7 +168821,7 @@
 ]
 },
 "structured-cabling-installation-morris-heights-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -169038,7 +169038,7 @@
 ]
 },
 "structured-cabling-installation-morris-park-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -169065,7 +169065,7 @@
 ]
 },
 "structured-cabling-installation-morrisania-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -169092,7 +169092,7 @@
 ]
 },
 "structured-cabling-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -169309,7 +169309,7 @@
 ]
 },
 "structured-cabling-installation-mount-eden-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -169526,7 +169526,7 @@
 ]
 },
 "structured-cabling-installation-mount-hope-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -169553,7 +169553,7 @@
 ]
 },
 "structured-cabling-installation-nassau-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2467,
 "first": [
 "rendered word count 5,893 (required 12,000-25,000)",
@@ -169742,7 +169742,7 @@
 ]
 },
 "structured-cabling-installation-new-lots-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 116,
 "first": [
 "rendered word count 3,957 (required 12,000-25,000)",
@@ -169859,7 +169859,7 @@
 ]
 },
 "structured-cabling-installation-new-utrecht-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,953 (required 12,000-25,000)",
@@ -169977,7 +169977,7 @@
 ]
 },
 "structured-cabling-installation-norwood-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -170194,7 +170194,7 @@
 ]
 },
 "structured-cabling-installation-nyc": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2454,
 "first": [
 "rendered word count 5,797 (required 12,000-25,000)",
@@ -170368,7 +170368,7 @@
 ]
 },
 "structured-cabling-installation-ocean-hill-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 118,
 "first": [
 "rendered word count 3,965 (required 12,000-25,000)",
@@ -170487,7 +170487,7 @@
 ]
 },
 "structured-cabling-installation-ocean-parkway-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -170513,7 +170513,7 @@
 ]
 },
 "structured-cabling-installation-olinville-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -170730,7 +170730,7 @@
 ]
 },
 "structured-cabling-installation-orange-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2464,
 "first": [
 "rendered word count 5,858 (required 12,000-25,000)",
@@ -170912,7 +170912,7 @@
 ]
 },
 "structured-cabling-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,992 (required 12,000-25,000)",
@@ -171030,7 +171030,7 @@
 ]
 },
 "structured-cabling-installation-park-versailles-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -171247,7 +171247,7 @@
 ]
 },
 "structured-cabling-installation-parkchester-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -171464,7 +171464,7 @@
 ]
 },
 "structured-cabling-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -171491,7 +171491,7 @@
 ]
 },
 "structured-cabling-installation-pelham-gardens-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -171708,7 +171708,7 @@
 ]
 },
 "structured-cabling-installation-pelham-parkway-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -171925,7 +171925,7 @@
 ]
 },
 "structured-cabling-installation-port-morris-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -171951,7 +171951,7 @@
 ]
 },
 "structured-cabling-installation-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -171977,7 +171977,7 @@
 ]
 },
 "structured-cabling-installation-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in Prospect Lefferts Gardens is the work of carrying real network cable from t'",
@@ -171999,7 +171999,7 @@
 ]
 },
 "structured-cabling-installation-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -172025,7 +172025,7 @@
 ]
 },
 "structured-cabling-installation-putnam-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2300,
 "first": [
 "rendered word count 6,160 (required 12,000-25,000)",
@@ -172206,7 +172206,7 @@
 ]
 },
 "structured-cabling-installation-queens": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2453,
 "first": [
 "rendered word count 5,800 (required 12,000-25,000)",
@@ -172381,7 +172381,7 @@
 ]
 },
 "structured-cabling-installation-remsen-village-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,957 (required 12,000-25,000)",
@@ -172499,7 +172499,7 @@
 ]
 },
 "structured-cabling-installation-ridgewood-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 17,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in Ridgewood is mostly about getting one good internet line from the cellar of'",
@@ -172522,7 +172522,7 @@
 ]
 },
 "structured-cabling-installation-riverdale-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -172739,7 +172739,7 @@
 ]
 },
 "structured-cabling-installation-rockland-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2463,
 "first": [
 "rendered word count 5,894 (required 12,000-25,000)",
@@ -172920,7 +172920,7 @@
 ]
 },
 "structured-cabling-installation-schuylerville-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -173137,7 +173137,7 @@
 ]
 },
 "structured-cabling-installation-sea-gate-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 116,
 "first": [
 "rendered word count 3,954 (required 12,000-25,000)",
@@ -173254,7 +173254,7 @@
 ]
 },
 "structured-cabling-installation-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,961 (required 12,000-25,000)",
@@ -173372,7 +173372,7 @@
 ]
 },
 "structured-cabling-installation-silver-beach-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -173399,7 +173399,7 @@
 ]
 },
 "structured-cabling-installation-soundview-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -173616,7 +173616,7 @@
 ]
 },
 "structured-cabling-installation-south-slope-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in South Slope means a tested, labeled cable from the spot where your internet'",
@@ -173638,7 +173638,7 @@
 ]
 },
 "structured-cabling-installation-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 119,
 "first": [
 "rendered word count 3,951 (required 12,000-25,000)",
@@ -173758,7 +173758,7 @@
 ]
 },
 "structured-cabling-installation-spring-creek-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 118,
 "first": [
 "rendered word count 3,912 (required 12,000-25,000)",
@@ -173877,7 +173877,7 @@
 ]
 },
 "structured-cabling-installation-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -174094,7 +174094,7 @@
 ]
 },
 "structured-cabling-installation-starrett-city-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 118,
 "first": [
 "rendered word count 3,920 (required 12,000-25,000)",
@@ -174213,7 +174213,7 @@
 ]
 },
 "structured-cabling-installation-staten-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2452,
 "first": [
 "rendered word count 5,866 (required 12,000-25,000)",
@@ -174389,7 +174389,7 @@
 ]
 },
 "structured-cabling-installation-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,963 (required 12,000-25,000)",
@@ -174507,7 +174507,7 @@
 ]
 },
 "structured-cabling-installation-suffolk-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2467,
 "first": [
 "rendered word count 5,886 (required 12,000-25,000)",
@@ -174696,7 +174696,7 @@
 ]
 },
 "structured-cabling-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in Sunset Park is the work of carrying a tested, labeled network from the plac'",
@@ -174718,7 +174718,7 @@
 ]
 },
 "structured-cabling-installation-the-hub-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $675 from /structured-cabling-pricing-bronx: 'Structured cabling installation in The Hub means wiring the oldest major shopping district in the Bronx, where'",
@@ -174741,7 +174741,7 @@
 ]
 },
 "structured-cabling-installation-throggs-neck-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -174958,7 +174958,7 @@
 ]
 },
 "structured-cabling-installation-tremont-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $675 from /structured-cabling-pricing-bronx: 'Structured cabling installation in Tremont starts with a neighborhood that is being rebuilt one lot at a time.'",
@@ -174980,7 +174980,7 @@
 ]
 },
 "structured-cabling-installation-ulster-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2298,
 "first": [
 "rendered word count 6,172 (required 12,000-25,000)",
@@ -175159,7 +175159,7 @@
 ]
 },
 "structured-cabling-installation-unionport-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -175376,7 +175376,7 @@
 ]
 },
 "structured-cabling-installation-university-heights-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2536,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -175594,7 +175594,7 @@
 ]
 },
 "structured-cabling-installation-van-cortlandt-village-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2536,
 "first": [
 "rendered word count 5,858 (required 12,000-25,000)",
@@ -175812,7 +175812,7 @@
 ]
 },
 "structured-cabling-installation-van-nest-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $675 from /structured-cabling-pricing-bronx: 'Structured cabling installation in Van Nest means wiring a neighborhood of houses first and buildings second.'",
@@ -175834,7 +175834,7 @@
 ]
 },
 "structured-cabling-installation-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,974 (required 12,000-25,000)",
@@ -175952,7 +175952,7 @@
 ]
 },
 "structured-cabling-installation-wakefield-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $675 from /structured-cabling-pricing-bronx: \"Structured cabling installation in Wakefield means working in the city's northernmost neighborhood, where most\"",
@@ -175974,7 +175974,7 @@
 ]
 },
 "structured-cabling-installation-washingtonville-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -176191,7 +176191,7 @@
 ]
 },
 "structured-cabling-installation-weeksville-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,868 (required 12,000-25,000)",
@@ -176309,7 +176309,7 @@
 ]
 },
 "structured-cabling-installation-west-farms-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -176526,7 +176526,7 @@
 ]
 },
 "structured-cabling-installation-westchester-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2462,
 "first": [
 "rendered word count 5,851 (required 12,000-25,000)",
@@ -176710,7 +176710,7 @@
 ]
 },
 "structured-cabling-installation-westchester-heights-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $675 from /structured-cabling-pricing-bronx: 'Structured cabling installation in Westchester Heights covers the old East Bronx district whose name helped gi'",
@@ -176732,7 +176732,7 @@
 ]
 },
 "structured-cabling-installation-westchester-square-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2536,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -176950,7 +176950,7 @@
 ]
 },
 "structured-cabling-installation-williamsbridge-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -177167,7 +177167,7 @@
 ]
 },
 "structured-cabling-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,877 (required 12,000-25,000)",
@@ -177285,7 +177285,7 @@
 ]
 },
 "structured-cabling-installation-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in Windsor Terrace usually has less to do with the internet line than with the'",
@@ -177307,7 +177307,7 @@
 ]
 },
 "structured-cabling-installation-wingate-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: \"Structured cabling installation in Wingate, Brooklyn is the work of carrying a building's internet from the ce\"",
@@ -177329,7 +177329,7 @@
 ]
 },
 "structured-cabling-installation-woodlawn-heights-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $675 from /structured-cabling-pricing-bronx: 'Structured cabling installation in Woodlawn Heights starts with a mismatch we see on almost every survey: fibe'",
@@ -177351,7 +177351,7 @@
 ]
 },
 "structured-cabling-installation-woodstock-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 2495,
 "first": [
 "rendered word count 5,784 (required 12,000-25,000)",
@@ -177528,7 +177528,7 @@
 ]
 },
 "structured-cabling-installation-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 117,
 "first": [
 "rendered word count 3,960 (required 12,000-25,000)",
@@ -177646,7 +177646,7 @@
 ]
 },
 "structured-cabling-pricing-bronx": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 66,
 "first": [
 "rendered word count 780 (required 12,000-25,000)",
@@ -177724,7 +177724,7 @@
 ]
 },
 "structured-cabling-pricing-brooklyn": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 66,
 "first": [
 "rendered word count 780 (required 12,000-25,000)",
@@ -177802,7 +177802,7 @@
 ]
 },
 "structured-cabling-pricing-dutchess-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 70,
 "first": [
 "rendered word count 781 (required 12,000-25,000)",
@@ -177882,7 +177882,7 @@
 ]
 },
 "structured-cabling-pricing-manhattan": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 62,
 "first": [
 "rendered word count 2,571 (required 12,000-25,000)",
@@ -177950,7 +177950,7 @@
 ]
 },
 "structured-cabling-pricing-nassau-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 70,
 "first": [
 "rendered word count 781 (required 12,000-25,000)",
@@ -178030,7 +178030,7 @@
 ]
 },
 "structured-cabling-pricing-orange-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 70,
 "first": [
 "rendered word count 781 (required 12,000-25,000)",
@@ -178110,7 +178110,7 @@
 ]
 },
 "structured-cabling-pricing-putnam-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 70,
 "first": [
 "rendered word count 781 (required 12,000-25,000)",
@@ -178190,7 +178190,7 @@
 ]
 },
 "structured-cabling-pricing-queens": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 70,
 "first": [
 "rendered word count 780 (required 12,000-25,000)",
@@ -178270,7 +178270,7 @@
 ]
 },
 "structured-cabling-pricing-rockland-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 70,
 "first": [
 "rendered word count 781 (required 12,000-25,000)",
@@ -178350,7 +178350,7 @@
 ]
 },
 "structured-cabling-pricing-staten-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 68,
 "first": [
 "rendered word count 781 (required 12,000-25,000)",
@@ -178430,7 +178430,7 @@
 ]
 },
 "structured-cabling-pricing-suffolk-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 70,
 "first": [
 "rendered word count 781 (required 12,000-25,000)",
@@ -178510,7 +178510,7 @@
 ]
 },
 "structured-cabling-pricing-ulster-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 70,
 "first": [
 "rendered word count 781 (required 12,000-25,000)",
@@ -178590,7 +178590,7 @@
 ]
 },
 "structured-cabling-pricing-westchester-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 70,
 "first": [
 "rendered word count 781 (required 12,000-25,000)",
@@ -178670,7 +178670,7 @@
 ]
 },
 "structured-cabling-technician-jobs-bronx": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 20,
 "first": [
 "rendered word count 1,143 (required 12,000-25,000)",
@@ -178702,7 +178702,7 @@
 ]
 },
 "structured-cabling-technician-jobs-brooklyn": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 18,
 "first": [
 "rendered word count 1,153 (required 12,000-25,000)",
@@ -178732,7 +178732,7 @@
 ]
 },
 "structured-cabling-technician-jobs-manhattan": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 20,
 "first": [
 "rendered word count 1,154 (required 12,000-25,000)",
@@ -178764,7 +178764,7 @@
 ]
 },
 "structured-cabling-technician-jobs-nyc": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 23,
 "first": [
 "rendered word count 1,494 (required 12,000-25,000)",
@@ -178793,7 +178793,7 @@
 ]
 },
 "structured-cabling-technician-jobs-queens": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 20,
 "first": [
 "rendered word count 1,149 (required 12,000-25,000)",
@@ -178825,7 +178825,7 @@
 ]
 },
 "structured-cabling-technician-jobs-staten-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 19,
 "first": [
 "rendered word count 1,144 (required 12,000-25,000)",
@@ -178856,7 +178856,7 @@
 ]
 },
 "super-live-plus-app-support-repair-bronx": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -178882,7 +178882,7 @@
 ]
 },
 "super-live-plus-app-support-repair-brooklyn": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 107,
 "first": [
 "rendered word count 5,138 (required 12,000-25,000)",
@@ -178945,7 +178945,7 @@
 ]
 },
 "super-live-plus-app-support-repair-dutchess-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 110,
 "first": [
 "rendered word count 4,507 (required 12,000-25,000)",
@@ -179011,7 +179011,7 @@
 ]
 },
 "super-live-plus-app-support-repair-hudson-valley": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 106,
 "first": [
 "rendered word count 4,473 (required 12,000-25,000)",
@@ -179073,7 +179073,7 @@
 ]
 },
 "super-live-plus-app-support-repair-long-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -179097,7 +179097,7 @@
 ]
 },
 "super-live-plus-app-support-repair-manhattan": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -179122,7 +179122,7 @@
 ]
 },
 "super-live-plus-app-support-repair-nassau-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 112,
 "first": [
 "rendered word count 4,502 (required 12,000-25,000)",
@@ -179190,7 +179190,7 @@
 ]
 },
 "super-live-plus-app-support-repair-nyc": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -179215,7 +179215,7 @@
 ]
 },
 "super-live-plus-app-support-repair-orange-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -179239,7 +179239,7 @@
 ]
 },
 "super-live-plus-app-support-repair-putnam-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -179263,7 +179263,7 @@
 ]
 },
 "super-live-plus-app-support-repair-queens": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -179288,7 +179288,7 @@
 ]
 },
 "super-live-plus-app-support-repair-rockland-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 110,
 "first": [
 "rendered word count 4,505 (required 12,000-25,000)",
@@ -179354,7 +179354,7 @@
 ]
 },
 "super-live-plus-app-support-repair-staten-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 11,
 "first": [
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -179377,7 +179377,7 @@
 ]
 },
 "super-live-plus-app-support-repair-suffolk-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 112,
 "first": [
 "rendered word count 4,506 (required 12,000-25,000)",
@@ -179445,7 +179445,7 @@
 ]
 },
 "super-live-plus-app-support-repair-ulster-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -179470,7 +179470,7 @@
 ]
 },
 "super-live-plus-app-support-repair-westchester-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 110,
 "first": [
 "rendered word count 4,507 (required 12,000-25,000)",
@@ -179536,7 +179536,7 @@
 ]
 },
 "swann-camera-installation-prices-bronx": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 160,
 "first": [
 "rendered word count 1,801 (required 12,000-25,000)",
@@ -179604,7 +179604,7 @@
 ]
 },
 "swann-camera-installation-prices-brooklyn": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 160,
 "first": [
 "rendered word count 1,758 (required 12,000-25,000)",
@@ -179672,7 +179672,7 @@
 ]
 },
 "swann-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 165,
 "first": [
 "rendered word count 1,801 (required 12,000-25,000)",
@@ -179743,7 +179743,7 @@
 ]
 },
 "swann-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 150,
 "first": [
 "rendered word count 1,844 (required 12,000-25,000)",
@@ -179813,7 +179813,7 @@
 ]
 },
 "swann-camera-installation-prices-long-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 164,
 "first": [
 "rendered word count 1,801 (required 12,000-25,000)",
@@ -179883,7 +179883,7 @@
 ]
 },
 "swann-camera-installation-prices-manhattan": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 165,
 "first": [
 "rendered word count 1,764 (required 12,000-25,000)",
@@ -179954,7 +179954,7 @@
 ]
 },
 "swann-camera-installation-prices-nassau-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 165,
 "first": [
 "rendered word count 1,801 (required 12,000-25,000)",
@@ -180025,7 +180025,7 @@
 ]
 },
 "swann-camera-installation-prices-nyc": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 163,
 "first": [
 "rendered word count 1,780 (required 12,000-25,000)",
@@ -180094,7 +180094,7 @@
 ]
 },
 "swann-camera-installation-prices-orange-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 165,
 "first": [
 "rendered word count 1,801 (required 12,000-25,000)",
@@ -180165,7 +180165,7 @@
 ]
 },
 "swann-camera-installation-prices-putnam-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 165,
 "first": [
 "rendered word count 1,801 (required 12,000-25,000)",
@@ -180236,7 +180236,7 @@
 ]
 },
 "swann-camera-installation-prices-queens": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 165,
 "first": [
 "rendered word count 1,758 (required 12,000-25,000)",
@@ -180307,7 +180307,7 @@
 ]
 },
 "swann-camera-installation-prices-rockland-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 165,
 "first": [
 "rendered word count 1,801 (required 12,000-25,000)",
@@ -180378,7 +180378,7 @@
 ]
 },
 "swann-camera-installation-prices-staten-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 160,
 "first": [
 "rendered word count 1,801 (required 12,000-25,000)",
@@ -180446,7 +180446,7 @@
 ]
 },
 "swann-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 165,
 "first": [
 "rendered word count 1,801 (required 12,000-25,000)",
@@ -180517,7 +180517,7 @@
 ]
 },
 "swann-camera-installation-prices-ulster-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 165,
 "first": [
 "rendered word count 1,801 (required 12,000-25,000)",
@@ -180588,7 +180588,7 @@
 ]
 },
 "swann-camera-installation-prices-westchester-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 165,
 "first": [
 "rendered word count 1,801 (required 12,000-25,000)",
@@ -180659,7 +180659,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-hudson-valley": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -180685,7 +180685,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-long-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -180711,7 +180711,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-nyc": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -180737,7 +180737,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-bronx": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 167,
 "first": [
 "rendered word count 1,767 (required 12,000-25,000)",
@@ -180805,7 +180805,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-brooklyn": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 167,
 "first": [
 "rendered word count 1,724 (required 12,000-25,000)",
@@ -180873,7 +180873,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 172,
 "first": [
 "rendered word count 1,767 (required 12,000-25,000)",
@@ -180944,7 +180944,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 157,
 "first": [
 "rendered word count 1,810 (required 12,000-25,000)",
@@ -181014,7 +181014,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-long-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 171,
 "first": [
 "rendered word count 1,767 (required 12,000-25,000)",
@@ -181084,7 +181084,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-manhattan": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 172,
 "first": [
 "rendered word count 1,730 (required 12,000-25,000)",
@@ -181155,7 +181155,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-nassau-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 172,
 "first": [
 "rendered word count 1,767 (required 12,000-25,000)",
@@ -181226,7 +181226,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-nyc": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 170,
 "first": [
 "rendered word count 1,724 (required 12,000-25,000)",
@@ -181295,7 +181295,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-orange-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 172,
 "first": [
 "rendered word count 1,767 (required 12,000-25,000)",
@@ -181366,7 +181366,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-putnam-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 172,
 "first": [
 "rendered word count 1,767 (required 12,000-25,000)",
@@ -181437,7 +181437,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-queens": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 172,
 "first": [
 "rendered word count 1,724 (required 12,000-25,000)",
@@ -181508,7 +181508,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-rockland-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 172,
 "first": [
 "rendered word count 1,767 (required 12,000-25,000)",
@@ -181579,7 +181579,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-staten-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 167,
 "first": [
 "rendered word count 1,767 (required 12,000-25,000)",
@@ -181647,7 +181647,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 172,
 "first": [
 "rendered word count 1,767 (required 12,000-25,000)",
@@ -181718,7 +181718,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-ulster-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 172,
 "first": [
 "rendered word count 1,767 (required 12,000-25,000)",
@@ -181789,7 +181789,7 @@
 ]
 },
 "tp-link-tapo-camera-installation-prices-westchester-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 172,
 "first": [
 "rendered word count 1,767 (required 12,000-25,000)",
@@ -181860,7 +181860,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-bronx": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 173,
 "first": [
 "rendered word count 1,794 (required 12,000-25,000)",
@@ -181928,7 +181928,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-brooklyn": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 173,
 "first": [
 "rendered word count 1,749 (required 12,000-25,000)",
@@ -181996,7 +181996,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 178,
 "first": [
 "rendered word count 1,794 (required 12,000-25,000)",
@@ -182067,7 +182067,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 163,
 "first": [
 "rendered word count 1,839 (required 12,000-25,000)",
@@ -182137,7 +182137,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-long-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 177,
 "first": [
 "rendered word count 1,794 (required 12,000-25,000)",
@@ -182207,7 +182207,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-manhattan": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 178,
 "first": [
 "rendered word count 1,755 (required 12,000-25,000)",
@@ -182278,7 +182278,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-nassau-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 178,
 "first": [
 "rendered word count 1,794 (required 12,000-25,000)",
@@ -182349,7 +182349,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-nyc": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 176,
 "first": [
 "rendered word count 1,749 (required 12,000-25,000)",
@@ -182418,7 +182418,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-orange-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 178,
 "first": [
 "rendered word count 1,794 (required 12,000-25,000)",
@@ -182489,7 +182489,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-putnam-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 178,
 "first": [
 "rendered word count 1,794 (required 12,000-25,000)",
@@ -182560,7 +182560,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-queens": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 178,
 "first": [
 "rendered word count 1,749 (required 12,000-25,000)",
@@ -182631,7 +182631,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-rockland-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 178,
 "first": [
 "rendered word count 1,794 (required 12,000-25,000)",
@@ -182702,7 +182702,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-staten-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 173,
 "first": [
 "rendered word count 1,794 (required 12,000-25,000)",
@@ -182770,7 +182770,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 178,
 "first": [
 "rendered word count 1,794 (required 12,000-25,000)",
@@ -182841,7 +182841,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-ulster-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 178,
 "first": [
 "rendered word count 1,794 (required 12,000-25,000)",
@@ -182912,7 +182912,7 @@
 ]
 },
 "tp-link-vigi-camera-installation-prices-westchester-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 178,
 "first": [
 "rendered word count 1,794 (required 12,000-25,000)",
@@ -182983,7 +182983,7 @@
 ]
 },
 "turing-camera-installation-prices-bronx": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 237,
 "first": [
 "rendered word count 2,690 (required 12,000-25,000)",
@@ -183051,7 +183051,7 @@
 ]
 },
 "turing-camera-installation-prices-brooklyn": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 237,
 "first": [
 "rendered word count 2,645 (required 12,000-25,000)",
@@ -183119,7 +183119,7 @@
 ]
 },
 "turing-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 242,
 "first": [
 "rendered word count 2,690 (required 12,000-25,000)",
@@ -183190,7 +183190,7 @@
 ]
 },
 "turing-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 227,
 "first": [
 "rendered word count 2,735 (required 12,000-25,000)",
@@ -183260,7 +183260,7 @@
 ]
 },
 "turing-camera-installation-prices-long-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 241,
 "first": [
 "rendered word count 2,690 (required 12,000-25,000)",
@@ -183330,7 +183330,7 @@
 ]
 },
 "turing-camera-installation-prices-manhattan": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 242,
 "first": [
 "rendered word count 2,651 (required 12,000-25,000)",
@@ -183401,7 +183401,7 @@
 ]
 },
 "turing-camera-installation-prices-nassau-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 242,
 "first": [
 "rendered word count 2,690 (required 12,000-25,000)",
@@ -183472,7 +183472,7 @@
 ]
 },
 "turing-camera-installation-prices-nyc": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 241,
 "first": [
 "rendered word count 2,645 (required 12,000-25,000)",
@@ -183542,7 +183542,7 @@
 ]
 },
 "turing-camera-installation-prices-orange-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 242,
 "first": [
 "rendered word count 2,690 (required 12,000-25,000)",
@@ -183613,7 +183613,7 @@
 ]
 },
 "turing-camera-installation-prices-putnam-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 242,
 "first": [
 "rendered word count 2,690 (required 12,000-25,000)",
@@ -183684,7 +183684,7 @@
 ]
 },
 "turing-camera-installation-prices-queens": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 242,
 "first": [
 "rendered word count 2,645 (required 12,000-25,000)",
@@ -183755,7 +183755,7 @@
 ]
 },
 "turing-camera-installation-prices-rockland-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 242,
 "first": [
 "rendered word count 2,690 (required 12,000-25,000)",
@@ -183826,7 +183826,7 @@
 ]
 },
 "turing-camera-installation-prices-staten-island": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 237,
 "first": [
 "rendered word count 2,690 (required 12,000-25,000)",
@@ -183894,7 +183894,7 @@
 ]
 },
 "turing-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 242,
 "first": [
 "rendered word count 2,690 (required 12,000-25,000)",
@@ -183965,7 +183965,7 @@
 ]
 },
 "turing-camera-installation-prices-ulster-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 242,
 "first": [
 "rendered word count 2,690 (required 12,000-25,000)",
@@ -184036,7 +184036,7 @@
 ]
 },
 "turing-camera-installation-prices-westchester-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 242,
 "first": [
 "rendered word count 2,690 (required 12,000-25,000)",
@@ -184107,7 +184107,7 @@
 ]
 },
 "tv-installation-allerton-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -184371,7 +184371,7 @@
 ]
 },
 "tv-installation-bath-beach-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 64,
 "first": [
 "rendered word count 4,035 (required 12,000-25,000)",
@@ -184444,7 +184444,7 @@
 ]
 },
 "tv-installation-bathgate-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -184708,7 +184708,7 @@
 ]
 },
 "tv-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -184730,7 +184730,7 @@
 ]
 },
 "tv-installation-baychester-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 86,
 "first": [
 "rendered word count 6,747 (required 12,000-25,000)",
@@ -184804,7 +184804,7 @@
 ]
 },
 "tv-installation-bedford-park-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 83,
 "first": [
 "rendered word count 7,106 (required 12,000-25,000)",
@@ -184877,7 +184877,7 @@
 ]
 },
 "tv-installation-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -184898,7 +184898,7 @@
 ]
 },
 "tv-installation-belmont-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 12,
 "first": [
 "answer-first: first sentence must give the starting price $209 from /tv-mounting-prices-bronx: 'TV installation in Belmont means old walls: gypsum block, plaster and brick in walk-ups built before 1939, man'",
@@ -184921,7 +184921,7 @@
 ]
 },
 "tv-installation-bensonhurst-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -184943,7 +184943,7 @@
 ]
 },
 "tv-installation-bergen-beach-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -184965,7 +184965,7 @@
 ]
 },
 "tv-installation-beverley-square-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -184986,7 +184986,7 @@
 ]
 },
 "tv-installation-boerum-hill-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 92,
 "first": [
 "rendered word count 3,447 (required 12,000-25,000)",
@@ -185058,7 +185058,7 @@
 ]
 },
 "tv-installation-borough-park-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185079,7 +185079,7 @@
 ]
 },
 "tv-installation-brighton-beach-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185100,7 +185100,7 @@
 ]
 },
 "tv-installation-bronx": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1864,
 "first": [
 "rendered word count 3,537 (required 12,000-25,000)",
@@ -185300,7 +185300,7 @@
 ]
 },
 "tv-installation-bronx-river-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1929,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -185565,7 +185565,7 @@
 ]
 },
 "tv-installation-bronxdale-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185587,7 +185587,7 @@
 ]
 },
 "tv-installation-bronxwood-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -185612,7 +185612,7 @@
 ]
 },
 "tv-installation-brooklyn": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 782,
 "first": [
 "rendered word count 5,595 (required 12,000-25,000)",
@@ -185805,7 +185805,7 @@
 ]
 },
 "tv-installation-brooklyn-chinatown-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185827,7 +185827,7 @@
 ]
 },
 "tv-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185848,7 +185848,7 @@
 ]
 },
 "tv-installation-brooklyn-navy-yard-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185870,7 +185870,7 @@
 ]
 },
 "tv-installation-brownsville-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 12,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185892,7 +185892,7 @@
 ]
 },
 "tv-installation-bruckner-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -185918,7 +185918,7 @@
 ]
 },
 "tv-installation-bushwick-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185940,7 +185940,7 @@
 ]
 },
 "tv-installation-cadman-plaza-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185962,7 +185962,7 @@
 ]
 },
 "tv-installation-canarsie-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -185984,7 +185984,7 @@
 ]
 },
 "tv-installation-carroll-gardens-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 11,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -186006,7 +186006,7 @@
 ]
 },
 "tv-installation-castle-hill-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -186032,7 +186032,7 @@
 ]
 },
 "tv-installation-city-island-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -186296,7 +186296,7 @@
 ]
 },
 "tv-installation-city-line-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -186318,7 +186318,7 @@
 ]
 },
 "tv-installation-claremont-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -186582,7 +186582,7 @@
 ]
 },
 "tv-installation-clason-point-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -186608,7 +186608,7 @@
 ]
 },
 "tv-installation-clinton-hill-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 58,
 "first": [
 "rendered word count 4,119 (required 12,000-25,000)",
@@ -186678,7 +186678,7 @@
 ]
 },
 "tv-installation-co-op-city-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -186942,7 +186942,7 @@
 ]
 },
 "tv-installation-cobble-hill-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 42,
 "first": [
 "rendered word count 2,684 (required 12,000-25,000)",
@@ -186996,7 +186996,7 @@
 ]
 },
 "tv-installation-columbia-street-waterfront-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -187021,7 +187021,7 @@
 ]
 },
 "tv-installation-concourse-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -187285,7 +187285,7 @@
 ]
 },
 "tv-installation-coney-island-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -187307,7 +187307,7 @@
 ]
 },
 "tv-installation-country-club-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -187571,7 +187571,7 @@
 ]
 },
 "tv-installation-crotona-park-east-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1929,
 "first": [
 "rendered word count 3,697 (required 12,000-25,000)",
@@ -187836,7 +187836,7 @@
 ]
 },
 "tv-installation-crown-heights-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -187862,7 +187862,7 @@
 ]
 },
 "tv-installation-cypress-hills-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 66,
 "first": [
 "rendered word count 4,018 (required 12,000-25,000)",
@@ -187936,7 +187936,7 @@
 ]
 },
 "tv-installation-ditmas-park-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -187957,7 +187957,7 @@
 ]
 },
 "tv-installation-downtown-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 41,
 "first": [
 "rendered word count 3,216 (required 12,000-25,000)",
@@ -188010,7 +188010,7 @@
 ]
 },
 "tv-installation-dumbo-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -188031,7 +188031,7 @@
 ]
 },
 "tv-installation-dutchess-county": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 751,
 "first": [
 "rendered word count 6,394 (required 12,000-25,000)",
@@ -188169,7 +188169,7 @@
 ]
 },
 "tv-installation-dyker-heights-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 121,
 "first": [
 "rendered word count 3,450 (required 12,000-25,000)",
@@ -188245,7 +188245,7 @@
 ]
 },
 "tv-installation-east-flatbush-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 11,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -188267,7 +188267,7 @@
 ]
 },
 "tv-installation-east-new-york-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $179 from /tv-mounting-prices-brooklyn: 'TV installation in East New York starts with one question: what is the wall behind your screen made of?'",
@@ -188290,7 +188290,7 @@
 ]
 },
 "tv-installation-east-tremont-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -188554,7 +188554,7 @@
 ]
 },
 "tv-installation-east-williamsburg-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -188576,7 +188576,7 @@
 ]
 },
 "tv-installation-eastchester-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -188840,7 +188840,7 @@
 ]
 },
 "tv-installation-edenwald-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -189104,7 +189104,7 @@
 ]
 },
 "tv-installation-edgewater-park-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1929,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -189369,7 +189369,7 @@
 ]
 },
 "tv-installation-fairmount-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -189633,7 +189633,7 @@
 ]
 },
 "tv-installation-fieldston-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -189897,7 +189897,7 @@
 ]
 },
 "tv-installation-fiske-terrace-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -189918,7 +189918,7 @@
 ]
 },
 "tv-installation-flatbush-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -189940,7 +189940,7 @@
 ]
 },
 "tv-installation-flatlands-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -189962,7 +189962,7 @@
 ]
 },
 "tv-installation-fordham-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -190226,7 +190226,7 @@
 ]
 },
 "tv-installation-fort-greene-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 9,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -190247,7 +190247,7 @@
 ]
 },
 "tv-installation-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 11,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -190269,7 +190269,7 @@
 ]
 },
 "tv-installation-foxhurst-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -190533,7 +190533,7 @@
 ]
 },
 "tv-installation-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -190555,7 +190555,7 @@
 ]
 },
 "tv-installation-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 200,
 "first": [
 "rendered word count 2,986 (required 12,000-25,000)",
@@ -190641,7 +190641,7 @@
 ]
 },
 "tv-installation-gowanus-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 114,
 "first": [
 "rendered word count 3,481 (required 12,000-25,000)",
@@ -190716,7 +190716,7 @@
 ]
 },
 "tv-installation-gravesend-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 80,
 "first": [
 "rendered word count 6,312 (required 12,000-25,000)",
@@ -190779,7 +190779,7 @@
 ]
 },
 "tv-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 41,
 "first": [
 "rendered word count 4,954 (required 12,000-25,000)",
@@ -190832,7 +190832,7 @@
 ]
 },
 "tv-installation-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 47,
 "first": [
 "rendered word count 3,491 (required 12,000-25,000)",
@@ -190887,7 +190887,7 @@
 ]
 },
 "tv-installation-harding-park-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -191151,7 +191151,7 @@
 ]
 },
 "tv-installation-highbridge-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -191415,7 +191415,7 @@
 ]
 },
 "tv-installation-highland-park-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 196,
 "first": [
 "rendered word count 3,111 (required 12,000-25,000)",
@@ -191497,7 +191497,7 @@
 ]
 },
 "tv-installation-homecrest-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 195,
 "first": [
 "rendered word count 2,771 (required 12,000-25,000)",
@@ -191578,7 +191578,7 @@
 ]
 },
 "tv-installation-hudson-hill-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -191842,7 +191842,7 @@
 ]
 },
 "tv-installation-hudson-valley": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 206,
 "first": [
 "rendered word count 4,177 (required 12,000-25,000)",
@@ -191968,7 +191968,7 @@
 ]
 },
 "tv-installation-hunts-point-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -192232,7 +192232,7 @@
 ]
 },
 "tv-installation-indian-village-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1929,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -192497,7 +192497,7 @@
 ]
 },
 "tv-installation-jerome-park-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -192761,7 +192761,7 @@
 ]
 },
 "tv-installation-kensington-brooklyn-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -192783,7 +192783,7 @@
 ]
 },
 "tv-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 12,
 "first": [
 "answer-first: first sentence must give the starting price $209 from /tv-mounting-prices-bronx: 'TV installation in Kingsbridge means mounting a screen in one of the most mixed pockets of housing in the Bron'",
@@ -192806,7 +192806,7 @@
 ]
 },
 "tv-installation-kingsbridge-heights-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 52,
 "first": [
 "rendered word count 3,702 (required 12,000-25,000)",
@@ -192870,7 +192870,7 @@
 ]
 },
 "tv-installation-laconia-bronx-ny": {
-"checked": "2026-12-11",
+"checked": "2026-12-12",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
