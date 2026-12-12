@@ -114,3 +114,19 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - Status: waiting on Anwar OK
 - Note: Hi - your page links to safewise.com's page on adt blue cameras: buyer's guide and alternatives (https://www.safewise.com/adt-bluecamera-review/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/adt-blue-cameras-buyer-s-guide-and-alternatives/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
+## Holiday Home Security Dos and Don'ts for New York Homes (2026)
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/holiday-home-security-dos-and-don-ts/
+- Replaces dead page: https://www.thisoldhouse.com/ideas/holiday-home-security-dos-and-donts
+- Sites to write (3): https://mouthsofmums.com.au/5-ways-to-get-your-home-prepared-for-christmas/, https://unlimitedsecurity.net/safety-tips-ensuring-santas-the-only-one-sneaking-in-this-christmas/, https://www.cowartinsurance.com/blog/2019/how-to-prevent-holiday-break-ins-and-keep-your-home-secure-this-season
+- Status: waiting on Anwar OK
+- Note: Hi - your page links to thisoldhouse.com's page on holiday home security dos and don'ts (https://www.thisoldhouse.com/ideas/holiday-home-security-dos-and-donts), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/holiday-home-security-dos-and-don-ts/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
+## Home Security Guide: Systems, Cameras and Monitoring (NY, 2026)
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/home-security-guide-systems-cameras-and-monitoring-explained/
+- Replaces dead page: https://www.security.org/home-security/
+- Sites to write (3): https://7km-online.in.ua/slovnyk/ryhel, https://www.liobio.com/blogs/2199/Exploring-the-Versatility-of-Reolink-Go-PT-Sim-Card-A, https://gunsafesecurity.com/can-i-use-a-home-alarm-system-without-a-subscription/
+- Status: waiting on Anwar OK
+- Note: Hi - your page links to security.org's page on home security guide: systems, cameras and monitoring explained (https://www.security.org/home-security/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-security-guide-systems-cameras-and-monitoring-explained/. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+

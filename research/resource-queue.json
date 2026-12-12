@@ -312,10 +312,12 @@
    "https://unlimitedsecurity.net/safety-tips-ensuring-santas-the-only-one-sneaking-in-this-christmas/",
    "https://www.cowartinsurance.com/blog/2019/how-to-prevent-holiday-break-ins-and-keep-your-home-secure-this-season"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-12",
+  "title": "Holiday Home Security Dos and Don'ts for New York Homes (2026)"
  },
  {
   "topic": "Home security guide: systems, cameras and monitoring explained",
@@ -328,10 +330,12 @@
    "https://www.liobio.com/blogs/2199/Exploring-the-Versatility-of-Reolink-Go-PT-Sim-Card-A",
    "https://gunsafesecurity.com/can-i-use-a-home-alarm-system-without-a-subscription/"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-10",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-12",
+  "title": "Home Security Guide: Systems, Cameras and Monitoring (NY, 2026)"
  },
  {
   "topic": "Security camera storage: edge (local) vs cloud recording",
