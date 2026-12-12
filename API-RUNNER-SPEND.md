@@ -261,3 +261,5 @@ UTC time | cost | summary
 2026-12-12T06:50Z | $0.36 | (factory) audit 300 pages (154/3256 pass so far), 0 queued for rebuild; Perplexity research: 2 passes ($0.03 so far); FAIL §15.7 only 7 of 20 body H2s are questions (at least 40% must be the question people ask, ending in '?'); §15.8 no WebPage node with datePublished in schema; §15.8 WebPage author must be O
 2026-12-12T09:13Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-12T09:37Z | $0.47 | (factory) audit 300 pages (154/3256 pass so far), 0 queued for rebuild; Perplexity research: 2 passes ($0.03 so far); FAIL rendered word count 11,556 (required 12,000-25,000); unbalanced <section>: 15 open vs 14 close; unbalanced <div>: 224 open vs 222 close; FAIL BreadcrumbList must be / > /door-buzzer-repai
+2026-12-12T12:32Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-12T12:59Z | $0.50 | (factory) audit 300 pages (154/3256 pass so far), 0 queued for rebuild; Perplexity research: 2 passes ($0.03 so far); FAIL §15.7 only 5 of 19 body H2s are questions (at least 40% must be the question people ask, ending in '?'); §15.8 no visible byline "By Abstract Enterprises Security Systems"; §15.8 no visib
