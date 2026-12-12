@@ -93,7 +93,7 @@ TODO | cctv-repair-staten-island | CCTV Repair | Staten Island | up /cctv-repair
 TODO | cctv-repair-nassau-county | CCTV Repair | Nassau | up /cctv-repair-long-island | (516) 346-5778 | GBP Brooklyn
 LIVE | cctv-repair-suffolk-county | CCTV Repair | Suffolk | up /cctv-repair-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | cctv-repair-westchester-county | CCTV Repair | Westchester | up /cctv-repair-hudson-valley | (914) 877-2578 | GBP Bronx
-BUILDING 2026-12-12T18:34Z factory | cctv-repair-rockland-county | CCTV Repair | Rockland | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | cctv-repair-rockland-county | CCTV Repair | Rockland | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | cctv-repair-orange-county | CCTV Repair | Orange | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | cctv-repair-putnam-county | CCTV Repair | Putnam | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | cctv-repair-dutchess-county | CCTV Repair | Dutchess | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -651,8 +651,8 @@ REBUILD | security-camera-repair-wingate-brooklyn-ny | Security Camera Repair | 
 REBUILD | security-camera-repair-wyckoff-heights-brooklyn-ny | Security Camera Repair | Wyckoff Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 # Anwar Nov 11 2026: rebuild every Brooklyn door buzzer repair neighborhood page with keywords/door-buzzer-repair.md (list + neighborhood as geo modifier).
 REBUILD | door-buzzer-repair-bath-beach-brooklyn-ny | Door Buzzer Repair | Bath Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-12T18:34Z factory REBUILD | door-buzzer-repair-borough-park-brooklyn-ny | Door Buzzer Repair | Borough Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-12T18:34Z factory REBUILD | door-buzzer-repair-cadman-plaza-brooklyn-ny | Door Buzzer Repair | Cadman Plaza, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-borough-park-brooklyn-ny | Door Buzzer Repair | Borough Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-cadman-plaza-brooklyn-ny | Door Buzzer Repair | Cadman Plaza, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-canarsie-brooklyn-ny | Door Buzzer Repair | Canarsie, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-city-line-brooklyn-ny | Door Buzzer Repair | City Line, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-clinton-hill-brooklyn-ny | Door Buzzer Repair | Clinton Hill, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -864,7 +864,7 @@ LIVE | akuvox-intercom-hudson-valley | Akuvox Intercom | Hudson Valley hub | up 
 TODO | akuvox-intercom-nassau-county | Akuvox Intercom | Nassau | up /akuvox-intercom-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | akuvox-intercom-suffolk-county | Akuvox Intercom | Suffolk | up /akuvox-intercom-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | akuvox-intercom-westchester-county | Akuvox Intercom | Westchester | up /akuvox-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
-BUILDING 2026-12-12T18:34Z factory | akuvox-intercom-rockland-county | Akuvox Intercom | Rockland | up /akuvox-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | akuvox-intercom-rockland-county | Akuvox Intercom | Rockland | up /akuvox-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | akuvox-intercom-orange-county | Akuvox Intercom | Orange | up /akuvox-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | akuvox-intercom-putnam-county | Akuvox Intercom | Putnam | up /akuvox-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | akuvox-intercom-dutchess-county | Akuvox Intercom | Dutchess | up /akuvox-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
