@@ -355,3 +355,4 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-11 | Security Camera Repair Brooklyn | https://gamma.app/docs/8uxhsc4s8vud8vl (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
 2026-12-11 | Security Camera Repair Queens | https://gamma.app/docs/kgms983f757awzc (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
 2026-12-11 | Security Camera Repair Bronx | https://gamma.app/docs/dxj04lli6oiolu5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+2026-12-11 | Security Camera Repair Staten Island | https://gamma.app/docs/y1ooe84hj5a59rh (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
