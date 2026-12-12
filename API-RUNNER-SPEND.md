@@ -256,3 +256,6 @@ UTC time | cost | summary
 2026-12-12T03:25Z | $0.48 | (factory) resource pages: 2 built
 2026-12-12T03:27Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-12T03:49Z | $0.43 | (factory) audit 300 pages (154/3256 pass so far), 20 queued for rebuild; Perplexity research: 2 passes ($0.03 so far); FAIL dateModified 2026-12-12 is in the future; §15.7 only 0 of 20 body H2s are questions (at least 40% must be the question people ask, ending in '?'); §15.8 no WebPage node with datePublishe
+2026-12-12T06:25Z | $0.43 | (factory) resource pages: 2 built
+2026-12-12T06:33Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-12T06:50Z | $0.36 | (factory) audit 300 pages (154/3256 pass so far), 0 queued for rebuild; Perplexity research: 2 passes ($0.03 so far); FAIL §15.7 only 7 of 20 body H2s are questions (at least 40% must be the question people ask, ending in '?'); §15.8 no WebPage node with datePublished in schema; §15.8 WebPage author must be O
