@@ -356,3 +356,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-11 | Security Camera Repair Queens | https://gamma.app/docs/kgms983f757awzc (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
 2026-12-11 | Security Camera Repair Bronx | https://gamma.app/docs/dxj04lli6oiolu5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
 2026-12-11 | Security Camera Repair Staten Island | https://gamma.app/docs/y1ooe84hj5a59rh (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+2026-12-12 | Wireless Camera Installation Manhattan NY | https://gamma.app/docs/t1dy4nl29nfun05 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-manhattan
+2026-12-12 | Apartment Building Camera Installation Bronx NY | https://gamma.app/docs/dy2ehvisxa90a44 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-bronx
+2026-12-12 | Apartment Building Security Cameras Brooklyn NY | https://gamma.app/docs/p5c44s8t7rrwaum (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-brooklyn
+2026-12-12 | Apartment Building Security Cameras Manhattan NY | https://gamma.app/docs/5t9xps6l8abrh8w (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-manhattan
+2026-12-12 | Apartment Building Camera Installation Nassau County | https://gamma.app/docs/duaj6x04aa81lkl (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nassau-county
