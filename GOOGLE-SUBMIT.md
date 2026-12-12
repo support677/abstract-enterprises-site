@@ -171,6 +171,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-10 evening (scheduled, 01:53-02:05 UTC Dec 11, Claude in Chrome, account /u/1): 0 requested, 1 indexed (repair hub cctv-repair-hudson-valley went live and was already "URL is on Google"), 0 failed, 2629 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-11T01:53:03Z, 3306 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1975 unique QUEUED URLs in 4 batches of up to 500: all 200. The other 36 REPAIR-PRIORITY hubs still return 404 and stay WAITING. Inspected floodlight-camera-installation-nassau-county (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance (rolling 24-hour window from about 15:32 UTC). Note: the default Chrome account (/u/0) asked for "Verify it's you" (password), which was not entered; /u/1 was signed in and worked. Queue unchanged; next run starts at floodlight-camera-installation-nassau-county.
 2026-12-11 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 28 indexed (floodlight-camera-installation-nyc; guarding-vision-app-support-repair x15; hik-connect-app-support-repair x10; hikvision-security-camera-installation bronx-ny/brooklyn-ny; URL is on Google), 1 failed (googleb71cfc9ca1a95ac4 is the Google site-verification file, not a page; skipped), 2591 queued. All 11 requested were Crawled - currently not indexed. None of the 37 WAITING repair hubs return 200 yet. A first try at 14:55 UTC returned "Quota Exceeded" (rolling 24-hour window); URLs were pre-inspected while waiting and requests went through from 15:34 UTC: floodlight-camera-installation nassau/queens/rockland/suffolk/ulster/westchester, guarding-vision suffolk, hik-connect dutchess/long-island/nassau/putnam. "Quota Exceeded" on the 12th request (hik-connect-app-support-repair-suffolk-county, Crawled - currently not indexed), which stays QUEUED; next run starts there, then hikvision-security-camera-installation-dutchess-county-ny (pre-inspected: not on Google).
 2026-12-11 evening (scheduled, 01:53-01:57 UTC Dec 12, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2593 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-12T01:53:18Z, 3312 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1937 unique QUEUED URLs in 4 batches of up to 500: all 200. Inspected hik-connect-app-support-repair-suffolk-county (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance (rolling 24-hour window from about 15:34 UTC). Note: the default Chrome account (/u/0) again asked for "Verify it's you" (password), which was not entered; /u/1 worked. Queue unchanged; next run starts at hik-connect-app-support-repair-suffolk-county.
+2026-12-12 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 55 indexed (hikvision-security-camera-installation hudson-valley/manhattan/nassau/nyc/putnam/rockland/staten-island; intercom-repair rockland/westchester; low-voltage-installation x16; network-cable-repair x14; network-installation x15; nvr-installation-orange-county; URL is on Google), 1 failed (/index 301-redirects to the homepage), 2527 queued. All 11 requested were not on Google (Crawled - currently not indexed): hik-connect suffolk, hikvision dutchess/queens/orange/suffolk, intercom-repair-orange, nvr-installation brooklyn/dutchess/manhattan/nassau/nyc. Requests went through from 14:55 UTC this time (no early Quota Exceeded). None of the 36 WAITING repair hubs return 200 yet (all 404). "Quota Exceeded" on the 12th request (nvr-installation-queens, not on Google), which stays QUEUED; next run starts there, then nvr-installation rockland/suffolk and parking-lot-camera-installation.
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-12-09 (Anwar: "Yes" to requesting the new repair hubs first): REPAIR-INTENT HUBS GO FIRST - above every other line in this file, CCTV block included. These 42 hub pages are queued in PAGE-QUEUE.md (built by the Render factory). Lines start as WAITING: the Request-indexing run skips a WAITING line until its URL returns 200 (page is LIVE), then treats it as QUEUED and requests it before anything else. Only request a URL that returns 200. Borough/county pages of these silos go to the normal main queue. -->
@@ -1429,77 +1430,77 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-queens | INDEXED 2026-12-11
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-rockland-county | INDEXED 2026-12-11
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-staten-island | INDEXED 2026-12-11
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-suffolk-county | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-suffolk-county | REQUESTED 2026-12-12
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-ulster-county | INDEXED 2026-12-11
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-westchester-county | INDEXED 2026-12-11
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-bronx-ny | INDEXED 2026-12-11
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-brooklyn-ny | INDEXED 2026-12-11
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-dutchess-county-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-hudson-valley-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-manhattan-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-nassau-county-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-orange-county-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-putnam-county-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-queens-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-rockland-county-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-staten-island-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-suffolk-county-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/index | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-westchester | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-manhattan | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-manhattan | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-manhattan | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-manhattan | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-orange-county | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-dutchess-county-ny | REQUESTED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-hudson-valley-ny | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-manhattan-ny | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-nassau-county-ny | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-nyc | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-orange-county-ny | REQUESTED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-putnam-county-ny | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-queens-ny | REQUESTED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-rockland-county-ny | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-staten-island-ny | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-suffolk-county-ny | REQUESTED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/index | FAILED 301 redirect to homepage (/index -> /)
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange | REQUESTED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-westchester | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-bronx | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-brooklyn | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-dutchess-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-hudson-valley | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-long-island | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-manhattan | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-nassau-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-nyc | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-orange-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-putnam-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-queens | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-rockland-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-staten-island | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-suffolk-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-ulster-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-westchester-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-bronx | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-brooklyn | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-hudson-valley | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-long-island | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-manhattan | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-nassau-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-nyc | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-orange-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-putnam-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-queens | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-rockland-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-staten-island | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-suffolk-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-westchester-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-bronx | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-brooklyn | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-dutchess-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-hudson-valley | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-long-island | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-manhattan | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-nassau-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-nyc | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-orange-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-putnam-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-queens | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-rockland-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-staten-island | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-ulster-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/network-installation-westchester-county | INDEXED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-brooklyn | REQUESTED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-dutchess-county | REQUESTED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-manhattan | REQUESTED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-nassau-county | REQUESTED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-nyc | REQUESTED 2026-12-12
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-orange-county | INDEXED 2026-12-12
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-queens | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-rockland-county | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-suffolk-county | QUEUED
