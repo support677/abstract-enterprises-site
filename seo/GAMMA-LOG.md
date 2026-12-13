@@ -397,3 +397,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-13 | Commercial Security Manhattan | https://gamma.app/docs/qh1swx8iawe5l4u (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-manhattan
 2026-12-13 | Commercial Security Nassau County | https://gamma.app/docs/fxkddyd0geqeuv2 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-nassau-county
 2026-12-13 | Commercial Security Queens | https://gamma.app/docs/0olinjj21bluz7k (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-queens
+2026-12-13 | Commercial Security Staten Island | https://gamma.app/docs/o4brjzidqh8u4bc (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-staten-island
+2026-12-13 | Commercial Security Suffolk County | https://gamma.app/docs/bqt5ecrt2ohvfez (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-suffolk-county
+2026-12-13 | Construction Site Security Camera Installation Bronx | https://gamma.app/docs/ku5jwjnun7yj970 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-bronx
+2026-12-13 | Construction Site Security Camera Installation Brooklyn | https://gamma.app/docs/57f4d9y6alf01rj (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-brooklyn
+2026-12-13 | Construction Site Security Cameras Dutchess County NY | https://gamma.app/docs/ge6jkzdc9w5zn16 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-dutchess-county
