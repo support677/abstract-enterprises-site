@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-13 01:35 UTC)
+# Waiting on Anwar (2026-12-13 03:34 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -11,26 +11,13 @@ sonos-installation | keyword list | 47
 smart-lock-installation | keyword list | 47
 fiber-optic-installation | keyword list | 47
 cat6-repair | keyword list | 32
-vivint-camera-replacement | photos | 17
 unifi-access-control | photos | 17
 swiftlane-access-control | photos | 17
-swann-camera-repair | photos | 17
-smart-home-installation | photos | 17
 smart-home-device-installation | photos | 17
-simplisafe-camera-replacement | photos | 17
 siedle-intercom | photos | 17
-reolink-camera-repair | photos | 17
 pa-system-installation | keyword list + photos | 17
-night-owl-camera-repair | photos | 17
-lorex-camera-repair | photos | 17
-hikvision-camera-repair | photos | 17
-eufy-camera-repair | photos | 17
-dvr-nvr-repair | photos | 17
-dahua-camera-repair | photos | 17
 butterflymx-installation | photos | 17
 brivo-access-control | photos | 17
-arlo-camera-repair | photos | 17
-adt-camera-replacement | photos | 17
 zosi-camera-installation | keyword list + photos | 16
 wyze-camera-installation | keyword list + photos | 16
 video-surveillance-installation | photos | 16
