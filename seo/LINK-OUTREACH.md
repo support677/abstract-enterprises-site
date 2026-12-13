@@ -164,3 +164,12 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - First email (tip only, no link ask): Hi - quick heads-up: your page links to safehome.org's page on home security statistics (https://www.safehome.org/home-security-statistics/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
 - Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-security-statistics/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
+## Smart Lock Buyer's Guide 2026: What to Check Before You Buy
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/smart-lock-buyer-s-guide/
+- Replaces dead page: https://www.safewise.com/resources/smart-lock-buyers-guide/
+- Sites to write (3): https://www.renewpower.org/blog/j5ljzx8xzfpk963-bng3x, https://www.bullstarlocksmith.com/post/office-locksmith-emergency-lockouts, https://honorlockandkey.com/blog/b/top-tips-to-prevent-home-lockouts-a-guide-for-ohio-residents
+- Status: waiting on Anwar OK
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to safewise.com's page on smart lock buyer's guide (https://www.safewise.com/resources/smart-lock-buyers-guide/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/smart-lock-buyer-s-guide/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
+
