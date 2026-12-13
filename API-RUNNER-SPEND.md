@@ -276,3 +276,5 @@ UTC time | cost | summary
 2026-12-13T01:35Z | $0.97 | (factory) audit 300 pages (154/3256 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 2 passes ($0.04 so far); FAIL unbalanced <div>: 364 open vs 365 close; answer-first: no sentence under the H1 (hero subhead) to check; dateModified 2026-12-13 is in the future; FAIL BreadcrumbList mu
 2026-12-13T03:12Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-13T03:34Z | $0.87 | (factory) audit 300 pages (157/3256 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); FAIL dateModified 2026-12-13 is in the future; §15.7 only 0 of 19 body H2s are questions (at least 40% must be the question people ask, ending in '?'); §15.8 no WebPage node with datePublished
+2026-12-13T04:09Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-13T04:27Z | $0.86 | (factory) audit 300 pages (157/3256 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.06 so far); FAIL dateModified 2026-12-13 is in the future; §15.7 only 4 of 19 body H2s are questions (at least 40% must be the question people ask, ending in '?'); §15.8 no visible "Published <Month D, YY
