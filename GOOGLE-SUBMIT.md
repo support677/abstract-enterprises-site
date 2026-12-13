@@ -173,6 +173,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-11 evening (scheduled, 01:53-01:57 UTC Dec 12, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2593 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-12T01:53:18Z, 3312 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1937 unique QUEUED URLs in 4 batches of up to 500: all 200. Inspected hik-connect-app-support-repair-suffolk-county (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance (rolling 24-hour window from about 15:34 UTC). Note: the default Chrome account (/u/0) again asked for "Verify it's you" (password), which was not entered; /u/1 worked. Queue unchanged; next run starts at hik-connect-app-support-repair-suffolk-county.
 2026-12-12 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 55 indexed (hikvision-security-camera-installation hudson-valley/manhattan/nassau/nyc/putnam/rockland/staten-island; intercom-repair rockland/westchester; low-voltage-installation x16; network-cable-repair x14; network-installation x15; nvr-installation-orange-county; URL is on Google), 1 failed (/index 301-redirects to the homepage), 2527 queued. All 11 requested were not on Google (Crawled - currently not indexed): hik-connect suffolk, hikvision dutchess/queens/orange/suffolk, intercom-repair-orange, nvr-installation brooklyn/dutchess/manhattan/nassau/nyc. Requests went through from 14:55 UTC this time (no early Quota Exceeded). None of the 36 WAITING repair hubs return 200 yet (all 404). "Quota Exceeded" on the 12th request (nvr-installation-queens, not on Google), which stays QUEUED; next run starts there, then nvr-installation rockland/suffolk and parking-lot-camera-installation.
 2026-12-12 evening (scheduled, 01:52-01:55 UTC Dec 13, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2529 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-13T01:52:17Z, 3317 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1870 unique QUEUED URLs in 4 batches of up to 500: all 200. All 36 WAITING repair hubs still return 404. Inspected nvr-installation-queens (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. Queue unchanged; next run starts at nvr-installation-queens. Anwar texted via Quo (0 requested).
+2026-12-13 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 7 indexed (parking-lot-camera-installation bronx/brooklyn/long-island/nassau-county/putnam-county/staten-island/ulster-county; URL is on Google), 0 failed, 2510 queued. All 11 requested were not on Google (Crawled - currently not indexed): nvr-installation queens/rockland/suffolk, parking-lot-camera-installation hudson-valley/dutchess/nyc/manhattan/orange/rockland/suffolk/westchester. A first try at 14:53 UTC returned "Quota Exceeded" (rolling 24-hour window from yesterday's 14:55 UTC start); requests went through from about 14:55 UTC. All 36 WAITING repair hubs still return 404. "Quota Exceeded" on the 12th request (/repair, 200, Discovered - currently not indexed), which stays QUEUED; next run starts there, then residential-security-camera-installation.
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-12-09 (Anwar: "Yes" to requesting the new repair hubs first): REPAIR-INTENT HUBS GO FIRST - above every other line in this file, CCTV block included. These 42 hub pages are queued in PAGE-QUEUE.md (built by the Render factory). Lines start as WAITING: the Request-indexing run skips a WAITING line until its URL returns 200 (page is LIVE), then treats it as QUEUED and requests it before anything else. Only request a URL that returns 200. Borough/county pages of these silos go to the normal main queue. -->
@@ -1502,24 +1503,24 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-nassau-county | REQUESTED 2026-12-12
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-nyc | REQUESTED 2026-12-12
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-orange-county | INDEXED 2026-12-12
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-manhattan | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-westchester-county | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-queens | REQUESTED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-rockland-county | REQUESTED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/nvr-installation-suffolk-county | REQUESTED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-bronx | INDEXED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-brooklyn | INDEXED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-dutchess-county | REQUESTED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-hudson-valley | REQUESTED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-long-island | INDEXED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-manhattan | REQUESTED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-nassau-county | INDEXED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-nyc | REQUESTED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-orange-county | REQUESTED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-putnam-county | INDEXED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-rockland-county | REQUESTED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-staten-island | INDEXED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-suffolk-county | REQUESTED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-ulster-county | INDEXED 2026-12-13
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-westchester-county | REQUESTED 2026-12-13
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/repair | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-bronx | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-brooklyn | QUEUED
@@ -3836,7 +3837,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-23 | https://www.abstractenterprisessecuritysystems.com/security-cameras-dutchess-county | QUEUED
 2026-11-23 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-nyc | INDEXED 2026-11-30
 2026-11-23 | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-brooklyn | QUEUED
-2026-11-23 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-brooklyn | QUEUED
+2026-11-23 | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-brooklyn | INDEXED 2026-12-13
 2026-11-24 | https://www.abstractenterprisessecuritysystems.com/security-cameras-ulster-county | QUEUED
 2026-11-24 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-starrett-city-brooklyn-ny | QUEUED
 2026-11-24 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-stuyvesant-heights-brooklyn-ny | QUEUED
