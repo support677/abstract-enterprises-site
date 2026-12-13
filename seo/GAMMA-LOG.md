@@ -392,3 +392,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-12 | Commercial Security Camera Installation Suffolk County | https://gamma.app/docs/nskhvryx4tnpyyu (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-suffolk-county
 2026-12-12 | Commercial Security Camera Installation Ulster County | https://gamma.app/docs/deezulkf3ov4584 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-ulster-county
 2026-12-12 | Commercial Security Camera Installation Westchester | https://gamma.app/docs/tc08a274xrtzw3a (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-westchester-county
+2026-12-13 | Commercial Security Bronx | https://gamma.app/docs/3aqj9v1kjlpy5kb (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-bronx
+2026-12-13 | Commercial Security Brooklyn | https://gamma.app/docs/tmj4sxd4o53t2g5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-brooklyn
+2026-12-13 | Commercial Security Manhattan | https://gamma.app/docs/qh1swx8iawe5l4u (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-manhattan
+2026-12-13 | Commercial Security Nassau County | https://gamma.app/docs/fxkddyd0geqeuv2 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-nassau-county
+2026-12-13 | Commercial Security Queens | https://gamma.app/docs/0olinjj21bluz7k (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-queens
