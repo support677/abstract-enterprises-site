@@ -282,3 +282,5 @@ UTC time | cost | summary
 2026-12-13T06:48Z | $0.50 | (factory) audit 300 pages (157/3256 pass so far), 20 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); FAIL §15.8 no WebPage node with datePublished in schema; §15.8 WebPage author must be Organization 'Abstract Enterprises Security Systems'; §15.8 WebPage publisher must be Organization 'Abstr
 2026-12-13T09:29Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-13T09:50Z | $0.33 | (factory) audit 300 pages (157/3256 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); cctv-repair-queens writer failed: empty reply; FAIL BreadcrumbList must be / > /door-buzzer-repair-nyc > /door-buzzer-repair-brooklyn-new-york > /door-buzzer-repair-east-new-york-brooklyn-ny (
+2026-12-13T12:14Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-13T12:36Z | $0.44 | (factory) audit 300 pages (157/3256 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); FAIL §15.7 only 4 of 25 body H2s are questions (at least 40% must be the question people ask, ending in '?'); §15.8 no WebPage node with datePublished in schema; §15.8 WebPage author must be O
