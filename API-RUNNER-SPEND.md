@@ -269,3 +269,6 @@ UTC time | cost | summary
 2026-12-12T18:53Z | $0.99 | (factory) audit 300 pages (154/3256 pass so far), 0 queued for rebuild; Perplexity research: 2 passes ($0.03 so far); FAIL §15.7 only 0 of 19 body H2s are questions (at least 40% must be the question people ask, ending in '?'); §15.8 no visible byline "By Abstract Enterprises Security Systems"; §15.8 no visib
 2026-12-12T21:22Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-12T21:39Z | $0.76 | (factory) audit 300 pages (154/3256 pass so far), 0 queued for rebuild; Perplexity research: 2 passes ($0.03 so far); FAIL §15.8 no WebPage node with datePublished in schema; §15.8 WebPage author must be Organization 'Abstract Enterprises Security Systems'; §15.8 WebPage publisher must be Organization 'Abstra
+2026-12-13T00:32Z | $0.27 | (factory) resource pages: 1 built
+2026-12-13T00:38Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-13T00:56Z | $0.93 | (factory) audit 300 pages (154/3256 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 2 passes ($0.03 so far); FAIL unbalanced <div>: 362 open vs 364 close; dateModified 2026-12-13 is in the future; §15.7 only 0 of 20 body H2s are questions (at least 40% must be the question people as
