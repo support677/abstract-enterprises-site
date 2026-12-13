@@ -286,3 +286,5 @@ UTC time | cost | summary
 2026-12-13T12:36Z | $0.44 | (factory) audit 300 pages (157/3256 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); FAIL §15.7 only 4 of 25 body H2s are questions (at least 40% must be the question people ask, ending in '?'); §15.8 no WebPage node with datePublished in schema; §15.8 WebPage author must be O
 2026-12-13T15:51Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-13T16:14Z | $0.49 | (factory) audit 300 pages (157/3256 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); FAIL rendered word count 9,610 (required 12,000-25,000); unbalanced <section>: 13 open vs 12 close; unbalanced <div>: 226 open vs 224 close; FAIL BreadcrumbList must be / > /door-buzzer-repair
+2026-12-13T18:25Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-13T18:49Z | $0.46 | (factory) audit 300 pages (157/3256 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.06 so far); FAIL §15.8 no WebPage node with datePublished in schema; §15.8 WebPage author must be Organization 'Abstract Enterprises Security Systems'; §15.8 WebPage publisher must be Organization 'Abstra
