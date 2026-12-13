@@ -1,5 +1,23 @@
 # PAGE-QUEUE - STATUS | slug | silo | area | up-link | phone | GBP  (daily run takes the first TODO; format notes at the bottom)
 # QUEUE ORDER (Module 3, Nov 5 2026): before claiming, read seo/ATTRIBUTION.md. The API factory alternates the line that best matches services/areas with booked/paid revenue in seo/attribution-weights.json with the next line in file order, so earners go first but every line still ships. Max-plan page tasks do the same by hand: lean toward what made money, never skip a service entirely.
+# Anwar Dec 12 2026: sent the smart home photos - build the smart home installation hubs, boroughs and counties next
+TODO | smart-home-installation-nyc | Smart Home Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | smart-home-installation-long-island | Smart Home Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | smart-home-installation-hudson-valley | Smart Home Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+TODO | smart-home-installation-manhattan | Smart Home Installation | Manhattan | up /smart-home-installation-nyc | (929) 560-0737 | GBP Bronx
+TODO | smart-home-installation-brooklyn | Smart Home Installation | Brooklyn | up /smart-home-installation-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | smart-home-installation-queens | Smart Home Installation | Queens | up /smart-home-installation-nyc | (347) 434-6392 | GBP Bronx
+TODO | smart-home-installation-bronx | Smart Home Installation | Bronx | up /smart-home-installation-nyc | (646) 490-0629 | GBP Bronx
+TODO | smart-home-installation-staten-island | Smart Home Installation | Staten Island | up /smart-home-installation-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | smart-home-installation-nassau-county | Smart Home Installation | Nassau | up /smart-home-installation-long-island | (516) 346-5778 | GBP Brooklyn
+TODO | smart-home-installation-suffolk-county | Smart Home Installation | Suffolk | up /smart-home-installation-long-island | (631) 407-2884 | GBP Brooklyn
+TODO | smart-home-installation-westchester-county | Smart Home Installation | Westchester | up /smart-home-installation-hudson-valley | (914) 877-2578 | GBP Bronx
+TODO | smart-home-installation-rockland-county | Smart Home Installation | Rockland | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | smart-home-installation-orange-county | Smart Home Installation | Orange | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | smart-home-installation-putnam-county | Smart Home Installation | Putnam | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | smart-home-installation-dutchess-county | Smart Home Installation | Dutchess | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | smart-home-installation-ulster-county | Smart Home Installation | Ulster | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | smart-home-installation-sullivan-county | Smart Home Installation | Sullivan | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 # Anwar request Dec 4 2026 (GSC 8+ word report): East Meadow camera + alarm — build next, one topic per page
 TODO | security-camera-installation-east-meadow-nassau-county-ny | Security Camera Installation | East Meadow, Nassau | up /security-camera-installation-nassau-county | (516) 346-5778 | GBP Brooklyn
 TODO | alarm-installation-east-meadow-nassau-county-ny | Alarm Installation | East Meadow, Nassau | up /alarm-installation-nassau-county | (516) 346-5778 | GBP Brooklyn
@@ -2539,23 +2557,6 @@ TODO | burglar-alarm-installation-orange-county | Burglar Alarm Installation | O
 TODO | burglar-alarm-installation-putnam-county | Burglar Alarm Installation | Putnam | up /burglar-alarm-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | burglar-alarm-installation-dutchess-county | Burglar Alarm Installation | Dutchess | up /burglar-alarm-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | burglar-alarm-installation-ulster-county | Burglar Alarm Installation | Ulster | up /burglar-alarm-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | smart-home-installation-nyc | Smart Home Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | smart-home-installation-long-island | Smart Home Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | smart-home-installation-hudson-valley | Smart Home Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-TODO | smart-home-installation-manhattan | Smart Home Installation | Manhattan | up /smart-home-installation-nyc | (929) 560-0737 | GBP Bronx
-TODO | smart-home-installation-brooklyn | Smart Home Installation | Brooklyn | up /smart-home-installation-nyc | (347) 934-8335 | GBP Brooklyn
-TODO | smart-home-installation-queens | Smart Home Installation | Queens | up /smart-home-installation-nyc | (347) 434-6392 | GBP Bronx
-TODO | smart-home-installation-bronx | Smart Home Installation | Bronx | up /smart-home-installation-nyc | (646) 490-0629 | GBP Bronx
-TODO | smart-home-installation-staten-island | Smart Home Installation | Staten Island | up /smart-home-installation-nyc | (347) 934-8335 | GBP Brooklyn
-TODO | smart-home-installation-nassau-county | Smart Home Installation | Nassau | up /smart-home-installation-long-island | (516) 346-5778 | GBP Brooklyn
-TODO | smart-home-installation-suffolk-county | Smart Home Installation | Suffolk | up /smart-home-installation-long-island | (631) 407-2884 | GBP Brooklyn
-TODO | smart-home-installation-westchester-county | Smart Home Installation | Westchester | up /smart-home-installation-hudson-valley | (914) 877-2578 | GBP Bronx
-TODO | smart-home-installation-rockland-county | Smart Home Installation | Rockland | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | smart-home-installation-orange-county | Smart Home Installation | Orange | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | smart-home-installation-putnam-county | Smart Home Installation | Putnam | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | smart-home-installation-dutchess-county | Smart Home Installation | Dutchess | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | smart-home-installation-ulster-county | Smart Home Installation | Ulster | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | smart-home-installation-sullivan-county | Smart Home Installation | Sullivan | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 # Anwar Dec 10 2026: his "Smart home devices" keyword list (keywords/smart-home-device-installation.md) - from the big-site keyword gap report (smart home devices, 132,000 searches/mo). Device wording only; smart-home-installation and home-automation pages keep their own wording.
 TODO | smart-home-device-installation-nyc | Smart Home Device Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | smart-home-device-installation-long-island | Smart Home Device Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
