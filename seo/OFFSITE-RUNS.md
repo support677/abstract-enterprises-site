@@ -28,3 +28,4 @@
 - String should have at most 50 characters on parameter `na / structured-cabling-installation-ulster-county: writer returned no JSON
 2026-12-12 (off-site task) | Pinterest +6 (today 6), Docs 0 extra (6 already today by page-factory run); NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Guides (repo not in task access), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)
 2026-12-13 | Docs 6, Pinterest 0, writer $0.04; NOT done: structured-cabling-installation-brooklyn: writer returned no JSON / structured-cabling-installation-ulster-county: writer returned no JSON / tv-installation-manhattan: writer returned no JSON / av-sound-installation-bronx: writer returned no JSON
+2026-12-13 (off-site task) | Pinterest +6 (today 6), Docs 0 extra (6 already today by page-factory run); NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Guides (repo not in task access), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)
