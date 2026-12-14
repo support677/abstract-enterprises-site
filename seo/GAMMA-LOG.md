@@ -428,3 +428,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-13 | DMSS App Setup & Support Manhattan | https://gamma.app/docs/6qpqczefdm7lujv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-manhattan
 2026-12-13 | DMSS App Setup & Support Orange County | https://gamma.app/docs/uwt5mmb99r3oxck (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-orange-county
 2026-12-13 | Dahua Camera Installation Westchester County | https://gamma.app/docs/iits5ltngn5ynzs (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-westchester-county
+2026-12-14 | DMSS App Setup & Support Putnam County | https://gamma.app/docs/fcge9hz04c3s465 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-putnam-county
+2026-12-14 | DMSS App Setup & Support Queens | https://gamma.app/docs/tdcayihvhw01yy8 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-queens
+2026-12-14 | DMSS App Setup & Support Rockland County | https://gamma.app/docs/pvrdwnesf8aaiq2 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-rockland-county
+2026-12-14 | DMSS App Setup & Support Ulster County | https://gamma.app/docs/nvwolwsmlf82k8o (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-ulster-county
+2026-12-14 | DMSS App Setup & Support Westchester | https://gamma.app/docs/yawbio6cd9ywwn2 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-westchester-county
