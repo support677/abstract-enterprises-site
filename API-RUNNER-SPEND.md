@@ -310,3 +310,6 @@ UTC time | cost | summary
 2026-12-14T10:26Z | $0.80 | (factory) resource pages: 2 built
 2026-12-14T10:48Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-14T11:05Z | $0.82 | (factory) audit 300 pages (173/3258 pass so far), 1 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); adt-camera-replacement-brooklyn $0.03; security-camera-repair-bensonhurst-brooklyn-ny $0.10; FAIL §15.7 only 10 of 26 body H2s are questions (at least 40% must be the question people ask, endi
+2026-12-14T13:25Z | $0.76 | (factory) resource pages: 2 built
+2026-12-14T13:28Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-14T13:48Z | $0.49 | (factory) audit 300 pages (173/3258 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); FAIL rendered word count 10,844 (required 12,000-25,000); meta description is 169 chars (required 150-160); phone (164) 649-0629 is tel-linked but not approved for bronx (allowed: (646) 490-06
