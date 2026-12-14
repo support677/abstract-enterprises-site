@@ -681,10 +681,12 @@
   "service": "door-buzzer-repair",
   "img": "intercom|buzzer",
   "keywords": "keywords/door-buzzer-repair.md",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "v": 4,
-  "tries": 0
+  "tries": 0,
+  "built": "2026-12-14",
+  "title": "Door Buzzer Repair Cost in NYC 2027: What Fails and What to Budget"
  },
  {
   "kind": "year-ahead",
@@ -695,10 +697,12 @@
   "service": "security-camera-repair",
   "img": "camera|dome|recorder|nvr",
   "keywords": "keywords/security-camera-repair.md",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "v": 4,
-  "tries": 0
+  "tries": 0,
+  "built": "2026-12-14",
+  "title": "Security Camera Repair NYC: Common Failures and Costs in 2027"
  },
  {
   "kind": "year-ahead",
