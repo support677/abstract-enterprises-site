@@ -530,6 +530,19 @@
   "title": "Home Security Statistics 2026: U.S. and New York Burglary Data"
  },
  {
+  "kind": "support",
+  "topic": "How much does alarm monitoring cost in NYC",
+  "slug": "how-much-does-alarm-monitoring-cost-in-nyc",
+  "service": "alarm-installation",
+  "img": "alarm|keypad|panel|2gig|sensor",
+  "keywords": "keywords/support/how-much-does-alarm-monitoring-cost-in-nyc.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
+ },
+ {
   "topic": "Smart lock buyer's guide",
   "slug": "smart-lock-buyer-s-guide",
   "dead": "https://www.safewise.com/resources/smart-lock-buyers-guide/",
