@@ -65,6 +65,19 @@
   "v": 4
  },
  {
+  "kind": "support",
+  "topic": "How to view security cameras on your phone",
+  "slug": "how-to-view-security-cameras-on-your-phone",
+  "service": "security-camera-installation",
+  "img": "nvr|dvr|app|phone|camera",
+  "keywords": "keywords/support/how-to-view-security-cameras-on-your-phone.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
+ },
+ {
   "topic": "Package theft statistics and how to stop porch pirates",
   "slug": "package-theft-statistics-and-how-to-stop-porch-pirates",
   "dead": "https://www.safewise.com/blog/package-theft-report/",
