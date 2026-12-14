@@ -1,0 +1,46 @@
+### Last 30 days - what people are saying about Security Camera Repair (Brooklyn), ranked by engagement
+(pulse v2, pulled 2026-12-14; use for angles, pain points and FAQ questions; never copy wording; cite a thread only by its link)
+
+#### Reddit
+- [975 upvotes · 51 comments] Major update to repaircameras.org - now over 1000 manuals completely free - r/AnalogCommunity (2026-12-03) - "As many of you will be aware, I've been working on publishing as many service and repair manuals as I can find to [https://repaircameras.org](https://repaircameras.org) so that others can use them to keep their cameras alive. The site is completely free and open and has no ads. I" - https://www.reddit.com/r/AnalogCommunity/comments/1ybumgd/major_update_to_repaircamerasorg_now_over_1000/
+- [298 upvotes · 91 comments] My security camera in my room disconnects from the network every day almost at the same time . I am starting to suspect that my landlord is going in to my room. But I don’t know why . - r/homesecurity (2026-11-15) - https://www.reddit.com/r/homesecurity/comments/1xx87a2/my_security_camera_in_my_room_disconnects_from/
+- [0 upvotes · 214 comments] my neighbor installed a security camera that points directly at my front door. do i have the right to ask them to move it? - r/allthequestions (2026-12-07) - "they said it's because of "package thieves" in the area but the angle is literally just my front porch and walkway. i feel like i'm being watched every time i come home or have guests. i know they have a right to secure their property but this feels like a massive invasion of pri" - https://www.reddit.com/r/allthequestions/comments/1yezonr/my_neighbor_installed_a_security_camera_that/
+- [32 upvotes · 85 comments] Rusting on stainless steel security camera mount - r/metalworking (2026-12-06) - "Hi everyone. I helped installing some outdoor cameras arms for a relative of mine in Florida using parts that I can find on Amazon. The main silverish arm of this contraption and the bolts are stainless steel according to the description of the listing. The white vertical plate t" - https://www.reddit.com/r/metalworking/comments/1ydyjch/rusting_on_stainless_steel_security_camera_mount/
+- [93 upvotes · 52 comments] MAINTENANCE STOLE FROM MY APARTMENT - r/Apartmentliving (2026-11-22) - "So, I have been coming here to complain about how I had to buy cameras because I was being constantly harassed nonstop by someone from 11pm-3am. That and one of my neighbors keep being extremely hostile with me, (crashing out constantly in the unit above me) and the cameras got t" - https://www.reddit.com/r/Apartmentliving/comments/1y2uihg/maintenance_stole_from_my_apartment/
+- [42 upvotes · 65 comments] White round figure caught in security camera - r/tamilyapping (2026-12-04) - "My uncle sent this to the family group and said it's something bad. But i don't believe in that and wanted to clarify if something is wrong with the camera. If anyone is familiar with security cameras, help me figure this out. It happened today 2:17 AM. Edit : as everyone said , " - https://www.reddit.com/r/tamilyapping/comments/1ycdypk/white_round_figure_caught_in_security_camera/
+- [3 upvotes · 74 comments] [Landlord US-WA] Tenant demanding security deposit before moving out and threatening legal action - r/Landlord (2026-11-24) - "I have a rental property in Washington State. Shortly after my new tenant moved in, there were several plumbing issues, including a water leak that damaged the kitchen ceiling. I promptly arranged for plumbers, filed a homeowners insurance claim, and started coordinating restorat" - https://www.reddit.com/r/Landlord/comments/1y4lib5/landlord_uswa_tenant_demanding_security_deposit/
+- [31 upvotes · 34 comments] Need some advice regarding personally owned security camera in my room due to incidents with housekeeping and maintenance - r/legal (2026-11-18) - "Hi legaladvice! Location: Washington I am having major issues with a major hotel chain that we are contracted to extended stay by my company. Theres a cleaning staff member that got a wild hair against our company. I have stayed herr last year and she was openly hostile then as w" - https://www.reddit.com/r/legal/comments/1xzex5p/need_some_advice_regarding_personally_owned/
+
+#### YouTube
+- [stats unavailable] HD Button Camera  #viraltech #viral #youtubeshorts #buttoncamera #cctv #viralvideo - Techno Topics (2026-11-25) - "HD Button Camera 11- wireless ip camera. 12- wifi ip camera. 13- how to make spy CCTV camera. top 10 spy camera . night ..." - https://www.youtube.com/watch?v=oRuq8qBGpwk
+- [stats unavailable] 🚨 BANK LEVEL SECURITY!!!! Are you having a tech problem? We accept mail ins! We have a Mail-In Link - Digital Doctor  (2026-11-17) - "BANK LEVEL SECURITY!!!! Are you having a tech problem? We accept mail ins! We have a Mail-In Link that's in our bio and we'll ..." - https://www.youtube.com/watch?v=T--g9pzQNBI
+- [stats unavailable] Real Security Camera Footage Only - RealLensOnly (2026-12-05) - "Sometimes working on a car comes with a few unexpected surprises, and this security camera caught one of the funniest close ..." - https://www.youtube.com/watch?v=5SZgPPdGV9E
+- [stats unavailable] Old CCTV Camera के अंदर क्या निकला 😱 देखकर हो जाओगे हैरान! | CCTV Camera Scrap #shorts - RakeshCV (2026-12-06) - "आज हमने एक पुराने CCTV Camera को खोलकर उसके अंदर की Electronic Circuit Board निकाली!" - https://www.youtube.com/watch?v=RqFSy6d9Tr8
+- [stats unavailable] Smart CCTV Cameras | Solar, 4G &amp; Wireless Security Solutions Balkampet Vista Computers - Hyderabad Activities (2026-11-15) - https://www.youtube.com/watch?v=_DCbU9Vnkx4
+- [stats unavailable] গোপন ক্যামেরা 🔥 Spy Camera Price In Bangladesh 😱 Hidden Camera Price In Bangladesh 2026 | iP Camera - Safwan Bd Vlogs (2026-11-15) - "মাত্র  ১৬ টাকায় গোপন ক্যামেরা Spy Camera Price In bangladesh | Hidden Camera Price In bd ..." - https://www.youtube.com/watch?v=7x_UlIk_uvM
+- [stats unavailable] Goat Simulator 3: Ticket to Dizzyworld - Surveillance Camera - Goat Gear Location - Trophy Tom (2026-11-19) - "Goat Simulator 3: Ticket to Dizzyworld - Surveillance Camera - Goat Gear Location 🖥️ GOAT SIMULATOR 3: TICKET TO ..." - https://www.youtube.com/watch?v=smooNGC8I_Q
+- [stats unavailable] CCTV Camera Installation | Professional Security Camera Setup #shorts #cctv - MN Electric Solution (2026-11-29) - https://www.youtube.com/watch?v=3gFQrFohfjU
+
+#### TikTok
+- EMPTY (nothing on-topic in the last 30 days, or source not connected)
+
+#### X
+- EMPTY (nothing on-topic in the last 30 days, or source not connected)
+
+#### Hacker News
+- [124 points · 17 comments] Show HN: Open-source, real-time object tracking for live video feeds - news.ycombinator.com (2026-11-16) - https://news.ycombinator.com/item?id=50523377
+- [45 points · 13 comments] Claude silently prevents security camera code from describing ethnicity, age - news.ycombinator.com (2026-12-01) - https://news.ycombinator.com/item?id=50710315
+- [4 points · 1 comments] Public Knowledge, FULU Request DMCA Exemption to Jailbreak Home Security Cameras - news.ycombinator.com (2026-12-08) - https://news.ycombinator.com/item?id=50811821
+- [2 points · 0 comments] I got a persistent root shell on a security camera that survives factory resets - news.ycombinator.com (2026-12-13) - https://news.ycombinator.com/item?id=50882099
+- [1 points · 0 comments] Show HN: A dashboard my wife is finally interested in - news.ycombinator.com (2026-11-17) - https://news.ycombinator.com/item?id=50534419
+- [1 points · 0 comments] Show HN: Hidden Safe – The weirdest ways to lock photos on an iPhone - news.ycombinator.com (2026-12-13) - https://news.ycombinator.com/item?id=50880729
+
+#### Polymarket
+- [$279,820 traded] European country agrees to give Ukraine security guarantee by...?  - polymarket.com (2025-12-28) - https://polymarket.com/event/european-country-agrees-to-give-ukraine-security-guarantee-by-june-30
+- [$65,999 traded] U.S. agrees to give Ukraine security guarantee by December 31?  - polymarket.com (2026-05-28) - https://polymarket.com/event/us-agrees-to-give-ukraine-security-guarantee-by-december-31
+- [$8,661 traded] Markwayne Mullin announced out as Secretary of Homeland Security by...? - polymarket.com (2026-11-18) - https://polymarket.com/event/markwayne-mullin-announced-out-as-secretary-of-homeland-security-by
+- [$8,901 traded] Who will join NVIDIA's national security committee? - polymarket.com (2026-11-19) - https://polymarket.com/event/who-will-join-nvidias-national-security-committee
+- [$6,026 traded] Next Brazilian Minister of Justice and Public Security? - polymarket.com (2026-10-30) - https://polymarket.com/event/next-brazilian-minister-of-justice-and-public-security
+- [$6,605 traded] UN Security Council formally recommends a Secretary-General by...? - polymarket.com (2026-12-04) - https://polymarket.com/event/un-security-council-formally-recommends-a-secretary-general-byptptpt
+- [$5,530 traded] Jonathan Powell out as UK National Security Adviser by...? - polymarket.com (2026-10-19) - https://polymarket.com/event/jonathan-powell-out-as-uk-national-security-adviser-by
+- [$1,363 traded] Social Security Insolvent by...?  - polymarket.com (2026-06-10) - https://polymarket.com/event/social-security-insolvent-byptptpt-20260609210543644
