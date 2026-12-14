@@ -2,7 +2,7 @@
 
 ## Anwar's package (Oct 27 2026)
 - PRICE (corrected by Anwar Dec 14 2026): $1,350 installed is the BROOKLYN starting price. Every other area goes up by its area rate, "just like everything else." Area pages never show Brooklyn's $1,350 as their own price.
-- Proposed per-area starting prices (Brooklyn $1,350 + the area's hourly-rate difference x 3 hrs) - PENDING ANWAR'S OK. Until this line says APPROVED, pages outside Brooklyn/Queens state only "from $1,350 in Brooklyn; <area> is priced at our <area> rate - text or call for your exact price," never a number from this table:
+- Per-area starting prices - APPROVED by Anwar Dec 14 2026. Each area page shows its own starting price from this table (hub pages: NYC from $1,350; Long Island from $1,440; Hudson Valley from $1,470):
 
 | Area | Labor rate | Proposed starting price |
 |---|---|---|
