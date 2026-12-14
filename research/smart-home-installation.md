@@ -226,3 +226,222 @@ Sources:
 - https://www.smarthomelongisland.com/installation-services
 - https://www.smarthomelongisland.com/home-automation-installation
 - https://www.abstractenterprisessecuritysystems.com/home-automation-installation-long-island
+
+## Manhattan, Manhattan — /smart-home-installation-manhattan (factory research, 2026-12-14)
+
+- Manhattan service pages describe work in pre-war apartments, co-ops, condos, penthouses, brownstones, and post-war doorman buildings; reported constraints include board approval, alteration agreements, limited conduit access, drilling and noise rules, and restrictions on visible exterior equipment. These are provider claims, not independently verified building-wide rules — https://hello-jarvis.com/home-automation/manhattan
+- A local technology provider says new construction and gut renovations can allow wiring and panelized lighting systems, while existing apartments may require working around limited access and building approvals — https://jetech.co/
+- A Manhattan-focused advice page says new Ethernet, in-wall speaker, or camera wiring may require an alteration agreement, contractor insurance documentation, and sometimes engineer or architect review; it also notes building-specific restrictions on access points, Ethernet runs, and exterior-facing devices. Treat these as general guidance, not a rule for every building — https://kea-home.com/the-smart-home-advice-you-are-reading-was-not-written-for-a-new-york-apartment/
+- A local installer describes post-war buildings with PTAC or through-wall air-conditioning units and strict drilling or exterior-visibility rules; it also notes that radiators may limit thermostat options. These are provider observations, not citywide data — https://hello-jarvis.com/home-automation/manhattan
+- Local providers advertise smart lighting, shades, climate, security, audio/video, Wi-Fi, structured cabling, and centralized control for Manhattan residences — https://matteradesigninc.com/residential-services/home-control-systems/
+- A Manhattan installer lists a published labor rate of $149 per hour for one technician; this is one provider’s rate, not a market average or full-project estimate — https://aguywhocanfixit.com/smart-home-installation-manhattan
+- **HPD violations, 311 complaints, DOB permits, and LPC rules specifically tied to smart-home installation in Manhattan:** EMPTY. The gathered results did not provide relevant city records or official rule citations.
+- **Local news, Reddit threads, Quora questions, Yelp reviews, and business/block-level evidence:** EMPTY. The gathered results did not include verifiable examples.
+- **Google PAA/PASF, AnswerThePublic-style fan-out, Bing, DuckDuckGo, and other platform question results:** EMPTY. The gathered results did not expose those features or results.
+
+### Questions people ask — Smart Home Installation in Manhattan
+
+EMPTY — no real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were present in the gathered results.
+
+### AI Overview — Smart Home Installation in Manhattan
+
+EMPTY — no Google AI Overview text or cited sources were present in the gathered results.
+
+Sources:
+- https://hello-jarvis.com/home-automation/manhattan
+- https://hteny.com/smart-home-installation-in-manhattan
+- https://supergintelligence.com/services/home-it-services
+- https://jetech.co/
+- https://aguywhocanfixit.com/smart-home-installation-manhattan
+- https://www.dtv-installations.com/service/smart-home-automation/
+- https://ocnjdaily.com/news-from-our-partners/nyc-it-tech-review-2026-services-pricing-coverage
+- https://www.smartspacesgroup.com/
+- https://kea-home.com/the-smart-home-advice-you-are-reading-was-not-written-for-a-new-york-apartment/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-manhattan
+- https://matteradesigninc.com/
+- https://matteradesigninc.com/residential-services/
+- https://matteradesigninc.com/residential-services/home-control-systems/
+- https://platinumsoundandvision.com/smart-home-automation-in-manhattan-what-co-op-and-condo-owners-need-to-know/
+- https://www.nycittech.com/smart-home-automation-nyc/
+
+## Brooklyn, Brooklyn — /smart-home-installation-brooklyn (factory research, 2026-12-14)
+
+- Local providers advertise smart-home work involving lighting, automation, Wi-Fi, wiring, audio/video, security, and device setup. These are provider claims, not independent verification of service quality: https://secure360inc.com/services/smart-automation — https://supergintelligence.com/services/home-it-services — https://itgonyc.com/brooklyn/smart-home/
+- One Brooklyn electrical contractor says older NYC homes may lack neutral wires needed for some smart switches and advertises adding them. Verify wiring and code requirements at the property before specifying equipment: https://jetcoelectric.biz/smart-home-wiring-brooklyn
+- A local AV provider advertises Lutron and Savant control systems, wall panels, app control, and voice control, and lists a Brooklyn address: https://www.pse-av.com/services/smart-home-automation
+- A Brooklyn-focused provider describes serving apartments, co-ops, townhouses, and single-family houses. This supports those as locally marketed building types, but does not establish their prevalence: https://lockandtech.com/services/telecommunications/smart-home-automation-installation/
+- Advertised price examples vary substantially by provider and scope: one lists $175–$350 for a single device and $3,500–$12,000 for whole-home automation; another lists $500–$1,500 for basic smart lighting and $5,000–$25,000+ for comprehensive systems. These are vendor estimates, not verified market averages: https://mountingnyc.com/services/smart-home-installation/ — https://selorahomes.com/locations/usa/new-york/kings/brooklyn/
+- A Brooklyn wiring provider advertises $2,000–$6,000 for basic apartment smart-home wiring and $10,000–$25,000 for comprehensive automation; another advertises $25,000–$75,000 for a typical Park Slope or Cobble Hill brownstone system. Treat these as provider-specific estimates, not a standardized local price: https://electrifiedny.com/residential/smart-home-wiring-automation/ — https://www.abstractenterprisessecuritysystems.com/home-automation-installation-brooklyn
+- Search results did not provide verifiable Brooklyn-specific HPD violations, 311 complaints, DOB permit records, or LPC rules relevant to smart-home installation: EMPTY.
+- Search results did not provide verifiable local news reporting or Reddit threads about smart-home installation in Brooklyn: EMPTY.
+- Search results did not provide verifiable Yelp complaints or praise about comparable nearby services: EMPTY.
+- Search results did not establish specific Brooklyn businesses or blocks where demand is concentrated beyond provider service-area and address claims: https://itgonyc.com/brooklyn/smart-home/ — https://experttechusa.com/
+
+### Questions people ask — Smart Home Installation in Brooklyn
+
+- How much does smart home installation cost in Brooklyn? — provider FAQ/search result, not verified Google PAA — https://selorahomes.com/locations/usa/new-york/kings/brooklyn/
+- How much does smart home wiring installation cost in Brooklyn? — provider FAQ/search result, not verified Google PAA — https://electrifiedny.com/residential/smart-home-wiring-automation/
+- Do you do smart home installation in Brooklyn and Manhattan? — provider FAQ, not verified Google PAA — https://www.pse-av.com/services/smart-home-automation
+- Google People Also Ask questions: EMPTY.
+- Google People Also Search For / related searches: EMPTY.
+- AnswerThePublic-style question fan-out: EMPTY.
+- Bing questions and questions not shown by Google: EMPTY.
+- DuckDuckGo questions and questions not shown by Google: EMPTY.
+- Reddit questions: EMPTY.
+- Quora questions: EMPTY.
+- Yelp questions: EMPTY.
+- X questions: EMPTY.
+- YouTube questions: EMPTY.
+- TikTok questions: EMPTY.
+- Hacker News questions: EMPTY.
+- Polymarket questions: EMPTY.
+
+### AI Overview — Smart Home Installation in Brooklyn
+
+- Google AI Overview for “smart home installation Brooklyn”: EMPTY; no AI Overview result or cited source was available in the gathered search results.
+- Google AI Overview for “smart home installation cost Brooklyn”: EMPTY; no AI Overview result or cited source was available in the gathered search results.
+
+Sources:
+- https://selorahomes.com/locations/usa/new-york/kings/brooklyn/
+- https://secure360inc.com/services/smart-automation
+- https://supergintelligence.com/services/home-it-services
+- https://itgonyc.com/brooklyn/smart-home/
+- https://jetcoelectric.biz/smart-home-wiring-brooklyn
+- https://mountingnyc.com/services/smart-home-installation/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-brooklyn
+- https://www.pse-av.com/services/smart-home-automation
+- https://experttechusa.com/
+- https://experttechusa.com/smart-home-automation/
+- https://electrifiedny.com/residential/smart-home-wiring-automation/
+- https://lockandtech.com/services/telecommunications/smart-home-automation-installation/
+- https://www.thumbtack.com/ny/brooklyn/home-automation
+- https://www.thumbtack.com/ny/brooklyn/smart-home-installation-and-repair
+- https://www.homeadvisor.com/tloc/Brooklyn-NY/Home-Automation-System-Install-or-Service/
+
+## Bronx, Bronx — /smart-home-installation-bronx (factory research, 2026-12-14)
+
+- A Bronx-area installer describes smart-home projects for Riverdale Tudor homes, Fieldston, Country Club waterfront homes, Grand Concourse Art Deco co-ops, and City Island bungalows; its listed systems include Lutron HomeWorks, Control4, Crestron, and Savant. — https://www.abstractenterprisessecuritysystems.com/home-automation-installation-bronx
+- An NYC installer says older-building retrofits may encounter plaster walls, switch boxes without neutral wires, and overloaded circuits; it advertises no-neutral smart dimmers as one retrofit option. This is a provider’s description, not independently verified data about Bronx buildings. — https://mountingnyc.com/services/smart-home-installation/
+- A Bronx low-voltage contractor says older apartment buildings may lack a vertical pathway for structured cabling, requiring use of an existing chase, an approved new penetration, or an exterior route. — https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-bronx
+- A Bronx UniFi installer describes work on apartment buildings, homes, and businesses, including intercoms, cameras, access control, networks, and Wi-Fi; it says existing intercom wiring is surveyed and the old system kept working until the replacement is tested. — https://senecasecurity.com/unifi/bronx/
+- A Bronx AV provider lists residential and commercial AV, smart-home automation, lighting, motorized shades, audio, security, and home-theater installation. — https://www.pse-av.com/service-areas/audio-visual-installation-bronx
+- HelloTech lists Bronx smart-device setup for doorbells, plugs, locks, alarms, switches, hubs, lights, thermostats, and cameras. — https://www.hellotech.com/us/ny/bronx
+- A Bronx electrical-services provider describes work in brownstones, high-rise apartments, and retail spaces, including wiring and panel upgrades and smart lighting. — https://highqualityelectricny.com/electrical-services-the-bronx/
+- A Bronx-based home-automation listing describes home automation and home-theater services and includes customer review excerpts praising service and workmanship; the listing is not an independent verification of those reviews. — https://www.mapquest.com/us/new-york/primo-home-automations-369367332
+- **HPD violations, 311 complaints, DOB permits, and LPC rules specifically bearing on Bronx smart-home installation:** EMPTY — no relevant city records or rules were found in the gathered results.
+- **Local news, Reddit threads, Google/Bing/DuckDuckGo question results, AnswerThePublic-style results, Quora, Yelp, and AI Overview claims:** EMPTY — no verifiable results for these were present in the gathered material.
+
+### Questions people ask — Smart Home Installation in Bronx
+
+- EMPTY — no real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured in the gathered results.
+
+### AI Overview — Smart Home Installation in Bronx
+
+- EMPTY — no Google AI Overview result or cited source was captured.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-bronx
+- https://mountingnyc.com/services/smart-home-installation/
+- https://www.pse-av.com/service-areas/audio-visual-installation-bronx
+- https://www.hellotech.com/us/ny/bronx
+- https://www.mapquest.com/us/new-york/prowizard-av-425035124
+- https://gradeatech.us/smart-home-automation
+- https://www.abstractenterprisessecuritysystems.com/about-us
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-nassau-county
+- https://senecasecurity.com/unifi/bronx/
+- https://matthfred.com/services/smart-home-installation-nyc
+- https://highqualityelectricny.com/electrical-services-the-bronx/
+- https://www.abstractenterprisessecuritysystems.com/
+- https://www.mapquest.com/us/new-york/primo-home-automations-369367332
+- https://www.thumbtack.com/ny/new-rochelle/home-automation/rns-home-media-llc/service/532219735910989825
+- https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-bronx
+
+## Queens, Queens — /smart-home-installation-queens (factory research, 2026-12-14)
+
+- Local installers advertise smart-home work in Queens spanning lighting control, networking, audio/video, security, motorized shades, and automation. These are service-provider claims, not independent verification of licensing or quality — https://cavegroupllc.com/new-york/queens
+- A Queens Village electronics company advertises smart-home integration and access-control services at 218-10 Hillside Ave — https://www.3aservices.net/smart-home
+- A Queens-based provider advertises whole-home Wi-Fi, wiring, audio, and automation, and says it serves Queens — https://supergintelligence.com/services/home-it-services
+- A Queens service page names LIC waterfront condos, Jackson Heights garden co-ops, Astoria two-families, Forest Hills Gardens, Douglaston, and Bayside as areas/building contexts it serves. This is a provider’s marketing description, not a verified inventory of building types — https://www.abstractenterprisessecuritysystems.com/home-automation-installation-queens
+- A NYC installer describes pre-war apartments and brownstones as demanding smart-wiring jobs and says co-op work may require board approval — https://mp-electricnyc.com/services/smart-home-wiring/
+- A Savant installer says it assesses walls, wiring, electrical panels, networks, and building rules for NYC apartment and co-op projects — https://nexavt.com/savant/
+- A Queens-serving AV provider advertises home theaters, sound systems, lighting control, shades, security, and commercial AV — https://www.pse-av.com/service-areas/audio-visual-installation-queens
+- A local provider lists smart lighting, thermostats, cameras, video doorbells, locks, hubs, and automation controllers among its offerings — https://nyenergyproject.com/smart-home/
+- Advertised project-cost estimates conflict substantially: one Queens page gives $500–$1,500 for basic lighting and $5,000–$25,000+ for comprehensive systems; another gives $15,000–$25,000 for a basic integrated installation and $50,000–$150,000+ for whole-home automation. These are vendor estimates, not independently verified local averages — https://selorahomes.com/locations/usa/new-york/queens/queens/ — https://www.nycittech.com/home-automation-installation-queens-ny/
+- A NYC electrical contractor advertises smart-home wiring from $2,000 and describes its work as designed for no-neutral pre-war wiring; this is a starting price and provider claim, not a Queens-wide price benchmark — https://mp-electricnyc.com/services/
+- **HPD violations, 311 complaints, DOB permits, and LPC rules relevant to smart-home installation:** EMPTY. No supporting city-data or agency source was found in the gathered results.
+- **Local news, Reddit threads, Quora questions, Yelp complaints/praise, and business/block-specific evidence:** EMPTY. No supporting results were found in the gathered results.
+- **Google PAA/PASF, AnswerThePublic, Bing, DuckDuckGo, and Google AI Overview results:** EMPTY. The gathered results do not establish what these features displayed.
+
+### Questions people ask — Smart Home Installation in Queens
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — Smart Home Installation in Queens
+
+- EMPTY — no Google AI Overview result or cited source was captured for “smart home installation Queens” or “smart home installation cost Queens.”
+
+Sources:
+- https://supergintelligence.com/services/home-it-services
+- https://www.3aservices.net/smart-home
+- https://cavegroupllc.com/new-york/queens
+- https://selorahomes.com/locations/usa/new-york/queens/queens/
+- https://nyenergyproject.com/smart-home/
+- https://mp-electricnyc.com/services/smart-home-wiring/
+- https://nexavt.com/savant/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-queens
+- https://cavegroupllc.com/new-york
+- https://www.nycittech.com/home-automation-installation-queens-ny/
+- https://davenelectric.com/smart-home-wiring-automation/
+- https://www.pse-av.com/service-areas/audio-visual-installation-queens
+- https://nexavt.com/home-automation/
+- https://www.adt.com/local/ny/longislandcity
+- https://mp-electricnyc.com/services/
+
+## Westchester, Westchester — /smart-home-installation-westchester-county (factory research, 2026-12-14)
+
+- Westchester-area providers advertise smart-home work spanning lighting, shades, audio/video, Wi‑Fi, security, and home automation; these are provider descriptions, not independent verification of service quality. — https://www.westchesterav.com/services/smart-home-control
+- A Valhalla-based installer advertises network cabling, Wi‑Fi, AV, security, and smart-home installation across Westchester County. — https://datawiresolutions.com/
+- One local installer describes retrofit work using existing in-wall wiring and pre-wiring during new construction, additions, or full renovations. — https://datawiresolutions.com/services/smart-home-automation
+- A Westchester-area handyman advertises video-doorbell installation, including transformer wiring, and smart-lock installation. — https://www.herehandyman.com/smart-home-installation
+- Local provider pages also advertise whole-home audio, home theater, lighting control, motorized shades, and networking. — https://www.westchesterav.com/
+- EMPTY — No verified city-level HPD violations, 311 complaints, DOB permits, or LPC rules relevant to smart-home installation were found in the gathered results.
+- EMPTY — No verified local news articles, Reddit threads, Quora questions, or Yelp reviews about smart-home installation in Westchester were found in the gathered results.
+- EMPTY — No verified Google, Bing, or DuckDuckGo PAA/PASF/related-search results or AnswerThePublic-style results were captured.
+- EMPTY — No verified business- or block-specific installation conditions were found beyond the provider service-area descriptions above.
+
+### Questions people ask — Smart Home Installation in Westchester
+
+EMPTY — No real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured in the available search results.
+
+### AI Overview — Smart Home Installation in Westchester
+
+EMPTY — No Google AI Overview was captured for “smart home installation Westchester” or “smart home installation cost Westchester.”
+
+Sources:
+- https://www.herehandyman.com/smart-home-installation
+- https://www.westchesterav.com/services/smart-home-control
+- https://datawiresolutions.com/
+- https://jlintegration.com/
+- https://www.smartnyhome.com/
+- https://elevatedintegration.com/locations/westchester
+- https://www.homsqr.com/electrical-and-generator/smart-home-installations/
+- https://dbd-electronics.com/
+- https://www.roloelectronics.com/services
+- https://datawiresolutions.com/services/smart-home-automation
+- https://www.westchesterav.com/
+- https://premieravdesigns.com/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-westchester-county
+- https://www.hvhomemedia.com/smart-home-services-rockland-westchester-ny
+- https://www.westchesterav.com/locations/rye
