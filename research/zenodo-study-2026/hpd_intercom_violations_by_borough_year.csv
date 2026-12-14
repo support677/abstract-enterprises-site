@@ -1,0 +1,36 @@
+borough,year,violations
+Bronx,2020,696
+Bronx,2021,860
+Bronx,2022,1180
+Bronx,2023,1260
+Bronx,2024,1829
+Bronx,2025,1619
+Bronx,2026,1966
+Brooklyn,2020,911
+Brooklyn,2021,1071
+Brooklyn,2022,896
+Brooklyn,2023,922
+Brooklyn,2024,1044
+Brooklyn,2025,1116
+Brooklyn,2026,1317
+Manhattan,2020,518
+Manhattan,2021,767
+Manhattan,2022,752
+Manhattan,2023,795
+Manhattan,2024,983
+Manhattan,2025,991
+Manhattan,2026,1336
+Queens,2020,145
+Queens,2021,221
+Queens,2022,218
+Queens,2023,244
+Queens,2024,397
+Queens,2025,340
+Queens,2026,420
+Staten Island,2020,7
+Staten Island,2021,12
+Staten Island,2022,15
+Staten Island,2023,37
+Staten Island,2024,24
+Staten Island,2025,24
+Staten Island,2026,42

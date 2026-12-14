@@ -1,0 +1,3 @@
+HPD: https://data.cityofnewyork.us/resource/wvxf-dwi5.json?$select=boroid, date_extract_y(inspectiondate) as y, class, count(*) as n&$where=upper(novdescription) like '%INTERCOM%' AND inspectiondate >= '2020-01-01'&$group=boroid, y, class
+311: https://data.cityofnewyork.us/resource/erm2-nwe9.json?$select=borough, date_extract_y(created_date) as y, count(*) as n&$where=descriptor = 'BELL/BUZZER/INTERCOM' AND created_date >= '2020-01-01'&$group=borough, y
+311 ZIPs: same filter, created_date in 2025, $group=incident_zip, borough, $order=n DESC, $limit=25

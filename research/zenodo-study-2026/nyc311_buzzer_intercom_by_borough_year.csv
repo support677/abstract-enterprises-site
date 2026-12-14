@@ -1,0 +1,36 @@
+borough,year,requests
+Bronx,2020,1377
+Bronx,2021,2175
+Bronx,2022,2449
+Bronx,2023,2791
+Bronx,2024,3339
+Bronx,2025,3364
+Bronx,2026,3354
+Brooklyn,2020,1418
+Brooklyn,2021,2064
+Brooklyn,2022,2090
+Brooklyn,2023,2662
+Brooklyn,2024,2541
+Brooklyn,2025,2645
+Brooklyn,2026,3087
+Manhattan,2020,1295
+Manhattan,2021,2009
+Manhattan,2022,2316
+Manhattan,2023,2253
+Manhattan,2024,2621
+Manhattan,2025,2761
+Manhattan,2026,3401
+Queens,2020,384
+Queens,2021,650
+Queens,2022,680
+Queens,2023,743
+Queens,2024,1034
+Queens,2025,825
+Queens,2026,997
+Staten Island,2020,39
+Staten Island,2021,95
+Staten Island,2022,85
+Staten Island,2023,91
+Staten Island,2024,99
+Staten Island,2025,86
+Staten Island,2026,74
