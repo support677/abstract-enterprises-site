@@ -13,6 +13,19 @@
   "v": 4
  },
  {
+  "kind": "support",
+  "topic": "How long do security cameras record (DVR and NVR storage)",
+  "slug": "how-long-do-security-cameras-record",
+  "service": "security-camera-installation",
+  "img": "nvr|dvr|recorder|camera",
+  "keywords": "keywords/support/how-long-do-security-cameras-record.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
+ },
+ {
   "topic": "Package theft statistics and how to stop porch pirates",
   "slug": "package-theft-statistics-and-how-to-stop-porch-pirates",
   "dead": "https://www.safewise.com/blog/package-theft-report/",
