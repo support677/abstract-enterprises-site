@@ -143,6 +143,19 @@
   "v": 4
  },
  {
+  "kind": "support",
+  "topic": "Akuvox vs Aiphone vs ButterflyMX vs DoorBird for apartment buildings",
+  "slug": "akuvox-vs-aiphone-vs-butterflymx-vs-doorbird-for-apartment-buildings",
+  "service": "intercom-installation",
+  "img": "intercom|akuvox|aiphone|butterflymx|doorbird",
+  "keywords": "keywords/support/akuvox-vs-aiphone-vs-butterflymx-vs-doorbird-for-apartment-buildings.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
+ },
+ {
   "topic": "Package theft statistics and how to stop porch pirates",
   "slug": "package-theft-statistics-and-how-to-stop-porch-pirates",
   "dead": "https://www.safewise.com/blog/package-theft-report/",
