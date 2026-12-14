@@ -52,6 +52,19 @@
   "v": 4
  },
  {
+  "kind": "support",
+  "topic": "Are doorbell and hallway security cameras legal in NYC?",
+  "slug": "are-doorbell-and-hallway-security-cameras-legal-in-nyc",
+  "service": "doorbell-camera-installation",
+  "img": "doorbell|camera|dome",
+  "keywords": "keywords/support/are-doorbell-and-hallway-security-cameras-legal-in-nyc.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
+ },
+ {
   "topic": "Package theft statistics and how to stop porch pirates",
   "slug": "package-theft-statistics-and-how-to-stop-porch-pirates",
   "dead": "https://www.safewise.com/blog/package-theft-report/",
