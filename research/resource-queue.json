@@ -26,6 +26,19 @@
   "v": 4
  },
  {
+  "kind": "support",
+  "topic": "Wired vs wireless security cameras for NYC buildings",
+  "slug": "wired-vs-wireless-security-cameras-for-nyc-buildings",
+  "service": "security-camera-installation",
+  "img": "camera|dome|bullet|turret|cable|poe",
+  "keywords": "keywords/support/wired-vs-wireless-security-cameras-for-nyc-buildings.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
+ },
+ {
   "topic": "Package theft statistics and how to stop porch pirates",
   "slug": "package-theft-statistics-and-how-to-stop-porch-pirates",
   "dead": "https://www.safewise.com/blog/package-theft-report/",
