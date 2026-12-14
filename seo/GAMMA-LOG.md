@@ -422,3 +422,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-13 | Dahua Camera Installation Staten Island | https://gamma.app/docs/ezz9gflrx5ks04m (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-staten-island
 2026-12-13 | Dahua Camera Installation Suffolk County NY | https://gamma.app/docs/szir978m6bh1oy9 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-suffolk-county
 2026-12-13 | Dahua Camera Installation Ulster County NY | https://gamma.app/docs/49abn6e9teuo4wh (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-ulster-county
+2026-12-13 | DMSS App Setup & Support Bronx | https://gamma.app/docs/746dwzoamg6vq5s (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-bronx
+2026-12-13 | DMSS App Setup & Support Brooklyn | https://gamma.app/docs/dlqx4fe9u7hyy1s (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-brooklyn
+2026-12-13 | DMSS App Setup & Support Dutchess County | https://gamma.app/docs/1fp5khru19qqact (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-dutchess-county
+2026-12-13 | DMSS App Setup & Support Manhattan | https://gamma.app/docs/6qpqczefdm7lujv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-manhattan
+2026-12-13 | DMSS App Setup & Support Orange County | https://gamma.app/docs/uwt5mmb99r3oxck (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-orange-county
