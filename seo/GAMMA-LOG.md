@@ -427,3 +427,4 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-13 | DMSS App Setup & Support Dutchess County | https://gamma.app/docs/1fp5khru19qqact (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-dutchess-county
 2026-12-13 | DMSS App Setup & Support Manhattan | https://gamma.app/docs/6qpqczefdm7lujv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-manhattan
 2026-12-13 | DMSS App Setup & Support Orange County | https://gamma.app/docs/uwt5mmb99r3oxck (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-orange-county
+2026-12-13 | Dahua Camera Installation Westchester County | https://gamma.app/docs/iits5ltngn5ynzs (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-westchester-county
