@@ -19,7 +19,7 @@ TODO | mag-lock-installation-dutchess-county | Mag Lock Installation | Dutchess 
 TODO | mag-lock-installation-ulster-county | Mag Lock Installation | Ulster | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | mag-lock-installation-sullivan-county | Mag Lock Installation | Sullivan | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 # Anwar Dec 12 2026: sent the smart home photos - build the smart home installation hubs, boroughs and counties next
-BUILDING 2026-12-14T10:48Z factory | smart-home-installation-nyc | Smart Home Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | smart-home-installation-nyc | Smart Home Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | smart-home-installation-long-island | Smart Home Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | smart-home-installation-hudson-valley | Smart Home Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | smart-home-installation-manhattan | Smart Home Installation | Manhattan | up /smart-home-installation-nyc | (929) 560-0737 | GBP Bronx
@@ -615,7 +615,7 @@ LIVE | security-camera-repair-bay-ridge-brooklyn-ny | Security Camera Repair | B
 LIVE | security-camera-repair-bedford-stuyvesant-brooklyn-ny | Security Camera Repair | Bedford-Stuyvesant, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-bensonhurst-brooklyn-ny | Security Camera Repair | Bensonhurst, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-bergen-beach-brooklyn-ny | Security Camera Repair | Bergen Beach, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-14T10:48Z factory REBUILD | security-camera-repair-beverley-square-brooklyn-ny | Security Camera Repair | Beverley Square, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+LIVE | security-camera-repair-beverley-square-brooklyn-ny | Security Camera Repair | Beverley Square, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-boerum-hill-brooklyn-ny | Security Camera Repair | Boerum Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-borough-park-brooklyn-ny | Security Camera Repair | Borough Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-14T10:48Z factory REBUILD | security-camera-repair-brighton-beach-brooklyn-ny | Security Camera Repair | Brighton Beach, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
