@@ -4081,3 +4081,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-14 | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-brooklyn | QUEUED
 2026-12-14 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bensonhurst-brooklyn-ny | QUEUED
 2026-12-14 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-beverley-square-brooklyn-ny | QUEUED
+2026-12-14 | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-brooklyn | QUEUED

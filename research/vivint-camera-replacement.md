@@ -35,3 +35,50 @@ Sources:
 - https://www.vivint.com/packages/security-cameras
 - https://www.vivint.com/resources/article/how-much-does-alarm-monitoring-cost
 - https://www.safewise.com/how-much-does-vivint-cost/
+
+## Brooklyn, Brooklyn — /vivint-camera-replacement-brooklyn (factory research, 2026-12-14)
+
+- NYC Landmarks Preservation Commission guidance says staff can approve security cameras on small residential or commercial buildings, generally limiting installations to two cameras per 25 feet of street frontage. Its guide also addresses visible-facade installations and conduit exposure. https://www.nyc.gov/assets/lpc/downloads/pdf/LPC-Permit-Guidebook.pdf
+- LPC guidance says in-kind replacement of existing security cameras is excepted from some proposed-installation drawings; work requiring a Department of Buildings permit may still require DOB filing drawings. https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- A Brooklyn camera-repair business says it does not service Vivint hardware while it is under contract; its page gives general single-camera replacement pricing of $250–$600, but that is not a verified Vivint replacement quote. https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- A NYC camera-repair page likewise says it does not service Vivint cameras while under contract and lists general single-camera replacement pricing of $250–$600. https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- A search result for a Vivint-related New York service page says Vivint cameras are compatible with Vivint equipment; this is a third-party source, not Vivint’s official documentation. https://www.vivintsource.com/service-areas/ny
+- Search results did not establish Brooklyn-specific building types, entry or wiring conditions, HPD violations, 311 complaints, DOB permits, local news, Reddit discussions, or neighborhood businesses/blocks specifically relevant to Vivint camera replacement. EMPTY
+- Google People Also Ask, People Also Search For, AnswerThePublic, Bing, DuckDuckGo, Quora, Yelp, and social-platform results were not available in the gathered search results. EMPTY
+
+### Questions people ask — Vivint Camera Replacement in Brooklyn
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — Vivint Camera Replacement in Brooklyn
+
+- EMPTY — No Google AI Overview claims or cited sources were present in the gathered results.
+
+Sources:
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPC-Permit-Guidebook.pdf
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-long-island-ny
+- https://www.abstractenterprisessecuritysystems.com/install-your-own-camera-system
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-nyc
+- https://www.vivintsource.com/service-areas/ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.safehome.org/security-systems/new-york/new-york/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.abstractenterprisessecuritysystems.com/alarm-com-camera-installation-nyc

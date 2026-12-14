@@ -150,7 +150,7 @@ TODO | adt-camera-replacement-dutchess-county | ADT Camera Replacement | Dutches
 TODO | adt-camera-replacement-ulster-county | ADT Camera Replacement | Ulster | up /adt-camera-replacement-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | adt-camera-replacement-sullivan-county | ADT Camera Replacement | Sullivan | up /adt-camera-replacement-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | vivint-camera-replacement-manhattan | Vivint Camera Replacement | Manhattan | up /vivint-camera-replacement-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-14T10:48Z factory | vivint-camera-replacement-brooklyn | Vivint Camera Replacement | Brooklyn | up /vivint-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | vivint-camera-replacement-brooklyn | Vivint Camera Replacement | Brooklyn | up /vivint-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | vivint-camera-replacement-queens | Vivint Camera Replacement | Queens | up /vivint-camera-replacement-nyc | (347) 434-6392 | GBP Bronx
 TODO | vivint-camera-replacement-bronx | Vivint Camera Replacement | Bronx | up /vivint-camera-replacement-nyc | (646) 490-0629 | GBP Bronx
 TODO | vivint-camera-replacement-staten-island | Vivint Camera Replacement | Staten Island | up /vivint-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
