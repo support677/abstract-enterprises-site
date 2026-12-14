@@ -866,6 +866,11 @@ def check(root, slug, registration=True, stats=False, ai_search=True):
     text = visible_text(page)
     words = count_words(text)
 
+    # Dec 14 2026: 23 live pages showed a raw "{area}" template placeholder (Anwar OK'd the fix) - never again.
+    leftover = sorted(set(re.findall(r"\{(?:area|nbhd|neighborhood|borough|service|city|county|slug|phone)\}", raw)))
+    if leftover:
+        fail(f"unfilled template placeholder(s) {', '.join(leftover)} - write the real name")
+
     # --- length, title, meta, headings, structure
     if not WORDS_MIN <= words <= WORDS_MAX:
         fail(f"rendered word count {words:,} (required {WORDS_MIN:,}-{WORDS_MAX:,})")
