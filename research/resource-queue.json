@@ -598,5 +598,18 @@
   "added": "2026-12-14",
   "tries": 0,
   "v": 4
+ },
+ {
+  "kind": "support",
+  "topic": "Key fob vs keypad vs phone access for apartment buildings",
+  "slug": "key-fob-vs-keypad-vs-phone-access-for-apartment-buildings",
+  "service": "access-control-installation",
+  "img": "fob|keypad|reader|access|akuvox",
+  "keywords": "keywords/support/key-fob-vs-keypad-vs-phone-access-for-apartment-buildings.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
  }
 ]
