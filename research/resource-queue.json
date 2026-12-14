@@ -585,5 +585,18 @@
   "v": 4,
   "built": "2026-12-13",
   "title": "Smart Lock Buyer's Guide 2026: What to Check Before You Buy"
+ },
+ {
+  "kind": "support",
+  "topic": "Mag lock vs electric strike for NYC storefronts and offices",
+  "slug": "mag-lock-vs-electric-strike-for-nyc-storefronts-and-offices",
+  "service": "intercom-installation",
+  "img": "mag|maglock|strike|lock|door",
+  "keywords": "keywords/support/mag-lock-vs-electric-strike-for-nyc-storefronts-and-offices.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
  }
 ]
