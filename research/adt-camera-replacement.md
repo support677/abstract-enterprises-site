@@ -107,3 +107,43 @@ Sources:
 - https://www.yelp.com/biz/adt-security-services-new-york-33
 - https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-brooklyn
 - https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-nyc
+
+## Queens, Queens — /adt-camera-replacement-queens (factory research, 2026-12-14)
+
+- Search results surfaced a Queens camera-repair page advertising single-camera replacement at $250–$600 and replacement with reconfiguration at $300–$700. These are that provider’s advertised prices, not independently verified market rates: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- A Queens installer page says older-building work may involve masonry anchors, routing cable through interior walls, and concealing exterior runs; this is a provider’s description, not independently verified building or code guidance: https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens
+- A Queens commercial-camera page describes diagnosing existing systems and checking whether configuration, firmware, or component repair can avoid replacement: https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-queens
+- A Queens residential-camera page discusses service for existing systems and compares local installation with ADT and other providers: https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-queens
+- A Queens service listing includes SafeStreets as an ADT authorized provider and lists surveillance-camera installation or repair providers serving Queens: https://www.homeadvisor.com/tloc/Queens-NY/Surveillance-Cameras-Install-or-Repair/
+- A Queens security-systems provider describes CCTV installation and integration with existing systems: https://adrny.com/locations/queens-security-systems/
+- NYC311 lists a Community Camera Sharing Program for business owners to register cameras for NYPD emergency video sharing. The result does not establish that this applies to a particular ADT replacement job: https://portal.311.nyc.gov/kacategory/?id=311-68
+- NYC311’s general reporting page includes building-conversion and occupancy complaints and a DCAS building-security complaint category; it does not provide Queens-specific camera complaints or replacement data: https://portal.311.nyc.gov/report-problems/
+- **EMPTY** — No verified Queens-specific HPD violations, 311 camera complaints, DOB permits, or LPC rules bearing on ADT camera replacement were found in the available search results.
+- **EMPTY** — No verified local news reports, Reddit threads, Quora questions, Yelp reviews, or block- or business-specific findings about ADT camera replacement in Queens were found in the available search results.
+- **EMPTY** — Google People Also Ask, People Also Search For/related searches, AnswerThePublic-style results, Bing questions, DuckDuckGo questions, and other platform question results were not available in the gathered results. No questions are listed below rather than inventing them.
+- **EMPTY** — No Google AI Overview text or cited sources for either requested query were available in the gathered results.
+
+### Questions people ask — ADT Camera Replacement in Queens
+
+- **EMPTY** — No real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured in the available search results.
+
+### AI Overview — ADT Camera Replacement in Queens
+
+- **EMPTY** — No AI Overview appeared in the available search results for “adt camera replacement Queens” or “adt camera replacement cost Queens.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- https://www.homeadvisor.com/tloc/Queens-NY/Surveillance-Cameras-Install-or-Repair/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens
+- https://portal.311.nyc.gov/report-problems/
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-queens
+- https://portal.311.nyc.gov/kacategory/?id=311-68
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-long-island-ny
+- https://adrny.com/locations/queens-security-systems/
+- https://www.roloelectronics.com/queens-ny-security-cameras
+- https://www.thumbtack.com/ny/queens/security-camera-install
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
