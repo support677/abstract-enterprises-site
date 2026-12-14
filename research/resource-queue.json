@@ -611,5 +611,18 @@
   "added": "2026-12-14",
   "tries": 0,
   "v": 4
+ },
+ {
+  "kind": "support",
+  "topic": "Can you mount a TV on brick or plaster walls in NYC?",
+  "slug": "can-you-mount-a-tv-on-brick-or-plaster-walls-in-nyc",
+  "service": "tv-installation",
+  "img": "tv|mount|television",
+  "keywords": "keywords/support/can-you-mount-a-tv-on-brick-or-plaster-walls-in-nyc.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
  }
 ]
