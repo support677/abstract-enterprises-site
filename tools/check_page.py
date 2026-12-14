@@ -768,8 +768,7 @@ def check_ai_search(root, slug, silo, area, kind, page, nodes, local, text, path
                 fail("Service schema: no offers (Offer with the area's starting price)")
             elif price and price not in got:
                 fail(f"Service schema: offers price {got or 'missing'} must be the starting price {money(price)} from {source}")
-            elif not any(str(o.get("priceCurrency", (o.get("priceSpecification") or {}).get("priceCurrency", ""))) == "USD"
-                         for o in offers if isinstance(o, dict)):
+            elif not any(cur == "USD" for cur in _currencies(offers)):
                 fail("Service schema: offers needs priceCurrency USD")
         elif any("price" in json.dumps(o) for o in offers):
             fail("Service schema: offers carries a price on a no-price (fire alarm) page - Hard Rule 13")
@@ -850,6 +849,21 @@ def check_ai_search(root, slug, silo, area, kind, page, nodes, local, text, path
                 n = int(x.replace(",", ""))
                 if n < price:
                     fail(f"price {money(n)} is below the starting price {money(price)} on {source} - prices must match the price page")
+
+
+def _currencies(offers):
+    """Every priceCurrency on the offers, wherever it sits. Dec 14 2026: price pages carry priceSpecification as a
+    LIST (one per tier) and the old dict-only lookup crashed the checker on all 16 repair price pages."""
+    out = []
+    for o in offers:
+        if not isinstance(o, dict):
+            continue
+        out.append(str(o.get("priceCurrency", "")))
+        specs = o.get("priceSpecification")
+        for sp in (specs if isinstance(specs, list) else [specs]):
+            if isinstance(sp, dict):
+                out.append(str(sp.get("priceCurrency", "")))
+    return out
 
 
 def check(root, slug, registration=True, stats=False, ai_search=True):
