@@ -453,3 +453,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-14 | DVR Upgrade Manhattan | https://gamma.app/docs/o13i7wd5r7rdpi3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-manhattan
 2026-12-14 | DVR Upgrade Nassau County NY | https://gamma.app/docs/xeqa79myf1yp4ae (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-nassau-county
 2026-12-14 | DVR Upgrade Queens NY | https://gamma.app/docs/clh07u7lgww8tv4 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-queens
+2026-12-14 | DVR Upgrade Staten Island NY | https://gamma.app/docs/nil9ttv5eipqeyg (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-staten-island
+2026-12-14 | DVR Upgrade Suffolk County | https://gamma.app/docs/0rpeyve8wbtrz3v (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-suffolk-county
+2026-12-14 | Floodlight Camera Installation Bronx | https://gamma.app/docs/q49ers5o5rvchfs (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-bronx
+2026-12-14 | Floodlight Camera Installation Brooklyn NY | https://gamma.app/docs/0bqce264owmvfv3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-brooklyn
+2026-12-14 | Floodlight Camera Installation Dutchess County | https://gamma.app/docs/ghw605850qd2pgf (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-dutchess-county
