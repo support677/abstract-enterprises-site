@@ -1,5 +1,18 @@
 [
  {
+  "kind": "support",
+  "topic": "How much does security camera installation cost in NYC",
+  "slug": "how-much-does-security-camera-installation-cost-in-nyc",
+  "service": "security-camera-installation",
+  "img": "camera|dome|bullet|turret",
+  "keywords": "keywords/support/how-much-does-security-camera-installation-cost-in-nyc.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
+ },
+ {
   "topic": "Package theft statistics and how to stop porch pirates",
   "slug": "package-theft-statistics-and-how-to-stop-porch-pirates",
   "dead": "https://www.safewise.com/blog/package-theft-report/",
