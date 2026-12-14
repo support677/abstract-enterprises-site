@@ -152,3 +152,77 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/home-automation-installation-westchester-county
 - https://www.abstractenterprisessecuritysystems.com/home-automation-putnam-county
 - https://www.adt.com/local/ny/elmsford
+
+## Nassau, Nassau — /smart-home-installation-nassau-county (factory research, 2026-12-14)
+
+- Nassau County providers advertise smart-home work spanning lighting, Wi-Fi, audio, home theater, security, shades, and automation; these are provider service claims, not independent verification of installation quality. — https://www.smarthomelongisland.com/
+- Cesar & Sons says it serves Nassau and Suffolk County and lists Nassau communities including Brookville, Old Westbury, and Sands Point. — https://cesarssons.com/
+- Home Technology Experts describes Nassau projects across estates, waterfront properties, village homes, new construction, and renovated interiors. — https://hteny.com/nassau-county-smart-home
+- Premier Electric says installation cost depends on device count, wiring complexity, and the desired level of automation; it does not provide a Nassau-specific price in the search result. — https://www.premierelectricny.com/smart-home-systems
+- Haines Electric advertises smart-device installation and says it serves Nassau County homes and businesses. — https://ehhaineselectric.com/nassau-county-electrical-services/smart-home-device-installation/
+- James Tech Electric advertises Lutron and smart-home solutions, including work associated with new construction and renovations. — https://www.jamestechelectric.com/lutron-smart-homes
+- Yelp search result: Brookhill Smart Home, Audio, TV Installation & Security in Oceanside showed a 5.0 rating from one review and listed automation, home theater, multi-room audio, shades, TV installation, and security. The result does not expose the review text, so no specific praise or complaint can be reported. — https://www.yelp.com/biz/brookhill-tech-designs-oceanside
+- EMPTY — No verified HPD violations, 311 complaints, DOB permits, LPC rules, local news reports, or relevant Reddit threads were found in the available search results.
+- EMPTY — No Google PAA/PASF, AnswerThePublic, Bing, DuckDuckGo, Quora, or other platform question results were captured in the available search results.
+
+### Questions people ask — Smart Home Installation in Nassau
+
+- EMPTY — No real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were captured in the available search results.
+
+### AI Overview — Smart Home Installation in Nassau
+
+- EMPTY — No Google AI Overview text or cited sources were captured for “smart home installation Nassau” or “smart home installation cost Nassau.”
+
+Sources:
+- https://cesarssons.com/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-nassau-county
+- https://www.premierelectricny.com/smart-home-systems
+- https://hteny.com/nassau-county-smart-home
+- https://www.premierelectricny.com/smart-home-installation
+- https://www.smarthomelongisland.com/
+- https://www.jamestechelectric.com/lutron-smart-homes
+- https://ehhaineselectric.com/nassau-county-electrical-services/smart-home-device-installation/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-long-island
+- https://www.adt.com/local/ny/melville
+- https://www.vivint.com/locations/new-york/nassau
+- https://www.islandwidecontracting.com/low-voltage-smart-home-installation
+- https://www.yelp.com/biz/brookhill-tech-designs-oceanside
+- https://htacertified.org/company/Smart-home-theater-design-installation-by-sights-n-sounds-nassau-county-ny/
+- https://www.smarthomelongisland.com/installation-services
+
+## Suffolk, Suffolk — /smart-home-installation-suffolk-county (factory research, 2026-12-14)
+
+- Local installers describe projects involving smart lighting, shades, climate controls, security, home theater, networking, and whole-home automation. Extreme AVS says it coordinates wiring routes, equipment locations, speaker positions, control points, and network needs with architects, designers, and builders: https://www.extremeavs.com/smart-home-installation-suffolk-county-ny
+- HTE says its planning accounts for conduit, fiber and copper pathways, equipment locations, network coverage, protected power, existing wiring, construction, and internet service: https://hteny.com/suffolk-county-smart-home-automation
+- A local integrator says it handles retrofits using wireless and low-impact wiring methods where finished walls and ceilings constrain new cable routes: https://cesarssons.com/
+- Custom Lighting of Suffolk identifies lagging apps, disconnected devices, and inconsistent performance as possible signs of poor installation or outdated wiring: https://www.customlightingofsuffolk.com/smart-home-automation
+- Local service pages list smart lighting, home automation, cameras, automated window treatments, and smart thermostats among installation offerings: https://www.islandwidecontracting.com/low-voltage-smart-home-installation
+- **Cost:** HTE says price depends on the residence, construction status, existing infrastructure, property size, number of buildings, outdoor coverage, and included systems; it does not provide a single standard price in the search result: https://hteny.com/suffolk-county-smart-home-automation
+- One provider advertises a Suffolk project range of $25,000–$200,000 and a smaller “Entry — Caseta + Sonos Suffolk” range of $1,800–$5,500. These are that provider’s advertised figures, not independently verified local averages: https://www.abstractenterprisessecuritysystems.com/home-automation-suffolk-county
+- **Local government data, local news, Reddit, Quora, Yelp, and Google/Bing/DuckDuckGo question or AI Overview results:** EMPTY — no verifiable results for these requested items were present in the gathered search results.
+
+### Questions people ask — Smart Home Installation in Suffolk
+
+- How much does smart home automation cost in Suffolk County? — where seen (provider FAQ, not PAA) — https://hteny.com/suffolk-county-smart-home-automation
+- EMPTY — no Google PAA/PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were verifiable in the gathered results.
+
+### AI Overview — Smart Home Installation in Suffolk
+
+- EMPTY — no Google AI Overview or its cited sources were captured in the gathered results.
+
+Sources:
+- https://www.extremeavs.com/smart-home-installation-suffolk-county-ny
+- https://cesarssons.com/
+- https://www.islandwidecontracting.com/low-voltage-smart-home-installation
+- https://hteny.com/suffolk-county-smart-home-automation
+- https://www.extremeavs.com/extreme-avs-long-island-ny
+- https://www.customlightingofsuffolk.com/smart-home-automation
+- https://meyerswires.net/smart-home-installation-long-island.php
+- https://www.premierelectricny.com/smart-home-systems
+- https://www.extremeavs.com/smart-home-design-suffolk-county-ny
+- https://www.abstractenterprisessecuritysystems.com/home-automation-suffolk-county
+- https://www.ezelectricservices.com/home-automation
+- https://callhomeops.com/residential-electrical-services/smart-home-automation/
+- https://www.smarthomelongisland.com/installation-services
+- https://www.smarthomelongisland.com/home-automation-installation
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-long-island
