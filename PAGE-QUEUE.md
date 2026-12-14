@@ -25,7 +25,7 @@ LIVE | smart-home-installation-hudson-valley | Smart Home Installation | Hudson 
 LIVE | smart-home-installation-manhattan | Smart Home Installation | Manhattan | up /smart-home-installation-nyc | (929) 560-0737 | GBP Bronx
 TODO | smart-home-installation-brooklyn | Smart Home Installation | Brooklyn | up /smart-home-installation-nyc | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-14T16:22Z factory | smart-home-installation-queens | Smart Home Installation | Queens | up /smart-home-installation-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-14T16:22Z factory | smart-home-installation-bronx | Smart Home Installation | Bronx | up /smart-home-installation-nyc | (646) 490-0629 | GBP Bronx
+LIVE | smart-home-installation-bronx | Smart Home Installation | Bronx | up /smart-home-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | smart-home-installation-staten-island | Smart Home Installation | Staten Island | up /smart-home-installation-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | smart-home-installation-nassau-county | Smart Home Installation | Nassau | up /smart-home-installation-long-island | (516) 346-5778 | GBP Brooklyn
 LIVE | smart-home-installation-suffolk-county | Smart Home Installation | Suffolk | up /smart-home-installation-long-island | (631) 407-2884 | GBP Brooklyn
