@@ -1,0 +1,488 @@
+# Security Camera Repair - keyword list (Dec 14 2026)
+
+Applies to EVERY security-camera-repair-* page: the NYC / Long Island / Hudson Valley hubs, every borough and county page (Sullivan included), and every neighborhood page.
+
+Source: Anwar's own list, sent in chat Dec 14 2026. One phrase left out: "AESS security camera repair" (Anwar, Nov 14 2026: never "AESS" in anything published - always "Abstract Enterprises Security Systems").
+
+Structure (same as every Anwar list): this list + the page's own area. Weave every phrase that fits naturally (title, H2/H3s, body, FAQ, alt text) with the page's hub, borough, county or neighborhood as the geo modifier. Local facts, building types, streets and stories make each page unique; the keywords are shared. Never paste the list, never stuff, never repeat sentences across pages.
+
+Rules for every page in this silo:
+- Answer first: the visitor's system is already failing. Lead with what usually causes it and that we fix it on site, then the starting price (one hour of the area labor rate, tools/check_page.py START_PRICES; never any other number).
+- Explain common causes in plain words (power, cabling, recorder, hard drive, network, app pairing) - no step-by-step DIY wiring or teardown instructions (service-page rule). "How to" phrases are answered with the cause and when to call us.
+- Visits are booked ahead in a 2-hour arrival window; "same day" / "emergency" / "24-hour" / weekend phrases are answered truthfully, never promised.
+- Customer-owned and other-company systems are welcome; customer Wi-Fi and the customer's own wireless cameras are not on us (Nov 11 2026 rule).
+- Brand phrases: only Lorex and Reolink are called partners. Brand-specific repair has its own silos (lorex-camera-repair etc.) - link once in context to the area's matching page where it exists.
+- CCTV wording belongs to cctv-repair-*, DVR/NVR wording to dvr-nvr-repair-* (BLUEPRINT §12.0); link once in context to each for the area.
+- Maintenance plans / contracts are answered as repair + check-up visits; no contract prices unless already on the site. No warranty terms beyond the {{WARRANTY}} line.
+- Model numbers only if confirmed on the manufacturer's own site. No invented reviews, jobs or stats.
+
+## Keywords (468)
+
+- Security camera repair
+- CCTV repair
+- surveillance repair
+- camera repair
+- security system repair
+- CCTV maintenance
+- camera troubleshooting
+- surveillance maintenance
+- DVR repair
+- NVR repair
+- IP camera repair
+- video surveillance repair
+- camera servicing
+- security camera maintenance
+- security camera repair service
+- CCTV camera repair service
+- surveillance camera repair service
+- professional security camera repair
+- residential security camera repair
+- commercial security camera repair
+- outdoor security camera repair
+- indoor security camera repair
+- wireless security camera repair
+- wired security camera repair
+- digital security camera repair
+- analog security camera repair
+- smart security camera repair
+- network security camera repair
+- security camera system maintenance
+- security camera equipment repair
+- security camera diagnostic service
+- security camera technical support
+- CCTV system troubleshooting
+- security camera restoration
+- professional security camera repair near me
+- affordable security camera repair service
+- security camera repair for homes and businesses
+- emergency security camera repair service
+- same-day security camera repair
+- security camera repair and troubleshooting service
+- security camera repair and replacement service
+- security camera repair for existing systems
+- security camera repair for customer-owned equipment
+- security camera technician for home surveillance
+- commercial surveillance system repair service
+- security camera recording system repair
+- security camera network connection repair
+- security camera remote viewing repair
+- security camera power supply repair
+- security camera wiring and cable repair
+- security camera hard drive replacement service
+- security camera system not recording repair
+- security camera system stopped working
+- security camera system repair and upgrades
+- security camera repair without replacing entire system
+- security cameras
+- CCTV cameras
+- surveillance cameras
+- surveillance systems
+- security systems
+- IP cameras
+- analog cameras
+- wireless cameras
+- wired cameras
+- digital video recorders
+- network video recorders
+- security camera technicians
+- security camera equipment
+- video monitoring systems
+- video security systems
+- surveillance equipment
+- security camera networks
+- security camera diagnostics
+- CCTV diagnostics
+- surveillance system diagnostics
+- camera connectivity issues
+- surveillance system malfunction
+- security camera signal loss
+- camera video loss
+- security camera image distortion
+- camera power failure
+- surveillance equipment failure
+- security camera recording failure
+- video surveillance connectivity
+- security camera system restoration
+- camera firmware updates
+- security camera configuration
+- security camera system programming
+- surveillance equipment replacement
+- security camera network configuration
+- security camera system upgrades
+- CCTV preventive maintenance
+- video surveillance technical support
+- security camera system inspection
+- security camera not working
+- security camera stopped working
+- security camera offline
+- security camera no signal
+- security camera no video
+- security camera black screen
+- security camera blurry image
+- security camera flickering
+- security camera not recording
+- security camera not connecting to Wi-Fi
+- security camera not connecting to internet
+- security camera not connecting to phone
+- security camera not connecting to recorder
+- security camera keeps disconnecting
+- security camera keeps rebooting
+- security camera freezing
+- security camera image delay
+- security camera motion detection not working
+- security camera night vision not working
+- security camera infrared not working
+- security camera audio not working
+- security camera microphone not working
+- security camera water damage
+- security camera power issues
+- security camera cable damage
+- security camera footage missing
+- security camera hard drive failure
+- security camera playback not working
+- security camera app not working
+- security camera password reset
+- security camera remote access not working
+- security camera displaying video loss
+- security camera not detecting motion
+- security camera recording gaps
+- security camera showing wrong time
+- security camera color distortion
+- security camera condensation
+- security camera lens damage
+- hire security camera repair technician
+- book security camera repair
+- schedule security camera repair
+- request security camera repair
+- security camera repair appointment
+- security camera repair estimate
+- security camera repair quote
+- security camera repair company near me
+- security camera repair contractor near me
+- security camera repair technician near me
+- security camera service call
+- security camera repair specialists
+- mobile security camera repair service
+- on-site security camera repair
+- local security camera repair company
+- professional CCTV repair company
+- licensed security camera contractor
+- emergency CCTV repair service
+- security camera repair consultation
+- best security camera repair company
+- best CCTV repair service
+- affordable security camera repair
+- security camera repair cost
+- security camera repair pricing
+- CCTV repair cost
+- security camera technician rates
+- security camera diagnostic fee
+- security camera service call cost
+- security camera repair vs replacement
+- security camera repair company reviews
+- reliable security camera repair company
+- professional surveillance repair company
+- experienced CCTV technician
+- residential security camera repair cost
+- commercial security camera repair cost
+- security camera maintenance pricing
+- security camera maintenance contracts
+- security camera repair warranty
+- security camera repair service packages
+- how to repair security cameras
+- how to troubleshoot security cameras
+- why is my security camera not working
+- why is my security camera offline
+- why is my security camera not recording
+- why does my security camera keep disconnecting
+- how to fix security camera video loss
+- how to fix blurry security cameras
+- how to restore security camera footage
+- how to troubleshoot a DVR
+- how to troubleshoot an NVR
+- how to reconnect security cameras to Wi-Fi
+- how to reconnect security cameras to a phone
+- how to replace security camera wiring
+- how to fix security camera night vision
+- how long do security cameras last
+- can security cameras be repaired
+- is it worth repairing security cameras
+- when should security cameras be replaced
+- how often should security cameras be serviced
+- security camera repair near me
+- CCTV repair near me
+- surveillance camera repair near me
+- security camera service near me
+- security camera technician near me
+- DVR repair near me
+- NVR repair near me
+- IP camera repair near me
+- security camera maintenance near me
+- local CCTV technicians
+- local surveillance repair company
+- nearby security camera repair services
+- security camera repair in my area
+- CCTV repair in my area
+- IP security camera repair
+- PoE security camera repair
+- analog CCTV camera repair
+- HD security camera repair
+- HD-TVI camera repair
+- HD-CVI camera repair
+- AHD camera repair
+- dome camera repair
+- bullet camera repair
+- turret camera repair
+- PTZ camera repair
+- fisheye camera repair
+- panoramic camera repair
+- wireless camera repair
+- Wi-Fi security camera repair
+- cellular security camera repair
+- solar security camera repair
+- battery-powered security camera repair
+- floodlight camera repair
+- video doorbell camera repair
+- license plate recognition camera repair
+- LPR camera repair
+- ANPR camera repair
+- AI security camera repair
+- thermal security camera repair
+- infrared security camera repair
+- night vision camera repair
+- color night vision camera repair
+- 4K security camera repair
+- 8MP security camera repair
+- 5MP security camera repair
+- 2MP security camera repair
+- security camera DVR repair
+- security camera NVR repair
+- CCTV DVR repair
+- CCTV NVR repair
+- digital video recorder repair
+- network video recorder repair
+- DVR hard drive replacement
+- NVR hard drive replacement
+- DVR power supply repair
+- NVR power supply repair
+- DVR not recording
+- NVR not recording
+- DVR not turning on
+- NVR not turning on
+- DVR video loss
+- NVR camera offline
+- DVR network troubleshooting
+- NVR network troubleshooting
+- DVR password reset service
+- NVR password reset service
+- DVR firmware update
+- NVR firmware update
+- DVR replacement service
+- NVR replacement service
+- surveillance hard drive repair
+- surveillance storage upgrade
+- security camera recorder repair
+- security camera recorder replacement
+- security camera footage recovery service
+- security camera wiring repair
+- CCTV wiring repair
+- security camera cable replacement
+- CCTV cable replacement
+- coaxial security camera cable repair
+- BNC connector repair
+- security camera Ethernet cable repair
+- Cat5e security camera wiring repair
+- Cat6 security camera wiring repair
+- PoE switch troubleshooting
+- PoE switch replacement
+- security camera network repair
+- security camera internet connection repair
+- CCTV network troubleshooting
+- security camera power supply replacement
+- security camera connector replacement
+- security camera junction box repair
+- security camera conduit repair
+- security camera network switch replacement
+- security camera IP address configuration
+- security camera router configuration
+- security camera remote viewing configuration
+- security camera Wi-Fi troubleshooting
+- home security camera repair
+- residential surveillance camera repair
+- house security camera repair
+- apartment security camera repair
+- condo security camera repair
+- townhouse security camera repair
+- brownstone security camera repair
+- single-family home security camera repair
+- multifamily home security camera repair
+- garage security camera repair
+- driveway security camera repair
+- backyard security camera repair
+- front door security camera repair
+- home CCTV maintenance
+- residential video surveillance repair
+- home security camera troubleshooting
+- smart home camera repair
+- homeowner security camera repair
+- business security camera repair
+- office security camera repair
+- office building CCTV repair
+- apartment building security camera repair
+- co-op security camera repair
+- condominium security camera repair
+- property management security camera repair
+- retail store security camera repair
+- restaurant security camera repair
+- warehouse security camera repair
+- industrial security camera repair
+- manufacturing facility security camera repair
+- hotel security camera repair
+- motel security camera repair
+- hospital security camera repair
+- medical office security camera repair
+- school security camera repair
+- daycare security camera repair
+- church security camera repair
+- supermarket security camera repair
+- shopping center security camera repair
+- parking lot security camera repair
+- parking garage security camera repair
+- elevator security camera repair
+- construction site security camera repair
+- storage facility security camera repair
+- beauty salon security camera repair
+- barbershop security camera repair
+- laundromat security camera repair
+- gas station security camera repair
+- car dealership security camera repair
+- dispensary security camera repair
+- gym security camera repair
+- bank security camera repair
+- commercial building surveillance repair
+- government building security camera repair
+- emergency security camera repair
+- urgent security camera repair
+- same-day CCTV repair
+- same-day security camera technician
+- immediate security camera repair
+- 24-hour security camera repair
+- after-hours CCTV repair
+- weekend security camera repair
+- holiday security camera repair
+- emergency surveillance system restoration
+- emergency DVR repair
+- emergency NVR repair
+- urgent commercial CCTV repair
+- security camera system emergency service
+- security camera outage repair
+- winter security camera repair
+- summer security camera repair
+- spring security camera maintenance
+- fall security camera maintenance
+- security camera storm damage repair
+- security camera lightning damage repair
+- security camera rain damage repair
+- security camera snow damage repair
+- frozen security camera repair
+- security camera overheating repair
+- weather-damaged security camera repair
+- security camera repair after power outage
+- security camera repair after flooding
+- security camera repair after renovation
+- outdoor camera weatherproofing repair
+- who fixes security cameras near me
+- where can I get my security cameras repaired
+- can someone come to my house and fix my security cameras
+- who repairs commercial security cameras
+- who can fix my CCTV system
+- why did my security cameras stop working
+- can I repair my existing security cameras
+- how much does it cost to fix a security camera system
+- who can reconnect my security cameras to my phone
+- who can repair my DVR
+- who can repair my NVR
+- is there a security camera technician near me
+- can someone fix security cameras installed by another company
+- who repairs customer-owned security camera systems
+- do I need to replace my entire security camera system
+- who can fix my security cameras today
+- security camera preventive maintenance
+- security camera maintenance service
+- CCTV maintenance company
+- commercial security camera maintenance
+- residential security camera maintenance
+- annual security camera maintenance
+- monthly security camera maintenance
+- quarterly CCTV maintenance
+- security camera maintenance agreement
+- CCTV service contract
+- surveillance system maintenance contract
+- commercial CCTV service agreement
+- security camera health check
+- security camera lens cleaning
+- security camera firmware maintenance
+- surveillance system performance testing
+- security camera recording verification
+- security camera system tune-up
+- security camera maintenance plans
+- commercial surveillance system support
+- security camera repair and replacement
+- security camera repair and installation
+- CCTV repair and installation
+- security camera repair and upgrades
+- existing security camera system upgrade
+- old security camera system repair
+- outdated CCTV system replacement
+- analog security camera upgrade
+- analog to IP camera conversion
+- security camera resolution upgrade
+- security camera hard drive upgrade
+- surveillance system modernization
+- security camera system expansion
+- security camera equipment replacement
+- damaged security camera replacement
+- broken security camera replacement
+- existing surveillance system restoration
+- security camera system reconfiguration
+- third-party security camera repair
+- customer-owned security camera repair
+- security camera takeover service
+- existing CCTV system takeover
+- security camera system repair
+- security camera troubleshooting service
+- existing security camera repair
+- CCTV system repair
+- security camera troubleshooting
+- security camera replacement
+- existing security system takeover
+- security camera hard drive replacement
+- residential camera repair
+- commercial camera repair
+- Lorex security camera repair
+- Hikvision security camera repair
+- Dahua security camera repair
+- Reolink security camera repair
+- Swann security camera repair
+- Night Owl security camera repair
+- ANNKE security camera repair
+- UniFi Protect camera repair
+- Ubiquiti security camera repair
+- Luma surveillance camera repair
+- Axis security camera repair
+- Hanwha security camera repair
+- Avigilon security camera repair
+- Bosch security camera repair
+- Honeywell security camera repair
+- Speco security camera repair
+- Digital Watchdog camera repair
+- Verkada security camera repair
+- Ring security camera troubleshooting
+- Arlo security camera troubleshooting
+- Eufy security camera troubleshooting
+- Google Nest camera troubleshooting
+- Amcrest security camera repair
+- EZVIZ security camera repair
+- Tapo security camera troubleshooting
+- Abstract Enterprises Security Systems camera repair
+- Abstract Enterprises CCTV repair
