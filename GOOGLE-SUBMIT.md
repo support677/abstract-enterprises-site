@@ -4098,3 +4098,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-14 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-coney-island-brooklyn-ny | QUEUED
 2026-12-14 | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-bronx | QUEUED
 2026-12-14 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-cypress-hills-brooklyn-ny | QUEUED
+2026-12-14 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-ditmas-park-brooklyn-ny | QUEUED
