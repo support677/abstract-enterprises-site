@@ -713,10 +713,12 @@
   "service": "cctv-installation",
   "img": "camera|dome|bullet|turret|cctv",
   "keywords": "keywords/cctv-installation.md",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "v": 4,
-  "tries": 0
+  "tries": 0,
+  "built": "2026-12-14",
+  "title": "Commercial CCTV Installation in NYC: 2027 Costs and Changes"
  },
  {
   "kind": "year-ahead",
@@ -783,6 +785,20 @@
   "service": "tv-installation",
   "img": "tv|mount",
   "keywords": "keywords/tv-installation.md",
+  "status": "todo",
+  "added": "2026-12-14",
+  "v": 4,
+  "tries": 0
+ },
+ {
+  "kind": "year-ahead",
+  "ya": "smart-home-installation:2027",
+  "year": 2027,
+  "topic": "Smart home installation in New York: costs and best systems for 2027",
+  "slug": "smart-home-installation-in-new-york-costs-and-best-systems-for-2027",
+  "service": "smart-home-installation",
+  "img": "smart",
+  "keywords": "keywords/smart-home-installation.md",
   "status": "todo",
   "added": "2026-12-14",
   "v": 4,
