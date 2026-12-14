@@ -930,7 +930,7 @@ LIVE | doorbird-intercom-hudson-valley | DoorBird Intercom | Hudson Valley hub |
 TODO | doorbird-intercom-nassau-county | DoorBird Intercom | Nassau | up /doorbird-intercom-long-island | (516) 346-5778 | GBP Brooklyn
 LIVE | doorbird-intercom-suffolk-county | DoorBird Intercom | Suffolk | up /doorbird-intercom-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | doorbird-intercom-westchester-county | DoorBird Intercom | Westchester | up /doorbird-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
-BUILDING 2026-12-14T04:28Z factory | doorbird-intercom-rockland-county | DoorBird Intercom | Rockland | up /doorbird-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | doorbird-intercom-rockland-county | DoorBird Intercom | Rockland | up /doorbird-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | doorbird-intercom-orange-county | DoorBird Intercom | Orange | up /doorbird-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | doorbird-intercom-putnam-county | DoorBird Intercom | Putnam | up /doorbird-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | doorbird-intercom-dutchess-county | DoorBird Intercom | Dutchess | up /doorbird-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
