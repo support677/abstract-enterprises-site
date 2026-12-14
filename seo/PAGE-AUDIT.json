@@ -72,7 +72,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 1004
+"cursor": 1304
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-14",
@@ -55694,7 +55694,7 @@
 ]
 },
 "door-buzzer-repair-flatbush-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Flatbush is apartment-house work.'",
@@ -55716,7 +55716,7 @@
 ]
 },
 "door-buzzer-repair-flatlands-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Flatlands is mostly a two-family job.'",
@@ -55738,7 +55738,7 @@
 ]
 },
 "door-buzzer-repair-fordham-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -55763,7 +55763,7 @@
 ]
 },
 "door-buzzer-repair-fordham-heights-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 79,
 "first": [
 "rendered word count 7,011 (required 12,000-25,000)",
@@ -55843,7 +55843,7 @@
 ]
 },
 "door-buzzer-repair-fort-greene-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): \"Fort Greene's buzzer trouble used to live mostly in its four-story walk-ups and divided brownstones.\"",
@@ -55866,7 +55866,7 @@
 ]
 },
 "door-buzzer-repair-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Fort Hamilton means working on whatever generation of entry system a building happens to'",
@@ -55888,7 +55888,7 @@
 ]
 },
 "door-buzzer-repair-foxhurst-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 82,
 "first": [
 "rendered word count 4,697 (required 12,000-25,000)",
@@ -55971,7 +55971,7 @@
 ]
 },
 "door-buzzer-repair-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): 'Fulton Ferry is a few blocks of old brick and iron at the foot of Old Fulton Street, squeezed between the Broo'",
@@ -55994,7 +55994,7 @@
 ]
 },
 "door-buzzer-repair-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): 'On the Gerritsen Beach peninsula, almost every \"buzzer\" is a house doorbell: a button at a door that opens ont'",
@@ -56017,7 +56017,7 @@
 ]
 },
 "door-buzzer-repair-gowanus-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): 'Gowanus buzzers fail in a few predictable places.'",
@@ -56040,7 +56040,7 @@
 ]
 },
 "door-buzzer-repair-gravesend-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): 'Gravesend is a neighborhood of two very different front doors.'",
@@ -56063,7 +56063,7 @@
 ]
 },
 "door-buzzer-repair-greenpoint-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Greenpoint is mostly repair on old, hard-working systems in small buildings.'",
@@ -56085,7 +56085,7 @@
 ]
 },
 "door-buzzer-repair-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): 'Greenwood Heights sits on the slope between the Prospect Expressway and Green-Wood Cemetery, and most of its a'",
@@ -56108,7 +56108,7 @@
 ]
 },
 "door-buzzer-repair-harding-park-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $290 from START_PRICES (set by Anwar): 'Door buzzer repair in Harding Park is mostly house work: a doorbell button on a small frame bungalow, a chime '",
@@ -56130,7 +56130,7 @@
 ]
 },
 "door-buzzer-repair-highbridge-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -56156,7 +56156,7 @@
 ]
 },
 "door-buzzer-repair-highland-park-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Highland Park, Brooklyn is really two trades on one hill.'",
@@ -56178,7 +56178,7 @@
 ]
 },
 "door-buzzer-repair-homecrest-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): 'Most of the apartments in Homecrest sit behind a small number of big front doors: six-story elevator buildings'",
@@ -56201,7 +56201,7 @@
 ]
 },
 "door-buzzer-repair-hudson-hill-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $290 from START_PRICES (set by Anwar): 'Door buzzer repair in Hudson Hill means four quite different front doors on one small hill above the Hudson.'",
@@ -56224,7 +56224,7 @@
 ]
 },
 "door-buzzer-repair-hudson-valley-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 121,
 "first": [
 "rendered word count 4,825 (required 12,000-25,000)",
@@ -56315,7 +56315,7 @@
 ]
 },
 "door-buzzer-repair-hunts-point-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 84,
 "first": [
 "rendered word count 4,338 (required 12,000-25,000)",
@@ -56400,7 +56400,7 @@
 ]
 },
 "door-buzzer-repair-indian-village-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $290 from START_PRICES (set by Anwar): 'Door buzzer repair in Indian Village, Bronx, splits into two very different jobs.'",
@@ -56422,7 +56422,7 @@
 ]
 },
 "door-buzzer-repair-jerome-park-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 213,
 "first": [
 "rendered word count 9,140 (required 12,000-25,000)",
@@ -56508,7 +56508,7 @@
 ]
 },
 "door-buzzer-repair-kensington-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Kensington means three different jobs on three different kinds of street.'",
@@ -56530,7 +56530,7 @@
 ]
 },
 "door-buzzer-repair-kingsbridge-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 84,
 "first": [
 "rendered word count 4,324 (required 12,000-25,000)",
@@ -56615,7 +56615,7 @@
 ]
 },
 "door-buzzer-repair-kingsbridge-heights-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 82,
 "first": [
 "rendered word count 4,891 (required 12,000-25,000)",
@@ -56698,7 +56698,7 @@
 ]
 },
 "door-buzzer-repair-laconia-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 212,
 "first": [
 "rendered word count 8,410 (required 12,000-25,000)",
@@ -56783,7 +56783,7 @@
 ]
 },
 "door-buzzer-repair-locust-point-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $290 from START_PRICES (set by Anwar): 'Door buzzer repair in Locust Point is almost always a house job.'",
@@ -56805,7 +56805,7 @@
 ]
 },
 "door-buzzer-repair-long-island-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 132,
 "first": [
 "rendered word count 4,946 (required 12,000-25,000)",
@@ -56901,7 +56901,7 @@
 ]
 },
 "door-buzzer-repair-longwood-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 79,
 "first": [
 "rendered word count 5,255 (required 12,000-25,000)",
@@ -56981,7 +56981,7 @@
 ]
 },
 "door-buzzer-repair-madison-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Madison is really two trades sharing one neighborhood.'",
@@ -57003,7 +57003,7 @@
 ]
 },
 "door-buzzer-repair-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): 'Manhattan Beach is mostly houses, not buildings.'",
@@ -57026,7 +57026,7 @@
 ]
 },
 "door-buzzer-repair-manhattan-new-york": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 149,
 "first": [
 "rendered word count 4,328 (required 12,000-25,000)",
@@ -57134,7 +57134,7 @@
 ]
 },
 "door-buzzer-repair-mapleton-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): \"Mapleton's blocks between 57th and 65th Streets are built mostly of two-family houses and the brick four-famil\"",
@@ -57157,7 +57157,7 @@
 ]
 },
 "door-buzzer-repair-marine-park-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Marine Park is mostly house work.'",
@@ -57179,7 +57179,7 @@
 ]
 },
 "door-buzzer-repair-melrose-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -57204,7 +57204,7 @@
 ]
 },
 "door-buzzer-repair-midwood-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): 'Midwood has three kinds of front door, and each breaks in its own way.'",
@@ -57227,7 +57227,7 @@
 ]
 },
 "door-buzzer-repair-mill-basin-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Mill Basin is mostly house work, not lobby work.'",
@@ -57249,7 +57249,7 @@
 ]
 },
 "door-buzzer-repair-morris-heights-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -57275,7 +57275,7 @@
 ]
 },
 "door-buzzer-repair-morris-park-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -57301,7 +57301,7 @@
 ]
 },
 "door-buzzer-repair-morrisania-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -57326,7 +57326,7 @@
 ]
 },
 "door-buzzer-repair-mott-haven-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -57351,7 +57351,7 @@
 ]
 },
 "door-buzzer-repair-mount-eden-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -57376,7 +57376,7 @@
 ]
 },
 "door-buzzer-repair-mount-hope-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -57401,7 +57401,7 @@
 ]
 },
 "door-buzzer-repair-nassau-county-new-york": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 149,
 "first": [
 "rendered word count 4,221 (required 12,000-25,000)",
@@ -57510,7 +57510,7 @@
 ]
 },
 "door-buzzer-repair-new-lots-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in New Lots is mostly small-building work done in occupied homes.'",
@@ -57532,7 +57532,7 @@
 ]
 },
 "door-buzzer-repair-new-utrecht-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in New Utrecht covers the old Dutch town center around 18th Avenue and 84th Street and the '",
@@ -57554,7 +57554,7 @@
 ]
 },
 "door-buzzer-repair-norwood-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -57597,7 +57597,7 @@
 ]
 },
 "door-buzzer-repair-nyc": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 132,
 "first": [
 "rendered word count 5,415 (required 12,000-25,000)",
@@ -57681,7 +57681,7 @@
 ]
 },
 "door-buzzer-repair-ocean-hill-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Ocean Hill is mostly work on small buildings with long histories.'",
@@ -57703,7 +57703,7 @@
 ]
 },
 "door-buzzer-repair-ocean-parkway-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Ocean Parkway is mostly apartment-building work, and the buildings are big.'",
@@ -57725,7 +57725,7 @@
 ]
 },
 "door-buzzer-repair-olinville-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 84,
 "first": [
 "rendered word count 4,272 (required 12,000-25,000)",
@@ -57810,7 +57810,7 @@
 ]
 },
 "door-buzzer-repair-orange-county-new-york": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 152,
 "first": [
 "rendered word count 4,171 (required 12,000-25,000)",
@@ -57920,7 +57920,7 @@
 ]
 },
 "door-buzzer-repair-park-slope-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Park Slope is mostly repair work on old houses.'",
@@ -57942,7 +57942,7 @@
 ]
 },
 "door-buzzer-repair-park-versailles-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 81,
 "first": [
 "rendered word count 4,578 (required 12,000-25,000)",
@@ -58024,7 +58024,7 @@
 ]
 },
 "door-buzzer-repair-parkchester-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -58067,7 +58067,7 @@
 ]
 },
 "door-buzzer-repair-pelham-bay-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 80,
 "first": [
 "rendered word count 4,609 (required 12,000-25,000)",
@@ -58148,7 +58148,7 @@
 ]
 },
 "door-buzzer-repair-pelham-gardens-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -58191,7 +58191,7 @@
 ]
 },
 "door-buzzer-repair-pelham-parkway-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -58234,7 +58234,7 @@
 ]
 },
 "door-buzzer-repair-port-morris-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 80,
 "first": [
 "rendered word count 4,658 (required 12,000-25,000)",
@@ -58315,7 +58315,7 @@
 ]
 },
 "door-buzzer-repair-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Prospect Heights covers three very different kinds of building packed into a few dozen b'",
@@ -58337,7 +58337,7 @@
 ]
 },
 "door-buzzer-repair-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Prospect Lefferts Gardens splits into two very different kinds of work.'",
@@ -58359,7 +58359,7 @@
 ]
 },
 "door-buzzer-repair-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Prospect Park South is two different jobs on two different kinds of block.'",
@@ -58381,7 +58381,7 @@
 ]
 },
 "door-buzzer-repair-putnam-county-new-york": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 132,
 "first": [
 "rendered word count 4,254 (required 12,000-25,000)",
@@ -58486,7 +58486,7 @@
 ]
 },
 "door-buzzer-repair-queens-new-york": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 157,
 "first": [
 "rendered word count 4,285 (required 12,000-25,000)",
@@ -58597,7 +58597,7 @@
 ]
 },
 "door-buzzer-repair-remsen-village-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): 'In Remsen Village the word \"buzzer\" covers a lot of different hardware.'",
@@ -58620,7 +58620,7 @@
 ]
 },
 "door-buzzer-repair-ridgewood-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Ridgewood usually means a brick flat house from the years around 1910 with six apartment'",
@@ -58642,7 +58642,7 @@
 ]
 },
 "door-buzzer-repair-riverdale-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -58685,7 +58685,7 @@
 ]
 },
 "door-buzzer-repair-rockland-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 156,
 "first": [
 "rendered word count 4,137 (required 12,000-25,000)",
@@ -58795,7 +58795,7 @@
 ]
 },
 "door-buzzer-repair-schuylerville-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -58838,7 +58838,7 @@
 ]
 },
 "door-buzzer-repair-sea-gate-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Sea Gate is mostly work on houses, not towers.'",
@@ -58860,7 +58860,7 @@
 ]
 },
 "door-buzzer-repair-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Sheepshead Bay is, above all, co-op work.'",
@@ -58882,7 +58882,7 @@
 ]
 },
 "door-buzzer-repair-silver-beach-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -58925,7 +58925,7 @@
 ]
 },
 "door-buzzer-repair-soundview-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 80,
 "first": [
 "rendered word count 5,182 (required 12,000-25,000)",
@@ -59006,7 +59006,7 @@
 ]
 },
 "door-buzzer-repair-south-slope-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): \"South Slope's buzzers live in three very different kinds of building.\"",
@@ -59029,7 +59029,7 @@
 ]
 },
 "door-buzzer-repair-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in South Williamsburg means fixing the entry systems of crowded family buildings between Di'",
@@ -59051,7 +59051,7 @@
 ]
 },
 "door-buzzer-repair-spring-creek-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): 'Spring Creek is one of the youngest neighborhoods in Brooklyn, and its door buzzers are young too: elevator re'",
@@ -59074,7 +59074,7 @@
 ]
 },
 "door-buzzer-repair-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 81,
 "first": [
 "rendered word count 4,948 (required 12,000-25,000)",
@@ -59156,7 +59156,7 @@
 ]
 },
 "door-buzzer-repair-starrett-city-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): 'ZIP 11239 holds three very different kinds of front door.'",
@@ -59181,7 +59181,7 @@
 ]
 },
 "door-buzzer-repair-staten-island-new-york": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 132,
 "first": [
 "rendered word count 4,207 (required 12,000-25,000)",
@@ -59286,7 +59286,7 @@
 ]
 },
 "door-buzzer-repair-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Stuyvesant Heights is mostly old-wire work in old houses: rowhouses built between about '",
@@ -59308,7 +59308,7 @@
 ]
 },
 "door-buzzer-repair-suffolk-county-new-york": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 130,
 "first": [
 "rendered word count 4,345 (required 12,000-25,000)",
@@ -59411,7 +59411,7 @@
 ]
 },
 "door-buzzer-repair-sunset-park-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): \"Most of Sunset Park's doorbells were wired for two households: an owner's duplex on the lower floors and one r\"",
@@ -59434,7 +59434,7 @@
 ]
 },
 "door-buzzer-repair-the-hub-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -59477,7 +59477,7 @@
 ]
 },
 "door-buzzer-repair-throggs-neck-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -59520,7 +59520,7 @@
 ]
 },
 "door-buzzer-repair-tremont-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -59563,7 +59563,7 @@
 ]
 },
 "door-buzzer-repair-ulster-county-new-york": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 131,
 "first": [
 "rendered word count 4,272 (required 12,000-25,000)",
@@ -59667,7 +59667,7 @@
 ]
 },
 "door-buzzer-repair-unionport-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -59693,7 +59693,7 @@
 ]
 },
 "door-buzzer-repair-university-heights-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -59719,7 +59719,7 @@
 ]
 },
 "door-buzzer-repair-van-cortlandt-village-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -59762,7 +59762,7 @@
 ]
 },
 "door-buzzer-repair-van-nest-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 80,
 "first": [
 "rendered word count 5,764 (required 12,000-25,000)",
@@ -59843,7 +59843,7 @@
 ]
 },
 "door-buzzer-repair-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): \"Vinegar Hill's buzzers are mostly small ones.\"",
@@ -59866,7 +59866,7 @@
 ]
 },
 "door-buzzer-repair-wakefield-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -59892,7 +59892,7 @@
 ]
 },
 "door-buzzer-repair-washingtonville-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 211,
 "first": [
 "rendered word count 11,252 (required 12,000-25,000)",
@@ -59976,7 +59976,7 @@
 ]
 },
 "door-buzzer-repair-weeksville-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Weeksville means getting two things working again at every street door: the call that re'",
@@ -59998,7 +59998,7 @@
 ]
 },
 "door-buzzer-repair-west-farms-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 80,
 "first": [
 "rendered word count 5,514 (required 12,000-25,000)",
@@ -60079,7 +60079,7 @@
 ]
 },
 "door-buzzer-repair-westchester-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 121,
 "first": [
 "rendered word count 6,282 (required 12,000-25,000)",
@@ -60162,7 +60162,7 @@
 ]
 },
 "door-buzzer-repair-westchester-heights-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -60205,7 +60205,7 @@
 ]
 },
 "door-buzzer-repair-westchester-square-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -60248,7 +60248,7 @@
 ]
 },
 "door-buzzer-repair-williamsbridge-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -60291,7 +60291,7 @@
 ]
 },
 "door-buzzer-repair-williamsburg-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('door buzzer repair'): 'Williamsburg has three kinds of buzzer trouble, and they almost never look alike.'",
@@ -60314,7 +60314,7 @@
 ]
 },
 "door-buzzer-repair-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Windsor Terrace is mostly small-building work.'",
@@ -60336,7 +60336,7 @@
 ]
 },
 "door-buzzer-repair-wingate-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Wingate means working across a century of entry systems on the same few blocks.'",
@@ -60358,7 +60358,7 @@
 ]
 },
 "door-buzzer-repair-woodlawn-heights-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 80,
 "first": [
 "rendered word count 4,922 (required 12,000-25,000)",
@@ -60439,7 +60439,7 @@
 ]
 },
 "door-buzzer-repair-woodstock-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -60482,7 +60482,7 @@
 ]
 },
 "door-buzzer-repair-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Door buzzer repair in Wyckoff Heights is mostly work on the old apartment houses along Wyckoff Avenue and its '",
@@ -60504,7 +60504,7 @@
 ]
 },
 "doorbell-camera-installation-bronx": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 194,
 "first": [
 "rendered word count 5,538 (required 12,000-25,000)",
@@ -60578,7 +60578,7 @@
 ]
 },
 "doorbell-camera-installation-brooklyn": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 192,
 "first": [
 "rendered word count 5,520 (required 12,000-25,000)",
@@ -60650,7 +60650,7 @@
 ]
 },
 "doorbell-camera-installation-dutchess-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 205,
 "first": [
 "rendered word count 5,711 (required 12,000-25,000)",
@@ -60723,7 +60723,7 @@
 ]
 },
 "doorbell-camera-installation-hudson-valley": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 186,
 "first": [
 "rendered word count 5,619 (required 12,000-25,000)",
@@ -60799,7 +60799,7 @@
 ]
 },
 "doorbell-camera-installation-long-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 189,
 "first": [
 "rendered word count 5,547 (required 12,000-25,000)",
@@ -60869,7 +60869,7 @@
 ]
 },
 "doorbell-camera-installation-manhattan": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 195,
 "first": [
 "rendered word count 5,564 (required 12,000-25,000)",
@@ -60943,7 +60943,7 @@
 ]
 },
 "doorbell-camera-installation-nassau-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 202,
 "first": [
 "rendered word count 5,584 (required 12,000-25,000)",
@@ -61015,7 +61015,7 @@
 ]
 },
 "doorbell-camera-installation-nyc": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 190,
 "first": [
 "rendered word count 5,431 (required 12,000-25,000)",
@@ -61084,7 +61084,7 @@
 ]
 },
 "doorbell-camera-installation-orange-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 208,
 "first": [
 "rendered word count 5,684 (required 12,000-25,000)",
@@ -61160,7 +61160,7 @@
 ]
 },
 "doorbell-camera-installation-putnam-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 208,
 "first": [
 "rendered word count 5,710 (required 12,000-25,000)",
@@ -61236,7 +61236,7 @@
 ]
 },
 "doorbell-camera-installation-queens": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 201,
 "first": [
 "rendered word count 5,499 (required 12,000-25,000)",
@@ -61308,7 +61308,7 @@
 ]
 },
 "doorbell-camera-installation-rockland-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 197,
 "first": [
 "rendered word count 5,580 (required 12,000-25,000)",
@@ -61384,7 +61384,7 @@
 ]
 },
 "doorbell-camera-installation-staten-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 190,
 "first": [
 "rendered word count 5,616 (required 12,000-25,000)",
@@ -61456,7 +61456,7 @@
 ]
 },
 "doorbell-camera-installation-suffolk-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 201,
 "first": [
 "rendered word count 5,630 (required 12,000-25,000)",
@@ -61527,7 +61527,7 @@
 ]
 },
 "doorbell-camera-installation-ulster-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 206,
 "first": [
 "rendered word count 5,712 (required 12,000-25,000)",
@@ -61601,7 +61601,7 @@
 ]
 },
 "doorbell-camera-installation-westchester-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 197,
 "first": [
 "rendered word count 5,555 (required 12,000-25,000)",
@@ -61677,7 +61677,7 @@
 ]
 },
 "doorbird-intercom-bronx": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 1,
 "first": [
 "no cross-link to live sibling /doorbird-intercom-staten-island"
@@ -61687,7 +61687,7 @@
 ]
 },
 "doorbird-intercom-brooklyn": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 1,
 "first": [
 "no cross-link to live sibling /doorbird-intercom-staten-island"
@@ -61697,19 +61697,19 @@
 ]
 },
 "doorbird-intercom-hudson-valley": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "doorbird-intercom-long-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "doorbird-intercom-manhattan": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 1,
 "first": [
 "no cross-link to live sibling /doorbird-intercom-staten-island"
@@ -61719,7 +61719,7 @@
 ]
 },
 "doorbird-intercom-nyc": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 1,
 "first": [
 "no cross-link to live sibling /doorbird-intercom-staten-island"
@@ -61729,7 +61729,7 @@
 ]
 },
 "doorbird-intercom-queens": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 1,
 "first": [
 "no cross-link to live sibling /doorbird-intercom-staten-island"
@@ -61739,7 +61739,7 @@
 ]
 },
 "doorbird-intercom-staten-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 6,
 "first": [
 "live sibling doorbird-intercom-bronx doesn't link back to /doorbird-intercom-staten-island",
@@ -61757,25 +61757,25 @@
 ]
 },
 "doorbird-intercom-suffolk-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "doorbird-intercom-sullivan-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "doorbird-intercom-westchester-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "dvr-upgrade-bronx": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 46,
 "first": [
 "rendered word count 10,561 (required 12,000-25,000)",
@@ -61818,7 +61818,7 @@
 ]
 },
 "dvr-upgrade-brooklyn": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -61842,7 +61842,7 @@
 ]
 },
 "dvr-upgrade-dutchess": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 64,
 "first": [
 "rendered word count 11,100 (required 12,000-25,000)",
@@ -61888,7 +61888,7 @@
 ]
 },
 "dvr-upgrade-hudson-valley": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 42,
 "first": [
 "rendered word count 9,985 (required 12,000-25,000)",
@@ -61934,7 +61934,7 @@
 ]
 },
 "dvr-upgrade-long-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 52,
 "first": [
 "rendered word count 9,961 (required 12,000-25,000)",
@@ -61983,7 +61983,7 @@
 ]
 },
 "dvr-upgrade-manhattan": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 48,
 "first": [
 "rendered word count 10,356 (required 12,000-25,000)",
@@ -62028,7 +62028,7 @@
 ]
 },
 "dvr-upgrade-nassau-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -62052,7 +62052,7 @@
 ]
 },
 "dvr-upgrade-nyc": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 37,
 "first": [
 "rendered word count 9,744 (required 12,000-25,000)",
@@ -62095,7 +62095,7 @@
 ]
 },
 "dvr-upgrade-orange": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 47,
 "first": [
 "rendered word count 11,198 (required 12,000-25,000)",
@@ -62139,7 +62139,7 @@
 ]
 },
 "dvr-upgrade-putnam": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -62163,7 +62163,7 @@
 ]
 },
 "dvr-upgrade-queens": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -62188,7 +62188,7 @@
 ]
 },
 "dvr-upgrade-rockland": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 51,
 "first": [
 "rendered word count 10,623 (required 12,000-25,000)",
@@ -62236,7 +62236,7 @@
 ]
 },
 "dvr-upgrade-staten-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -62260,7 +62260,7 @@
 ]
 },
 "dvr-upgrade-suffolk-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 66,
 "first": [
 "rendered word count 10,620 (required 12,000-25,000)",
@@ -62307,7 +62307,7 @@
 ]
 },
 "dvr-upgrade-ulster": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -62330,7 +62330,7 @@
 ]
 },
 "dvr-upgrade-westchester": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -62354,7 +62354,7 @@
 ]
 },
 "electrician-conduit-jobs-bronx": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 20,
 "first": [
 "rendered word count 1,145 (required 12,000-25,000)",
@@ -62386,7 +62386,7 @@
 ]
 },
 "electrician-conduit-jobs-brooklyn": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 18,
 "first": [
 "rendered word count 1,144 (required 12,000-25,000)",
@@ -62416,7 +62416,7 @@
 ]
 },
 "electrician-conduit-jobs-manhattan": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 20,
 "first": [
 "rendered word count 1,143 (required 12,000-25,000)",
@@ -62448,7 +62448,7 @@
 ]
 },
 "electrician-conduit-jobs-nyc": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 22,
 "first": [
 "rendered word count 1,529 (required 12,000-25,000)",
@@ -62476,7 +62476,7 @@
 ]
 },
 "electrician-conduit-jobs-queens": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 20,
 "first": [
 "rendered word count 1,136 (required 12,000-25,000)",
@@ -62508,7 +62508,7 @@
 ]
 },
 "electrician-conduit-jobs-staten-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 18,
 "first": [
 "rendered word count 1,141 (required 12,000-25,000)",
@@ -62538,7 +62538,7 @@
 ]
 },
 "elevator-access-control-installation-bronx": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 9,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in the Bronx puts a reader, keypad, phone credential or face reader on yo'",
@@ -62559,7 +62559,7 @@
 ]
 },
 "elevator-access-control-installation-brooklyn": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in Brooklyn is the job of putting a reader, keypad, phone credential or b'",
@@ -62579,7 +62579,7 @@
 ]
 },
 "elevator-access-control-installation-dutchess-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in Dutchess County, NY puts a reader, keypad, phone credential or face re'",
@@ -62598,7 +62598,7 @@
 ]
 },
 "elevator-access-control-installation-hudson-valley": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in the Hudson Valley means putting a reader, a keypad or a phone credenti'",
@@ -62618,7 +62618,7 @@
 ]
 },
 "elevator-access-control-installation-long-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation on Long Island means one thing in practice: the person who rides the car '",
@@ -62638,7 +62638,7 @@
 ]
 },
 "elevator-access-control-installation-manhattan": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 9,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in Manhattan is how a building decides who can ride to which floor: a rea'",
@@ -62659,7 +62659,7 @@
 ]
 },
 "elevator-access-control-installation-nassau-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in Nassau County makes your elevator ask for a fob, card, code, phone or '",
@@ -62679,7 +62679,7 @@
 ]
 },
 "elevator-access-control-installation-nyc": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in NYC means fitting the elevator with a reader, keypad or phone credenti'",
@@ -62699,7 +62699,7 @@
 ]
 },
 "elevator-access-control-installation-orange-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in Orange County, NY means fitting your elevator with a reader, keypad, p'",
@@ -62719,7 +62719,7 @@
 ]
 },
 "elevator-access-control-installation-putnam-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('elevator access control installation'): 'Putnam County has few elevators, and most of them are small: a single car in a two- or three-story senior buil'",
@@ -62739,7 +62739,7 @@
 ]
 },
 "elevator-access-control-installation-queens": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 9,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in Queens puts a reader in the elevator car, at the lobby call button, or'",
@@ -62760,7 +62760,7 @@
 ]
 },
 "elevator-access-control-installation-rockland-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in Rockland County puts a fob, card, code, phone or face reader on your e'",
@@ -62780,7 +62780,7 @@
 ]
 },
 "elevator-access-control-installation-staten-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in Staten Island puts a reader in your elevator car, or beside the call b'",
@@ -62800,7 +62800,7 @@
 ]
 },
 "elevator-access-control-installation-suffolk-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in Suffolk County makes your elevator ask who is riding before it moves.'",
@@ -62820,13 +62820,13 @@
 ]
 },
 "elevator-access-control-installation-sullivan-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "elevator-access-control-installation-ulster-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in Ulster County, NY puts a reader, keypad, phone credential or face read'",
@@ -62845,7 +62845,7 @@
 ]
 },
 "elevator-access-control-installation-westchester-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence must give the starting price $1,500 from START_PRICES (set by Anwar): 'Elevator access control installation in Westchester County makes your elevator carry only the people you appro'",
@@ -62865,7 +62865,7 @@
 ]
 },
 "ens-security-camera-installation-prices-bronx": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 297,
 "first": [
 "rendered word count 4,494 (required 12,000-25,000)",
@@ -62933,7 +62933,7 @@
 ]
 },
 "ens-security-camera-installation-prices-brooklyn": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 298,
 "first": [
 "rendered word count 4,449 (required 12,000-25,000)",
@@ -63002,7 +63002,7 @@
 ]
 },
 "ens-security-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 303,
 "first": [
 "rendered word count 4,494 (required 12,000-25,000)",
@@ -63074,7 +63074,7 @@
 ]
 },
 "ens-security-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 288,
 "first": [
 "rendered word count 4,539 (required 12,000-25,000)",
@@ -63145,7 +63145,7 @@
 ]
 },
 "ens-security-camera-installation-prices-long-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 301,
 "first": [
 "rendered word count 4,494 (required 12,000-25,000)",
@@ -63215,7 +63215,7 @@
 ]
 },
 "ens-security-camera-installation-prices-manhattan": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 303,
 "first": [
 "rendered word count 4,455 (required 12,000-25,000)",
@@ -63287,7 +63287,7 @@
 ]
 },
 "ens-security-camera-installation-prices-nassau-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 303,
 "first": [
 "rendered word count 4,494 (required 12,000-25,000)",
@@ -63359,7 +63359,7 @@
 ]
 },
 "ens-security-camera-installation-prices-nyc": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 301,
 "first": [
 "rendered word count 4,449 (required 12,000-25,000)",
@@ -63429,7 +63429,7 @@
 ]
 },
 "ens-security-camera-installation-prices-orange-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 303,
 "first": [
 "rendered word count 4,494 (required 12,000-25,000)",
@@ -63501,7 +63501,7 @@
 ]
 },
 "ens-security-camera-installation-prices-putnam-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 303,
 "first": [
 "rendered word count 4,494 (required 12,000-25,000)",
@@ -63573,7 +63573,7 @@
 ]
 },
 "ens-security-camera-installation-prices-queens": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 303,
 "first": [
 "rendered word count 4,449 (required 12,000-25,000)",
@@ -63645,7 +63645,7 @@
 ]
 },
 "ens-security-camera-installation-prices-rockland-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 303,
 "first": [
 "rendered word count 4,494 (required 12,000-25,000)",
@@ -63717,7 +63717,7 @@
 ]
 },
 "ens-security-camera-installation-prices-staten-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 298,
 "first": [
 "rendered word count 4,494 (required 12,000-25,000)",
@@ -63786,7 +63786,7 @@
 ]
 },
 "ens-security-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 303,
 "first": [
 "rendered word count 4,494 (required 12,000-25,000)",
@@ -63858,7 +63858,7 @@
 ]
 },
 "ens-security-camera-installation-prices-ulster-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 303,
 "first": [
 "rendered word count 4,494 (required 12,000-25,000)",
@@ -63930,7 +63930,7 @@
 ]
 },
 "ens-security-camera-installation-prices-westchester-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 303,
 "first": [
 "rendered word count 4,494 (required 12,000-25,000)",
@@ -64002,7 +64002,7 @@
 ]
 },
 "eufy-camera-installation-brooklyn": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -64027,7 +64027,7 @@
 ]
 },
 "eufy-camera-installation-hudson-valley": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -64052,7 +64052,7 @@
 ]
 },
 "eufy-camera-installation-long-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -64077,7 +64077,7 @@
 ]
 },
 "eufy-camera-installation-nyc": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -64102,7 +64102,7 @@
 ]
 },
 "eufy-camera-installation-prices-bronx": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 204,
 "first": [
 "rendered word count 2,172 (required 12,000-25,000)",
@@ -64170,7 +64170,7 @@
 ]
 },
 "eufy-camera-installation-prices-brooklyn": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 204,
 "first": [
 "rendered word count 2,127 (required 12,000-25,000)",
@@ -64238,7 +64238,7 @@
 ]
 },
 "eufy-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 209,
 "first": [
 "rendered word count 2,172 (required 12,000-25,000)",
@@ -64309,7 +64309,7 @@
 ]
 },
 "eufy-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 194,
 "first": [
 "rendered word count 2,217 (required 12,000-25,000)",
@@ -64379,7 +64379,7 @@
 ]
 },
 "eufy-camera-installation-prices-long-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 208,
 "first": [
 "rendered word count 2,172 (required 12,000-25,000)",
@@ -64449,7 +64449,7 @@
 ]
 },
 "eufy-camera-installation-prices-manhattan": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 209,
 "first": [
 "rendered word count 2,133 (required 12,000-25,000)",
@@ -64520,7 +64520,7 @@
 ]
 },
 "eufy-camera-installation-prices-nassau-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 209,
 "first": [
 "rendered word count 2,172 (required 12,000-25,000)",
@@ -64591,7 +64591,7 @@
 ]
 },
 "eufy-camera-installation-prices-nyc": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 207,
 "first": [
 "rendered word count 2,147 (required 12,000-25,000)",
@@ -64660,7 +64660,7 @@
 ]
 },
 "eufy-camera-installation-prices-orange-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 209,
 "first": [
 "rendered word count 2,172 (required 12,000-25,000)",
@@ -64731,7 +64731,7 @@
 ]
 },
 "eufy-camera-installation-prices-putnam-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 209,
 "first": [
 "rendered word count 2,172 (required 12,000-25,000)",
@@ -64802,7 +64802,7 @@
 ]
 },
 "eufy-camera-installation-prices-queens": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 209,
 "first": [
 "rendered word count 2,127 (required 12,000-25,000)",
@@ -64873,7 +64873,7 @@
 ]
 },
 "eufy-camera-installation-prices-rockland-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 209,
 "first": [
 "rendered word count 2,172 (required 12,000-25,000)",
@@ -64944,7 +64944,7 @@
 ]
 },
 "eufy-camera-installation-prices-staten-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 204,
 "first": [
 "rendered word count 2,172 (required 12,000-25,000)",
@@ -65012,7 +65012,7 @@
 ]
 },
 "eufy-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 209,
 "first": [
 "rendered word count 2,172 (required 12,000-25,000)",
@@ -65083,7 +65083,7 @@
 ]
 },
 "eufy-camera-installation-prices-ulster-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 209,
 "first": [
 "rendered word count 2,172 (required 12,000-25,000)",
@@ -65154,7 +65154,7 @@
 ]
 },
 "eufy-camera-installation-prices-westchester-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 209,
 "first": [
 "rendered word count 2,172 (required 12,000-25,000)",
@@ -65225,7 +65225,7 @@
 ]
 },
 "eyemax-camera-installation-prices-bronx": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 288,
 "first": [
 "rendered word count 4,365 (required 12,000-25,000)",
@@ -65297,7 +65297,7 @@
 ]
 },
 "eyemax-camera-installation-prices-brooklyn": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 288,
 "first": [
 "rendered word count 4,321 (required 12,000-25,000)",
@@ -65369,7 +65369,7 @@
 ]
 },
 "eyemax-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 293,
 "first": [
 "rendered word count 4,365 (required 12,000-25,000)",
@@ -65444,7 +65444,7 @@
 ]
 },
 "eyemax-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 278,
 "first": [
 "rendered word count 4,409 (required 12,000-25,000)",
@@ -65518,7 +65518,7 @@
 ]
 },
 "eyemax-camera-installation-prices-long-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 292,
 "first": [
 "rendered word count 4,365 (required 12,000-25,000)",
@@ -65592,7 +65592,7 @@
 ]
 },
 "eyemax-camera-installation-prices-manhattan": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 293,
 "first": [
 "rendered word count 4,327 (required 12,000-25,000)",
@@ -65667,7 +65667,7 @@
 ]
 },
 "eyemax-camera-installation-prices-nassau-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 293,
 "first": [
 "rendered word count 4,365 (required 12,000-25,000)",
@@ -65742,7 +65742,7 @@
 ]
 },
 "eyemax-camera-installation-prices-nyc": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 291,
 "first": [
 "rendered word count 4,321 (required 12,000-25,000)",
@@ -65815,7 +65815,7 @@
 ]
 },
 "eyemax-camera-installation-prices-orange-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 293,
 "first": [
 "rendered word count 4,365 (required 12,000-25,000)",
@@ -65890,7 +65890,7 @@
 ]
 },
 "eyemax-camera-installation-prices-putnam-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 293,
 "first": [
 "rendered word count 4,365 (required 12,000-25,000)",
@@ -65965,7 +65965,7 @@
 ]
 },
 "eyemax-camera-installation-prices-queens": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 293,
 "first": [
 "rendered word count 4,321 (required 12,000-25,000)",
@@ -66040,7 +66040,7 @@
 ]
 },
 "eyemax-camera-installation-prices-rockland-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 293,
 "first": [
 "rendered word count 4,365 (required 12,000-25,000)",
@@ -66115,7 +66115,7 @@
 ]
 },
 "eyemax-camera-installation-prices-staten-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 288,
 "first": [
 "rendered word count 4,365 (required 12,000-25,000)",
@@ -66187,7 +66187,7 @@
 ]
 },
 "eyemax-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 293,
 "first": [
 "rendered word count 4,365 (required 12,000-25,000)",
@@ -66262,7 +66262,7 @@
 ]
 },
 "eyemax-camera-installation-prices-ulster-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 293,
 "first": [
 "rendered word count 4,365 (required 12,000-25,000)",
@@ -66337,7 +66337,7 @@
 ]
 },
 "eyemax-camera-installation-prices-westchester-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 293,
 "first": [
 "rendered word count 4,365 (required 12,000-25,000)",
@@ -66412,7 +66412,7 @@
 ]
 },
 "fiber-optic-installation-astoria-queens-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 256,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -66521,7 +66521,7 @@
 ]
 },
 "fiber-optic-installation-bloomfield-staten-island-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 243,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -66627,7 +66627,7 @@
 ]
 },
 "fiber-optic-installation-bronx": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 303,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -66740,7 +66740,7 @@
 ]
 },
 "fiber-optic-installation-brooklyn": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 308,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -66854,7 +66854,7 @@
 ]
 },
 "fiber-optic-installation-brooklyn-navy-yard-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 261,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -66957,7 +66957,7 @@
 ]
 },
 "fiber-optic-installation-charleston-staten-island-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 228,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -67061,7 +67061,7 @@
 ]
 },
 "fiber-optic-installation-chelsea-manhattan-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 265,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -67163,7 +67163,7 @@
 ]
 },
 "fiber-optic-installation-college-point-queens-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 250,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -67271,7 +67271,7 @@
 ]
 },
 "fiber-optic-installation-downtown-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 245,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -67379,7 +67379,7 @@
 ]
 },
 "fiber-optic-installation-dumbo-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 256,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -67486,7 +67486,7 @@
 ]
 },
 "fiber-optic-installation-dutchess-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 264,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -67588,7 +67588,7 @@
 ]
 },
 "fiber-optic-installation-financial-district-manhattan-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 253,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -67696,7 +67696,7 @@
 ]
 },
 "fiber-optic-installation-flatiron-manhattan-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 217,
 "first": [
 "rendered word count 30,327 (required 12,000-25,000)",
@@ -67809,7 +67809,7 @@
 ]
 },
 "fiber-optic-installation-flushing-queens-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 235,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -67919,7 +67919,7 @@
 ]
 },
 "fiber-optic-installation-fordham-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 214,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -68020,7 +68020,7 @@
 ]
 },
 "fiber-optic-installation-gowanus-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 248,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -68134,7 +68134,7 @@
 ]
 },
 "fiber-optic-installation-harlem-manhattan-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 266,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -68241,7 +68241,7 @@
 ]
 },
 "fiber-optic-installation-hudson-square-manhattan-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 238,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -68353,7 +68353,7 @@
 ]
 },
 "fiber-optic-installation-hudson-valley": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 309,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -68459,7 +68459,7 @@
 ]
 },
 "fiber-optic-installation-hunts-point-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 247,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -68568,7 +68568,7 @@
 ]
 },
 "fiber-optic-installation-jamaica-queens-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 244,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -68677,7 +68677,7 @@
 ]
 },
 "fiber-optic-installation-long-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 293,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -68785,7 +68785,7 @@
 ]
 },
 "fiber-optic-installation-long-island-city-queens-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 237,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -68888,7 +68888,7 @@
 ]
 },
 "fiber-optic-installation-manhattan": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 321,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -69001,7 +69001,7 @@
 ]
 },
 "fiber-optic-installation-maspeth-queens-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 243,
 "first": [
 "rendered word count 40,441 (required 12,000-25,000)",
@@ -69113,7 +69113,7 @@
 ]
 },
 "fiber-optic-installation-midtown-manhattan-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 247,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -69216,7 +69216,7 @@
 ]
 },
 "fiber-optic-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 242,
 "first": [
 "rendered word count 164,653 (required 12,000-25,000)",
@@ -69317,7 +69317,7 @@
 ]
 },
 "fiber-optic-installation-nassau-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 301,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -69426,7 +69426,7 @@
 ]
 },
 "fiber-optic-installation-new-springville-staten-island-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 282,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -69539,7 +69539,7 @@
 ]
 },
 "fiber-optic-installation-nyc": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 299,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -69649,7 +69649,7 @@
 ]
 },
 "fiber-optic-installation-orange-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 307,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -69754,7 +69754,7 @@
 ]
 },
 "fiber-optic-installation-parkchester-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 269,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -69862,7 +69862,7 @@
 ]
 },
 "fiber-optic-installation-port-morris-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 228,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -69966,7 +69966,7 @@
 ]
 },
 "fiber-optic-installation-port-richmond-staten-island-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 275,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -70071,7 +70071,7 @@
 ]
 },
 "fiber-optic-installation-putnam-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 293,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -70176,7 +70176,7 @@
 ]
 },
 "fiber-optic-installation-queens": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 302,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -70287,7 +70287,7 @@
 ]
 },
 "fiber-optic-installation-riverdale-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 253,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -70395,7 +70395,7 @@
 ]
 },
 "fiber-optic-installation-rockland-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 308,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -70500,7 +70500,7 @@
 ]
 },
 "fiber-optic-installation-st-george-staten-island-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 289,
 "first": [
 "meta description is 190 chars (required 150-160)",
@@ -70612,7 +70612,7 @@
 ]
 },
 "fiber-optic-installation-stapleton-staten-island-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 246,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -70716,7 +70716,7 @@
 ]
 },
 "fiber-optic-installation-staten-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 314,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -70829,7 +70829,7 @@
 ]
 },
 "fiber-optic-installation-suffolk-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 307,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -70933,7 +70933,7 @@
 ]
 },
 "fiber-optic-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 246,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -71040,7 +71040,7 @@
 ]
 },
 "fiber-optic-installation-ulster-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 309,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -71148,7 +71148,7 @@
 ]
 },
 "fiber-optic-installation-westchester-county": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 296,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -71257,7 +71257,7 @@
 ]
 },
 "fiber-optic-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 232,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -71368,7 +71368,7 @@
 ]
 },
 "fire-alarm-installation-allerton-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Allerton is a neighborhood of shops with homes stacked on top of them.'",
@@ -71387,7 +71387,7 @@
 ]
 },
 "fire-alarm-installation-bath-beach-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Bath Beach packs two very different kinds of fire alarm work into a few blocks between Gravesend Bay and 86th '",
@@ -71407,7 +71407,7 @@
 ]
 },
 "fire-alarm-installation-bathgate-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Bathgate is the stretch of the west Bronx between Washington Avenue and Crotona Park, from Claremont Parkway u'",
@@ -71426,7 +71426,7 @@
 ]
 },
 "fire-alarm-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Bay Ridge is built on a simple stack: a shop on the sidewalk and people living over it.'",
@@ -71445,7 +71445,7 @@
 ]
 },
 "fire-alarm-installation-baychester-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 1036,
 "first": [
 "rendered word count 9,471 (required 12,000-25,000)",
@@ -71581,7 +71581,7 @@
 ]
 },
 "fire-alarm-installation-bedford-park-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Bedford Park is a neighborhood of six-story apartment houses wrapped around an education corridor.'",
@@ -71600,7 +71600,7 @@
 ]
 },
 "fire-alarm-installation-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 9,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Bedford-Stuyvesant is a neighborhood of old buildings doing new jobs.'",
@@ -71621,7 +71621,7 @@
 ]
 },
 "fire-alarm-installation-belmont-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 1036,
 "first": [
 "rendered word count 9,474 (required 12,000-25,000)",
@@ -71757,7 +71757,7 @@
 ]
 },
 "fire-alarm-installation-bensonhurst-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Bensonhurst runs on five shopping streets and the apartments stacked over them.'",
@@ -71776,7 +71776,7 @@
 ]
 },
 "fire-alarm-installation-bergen-beach-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Bergen Beach is a neighborhood of houses with a short list of buildings that the fire code actually reaches: a'",
@@ -71795,7 +71795,7 @@
 ]
 },
 "fire-alarm-installation-beverley-square-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Beverley Square is famous for its Victorian houses, and those houses are not what this page is about.'",
@@ -71814,7 +71814,7 @@
 ]
 },
 "fire-alarm-installation-boerum-hill-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 6,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-boerum-hill-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-boerum-hill-brooklyn-ny)",
@@ -71832,7 +71832,7 @@
 ]
 },
 "fire-alarm-installation-borough-park-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): \"Borough Park's busiest buildings fill up on a calendar: the study hall before dawn, the school day, the weddin\"",
@@ -71851,7 +71851,7 @@
 ]
 },
 "fire-alarm-installation-brighton-beach-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'In Brighton Beach the first fire alarm question is often not what to install but where to put it.'",
@@ -71870,7 +71870,7 @@
 ]
 },
 "fire-alarm-installation-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'The Bronx runs on big buildings: six-story elevator apartment houses along the Concourse, towers at Co-op City'",
@@ -71889,7 +71889,7 @@
 ]
 },
 "fire-alarm-installation-bronx-river-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Bronx River is the small neighborhood on the east bank of the river, between the Cross Bronx Expressway and We'",
@@ -71908,7 +71908,7 @@
 ]
 },
 "fire-alarm-installation-bronxdale-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 1036,
 "first": [
 "rendered word count 9,470 (required 12,000-25,000)",
@@ -72044,7 +72044,7 @@
 ]
 },
 "fire-alarm-installation-bronxwood-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Bronxwood is the southern half of Allerton, the blocks between Allerton Avenue and Pelham Parkway from the Bro'",
@@ -72064,7 +72064,7 @@
 ]
 },
 "fire-alarm-installation-brooklyn-chinatown-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'On Eighth Avenue a building rarely keeps one tenant, one use or one owner for long.'",
@@ -72084,7 +72084,7 @@
 ]
 },
 "fire-alarm-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): \"Brooklyn Heights became New York City's first historic district in 1965, and most buildings here that need a c\"",
@@ -72103,7 +72103,7 @@
 ]
 },
 "fire-alarm-installation-brooklyn-navy-yard-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Inside the gates of the Brooklyn Navy Yard, nobody owns their building.'",
@@ -72122,7 +72122,7 @@
 ]
 },
 "fire-alarm-installation-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 8,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): \"Brooklyn's commercial buildings change use faster than almost anywhere in the city: a Sunset Park pier shed be\"",
@@ -72142,7 +72142,7 @@
 ]
 },
 "fire-alarm-installation-brownsville-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Brownsville is building differently than it did a generation ago.'",
@@ -72161,7 +72161,7 @@
 ]
 },
 "fire-alarm-installation-bruckner-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 1036,
 "first": [
 "rendered word count 9,469 (required 12,000-25,000)",
@@ -72297,7 +72297,7 @@
 ]
 },
 "fire-alarm-installation-bushwick-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Bushwick is a neighborhood of old buildings asked to do new jobs.'",
@@ -72316,7 +72316,7 @@
 ]
 },
 "fire-alarm-installation-cadman-plaza-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): \"Cadman Plaza is Brooklyn's civic center: a 10.4-acre park framed by state and federal courthouses, the 1848 Bo\"",
@@ -72335,7 +72335,7 @@
 ]
 },
 "fire-alarm-installation-canarsie-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): \"Canarsie's commercial life runs along three streets: Rockaway Parkway, Flatlands Avenue and Avenue L, where a \"",
@@ -72354,7 +72354,7 @@
 ]
 },
 "fire-alarm-installation-carroll-gardens-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Carroll Gardens is a food street with a neighborhood wrapped around it.'",
@@ -72373,7 +72373,7 @@
 ]
 },
 "fire-alarm-installation-castle-hill-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Castle Hill is a peninsula of towers and storefronts.'",
@@ -72392,7 +72392,7 @@
 ]
 },
 "fire-alarm-installation-city-island-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 1036,
 "first": [
 "rendered word count 9,511 (required 12,000-25,000)",
@@ -72528,7 +72528,7 @@
 ]
 },
 "fire-alarm-installation-city-line-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 7,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'City Line is the last stretch of Brooklyn before the borough line, a dense pocket of brick row buildings where'",
