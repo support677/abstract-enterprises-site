@@ -448,3 +448,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-14 | Doorbell Camera Installation Suffolk County NY | https://gamma.app/docs/cd7wno1lerwbuyf (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-suffolk-county
 2026-12-14 | Doorbell Camera Installation Ulster County NY | https://gamma.app/docs/13mb7usf7ym4w11 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-ulster-county
 2026-12-14 | Doorbell Camera Installation Westchester County NY | https://gamma.app/docs/ane61sdjxrnymd6 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-westchester-county
+2026-12-14 | DVR Upgrade Bronx | https://gamma.app/docs/n8to6gp2gjccljo (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-bronx
+2026-12-14 | DVR Upgrade Brooklyn NY | https://gamma.app/docs/2aww8elsl1213tm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-brooklyn
+2026-12-14 | DVR Upgrade Manhattan | https://gamma.app/docs/o13i7wd5r7rdpi3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-manhattan
+2026-12-14 | DVR Upgrade Nassau County NY | https://gamma.app/docs/xeqa79myf1yp4ae (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-nassau-county
+2026-12-14 | DVR Upgrade Queens NY | https://gamma.app/docs/clh07u7lgww8tv4 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-queens
