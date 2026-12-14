@@ -521,7 +521,10 @@ for _s in ("security-camera-maintenance", "dvr-upgrade", "doorbell-camera-instal
            "floodlight-camera-installation", "wireless-camera-installation", "cat6-installation", "cat6-repair",
            "network-cable-repair", "network-installation", "fiber-optic-installation", "low-voltage-installation",
            "av-sound-installation", "soundbar-installation", "video-wall-installation", "home-automation",
-           "home-automation-installation", "smart-lock-installation", "pa-system-installation"):
+           "home-automation-installation", "smart-lock-installation", "pa-system-installation",
+           # Dec 13 2026: smart home silos had no starting price, so every smart home page failed. Same Dec 2 rule
+           # as home automation: start with an assessment visit at one hour of the area rate, credited to the job.
+           "smart-home-installation", "smart-home-device-installation"):
     START_PRICES.setdefault(_s, dict(AREA_HOURLY))
 for _s in ("alarm-installation", "burglar-alarm-installation", "home-security-system-installation",
            "commercial-security-systems", "intercom-installation", "intercom-repair", "apartment-intercom-system",
