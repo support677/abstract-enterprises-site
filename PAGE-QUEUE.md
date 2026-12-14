@@ -67,7 +67,7 @@ TODO | unifi-access-control-sullivan-county | UniFi Access Control | Sullivan | 
 # Anwar Dec 9 2026: repair-intent gap silos from Google Keyword Planner ("take these ... build pages for all of these ... I can get free traffic") - keyword lists in keywords/<silo>.md, photos in images/<silo>/. Hubs for every silo first, then boroughs/counties silo by silo (highest search volume first); neighborhood spokes later per PAGE PRIORITY.
 LIVE | blink-camera-repair-nyc | Blink Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | cctv-repair-nyc | CCTV Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-14T08:22Z factory | adt-camera-replacement-nyc | ADT Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+LIVE | adt-camera-replacement-nyc | ADT Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-14T08:22Z factory | vivint-camera-replacement-nyc | Vivint Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | lorex-camera-repair-nyc | Lorex Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | night-owl-camera-repair-nyc | Night Owl Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
