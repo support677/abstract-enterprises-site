@@ -624,5 +624,18 @@
   "added": "2026-12-14",
   "tries": 0,
   "v": 4
+ },
+ {
+  "kind": "support",
+  "topic": "How to hide TV wires in NYC walls (and what does it cost?)",
+  "slug": "how-to-hide-tv-wires-in-nyc-walls-and-what-does-it-cost",
+  "service": "tv-installation",
+  "img": "tv|mount|television",
+  "keywords": "keywords/support/how-to-hide-tv-wires-in-nyc-walls-and-what-does-it-cost.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
  }
 ]
