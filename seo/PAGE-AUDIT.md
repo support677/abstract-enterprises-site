@@ -1,20 +1,20 @@
-# Blueprint audit (2026-12-14 00:14 UTC)
+# Blueprint audit (2026-12-14 01:16 UTC)
 
-Checked so far: 3,256 of 3,256 service pages (sweep position 704).
-Pass the full blueprint check: 157. Fail: 3,099.
+Checked so far: 3,256 of 3,258 service pages (sweep position 1,004).
+Pass the full blueprint check: 158. Fail: 3,098.
 Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
-- 2,932 pages: missing <meta> twitter:image
-- 2,930 pages: no visible X date
-- 2,864 pages: missing <meta> twitter:description
-- 2,864 pages: missing <meta> twitter:title
-- 2,848 pages: missing <meta> twitter:card
+- 2,931 pages: missing <meta> twitter:image
+- 2,929 pages: no visible X date
+- 2,863 pages: missing <meta> twitter:description
+- 2,863 pages: missing <meta> twitter:title
+- 2,847 pages: missing <meta> twitter:card
 - 2,490 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
 - 2,484 pages: schema AggregateRating is not ratingValue N / reviewCount N
 - 2,474 pages: rating N / N not shown in visible text
-- 2,000 pages: missing <meta> og:description
+- 1,999 pages: missing <meta> og:description
 - 1,803 pages: rendered word count N (required N-N)
 - 1,793 pages: N figure images (exactly N required)
 - 1,761 pages: no dateModified in schema
@@ -22,10 +22,10 @@ Sent back to the factory for a rebuild this run: 0
 - 1,549 pages: missing <meta> og:type
 - 1,544 pages: no visible FAQ (.faq-question / .faq-answer)
 - 1,511 pages: no HowTo schema
-- 1,485 pages: Service schema: no offers (Offer with the area's starting price)
+- 1,484 pages: Service schema: no offers (Offer with the area's starting price)
 - 1,464 pages: no BreadcrumbList schema
 - 1,450 pages: N /api/contact forms (hero + detail required)
-- 1,392 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
+- 1,391 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
 - 1,299 pages: meta description is N chars (required N-N)
 - 979 pages: missing <meta> og:url
 - 973 pages: missing <meta> og:title
