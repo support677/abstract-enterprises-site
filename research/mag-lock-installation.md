@@ -1,7 +1,26 @@
 # Mag Lock Installation — research pack
 
 ## Anwar's package (Oct 27 2026)
-- PRICE: $1,350 installed (Anwar confirmed Oct 27 2026). Use exactly; never change it. Earlier $1,000 flyers are superseded.
+- PRICE (corrected by Anwar Dec 14 2026): $1,350 installed is the BROOKLYN starting price. Every other area goes up by its area rate, "just like everything else." Area pages never show Brooklyn's $1,350 as their own price.
+- Proposed per-area starting prices (Brooklyn $1,350 + the area's hourly-rate difference x 3 hrs) - PENDING ANWAR'S OK. Until this line says APPROVED, pages outside Brooklyn/Queens state only "from $1,350 in Brooklyn; <area> is priced at our <area> rate - text or call for your exact price," never a number from this table:
+
+| Area | Labor rate | Proposed starting price |
+|---|---|---|
+| Brooklyn | $195/hr | $1,350 |
+| Queens | $195/hr | $1,350 |
+| Bronx | $225/hr | $1,440 |
+| Staten Island | $225/hr | $1,440 |
+| Manhattan | $265/hr | $1,560 |
+| Nassau | $225/hr | $1,440 |
+| Suffolk | $250/hr | $1,515 |
+| Westchester | $235/hr | $1,470 |
+| Rockland | $235/hr | $1,470 |
+| Orange | $250/hr | $1,515 |
+| Putnam | $250/hr | $1,515 |
+| Dutchess | $275/hr | $1,590 |
+| Ulster | $275/hr | $1,590 |
+| Sullivan | $400/hr | $1,965 |
+- Earlier $1,000 flyers are superseded. Never invent other prices.
 - Everything included in the package.
 - Includes: 600–1,200 lb magnetic lock sized to the door; push-to-exit (click-to-exit) button inside; keypad outside; power supply; all wiring and mounting hardware; professional installation; tested and ready to use.
 - Who it's for: corner stores, bodegas, grocery stores, retail shops, offices, restaurants, cafes, small businesses; also building entry doors.

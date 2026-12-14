@@ -5,7 +5,26 @@ Applies to EVERY mag lock installation page, in every area: the NYC / Long Islan
 Structure (same as every service, Anwar Nov 11 2026): this list + the page's own area. Each page weaves in every keyword that fits its area and intent naturally (title, H2/H3s, body, FAQ, alt text), using that page's neighborhood, borough or county as the geo modifier. Never a keyword block.
 
 Rules that still apply (from Anwar's standing rules and research/mag-lock-installation.md):
-- Price: the $1,350 installed package in research/mag-lock-installation.md is the only price. "Cost" / "price" / "quote" keywords are answered with it; never invent other prices.
+- PRICE (corrected by Anwar Dec 14 2026): $1,350 installed is the BROOKLYN starting price. Every other area goes up by its area rate, "just like everything else." Area pages never show Brooklyn's $1,350 as their own price.
+- Proposed per-area starting prices (Brooklyn $1,350 + the area's hourly-rate difference x 3 hrs) - PENDING ANWAR'S OK. Until this line says APPROVED, pages outside Brooklyn/Queens state only "from $1,350 in Brooklyn; <area> is priced at our <area> rate - text or call for your exact price," never a number from this table:
+
+| Area | Labor rate | Proposed starting price |
+|---|---|---|
+| Brooklyn | $195/hr | $1,350 |
+| Queens | $195/hr | $1,350 |
+| Bronx | $225/hr | $1,440 |
+| Staten Island | $225/hr | $1,440 |
+| Manhattan | $265/hr | $1,560 |
+| Nassau | $225/hr | $1,440 |
+| Suffolk | $250/hr | $1,515 |
+| Westchester | $235/hr | $1,470 |
+| Rockland | $235/hr | $1,470 |
+| Orange | $250/hr | $1,515 |
+| Putnam | $250/hr | $1,515 |
+| Dutchess | $275/hr | $1,590 |
+| Ulster | $275/hr | $1,590 |
+| Sullivan | $400/hr | $1,965 |
+- Earlier $1,000 flyers are superseded. Never invent other prices.
 - "Same day", "emergency", "24 hour", "after hours" keywords are answered truthfully: calls and texts are answered 24/7, visits are booked ahead in a 2-hour arrival window, no same-day promises.
 - Fire alarm / egress / code keywords: state only what the cited code says (see the research pack); no legal advice.
 - No DIY wiring or troubleshooting steps ("not locking", "not releasing" keywords get "we diagnose and fix it" plus how to book).
