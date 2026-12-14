@@ -4095,3 +4095,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-14 | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-suffolk-county | QUEUED
 2026-12-14 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-crown-heights-brooklyn-ny | QUEUED
 2026-12-14 | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-manhattan | QUEUED
+2026-12-14 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-coney-island-brooklyn-ny | QUEUED
