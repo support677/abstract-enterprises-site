@@ -151,7 +151,7 @@ TODO | adt-camera-replacement-ulster-county | ADT Camera Replacement | Ulster | 
 TODO | adt-camera-replacement-sullivan-county | ADT Camera Replacement | Sullivan | up /adt-camera-replacement-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | vivint-camera-replacement-manhattan | Vivint Camera Replacement | Manhattan | up /vivint-camera-replacement-nyc | (929) 560-0737 | GBP Bronx
 LIVE | vivint-camera-replacement-brooklyn | Vivint Camera Replacement | Brooklyn | up /vivint-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-14T13:28Z factory | vivint-camera-replacement-queens | Vivint Camera Replacement | Queens | up /vivint-camera-replacement-nyc | (347) 434-6392 | GBP Bronx
+LIVE | vivint-camera-replacement-queens | Vivint Camera Replacement | Queens | up /vivint-camera-replacement-nyc | (347) 434-6392 | GBP Bronx
 TODO | vivint-camera-replacement-bronx | Vivint Camera Replacement | Bronx | up /vivint-camera-replacement-nyc | (646) 490-0629 | GBP Bronx
 TODO | vivint-camera-replacement-staten-island | Vivint Camera Replacement | Staten Island | up /vivint-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | vivint-camera-replacement-nassau-county | Vivint Camera Replacement | Nassau | up /vivint-camera-replacement-long-island | (516) 346-5778 | GBP Brooklyn
@@ -630,7 +630,7 @@ LIVE | security-camera-repair-carroll-gardens-brooklyn-ny | Security Camera Repa
 LIVE | security-camera-repair-city-line-brooklyn-ny | Security Camera Repair | City Line, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-clinton-hill-brooklyn-ny | Security Camera Repair | Clinton Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-cobble-hill-brooklyn-ny | Security Camera Repair | Cobble Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-14T13:28Z factory REBUILD | security-camera-repair-columbia-street-waterfront-brooklyn-ny | Security Camera Repair | Columbia Street Waterfront, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-columbia-street-waterfront-brooklyn-ny | Security Camera Repair | Columbia Street Waterfront, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-14T13:28Z factory REBUILD | security-camera-repair-coney-island-brooklyn-ny | Security Camera Repair | Coney Island, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-14T13:28Z factory REBUILD | security-camera-repair-crown-heights-brooklyn-ny | Security Camera Repair | Crown Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-cypress-hills-brooklyn-ny | Security Camera Repair | Cypress Hills, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn

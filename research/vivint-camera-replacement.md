@@ -82,3 +82,71 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
 - https://www.abstractenterprisessecuritysystems.com/alarm-com-camera-installation-nyc
+
+## Queens, Queens — /vivint-camera-replacement-queens (factory research, 2026-12-14)
+
+- A Queens-area Vivint dealer page describes indoor, outdoor, and doorbell cameras and says many wireless devices can be reinstalled after a move; it does not document replacement procedures for a specific camera model. https://vivint.security/new-york/queens
+- Vivint’s New York page describes professional installation and camera features, but does not provide Queens-specific replacement pricing or a replacement policy. https://www.vivint.com/locations/new-york
+- A Queens camera-repair business says it cannot service Vivint hardware while it is under contract. This is a local provider’s stated policy, not an independently verified rule for all contractors or all Vivint equipment. https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- A Reddit post reports that a Vivint support representative said an older doorbell model could not be replaced because the model was no longer manufactured; the post concerns a doorbell, not a Queens installation. https://www.reddit.com/r/VivintSmartHome/comments/13uu8tw/vivint_support_said_my_doorbell_was_an_old_model/
+- Queens building types and entry/wiring/AV situations; HPD violations, 311 complaints, DOB permits, LPC rules; local news; relevant businesses and blocks; and Queens-specific installation constraints: EMPTY.
+- Google People Also Ask, People Also Search For/related searches, Bing and DuckDuckGo questions, AnswerThePublic-style fan-out, Quora, Yelp, and other requested platform results: EMPTY. The available search results do not establish these results or show the search pages themselves.
+
+### Questions people ask — Vivint Camera Replacement in Queens
+
+- EMPTY — no verifiable Google PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket question results were gathered.
+
+### AI Overview — Vivint Camera Replacement in Queens
+
+- EMPTY — no Google AI Overview result or cited sources were gathered for either requested query.
+
+Sources:
+- https://vivint.security/new-york/queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-orange-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://www.vivint.com/locations/new-york
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens-ny
+- https://www.vivint.com/locations/new-york/queens-village
+- https://www.reddit.com/r/VivintSmartHome/comments/13uu8tw/vivint_support_said_my_doorbell_was_an_old_model/
+
+## Bronx, Bronx — /vivint-camera-replacement-bronx (factory research, 2026-12-14)
+
+- Vivint’s Bronx page advertises professional installation and monitored home-security systems, but does not describe a camera-replacement service or its terms: https://www.vivint.com/locations/new-york/bronx
+- A Bronx camera-repair page says it cannot service Vivint hardware while it is under contract; this is a local provider’s claim, not a verified statement of Vivint’s contract terms. Confirm equipment ownership and service eligibility before promising third-party replacement: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- The same local repair page lists $250–$600 for a single-camera replacement on a working system, but does not establish that this price applies to Vivint equipment: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- NYC LPC guidance says in-kind replacement of existing security cameras is excepted from certain submission requirements; visible-facade installations and exposed conduit may require review. Check the property’s landmark status and the specific proposed work: https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- Bronx building types, entry/wiring/AV situations, HPD violations, 311 complaints, DOB permits, local news, Reddit, Quora, Yelp, and relevant businesses or blocks: EMPTY — no verified findings in the gathered results.
+- Google PAA/PASF, AnswerThePublic-style questions, Bing and DuckDuckGo questions, and Google AI Overview claims: EMPTY — these were not verified in the gathered results.
+
+### Questions people ask — Vivint Camera Replacement in Bronx
+
+- EMPTY — no real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were verified in the gathered results.
+
+### AI Overview — Vivint Camera Replacement in Bronx
+
+- EMPTY — no Google AI Overview or its cited sources were verified.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+- https://www.vivint.com/locations/new-york/bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/install-your-own-camera-system
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- https://www.roloelectronics.com/bronx-ny-security-cameras
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-long-island-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
