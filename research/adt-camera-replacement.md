@@ -37,3 +37,73 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-nyc
 - https://www.adt.com/local/ny
 - https://www.adt.com/local/ny/newyork
+
+## Bronx, Bronx — /adt-camera-replacement-bronx (factory research, 2026-12-14)
+
+- A Bronx camera-repair provider lists single-camera replacement on a working system at **$250–$600**, or **$300–$700 with reconfiguration**. These are that provider’s advertised prices, not an ADT quote or independently verified market rates. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- The same provider says ADT equipment ownership depends on the arrangement and advises customers with failed ADT cameras to contact ADT about warranty replacement. Its claims about leasing and response times are provider statements, not independently verified here. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- A Bronx security-camera business describes multi-family and commercial camera work, including camera placement, cable routing, exterior runs, and weatherproofing. This supports those as relevant service situations, but does not establish how common they are across the Bronx. — https://www.roloelectronics.com/bronx-ny-security-cameras
+- A Bronx-area cabling page states that NYC Administrative Code § 28-105.4.7 exempts certain wiring under 50 volts for signaling, communication, alarm, and data from an electrical permit. Confirm the current rule and its applicability to the specific work and contractor before relying on it. — https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-bronx-river-bronx-ny
+- **EMPTY** — No verified Bronx-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news reports, Reddit threads, or business/block-level evidence about ADT camera replacement was found in the available search results.
+- **EMPTY** — No verified Google PAA, PASF/related searches, AnswerThePublic results, Bing or DuckDuckGo question results, Quora questions, Yelp reviews, or other platform questions were available in the search results.
+
+### Questions people ask — ADT Camera Replacement in Bronx
+
+- **EMPTY** — No real questions from the requested search features or platforms were present in the available results.
+
+### AI Overview — ADT Camera Replacement in Bronx
+
+- **EMPTY** — No Google AI Overview text or cited sources were available in the search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- https://www.mapquest.com/us/new-york/abstract-enterprises-security-systems-security-camera-installation-cctv-camera-installation-surveillance-camera-installation-429300161
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bensonhurst-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/alarm-com-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/resources/adt-blue-cameras-buyer-s-guide-and-alternatives/
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-nyc
+- https://www.safestreets.com/locations/new-york/new-york/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-long-island-ny
+- https://www.roloelectronics.com/bronx-ny-security-cameras
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bushwick-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-bronx-river-bronx-ny
+
+## Brooklyn, Brooklyn — /adt-camera-replacement-brooklyn (factory research, 2026-12-14)
+
+- **Landmarked exteriors can affect camera replacement.** NYC Landmarks Preservation Commission guidance says security-camera installations may qualify for staff-level approval when they meet its criteria; the guidebook also distinguishes in-kind replacement of existing cameras from other visible-facade work. Check the building’s designation and the proposed work with LPC before changing visible mounts or conduit. — https://www.nyc.gov/assets/lpc/downloads/pdf/LPC-Permit-Guidebook.pdf
+- **Brooklyn building conditions noted by local installers include brownstones, walk-ups, multifamily buildings, shops, and buildings with shared vestibules, lobbies, mailrooms, rear yards, basements, and stairwells.** These can affect camera coverage and cable routes; confirm building-owner or board authorization for shared areas. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-south-slope-brooklyn-ny — https://www.roloelectronics.com/brooklyn-ny-security-systems
+- **Existing wiring and equipment ownership matter.** A local repair page says some older ADT cameras may be owned outright, while leased equipment may require ADT service; verify the contract and ownership before planning a replacement. The page’s broader claims about ADT equipment and response times are not independently verified here. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- **Potential replacement constraints include masonry and weak Wi-Fi through brick or stone.** A local repair page describes using existing cable when it tests well and notes that Wi-Fi can be weak through masonry; treat this as installer guidance, not a measured Brooklyn-wide finding. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-fort-hamilton-brooklyn-ny
+- **LPC guidance is the only city-rule source found in this search.** EMPTY for verified Brooklyn-specific HPD violations, 311 complaints, DOB permits, or local news tied to ADT camera replacement.
+- **Yelp result found:** ADT Security Services’ New York listing shows a 1.2 rating from 90 reviews and includes negative customer comments. This is a New York listing, not a Brooklyn-specific camera-replacement review sample. — https://www.yelp.com/biz/adt-security-services-new-york-33
+- EMPTY for verified Reddit, Quora, Google PAA/PASF, AnswerThePublic, Bing, DuckDuckGo, or other platform questions specifically about “ADT camera replacement Brooklyn.”
+- EMPTY for a verified Google AI Overview for “ADT camera replacement Brooklyn” or “ADT camera replacement cost Brooklyn.” No AI Overview claims or cited sources were available to quote.
+
+### Questions people ask — ADT Camera Replacement in Brooklyn
+
+- EMPTY — no real platform questions verified in the available search results.
+
+### AI Overview — ADT Camera Replacement in Brooklyn
+
+- EMPTY — no Google AI Overview was available to verify or quote.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-south-slope-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-brooklyn
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPC-Permit-Guidebook.pdf
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-fort-hamilton-brooklyn-ny
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook%20_Chapter11_HealthSafety.pdf
+- https://senecasecurity.com/services/security-cameras/brownstones/
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-brooklyn-ny
+- https://www.roloelectronics.com/brooklyn-ny-security-systems
+- https://www.imperasecurity.com/security-systems/security-cameras-brooklyn
+- https://cb14brooklyn.com/get-help/
+- https://www.yelp.com/biz/adt-security-services-new-york-33
+- https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-nyc

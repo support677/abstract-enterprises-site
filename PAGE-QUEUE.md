@@ -136,7 +136,7 @@ TODO | cctv-repair-dutchess-county | CCTV Repair | Dutchess | up /cctv-repair-hu
 TODO | cctv-repair-ulster-county | CCTV Repair | Ulster | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | cctv-repair-sullivan-county | CCTV Repair | Sullivan | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | adt-camera-replacement-manhattan | ADT Camera Replacement | Manhattan | up /adt-camera-replacement-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-14T10:48Z factory | adt-camera-replacement-brooklyn | ADT Camera Replacement | Brooklyn | up /adt-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | adt-camera-replacement-brooklyn | ADT Camera Replacement | Brooklyn | up /adt-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | adt-camera-replacement-queens | ADT Camera Replacement | Queens | up /adt-camera-replacement-nyc | (347) 434-6392 | GBP Bronx
 BUILDING 2026-12-14T10:48Z factory | adt-camera-replacement-bronx | ADT Camera Replacement | Bronx | up /adt-camera-replacement-nyc | (646) 490-0629 | GBP Bronx
 TODO | adt-camera-replacement-staten-island | ADT Camera Replacement | Staten Island | up /adt-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
