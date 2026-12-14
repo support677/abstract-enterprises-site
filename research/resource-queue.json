@@ -104,6 +104,19 @@
   "v": 4
  },
  {
+  "kind": "support",
+  "topic": "Who fixes the building intercom: landlord or tenant in NYC?",
+  "slug": "who-fixes-the-building-intercom-landlord-or-tenant-in-nyc",
+  "service": "intercom-repair",
+  "img": "intercom|buzzer",
+  "keywords": "keywords/support/who-fixes-the-building-intercom-landlord-or-tenant-in-nyc.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
+ },
+ {
   "topic": "Package theft statistics and how to stop porch pirates",
   "slug": "package-theft-statistics-and-how-to-stop-porch-pirates",
   "dead": "https://www.safewise.com/blog/package-theft-report/",
