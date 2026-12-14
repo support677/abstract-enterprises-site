@@ -300,3 +300,5 @@ UTC time | cost | summary
 2026-12-14T01:41Z | $0.44 | (factory) audit 300 pages (158/3256 pass so far), 0 queued for rebuild; bing sitemap 200; smart-home-installation-nyc svc research failed: HTTP Error 400: Bad Request; akuvox-intercom-rockland-county svc research failed: HTTP Error 400: Bad Request; smart-home-installation-long-island svc research failed: HTT
 2026-12-14T04:28Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-14T04:47Z | $0.35 | (factory) audit 300 pages (158/3256 pass so far), 0 queued for rebuild; smart-home-installation-nyc svc research failed: HTTP Error 400: Bad Request; akuvox-intercom-rockland-county svc research failed: HTTP Error 400: Bad Request; smart-home-installation-long-island svc research failed: HTTP Error 400: Bad R
+2026-12-14T05:53Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-14T06:08Z | $0.29 | (factory) audit 300 pages (158/3256 pass so far), 20 queued for rebuild; smart-home-installation-nyc svc research failed: OpenRouter HTTP 400 (perplexity/sonar-pro): {"error":{"message":"This API key's spend limit does not cover another paid tool call in this request.","co; akuvox-intercom-rockland-county svc
