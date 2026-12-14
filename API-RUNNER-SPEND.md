@@ -307,3 +307,6 @@ UTC time | cost | summary
 2026-12-14T08:15Z | $1.35 | (factory) resource pages: 1 built
 2026-12-14T08:22Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-14T08:42Z | $0.63 | (factory) audit 300 pages (158/3256 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); FAIL meta description is 164 chars (required 150-160); unbalanced <section>: 22 open vs 21 close; unbalanced <div>: 299 open vs 297 close; FAIL meta description is 175 chars (required 150-160)
+2026-12-14T10:26Z | $0.80 | (factory) resource pages: 2 built
+2026-12-14T10:48Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-14T11:05Z | $0.82 | (factory) audit 300 pages (173/3258 pass so far), 1 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); adt-camera-replacement-brooklyn $0.03; security-camera-repair-bensonhurst-brooklyn-ny $0.10; FAIL §15.7 only 10 of 26 body H2s are questions (at least 40% must be the question people ask, endi
