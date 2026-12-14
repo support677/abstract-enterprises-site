@@ -1,5 +1,22 @@
 # PAGE-QUEUE - STATUS | slug | silo | area | up-link | phone | GBP  (daily run takes the first TODO; format notes at the bottom)
 # QUEUE ORDER (Module 3, Nov 5 2026): before claiming, read seo/ATTRIBUTION.md. The API factory alternates the line that best matches services/areas with booked/paid revenue in seo/attribution-weights.json with the next line in file order, so earners go first but every line still ships. Max-plan page tasks do the same by hand: lean toward what made money, never skip a service entirely.
+# Anwar Dec 14 2026: "of course we need that mag lock installation page" - build the mag lock installation hubs, boroughs and counties next (keyword list + approved photos on file since Dec 7)
+TODO | mag-lock-installation-nyc | Mag Lock Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | mag-lock-installation-long-island | Mag Lock Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | mag-lock-installation-hudson-valley | Mag Lock Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+TODO | mag-lock-installation-manhattan | Mag Lock Installation | Manhattan | up /mag-lock-installation-nyc | (929) 560-0737 | GBP Bronx
+TODO | mag-lock-installation-brooklyn | Mag Lock Installation | Brooklyn | up /mag-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | mag-lock-installation-queens | Mag Lock Installation | Queens | up /mag-lock-installation-nyc | (347) 434-6392 | GBP Bronx
+TODO | mag-lock-installation-bronx | Mag Lock Installation | Bronx | up /mag-lock-installation-nyc | (646) 490-0629 | GBP Bronx
+TODO | mag-lock-installation-staten-island | Mag Lock Installation | Staten Island | up /mag-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | mag-lock-installation-nassau-county | Mag Lock Installation | Nassau | up /mag-lock-installation-long-island | (516) 346-5778 | GBP Brooklyn
+TODO | mag-lock-installation-suffolk-county | Mag Lock Installation | Suffolk | up /mag-lock-installation-long-island | (631) 407-2884 | GBP Brooklyn
+TODO | mag-lock-installation-westchester-county | Mag Lock Installation | Westchester | up /mag-lock-installation-hudson-valley | (914) 877-2578 | GBP Bronx
+TODO | mag-lock-installation-rockland-county | Mag Lock Installation | Rockland | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | mag-lock-installation-orange-county | Mag Lock Installation | Orange | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | mag-lock-installation-putnam-county | Mag Lock Installation | Putnam | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | mag-lock-installation-dutchess-county | Mag Lock Installation | Dutchess | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | mag-lock-installation-ulster-county | Mag Lock Installation | Ulster | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 # Anwar Dec 12 2026: sent the smart home photos - build the smart home installation hubs, boroughs and counties next
 TODO | smart-home-installation-nyc | Smart Home Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | smart-home-installation-long-island | Smart Home Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -1047,22 +1064,6 @@ TODO | reolink-camera-installation-putnam-county | Reolink Camera Installation |
 TODO | reolink-camera-installation-dutchess-county | Reolink Camera Installation | Dutchess | up /reolink-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | reolink-camera-installation-ulster-county | Reolink Camera Installation | Ulster | up /reolink-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | security-cameras-ulster-county | Security Cameras | Ulster | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | mag-lock-installation-nyc | Mag Lock Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | mag-lock-installation-long-island | Mag Lock Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | mag-lock-installation-hudson-valley | Mag Lock Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-TODO | mag-lock-installation-manhattan | Mag Lock Installation | Manhattan | up /mag-lock-installation-nyc | (929) 560-0737 | GBP Bronx
-TODO | mag-lock-installation-brooklyn | Mag Lock Installation | Brooklyn | up /mag-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
-TODO | mag-lock-installation-queens | Mag Lock Installation | Queens | up /mag-lock-installation-nyc | (347) 434-6392 | GBP Bronx
-TODO | mag-lock-installation-bronx | Mag Lock Installation | Bronx | up /mag-lock-installation-nyc | (646) 490-0629 | GBP Bronx
-TODO | mag-lock-installation-staten-island | Mag Lock Installation | Staten Island | up /mag-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
-TODO | mag-lock-installation-nassau-county | Mag Lock Installation | Nassau | up /mag-lock-installation-long-island | (516) 346-5778 | GBP Brooklyn
-TODO | mag-lock-installation-suffolk-county | Mag Lock Installation | Suffolk | up /mag-lock-installation-long-island | (631) 407-2884 | GBP Brooklyn
-TODO | mag-lock-installation-westchester-county | Mag Lock Installation | Westchester | up /mag-lock-installation-hudson-valley | (914) 877-2578 | GBP Bronx
-TODO | mag-lock-installation-rockland-county | Mag Lock Installation | Rockland | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | mag-lock-installation-orange-county | Mag Lock Installation | Orange | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | mag-lock-installation-putnam-county | Mag Lock Installation | Putnam | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | mag-lock-installation-dutchess-county | Mag Lock Installation | Dutchess | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | mag-lock-installation-ulster-county | Mag Lock Installation | Ulster | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 
 ## REBUILD (Anwar 2026-10-17: existing pages Google reported 'Crawled - currently not indexed' on 2026-10-17 because they are near-duplicate templates. Rebuild each IN PLACE to the full blueprint, same URL. Taken BEFORE TODO lines - see DAILY-RUN.md 'Rebuild lines'.)
 # Anwar Nov 14 2026: rebuild EVERY fire alarm page to the full blueprint, same URL. Fire alarm = NFPA 72 COMMERCIAL work, not burglar alarm.
