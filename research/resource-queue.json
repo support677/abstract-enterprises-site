@@ -78,6 +78,19 @@
   "v": 4
  },
  {
+  "kind": "support",
+  "topic": "Best security camera placement for a Brooklyn brownstone or storefront",
+  "slug": "best-security-camera-placement-for-a-brooklyn-brownstone-or-storefront",
+  "service": "security-camera-installation",
+  "img": "brownstone|storefront|camera|bullet|dome",
+  "keywords": "keywords/support/best-security-camera-placement-for-a-brooklyn-brownstone-or-storefront.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
+ },
+ {
   "topic": "Package theft statistics and how to stop porch pirates",
   "slug": "package-theft-statistics-and-how-to-stop-porch-pirates",
   "dead": "https://www.safewise.com/blog/package-theft-report/",
