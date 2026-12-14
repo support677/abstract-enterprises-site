@@ -463,3 +463,4 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-14 | Floodlight Camera Installation Putnam County NY | https://gamma.app/docs/4svu0gxpjis67f4 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-putnam-county
 2026-12-14 | Floodlight Camera Installation Queens | https://gamma.app/docs/qc2n7ujmr8eadut (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-queens
 2026-12-14 | Floodlight Camera Installation Rockland County | https://gamma.app/docs/hg4of22in1micsb (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-rockland-county
+2026-12-14 | Floodlight Camera Installation Manhattan | https://gamma.app/docs/b4cp4noeepap9tx (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-manhattan
