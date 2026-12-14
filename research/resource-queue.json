@@ -9,7 +9,7 @@
   "linkers": [],
   "status": "todo",
   "added": "2026-12-14",
-  "tries": 0,
+  "tries": 1,
   "v": 4
  },
  {
@@ -20,10 +20,12 @@
   "img": "nvr|dvr|recorder|camera",
   "keywords": "keywords/support/how-long-do-security-cameras-record.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-14",
+  "title": "How Long Do Security Cameras Record? DVR and NVR Storage (2026)"
  },
  {
   "kind": "support",
@@ -35,7 +37,7 @@
   "linkers": [],
   "status": "todo",
   "added": "2026-12-14",
-  "tries": 0,
+  "tries": 1,
   "v": 4
  },
  {
@@ -48,7 +50,7 @@
   "linkers": [],
   "status": "todo",
   "added": "2026-12-14",
-  "tries": 0,
+  "tries": 1,
   "v": 4
  },
  {

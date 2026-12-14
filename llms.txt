@@ -173,3 +173,7 @@ A longer version with every borough and county page is at https://www.abstracten
 - [Privacy policy](https://www.abstractenterprisessecuritysystems.com/privacy-policy)
 
 ---
+
+## Resources
+Current statistics and buyer's guides, every number sourced.
+- [How Long Do Security Cameras Record? DVR and NVR Storage (2026)](https://www.abstractenterprisessecuritysystems.com/resources/how-long-do-security-cameras-record/): There is no standard length of time a security camera system records. A DVR or NVR keeps footage until its usable storage fills, and many systems then overwrite the oldest video. How many days that ta
