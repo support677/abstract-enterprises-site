@@ -296,3 +296,5 @@ UTC time | cost | summary
 2026-12-14T04:06Z | $0.44 | (factory) audit 300 pages (157/3256 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); FAIL dateModified 2026-12-14 is in the future; §15.7 only 0 of 22 body H2s are questions (at least 40% must be the question people ask, ending in '?'); §15.8 no visible "Published <Month D, YY
 2026-12-14T00:26Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-14T00:43Z | $0.32 | (factory) audit 300 pages (157/3256 pass so far), 0 queued for rebuild; bing sitemap 200; smart-home-installation-nyc svc research failed: HTTP Error 400: Bad Request; smart-home-installation-long-island svc research failed: HTTP Error 400: Bad Request; smart-home-installation-hudson-valley svc research faile
+2026-12-14T01:25Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-14T01:41Z | $0.44 | (factory) audit 300 pages (158/3256 pass so far), 0 queued for rebuild; bing sitemap 200; smart-home-installation-nyc svc research failed: HTTP Error 400: Bad Request; akuvox-intercom-rockland-county svc research failed: HTTP Error 400: Bad Request; smart-home-installation-long-island svc research failed: HTT
