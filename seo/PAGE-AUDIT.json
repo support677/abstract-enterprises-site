@@ -1,81 +1,81 @@
 {
 "2n-intercom-bronx": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-brooklyn": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-hudson-valley": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-long-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-manhattan": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-nassau-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-nyc": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-queens": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-rockland-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-staten-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-sullivan-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "2n-intercom-westchester-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "_": {
-"cursor": 3060
+"cursor": 104
 },
 "access-control-installation-allerton-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 53,
 "first": [
 "rendered word count 4,139 (required 12,000-25,000)",
@@ -140,7 +140,7 @@
 ]
 },
 "access-control-installation-bath-beach-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Bath Beach usually starts with a door that already exists and a key that has be'",
@@ -162,7 +162,7 @@
 ]
 },
 "access-control-installation-bathgate-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 51,
 "first": [
 "rendered word count 4,341 (required 12,000-25,000)",
@@ -225,7 +225,7 @@
 ]
 },
 "access-control-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -249,7 +249,7 @@
 ]
 },
 "access-control-installation-baychester-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 49,
 "first": [
 "rendered word count 5,507 (required 12,000-25,000)",
@@ -310,7 +310,7 @@
 ]
 },
 "access-control-installation-bedford-park-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -334,7 +334,7 @@
 ]
 },
 "access-control-installation-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Bedford Stuyvesant is mostly about old doors that now have more people behind t'",
@@ -356,7 +356,7 @@
 ]
 },
 "access-control-installation-belmont-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 49,
 "first": [
 "rendered word count 6,076 (required 12,000-25,000)",
@@ -417,7 +417,7 @@
 ]
 },
 "access-control-installation-bensonhurst-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -441,7 +441,7 @@
 ]
 },
 "access-control-installation-bergen-beach-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Bergen Beach is mostly a house job.'",
@@ -463,7 +463,7 @@
 ]
 },
 "access-control-installation-beverley-square-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 130,
 "first": [
 "rendered word count 7,184 (required 12,000-25,000)",
@@ -565,7 +565,7 @@
 ]
 },
 "access-control-installation-boerum-hill-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -591,7 +591,7 @@
 ]
 },
 "access-control-installation-borough-park-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Borough Park is mostly about institutions and big households.'",
@@ -613,7 +613,7 @@
 ]
 },
 "access-control-installation-brighton-beach-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -639,7 +639,7 @@
 ]
 },
 "access-control-installation-bronx": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 38,
 "first": [
 "rendered word count 6,558 (required 12,000-25,000)",
@@ -689,7 +689,7 @@
 ]
 },
 "access-control-installation-bronx-river-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 52,
 "first": [
 "rendered word count 4,074 (required 12,000-25,000)",
@@ -753,7 +753,7 @@
 ]
 },
 "access-control-installation-bronxdale-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 52,
 "first": [
 "rendered word count 4,387 (required 12,000-25,000)",
@@ -817,7 +817,7 @@
 ]
 },
 "access-control-installation-bronxwood-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 50,
 "first": [
 "rendered word count 4,453 (required 12,000-25,000)",
@@ -879,7 +879,7 @@
 ]
 },
 "access-control-installation-brooklyn": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 99,
 "first": [
 "rendered word count 6,714 (required 12,000-25,000)",
@@ -950,7 +950,7 @@
 ]
 },
 "access-control-installation-brooklyn-chinatown-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Brooklyn Chinatown is a door-by-door decision about who gets in along the Eight'",
@@ -972,7 +972,7 @@
 ]
 },
 "access-control-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Brooklyn Heights is mostly a question of where things are allowed to go.'",
@@ -994,7 +994,7 @@
 ]
 },
 "access-control-installation-brooklyn-navy-yard-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 130,
 "first": [
 "rendered word count 7,206 (required 12,000-25,000)",
@@ -1096,7 +1096,7 @@
 ]
 },
 "access-control-installation-brownsville-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 131,
 "first": [
 "rendered word count 7,162 (required 12,000-25,000)",
@@ -1199,7 +1199,7 @@
 ]
 },
 "access-control-installation-bruckner-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 49,
 "first": [
 "rendered word count 5,738 (required 12,000-25,000)",
@@ -1260,7 +1260,7 @@
 ]
 },
 "access-control-installation-bushwick-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Bushwick starts at the street door, because that is where the trouble reported '",
@@ -1282,7 +1282,7 @@
 ]
 },
 "access-control-installation-cadman-plaza-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 131,
 "first": [
 "rendered word count 7,184 (required 12,000-25,000)",
@@ -1385,7 +1385,7 @@
 ]
 },
 "access-control-installation-canarsie-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 131,
 "first": [
 "rendered word count 7,162 (required 12,000-25,000)",
@@ -1488,7 +1488,7 @@
 ]
 },
 "access-control-installation-carroll-gardens-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Carroll Gardens usually starts at the top of a stoop, in front of a pair of tal'",
@@ -1510,7 +1510,7 @@
 ]
 },
 "access-control-installation-castle-hill-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 49,
 "first": [
 "rendered word count 5,203 (required 12,000-25,000)",
@@ -1571,7 +1571,7 @@
 ]
 },
 "access-control-installation-city-island-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 49,
 "first": [
 "rendered word count 5,429 (required 12,000-25,000)",
@@ -1632,7 +1632,7 @@
 ]
 },
 "access-control-installation-city-line-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -1657,7 +1657,7 @@
 ]
 },
 "access-control-installation-claremont-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 51,
 "first": [
 "rendered word count 6,476 (required 12,000-25,000)",
@@ -1720,7 +1720,7 @@
 ]
 },
 "access-control-installation-clason-point-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -1744,7 +1744,7 @@
 ]
 },
 "access-control-installation-clinton-hill-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Clinton Hill starts with a door that was never built for it: a tall pair of woo'",
@@ -1766,7 +1766,7 @@
 ]
 },
 "access-control-installation-co-op-city-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 52,
 "first": [
 "rendered word count 4,821 (required 12,000-25,000)",
@@ -1830,7 +1830,7 @@
 ]
 },
 "access-control-installation-cobble-hill-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -1855,7 +1855,7 @@
 ]
 },
 "access-control-installation-columbia-street-waterfront-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Columbia Street Waterfront is mostly about shared doors with many owners behind'",
@@ -1877,7 +1877,7 @@
 ]
 },
 "access-control-installation-concourse-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 49,
 "first": [
 "rendered word count 6,678 (required 12,000-25,000)",
@@ -1938,7 +1938,7 @@
 ]
 },
 "access-control-installation-coney-island-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Coney Island is mostly a question of scale and water.'",
@@ -1960,7 +1960,7 @@
 ]
 },
 "access-control-installation-country-club-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -1984,7 +1984,7 @@
 ]
 },
 "access-control-installation-crotona-park-east-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 51,
 "first": [
 "rendered word count 4,616 (required 12,000-25,000)",
@@ -2047,7 +2047,7 @@
 ]
 },
 "access-control-installation-crown-heights-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Crown Heights starts with one plain fact: most entrances here are shared.'",
@@ -2069,7 +2069,7 @@
 ]
 },
 "access-control-installation-cypress-hills-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 131,
 "first": [
 "rendered word count 7,184 (required 12,000-25,000)",
@@ -2172,7 +2172,7 @@
 ]
 },
 "access-control-installation-ditmas-park-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Ditmas Park starts with a fact most installers miss: this is a neighborhood of '",
@@ -2194,7 +2194,7 @@
 ]
 },
 "access-control-installation-downtown-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Downtown Brooklyn is mostly about doors you share with someone else.'",
@@ -2216,7 +2216,7 @@
 ]
 },
 "access-control-installation-dumbo-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -2243,7 +2243,7 @@
 ]
 },
 "access-control-installation-dutchess-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 54,
 "first": [
 "rendered word count 5,234 (required 12,000-25,000)",
@@ -2303,7 +2303,7 @@
 ]
 },
 "access-control-installation-dyker-heights-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 131,
 "first": [
 "rendered word count 7,184 (required 12,000-25,000)",
@@ -2406,7 +2406,7 @@
 ]
 },
 "access-control-installation-east-flatbush-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in East Flatbush starts with a plain test: does the street door close and lock by '",
@@ -2428,7 +2428,7 @@
 ]
 },
 "access-control-installation-east-new-york-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in East New York means three quite different jobs.'",
@@ -2450,7 +2450,7 @@
 ]
 },
 "access-control-installation-east-tremont-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 51,
 "first": [
 "rendered word count 4,700 (required 12,000-25,000)",
@@ -2513,7 +2513,7 @@
 ]
 },
 "access-control-installation-east-williamsburg-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in East Williamsburg is mostly about one problem: a single street door that dozens'",
@@ -2535,7 +2535,7 @@
 ]
 },
 "access-control-installation-eastchester-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -2559,7 +2559,7 @@
 ]
 },
 "access-control-installation-edenwald-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -2583,7 +2583,7 @@
 ]
 },
 "access-control-installation-edgewater-park-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 50,
 "first": [
 "rendered word count 5,841 (required 12,000-25,000)",
@@ -2645,7 +2645,7 @@
 ]
 },
 "access-control-installation-fairmount-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 49,
 "first": [
 "rendered word count 6,568 (required 12,000-25,000)",
@@ -2706,7 +2706,7 @@
 ]
 },
 "access-control-installation-fieldston-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -2731,7 +2731,7 @@
 ]
 },
 "access-control-installation-fiske-terrace-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 131,
 "first": [
 "rendered word count 7,184 (required 12,000-25,000)",
@@ -2834,7 +2834,7 @@
 ]
 },
 "access-control-installation-flatbush-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Flatbush starts with a street door that actually locks.'",
@@ -2856,7 +2856,7 @@
 ]
 },
 "access-control-installation-flatlands-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Flatlands starts with the door, not the reader.'",
@@ -2878,7 +2878,7 @@
 ]
 },
 "access-control-installation-fordham-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 50,
 "first": [
 "rendered word count 7,406 (required 12,000-25,000)",
@@ -2940,7 +2940,7 @@
 ]
 },
 "access-control-installation-fort-greene-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Fort Greene starts with a door most of the city never sees: a tall pair of wood'",
@@ -2962,7 +2962,7 @@
 ]
 },
 "access-control-installation-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 131,
 "first": [
 "rendered word count 7,184 (required 12,000-25,000)",
@@ -3065,7 +3065,7 @@
 ]
 },
 "access-control-installation-foxhurst-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 49,
 "first": [
 "rendered word count 6,441 (required 12,000-25,000)",
@@ -3126,7 +3126,7 @@
 ]
 },
 "access-control-installation-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -3152,7 +3152,7 @@
 ]
 },
 "access-control-installation-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Gerritsen Beach is mostly about houses, not lobbies.'",
@@ -3174,7 +3174,7 @@
 ]
 },
 "access-control-installation-gowanus-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -3200,7 +3200,7 @@
 ]
 },
 "access-control-installation-gravesend-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Gravesend is mostly about deciding who holds the keys to doors that a lot of pe'",
@@ -3222,7 +3222,7 @@
 ]
 },
 "access-control-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Greenpoint means fob, card, keypad or phone entry fitted to three very differen'",
@@ -3244,7 +3244,7 @@
 ]
 },
 "access-control-installation-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Greenwood Heights is mostly about small doors used by many people over many yea'",
@@ -3266,7 +3266,7 @@
 ]
 },
 "access-control-installation-harding-park-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -3290,7 +3290,7 @@
 ]
 },
 "access-control-installation-highbridge-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 50,
 "first": [
 "rendered word count 7,624 (required 12,000-25,000)",
@@ -3352,7 +3352,7 @@
 ]
 },
 "access-control-installation-highland-park-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 131,
 "first": [
 "rendered word count 7,184 (required 12,000-25,000)",
@@ -3455,7 +3455,7 @@
 ]
 },
 "access-control-installation-homecrest-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Homecrest means replacing keys nobody can count with fobs, codes, cards and pho'",
@@ -3477,7 +3477,7 @@
 ]
 },
 "access-control-installation-hudson-hill-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 51,
 "first": [
 "rendered word count 4,539 (required 12,000-25,000)",
@@ -3540,7 +3540,7 @@
 ]
 },
 "access-control-installation-hudson-valley": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 41,
 "first": [
 "rendered word count 6,971 (required 12,000-25,000)",
@@ -3591,7 +3591,7 @@
 ]
 },
 "access-control-installation-hunts-point-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 49,
 "first": [
 "rendered word count 7,556 (required 12,000-25,000)",
@@ -3652,7 +3652,7 @@
 ]
 },
 "access-control-installation-indian-village-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -3676,7 +3676,7 @@
 ]
 },
 "access-control-installation-jerome-park-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 51,
 "first": [
 "rendered word count 4,627 (required 12,000-25,000)",
@@ -3739,7 +3739,7 @@
 ]
 },
 "access-control-installation-kensington-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('access control installation'): 'Fobs, codes, phone keys and video entry for Kensington doors that dozens of people use every day, built on a d'",
@@ -3762,7 +3762,7 @@
 ]
 },
 "access-control-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 51,
 "first": [
 "rendered word count 4,566 (required 12,000-25,000)",
@@ -3825,7 +3825,7 @@
 ]
 },
 "access-control-installation-kingsbridge-heights-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -3848,7 +3848,7 @@
 ]
 },
 "access-control-installation-laconia-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -3871,7 +3871,7 @@
 ]
 },
 "access-control-installation-locust-point-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 52,
 "first": [
 "rendered word count 3,954 (required 12,000-25,000)",
@@ -3935,7 +3935,7 @@
 ]
 },
 "access-control-installation-long-island": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 47,
 "first": [
 "rendered word count 9,428 (required 12,000-25,000)",
@@ -3986,7 +3986,7 @@
 ]
 },
 "access-control-installation-longwood-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 51,
 "first": [
 "rendered word count 4,608 (required 12,000-25,000)",
@@ -4049,7 +4049,7 @@
 ]
 },
 "access-control-installation-madison-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Madison, Brooklyn usually starts with a building that has more entrances than i'",
@@ -4071,7 +4071,7 @@
 ]
 },
 "access-control-installation-manhattan": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 70,
 "first": [
 "rendered word count 8,598 (required 12,000-25,000)",
@@ -4146,7 +4146,7 @@
 ]
 },
 "access-control-installation-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Access control installation in Manhattan Beach covers two very different kinds of entrance on one small penins'",
@@ -4168,7 +4168,7 @@
 ]
 },
 "access-control-installation-mapleton-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 131,
 "first": [
 "rendered word count 7,162 (required 12,000-25,000)",
@@ -4271,7 +4271,7 @@
 ]
 },
 "access-control-installation-marine-park-brooklyn-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -4296,7 +4296,7 @@
 ]
 },
 "access-control-installation-melrose-bronx-ny": {
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -200423,7 +200423,7 @@
 ]
 },
 "tv-installation-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 196,
 "first": [
 "rendered word count 2,819 (required 12,000-25,000)",
@@ -200505,7 +200505,7 @@
 ]
 },
 "tv-installation-silver-beach-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1928,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -200769,7 +200769,7 @@
 ]
 },
 "tv-installation-soundview-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -201033,7 +201033,7 @@
 ]
 },
 "tv-installation-south-slope-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 47,
 "first": [
 "rendered word count 3,491 (required 12,000-25,000)",
@@ -201088,7 +201088,7 @@
 ]
 },
 "tv-installation-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -201110,7 +201110,7 @@
 ]
 },
 "tv-installation-spring-creek-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 196,
 "first": [
 "rendered word count 3,111 (required 12,000-25,000)",
@@ -201192,7 +201192,7 @@
 ]
 },
 "tv-installation-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1929,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -201457,7 +201457,7 @@
 ]
 },
 "tv-installation-starrett-city-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 51,
 "first": [
 "rendered word count 3,140 (required 12,000-25,000)",
@@ -201520,7 +201520,7 @@
 ]
 },
 "tv-installation-staten-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 903,
 "first": [
 "rendered word count 3,314 (required 12,000-25,000)",
@@ -201727,7 +201727,7 @@
 ]
 },
 "tv-installation-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 43,
 "first": [
 "rendered word count 4,544 (required 12,000-25,000)",
@@ -201782,7 +201782,7 @@
 ]
 },
 "tv-installation-suffolk-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 741,
 "first": [
 "rendered word count 5,926 (required 12,000-25,000)",
@@ -201927,7 +201927,7 @@
 ]
 },
 "tv-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 112,
 "first": [
 "rendered word count 3,364 (required 12,000-25,000)",
@@ -202002,7 +202002,7 @@
 ]
 },
 "tv-installation-the-hub-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1928,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -202266,7 +202266,7 @@
 ]
 },
 "tv-installation-throggs-neck-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1928,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -202530,7 +202530,7 @@
 ]
 },
 "tv-installation-tremont-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -202794,7 +202794,7 @@
 ]
 },
 "tv-installation-ulster-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 750,
 "first": [
 "rendered word count 6,396 (required 12,000-25,000)",
@@ -202931,7 +202931,7 @@
 ]
 },
 "tv-installation-unionport-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -203195,7 +203195,7 @@
 ]
 },
 "tv-installation-university-heights-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1929,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -203460,7 +203460,7 @@
 ]
 },
 "tv-installation-van-cortlandt-village-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1929,
 "first": [
 "rendered word count 3,697 (required 12,000-25,000)",
@@ -203725,7 +203725,7 @@
 ]
 },
 "tv-installation-van-nest-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1928,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -203989,7 +203989,7 @@
 ]
 },
 "tv-installation-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 87,
 "first": [
 "rendered word count 2,685 (required 12,000-25,000)",
@@ -204064,7 +204064,7 @@
 ]
 },
 "tv-installation-wakefield-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -204328,7 +204328,7 @@
 ]
 },
 "tv-installation-washingtonville-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1929,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -204593,7 +204593,7 @@
 ]
 },
 "tv-installation-weeksville-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 41,
 "first": [
 "rendered word count 4,491 (required 12,000-25,000)",
@@ -204646,7 +204646,7 @@
 ]
 },
 "tv-installation-west-farms-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1928,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -204910,7 +204910,7 @@
 ]
 },
 "tv-installation-westchester-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1171,
 "first": [
 "rendered word count 3,310 (required 12,000-25,000)",
@@ -205111,7 +205111,7 @@
 ]
 },
 "tv-installation-westchester-heights-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1929,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -205376,7 +205376,7 @@
 ]
 },
 "tv-installation-westchester-square-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1929,
 "first": [
 "rendered word count 3,683 (required 12,000-25,000)",
@@ -205641,7 +205641,7 @@
 ]
 },
 "tv-installation-williamsbridge-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1929,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -205906,7 +205906,7 @@
 ]
 },
 "tv-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 77,
 "first": [
 "rendered word count 6,252 (required 12,000-25,000)",
@@ -205969,7 +205969,7 @@
 ]
 },
 "tv-installation-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -205996,7 +205996,7 @@
 ]
 },
 "tv-installation-wingate-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -206022,7 +206022,7 @@
 ]
 },
 "tv-installation-woodlawn-heights-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -206048,7 +206048,7 @@
 ]
 },
 "tv-installation-woodstock-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 1928,
 "first": [
 "rendered word count 3,669 (required 12,000-25,000)",
@@ -206312,7 +206312,7 @@
 ]
 },
 "tv-installation-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 10,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -206334,7 +206334,7 @@
 ]
 },
 "tv-mounting-prices-bronx": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 43,
 "first": [
 "rendered word count 10,713 (required 12,000-25,000)",
@@ -206389,7 +206389,7 @@
 ]
 },
 "tv-mounting-prices-brooklyn": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 44,
 "first": [
 "rendered word count 9,842 (required 12,000-25,000)",
@@ -206445,7 +206445,7 @@
 ]
 },
 "tv-mounting-prices-dutchess-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 46,
 "first": [
 "rendered word count 10,538 (required 12,000-25,000)",
@@ -206501,7 +206501,7 @@
 ]
 },
 "tv-mounting-prices-hudson-valley": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 43,
 "first": [
 "rendered word count 9,480 (required 12,000-25,000)",
@@ -206554,7 +206554,7 @@
 ]
 },
 "tv-mounting-prices-long-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 52,
 "first": [
 "rendered word count 9,569 (required 12,000-25,000)",
@@ -206616,7 +206616,7 @@
 ]
 },
 "tv-mounting-prices-manhattan": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 49,
 "first": [
 "rendered word count 9,752 (required 12,000-25,000)",
@@ -206675,7 +206675,7 @@
 ]
 },
 "tv-mounting-prices-nassau-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 55,
 "first": [
 "rendered word count 10,331 (required 12,000-25,000)",
@@ -206740,7 +206740,7 @@
 ]
 },
 "tv-mounting-prices-nyc": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 46,
 "first": [
 "rendered word count 9,647 (required 12,000-25,000)",
@@ -206796,7 +206796,7 @@
 ]
 },
 "tv-mounting-prices-orange-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 47,
 "first": [
 "rendered word count 10,501 (required 12,000-25,000)",
@@ -206853,7 +206853,7 @@
 ]
 },
 "tv-mounting-prices-putnam-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 46,
 "first": [
 "rendered word count 10,290 (required 12,000-25,000)",
@@ -206909,7 +206909,7 @@
 ]
 },
 "tv-mounting-prices-queens": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 47,
 "first": [
 "rendered word count 10,461 (required 12,000-25,000)",
@@ -206966,7 +206966,7 @@
 ]
 },
 "tv-mounting-prices-rockland-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 47,
 "first": [
 "rendered word count 10,182 (required 12,000-25,000)",
@@ -207022,7 +207022,7 @@
 ]
 },
 "tv-mounting-prices-staten-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 44,
 "first": [
 "rendered word count 10,080 (required 12,000-25,000)",
@@ -207077,7 +207077,7 @@
 ]
 },
 "tv-mounting-prices-suffolk-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 53,
 "first": [
 "rendered word count 10,010 (required 12,000-25,000)",
@@ -207140,7 +207140,7 @@
 ]
 },
 "tv-mounting-prices-ulster-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 45,
 "first": [
 "rendered word count 10,968 (required 12,000-25,000)",
@@ -207195,7 +207195,7 @@
 ]
 },
 "tv-mounting-prices-westchester-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 46,
 "first": [
 "rendered word count 9,476 (required 12,000-25,000)",
@@ -207251,7 +207251,7 @@
 ]
 },
 "ubiquiti-camera-installation-bronx": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 204,
 "first": [
 "rendered word count 5,379 (required 12,000-25,000)",
@@ -207314,7 +207314,7 @@
 ]
 },
 "ubiquiti-camera-installation-brooklyn": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 191,
 "first": [
 "rendered word count 5,356 (required 12,000-25,000)",
@@ -207378,7 +207378,7 @@
 ]
 },
 "ubiquiti-camera-installation-dutchess-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 245,
 "first": [
 "rendered word count 5,529 (required 12,000-25,000)",
@@ -207440,7 +207440,7 @@
 ]
 },
 "ubiquiti-camera-installation-hudson-valley": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 204,
 "first": [
 "rendered word count 5,650 (required 12,000-25,000)",
@@ -207495,7 +207495,7 @@
 ]
 },
 "ubiquiti-camera-installation-long-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 195,
 "first": [
 "rendered word count 5,648 (required 12,000-25,000)",
@@ -207556,7 +207556,7 @@
 ]
 },
 "ubiquiti-camera-installation-manhattan": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 175,
 "first": [
 "rendered word count 5,229 (required 12,000-25,000)",
@@ -207616,7 +207616,7 @@
 ]
 },
 "ubiquiti-camera-installation-nassau-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 235,
 "first": [
 "rendered word count 5,343 (required 12,000-25,000)",
@@ -207680,7 +207680,7 @@
 ]
 },
 "ubiquiti-camera-installation-nyc": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 157,
 "first": [
 "rendered word count 5,840 (required 12,000-25,000)",
@@ -207735,7 +207735,7 @@
 ]
 },
 "ubiquiti-camera-installation-orange-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 229,
 "first": [
 "rendered word count 5,528 (required 12,000-25,000)",
@@ -207801,7 +207801,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-bronx": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 226,
 "first": [
 "rendered word count 2,240 (required 12,000-25,000)",
@@ -207905,7 +207905,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-brooklyn": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 226,
 "first": [
 "rendered word count 2,194 (required 12,000-25,000)",
@@ -208009,7 +208009,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 231,
 "first": [
 "rendered word count 2,240 (required 12,000-25,000)",
@@ -208116,7 +208116,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 216,
 "first": [
 "rendered word count 2,286 (required 12,000-25,000)",
@@ -208222,7 +208222,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-long-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 230,
 "first": [
 "rendered word count 2,240 (required 12,000-25,000)",
@@ -208328,7 +208328,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-manhattan": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 231,
 "first": [
 "rendered word count 2,200 (required 12,000-25,000)",
@@ -208435,7 +208435,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-nassau-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 231,
 "first": [
 "rendered word count 2,240 (required 12,000-25,000)",
@@ -208542,7 +208542,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-nyc": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 229,
 "first": [
 "rendered word count 2,194 (required 12,000-25,000)",
@@ -208647,7 +208647,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-orange-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 231,
 "first": [
 "rendered word count 2,240 (required 12,000-25,000)",
@@ -208754,7 +208754,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-putnam-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 231,
 "first": [
 "rendered word count 2,240 (required 12,000-25,000)",
@@ -208861,7 +208861,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-queens": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 231,
 "first": [
 "rendered word count 2,194 (required 12,000-25,000)",
@@ -208968,7 +208968,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-rockland-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 231,
 "first": [
 "rendered word count 2,240 (required 12,000-25,000)",
@@ -209075,7 +209075,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-staten-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 226,
 "first": [
 "rendered word count 2,240 (required 12,000-25,000)",
@@ -209179,7 +209179,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 231,
 "first": [
 "rendered word count 2,240 (required 12,000-25,000)",
@@ -209286,7 +209286,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-ulster-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 231,
 "first": [
 "rendered word count 2,240 (required 12,000-25,000)",
@@ -209393,7 +209393,7 @@
 ]
 },
 "ubiquiti-camera-installation-prices-westchester-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 231,
 "first": [
 "rendered word count 2,240 (required 12,000-25,000)",
@@ -209500,7 +209500,7 @@
 ]
 },
 "ubiquiti-camera-installation-putnam-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -209525,7 +209525,7 @@
 ]
 },
 "ubiquiti-camera-installation-queens": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 212,
 "first": [
 "rendered word count 5,465 (required 12,000-25,000)",
@@ -209589,7 +209589,7 @@
 ]
 },
 "ubiquiti-camera-installation-rockland-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 243,
 "first": [
 "rendered word count 5,351 (required 12,000-25,000)",
@@ -209654,7 +209654,7 @@
 ]
 },
 "ubiquiti-camera-installation-staten-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 191,
 "first": [
 "rendered word count 5,517 (required 12,000-25,000)",
@@ -209719,7 +209719,7 @@
 ]
 },
 "ubiquiti-camera-installation-suffolk-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 208,
 "first": [
 "rendered word count 5,612 (required 12,000-25,000)",
@@ -209784,7 +209784,7 @@
 ]
 },
 "ubiquiti-camera-installation-ulster-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 223,
 "first": [
 "rendered word count 5,610 (required 12,000-25,000)",
@@ -209843,7 +209843,7 @@
 ]
 },
 "ubiquiti-camera-installation-westchester-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 243,
 "first": [
 "rendered word count 5,356 (required 12,000-25,000)",
@@ -209908,7 +209908,7 @@
 ]
 },
 "uniview-camera-installation-bronx": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 168,
 "first": [
 "rendered word count 5,722 (required 12,000-25,000)",
@@ -209967,7 +209967,7 @@
 ]
 },
 "uniview-camera-installation-brooklyn": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 158,
 "first": [
 "rendered word count 5,658 (required 12,000-25,000)",
@@ -210027,7 +210027,7 @@
 ]
 },
 "uniview-camera-installation-dutchess-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -210052,7 +210052,7 @@
 ]
 },
 "uniview-camera-installation-hudson-valley": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 169,
 "first": [
 "rendered word count 5,917 (required 12,000-25,000)",
@@ -210105,7 +210105,7 @@
 ]
 },
 "uniview-camera-installation-long-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 162,
 "first": [
 "rendered word count 5,848 (required 12,000-25,000)",
@@ -210164,7 +210164,7 @@
 ]
 },
 "uniview-camera-installation-manhattan": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -210188,7 +210188,7 @@
 ]
 },
 "uniview-camera-installation-nassau-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -210212,7 +210212,7 @@
 ]
 },
 "uniview-camera-installation-nyc": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 125,
 "first": [
 "rendered word count 6,886 (required 12,000-25,000)",
@@ -210264,7 +210264,7 @@
 ]
 },
 "uniview-camera-installation-orange-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 190,
 "first": [
 "rendered word count 5,812 (required 12,000-25,000)",
@@ -210325,7 +210325,7 @@
 ]
 },
 "uniview-camera-installation-prices-bronx": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 431,
 "first": [
 "rendered word count 6,193 (required 12,000-25,000)",
@@ -210397,7 +210397,7 @@
 ]
 },
 "uniview-camera-installation-prices-brooklyn": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 426,
 "first": [
 "rendered word count 6,147 (required 12,000-25,000)",
@@ -210466,7 +210466,7 @@
 ]
 },
 "uniview-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 431,
 "first": [
 "rendered word count 6,193 (required 12,000-25,000)",
@@ -210538,7 +210538,7 @@
 ]
 },
 "uniview-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 416,
 "first": [
 "rendered word count 6,239 (required 12,000-25,000)",
@@ -210609,7 +210609,7 @@
 ]
 },
 "uniview-camera-installation-prices-long-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 430,
 "first": [
 "rendered word count 6,193 (required 12,000-25,000)",
@@ -210680,7 +210680,7 @@
 ]
 },
 "uniview-camera-installation-prices-manhattan": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 431,
 "first": [
 "rendered word count 6,153 (required 12,000-25,000)",
@@ -210752,7 +210752,7 @@
 ]
 },
 "uniview-camera-installation-prices-nassau-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 431,
 "first": [
 "rendered word count 6,193 (required 12,000-25,000)",
@@ -210824,7 +210824,7 @@
 ]
 },
 "uniview-camera-installation-prices-nyc": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 430,
 "first": [
 "rendered word count 6,147 (required 12,000-25,000)",
@@ -210895,7 +210895,7 @@
 ]
 },
 "uniview-camera-installation-prices-orange-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 431,
 "first": [
 "rendered word count 6,193 (required 12,000-25,000)",
@@ -210967,7 +210967,7 @@
 ]
 },
 "uniview-camera-installation-prices-putnam-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 431,
 "first": [
 "rendered word count 6,193 (required 12,000-25,000)",
@@ -211039,7 +211039,7 @@
 ]
 },
 "uniview-camera-installation-prices-queens": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 431,
 "first": [
 "rendered word count 6,147 (required 12,000-25,000)",
@@ -211111,7 +211111,7 @@
 ]
 },
 "uniview-camera-installation-prices-rockland-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 431,
 "first": [
 "rendered word count 6,193 (required 12,000-25,000)",
@@ -211183,7 +211183,7 @@
 ]
 },
 "uniview-camera-installation-prices-staten-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 426,
 "first": [
 "rendered word count 6,193 (required 12,000-25,000)",
@@ -211252,7 +211252,7 @@
 ]
 },
 "uniview-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 431,
 "first": [
 "rendered word count 6,193 (required 12,000-25,000)",
@@ -211324,7 +211324,7 @@
 ]
 },
 "uniview-camera-installation-prices-ulster-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 431,
 "first": [
 "rendered word count 6,193 (required 12,000-25,000)",
@@ -211396,7 +211396,7 @@
 ]
 },
 "uniview-camera-installation-prices-westchester-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 431,
 "first": [
 "rendered word count 6,193 (required 12,000-25,000)",
@@ -211468,7 +211468,7 @@
 ]
 },
 "uniview-camera-installation-putnam-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 195,
 "first": [
 "rendered word count 5,804 (required 12,000-25,000)",
@@ -211528,7 +211528,7 @@
 ]
 },
 "uniview-camera-installation-queens": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 173,
 "first": [
 "rendered word count 5,733 (required 12,000-25,000)",
@@ -211587,7 +211587,7 @@
 ]
 },
 "uniview-camera-installation-rockland-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 200,
 "first": [
 "rendered word count 5,637 (required 12,000-25,000)",
@@ -211647,7 +211647,7 @@
 ]
 },
 "uniview-camera-installation-staten-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -211672,7 +211672,7 @@
 ]
 },
 "uniview-camera-installation-suffolk-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 173,
 "first": [
 "rendered word count 5,813 (required 12,000-25,000)",
@@ -211733,7 +211733,7 @@
 ]
 },
 "uniview-camera-installation-ulster-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 183,
 "first": [
 "rendered word count 5,962 (required 12,000-25,000)",
@@ -211788,7 +211788,7 @@
 ]
 },
 "uniview-camera-installation-westchester-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 200,
 "first": [
 "rendered word count 5,643 (required 12,000-25,000)",
@@ -211848,7 +211848,7 @@
 ]
 },
 "video-wall-installation-bronx": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 83,
 "first": [
 "rendered word count 3,649 (required 12,000-25,000)",
@@ -211900,7 +211900,7 @@
 ]
 },
 "video-wall-installation-brooklyn": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 82,
 "first": [
 "rendered word count 3,787 (required 12,000-25,000)",
@@ -211951,7 +211951,7 @@
 ]
 },
 "video-wall-installation-dutchess-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 94,
 "first": [
 "rendered word count 3,809 (required 12,000-25,000)",
@@ -212010,7 +212010,7 @@
 ]
 },
 "video-wall-installation-hudson-valley": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 77,
 "first": [
 "rendered word count 3,572 (required 12,000-25,000)",
@@ -212069,7 +212069,7 @@
 ]
 },
 "video-wall-installation-long-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212094,7 +212094,7 @@
 ]
 },
 "video-wall-installation-manhattan": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 76,
 "first": [
 "rendered word count 4,187 (required 12,000-25,000)",
@@ -212151,7 +212151,7 @@
 ]
 },
 "video-wall-installation-nassau-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212176,7 +212176,7 @@
 ]
 },
 "video-wall-installation-nyc": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 44,
 "first": [
 "rendered word count 4,531 (required 12,000-25,000)",
@@ -212226,7 +212226,7 @@
 ]
 },
 "video-wall-installation-orange-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 90,
 "first": [
 "rendered word count 3,764 (required 12,000-25,000)",
@@ -212285,7 +212285,7 @@
 ]
 },
 "video-wall-installation-putnam-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212309,7 +212309,7 @@
 ]
 },
 "video-wall-installation-queens": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212333,7 +212333,7 @@
 ]
 },
 "video-wall-installation-rockland-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212357,7 +212357,7 @@
 ]
 },
 "video-wall-installation-staten-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 85,
 "first": [
 "rendered word count 3,774 (required 12,000-25,000)",
@@ -212413,7 +212413,7 @@
 ]
 },
 "video-wall-installation-suffolk-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212437,7 +212437,7 @@
 ]
 },
 "video-wall-installation-ulster-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212461,7 +212461,7 @@
 ]
 },
 "video-wall-installation-westchester-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212485,7 +212485,7 @@
 ]
 },
 "warehouse-security-camera-installation-bronx": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 276,
 "first": [
 "rendered word count 11,364 (required 12,000-25,000)",
@@ -212522,7 +212522,7 @@
 ]
 },
 "warehouse-security-camera-installation-brooklyn": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 282,
 "first": [
 "rendered word count 11,140 (required 12,000-25,000)",
@@ -212560,7 +212560,7 @@
 ]
 },
 "warehouse-security-camera-installation-dutchess-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212585,7 +212585,7 @@
 ]
 },
 "warehouse-security-camera-installation-hudson-valley": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 223,
 "first": [
 "rendered word count 11,112 (required 12,000-25,000)",
@@ -212621,7 +212621,7 @@
 ]
 },
 "warehouse-security-camera-installation-long-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 52,
 "first": [
 "rendered word count 11,482 (required 12,000-25,000)",
@@ -212657,7 +212657,7 @@
 ]
 },
 "warehouse-security-camera-installation-manhattan": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212681,7 +212681,7 @@
 ]
 },
 "warehouse-security-camera-installation-nassau-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212705,7 +212705,7 @@
 ]
 },
 "warehouse-security-camera-installation-nyc": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 75,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212741,7 +212741,7 @@
 ]
 },
 "warehouse-security-camera-installation-orange-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 269,
 "first": [
 "rendered word count 11,646 (required 12,000-25,000)",
@@ -212778,7 +212778,7 @@
 ]
 },
 "warehouse-security-camera-installation-putnam-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 280,
 "first": [
 "rendered word count 11,780 (required 12,000-25,000)",
@@ -212815,7 +212815,7 @@
 ]
 },
 "warehouse-security-camera-installation-queens": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -212839,7 +212839,7 @@
 ]
 },
 "warehouse-security-camera-installation-rockland-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 279,
 "first": [
 "rendered word count 11,592 (required 12,000-25,000)",
@@ -212876,7 +212876,7 @@
 ]
 },
 "warehouse-security-camera-installation-staten-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 242,
 "first": [
 "rendered word count 11,304 (required 12,000-25,000)",
@@ -212913,7 +212913,7 @@
 ]
 },
 "warehouse-security-camera-installation-suffolk-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 276,
 "first": [
 "rendered word count 11,559 (required 12,000-25,000)",
@@ -212950,7 +212950,7 @@
 ]
 },
 "warehouse-security-camera-installation-ulster-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 268,
 "first": [
 "rendered word count 11,872 (required 12,000-25,000)",
@@ -212987,7 +212987,7 @@
 ]
 },
 "warehouse-security-camera-installation-westchester-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 276,
 "first": [
 "rendered word count 11,476 (required 12,000-25,000)",
@@ -213024,7 +213024,7 @@
 ]
 },
 "wireless-camera-installation-bronx-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 66,
 "first": [
 "rendered word count 11,565 (required 12,000-25,000)",
@@ -213067,7 +213067,7 @@
 ]
 },
 "wireless-camera-installation-brooklyn": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 50,
 "first": [
 "rendered word count 234 (required 12,000-25,000)",
@@ -213129,7 +213129,7 @@
 ]
 },
 "wireless-camera-installation-brooklyn-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 70,
 "first": [
 "rendered word count 9,399 (required 12,000-25,000)",
@@ -213177,7 +213177,7 @@
 ]
 },
 "wireless-camera-installation-dutchess-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 156,
 "first": [
 "rendered word count 6,841 (required 12,000-25,000)",
@@ -213230,7 +213230,7 @@
 ]
 },
 "wireless-camera-installation-hudson-valley": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -213256,7 +213256,7 @@
 ]
 },
 "wireless-camera-installation-long-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 38,
 "first": [
 "rendered word count 9,246 (required 12,000-25,000)",
@@ -213294,7 +213294,7 @@
 ]
 },
 "wireless-camera-installation-manhattan": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 26,
 "first": [
 "rendered word count 6,819 (required 12,000-25,000)",
@@ -213332,7 +213332,7 @@
 ]
 },
 "wireless-camera-installation-nassau-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -213356,7 +213356,7 @@
 ]
 },
 "wireless-camera-installation-nyc": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 19,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -213382,7 +213382,7 @@
 ]
 },
 "wireless-camera-installation-orange-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 157,
 "first": [
 "rendered word count 7,008 (required 12,000-25,000)",
@@ -213436,7 +213436,7 @@
 ]
 },
 "wireless-camera-installation-putnam-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 154,
 "first": [
 "rendered word count 6,833 (required 12,000-25,000)",
@@ -213487,7 +213487,7 @@
 ]
 },
 "wireless-camera-installation-queens-ny": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 67,
 "first": [
 "rendered word count 10,984 (required 12,000-25,000)",
@@ -213531,7 +213531,7 @@
 ]
 },
 "wireless-camera-installation-rockland-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 156,
 "first": [
 "rendered word count 6,818 (required 12,000-25,000)",
@@ -213584,7 +213584,7 @@
 ]
 },
 "wireless-camera-installation-staten-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 154,
 "first": [
 "rendered word count 6,895 (required 12,000-25,000)",
@@ -213635,7 +213635,7 @@
 ]
 },
 "wireless-camera-installation-suffolk-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 150,
 "first": [
 "rendered word count 7,035 (required 12,000-25,000)",
@@ -213683,7 +213683,7 @@
 ]
 },
 "wireless-camera-installation-ulster-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 155,
 "first": [
 "rendered word count 7,061 (required 12,000-25,000)",
@@ -213735,7 +213735,7 @@
 ]
 },
 "wireless-camera-installation-westchester-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -213759,7 +213759,7 @@
 ]
 },
 "wyze-camera-installation-prices-bronx": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 159,
 "first": [
 "rendered word count 1,505 (required 12,000-25,000)",
@@ -213827,7 +213827,7 @@
 ]
 },
 "wyze-camera-installation-prices-brooklyn": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 159,
 "first": [
 "rendered word count 1,462 (required 12,000-25,000)",
@@ -213895,7 +213895,7 @@
 ]
 },
 "wyze-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 164,
 "first": [
 "rendered word count 1,505 (required 12,000-25,000)",
@@ -213966,7 +213966,7 @@
 ]
 },
 "wyze-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 149,
 "first": [
 "rendered word count 1,548 (required 12,000-25,000)",
@@ -214036,7 +214036,7 @@
 ]
 },
 "wyze-camera-installation-prices-long-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 163,
 "first": [
 "rendered word count 1,505 (required 12,000-25,000)",
@@ -214106,7 +214106,7 @@
 ]
 },
 "wyze-camera-installation-prices-manhattan": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 164,
 "first": [
 "rendered word count 1,468 (required 12,000-25,000)",
@@ -214177,7 +214177,7 @@
 ]
 },
 "wyze-camera-installation-prices-nassau-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 164,
 "first": [
 "rendered word count 1,505 (required 12,000-25,000)",
@@ -214248,7 +214248,7 @@
 ]
 },
 "wyze-camera-installation-prices-nyc": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 162,
 "first": [
 "rendered word count 1,462 (required 12,000-25,000)",
@@ -214317,7 +214317,7 @@
 ]
 },
 "wyze-camera-installation-prices-orange-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 164,
 "first": [
 "rendered word count 1,505 (required 12,000-25,000)",
@@ -214388,7 +214388,7 @@
 ]
 },
 "wyze-camera-installation-prices-putnam-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 164,
 "first": [
 "rendered word count 1,505 (required 12,000-25,000)",
@@ -214459,7 +214459,7 @@
 ]
 },
 "wyze-camera-installation-prices-queens": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 164,
 "first": [
 "rendered word count 1,462 (required 12,000-25,000)",
@@ -214530,7 +214530,7 @@
 ]
 },
 "wyze-camera-installation-prices-rockland-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 164,
 "first": [
 "rendered word count 1,505 (required 12,000-25,000)",
@@ -214601,7 +214601,7 @@
 ]
 },
 "wyze-camera-installation-prices-staten-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 159,
 "first": [
 "rendered word count 1,505 (required 12,000-25,000)",
@@ -214669,7 +214669,7 @@
 ]
 },
 "wyze-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 164,
 "first": [
 "rendered word count 1,505 (required 12,000-25,000)",
@@ -214740,7 +214740,7 @@
 ]
 },
 "wyze-camera-installation-prices-ulster-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 164,
 "first": [
 "rendered word count 1,505 (required 12,000-25,000)",
@@ -214811,7 +214811,7 @@
 ]
 },
 "wyze-camera-installation-prices-westchester-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 164,
 "first": [
 "rendered word count 1,505 (required 12,000-25,000)",
@@ -214882,7 +214882,7 @@
 ]
 },
 "zosi-camera-installation-prices-bronx": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 245,
 "first": [
 "rendered word count 3,563 (required 12,000-25,000)",
@@ -214951,7 +214951,7 @@
 ]
 },
 "zosi-camera-installation-prices-brooklyn": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 245,
 "first": [
 "rendered word count 3,518 (required 12,000-25,000)",
@@ -215020,7 +215020,7 @@
 ]
 },
 "zosi-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 250,
 "first": [
 "rendered word count 3,563 (required 12,000-25,000)",
@@ -215092,7 +215092,7 @@
 ]
 },
 "zosi-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 235,
 "first": [
 "rendered word count 3,608 (required 12,000-25,000)",
@@ -215163,7 +215163,7 @@
 ]
 },
 "zosi-camera-installation-prices-long-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 249,
 "first": [
 "rendered word count 3,563 (required 12,000-25,000)",
@@ -215234,7 +215234,7 @@
 ]
 },
 "zosi-camera-installation-prices-manhattan": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 250,
 "first": [
 "rendered word count 3,524 (required 12,000-25,000)",
@@ -215306,7 +215306,7 @@
 ]
 },
 "zosi-camera-installation-prices-nassau-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 250,
 "first": [
 "rendered word count 3,563 (required 12,000-25,000)",
@@ -215378,7 +215378,7 @@
 ]
 },
 "zosi-camera-installation-prices-nyc": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 248,
 "first": [
 "rendered word count 3,518 (required 12,000-25,000)",
@@ -215448,7 +215448,7 @@
 ]
 },
 "zosi-camera-installation-prices-orange-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 250,
 "first": [
 "rendered word count 3,563 (required 12,000-25,000)",
@@ -215520,7 +215520,7 @@
 ]
 },
 "zosi-camera-installation-prices-putnam-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 250,
 "first": [
 "rendered word count 3,563 (required 12,000-25,000)",
@@ -215592,7 +215592,7 @@
 ]
 },
 "zosi-camera-installation-prices-queens": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 250,
 "first": [
 "rendered word count 3,518 (required 12,000-25,000)",
@@ -215664,7 +215664,7 @@
 ]
 },
 "zosi-camera-installation-prices-rockland-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 250,
 "first": [
 "rendered word count 3,563 (required 12,000-25,000)",
@@ -215736,7 +215736,7 @@
 ]
 },
 "zosi-camera-installation-prices-staten-island": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 245,
 "first": [
 "rendered word count 3,563 (required 12,000-25,000)",
@@ -215805,7 +215805,7 @@
 ]
 },
 "zosi-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 250,
 "first": [
 "rendered word count 3,563 (required 12,000-25,000)",
@@ -215877,7 +215877,7 @@
 ]
 },
 "zosi-camera-installation-prices-ulster-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 250,
 "first": [
 "rendered word count 3,563 (required 12,000-25,000)",
@@ -215949,7 +215949,7 @@
 ]
 },
 "zosi-camera-installation-prices-westchester-county": {
-"checked": "2026-12-12",
+"checked": "2026-12-14",
 "fails": 250,
 "first": [
 "rendered word count 3,563 (required 12,000-25,000)",
