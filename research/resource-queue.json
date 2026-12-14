@@ -39,6 +39,19 @@
   "v": 4
  },
  {
+  "kind": "support",
+  "topic": "Can a renter or co-op owner install security cameras in NYC?",
+  "slug": "can-a-renter-or-co-op-owner-install-security-cameras-in-nyc",
+  "service": "security-camera-installation",
+  "img": "doorbell|camera|dome",
+  "keywords": "keywords/support/can-a-renter-or-co-op-owner-install-security-cameras-in-nyc.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
+ },
+ {
   "topic": "Package theft statistics and how to stop porch pirates",
   "slug": "package-theft-statistics-and-how-to-stop-porch-pirates",
   "dead": "https://www.safewise.com/blog/package-theft-report/",
