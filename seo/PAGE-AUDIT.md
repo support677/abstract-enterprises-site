@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-14 04:22 UTC)
+# Blueprint audit (2026-12-14 05:47 UTC)
 
-Checked so far: 3,256 of 3,258 service pages (sweep position 1,304).
+Checked so far: 3,256 of 3,259 service pages (sweep position 1,604).
 Pass the full blueprint check: 158. Fail: 3,098.
-Sent back to the factory for a rebuild this run: 0
+Sent back to the factory for a rebuild this run: 20 (fire-alarm-installation-east-new-york-brooklyn-ny, fire-alarm-installation-hunts-point-bronx-ny, fire-alarm-installation-kensington-brooklyn-ny, fire-alarm-installation-kingsbridge-bronx-ny, fire-alarm-installation-kingsbridge-heights-bronx-ny, fire-alarm-installation-laconia-bronx-ny, fire-alarm-installation-long-island-ny, fire-alarm-installation-longwood-bronx-ny, fire-alarm-installation-manhattan-ny, fire-alarm-installation-mapleton-brooklyn-ny...)
 
 ## Most common failures
 

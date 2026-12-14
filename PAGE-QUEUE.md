@@ -1071,16 +1071,16 @@ TODO | mag-lock-installation-ulster-county | Mag Lock Installation | Ulster | up
 # Educate per jurisdiction: step 1 engineer/architect drawings, step 2 vendor; NYC = FDNY TM-1 plan exam, FDNY Fire Alarm Company Certificate, S-97 (NICET II), FDNY inspection, ~20-24 wks;
 # Nassau = County Fire Marshal plan review + FM company number; Suffolk = town/village fire marshal; Hudson Valley = local code enforcement under NYS Uniform Code. Keep the photo gallery images.
 LIVE | fire-alarm-installation-nyc | Fire Alarm Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | fire-alarm-installation-new-york | Fire Alarm Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | fire-alarm-installation-new-york | Fire Alarm Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | fire-alarm-installation-ny | Fire Alarm Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | fire-alarm-installation-manhattan-ny | Fire Alarm Installation | Manhattan | up /fire-alarm-installation-nyc | (929) 560-0737 | GBP Bronx
+REBUILD | fire-alarm-installation-manhattan-ny | Fire Alarm Installation | Manhattan | up /fire-alarm-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | fire-alarm-installation-brooklyn-ny | Fire Alarm Installation | Brooklyn | up /fire-alarm-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | fire-alarm-installation-queens-new-york | Fire Alarm Installation | Queens | up /fire-alarm-installation-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | fire-alarm-installation-bronx-ny | Fire Alarm Installation | Bronx | up /fire-alarm-installation-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | fire-alarm-installation-staten-island-ny | Fire Alarm Installation | Staten Island | up /fire-alarm-installation-nyc | (347) 934-8335 | GBP Brooklyn
-LIVE | fire-alarm-installation-long-island-ny | Fire Alarm Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | fire-alarm-installation-long-island-ny | Fire Alarm Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | fire-alarm-installation-hudson-valley-ny | Fire Alarm Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-LIVE | fire-alarm-installation-nassau-county-ny | Fire Alarm Installation | Nassau | up /fire-alarm-installation-long-island-ny | (516) 346-5778 | GBP Brooklyn
+REBUILD | fire-alarm-installation-nassau-county-ny | Fire Alarm Installation | Nassau | up /fire-alarm-installation-long-island-ny | (516) 346-5778 | GBP Brooklyn
 REBUILD | fire-alarm-installation-suffolk-county-ny | Fire Alarm Installation | Suffolk | up /fire-alarm-installation-long-island-ny | (631) 407-2884 | GBP Brooklyn
 REBUILD | fire-alarm-installation-westchester-county-new-york | Fire Alarm Installation | Westchester | up /fire-alarm-installation-hudson-valley-ny | (914) 877-2578 | GBP Bronx
 REBUILD | fire-alarm-installation-rockland-county-ny | Fire Alarm Installation | Rockland | up /fire-alarm-installation-hudson-valley-ny | (845) 640-3835 | GBP Bronx
@@ -1155,20 +1155,20 @@ HOLD-THIN mostly the park + ridge blocks labelled Cypress Hills; ~5-6 prewar six
 REBUILD | fire-alarm-installation-hunts-point-bronx-ny | Fire Alarm Installation | Hunts Point, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | fire-alarm-installation-jerome-park-bronx-ny | Fire Alarm Installation | Jerome Park, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | fire-alarm-installation-kensington-brooklyn-ny | Fire Alarm Installation | Kensington, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | fire-alarm-installation-kingsbridge-bronx-ny | Fire Alarm Installation | Kingsbridge, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | fire-alarm-installation-kingsbridge-heights-bronx-ny | Fire Alarm Installation | Kingsbridge Heights, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | fire-alarm-installation-laconia-bronx-ny | Fire Alarm Installation | Laconia, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | fire-alarm-installation-kingsbridge-bronx-ny | Fire Alarm Installation | Kingsbridge, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | fire-alarm-installation-kingsbridge-heights-bronx-ny | Fire Alarm Installation | Kingsbridge Heights, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | fire-alarm-installation-laconia-bronx-ny | Fire Alarm Installation | Laconia, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 HOLD-THIN 265-lot one/two/three-family peninsula, no 4+ unit building (PLUTO); only non-residential buildings are a 4,630 sq ft yacht clubhouse, one garage and a small civic house; code-required stock belongs to Throggs Neck/Schuylerville — Anwar to decide fold into Throggs Neck, noindex, or combined peninsula page | fire-alarm-installation-locust-point-bronx-ny | Fire Alarm Installation | Locust Point, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | fire-alarm-installation-longwood-bronx-ny | Fire Alarm Installation | Longwood, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | fire-alarm-installation-mapleton-brooklyn-ny | Fire Alarm Installation | Mapleton, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | fire-alarm-installation-midwood-brooklyn-ny | Fire Alarm Installation | Midwood, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | fire-alarm-installation-morris-heights-bronx-ny | Fire Alarm Installation | Morris Heights, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | fire-alarm-installation-morris-park-bronx-ny | Fire Alarm Installation | Morris Park, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | fire-alarm-installation-morrisania-bronx-ny | Fire Alarm Installation | Morrisania, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | fire-alarm-installation-mount-eden-bronx-ny | Fire Alarm Installation | Mount Eden, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | fire-alarm-installation-mount-hope-bronx-ny | Fire Alarm Installation | Mount Hope, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | fire-alarm-installation-new-lots-brooklyn-ny | Fire Alarm Installation | New Lots, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | fire-alarm-installation-new-utrecht-brooklyn-ny | Fire Alarm Installation | New Utrecht, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | fire-alarm-installation-longwood-bronx-ny | Fire Alarm Installation | Longwood, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | fire-alarm-installation-mapleton-brooklyn-ny | Fire Alarm Installation | Mapleton, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | fire-alarm-installation-midwood-brooklyn-ny | Fire Alarm Installation | Midwood, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | fire-alarm-installation-morris-heights-bronx-ny | Fire Alarm Installation | Morris Heights, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | fire-alarm-installation-morris-park-bronx-ny | Fire Alarm Installation | Morris Park, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | fire-alarm-installation-morrisania-bronx-ny | Fire Alarm Installation | Morrisania, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | fire-alarm-installation-mount-eden-bronx-ny | Fire Alarm Installation | Mount Eden, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | fire-alarm-installation-mount-hope-bronx-ny | Fire Alarm Installation | Mount Hope, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | fire-alarm-installation-new-lots-brooklyn-ny | Fire Alarm Installation | New Lots, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | fire-alarm-installation-new-utrecht-brooklyn-ny | Fire Alarm Installation | New Utrecht, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 LIVE | fire-alarm-installation-norwood-bronx-ny | Fire Alarm Installation | Norwood, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | fire-alarm-installation-ocean-hill-brooklyn-ny | Fire Alarm Installation | Ocean Hill, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | fire-alarm-installation-olinville-bronx-ny | Fire Alarm Installation | Olinville, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
@@ -1489,8 +1489,8 @@ REBUILD | fire-alarm-installation-flatbush-brooklyn-ny | Fire Alarm Installation
 REBUILD | fire-alarm-installation-fort-greene-brooklyn-ny | Fire Alarm Installation | Fort Greene, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | fire-alarm-installation-fulton-ferry-brooklyn-ny | Fire Alarm Installation | Fulton Ferry, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | fire-alarm-installation-harding-park-bronx-ny | Fire Alarm Installation | Harding Park, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | fire-alarm-installation-hunts-point-bronx-ny | Fire Alarm Installation | Hunts Point, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-LIVE | fire-alarm-installation-kensington-brooklyn-ny | Fire Alarm Installation | Kensington, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | fire-alarm-installation-hunts-point-bronx-ny | Fire Alarm Installation | Hunts Point, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | fire-alarm-installation-kensington-brooklyn-ny | Fire Alarm Installation | Kensington, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 LIVE | fire-alarm-installation-laconia-bronx-ny | Fire Alarm Installation | Laconia, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | fire-alarm-installation-morrisania-bronx-ny | Fire Alarm Installation | Morrisania, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 LIVE | fire-alarm-installation-mount-hope-bronx-ny | Fire Alarm Installation | Mount Hope, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
@@ -1797,7 +1797,7 @@ REBUILD | fire-alarm-installation-city-island-bronx-ny | Fire Alarm Installation
 REBUILD | fire-alarm-installation-cobble-hill-brooklyn-ny | Fire Alarm Installation | Cobble Hill, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | fire-alarm-installation-cypress-hills-brooklyn-ny | Fire Alarm Installation | Cypress Hills, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | fire-alarm-installation-east-flatbush-brooklyn-ny | Fire Alarm Installation | East Flatbush, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-LIVE | fire-alarm-installation-east-new-york-brooklyn-ny | Fire Alarm Installation | East New York, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+REBUILD | fire-alarm-installation-east-new-york-brooklyn-ny | Fire Alarm Installation | East New York, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | fire-alarm-installation-east-williamsburg-brooklyn-ny | Fire Alarm Installation | East Williamsburg, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | fire-alarm-installation-flatlands-brooklyn-ny | Fire Alarm Installation | Flatlands, Brooklyn | up /fire-alarm-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | fire-alarm-installation-fordham-bronx-ny | Fire Alarm Installation | Fordham, Bronx | up /fire-alarm-installation-bronx-ny | (646) 490-0629 | GBP Bronx
