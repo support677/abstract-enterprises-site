@@ -4055,3 +4055,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-12 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley | QUEUED
 2026-12-12 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-nyc | QUEUED
 2026-12-14 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-queens | QUEUED
+2026-12-14 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bath-beach-brooklyn-ny | QUEUED
