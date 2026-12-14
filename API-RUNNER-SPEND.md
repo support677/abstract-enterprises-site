@@ -304,3 +304,6 @@ UTC time | cost | summary
 2026-12-14T06:08Z | $0.29 | (factory) audit 300 pages (158/3256 pass so far), 20 queued for rebuild; smart-home-installation-nyc svc research failed: OpenRouter HTTP 400 (perplexity/sonar-pro): {"error":{"message":"This API key's spend limit does not cover another paid tool call in this request.","co; akuvox-intercom-rockland-county svc
 2026-12-14T07:30Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-14T07:47Z | $0.47 | (factory) audit 300 pages (158/3256 pass so far), 0 queued for rebuild; smart-home-installation-nyc svc research failed: OpenRouter HTTP 400 (perplexity/sonar-pro): {"error":{"message":"This API key's spend limit does not cover another paid tool call in this request.","co; akuvox-intercom-rockland-county svc 
+2026-12-14T08:15Z | $1.35 | (factory) resource pages: 1 built
+2026-12-14T08:22Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-14T08:42Z | $0.63 | (factory) audit 300 pages (158/3256 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); FAIL meta description is 164 chars (required 150-160); unbalanced <section>: 22 open vs 21 close; unbalanced <div>: 299 open vs 297 close; FAIL meta description is 175 chars (required 150-160)
