@@ -130,6 +130,19 @@
   "v": 4
  },
  {
+  "kind": "support",
+  "topic": "Video intercom vs audio intercom for NYC buildings",
+  "slug": "video-intercom-vs-audio-intercom-for-nyc-buildings",
+  "service": "intercom-installation",
+  "img": "intercom|buzzer|akuvox|doorbird",
+  "keywords": "keywords/support/video-intercom-vs-audio-intercom-for-nyc-buildings.md",
+  "linkers": [],
+  "status": "todo",
+  "added": "2026-12-14",
+  "tries": 0,
+  "v": 4
+ },
+ {
   "topic": "Package theft statistics and how to stop porch pirates",
   "slug": "package-theft-statistics-and-how-to-stop-porch-pirates",
   "dead": "https://www.safewise.com/blog/package-theft-report/",
