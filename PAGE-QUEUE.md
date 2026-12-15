@@ -94,7 +94,7 @@ TODO | simplisafe-camera-replacement-long-island | SimpliSafe Camera Replacement
 TODO | hikvision-camera-repair-long-island | Hikvision Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | dahua-camera-repair-long-island | Dahua Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | blink-camera-repair-hudson-valley | Blink Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-BUILDING 2026-12-15T01:21Z factory REBUILD | cctv-repair-hudson-valley | CCTV Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+LIVE | cctv-repair-hudson-valley | CCTV Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | adt-camera-replacement-hudson-valley | ADT Camera Replacement | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | vivint-camera-replacement-hudson-valley | Vivint Camera Replacement | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | lorex-camera-repair-hudson-valley | Lorex Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
