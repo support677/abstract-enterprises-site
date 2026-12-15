@@ -4132,3 +4132,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-bronx | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-brooklyn | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-staten-island | QUEUED
+2026-12-15 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-brooklyn | QUEUED

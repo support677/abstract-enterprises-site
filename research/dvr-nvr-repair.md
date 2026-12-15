@@ -36,3 +36,85 @@ Sources:
 - https://lockandtech.com/services/security-systems/security-camera-repair/
 - https://www.uasecurity.com/security-camera-systems.htm
 - https://www.imperasecurity.com/security-camera-repair
+
+## Brooklyn, Brooklyn — /dvr-nvr-repair-brooklyn (factory research, 2026-12-15)
+
+- A Brooklyn apartment-building camera installation source describes routing cable through existing chases, stair-stringer spaces, stacked closets, and sometimes a dumbwaiter, with short surface runs in painted raceway where needed; it places the recorder in a cellar near the electric meters. This is one provider’s described approach, not a citywide building standard — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-brooklyn
+- A Brooklyn installation provider lists brownstones, townhouses, apartment buildings, commercial properties, and businesses as property types it serves — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-brooklyn-ny
+- A Brooklyn installation provider says plaster-and-lath construction can affect cable routing and that a small access opening may need patching; this is provider guidance, not a building-code determination — https://senecasecurity.com/security-installation-brooklyn/
+- A Brooklyn repair provider advertises DVR/NVR repair, hard-drive replacement, recording troubleshooting, and recorder replacement for systems that show live video but do not save footage — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-downtown-brooklyn-ny
+- A NYC troubleshooting provider describes checking the camera feed, power, cabling, recorder, surveillance drive, recording schedule, system time, network connection, and remote-viewing settings — https://www.uasecurity.com/dvr-nvr-troubleshooting-nyc.htm
+- A Brooklyn repair provider lists roof or basement access among possible site conditions and describes NVR/PoE rack equipment, facade cameras, and hallway cameras — https://www.imperasecurity.com/security-camera-repair-brooklyn
+- A provider advertises Brooklyn DVR/NVR repair service calls from $150; this is that provider’s advertised starting price, not an independently verified market rate — https://www.uasecurity.com/security-camera-systems.htm
+- HPD violations: EMPTY — no relevant live result gathered.
+- 311 complaints: EMPTY — no relevant live result gathered.
+- DOB permits: EMPTY — no relevant live result gathered.
+- LPC rules: EMPTY — no relevant live result gathered.
+- Local news, Reddit threads, Quora questions, and Yelp reviews about Brooklyn DVR/NVR repair: EMPTY — no relevant live result gathered.
+- Google People Also Ask, People Also Search For/related searches, Bing, DuckDuckGo, AnswerThePublic-style results, and Google AI Overview: EMPTY — these search features were not verified in the gathered results.
+
+### Questions people ask — DVR and NVR Repair in Brooklyn
+
+- EMPTY — no real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were verified in the gathered results.
+
+### AI Overview — DVR and NVR Repair in Brooklyn
+
+- EMPTY — no Google AI Overview was verified for “dvr and nvr repair Brooklyn” or “dvr and nvr repair cost Brooklyn.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-downtown-brooklyn-ny
+- https://www.uasecurity.com/security-camera-system-repair-brooklyn-new-york.htm
+- https://security-systems.nyc/service/security-camera-repair/
+- https://www.imperasecurity.com/security-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-cypress-hills-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-cobble-hill-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bushwick-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-coney-island-brooklyn-ny
+- https://www.uasecurity.com/dvr-nvr-troubleshooting-nyc.htm
+- https://senecasecurity.com/repair/security-cameras/
+- https://www.uasecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-brooklyn-ny
+- https://www.uasecurity.com/security-camera-systems.htm
+- https://senecasecurity.com/security-installation-brooklyn/
+
+## Bronx, Bronx — /dvr-nvr-repair-bronx (factory research, 2026-12-15)
+
+- A Bronx service page advertises DVR/NVR setup, configuration, and repair, including analog-to-digital upgrades, PoE wiring, and structured cabling. This is a provider’s service claim, not independent verification of its licensing or work history. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- A Bronx repair page describes service for cameras, recorders, and wiring, and names Riverdale, Fieldston, Spuyten Duyvil, Hudson Hill, the Grand Concourse Historic District, Co-op City, Throgs Neck, Country Club, City Island, Edgewater Park, and Silver Beach as areas served. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- A Bronx apartment-building service page specifically mentions lobby cameras, NVR recording failures, hallway cameras, system expansions, analog-to-IP upgrades, and repairs. Its claims about response time and repair duration are provider claims. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-bronx
+- A NYC troubleshooting provider says its diagnostic scope includes camera feed, power, cabling, recorder, surveillance hard drive, recording schedule, system time, network connection, and remote-viewing settings; it lists the Bronx among its service areas. — https://www.uasecurity.com/dvr-nvr-troubleshooting-nyc.htm
+- A NYC security-camera repair provider lists offline cameras, failed recording, DVR/NVR problems, app and remote-viewing failures, blurry video, weak night visibility, power issues, and playback problems; it lists the Bronx among its service areas. — https://nycsecuritysystemspro.com/security-camera-repair-maintenance-nyc/
+- A provider advertises DVR/NVR troubleshooting service calls from $150, including recorder, hard-drive, and recording-schedule testing. This is an advertised starting price, not a verified Bronx-wide market rate. — https://www.uasecurity.com/security-camera-systems.htm
+- A Bronx pricing page advertises a broad $150–$2,500 range for security-camera, DVR/NVR, and wiring repairs. This is a provider’s pricing claim; no independent price survey was found in the available results. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+- **Building types and entry/wiring/AV situations:** The available results mention apartment buildings, pre-war buildings, homes, and commercial properties, plus PoE and structured cabling. They do not independently document building access rules, existing AV infrastructure, or typical wiring conditions by Bronx neighborhood. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- **HPD violations, 311 complaints, DOB permits, and LPC rules relevant to DVR/NVR repair:** EMPTY — no relevant city-record source was found in the available results.
+- **Local news, Reddit, Quora, Yelp, and other community discussion about Bronx DVR/NVR repair:** EMPTY — no relevant discussion or review source was found in the available results.
+- **Businesses and blocks where DVR/NVR repair matters:** EMPTY — the available results identify service areas and property types, but do not substantiate specific businesses or blocks with a documented need.
+- **Google People Also Ask, People Also Search For / related searches, AnswerThePublic-style questions, Bing, and DuckDuckGo:** EMPTY — no search-result pages or question panels were available to verify these.
+- **Google AI Overview for “dvr and nvr repair Bronx” and “dvr and nvr repair cost Bronx”:** EMPTY — no AI Overview or its cited sources were available to verify.
+
+### Questions people ask — DVR and NVR Repair in Bronx
+
+- EMPTY — no real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were verified in the available results.
+
+### AI Overview — DVR and NVR Repair in Bronx
+
+- EMPTY — no AI Overview appeared in the available results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://senecasecurity.com/repair/security-cameras/
+- https://www.uasecurity.com/security-camera-systems.htm
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://www.uasecurity.com/dvr-nvr-troubleshooting-nyc.htm
+- https://nycsecuritysystemspro.com/security-camera-repair-maintenance-nyc/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-cypress-hills-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan-beach-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/affordable-security-cameras-new-york
+- https://www.protectoramerica.com/services/security-camera-installation-nyc

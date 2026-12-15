@@ -208,7 +208,7 @@ TODO | night-owl-camera-repair-dutchess-county | Night Owl Camera Repair | Dutch
 TODO | night-owl-camera-repair-ulster-county | Night Owl Camera Repair | Ulster | up /night-owl-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | night-owl-camera-repair-sullivan-county | Night Owl Camera Repair | Sullivan | up /night-owl-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | dvr-nvr-repair-manhattan | DVR and NVR Repair | Manhattan | up /dvr-nvr-repair-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-15T10:37Z factory | dvr-nvr-repair-brooklyn | DVR and NVR Repair | Brooklyn | up /dvr-nvr-repair-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | dvr-nvr-repair-brooklyn | DVR and NVR Repair | Brooklyn | up /dvr-nvr-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | dvr-nvr-repair-queens | DVR and NVR Repair | Queens | up /dvr-nvr-repair-nyc | (347) 434-6392 | GBP Bronx
 BUILDING 2026-12-15T10:37Z factory | dvr-nvr-repair-bronx | DVR and NVR Repair | Bronx | up /dvr-nvr-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | dvr-nvr-repair-staten-island | DVR and NVR Repair | Staten Island | up /dvr-nvr-repair-nyc | (347) 934-8335 | GBP Brooklyn
@@ -654,7 +654,7 @@ LIVE | security-camera-repair-ditmas-park-brooklyn-ny | Security Camera Repair |
 LIVE | security-camera-repair-downtown-brooklyn-ny | Security Camera Repair | Downtown Brooklyn, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-dumbo-brooklyn-ny | Security Camera Repair | DUMBO, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-dyker-heights-brooklyn-ny | Security Camera Repair | Dyker Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-15T10:37Z factory REBUILD | security-camera-repair-east-flatbush-brooklyn-ny | Security Camera Repair | East Flatbush, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-east-flatbush-brooklyn-ny | Security Camera Repair | East Flatbush, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-east-new-york-brooklyn-ny | Security Camera Repair | East New York, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-15T10:37Z factory REBUILD | security-camera-repair-east-williamsburg-brooklyn-ny | Security Camera Repair | East Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-15T10:37Z factory REBUILD | security-camera-repair-fiske-terrace-brooklyn-ny | Security Camera Repair | Fiske Terrace, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
