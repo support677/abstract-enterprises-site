@@ -1,20 +1,20 @@
-# Blueprint audit (2026-12-15 11:51 UTC)
+# Blueprint audit (2026-12-15 13:58 UTC)
 
-Checked so far: 3,275 of 3,295 service pages (sweep position 2,229).
-Pass the full blueprint check: 180. Fail: 3,095.
-Sent back to the factory for a rebuild this run: 2 (night-owl-camera-repair-bronx, night-owl-camera-repair-nyc)
+Checked so far: 3,290 of 3,299 service pages (sweep position 2,529).
+Pass the full blueprint check: 197. Fail: 3,093.
+Sent back to the factory for a rebuild this run: 14 (smart-home-installation-bronx, smart-home-installation-brooklyn, smart-home-installation-hudson-valley, smart-home-installation-long-island, smart-home-installation-manhattan, smart-home-installation-nassau-county, smart-home-installation-nyc, smart-home-installation-orange-county, smart-home-installation-putnam-county, smart-home-installation-queens...)
 
 ## Most common failures
 
-- 2,935 pages: missing <meta> twitter:image
-- 2,933 pages: no visible X date
-- 2,867 pages: missing <meta> twitter:description
-- 2,867 pages: missing <meta> twitter:title
-- 2,851 pages: missing <meta> twitter:card
+- 2,920 pages: missing <meta> twitter:image
+- 2,918 pages: no visible X date
+- 2,852 pages: missing <meta> twitter:description
+- 2,852 pages: missing <meta> twitter:title
+- 2,836 pages: missing <meta> twitter:card
 - 2,508 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
 - 2,502 pages: schema AggregateRating is not ratingValue N / reviewCount N
 - 2,492 pages: rating N / N not shown in visible text
-- 1,985 pages: missing <meta> og:description
+- 1,970 pages: missing <meta> og:description
 - 1,821 pages: rendered word count N (required N-N)
 - 1,811 pages: N figure images (exactly N required)
 - 1,779 pages: no dateModified in schema
@@ -22,10 +22,10 @@ Sent back to the factory for a rebuild this run: 2 (night-owl-camera-repair-bron
 - 1,562 pages: no visible FAQ (.faq-question / .faq-answer)
 - 1,549 pages: missing <meta> og:type
 - 1,529 pages: no HowTo schema
-- 1,470 pages: Service schema: no offers (Offer with the area's starting price)
 - 1,468 pages: N /api/contact forms (hero + detail required)
 - 1,464 pages: no BreadcrumbList schema
-- 1,377 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
+- 1,455 pages: Service schema: no offers (Offer with the area's starting price)
+- 1,362 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
 - 1,300 pages: meta description is N chars (required N-N)
 - 979 pages: missing <meta> og:url
 - 973 pages: missing <meta> og:title
