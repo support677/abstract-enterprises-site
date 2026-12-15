@@ -326,3 +326,7 @@ UTC time | cost | summary
 2026-12-15T04:26Z | $1.14 | (factory) resource pages: 2 built
 2026-12-15T04:34Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-15T04:57Z | $0.57 | (factory) audit 300 pages (176/3269 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.04 so far); smart-home-installation-brooklyn $0.04; security-camera-repair-east-new-york-brooklyn-ny $0.09; FAIL og:image must be the hero job photo used on the page (not found among page images): https:/
+2026-12-15T07:26Z | $0.71 | (factory) resource pages: 2 built
+2026-12-15T07:28Z | $0.32 | (factory) best-of: 0 scripts, 0 pages
+2026-12-15T07:40Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-15T08:00Z | $0.49 | (factory) audit 300 pages (177/3270 pass so far), 0 queued for rebuild; Perplexity research: 4 passes ($0.06 so far); FAIL meta description is 161 chars (required 150-160); question duplicated on sibling night-owl-camera-repair-nyc: "Why is my Night Owl camera's night vision not working when the daytime pictu
