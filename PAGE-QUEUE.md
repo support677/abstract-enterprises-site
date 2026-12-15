@@ -36,7 +36,7 @@ TODO | mag-lock-installation-ulster-county | Mag Lock Installation | Ulster | up
 TODO | mag-lock-installation-sullivan-county | Mag Lock Installation | Sullivan | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 # Anwar Dec 12 2026: sent the smart home photos - build the smart home installation hubs, boroughs and counties next
 REBUILD | smart-home-installation-nyc | Smart Home Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-15T14:06Z factory REBUILD | smart-home-installation-long-island | Smart Home Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | smart-home-installation-long-island | Smart Home Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-15T14:06Z factory REBUILD | smart-home-installation-hudson-valley | Smart Home Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 REBUILD | smart-home-installation-manhattan | Smart Home Installation | Manhattan | up /smart-home-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | smart-home-installation-brooklyn | Smart Home Installation | Brooklyn | up /smart-home-installation-nyc | (347) 934-8335 | GBP Brooklyn
@@ -238,7 +238,7 @@ TODO | arlo-camera-repair-sullivan-county | Arlo Camera Repair | Sullivan | up /
 TODO | eufy-camera-repair-manhattan | eufy Camera Repair | Manhattan | up /eufy-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | eufy-camera-repair-brooklyn | eufy Camera Repair | Brooklyn | up /eufy-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | eufy-camera-repair-queens | eufy Camera Repair | Queens | up /eufy-camera-repair-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-15T14:06Z factory | eufy-camera-repair-bronx | eufy Camera Repair | Bronx | up /eufy-camera-repair-nyc | (646) 490-0629 | GBP Bronx
+LIVE | eufy-camera-repair-bronx | eufy Camera Repair | Bronx | up /eufy-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | eufy-camera-repair-staten-island | eufy Camera Repair | Staten Island | up /eufy-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | eufy-camera-repair-nassau-county | eufy Camera Repair | Nassau | up /eufy-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | eufy-camera-repair-suffolk-county | eufy Camera Repair | Suffolk | up /eufy-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
