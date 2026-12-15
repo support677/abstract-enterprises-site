@@ -764,7 +764,7 @@
   "status": "todo",
   "added": "2026-12-14",
   "v": 4,
-  "tries": 0
+  "tries": 1
  },
  {
   "kind": "year-ahead",
@@ -775,10 +775,12 @@
   "service": "structured-cabling-installation",
   "img": "cable|rack|patch",
   "keywords": "keywords/structured-cabling-installation.md",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "v": 4,
-  "tries": 0
+  "tries": 0,
+  "built": "2026-12-15",
+  "title": "Structured Cabling Installation Cost in NYC: 2027 Budget Guide"
  },
  {
   "kind": "year-ahead",
@@ -789,10 +791,12 @@
   "service": "tv-installation",
   "img": "tv|mount",
   "keywords": "keywords/tv-installation.md",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "v": 4,
-  "tries": 0
+  "tries": 0,
+  "built": "2026-12-15",
+  "title": "TV Installation Cost NYC 2027: What to Budget for TV Mounting"
  },
  {
   "kind": "year-ahead",
