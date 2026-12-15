@@ -323,3 +323,6 @@ UTC time | cost | summary
 2026-12-15T01:11Z | $0.72 | (factory) resource pages: 2 built
 2026-12-15T01:21Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-15T01:41Z | $0.72 | (factory) audit 300 pages (176/3269 pass so far), 8 queued for rebuild; bing sitemap 200; Perplexity research: 2 passes ($0.03 so far); FAIL 10 figure images (exactly 11 required); question duplicated on sibling smart-home-installation-long-island: "Where Does This Page's Brooklyn Research Come From?"; questi
+2026-12-15T04:26Z | $1.14 | (factory) resource pages: 2 built
+2026-12-15T04:34Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-15T04:57Z | $0.57 | (factory) audit 300 pages (176/3269 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.04 so far); smart-home-installation-brooklyn $0.04; security-camera-repair-east-new-york-brooklyn-ny $0.09; FAIL og:image must be the hero job photo used on the page (not found among page images): https:/
