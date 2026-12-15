@@ -90,7 +90,7 @@ LIVE | night-owl-camera-repair-nyc | Night Owl Camera Repair | NYC hub | up / | 
 LIVE | dvr-nvr-repair-nyc | DVR and NVR Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | arlo-camera-repair-nyc | Arlo Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | eufy-camera-repair-nyc | eufy Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-15T12:02Z factory | reolink-camera-repair-nyc | Reolink Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+LIVE | reolink-camera-repair-nyc | Reolink Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-15T12:02Z factory | swann-camera-repair-nyc | Swann Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | simplisafe-camera-replacement-nyc | SimpliSafe Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | hikvision-camera-repair-nyc | Hikvision Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
