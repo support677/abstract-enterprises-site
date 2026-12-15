@@ -35,7 +35,7 @@ TODO | mag-lock-installation-dutchess-county | Mag Lock Installation | Dutchess 
 TODO | mag-lock-installation-ulster-county | Mag Lock Installation | Ulster | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | mag-lock-installation-sullivan-county | Mag Lock Installation | Sullivan | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 # Anwar Dec 12 2026: sent the smart home photos - build the smart home installation hubs, boroughs and counties next
-BUILDING 2026-12-15T15:47Z factory REBUILD | smart-home-installation-nyc | Smart Home Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+LIVE | smart-home-installation-nyc | Smart Home Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-15T15:47Z factory REBUILD | smart-home-installation-long-island | Smart Home Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | smart-home-installation-hudson-valley | Smart Home Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 BUILDING 2026-12-15T15:47Z factory REBUILD | smart-home-installation-manhattan | Smart Home Installation | Manhattan | up /smart-home-installation-nyc | (929) 560-0737 | GBP Bronx
@@ -88,7 +88,7 @@ LIVE | vivint-camera-replacement-nyc | Vivint Camera Replacement | NYC hub | up 
 LIVE | lorex-camera-repair-nyc | Lorex Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | night-owl-camera-repair-nyc | Night Owl Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | dvr-nvr-repair-nyc | DVR and NVR Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-15T15:47Z factory | arlo-camera-repair-nyc | Arlo Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | arlo-camera-repair-nyc | Arlo Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | eufy-camera-repair-nyc | eufy Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | reolink-camera-repair-nyc | Reolink Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | swann-camera-repair-nyc | Swann Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
