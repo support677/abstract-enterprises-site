@@ -334,3 +334,5 @@ UTC time | cost | summary
 2026-12-15T09:04Z | $0.47 | (factory) audit 300 pages (177/3270 pass so far), 8 queued for rebuild; Perplexity research: 4 passes ($0.06 so far); FAIL §15.7 only 2 of 25 body H2s are questions (at least 40% must be the question people ask, ending in '?'); question duplicated on sibling lorex-camera-repair-nyc: 'Who owns a Lorex camera s
 2026-12-15T10:37Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-15T11:07Z | $0.62 | (factory) audit 300 pages (179/3272 pass so far), 0 queued for rebuild; Perplexity research: 4 passes ($0.07 so far); lorex-camera-repair-brooklyn $0.05; FAIL broken internal link: /security-camera-repair-red-hook-brooklyn-ny; broken internal link: /security-camera-repair-red-hook-brooklyn-ny; file size 251,6
+2026-12-15T12:02Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-15T12:27Z | $0.52 | (factory) audit 300 pages (180/3275 pass so far), 2 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); eufy-camera-repair-brooklyn $0.03; FAIL file size 244,525 B is within 2 KB of sibling security-camera-repair-crown-heights-brooklyn-ny (243,231 B) and shares 33% of its wording - clone signatu
