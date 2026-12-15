@@ -35,11 +35,11 @@ TODO | mag-lock-installation-dutchess-county | Mag Lock Installation | Dutchess 
 TODO | mag-lock-installation-ulster-county | Mag Lock Installation | Ulster | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | mag-lock-installation-sullivan-county | Mag Lock Installation | Sullivan | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 # Anwar Dec 12 2026: sent the smart home photos - build the smart home installation hubs, boroughs and counties next
-BUILDING 2026-12-15T14:06Z factory REBUILD | smart-home-installation-nyc | Smart Home Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | smart-home-installation-nyc | Smart Home Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-15T14:06Z factory REBUILD | smart-home-installation-long-island | Smart Home Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-15T14:06Z factory REBUILD | smart-home-installation-hudson-valley | Smart Home Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 REBUILD | smart-home-installation-manhattan | Smart Home Installation | Manhattan | up /smart-home-installation-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-15T14:06Z factory REBUILD | smart-home-installation-brooklyn | Smart Home Installation | Brooklyn | up /smart-home-installation-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | smart-home-installation-brooklyn | Smart Home Installation | Brooklyn | up /smart-home-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | smart-home-installation-queens | Smart Home Installation | Queens | up /smart-home-installation-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | smart-home-installation-bronx | Smart Home Installation | Bronx | up /smart-home-installation-nyc | (646) 490-0629 | GBP Bronx
 LIVE | smart-home-installation-staten-island | Smart Home Installation | Staten Island | up /smart-home-installation-nyc | (347) 934-8335 | GBP Brooklyn
@@ -88,7 +88,7 @@ LIVE | vivint-camera-replacement-nyc | Vivint Camera Replacement | NYC hub | up 
 LIVE | lorex-camera-repair-nyc | Lorex Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | night-owl-camera-repair-nyc | Night Owl Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | dvr-nvr-repair-nyc | DVR and NVR Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-15T14:06Z factory | arlo-camera-repair-nyc | Arlo Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | arlo-camera-repair-nyc | Arlo Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | eufy-camera-repair-nyc | eufy Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | reolink-camera-repair-nyc | Reolink Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | swann-camera-repair-nyc | Swann Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -264,7 +264,7 @@ TODO | reolink-camera-repair-dutchess-county | Reolink Camera Repair | Dutchess 
 TODO | reolink-camera-repair-ulster-county | Reolink Camera Repair | Ulster | up /reolink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | reolink-camera-repair-sullivan-county | Reolink Camera Repair | Sullivan | up /reolink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | swann-camera-repair-manhattan | Swann Camera Repair | Manhattan | up /swann-camera-repair-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-15T14:06Z factory | swann-camera-repair-brooklyn | Swann Camera Repair | Brooklyn | up /swann-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | swann-camera-repair-brooklyn | Swann Camera Repair | Brooklyn | up /swann-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | swann-camera-repair-queens | Swann Camera Repair | Queens | up /swann-camera-repair-nyc | (347) 434-6392 | GBP Bronx
 TODO | swann-camera-repair-bronx | Swann Camera Repair | Bronx | up /swann-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | swann-camera-repair-staten-island | Swann Camera Repair | Staten Island | up /swann-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
