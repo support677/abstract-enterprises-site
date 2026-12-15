@@ -464,3 +464,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-14 | Floodlight Camera Installation Queens | https://gamma.app/docs/qc2n7ujmr8eadut (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-queens
 2026-12-14 | Floodlight Camera Installation Rockland County | https://gamma.app/docs/hg4of22in1micsb (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-rockland-county
 2026-12-14 | Floodlight Camera Installation Manhattan | https://gamma.app/docs/b4cp4noeepap9tx (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-manhattan
+2026-12-15 | Floodlight Camera Installation Staten Island NY | https://gamma.app/docs/uqcmp6gcne47syo (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-staten-island
+2026-12-15 | Floodlight Camera Installation Suffolk County | https://gamma.app/docs/pjj3n67exhimuqd (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-suffolk-county
+2026-12-15 | Floodlight Camera Installation Ulster County | https://gamma.app/docs/nda2c3qup6zaf16 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-ulster-county
+2026-12-15 | Floodlight Camera Installation Westchester | https://gamma.app/docs/e9dhte62gmatj1n (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-westchester-county
+2026-12-15 | Guarding Vision Not Working? Support & Repair Brooklyn | https://gamma.app/docs/oupzz7j173m3ysa (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-brooklyn
