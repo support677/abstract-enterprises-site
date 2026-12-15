@@ -4120,3 +4120,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-long-island | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-bronx | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-downtown-brooklyn-ny | QUEUED
+2026-12-15 | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-dutchess-county | QUEUED
