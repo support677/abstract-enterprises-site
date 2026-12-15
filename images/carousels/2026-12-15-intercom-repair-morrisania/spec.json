@@ -1,0 +1,45 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "INTERCOM REPAIR · MORRISANIA",
+   "title": "Locked out of your own lobby?",
+   "photo": "/home/claude/abstract-enterprises-site/images/social/intercom-repair-morrisania-bronx-ny-20261215.jpg"
+  },
+  {
+   "type": "point",
+   "n": 1,
+   "title": "Know your building's age",
+   "body": "311 buzzer complaints here run about 0.34 per 100 apartments a year before year 5, and about 0.90 from year 5 to 9."
+  },
+  {
+   "type": "point",
+   "n": 2,
+   "title": "Test power under load",
+   "body": "A supply that passes at rest can fail when the strike, panel and screen all draw at once."
+  },
+  {
+   "type": "point",
+   "n": 3,
+   "title": "Count the presses",
+   "body": "If the door opens on the second or third press, have the strike checked before it quits."
+  },
+  {
+   "type": "photo",
+   "photo": "/home/claude/aess-housecall-connector/social/video-scripts/2026-12-15-stills/panel.jpg",
+   "label": "The panel isn't always the problem"
+  },
+  {
+   "type": "point",
+   "n": 4,
+   "title": "Watch the door close",
+   "body": "A lobby door that doesn't pull itself shut never locks, however good the buzzer is."
+  },
+  {
+   "type": "cta",
+   "title": "Fix it before the lockout",
+   "body": "Call us for intercom repair. Written price before any part goes in."
+  }
+ ],
+ "show_phone": true
+}
