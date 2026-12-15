@@ -499,3 +499,4 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-15 | Lorex Camera Installation Dutchess County NY | https://gamma.app/docs/o1uk3qu7pprljpt (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-dutchess-county
 2026-12-15 | Lorex Camera Installation Manhattan NY | https://gamma.app/docs/rilp0u0eizrs49b (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-manhattan
 2026-12-15 | Lorex Camera Installation Nassau County NY | https://gamma.app/docs/p4t1tdsejx9ss4z (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-nassau-county
+2026-12-15 | Lorex Camera Installation Orange County NY | https://gamma.app/docs/sb8w1pwefratcrr (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-orange-county
