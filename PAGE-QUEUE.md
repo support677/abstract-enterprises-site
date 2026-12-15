@@ -86,7 +86,7 @@ LIVE | cctv-repair-nyc | CCTV Repair | NYC hub | up / | (800) 486-0943 | GBP Bro
 LIVE | adt-camera-replacement-nyc | ADT Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | vivint-camera-replacement-nyc | Vivint Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | lorex-camera-repair-nyc | Lorex Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | night-owl-camera-repair-nyc | Night Owl Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | night-owl-camera-repair-nyc | Night Owl Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | dvr-nvr-repair-nyc | DVR and NVR Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | arlo-camera-repair-nyc | Arlo Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | eufy-camera-repair-nyc | eufy Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -196,7 +196,7 @@ TODO | lorex-camera-repair-sullivan-county | Lorex Camera Repair | Sullivan | up
 TODO | night-owl-camera-repair-manhattan | Night Owl Camera Repair | Manhattan | up /night-owl-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | night-owl-camera-repair-brooklyn | Night Owl Camera Repair | Brooklyn | up /night-owl-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | night-owl-camera-repair-queens | Night Owl Camera Repair | Queens | up /night-owl-camera-repair-nyc | (347) 434-6392 | GBP Bronx
-LIVE | night-owl-camera-repair-bronx | Night Owl Camera Repair | Bronx | up /night-owl-camera-repair-nyc | (646) 490-0629 | GBP Bronx
+REBUILD | night-owl-camera-repair-bronx | Night Owl Camera Repair | Bronx | up /night-owl-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | night-owl-camera-repair-staten-island | Night Owl Camera Repair | Staten Island | up /night-owl-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | night-owl-camera-repair-nassau-county | Night Owl Camera Repair | Nassau | up /night-owl-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | night-owl-camera-repair-suffolk-county | Night Owl Camera Repair | Suffolk | up /night-owl-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn

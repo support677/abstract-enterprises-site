@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-15 10:15 UTC)
+# Blueprint audit (2026-12-15 11:51 UTC)
 
-Checked so far: 3,272 of 3,291 service pages (sweep position 1,929).
-Pass the full blueprint check: 179. Fail: 3,093.
-Sent back to the factory for a rebuild this run: 0
+Checked so far: 3,275 of 3,295 service pages (sweep position 2,229).
+Pass the full blueprint check: 180. Fail: 3,095.
+Sent back to the factory for a rebuild this run: 2 (night-owl-camera-repair-bronx, night-owl-camera-repair-nyc)
 
 ## Most common failures
 
