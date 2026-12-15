@@ -933,3 +933,39 @@ Sources:
 
 ### AI Overview — Akuvox Intercom in Westchester
 - EMPTY (no AI Overview text accessible in build env). Generic claims seen in vendor blogs (subscription required, NYC-only rules) are checked against sources above on the page.
+
+## Rockland, Rockland — /akuvox-intercom-rockland-county (factory research, 2026-12-14)
+
+- A Rockland County intercom installer advertises Akuvox touchscreen panel replacements and smartphone video calls and door release for tenants; the page does not establish that these are installed at a specific Rockland property — https://www.connectdirectinc.com/services/intercoms
+- A local installer describes Akuvox as an IP intercom option for Rockland homes, apartments, and commercial properties, with SIP, PoE, cloud management, and smartphone access; its page lists residential pricing of $400–$1,800 for intercom installation generally, not a verified Akuvox-specific quote — https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+- A Hudson Valley Akuvox page states a $250 service visit and site survey, with system pricing quoted after testing existing wiring; this is the provider’s stated pricing, not an independently verified Rockland market rate — https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-hudson-valley
+- A Rockland intercom-repair page identifies possible field conditions including apartment lobby panels and wire pairs, co-op common-area approval, estate gates, and smartphone-app pairing; these are service-provider descriptions, not independently documented local installations — https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
+- A Rockland elevator-access page says Akuvox intercom/keypad readers may be used where apartment buildings want lobby entry to release elevator floors; no specific building or installation is identified — https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-rockland-county
+- Rockland County is outside New York City; a Rockland door-buzzer page explicitly says NYC HPD and 311 processes do not apply to Rockland addresses. No Rockland-specific HPD violations, NYC 311 complaints, DOB permits, or LPC rules were verified in the gathered results — https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-rockland-county
+- Local news, Reddit discussions, Quora questions, Yelp reviews, and property-specific Akuvox wiring or AV reports: EMPTY — no verified results were gathered.
+- Google PAA, PASF/related searches, AnswerThePublic-style results, Bing, DuckDuckGo, and other platform question results: EMPTY — no verified question results were gathered.
+
+### Questions people ask — Akuvox Intercom in Rockland
+
+- EMPTY — no real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were verified — source URL: EMPTY
+
+### AI Overview — Akuvox Intercom in Rockland
+
+- EMPTY — no Google AI Overview was verified for “akuvox intercom Rockland” or “akuvox intercom cost Rockland”; no AI Overview claims or cited sources were available.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-rockland-county
+- https://www.connectdirectinc.com/services/intercoms
+- https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-hudson-valley
+- https://www.katsarsystems.com/services/akuvox-smart-intercom/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-rockland-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/2n-intercom-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-rockland-county-ny
+- https://www.abstractenterprisessecuritysystems.com/comelit-intercom-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
+- https://metropolitansecurity.us/akuvox-video-intercom-installer-nyc/
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-queens-ny
+- https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-rockland-county
