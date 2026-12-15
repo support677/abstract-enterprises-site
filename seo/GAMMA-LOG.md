@@ -479,3 +479,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-15 | Guarding Vision Support & Repair Suffolk County NY | https://gamma.app/docs/d6vymbhqd5kihfi (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-suffolk-county
 2026-12-15 | Guarding Vision Support & Repair Ulster County NY | https://gamma.app/docs/4cihb47oihmvqi9 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-ulster-county
 2026-12-15 | Hik-Connect Setup & Support Brooklyn | https://gamma.app/docs/zodsox4xffn47u4 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-brooklyn
+2026-12-15 | Guarding Vision Not Working? Support & Repair Queens | https://gamma.app/docs/fe4b2bfpvjwpn6n (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-queens
+2026-12-15 | Guarding Vision Support & Repair Rockland County NY | https://gamma.app/docs/a65xnv505s5v42s (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-rockland-county
+2026-12-15 | Guarding Vision Support & Repair Westchester NY | https://gamma.app/docs/kjxropcbruk4p6v (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-westchester-county
+2026-12-15 | Hik-Connect Setup & Support Dutchess County | https://gamma.app/docs/o0jck34cwa3wy93 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-dutchess-county
+2026-12-15 | Hik-Connect App Support & Repair Manhattan NY | https://gamma.app/docs/rziudv4u3v1h3pb (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-manhattan
