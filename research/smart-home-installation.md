@@ -591,3 +591,80 @@ Sources:
 - https://secure360inc.com/services/smart-automation
 - https://www.vivint.com/locations/new-york/staten-island
 - https://www.hellotech.com/us/ny/staten-island
+
+## Ulster, Ulster — /smart-home-installation-ulster-county (factory research, 2026-12-15)
+
+- Search results identify several companies advertising smart-home or home-automation service across **Ulster County**, but do not establish that each serves the specific locality “Ulster” or provide verified local project details. https://www.abstractenterprisessecuritysystems.com/home-automation-ulster-county
+- Abstract Enterprises advertises Lutron and Control4 installation in Ulster County and describes bundling automation with cameras, intercom, alarms, and structured cabling. These are provider claims, not independently verified local installation data. https://www.abstractenterprisessecuritysystems.com/home-automation-ulster-county
+- Wall Street Networks says it serves Ulster County and offers smart-home systems as part of residential projects, alongside network installation and Starlink integration. https://www.wallstreetnetworks.com/pages/network-installer-hudson-valley
+- Hudson Valley Home Media lists Ulster County communities including Kingston, New Paltz, Saugerties, Woodstock, and Gardiner, and advertises automation, whole-home audio, lighting control, motorized shades, and Wi-Fi network installation. The result does not specifically identify the locality of Ulster. https://www.hvhomemedia.com/about-hudson-valley-home-media
+- T.Webber advertises electrical repairs and smart-home installations in Ulster County; the search result does not specify building types, wiring conditions, or locality-specific work. https://twebber.com/service-area/ulster-county/
+- Search results did not provide verified locality-specific building types, entry or wiring conditions, AV situations, HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit discussions, or business/block-level demand relevant to smart-home installation. **EMPTY**
+- Search results did not provide verified nearby Yelp praise or complaints about smart-home installation. **EMPTY**
+
+### Questions people ask — Smart Home Installation in Ulster
+
+- **EMPTY** — no actual Google People Also Ask, People Also Search For, or related-search results were captured.
+- **EMPTY** — no AnswerThePublic-style question results were captured.
+- **EMPTY** — no Bing or DuckDuckGo question results were captured.
+- **EMPTY** — no relevant Reddit or Quora questions were captured.
+- **EMPTY** — no relevant Yelp questions or review excerpts were captured.
+- **EMPTY** — no X, YouTube, TikTok, Hacker News, or Polymarket questions were captured.
+
+### AI Overview — Smart Home Installation in Ulster
+
+- **EMPTY** — no Google AI Overview text or cited sources for “smart home installation Ulster” or “smart home installation cost Ulster” were captured.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/home-automation-ulster-county
+- https://currentmechanics.com/services/high-end-residential
+- https://twebber.com/service-area/ulster-county/
+- https://www.wallstreetnetworks.com/pages/network-installer-hudson-valley
+- https://cyber-technologies.biz/home-automation-company-in-ulster-county-ny/
+- https://www.alignable.com/new-york-ny/powerone-electrical-contracting-inc
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-hudson-valley
+- https://servhom.com/businesses/e14afcab-1679-45a4-8717-72101578c116
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-nyc
+- https://selorahomes.com/locations/usa/new-york/
+- https://www.hvhomemedia.com/home-automation-rockland-westchester-ny
+- https://www.abstractenterprisessecuritysystems.com/av-sound-installation-ulster-county
+- https://deleonardiselectric.com/
+- https://www.hvhomemedia.com/about-hudson-valley-home-media
+
+## Dutchess, Dutchess — /smart-home-installation-dutchess-county (factory research, 2026-12-15)
+
+- Hudson Valley Home Media says it designs and installs smart-home, audio, video, lighting, and outdoor-entertainment systems in Dutchess County, including Beacon, Millbrook, Poughkeepsie, Red Hook, and Rhinebeck. Source: https://www.hvhomemedia.com/smart-home-services-rockland-westchester-ny
+- Hudson Valley Home Media describes its automation work as RTI-powered and lists Dutchess communities including Rhinebeck, Millbrook, Red Hook, Pawling, and Beacon. Source: https://www.hvhomemedia.com/home-automation-rockland-westchester-ny
+- Rhinebeck Electric lists smart-home controls among its specialty electrical projects and serves Rhinebeck, Rhinecliff, Red Hook, Tivoli, Hyde Park, Clinton Corners, and Stanfordville. Source: https://www.rhinebeck-electric.com/
+- Berlinghoff Electric, based in Pine Plains, advertises Lutron RadioRA home control and service in Dutchess County. Source: https://berlinghoffelectric.com/
+- Valley Home Technologies is listed as serving Dutchess County with smart-home installation, home networking, TV mounting, wireless security cameras, and home-theater installation. Source: https://hudsonvalleytrades.com/contractors/valley-home-technologies-llc/
+- Honey Do Men advertises smart-home automation for lower Dutchess County, including lighting, climate control, security, and entertainment integration. Source: https://www.honeydomen.com/smart-home-automation
+- Hudson Valley Home Media’s site includes a customer testimonial describing electronic systems set up after a renovation; this is a provider-published testimonial, not an independently verified review. Source: https://www.hvhomemedia.com/
+- EMPTY — verified Dutchess-specific building-type or wiring-era data, HPD violations, 311 complaints, DOB permits, LPC rules, local news or Reddit threads, business/block-level demand evidence, and Yelp complaints or praise were not found in the available search results.
+- EMPTY — Google People Also Ask, People Also Search For/related searches, AnswerThePublic-style results, Bing and DuckDuckGo question results, Quora questions, and Google AI Overview claims were not available in the gathered results.
+
+### Questions people ask — Smart Home Installation in Dutchess
+
+EMPTY — no real search questions from the requested sources were available in the gathered results.
+
+### AI Overview — Smart Home Installation in Dutchess
+
+EMPTY — no Google AI Overview or cited sources for either requested query were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/home-automation-dutchess-county
+- https://www.hvhomemedia.com/smart-home-services-rockland-westchester-ny
+- https://www.rhinebeck-electric.com/
+- https://www.honeydomen.com/smart-home-automation
+- https://www.hvhomemedia.com/home-automation-rockland-westchester-ny
+- https://selorahomes.com/locations/usa/new-york/
+- https://www.wallstreetnetworks.com/pages/network-installer-hudson-valley
+- https://www.hvhomemedia.com/contact-hudson-valley-home-media
+- https://www.honeydomen.com/interior-services
+- https://www.hvhomemedia.com/
+- https://berlinghoffelectric.com/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-nyc
+- https://hudsonvalleytrades.com/contractors/valley-home-technologies-llc/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-long-island
