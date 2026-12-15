@@ -489,3 +489,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-15 | Hik-Connect Setup & Support Orange County | https://gamma.app/docs/ch9m4gvpl6uut4m (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-orange-county
 2026-12-15 | Hik-Connect Setup & Support Putnam County | https://gamma.app/docs/s98euyp5phknrai (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-putnam-county
 2026-12-15 | Hik-Connect Setup & Support Queens | https://gamma.app/docs/ol6250umv7gi7iw (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-queens
+2026-12-15 | Hik-Connect Setup & Support Rockland County | https://gamma.app/docs/1lhh9ewjq8fzjub (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-rockland-county
+2026-12-15 | Hik-Connect Setup & Support Staten Island | https://gamma.app/docs/drzc8fb85i1e3c6 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-staten-island
+2026-12-15 | Hik-Connect Setup & Support Suffolk County | https://gamma.app/docs/1w7v6xiiooxhbip (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-suffolk-county
+2026-12-15 | Hik-Connect Setup & Support Ulster County | https://gamma.app/docs/qxas2n7kawkt5u7 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-ulster-county
+2026-12-15 | Hik-Connect Setup & Support Westchester | https://gamma.app/docs/fwy2houat18ov0h (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-westchester-county
