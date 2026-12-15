@@ -278,7 +278,7 @@ TODO | swann-camera-repair-dutchess-county | Swann Camera Repair | Dutchess | up
 TODO | swann-camera-repair-ulster-county | Swann Camera Repair | Ulster | up /swann-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | swann-camera-repair-sullivan-county | Swann Camera Repair | Sullivan | up /swann-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | simplisafe-camera-replacement-manhattan | SimpliSafe Camera Replacement | Manhattan | up /simplisafe-camera-replacement-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-15T15:47Z factory | simplisafe-camera-replacement-brooklyn | SimpliSafe Camera Replacement | Brooklyn | up /simplisafe-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | simplisafe-camera-replacement-brooklyn | SimpliSafe Camera Replacement | Brooklyn | up /simplisafe-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | simplisafe-camera-replacement-queens | SimpliSafe Camera Replacement | Queens | up /simplisafe-camera-replacement-nyc | (347) 434-6392 | GBP Bronx
 TODO | simplisafe-camera-replacement-bronx | SimpliSafe Camera Replacement | Bronx | up /simplisafe-camera-replacement-nyc | (646) 490-0629 | GBP Bronx
 TODO | simplisafe-camera-replacement-staten-island | SimpliSafe Camera Replacement | Staten Island | up /simplisafe-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn

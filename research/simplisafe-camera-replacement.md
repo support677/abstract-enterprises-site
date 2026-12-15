@@ -41,3 +41,40 @@ Sources:
 - https://www.nyc.gov/assets/sbs/downloads/pdf/neighborhoods/storefront-guide.pdf
 - https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+
+## Brooklyn, Brooklyn — /simplisafe-camera-replacement-brooklyn (factory research, 2026-12-15)
+
+- A Brooklyn security-camera service page says SimpliSafe SimpliCam and Outdoor Camera units are sealed consumer products with no field-serviceable parts; it recommends warranty replacement through SimpliSafe or buying a replacement rather than attempting internal repair. This is a local service provider’s claim, not an independently verified manufacturer policy — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- The same provider says Wi-Fi-only SimpliSafe cameras can struggle in brownstones with thick plaster walls and shared row-house walls. Treat this as a provider’s field claim; no independent local measurement was found in the gathered results — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- A Brooklyn service page lists $250–$600 for a single camera replacement on a working system. This is the provider’s published price, not a verified market-wide rate or a SimpliSafe-specific quote — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- A Williamsburg page says a failed sealed consumer camera is generally a warranty/replacement matter, and lists $150 for a service call, credited to repair, and $250–$600 for a single camera replacement. These are provider-published prices — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-williamsburg-brooklyn-ny
+- A South Slope installation page describes local situations including shared vestibules, stoops, package shelves, walk-ups, and wood houses with vinyl siding; it discusses camera placement and mounting/wiring considerations for those settings. It does not establish that these are SimpliSafe replacement jobs — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-south-slope-brooklyn-ny
+- EMPTY — no HPD violations, 311 complaints, DOB permits, or LPC rules specifically bearing on SimpliSafe camera replacement were found in the gathered results.
+- EMPTY — no local news reports, Reddit threads, Quora questions, Yelp reviews, or other local user discussions specifically about SimpliSafe camera replacement in Brooklyn were found in the gathered results.
+- EMPTY — no Google People Also Ask, People Also Search For, related-search, AnswerThePublic-style, Bing, or DuckDuckGo question results were captured in the gathered results.
+- EMPTY — no Google AI Overview was captured for either requested query.
+
+### Questions people ask — SimpliSafe Camera Replacement in Brooklyn
+
+EMPTY — no real question results from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were captured in the gathered results.
+
+### AI Overview — SimpliSafe Camera Replacement in Brooklyn
+
+EMPTY — no AI Overview appeared in the gathered results for “simplisafe camera replacement Brooklyn” or “simplisafe camera replacement cost Brooklyn.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-sea-gate-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-vinegar-hill-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-williamsburg-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-columbia-street-waterfront-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prospect-lefferts-gardens-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-highland-park-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-south-slope-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan-beach-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-fort-hamilton-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
