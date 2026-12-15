@@ -640,7 +640,7 @@ REBUILD | security-camera-repair-dumbo-brooklyn-ny | Security Camera Repair | DU
 REBUILD | security-camera-repair-dyker-heights-brooklyn-ny | Security Camera Repair | Dyker Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-east-flatbush-brooklyn-ny | Security Camera Repair | East Flatbush, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-14T01:25Z factory REBUILD | security-camera-repair-east-new-york-brooklyn-ny | Security Camera Repair | East New York, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-14T19:23Z factory REBUILD | security-camera-repair-east-williamsburg-brooklyn-ny | Security Camera Repair | East Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-east-williamsburg-brooklyn-ny | Security Camera Repair | East Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-fiske-terrace-brooklyn-ny | Security Camera Repair | Fiske Terrace, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-flatbush-brooklyn-ny | Security Camera Repair | Flatbush, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-flatlands-brooklyn-ny | Security Camera Repair | Flatlands, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn

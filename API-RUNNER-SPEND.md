@@ -316,3 +316,5 @@ UTC time | cost | summary
 2026-12-14T16:22Z | $0.36 | (factory) resource pages: 1 built
 2026-12-14T16:22Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-14T16:44Z | $0.63 | (factory) audit 300 pages (173/3258 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.09 so far); FAIL §15.7 only 9 of 24 body H2s are questions (at least 40% must be the question people ask, ending in '?'); 10 figure images (exactly 11 required); question duplicated on sibling smart-home-
+2026-12-14T19:23Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-14T19:46Z | $0.77 | (factory) audit 300 pages (176/3261 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); FAIL 9 figure images (exactly 11 required); question duplicated on sibling smart-home-installation-hudson-valley: 'Why Do Brooklyn Homes Need Smart Home Installation Done Differently?'; questi
