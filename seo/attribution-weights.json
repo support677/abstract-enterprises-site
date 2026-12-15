@@ -3,8 +3,8 @@
   "apt-1a": 154.5,
   "bay-shore": 309.0,
   "bayside": 1.0,
-  "bronx": 4314.52,
-  "brooklyn": 31409.129999999997,
+  "bronx": 8484.49,
+  "brooklyn": 31720.489999999998,
   "centereach": 308.41,
   "flushing": 154.5,
   "glendale": 1.0,
@@ -14,10 +14,11 @@
   "mastic-beach": 771.77,
   "new-york": 3720.81,
   "queens": 1612.95,
+  "rhinebeck": 567.97,
   "rockland": 1.0,
   "westchester": 464.46000000000004
  },
- "generated": "2026-12-14T08:15:00.000495+00:00",
+ "generated": "2026-12-15T08:15:00.000065+00:00",
  "service": {
   "intercom-repair": 280.36,
   "security-camera-installation": 1.0
