@@ -37,3 +37,37 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
 - https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-nyc
+
+## Brooklyn, Brooklyn — /reolink-camera-repair-brooklyn (factory research, 2026-12-15)
+
+- A Brooklyn service page advertises Reolink repair covering cameras, recorders, hard drives, cabling, networks, and app setup; it lists a Brooklyn address and phone number. The page is a service provider’s claim, not independent verification of its credentials or service record — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-downtown-brooklyn-ny
+- A Brooklyn Reolink installation page describes calls involving a camera knocked out of aim on a rowhouse back wall, an unopened kit, and a store recorder that stopped saving clips. These are provider-described scenarios, not independently documented local cases — https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-brooklyn
+- NYC Landmarks Preservation Commission guidance says security cameras on landmarked properties must be well spaced; it sets a maximum of two cameras per 25 feet of street frontage for small residential or commercial buildings and three per 25 feet for large residential, commercial, or institutional buildings — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- A Brooklyn brownstone security installer says visible street-facing camera mounts or conduit in a landmarked building or historic district may require LPC review. Confirm requirements with LPC for the specific property; this is a contractor’s summary, not the commission’s determination for a particular job — https://senecasecurity.com/services/security-cameras/brownstones/
+- EMPTY — no verified Brooklyn-specific HPD violations, 311 complaints, DOB permit records, local news reports, Reddit or Quora discussions, or Yelp reviews about Reolink camera repair were found in the gathered results.
+- EMPTY — no verified Google People Also Ask, People Also Search For, Bing, DuckDuckGo, AnswerThePublic-style question results, or other platform questions were found in the gathered results.
+
+### Questions people ask — Reolink Camera Repair in Brooklyn
+
+- EMPTY — no real search-engine or platform questions were captured in the gathered results.
+
+### AI Overview — Reolink Camera Repair in Brooklyn
+
+- EMPTY — no Google AI Overview result or cited claims were captured for “reolink camera repair Brooklyn” or “reolink camera repair cost Brooklyn.”
+
+Sources:
+- https://senecasecurity.com/services/security-cameras/brownstones/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bay-ridge-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bushwick-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-coney-island-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-downtown-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-canarsie-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-cypress-hills-brooklyn-ny
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-dyker-heights-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-east-new-york-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/tp-link-tapo-camera-installation-nyc
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPC-Permit-Guidebook.pdf
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-rockland-county
