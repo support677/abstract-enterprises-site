@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-15 13:58 UTC)
+# Blueprint audit (2026-12-15 15:42 UTC)
 
-Checked so far: 3,290 of 3,299 service pages (sweep position 2,529).
+Checked so far: 3,290 of 3,303 service pages (sweep position 2,829).
 Pass the full blueprint check: 197. Fail: 3,093.
-Sent back to the factory for a rebuild this run: 14 (smart-home-installation-bronx, smart-home-installation-brooklyn, smart-home-installation-hudson-valley, smart-home-installation-long-island, smart-home-installation-manhattan, smart-home-installation-nassau-county, smart-home-installation-nyc, smart-home-installation-orange-county, smart-home-installation-putnam-county, smart-home-installation-queens...)
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
