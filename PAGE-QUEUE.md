@@ -306,7 +306,7 @@ TODO | hikvision-camera-repair-dutchess-county | Hikvision Camera Repair | Dutch
 TODO | hikvision-camera-repair-ulster-county | Hikvision Camera Repair | Ulster | up /hikvision-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | hikvision-camera-repair-sullivan-county | Hikvision Camera Repair | Sullivan | up /hikvision-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | dahua-camera-repair-manhattan | Dahua Camera Repair | Manhattan | up /dahua-camera-repair-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-15T17:06Z factory | dahua-camera-repair-brooklyn | Dahua Camera Repair | Brooklyn | up /dahua-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | dahua-camera-repair-brooklyn | Dahua Camera Repair | Brooklyn | up /dahua-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | dahua-camera-repair-queens | Dahua Camera Repair | Queens | up /dahua-camera-repair-nyc | (347) 434-6392 | GBP Bronx
 BUILDING 2026-12-15T17:06Z factory | dahua-camera-repair-bronx | Dahua Camera Repair | Bronx | up /dahua-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | dahua-camera-repair-staten-island | Dahua Camera Repair | Staten Island | up /dahua-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn

@@ -34,3 +34,74 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
 - https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-nyc
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-east-new-york-brooklyn-ny
+
+## Brooklyn, Brooklyn — /dahua-camera-repair-brooklyn (factory research, 2026-12-15)
+
+- A Brooklyn-area service page advertises repair of Dahua and other camera brands, including camera, recorder, cabling, network, and software troubleshooting. This is a service-provider claim, not independent verification: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- A provider’s NYC page lists Dahua-specific work including DMSS app pairing, password recovery, firmware troubleshooting, and ONVIF re-pairing. This is a provider’s description of its services: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- A provider’s Brooklyn page states Dahua repair averages $250–$650 for same-day service. This is a provider-published price claim, not an independently verified market rate: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- EMPTY — independently verified Brooklyn building-type, entry, wiring, or AV conditions specific to Dahua repair.
+- EMPTY — relevant Brooklyn HPD violations, 311 complaints, DOB permits, or LPC rules found and verified for Dahua camera repair.
+- EMPTY — independent local news, Reddit, Quora, or Yelp findings about Dahua camera repair in Brooklyn.
+- EMPTY — Google, Bing, and DuckDuckGo question results, related searches, or AnswerThePublic-style results. The available search results did not expose those features.
+
+### Questions people ask — Dahua Camera Repair in Brooklyn
+
+- EMPTY — no real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were available to verify.
+
+### AI Overview — Dahua Camera Repair in Brooklyn
+
+- EMPTY — no Google AI Overview was available to verify for “dahua camera repair Brooklyn” or “dahua camera repair cost Brooklyn.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bay-ridge-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-downtown-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-east-new-york-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-dyker-heights-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-cypress-hills-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-coney-island-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn-chinatown-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bushwick-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-crown-heights-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-vinegar-hill-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-homecrest-brooklyn-ny
+
+## Bronx, Bronx — /dahua-camera-repair-bronx (factory research, 2026-12-15)
+
+- A Bronx-area service page describes Dahua repair tasks including ConfigTool password recovery, DMSS app pairing, EZ-IP and TiOC reconfiguration, firmware rollback after a problematic update, and ONVIF re-pairing for mixed-brand systems. This is a service provider’s description, not independent verification of local demand — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- A NYC security-systems company says it works on Dahua cameras, recorders, cabling, and remote viewing, and serves apartment buildings, co-ops, condominiums, brownstones, homes, storefronts, offices, and mixed-use properties. The page identifies these as its service settings, not Bronx-specific building data — https://www.uasecurity.com/
+- A Bronx warehouse-camera page mentions Dahua systems and existing wiring, including coax, as part of its installation and service offering. It does not provide independent evidence about how common those setups are locally — https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-bronx
+- A Bronx pricing page lists Dahua among camera brands eligible for camera-body replacement using existing wiring, with a listed starting price of $495. This is one provider’s advertised price, not a market-wide estimate — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+- A Bronx DMSS support page says existing cameras and cabling may be reused when changing recorders; this is a provider’s stated capability, not a guarantee that a particular installation is compatible — https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-bronx
+- HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit threads, Quora questions, Yelp reviews, and relevant businesses or blocks: **EMPTY** — no supporting results were found in the available search results.
+- Google People Also Ask, People Also Search For, AnswerThePublic-style results, Bing, and DuckDuckGo results: **EMPTY** — no search-question results were available.
+- Google AI Overview for “dahua camera repair Bronx” and “dahua camera repair cost Bronx”: **EMPTY** — no AI Overview or its cited sources were available.
+
+### Questions people ask — Dahua Camera Repair in Bronx
+
+- **EMPTY** — no real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were available to record.
+
+### AI Overview — Dahua Camera Repair in Bronx
+
+- **EMPTY** — no AI Overview claims or cited sources were available.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-bronx
+- https://www.uasecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-downtown-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/repair
+- https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-bronx
