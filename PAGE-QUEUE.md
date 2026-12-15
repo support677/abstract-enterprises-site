@@ -252,7 +252,7 @@ TODO | eufy-camera-repair-sullivan-county | eufy Camera Repair | Sullivan | up /
 TODO | reolink-camera-repair-manhattan | Reolink Camera Repair | Manhattan | up /reolink-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | reolink-camera-repair-brooklyn | Reolink Camera Repair | Brooklyn | up /reolink-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | reolink-camera-repair-queens | Reolink Camera Repair | Queens | up /reolink-camera-repair-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-15T15:47Z factory | reolink-camera-repair-bronx | Reolink Camera Repair | Bronx | up /reolink-camera-repair-nyc | (646) 490-0629 | GBP Bronx
+LIVE | reolink-camera-repair-bronx | Reolink Camera Repair | Bronx | up /reolink-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | reolink-camera-repair-staten-island | Reolink Camera Repair | Staten Island | up /reolink-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | reolink-camera-repair-nassau-county | Reolink Camera Repair | Nassau | up /reolink-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | reolink-camera-repair-suffolk-county | Reolink Camera Repair | Suffolk | up /reolink-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
