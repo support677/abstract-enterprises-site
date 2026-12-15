@@ -668,3 +668,39 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/home-automation-installation-nyc
 - https://hudsonvalleytrades.com/contractors/valley-home-technologies-llc/
 - https://www.abstractenterprisessecuritysystems.com/home-automation-installation-long-island
+
+## Sullivan, Sullivan County — /smart-home-installation-sullivan-county (factory research, 2026-12-15)
+
+- A Sullivan County security provider advertises professionally designed, installed, and monitored systems for homes, businesses, and multifamily properties; it says installation was “fast and neat.” Source: https://beaconprotection.com/county/sullivan-new-york/
+- A directory lists Vivint as serving the Sullivan area and Smith Smart AV Entertainment for home-automation and AV installation. The directory listing does not establish specific service blocks or project details. Source: https://www.yellowpages.com/sullivan-ny/home-automation-systems
+- A Sullivan County DoorBird intercom installer says a quote depends on the entrance, internet availability, and cable route, and advertises installation starting at $400. This is a provider’s stated starting price, not a verified typical project cost. Source: https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-sullivan-county
+- A Sullivan County business profile describes smart-home work using local mesh networking and in-house storage, claiming devices can work when internet service is down. This is the company’s own description, not independently verified performance evidence. Source: https://www.linkedin.com/company/s-s-integrated-solutions-llc
+- A Yelp review of Summit Electric in Sullivan County mentions smart-thermostat installation and praises punctuality, friendliness, and pricing; the page shows a 3.9 rating from 16 reviews. Source: https://www.yelp.com/biz/summit-electric-sullivan-county
+- EMPTY — No verified local evidence found in the gathered results for Sullivan-specific building types, entry or wiring conditions beyond the intercom provider’s site-assessment factors, HPD violations, 311 complaints, DOB permits, LPC rules, local news or Reddit discussions, or particular businesses and blocks where smart-home installation matters.
+- EMPTY — No Google People Also Ask, People Also Search For/related searches, AnswerThePublic-style results, Bing or DuckDuckGo question results, Reddit or Quora questions, or Yelp complaints and praise beyond the Summit Electric review were available in the gathered results.
+- EMPTY — No verified Sullivan-specific smart-home installation cost benchmark was found; the $400 figure above applies to one provider’s DoorBird intercom offering.
+
+### Questions people ask — Smart Home Installation in Sullivan
+
+- EMPTY — No real questions from the requested search features or platforms were available in the gathered results.
+
+### AI Overview — Smart Home Installation in Sullivan
+
+- EMPTY — No Google AI Overview text or cited sources were available in the gathered results.
+
+Sources:
+- https://beaconprotection.com/county/sullivan-new-york/
+- https://www.yellowpages.com/sullivan-ny/home-automation-systems
+- https://selorahomes.com/locations/usa/new-york/
+- https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-sullivan-county
+- https://www.linkedin.com/company/s-s-integrated-solutions-llc
+- https://www.alarm.com/US/wiredout?solutions=1
+- https://www.bbb.org/us/ny/thompsonville/category/home-automation
+- https://www.alarm.com/US/toptechcabling?solutions=1
+- https://www.bbb.org/us/ny/otisville/category/home-automation
+- https://www.bbb.org/us/ny/ellenville/category/home-automation
+- https://www.yelp.com/biz/summit-electric-sullivan-county
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/condo-security-systems-sullivan-county
+- https://www.houzz.com/professionals/home-media/gilbertsville-ny-us-project-type-smart-homes-probr1-bo~t_11787~r_5118529~sv_30737
+- https://www.bbb.org/us/ny/scotchtown-branch/category/home-automation
