@@ -236,7 +236,7 @@ TODO | arlo-camera-repair-dutchess-county | Arlo Camera Repair | Dutchess | up /
 TODO | arlo-camera-repair-ulster-county | Arlo Camera Repair | Ulster | up /arlo-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | arlo-camera-repair-sullivan-county | Arlo Camera Repair | Sullivan | up /arlo-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | eufy-camera-repair-manhattan | eufy Camera Repair | Manhattan | up /eufy-camera-repair-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-15T12:02Z factory | eufy-camera-repair-brooklyn | eufy Camera Repair | Brooklyn | up /eufy-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | eufy-camera-repair-brooklyn | eufy Camera Repair | Brooklyn | up /eufy-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | eufy-camera-repair-queens | eufy Camera Repair | Queens | up /eufy-camera-repair-nyc | (347) 434-6392 | GBP Bronx
 BUILDING 2026-12-15T12:02Z factory | eufy-camera-repair-bronx | eufy Camera Repair | Bronx | up /eufy-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | eufy-camera-repair-staten-island | eufy Camera Repair | Staten Island | up /eufy-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
