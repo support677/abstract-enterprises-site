@@ -72,7 +72,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 129
+"cursor": 429
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-14",
@@ -8070,6 +8070,30 @@
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
 },
+"adt-camera-replacement-bronx": {
+"checked": "2026-12-14",
+"fails": 0,
+"first": [],
+"kinds": []
+},
+"adt-camera-replacement-brooklyn": {
+"checked": "2026-12-14",
+"fails": 0,
+"first": [],
+"kinds": []
+},
+"adt-camera-replacement-nyc": {
+"checked": "2026-12-14",
+"fails": 0,
+"first": [],
+"kinds": []
+},
+"adt-camera-replacement-queens": {
+"checked": "2026-12-14",
+"fails": 0,
+"first": [],
+"kinds": []
+},
 "aiphone-intercom-bronx": {
 "checked": "2026-12-14",
 "fails": 3,
@@ -8346,6 +8370,12 @@
 ]
 },
 "akuvox-intercom-queens": {
+"checked": "2026-12-14",
+"fails": 0,
+"first": [],
+"kinds": []
+},
+"akuvox-intercom-rockland-county": {
 "checked": "2026-12-14",
 "fails": 0,
 "first": [],
