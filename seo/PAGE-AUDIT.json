@@ -72,7 +72,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 3104
+"cursor": 129
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-14",
@@ -213224,6 +213224,24 @@
 "rating N / N not shown in visible text",
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
+},
+"vivint-camera-replacement-brooklyn": {
+"checked": "2026-12-14",
+"fails": 0,
+"first": [],
+"kinds": []
+},
+"vivint-camera-replacement-nyc": {
+"checked": "2026-12-14",
+"fails": 0,
+"first": [],
+"kinds": []
+},
+"vivint-camera-replacement-queens": {
+"checked": "2026-12-14",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "warehouse-security-camera-installation-bronx": {
 "checked": "2026-12-14",
