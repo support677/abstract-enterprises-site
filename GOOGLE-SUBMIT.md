@@ -177,6 +177,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-13 evening (scheduled, 01:51-01:57 UTC Dec 14, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2511 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-14T01:52:21Z, 3318 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1852 unique QUEUED URLs in 4 batches of up to 500: all 200. All 36 WAITING repair hubs still return 404. Inspected /repair (URL is not on Google; Discovered - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance (rolling 24-hour window from about 14:55 UTC). Queue unchanged; next run starts at /repair, then residential-security-camera-installation.
 2026-12-14 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 1 indexed (residential-security-camera-installation-bronx, URL is on Google), 0 failed, 2521 queued. 2 WAITING repair hubs now return 200 and were requested first (adt-camera-replacement-nyc, vivint-camera-replacement-nyc: URL is unknown to Google); the other 34 still return 404 and stay WAITING. Then /repair (Discovered - currently not indexed) and residential-security-camera-installation brooklyn/dutchess-county/hudson-valley/long-island/manhattan/nyc/orange-county/putnam-county (Crawled - currently not indexed). A first try at about 14:52 UTC returned "Quota Exceeded" (rolling 24-hour window); URLs were pre-inspected while waiting and requests went through from about 15:00 UTC. vivint's first click returned "Oops! Something went wrong" and succeeded on retry. "Quota Exceeded" on the 12th request (residential-security-camera-installation-queens, Crawled - currently not indexed), which stays QUEUED; next run starts there.
 2026-12-14 evening (scheduled, 01:51-01:55 UTC Dec 15, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2545 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-15T01:51:07Z, 3345 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1861 unique QUEUED URLs in 4 batches of up to 500: all 200. All 34 WAITING repair hubs still return 404. Inspected residential-security-camera-installation-queens (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance (rolling 24-hour window from about 15:00 UTC). Queue unchanged; next run starts at residential-security-camera-installation-queens.
+2026-12-15 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 7 indexed (residential-security-camera-installation-suffolk-county; school-security-camera-installation bronx/dutchess-county/nassau-county/nyc/staten-island/suffolk-county; URL is on Google), 0 failed, 2553 queued. 3 WAITING repair hubs now return 200 and were requested first (lorex-camera-repair-nyc, night-owl-camera-repair-nyc, dvr-nvr-repair-nyc: URL is unknown to Google); the other 31 still return 404 and stay WAITING. Then residential-security-camera-installation queens/rockland-county/staten-island/ulster-county/westchester-county and school-security-camera-installation hudson-valley/putnam-county/queens (Crawled - currently not indexed). A first try at about 14:52 UTC returned "Quota Exceeded" (rolling 24-hour window); URLs were pre-inspected while waiting and requests went through from about 15:00 UTC. residential queens and rockland returned "Oops! Something went wrong" once and succeeded on retry (rockland's first live test was also cut off once). "Quota Exceeded" on the 12th request (school-security-camera-installation-rockland-county, Crawled - currently not indexed, after one "Oops"), which stays QUEUED; next run starts there.
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-12-09 (Anwar: "Yes" to requesting the new repair hubs first): REPAIR-INTENT HUBS GO FIRST - above every other line in this file, CCTV block included. These 42 hub pages are queued in PAGE-QUEUE.md (built by the Render factory). Lines start as WAITING: the Request-indexing run skips a WAITING line until its URL returns 200 (page is LIVE), then treats it as QUEUED and requests it before anything else. Only request a URL that returns 200. Borough/county pages of these silos go to the normal main queue. -->
@@ -185,9 +186,9 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-nyc | REQUESTED 2026-12-09
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-nyc | REQUESTED 2026-12-14
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-nyc | REQUESTED 2026-12-14
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-nyc | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-nyc | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-nyc | REQUESTED 2026-12-15
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-nyc | REQUESTED 2026-12-15
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-nyc | REQUESTED 2026-12-15
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-nyc | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-nyc | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-nyc | WAITING
@@ -1534,22 +1535,22 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-nyc | REQUESTED 2026-12-14
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-orange-county | REQUESTED 2026-12-14
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-putnam-county | REQUESTED 2026-12-14
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-queens | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-queens | REQUESTED 2026-12-15
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-rockland-county | REQUESTED 2026-12-15
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-staten-island | REQUESTED 2026-12-15
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-suffolk-county | INDEXED 2026-12-15
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-ulster-county | REQUESTED 2026-12-15
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-westchester-county | REQUESTED 2026-12-15
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-bronx | INDEXED 2026-12-15
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-dutchess-county | INDEXED 2026-12-15
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-hudson-valley | REQUESTED 2026-12-15
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-nassau-county | INDEXED 2026-12-15
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-nyc | INDEXED 2026-12-15
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-putnam-county | REQUESTED 2026-12-15
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-queens | REQUESTED 2026-12-15
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-suffolk-county | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-staten-island | INDEXED 2026-12-15
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-suffolk-county | INDEXED 2026-12-15
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-ulster-county | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-westchester-county | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-hudson-valley | QUEUED
@@ -4116,16 +4117,16 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-east-new-york-brooklyn-ny | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-sullivan-county | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-queens | QUEUED
-2026-12-15 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-nyc | QUEUED
+2026-12-15 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-nyc | REQUESTED 2026-12-15
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-long-island | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-bronx | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-downtown-brooklyn-ny | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-dutchess-county | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-bronx | QUEUED
-2026-12-15 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-nyc | QUEUED
+2026-12-15 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-nyc | REQUESTED 2026-12-15
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-suffolk-county | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-westchester-county | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-brooklyn | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-dumbo-brooklyn-ny | QUEUED
-2026-12-15 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-nyc | QUEUED
+2026-12-15 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-nyc | REQUESTED 2026-12-15
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-bronx | QUEUED
