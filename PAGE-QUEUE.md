@@ -1,6 +1,22 @@
 # PAGE-QUEUE - STATUS | slug | silo | area | up-link | phone | GBP  (daily run takes the first TODO; format notes at the bottom)
 # QUEUE ORDER (Module 3, Nov 5 2026): before claiming, read seo/ATTRIBUTION.md. The API factory alternates the line that best matches services/areas with booked/paid revenue in seo/attribution-weights.json with the next line in file order, so earners go first but every line still ships. Max-plan page tasks do the same by hand: lean toward what made money, never skip a service entirely.
 # Anwar Dec 14 2026: "of course we need that mag lock installation page" - build the mag lock installation hubs, boroughs and counties next (keyword list + approved photos on file since Dec 7)
+TODO | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+TODO | video-surveillance-installation-manhattan | Video Surveillance Installation | Manhattan | up /video-surveillance-installation-nyc | (929) 560-0737 | GBP Bronx
+TODO | video-surveillance-installation-brooklyn | Video Surveillance Installation | Brooklyn | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | video-surveillance-installation-queens | Video Surveillance Installation | Queens | up /video-surveillance-installation-nyc | (347) 434-6392 | GBP Bronx
+TODO | video-surveillance-installation-bronx | Video Surveillance Installation | Bronx | up /video-surveillance-installation-nyc | (646) 490-0629 | GBP Bronx
+TODO | video-surveillance-installation-staten-island | Video Surveillance Installation | Staten Island | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | video-surveillance-installation-nassau-county | Video Surveillance Installation | Nassau | up /video-surveillance-installation-long-island | (516) 346-5778 | GBP Brooklyn
+TODO | video-surveillance-installation-suffolk-county | Video Surveillance Installation | Suffolk | up /video-surveillance-installation-long-island | (631) 407-2884 | GBP Brooklyn
+TODO | video-surveillance-installation-westchester-county | Video Surveillance Installation | Westchester | up /video-surveillance-installation-hudson-valley | (914) 877-2578 | GBP Bronx
+TODO | video-surveillance-installation-rockland-county | Video Surveillance Installation | Rockland | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | video-surveillance-installation-orange-county | Video Surveillance Installation | Orange | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | video-surveillance-installation-putnam-county | Video Surveillance Installation | Putnam | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | video-surveillance-installation-dutchess-county | Video Surveillance Installation | Dutchess | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | video-surveillance-installation-ulster-county | Video Surveillance Installation | Ulster | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | mag-lock-installation-nyc | Mag Lock Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | mag-lock-installation-long-island | Mag Lock Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | mag-lock-installation-hudson-valley | Mag Lock Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
@@ -2577,22 +2593,6 @@ TODO | smart-home-device-installation-putnam-county | Smart Home Device Installa
 TODO | smart-home-device-installation-dutchess-county | Smart Home Device Installation | Dutchess | up /smart-home-device-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | smart-home-device-installation-ulster-county | Smart Home Device Installation | Ulster | up /smart-home-device-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | smart-home-device-installation-sullivan-county | Smart Home Device Installation | Sullivan | up /smart-home-device-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-TODO | video-surveillance-installation-manhattan | Video Surveillance Installation | Manhattan | up /video-surveillance-installation-nyc | (929) 560-0737 | GBP Bronx
-TODO | video-surveillance-installation-brooklyn | Video Surveillance Installation | Brooklyn | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
-TODO | video-surveillance-installation-queens | Video Surveillance Installation | Queens | up /video-surveillance-installation-nyc | (347) 434-6392 | GBP Bronx
-TODO | video-surveillance-installation-bronx | Video Surveillance Installation | Bronx | up /video-surveillance-installation-nyc | (646) 490-0629 | GBP Bronx
-TODO | video-surveillance-installation-staten-island | Video Surveillance Installation | Staten Island | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
-TODO | video-surveillance-installation-nassau-county | Video Surveillance Installation | Nassau | up /video-surveillance-installation-long-island | (516) 346-5778 | GBP Brooklyn
-TODO | video-surveillance-installation-suffolk-county | Video Surveillance Installation | Suffolk | up /video-surveillance-installation-long-island | (631) 407-2884 | GBP Brooklyn
-TODO | video-surveillance-installation-westchester-county | Video Surveillance Installation | Westchester | up /video-surveillance-installation-hudson-valley | (914) 877-2578 | GBP Bronx
-TODO | video-surveillance-installation-rockland-county | Video Surveillance Installation | Rockland | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | video-surveillance-installation-orange-county | Video Surveillance Installation | Orange | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | video-surveillance-installation-putnam-county | Video Surveillance Installation | Putnam | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | video-surveillance-installation-dutchess-county | Video Surveillance Installation | Dutchess | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | video-surveillance-installation-ulster-county | Video Surveillance Installation | Ulster | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 
 ## NEIGHBORHOODS (later - not taken by the daily run until moved above this heading)
 

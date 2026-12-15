@@ -42,6 +42,11 @@ SIZE_CLUSTER_BYTES = 2048
 # A size match alone is no longer a fail: a silo of 150 pages fills every 2 KB slot of the normal
 # 12-14k-word range (Oct 25 2026). Near-same size + this much shared 8-word phrasing = clone.
 CLONE_TEXT_SHARE = 0.30
+# Dec 15 2026 (Anwar): security camera, CCTV and video surveillance pages must each have UNIQUE content -
+# "I don't want them repeating nothing." Same-area pages across these silos are compared on every check.
+CROSS_UNIQUE_SILOS = ("security-camera-installation", "cctv-installation", "video-surveillance-installation")
+CROSS_TEXT_SHARE = 0.05          # max share of 8-word phrases a page may share with its same-area cousin
+CROSS_SENTENCE_WORDS = 12        # any identical sentence this long (geo words masked) fails
 REQUIRED_SCHEMA = ("LocalBusiness", "Service", "FAQPage", "BreadcrumbList", "ImageObject", "HowTo")
 
 # The warranty/terms sentence every page carries, verbatim (factory.py WARRANTY must match).
@@ -455,6 +460,7 @@ NO_PRICE_SILOS = ("fire-alarm",)      # BLUEPRINT Hard Rule 13: no prices, no pr
 PRICE_PAGES = {
     "security-camera-installation": "security-camera-pricing",
     "cctv-installation": "security-camera-pricing",       # DAILY-RUN: same prices as the camera pages
+    "video-surveillance-installation": "security-camera-pricing",  # Dec 15 2026 (Anwar): "Same price" as the camera pages
     "condo-security-camera-installation": "security-camera-pricing",  # Nov 25 2026: camera-by-audience silo, area camera prices
     "co-op-security-camera-installation": "security-camera-pricing",  # Nov 25 2026: camera-by-audience silo, area camera prices
     # Dec 2 2026: services whose area price pages already exist (prices Anwar set, already published).
@@ -1099,6 +1105,42 @@ def check(root, slug, registration=True, stats=False, ai_search=True):
                 fail(f"no cross-link to live sibling /{sslug}")
             if f"/{slug}" not in link_set(sp.hrefs):
                 fail(f"live sibling {sslug} doesn't link back to /{slug}")
+
+    # --- cross-service uniqueness (Dec 15 2026): camera / CCTV / surveillance pages for the same area
+    if silo in CROSS_UNIQUE_SILOS and area in AREAS:
+        # site chrome (nav, footer, sticky bar, forms) = text also found on an unrelated service's page for the area
+        chrome_sh, chrome_sent = set(), set()
+        for ctl in ("tv-installation", "structured-cabling-installation", "intercom-installation", "fire-alarm-installation"):
+            cpath = os.path.join(root, area_slug(ctl, area, root) + ".html")
+            if os.path.isfile(cpath):
+                ctext = visible_text(parse(cpath)[0])
+                chrome_sh |= shingle_set(mask(ctext))
+                chrome_sent |= {mask(x) for x in re.split(r"(?<=[.!?])\s+", ctext)}
+        mine_sh = shingle_set(mask(visible_text(page))) - chrome_sh
+        my_sent = {mask(x) for x in re.split(r"(?<=[.!?])\s+", visible_text(page))
+                   if len(mask(x).split()) >= CROSS_SENTENCE_WORDS} - chrome_sent
+        for other in CROSS_UNIQUE_SILOS:
+            if other == silo:
+                continue
+            oslug = area_slug(other, area, root)
+            opath = os.path.join(root, oslug + ".html")
+            if not os.path.isfile(opath):
+                continue
+            op, _ = parse(opath)
+            otext = visible_text(op)
+            share = len(mine_sh & (shingle_set(mask(otext)) - chrome_sh)) / max(len(mine_sh), 1)
+            if share > CROSS_TEXT_SHARE:
+                fail(f"shares {share:.0%} of its wording with {oslug} (max {CROSS_TEXT_SHARE:.0%}) - "
+                     f"camera, CCTV and surveillance pages must be unique (Anwar, Dec 15 2026)")
+            for x in re.split(r"(?<=[.!?])\s+", otext):
+                if mask(x) in my_sent:
+                    fail(f"sentence repeated from {oslug}: {x[:90]!r}")
+            for q in op.faq_q + [h for h in op.headings if h.endswith("?")]:
+                if mask(q) in my_q:
+                    fail(f"question repeated from {oslug}: {my_q[mask(q)][:90]!r}")
+            for a in op.faq_a:
+                if mask(a) in my_a:
+                    fail(f"FAQ answer repeated from {oslug}: {my_a[mask(a)][:70]!r}")
 
     # --- hub and spoke
     if is_neighbourhood(slug):                       # neighbourhood spoke: up-link = its borough page
