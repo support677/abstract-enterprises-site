@@ -336,3 +336,5 @@ UTC time | cost | summary
 2026-12-15T11:07Z | $0.62 | (factory) audit 300 pages (179/3272 pass so far), 0 queued for rebuild; Perplexity research: 4 passes ($0.07 so far); lorex-camera-repair-brooklyn $0.05; FAIL broken internal link: /security-camera-repair-red-hook-brooklyn-ny; broken internal link: /security-camera-repair-red-hook-brooklyn-ny; file size 251,6
 2026-12-15T12:02Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-15T12:27Z | $0.52 | (factory) audit 300 pages (180/3275 pass so far), 2 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); eufy-camera-repair-brooklyn $0.03; FAIL file size 244,525 B is within 2 KB of sibling security-camera-repair-crown-heights-brooklyn-ny (243,231 B) and shares 33% of its wording - clone signatu
+2026-12-15T14:06Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-15T14:41Z | $0.57 | (factory) audit 300 pages (197/3290 pass so far), 14 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); reolink-camera-repair-brooklyn $0.05; FAIL 10 figure images (exactly 11 required); question duplicated on sibling smart-home-installation-long-island: "Where Does This Page's Brooklyn Researc
