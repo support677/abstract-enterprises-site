@@ -332,3 +332,5 @@ UTC time | cost | summary
 2026-12-15T08:00Z | $0.49 | (factory) audit 300 pages (177/3270 pass so far), 0 queued for rebuild; Perplexity research: 4 passes ($0.06 so far); FAIL meta description is 161 chars (required 150-160); question duplicated on sibling night-owl-camera-repair-nyc: "Why is my Night Owl camera's night vision not working when the daytime pictu
 2026-12-15T08:45Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-15T09:04Z | $0.47 | (factory) audit 300 pages (177/3270 pass so far), 8 queued for rebuild; Perplexity research: 4 passes ($0.06 so far); FAIL §15.7 only 2 of 25 body H2s are questions (at least 40% must be the question people ask, ending in '?'); question duplicated on sibling lorex-camera-repair-nyc: 'Who owns a Lorex camera s
+2026-12-15T10:37Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-15T11:07Z | $0.62 | (factory) audit 300 pages (179/3272 pass so far), 0 queued for rebuild; Perplexity research: 4 passes ($0.07 so far); lorex-camera-repair-brooklyn $0.05; FAIL broken internal link: /security-camera-repair-red-hook-brooklyn-ny; broken internal link: /security-camera-repair-red-hook-brooklyn-ny; file size 251,6
