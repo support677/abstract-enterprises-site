@@ -761,10 +761,12 @@
   "service": "access-control-installation",
   "img": "access|reader|keypad|lock",
   "keywords": "keywords/mag-lock-installation.md",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "v": 4,
-  "tries": 1
+  "tries": 1,
+  "built": "2026-12-15",
+  "title": "Mag Lock Installation NYC 2027: Costs and Code Rules"
  },
  {
   "kind": "year-ahead",
@@ -807,9 +809,11 @@
   "service": "smart-home-installation",
   "img": "smart",
   "keywords": "keywords/smart-home-installation.md",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "v": 4,
-  "tries": 0
+  "tries": 0,
+  "built": "2026-12-15",
+  "title": "Smart Home Installation in New York: Costs & Systems for 2027"
  }
 ]
