@@ -32,7 +32,7 @@ LIVE | smart-home-installation-suffolk-county | Smart Home Installation | Suffol
 LIVE | smart-home-installation-westchester-county | Smart Home Installation | Westchester | up /smart-home-installation-hudson-valley | (914) 877-2578 | GBP Bronx
 LIVE | smart-home-installation-rockland-county | Smart Home Installation | Rockland | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | smart-home-installation-orange-county | Smart Home Installation | Orange | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-15T01:21Z factory | smart-home-installation-putnam-county | Smart Home Installation | Putnam | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | smart-home-installation-putnam-county | Smart Home Installation | Putnam | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-15T01:21Z factory | smart-home-installation-dutchess-county | Smart Home Installation | Dutchess | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-15T01:21Z factory | smart-home-installation-ulster-county | Smart Home Installation | Ulster | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | smart-home-installation-sullivan-county | Smart Home Installation | Sullivan | up /smart-home-installation-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -630,7 +630,7 @@ LIVE | security-camera-repair-carroll-gardens-brooklyn-ny | Security Camera Repa
 LIVE | security-camera-repair-city-line-brooklyn-ny | Security Camera Repair | City Line, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-clinton-hill-brooklyn-ny | Security Camera Repair | Clinton Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-cobble-hill-brooklyn-ny | Security Camera Repair | Cobble Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-15T01:21Z factory REBUILD | security-camera-repair-columbia-street-waterfront-brooklyn-ny | Security Camera Repair | Columbia Street Waterfront, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-columbia-street-waterfront-brooklyn-ny | Security Camera Repair | Columbia Street Waterfront, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-coney-island-brooklyn-ny | Security Camera Repair | Coney Island, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-crown-heights-brooklyn-ny | Security Camera Repair | Crown Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-cypress-hills-brooklyn-ny | Security Camera Repair | Cypress Hills, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
