@@ -33,3 +33,83 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
 - https://www.sabreintegrated.com/security-cameras/nyc
 - https://www.sabreintegrated.com/security-cameras/manhattan
+
+## Bronx, Bronx — /lorex-camera-repair-bronx (factory research, 2026-12-15)
+
+- A Bronx service page advertises Lorex repair for Cirrus app pairing, DVR hard-drive replacement, HD-over-coax channel migration, and Smart Detection sensitivity recalibration. Its stated Bronx price range is $250–$550; this is a service-provider claim, not independently verified pricing. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- A separate Bronx pricing page lists overall security-camera repairs at $150–$2,500 and advertises Lorex-compatible recorder-matched camera replacement from $495 and app re-pairing from $215. These are provider-listed prices, not independent market estimates. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+- A NYC repair page lists DVR/NVR troubleshooting, camera replacement, hard-drive failures, analog-to-IP upgrades, mobile-app connectivity, recording gaps, and BNC connector repair among its services, and names Lorex among supported brands. — https://www.abstractenterprisessecuritysystems.com/repair
+- A provider page says it dispatches from a Bronx office at 460 E Fordham Rd; this is a business’s own location claim, not evidence of citywide service coverage or response times. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- The search results did not establish Bronx-specific building types, entry or wiring conditions, HPD violations, 311 complaints, DOB permits, LPC rules, local news or Reddit discussions, or particular businesses and blocks where Lorex repair is especially relevant. — EMPTY
+
+### Questions people ask — Lorex Camera Repair in Bronx
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — Lorex Camera Repair in Bronx
+
+- EMPTY — No Google AI Overview claims or cited sources were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/repair
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-cobble-hill-brooklyn-ny
+- https://www.sabreintegrated.com/security-cameras
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-coney-island-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-long-island
+- https://www.uasecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx
+
+## Brooklyn, Brooklyn — /lorex-camera-repair-brooklyn (factory research, 2026-12-15)
+
+- A Brooklyn service page advertises Lorex repair for Cirrus app pairing, DVR hard-drive replacement, HD-over-coax channel migration, and Smart Detection recalibration; it gives a Brooklyn average of $250–$550, but this is a provider’s claim, not an independently verified market rate — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- A Brooklyn camera retailer says it offers camera repairs at its Brooklyn location, with in-person drop-off and pickup; the page does not establish that it repairs Lorex systems specifically — https://focuscamera.com/products/lorex-b463ajd-e-security-surveillance-smart-home-security
+- A NYC security company lists Lorex cameras, recorders, cabling, and remote viewing among its services and says it serves Brooklyn; no Brooklyn-specific repair details were found in the search results — https://www.uasecurity.com/
+- A NYC security-camera repair page lists DVR/NVR troubleshooting, camera replacement, PoE problems, hard-drive failures, mobile-app connectivity, recording gaps, and BNC connector repair, and includes Lorex among supported brands — https://www.abstractenterprisessecuritysystems.com/repair
+- EMPTY — no verified Brooklyn-specific building-type, entry/access, wiring or AV conditions; HPD violations; 311 complaints; DOB permits; LPC rules; local news; or Reddit threads were found in the available search results.
+- EMPTY — no independently verified businesses-and-blocks evidence beyond the provider and retailer pages above.
+
+### Questions people ask — Lorex Camera Repair in Brooklyn
+
+- EMPTY — no Google People Also Ask or People Also Search For results, AnswerThePublic questions, Bing or DuckDuckGo question results, Reddit or Quora questions, or Yelp complaints and praise were captured in the available search results.
+- EMPTY — no verified X, YouTube, TikTok, Hacker News, or Polymarket questions were found.
+
+### AI Overview — Lorex Camera Repair in Brooklyn
+
+- EMPTY — no Google AI Overview was captured for “lorex camera repair Brooklyn” or “lorex camera repair cost Brooklyn.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-coney-island-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-cobble-hill-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-nyc
+- https://focuscamera.com/products/lorex-b463ajd-e-security-surveillance-smart-home-security
+- https://focuscamera.com/products/lorex-e893ab-e-security-surveillance-surveillance-video-equipment
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/repair
+- https://www.uasecurity.com/
+- https://focuscamera.com/products/lorex-c221na-security-surveillance-surveillance-video-equipment
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://www.sabreintegrated.com/security-cameras
+- https://focuscamera.com/products/lorex-cbl100c6rxu-computer-accessories-computer-cables
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
