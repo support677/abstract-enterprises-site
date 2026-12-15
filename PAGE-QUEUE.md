@@ -280,7 +280,7 @@ TODO | swann-camera-repair-sullivan-county | Swann Camera Repair | Sullivan | up
 TODO | simplisafe-camera-replacement-manhattan | SimpliSafe Camera Replacement | Manhattan | up /simplisafe-camera-replacement-nyc | (929) 560-0737 | GBP Bronx
 LIVE | simplisafe-camera-replacement-brooklyn | SimpliSafe Camera Replacement | Brooklyn | up /simplisafe-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | simplisafe-camera-replacement-queens | SimpliSafe Camera Replacement | Queens | up /simplisafe-camera-replacement-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-15T17:06Z factory | simplisafe-camera-replacement-bronx | SimpliSafe Camera Replacement | Bronx | up /simplisafe-camera-replacement-nyc | (646) 490-0629 | GBP Bronx
+TODO | simplisafe-camera-replacement-bronx | SimpliSafe Camera Replacement | Bronx | up /simplisafe-camera-replacement-nyc | (646) 490-0629 | GBP Bronx
 TODO | simplisafe-camera-replacement-staten-island | SimpliSafe Camera Replacement | Staten Island | up /simplisafe-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | simplisafe-camera-replacement-nassau-county | SimpliSafe Camera Replacement | Nassau | up /simplisafe-camera-replacement-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | simplisafe-camera-replacement-suffolk-county | SimpliSafe Camera Replacement | Suffolk | up /simplisafe-camera-replacement-long-island | (631) 407-2884 | GBP Brooklyn
@@ -656,7 +656,7 @@ LIVE | security-camera-repair-dumbo-brooklyn-ny | Security Camera Repair | DUMBO
 LIVE | security-camera-repair-dyker-heights-brooklyn-ny | Security Camera Repair | Dyker Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-east-flatbush-brooklyn-ny | Security Camera Repair | East Flatbush, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-east-new-york-brooklyn-ny | Security Camera Repair | East New York, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-15T17:06Z factory REBUILD | security-camera-repair-east-williamsburg-brooklyn-ny | Security Camera Repair | East Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+LIVE | security-camera-repair-east-williamsburg-brooklyn-ny | Security Camera Repair | East Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-15T17:06Z factory REBUILD | security-camera-repair-fiske-terrace-brooklyn-ny | Security Camera Repair | Fiske Terrace, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-flatbush-brooklyn-ny | Security Camera Repair | Flatbush, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-flatlands-brooklyn-ny | Security Camera Repair | Flatlands, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
