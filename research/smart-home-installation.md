@@ -445,3 +445,149 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/home-automation-installation-westchester-county
 - https://www.hvhomemedia.com/smart-home-services-rockland-westchester-ny
 - https://www.westchesterav.com/locations/rye
+
+## Putnam, Putnam — /smart-home-installation-putnam-county (factory research, 2026-12-14)
+
+- Search results identify Putnam County service providers, but do not establish a distinct place called “Putnam” within Putnam County. The findings below therefore concern the county and named communities, not a verified Putnam neighborhood — https://www.abstractenterprisessecuritysystems.com/home-automation-putnam-county
+- Tightlines Smart Solutions is listed at 142 Lake Front Road, Putnam Valley, and described as a New York-licensed security and low-voltage integration company serving the Hudson Valley — https://local.yahoo.com/info-241403573-tightlines-smart-solutions-putnam-valley/
+- Wall Street Networks describes itself as a licensed low-voltage contractor serving Putnam County and lists smart-home systems among its residential services — https://www.wallstreetnetworks.com/pages/network-installer-hudson-valley
+- HomeSquare Pro advertises smart-home installation in Putnam County and says it provides a project proposal and price; the search result does not specify local building types or wiring conditions — https://www.homsqr.com/electrical-and-generator/smart-home-installations/
+- Honey Do Men advertises smart-home automation in Putnam County and says it handles required building and construction permits; the result does not identify which permits apply to particular low-voltage work — https://www.honeydomen.com/smart-home-automation
+- A Putnam County structured-cabling page claims that wiring under 50 volts typically does not require an electrical permit in county municipalities, while work involving fire-rated walls or floors may require municipal review. This is a contractor’s general statement, not a verified determination for a specific town or project — https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-putnam-county
+- Search results did not provide verified Putnam-specific building-stock, entry/wiring/AV conditions, HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit discussions, or business/block-level demand evidence — EMPTY
+- A contractor page advertises Putnam County packages and prices, including “Entry — Caseta + Sonos” at $1,950–$5,200, “Mid-Range — RadioRA 3 + Multi-Zone” at $13,000–$32,500, and “Whole-Home — Putnam Suburban / Lakefront” at $26,000–$78,000. These are that provider’s advertised estimates, not independently verified local market prices — https://www.abstractenterprisessecuritysystems.com/home-automation-putnam-county
+
+### Questions people ask — Smart Home Installation in Putnam
+
+- EMPTY — Google People Also Ask / People Also Search For / related searches / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket — EMPTY
+
+### AI Overview — Smart Home Installation in Putnam
+
+EMPTY — no Google AI Overview result or its cited sources were available in the gathered search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/home-automation-putnam-county
+- https://local.yahoo.com/info-241403573-tightlines-smart-solutions-putnam-valley/;_ylt=A2RRfRV9q_1qwoQBVgBXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzYEdnRpZAMEc2VjA3Ny
+- https://www.honeydomen.com/smart-home-automation
+- https://www.wallstreetnetworks.com/pages/network-installer-hudson-valley
+- https://www.homsqr.com/electrical-and-generator/smart-home-installations/
+- https://www.vivint.com/locations/new-york/putnam-valley
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-hudson-valley
+- https://www.homsqr.com/electrical-and-generator/smart-home-technology/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-putnam-county
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-orange-county
+- https://www.abstractenterprisessecuritysystems.com/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-nassau-county
+
+## Orange, Orange County — /smart-home-installation-orange-county (factory research, 2026-12-14)
+
+- Orange County providers advertise smart-home installation alongside electrical work such as rewiring, panel upgrades, dedicated circuits, lighting, thermostats, and security systems. These are provider claims, not independently verified descriptions of local housing stock. — https://allphaseny.com/orange-county-ny/
+- T. Webber lists smart-home installation among its Orange County electrical services. — https://twebber.com/service-area/orange-county/
+- A local AV provider describes installation scope as ranging from a single media room to whole-home lighting, motorized shades, and full automation; it identifies room count, wiring access, and programming time as cost factors. — https://www.experienceaudiovideo.com/smart-home-installation-cost-orange-county/
+- A provider’s published Orange County price guide gives broad estimates of $15,000–$40,000 for a focused system, $50,000–$120,000 for a 3,000–5,000-square-foot home, and $120,000–$300,000+ for larger whole-home projects. These are vendor estimates, not verified market averages. — https://caliautomation.com/smart-home-cost/
+- **Building types, entry/wiring/AV situations, city records (HPD, 311, DOB, LPC), local news, Reddit, businesses/blocks, and locally specific installation constraints:** EMPTY — no supporting results were found in the available search results.
+- **Google PAA/PASF, AnswerThePublic-style questions, Bing, DuckDuckGo, Quora, Yelp, and other platform results:** EMPTY — the available search results do not establish these findings.
+- **Google AI Overview for the requested searches:** EMPTY — no AI Overview text or cited sources were captured.
+
+### Questions people ask — Smart Home Installation in Orange
+
+- EMPTY — no verified People Also Ask, related-search, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured.
+
+### AI Overview — Smart Home Installation in Orange
+
+- EMPTY — no AI Overview appeared in the available search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-orange-county
+- https://twebber.com/service-area/orange-county/
+- https://caliautomation.com/smart-home-cost/
+- https://allphaseny.com/orange-county-ny/
+- https://htacertified.org/company/Smart-home-theater-design-installation-by-iquarters-stony-point-ny/
+- https://www.abstractenterprisessecuritysystems.com/av-sound-installation-orange-county
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-orange-county
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-hudson-valley
+- https://www.experienceaudiovideo.com/smart-home-installation-cost-orange-county/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-nassau-county
+- https://echometechnologies.com/
+- https://selorahomes.com/locations/usa/new-york/
+- https://www.abstractenterprisessecuritysystems.com/sonos-installation-orange-county
+- https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Programs/Appliance-Upgrade-Program/Appliance-Upgrade-Program-Participating-Contractors.pdf
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-orange-county-ny
+
+## Rockland, Rockland — /smart-home-installation-rockland-county (factory research, 2026-12-14)
+
+- Locality note: the search results identify **Rockland County, New York**, and do not establish a separate city or neighborhood named “Rockland.” The findings below are county-level unless a specific town is named — https://www.hvhomemedia.com/home-automation-rockland-westchester-ny
+- Hudson Valley Home Media says it serves Rockland County and offers smart-home automation, home theater, lighting, audio, video, networking, and outdoor entertainment installation. Its listed address is 62 Burd St, Nyack, NY 10960 — https://www.hvhomemedia.com/
+- IntelliHome Design & Install lists Rockland County among its service areas and describes smart-home and TV setup services — https://intellihomeinstall.com/
+- DTM Installations advertises home automation and security-system installation for Rockland County; its listed address is 27 Holt Dr., Suite B, Stony Point, NY 10980 — https://dtminstallations.com/
+- Home Logic Automation says it serves Orange and Rockland counties and installs smart-home, monitoring, and safety systems for homes and businesses — https://homelogicautomation.com/
+- Wall Street Networks describes itself as a licensed low-voltage contractor serving Rockland County and lists smart-home systems among its residential services — https://www.wallstreetnetworks.com/pages/network-installer-hudson-valley
+- A search result for a Rockland structured-cabling provider says low-voltage cabling under 50 volts typically does not require an electrical permit in Rockland County municipalities, while work involving fire-rated walls or floors may require review. This is a provider’s general statement, not a verified rule for every municipality or project — https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-rockland-county
+- EMPTY — verified local building-type data, entry/wiring/AV conditions, HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit discussions, business/block-specific demand, and Yelp reviews were not found in the gathered results.
+- EMPTY — Google PAA/PASF, AnswerThePublic-style results, Bing and DuckDuckGo question results, Quora questions, and Google AI Overview content were not captured in the gathered results.
+
+### Questions people ask — Smart Home Installation in Rockland
+
+EMPTY — no real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were captured in the gathered results.
+
+### AI Overview — Smart Home Installation in Rockland
+
+EMPTY — no Google AI Overview was captured for “smart home installation Rockland” or “smart home installation cost Rockland.”
+
+Sources:
+- https://intellihomeinstall.com/
+- https://www.oddsandendsny.com/blog/smart-home-setup-guide-rockland-county
+- https://www.hvhomemedia.com/home-automation-rockland-westchester-ny
+- https://homelogicautomation.com/
+- https://dtminstallations.com/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-rockland-county
+- https://www.vivint.com/locations/new-york/rockland-m-p-c
+- https://gradeatech.us/smart-home-automation
+- https://www.hvhomemedia.com/
+- https://www.hvhomemedia.com/smart-home-services-rockland-westchester-ny
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-rockland-county
+- https://www.bulletsecurityinc.com/
+- https://www.wallstreetnetworks.com/pages/network-installer-hudson-valley
+
+## Staten Island, Staten Island — /smart-home-installation-staten-island (factory research, 2026-12-14)
+
+- Nio Tech advertises whole-home networking, security, AV, and home automation for homes in Todt Hill, Emerson Hill, Lighthouse Hill, and Grymes Hill; its page says single-family rewires generally take 2–6 weeks of installation time. These are provider claims, not independently verified project data — https://nio-tech.net/staten-island/
+- 1800Install says it handles TV mounting, smart home, and Wi-Fi work in Staten Island, including pre-wiring new homes, additions, and renovations for networks, TVs, audio, cameras, shades, and Control4 — https://www.1800install.com/areas/staten-island-ny/
+- APB Security says it can integrate smart locks, lighting, thermostats, and cameras with many existing alarm panels; its listed office is at 1 Teleport Drive, Suite 203, Staten Island — https://apbsecurity.com/smart-home-technology
+- Lowe’s lists smart-home installation at its 2790 Arthur Kill Road location in Staten Island. Its page says customers select Wi-Fi-compatible products and add installation at checkout — https://www.lowes.com/store/1597-staten-island-ny/smart-home-installation
+- Hulk Automation says it designs and installs Savant systems for houses, brownstones, and apartments, including Staten Island; this is a regional provider’s service-area claim — https://www.hulkautomation.com/smart-homes
+- Bilco Electric and Datacom is listed at 313 Oldfield Street, Staten Island, with home automation, data/network wiring, security cameras, and AV among its services — https://www.mapquest.com/us/new-york/bilco-electric-and-datacom-414626403
+- **EMPTY** — No verified HPD violations, 311 complaints, DOB permits, or LPC rules specifically bearing on smart-home installation were found in the gathered results.
+- **EMPTY** — No verified local news coverage, Reddit threads, Yelp reviews, or block-level evidence about smart-home installation was found in the gathered results.
+- **EMPTY** — No verified Google People Also Ask, People Also Search For, AnswerThePublic, Bing, DuckDuckGo, Quora, or other platform question results were captured.
+- **EMPTY** — No Google AI Overview text or cited sources were captured for either requested query.
+
+### Questions people ask — Smart Home Installation in Staten Island
+
+- How much does smart home installation cost in Staten Island? — where seen (provider page; not verified as PAA / PASF / AnswerThePublic / Bing / DuckDuckGo) — https://selorahomes.com/locations/usa/new-york/richmond/staten-island/
+
+### AI Overview — Smart Home Installation in Staten Island
+
+- **EMPTY** — No AI Overview appeared in the gathered results for “smart home installation Staten Island” or “smart home installation cost Staten Island.”
+
+Sources:
+- https://nio-tech.net/staten-island/
+- https://www.hulkautomation.com/smart-homes
+- https://www.lowes.com/store/1583-staten-island-ny/tool-store
+- https://www.1800install.com/areas/staten-island-ny/
+- https://apbsecurity.com/smart-home-technology
+- https://matthfred.com/services/smart-home-installation-nyc
+- https://selorahomes.com/locations/usa/new-york/richmond/staten-island/
+- https://www.mapquest.com/us/new-york/af-ultimate-techology-inc-358019959
+- https://www.lowes.com/store/1597-staten-island-ny/building-supplies
+- https://www.lowes.com/store/1597-staten-island-ny/smart-home-installation
+- https://www.mapquest.com/us/new-york/bilco-electric-and-datacom-414626403
+- https://www.mapquest.com/us/new-york/bilco-electric-464029091
+- https://secure360inc.com/services/smart-automation
+- https://www.vivint.com/locations/new-york/staten-island
+- https://www.hellotech.com/us/ny/staten-island
