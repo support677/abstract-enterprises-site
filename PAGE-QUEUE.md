@@ -651,7 +651,7 @@ LIVE | security-camera-repair-coney-island-brooklyn-ny | Security Camera Repair 
 LIVE | security-camera-repair-crown-heights-brooklyn-ny | Security Camera Repair | Crown Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-cypress-hills-brooklyn-ny | Security Camera Repair | Cypress Hills, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-ditmas-park-brooklyn-ny | Security Camera Repair | Ditmas Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-15T07:40Z factory REBUILD | security-camera-repair-downtown-brooklyn-ny | Security Camera Repair | Downtown Brooklyn, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+LIVE | security-camera-repair-downtown-brooklyn-ny | Security Camera Repair | Downtown Brooklyn, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-15T07:40Z factory REBUILD | security-camera-repair-dumbo-brooklyn-ny | Security Camera Repair | DUMBO, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-dyker-heights-brooklyn-ny | Security Camera Repair | Dyker Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-east-flatbush-brooklyn-ny | Security Camera Repair | East Flatbush, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
