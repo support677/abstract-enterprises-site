@@ -4107,3 +4107,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-14 | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-rockland-county | QUEUED
 2026-12-14 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-dyker-heights-brooklyn-ny | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-brooklyn | QUEUED
+2026-12-15 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-nyc | QUEUED
