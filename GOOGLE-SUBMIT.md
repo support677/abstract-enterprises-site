@@ -4152,3 +4152,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-bronx | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-bronx | QUEUED
 2026-12-15 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-nyc | QUEUED
+2026-12-15 | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-manhattan | QUEUED
