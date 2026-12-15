@@ -338,3 +338,5 @@ UTC time | cost | summary
 2026-12-15T12:27Z | $0.52 | (factory) audit 300 pages (180/3275 pass so far), 2 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); eufy-camera-repair-brooklyn $0.03; FAIL file size 244,525 B is within 2 KB of sibling security-camera-repair-crown-heights-brooklyn-ny (243,231 B) and shares 33% of its wording - clone signatu
 2026-12-15T14:06Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-15T14:41Z | $0.57 | (factory) audit 300 pages (197/3290 pass so far), 14 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); reolink-camera-repair-brooklyn $0.05; FAIL 10 figure images (exactly 11 required); question duplicated on sibling smart-home-installation-long-island: "Where Does This Page's Brooklyn Researc
+2026-12-15T15:47Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-15T16:09Z | $0.59 | (factory) audit 300 pages (197/3290 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); simplisafe-camera-replacement-brooklyn $0.04; smart-home-installation-brooklyn $0.04; FAIL §15.7 only 8 of 21 body H2s are questions (at least 40% must be the question people ask, ending in '?
