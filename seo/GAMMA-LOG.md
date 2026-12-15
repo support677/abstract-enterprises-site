@@ -494,3 +494,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-15 | Hik-Connect Setup & Support Suffolk County | https://gamma.app/docs/1w7v6xiiooxhbip (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-suffolk-county
 2026-12-15 | Hik-Connect Setup & Support Ulster County | https://gamma.app/docs/qxas2n7kawkt5u7 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-ulster-county
 2026-12-15 | Hik-Connect Setup & Support Westchester | https://gamma.app/docs/fwy2houat18ov0h (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-westchester-county
+2026-12-15 | Lorex Camera Installation Bronx | https://gamma.app/docs/c1iwvudmdp60img (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-bronx
+2026-12-15 | Lorex Camera Installation Brooklyn NY | https://gamma.app/docs/dusw2g1ozp0km48 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-brooklyn
+2026-12-15 | Lorex Camera Installation Dutchess County NY | https://gamma.app/docs/o1uk3qu7pprljpt (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-dutchess-county
+2026-12-15 | Lorex Camera Installation Manhattan NY | https://gamma.app/docs/rilp0u0eizrs49b (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-manhattan
+2026-12-15 | Lorex Camera Installation Nassau County NY | https://gamma.app/docs/p4t1tdsejx9ss4z (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-nassau-county
