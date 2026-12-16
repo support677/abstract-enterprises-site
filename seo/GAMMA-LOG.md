@@ -500,3 +500,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-15 | Lorex Camera Installation Manhattan NY | https://gamma.app/docs/rilp0u0eizrs49b (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-manhattan
 2026-12-15 | Lorex Camera Installation Nassau County NY | https://gamma.app/docs/p4t1tdsejx9ss4z (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-nassau-county
 2026-12-15 | Lorex Camera Installation Orange County NY | https://gamma.app/docs/sb8w1pwefratcrr (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-orange-county
+2026-12-16 | Lorex Camera Installation Putnam County NY | https://gamma.app/docs/0k9q1xij8zatl0q (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-putnam-county
+2026-12-16 | Lorex Camera Installation Queens | https://gamma.app/docs/n7omvbdisrhz6kh (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-queens
+2026-12-16 | Lorex Camera Installation Rockland County | https://gamma.app/docs/cbzq3smbzn5e4mz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-rockland-county
+2026-12-16 | Lorex Camera Installation Staten Island | https://gamma.app/docs/0sb9ecwsoyh6ed4 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-staten-island
+2026-12-16 | Lorex Camera Installation Suffolk County NY | https://gamma.app/docs/4uj9vbkd6i01d7a (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-suffolk-county
