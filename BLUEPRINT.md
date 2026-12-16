@@ -431,7 +431,7 @@ One of each in `<head>`:
 
 ### 15.9 Every image has alt text (Anwar, Dec 10 2026, NEW pages only)
 - Every `<img>` on the page carries a non-empty `alt` (keyword + area, Dec 4 2026 rule), not just the 11 figure photos: hero, badges, logos, product shots, video posters.
-- Only purely decorative images marked `aria-hidden="true"` or `role="presentation"` may use `alt=""` (e.g. the Google preferred-source widget icon).
+- Only purely decorative images marked `aria-hidden="true"` or `role="presentation"` may use `alt=""` (e.g. the Google Favorites button icon).
 - A page with an image missing alt doesn't ship.
 
 ### 15.6 Checker

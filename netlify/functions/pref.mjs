@@ -1,11 +1,11 @@
-// Google Preferred Source tracked link.
+// Google Favorites tracked link (formerly Preferred Sources; Google renamed it Dec 1 2026).
 // Each customer gets abstractenterprisessecuritysystems.com/g/CODE.
 // A tap logs the click on their row in the Airtable "Preferred Source Links"
-// table, then sends them straight to Google's source-preferences page.
+// table, then sends them straight to Google's Favorites page.
 // The redirect always happens, even if logging fails.
 
 const GOOGLE_URL =
-  "https://www.google.com/preferences/source?q=abstractenterprisessecuritysystems.com";
+  "https://www.google.com/preferences/favorites?q=abstractenterprisessecuritysystems.com";
 const BASE_ID = "appWu6U6PaYn1iQ0U";
 const TABLE_ID = "tblgixzoWkolVkYwL";
 const F_CODE = "fld7WNJoguKhzlfUJ";
