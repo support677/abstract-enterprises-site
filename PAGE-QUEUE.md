@@ -195,7 +195,7 @@ TODO | lorex-camera-repair-ulster-county | Lorex Camera Repair | Ulster | up /lo
 TODO | lorex-camera-repair-sullivan-county | Lorex Camera Repair | Sullivan | up /lorex-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | night-owl-camera-repair-manhattan | Night Owl Camera Repair | Manhattan | up /night-owl-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | night-owl-camera-repair-brooklyn | Night Owl Camera Repair | Brooklyn | up /night-owl-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-15T23:15Z factory | night-owl-camera-repair-queens | Night Owl Camera Repair | Queens | up /night-owl-camera-repair-nyc | (347) 434-6392 | GBP Bronx
+LIVE | night-owl-camera-repair-queens | Night Owl Camera Repair | Queens | up /night-owl-camera-repair-nyc | (347) 434-6392 | GBP Bronx
 LIVE | night-owl-camera-repair-bronx | Night Owl Camera Repair | Bronx | up /night-owl-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | night-owl-camera-repair-staten-island | Night Owl Camera Repair | Staten Island | up /night-owl-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | night-owl-camera-repair-nassau-county | Night Owl Camera Repair | Nassau | up /night-owl-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
