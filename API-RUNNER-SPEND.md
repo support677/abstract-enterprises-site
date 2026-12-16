@@ -362,3 +362,5 @@ UTC time | cost | summary
 2026-12-16T11:46Z | $0.36 | (factory) audit 300 pages (219/3308 pass so far), 0 queued for rebuild; mag-lock-installation-bronx $0.05; dvr-nvr-repair-brooklyn $0.05; FAIL rendered word count 10,647 (required 12,000-25,000); meta description is 161 chars (required 150-160); unbalanced <section>: 21 open vs 20 close; smart-home-installati
 2026-12-16T13:58Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-16T14:26Z | $0.32 | (factory) audit 300 pages (227/3320 pass so far), 6 queued for rebuild; mag-lock-installation-suffolk-county svc research failed: [Errno 103] Software caused connection abort; arlo-camera-repair-nyc svc research failed: [Errno 103] Software caused connection abort; Perplexity research: 2 passes ($0.00 so far)
+2026-12-16T17:07Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-16T17:26Z | $0.49 | (factory) audit 300 pages (241/3324 pass so far), 5 queued for rebuild; Perplexity research: 3 passes ($0.04 so far); FAIL unbalanced <div>: 358 open vs 356 close; 10 figure images (exactly 11 required); FAIL file size 245,498 B is within 2 KB of sibling security-camera-repair-gerritsen-beach-brooklyn-ny (244
