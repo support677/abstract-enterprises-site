@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "slug": "how-to-find-your-doorbird-intercom-model-and-serial-number",
+  "title": "How to find your DoorBird intercom model and serial number",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 99,
+  "status": "todo",
+  "added": "2026-12-16",
+  "source": "identify (Anwar Dec 16 2026)",
+  "tries": 1
+ },
+ {
+  "slug": "how-to-find-your-dahua-recorder-model-and-serial-number",
+  "title": "How to find your Dahua recorder model and serial number",
+  "brand": "dahua",
+  "model": "",
+  "asked": 99,
+  "status": "skip",
+  "added": "2026-12-16",
+  "source": "identify (Anwar Dec 16 2026)",
+  "reason": "writer skipped: Research is too thin to write this page. The official sources confirm only two things: the DMSS App User's Manual V1.3.0; fewer than 3 verified steps; no direct answer; verify fail: Re"
+ },
+ {
+  "slug": "how-to-find-your-akuvox-intercom-model-number",
+  "title": "How to find your Akuvox intercom model number",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 99,
+  "status": "built",
+  "added": "2026-12-16",
+  "source": "identify (Anwar Dec 16 2026)",
+  "built": "2026-12-16"
+ },
+ {
+  "slug": "how-to-tell-which-2gig-alarm-panel-you-have",
+  "title": "How to tell which 2GIG alarm panel you have",
+  "brand": "2gig",
+  "model": "",
+  "asked": 99,
+  "status": "todo",
+  "added": "2026-12-16",
+  "source": "identify (Anwar Dec 16 2026)",
+  "tries": 1
+ }
+]
