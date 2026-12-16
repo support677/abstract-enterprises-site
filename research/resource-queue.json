@@ -7,10 +7,12 @@
   "img": "camera|dome|bullet|turret",
   "keywords": "keywords/support/how-much-does-security-camera-installation-cost-in-nyc.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-16",
+  "title": "How Much Does Security Camera Installation Cost in NYC? (2026)"
  },
  {
   "kind": "support",
@@ -35,10 +37,12 @@
   "img": "camera|dome|bullet|turret|cable|poe",
   "keywords": "keywords/support/wired-vs-wireless-security-cameras-for-nyc-buildings.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-16",
+  "title": "Wired vs Wireless Security Cameras for NYC Buildings (2026)"
  },
  {
   "kind": "support",

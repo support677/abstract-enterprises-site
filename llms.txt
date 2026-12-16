@@ -184,3 +184,8 @@ A longer version with every borough and county page is at https://www.abstracten
 - [Privacy policy](https://www.abstractenterprisessecuritysystems.com/privacy-policy)
 
 ---
+
+## Resources
+Current statistics and buyer's guides, every number sourced.
+- [How Much Does Security Camera Installation Cost in NYC? (2026)](https://www.abstractenterprisessecuritysystems.com/resources/how-much-does-security-camera-installation-cost-in-nyc/): Published 2026 NYC estimates put a professionally installed home system at about $1,500–$5,000 for 4–8 cameras. One New York metro guide prices a four-camera IP/PoE system at $1,500–$3,500. These are
+- [Wired vs Wireless Security Cameras for NYC Buildings (2026)](https://www.abstractenterprisessecuritysystems.com/resources/wired-vs-wireless-security-cameras-for-nyc-buildings/): For most NYC buildings, wired PoE cameras are the stronger choice for fixed, high-priority coverage such as entrances, lobbies, loading areas and garages, because one Ethernet cable carries power and 
