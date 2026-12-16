@@ -113,3 +113,38 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-marine-park-brooklyn-ny
 - https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
+
+## Queens, Queens — /simplisafe-camera-replacement-queens (factory research, 2026-12-16)
+
+- A Queens security-camera repair page says SimpliSafe SimpliCam and Outdoor Camera are sealed consumer products with no field-serviceable parts; it recommends pursuing a warranty replacement or buying a new camera. This is a contractor’s claim, not an official SimpliSafe repair policy: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- SimpliSafe’s support page says customers can buy additional cameras and other products for an existing system through its “Expand My System” section: https://support.simplisafe.com/articles/orders-warranty/how-to-buy-additional-products-sensors-or-cameras-for-your-existing-simplisafe-system
+- A Queens contractor page claims Wi-Fi-only cameras can struggle in brick row houses with thick plaster and shared walls, and in steel-and-concrete Long Island City towers. This is a local contractor’s assessment; no independent Queens-specific measurement was found: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- A Queens contractor page describes SimpliSafe installation help for customers who already purchased equipment, but does not establish a specific camera-replacement service or price: https://www.abstractenterprisessecuritysystems.com/alarm-installation-queens
+- A Reddit post in r/simplisafe describes one user’s dissatisfaction with three SimpliSafe cameras and says they replaced them with Reolink cameras. It is not Queens-specific: https://www.reddit.com/r/simplisafe/comments/1eotfl8/worst_cameras_ever/
+- Queens-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news, Queens Reddit threads, nearby Yelp reviews, and building- or block-specific evidence relevant to SimpliSafe camera replacement: EMPTY.
+- Google PAA/PASF, AnswerThePublic-style results, Bing and DuckDuckGo question results, and Google AI Overview claims: EMPTY. The available search results did not expose those features or their cited sources.
+
+### Questions people ask — SimpliSafe Camera Replacement in Queens
+
+- EMPTY — no verifiable PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions about SimpliSafe camera replacement in Queens were found in the available results.
+
+### AI Overview — SimpliSafe Camera Replacement in Queens
+
+- EMPTY — no Google AI Overview result or cited source was available for “simplisafe camera replacement Queens” or “simplisafe camera replacement cost Queens.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-orange-county
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-queens-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-queens
+- https://www.paragonsecurityny.com/security-systems/security-cameras/security-cameras-repair/
+- https://support.simplisafe.com/articles/orders-warranty/how-to-buy-additional-products-sensors-or-cameras-for-your-existing-simplisafe-system
+- https://www.reddit.com/r/simplisafe/comments/1eotfl8/worst_cameras_ever/
