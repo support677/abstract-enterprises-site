@@ -78,3 +78,38 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-fort-hamilton-brooklyn-ny
 - https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-nyc
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+
+## Bronx, Bronx — /simplisafe-camera-replacement-bronx (factory research, 2026-12-15)
+
+- A Bronx camera-repair page says SimpliSafe SimpliCam and Outdoor Camera are sealed consumer products and recommends warranty replacement through SimpliSafe or buying a new camera rather than field repair. This is a local contractor’s claim, not a SimpliSafe manufacturer policy statement: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- The same page identifies pre-war walk-ups with thick plaster walls and original conduit, and Co-op City buildings, as settings where Wi-Fi-only cameras may have connectivity problems. Treat this as the contractor’s reported field experience; no independent building or signal data was found in the search results: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- A Bronx wireless-camera page identifies a local office at 460 E Fordham Rd and discusses wireless camera service, but the search result does not provide independently verifiable details about SimpliSafe replacement work: https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
+- A local contractor’s NYC repair page likewise says SimpliSafe cameras are sealed and points customers toward warranty replacement or buying new. It does not establish SimpliSafe’s current warranty terms: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- **HPD violations, 311 complaints, DOB permits, and LPC rules specifically relevant to SimpliSafe camera replacement in the Bronx:** EMPTY.
+- **Bronx local news, Reddit, Quora, Yelp, or other community posts specifically asking about SimpliSafe camera replacement:** EMPTY.
+- **Businesses or blocks where this specific service matters:** EMPTY. The search result mentions Fordham Road as a contractor office location, but does not document demand on that block: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+
+### Questions people ask — SimpliSafe Camera Replacement in Bronx
+
+- EMPTY — no real Google PAA, PASF/related-search, AnswerThePublic-style, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were available in the gathered results.
+
+### AI Overview — SimpliSafe Camera Replacement in Bronx
+
+- EMPTY — no Google AI Overview result or cited sources for “simplisafe camera replacement Bronx” or “simplisafe camera replacement cost Bronx” were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-sea-gate-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-columbia-street-waterfront-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/install-your-own-camera-system
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-williamsburg-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-vinegar-hill-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-fort-hamilton-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-gerritsen-beach-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-marine-park-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
