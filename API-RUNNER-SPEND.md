@@ -342,3 +342,5 @@ UTC time | cost | summary
 2026-12-15T16:09Z | $0.59 | (factory) audit 300 pages (197/3290 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); simplisafe-camera-replacement-brooklyn $0.04; smart-home-installation-brooklyn $0.04; FAIL §15.7 only 8 of 21 body H2s are questions (at least 40% must be the question people ask, ending in '?
 2026-12-15T17:06Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-15T17:27Z | $0.53 | (factory) audit 300 pages (200/3293 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); dahua-camera-repair-brooklyn $0.05; FAIL file size 242,199 B is within 2 KB of sibling security-camera-repair-crown-heights-brooklyn-ny (243,231 B) and shares 33% of its wording - clone signat
+2026-12-15T19:47Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-15T20:09Z | $0.63 | (factory) audit 300 pages (201/3294 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); simplisafe-camera-replacement-bronx $0.04; FAIL broken internal link: /security-camera-repair-red-hook-brooklyn-ny; file size 248,642 B is within 2 KB of sibling security-camera-repair-east-wi
