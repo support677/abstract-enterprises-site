@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-16 01:43 UTC)
+# Blueprint audit (2026-12-16 04:38 UTC)
 
-Checked so far: 3,294 of 3,314 service pages (sweep position 721).
-Pass the full blueprint check: 209. Fail: 3,085.
-Sent back to the factory for a rebuild this run: 0
+Checked so far: 3,297 of 3,317 service pages (sweep position 1,021).
+Pass the full blueprint check: 210. Fail: 3,087.
+Sent back to the factory for a rebuild this run: 2 (dahua-camera-repair-brooklyn, dahua-camera-repair-nyc)
 
 ## Most common failures
 
