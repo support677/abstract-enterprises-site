@@ -4180,3 +4180,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-brooklyn | QUEUED
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-fulton-ferry-brooklyn-ny | QUEUED
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-long-island | QUEUED
+2026-12-16 | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-westchester-county | QUEUED
