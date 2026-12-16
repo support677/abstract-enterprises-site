@@ -112,3 +112,40 @@ Sources:
 - https://www.nyc.gov/site/buildings/dob/unit-descriptions.page
 - https://www.abstractenterprisessecuritysystems.com/first-alert-camera-installation-nyc
 - https://www.abstractenterprisessecuritysystems.com/eufy-vs-ring
+
+## Queens, Queens — /eufy-camera-repair-queens (factory research, 2026-12-15)
+
+- A Queens security-camera installer advertises repair for wireless systems, including Eufy, and says many repairs take 1–2 hours; this is a provider’s claim, not independently verified field data — https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-queens-ny
+- A Queens structured-cabling provider describes security wiring for IP cameras, access control, video intercoms, and alarm panels. It notes that riser access and fire-barrier penetrations may require building-management coordination, and that work involving fire-rated walls or floors may need DOB review; verify requirements for the specific job — https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-queens
+- NYC public school project data includes Queens entries for IP surveillance camera installations and low-voltage electrical systems. This establishes that such work appears in public-building project records, but does not establish residential Eufy repair demand — https://data.cityofnewyork.us/api/v3/views/7xjx-2mhj/query.xml?accessType=DOWNLOAD
+- A Queens camera-installation provider says cameras in shared areas need the owner’s authorization and that permit or registration requirements depend on the property and proposed work. Confirm permissions and requirements with the relevant authority before work — https://www.roloelectronics.com/queens-ny-security-cameras
+- Yelp search results show mixed feedback for nearby security-camera and alarm businesses: complaints mention disputed pricing, consultation fees, follow-up, and service issues; one reviewer praised quick, efficient work. These are individual reviews, not verified findings about Eufy repair — https://www.yelp.com/biz/queens-spy-shop-new-york ; https://www.yelp.com/biz/security-icam-little-neck ; https://www.yelp.com/biz/national-security-and-alarm-installers-co-ltd-south-richmond-hill-4
+- No verified Queens-specific HPD violations, 311 complaints, DOB permits, or LPC rules directly tied to Eufy camera repair were found in the gathered results — EMPTY
+- No verified Queens local-news or Reddit thread specifically asking about Eufy camera repair was found in the gathered results — EMPTY
+- No Google, Bing, or DuckDuckGo People Also Ask, People Also Search For, related-search, or AnswerThePublic-style question results were captured in the gathered results — EMPTY
+- No verified Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket question specifically about Eufy camera repair in Queens was found in the gathered results — EMPTY
+
+### Questions people ask — eufy Camera Repair in Queens
+
+- EMPTY — no actual search-question results were captured, so no questions can be reported as observed.
+
+### AI Overview — eufy Camera Repair in Queens
+
+- EMPTY — no Google AI Overview result or cited source was captured for “eufy camera repair Queens” or “eufy camera repair cost Queens.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- https://www.roloelectronics.com/queens-ny-security-cameras
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-queens-ny
+- https://www.yelp.com/biz/queens-spy-shop-new-york
+- https://data.cityofnewyork.us/api/v3/views/7xjx-2mhj/query.xml?accessType=DOWNLOAD
+- https://www.yelp.com/biz/security-icam-little-neck
+- https://www.yelp.com/biz/mr-fixer-nyc-queens-2
+- https://www.yelp.com/biz/national-security-and-alarm-installers-co-ltd-south-richmond-hill-4
+- https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/condo-security-systems-queens
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-nyc
+- https://www.yelp.com/biz/krishna-s-quality-care-queens
+- https://www.abstractenterprisessecuritysystems.com/eufy-camera-installation-hudson-valley
+- https://startpage.mapquest.com/us/new-york/abstract-enterprises-380040931
+- https://www.kitsapsun.com/press-release/story/776284/what-nyc-property-owners-need-to-know-before-upgrading-their-building-security-system/
