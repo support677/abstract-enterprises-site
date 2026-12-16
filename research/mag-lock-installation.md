@@ -837,3 +837,53 @@ To fill the EMPTY rows, run the target queries by hand in Google, Bing and DuckD
 - https://www.cbsnews.com/newyork/news/small-businesses-burglarized-suffolk-county/ - Oct 8 2021, about a dozen break-ins, Holbrook area - used in: The Neighborhood, The Back Door
 - https://longisland.com/news/05-10-17/hia-li-unveils-economic-impact-study-of-hauppauge-industrial-park.html - 1,350+ businesses, 55,000+ employees, 1 in 20 LI jobs (2017) - used in: The Neighborhood, Commercial
 - Reddit, Yelp, PAA/PASF, Answer the Public: EMPTY (not accessible in build env)
+
+## Suffolk, Suffolk — /mag-lock-installation-suffolk-county (factory research, 2026-12-16)
+
+- Local service listings describe mag-lock work as assessing the door and frame, selecting compatible mounting and power equipment, planning release controls and cabling, then testing locking and release. This is a contractor’s description, not independent verification of local code requirements — https://770doorswindows.com/service-areas/suffolk/middle-island/
+- Long Island access-control providers advertise mag locks alongside card readers, keypads, door contacts, video intercoms, and remote access management for commercial properties — https://trcintegrated.com/access-control
+- A Long Island installer advertises mag-lock installation for residential and commercial properties in Suffolk County; its page does not establish which building types or installations are permitted in a particular municipality — https://audiovideolongisland.com/access-control/
+- A local contractor describes integrating intercoms with access control so that fobs, intercom buzz-in, and smartphone unlock can operate the same entry. This is a provider’s service description, not evidence of a specific Suffolk installation — https://www.abstractenterprisessecuritysystems.com/intercom-installation-long-island-ny
+- A Suffolk apartment-security service page discusses magnetic locks and electric strikes in relation to apartment entry systems. Its code claims are contractor statements and should be checked with the authority having jurisdiction for the specific building — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-suffolk-county
+- A property-management security page notes that mag locks may be used on glass storefront-style doors and discusses request-to-exit devices, fire-alarm release, and coordination with an electrician for new high-voltage work. These are the provider’s stated practices, not a verified Suffolk-wide rule — https://www.abstractenterprisessecuritysystems.com/property-management-security-long-island
+- A local access-control permit article claims permits may be required for egress-door mag locks, wiring through walls or fire-rated assemblies, and commercial installations. The search result did not establish the applicable town, code edition, or official source; verify requirements with the local building department and fire official — https://www.lowvoltagenation.com/posts/suffolk-county-new-york-access-control-permit-requirements
+- **HPD violations, 311 complaints, DOB permits, and LPC rules relevant to Suffolk County mag-lock installations:** EMPTY. The search results did not provide verified records for these items.
+- **Local news, Reddit threads, Quora questions, Yelp reviews, and block- or business-specific evidence:** EMPTY. The search results did not provide verified material for these items.
+- **Google PAA/PASF, AnswerThePublic-style results, Bing and DuckDuckGo question results, and Google AI Overview:** EMPTY. The available search results did not show these features or their cited sources.
+
+### Questions people ask — Mag Lock Installation in Suffolk
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — Mag Lock Installation in Suffolk
+
+- EMPTY — No Google AI Overview result or cited source was available in the gathered search results.
+
+Sources:
+- https://www.lowvoltagenation.com/posts/suffolk-county-new-york-access-control-permit-requirements
+- https://audiovideolongisland.com/access-control/
+- https://770doorswindows.com/service-areas/suffolk/middle-island/
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-long-island
+- https://trcintegrated.com/access-control
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-long-island
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-suffolk-county-ny
+- https://www.toplockny.com/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-long-island-ny
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-long-island
+- https://www.abstractenterprisessecuritysystems.com/
+- https://longislandlocking.com/school-security-lock-requirements/
