@@ -820,3 +820,12 @@ To fill the EMPTY rows, run the target queries by hand in Google, Bing and DuckD
 - https://idighardware.com/2025/05/electromagnetic-locks-love-em-or-leave-em/ (Mark Kuhn, May 19 2025) - "are ALWAYS fail-safe"; online mag lock purchases - used in: Equipment, Reality Check
 - https://www.sdmmag.com/articles/82551-how-to-buy-mag-locks - 600 / 1,200 / 1,800 lb guidance - used in: Q&A
 - Reddit, Yelp, Google PAA/PASF, Answer the Public: EMPTY (not accessible in build env)
+
+## Brooklyn - service research refresh (max-burn, 2026-12-16)
+- Query "Brooklyn storefront burglary 2026 small business door lock" - https://longisland.news12.com/brooklyn-businesses-targeted-in-citywide-burglary-pattern - Mar 21 2025: Bagel Boy, Avenue Z, front door shattered, three registers; five burglaries in the neighborhood in three days - used in: The Neighborhood
+- https://brooklyn.news12.com/bed-stuy-tenants-say-apartment-building-has-had-broken-locks-for-4-months - Mar 18 2026: four-story building on Bedford Avenue, front door locks broken four months, inoperable card reader, HPD violations - used in: The Neighborhood, For Landlords
+- https://comptroller.nyc.gov/newsroom/comptrollers-auditors-find-40-1-of-nycha-entrance-doors-have-broken-locks-as-part-of-new-resident-powered-audit-initiative - Brooklyn 2022: 46.1% open, 39.7% broken locks, 66.0% not secured (17.0% in 2018) - used in: The Neighborhood
+- Query "LPC storefront door hardware permit" - https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter3_Storefronts.pdf - "Replacing storefront door hardware" is on the no-permit list; altering storefronts and security gates need a permit; intercoms not mentioned; questions 212-669-7817 - used in: Landmarks
+- https://edc.nyc/industry/industrial/nyc-industrial-business-zones - 21 IBZs citywide, six in Brooklyn - used in: Commercial
+- https://industrycity.com/industry-city-surpasses-650-businesses/ - Apr 2025: 650+ businesses, 35 acres, 16 buildings - used in: Commercial
+- https://brooklyneagle.com/372434/ : not readable (site refused), not used. Reddit, Yelp, PAA/PASF, Answer the Public: EMPTY (not accessible in build env)
