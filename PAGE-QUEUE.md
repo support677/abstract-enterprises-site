@@ -208,7 +208,7 @@ TODO | night-owl-camera-repair-dutchess-county | Night Owl Camera Repair | Dutch
 TODO | night-owl-camera-repair-ulster-county | Night Owl Camera Repair | Ulster | up /night-owl-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | night-owl-camera-repair-sullivan-county | Night Owl Camera Repair | Sullivan | up /night-owl-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | dvr-nvr-repair-manhattan | DVR and NVR Repair | Manhattan | up /dvr-nvr-repair-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-16T11:22Z factory REBUILD | dvr-nvr-repair-brooklyn | DVR and NVR Repair | Brooklyn | up /dvr-nvr-repair-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | dvr-nvr-repair-brooklyn | DVR and NVR Repair | Brooklyn | up /dvr-nvr-repair-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | dvr-nvr-repair-queens | DVR and NVR Repair | Queens | up /dvr-nvr-repair-nyc | (347) 434-6392 | GBP Bronx
 LIVE | dvr-nvr-repair-bronx | DVR and NVR Repair | Bronx | up /dvr-nvr-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | dvr-nvr-repair-staten-island | DVR and NVR Repair | Staten Island | up /dvr-nvr-repair-nyc | (347) 934-8335 | GBP Brooklyn
