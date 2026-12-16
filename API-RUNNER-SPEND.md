@@ -352,3 +352,6 @@ UTC time | cost | summary
 2026-12-16T04:42Z | $0.62 | (factory) resource pages: 2 built
 2026-12-16T04:51Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-16T05:14Z | $0.64 | (factory) audit 300 pages (210/3297 pass so far), 2 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); reolink-camera-repair-queens $0.04; dahua-camera-repair-brooklyn $0.03; FAIL 10 figure images (exactly 11 required); duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate 
+2026-12-16T07:55Z | $0.60 | (factory) resource pages: 2 built
+2026-12-16T08:07Z | $0.09 | (factory) how-to guides: 1 built
+2026-12-16T08:31Z | $0.61 | (factory) audit 300 pages (216/3305 pass so far), 2 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); FAIL §15.7 only 7 of 24 body H2s are questions (at least 40% must be the question people ask, ending in '?'); FAIL unbalanced <div>: 395 open vs 393 close; answer-first: first sentence under t
