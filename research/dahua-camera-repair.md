@@ -105,3 +105,40 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
 - https://www.abstractenterprisessecuritysystems.com/repair
 - https://www.abstractenterprisessecuritysystems.com/school-security-camera-installation-bronx
+
+## Queens, Queens — /dahua-camera-repair-queens (factory research, 2026-12-16)
+
+- A Queens Village business advertises CCTV installation and repair and lists Dahua among its supported brands; its page gives an address at 218-10 Hillside Ave, Queens Village, NY 11427. — https://www.3aservices.net/professional-installation-services/cctv
+- A Queens security-camera repair page advertises Dahua-specific troubleshooting, including ConfigTool password recovery, DMSS app pairing, EZ-IP/TiOC reconfiguration, firmware rollback, and ONVIF re-pairing. These are the provider’s advertised services, not independently verified repair outcomes. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- A Queens security-camera installation page says its repair work includes DVR/NVR troubleshooting, camera replacement, analog-to-digital upgrades, and system maintenance, and lists Dahua among the brands it installs. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens
+- A Queens pricing page advertises camera-system repair prices and lists Dahua/Hikvision/Lorex app re-pairing from $215; this is a provider’s posted price, not a market-wide estimate. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- A Queens service provider describes serving single-family and multifamily homes, apartment buildings, stores, restaurants, offices, houses of worship, and pharmacies; the page does not establish which building types have Dahua equipment. — https://www.uasecurity.com/security-camera-systems-queens-new-york.htm
+- A NYC repair provider says it serves Queens and evaluates selected Dahua equipment; the page does not specify Dahua models or Queens-specific repair cases. — https://www.imperasecurity.com/security-camera-repair
+- EMPTY — verified Queens-specific HPD violations, 311 complaints, DOB permits, or LPC rules bearing on Dahua camera repair.
+- EMPTY — verified local news or Reddit threads about Dahua camera repair in Queens.
+- EMPTY — verified Google People Also Ask, People Also Search For/related searches, AnswerThePublic-style questions, Bing or DuckDuckGo question results, Quora questions, Yelp complaints or praise, or other platform questions. Search results available for this response do not establish these findings.
+
+### Questions people ask — Dahua Camera Repair in Queens
+
+- EMPTY — no real questions from the requested sources were available to verify.
+
+### AI Overview — Dahua Camera Repair in Queens
+
+- EMPTY — no Google AI Overview text or cited sources for “dahua camera repair Queens” or “dahua camera repair cost Queens” were available to verify.
+
+Sources:
+- https://www.3aservices.net/security-smart-home
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-queens
+- https://www.3aservices.net/professional-installation-services/cctv
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens
+- https://www.uasecurity.com/security-camera-systems-queens-new-york.htm
+- https://www.uasecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-nyc
+- https://www.imperasecurity.com/security-camera-repair
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nassau-county
+- https://abstractcameranewyork.net/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- https://securityicam.com/locations/queens-ny/

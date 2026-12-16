@@ -4177,3 +4177,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-fort-hamilton-brooklyn-ny | QUEUED
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-long-island | QUEUED
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-queens | QUEUED
+2026-12-16 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-brooklyn | QUEUED
