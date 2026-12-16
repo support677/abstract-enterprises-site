@@ -346,3 +346,6 @@ UTC time | cost | summary
 2026-12-15T20:09Z | $0.63 | (factory) audit 300 pages (201/3294 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); simplisafe-camera-replacement-bronx $0.04; FAIL broken internal link: /security-camera-repair-red-hook-brooklyn-ny; file size 248,642 B is within 2 KB of sibling security-camera-repair-east-wi
 2026-12-15T23:15Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-15T23:39Z | $0.68 | (factory) audit 300 pages (201/3294 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.09 so far); night-owl-camera-repair-queens $0.05; FAIL no visible FAQ (.faq-question / .faq-answer); broken internal link: /security-camera-repair-red-hook-brooklyn-ny; broken internal link: /security-cam
+2026-12-16T01:47Z | $0.68 | (factory) resource pages: 2 built
+2026-12-16T01:56Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-16T02:19Z | $0.65 | (factory) audit 300 pages (209/3294 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 6 passes ($0.09 so far); FAIL question duplicated on sibling reolink-camera-repair-nyc: "Where Does This Page's Queens Research Come From?"; security-camera-repair-columbia-street-waterfront-brooklyn
