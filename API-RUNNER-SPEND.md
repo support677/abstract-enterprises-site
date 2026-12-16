@@ -349,3 +349,6 @@ UTC time | cost | summary
 2026-12-16T01:47Z | $0.68 | (factory) resource pages: 2 built
 2026-12-16T01:56Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-16T02:19Z | $0.65 | (factory) audit 300 pages (209/3294 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 6 passes ($0.09 so far); FAIL question duplicated on sibling reolink-camera-repair-nyc: "Where Does This Page's Queens Research Come From?"; security-camera-repair-columbia-street-waterfront-brooklyn
+2026-12-16T04:42Z | $0.62 | (factory) resource pages: 2 built
+2026-12-16T04:51Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-16T05:14Z | $0.64 | (factory) audit 300 pages (210/3297 pass so far), 2 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); reolink-camera-repair-queens $0.04; dahua-camera-repair-brooklyn $0.03; FAIL 10 figure images (exactly 11 required); duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate 
