@@ -530,3 +530,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-16 | Network Cable Repair Staten Island | https://gamma.app/docs/zgju5yiz4t80pgz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-staten-island
 2026-12-16 | Network Cable Repair Suffolk County | https://gamma.app/docs/ll4xfr1i9pohx38 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-suffolk-county
 2026-12-16 | Network Cable Repair Westchester | https://gamma.app/docs/57kix7pylk6az2i (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-westchester-county
+2026-12-16 | Network Installation Bronx | https://gamma.app/docs/fv2nmliscm7ok5z (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-installation-bronx
+2026-12-16 | Network Installation Brooklyn | https://gamma.app/docs/glale32jc6w0vur (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-installation-brooklyn
+2026-12-16 | Network Installation Dutchess County | https://gamma.app/docs/8x8bys074kf6rnd (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-installation-dutchess-county
+2026-12-16 | Network Installation Manhattan | https://gamma.app/docs/tu98erzl2mny1vn (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-installation-manhattan
+2026-12-16 | Network Installation Nassau County | https://gamma.app/docs/hs163sxtuo6fbbd (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-installation-nassau-county
