@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-16 07:51 UTC)
+# Blueprint audit (2026-12-16 09:16 UTC)
 
-Checked so far: 3,305 of 3,319 service pages (sweep position 1,321).
+Checked so far: 3,305 of 3,322 service pages (sweep position 1,621).
 Pass the full blueprint check: 216. Fail: 3,089.
-Sent back to the factory for a rebuild this run: 2 (dvr-nvr-repair-brooklyn, dvr-nvr-repair-nyc)
+Sent back to the factory for a rebuild this run: 1 (fire-alarm-installation-norwood-bronx-ny)
 
 ## Most common failures
 
