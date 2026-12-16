@@ -536,6 +536,13 @@ for _s in ("alarm-installation", "burglar-alarm-installation", "home-security-sy
            "commercial-security-systems", "intercom-installation", "intercom-repair", "apartment-intercom-system",
            "door-buzzer-installation", "door-buzzer-repair", "access-control-installation"):
     START_PRICES.setdefault(_s, dict(SERVICE_CALL_INTERCOM))
+# Dec 14 2026 (Anwar, APPROVED table in keywords/mag-lock-installation.md): mag lock package, installed. $1,350 is the
+# Brooklyn price; every other area goes up by its own rate, hubs start at their lowest area.
+START_PRICES["mag-lock-installation"] = {
+    "brooklyn": 1350, "queens": 1350, "bronx": 1440, "staten-island": 1440, "manhattan": 1560,
+    "nassau-county": 1440, "suffolk-county": 1515, "westchester-county": 1470, "rockland-county": 1470,
+    "orange-county": 1515, "putnam-county": 1515, "dutchess-county": 1590, "ulster-county": 1590,
+    "sullivan-county": 1965, "nyc": 1350, "long-island": 1440, "hudson-valley": 1470}
 START_PRICES.setdefault("elevator-access-control-installation", {a: 1500 for a in AREA_HOURLY})
 START_PRICES.setdefault("sonos-installation", {a: (400 if a in ("manhattan", "sullivan-county") else 250) for a in AREA_HOURLY})
 # Starting prices Anwar set that the price page doesn't show yet. They win over the price page.

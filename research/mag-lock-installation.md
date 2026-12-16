@@ -810,3 +810,13 @@ The questions below are real, but I found them in FAQ sections of ranking pages 
 - What about electric strike locks that need power to unlock (fail-secure)? — forum (Mike Holt) — https://forums.mikeholt.com/threads/strike-lock-interface-to-fire-alarm.48160/post-765736
 
 To fill the EMPTY rows, run the target queries by hand in Google, Bing and DuckDuckGo from a Long Island location, and check AnswerThePublic and the named subreddits directly.
+
+## NYC hub - service research refresh (max-burn, 2026-12-16)
+- Query "NYC Building Code 1010.1.9.8 sensor release 1010.1.9.9 electromagnetically locked egress doors" - WebSearch + page read - https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-173513 - 1010.1.9.8 (sensor): groups A, B, E, M, R-1, R-2; power loss unlocks; manual device 40-48 in. high within 5 ft, "PUSH TO EXIT", direct interruption of power, 30 s minimum; fire alarm and sprinkler/detection release "where provided"; UL 294. 1010.1.9.9 (switch in hardware): no fire alarm condition of its own; panic hardware must release the magnet; UL 294. 1010.1.9.7 delayed egress: commissioner review, not in groups A, E, F, H. - used in: The Code, Q&A, FAQ
+- CORRECTION to older notes above: "every mag lock must be tied to the fire alarm" is not what the code text says; the condition is in the sensor route only.
+- Query "broken entrance door HPD lobby door lock 2026" - https://comptroller.nyc.gov/newsroom/comptrollers-auditors-find-40-1-of-nycha-entrance-doors-have-broken-locks-as-part-of-new-resident-powered-audit-initiative - 2022 doors not secured: Bronx 63.5%, Brooklyn 66.0%, Manhattan 47.3%, Queens 46.6%, Staten Island 54.3%; broken locks Bronx 47.6%, Brooklyn 39.7% - used in: The Neighborhood, Commercial
+- https://www.nyc.gov/site/nypd/news/PR011/nypd-fewest-shooting-incidents-shooting-victims-murders-recorded-history-for - H1 2026 retail theft 22,482 vs 26,874 (-16.3%), down in all five boroughs - used in: The Neighborhood
+- https://www.nyc.gov/site/hpd/services-and-information/self-closing-doors.page - self-closing/latching defect = Class C, 14 days to correct - used in: Reality Check
+- https://idighardware.com/2025/05/electromagnetic-locks-love-em-or-leave-em/ (Mark Kuhn, May 19 2025) - "are ALWAYS fail-safe"; online mag lock purchases - used in: Equipment, Reality Check
+- https://www.sdmmag.com/articles/82551-how-to-buy-mag-locks - 600 / 1,200 / 1,800 lb guidance - used in: Q&A
+- Reddit, Yelp, Google PAA/PASF, Answer the Public: EMPTY (not accessible in build env)
