@@ -103,3 +103,38 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
 - https://www.sabreintegrated.com/security-cameras
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+
+## Queens, Queens — /swann-camera-repair-queens (factory research, 2026-12-16)
+
+- A Queens security-camera repair page advertises Swann repair, including older DVR systems, SwannView and HomeSafe app issues, and analog-to-IP migration; it also notes that parts may be unavailable for some older kits. This is a service-provider claim, not independent verification. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- A New York City security integrator lists Swann among the camera brands it services across the five boroughs, including Queens. — https://www.sabreintegrated.com/security-cameras
+- A Long Island-area provider advertises Swann installation and remote-viewing setup and says it serves Queens. This supports local availability of related service, not a specific repair capability. — https://www.totalsecurityny.com/security-cameras/lorex-swann-q-see-night-owl-security-camera-installations-service-remote-viewing/
+- NYC311 says property owners can seek technical advice about correcting HPD violations and identifies a Queens Code Enforcement Service Center. The result does not connect HPD violations to Swann cameras or camera repair. — https://portal.311.nyc.gov/article/?kanumber=KA-02803
+- NYC311’s Buildings & Property category includes reporting electrical problems or exposed wiring and applying for an electrical wiring installation permit. The result does not establish whether a particular camera repair requires a permit; that depends on the work and applicable rules. — https://portal.311.nyc.gov/kacategory/?id=311-64
+- EMPTY — Queens-specific building types, entry conditions, wiring or AV situations, HPD violation patterns, 311 complaints, DOB permits, LPC rules, local news, Reddit discussions, and relevant businesses or blocks were not established by the available search results.
+- EMPTY — Google, Bing, DuckDuckGo, AnswerThePublic-style question fan-out, People Also Ask, People Also Search For, Yelp, Quora, and other platform results were not captured. No search questions are included below because none were verified.
+
+### Questions people ask — Swann Camera Repair in Queens
+
+EMPTY
+
+### AI Overview — Swann Camera Repair in Queens
+
+EMPTY — No Google AI Overview was captured for “swann camera repair Queens” or “swann camera repair cost Queens”; no AI Overview claims or cited sources can be reported.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.sabreintegrated.com/security-cameras
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.totalsecurityny.com/security-cameras/lorex-swann-q-see-night-owl-security-camera-installations-service-remote-viewing/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.sabreintegrated.com/security-cameras/long-island
+- https://www.sabreintegrated.com/security-cameras/nyc
+- https://portal.311.nyc.gov/article/?kanumber=KA-02803
+- https://portal.311.nyc.gov/kacategory/?id=311-64

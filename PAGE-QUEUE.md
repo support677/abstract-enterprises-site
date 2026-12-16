@@ -265,7 +265,7 @@ TODO | reolink-camera-repair-ulster-county | Reolink Camera Repair | Ulster | up
 TODO | reolink-camera-repair-sullivan-county | Reolink Camera Repair | Sullivan | up /reolink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | swann-camera-repair-manhattan | Swann Camera Repair | Manhattan | up /swann-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | swann-camera-repair-brooklyn | Swann Camera Repair | Brooklyn | up /swann-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-16T01:56Z factory | swann-camera-repair-queens | Swann Camera Repair | Queens | up /swann-camera-repair-nyc | (347) 434-6392 | GBP Bronx
+LIVE | swann-camera-repair-queens | Swann Camera Repair | Queens | up /swann-camera-repair-nyc | (347) 434-6392 | GBP Bronx
 LIVE | swann-camera-repair-bronx | Swann Camera Repair | Bronx | up /swann-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | swann-camera-repair-staten-island | Swann Camera Repair | Staten Island | up /swann-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | swann-camera-repair-nassau-county | Swann Camera Repair | Nassau | up /swann-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
