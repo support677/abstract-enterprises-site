@@ -17,14 +17,14 @@ TODO | video-surveillance-installation-orange-county | Video Surveillance Instal
 TODO | video-surveillance-installation-putnam-county | Video Surveillance Installation | Putnam | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | video-surveillance-installation-dutchess-county | Video Surveillance Installation | Dutchess | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | video-surveillance-installation-ulster-county | Video Surveillance Installation | Ulster | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-16T13:58Z factory REBUILD | mag-lock-installation-nyc | Mag Lock Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | mag-lock-installation-nyc | Mag Lock Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-16T13:58Z factory REBUILD | mag-lock-installation-long-island | Mag Lock Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-16T13:58Z factory | mag-lock-installation-hudson-valley | Mag Lock Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+TODO | mag-lock-installation-hudson-valley | Mag Lock Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 BUILDING 2026-12-16T13:58Z factory REBUILD | mag-lock-installation-manhattan | Mag Lock Installation | Manhattan | up /mag-lock-installation-nyc | (929) 560-0737 | GBP Bronx
 LIVE | mag-lock-installation-brooklyn | Mag Lock Installation | Brooklyn | up /mag-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | mag-lock-installation-queens | Mag Lock Installation | Queens | up /mag-lock-installation-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | mag-lock-installation-bronx | Mag Lock Installation | Bronx | up /mag-lock-installation-nyc | (646) 490-0629 | GBP Bronx
-BUILDING 2026-12-16T13:58Z factory | mag-lock-installation-staten-island | Mag Lock Installation | Staten Island | up /mag-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | mag-lock-installation-staten-island | Mag Lock Installation | Staten Island | up /mag-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-16T13:58Z factory | mag-lock-installation-nassau-county | Mag Lock Installation | Nassau | up /mag-lock-installation-long-island | (516) 346-5778 | GBP Brooklyn
 BUILDING 2026-12-16T13:58Z factory | mag-lock-installation-suffolk-county | Mag Lock Installation | Suffolk | up /mag-lock-installation-long-island | (631) 407-2884 | GBP Brooklyn
 TODO | mag-lock-installation-westchester-county | Mag Lock Installation | Westchester | up /mag-lock-installation-hudson-valley | (914) 877-2578 | GBP Bronx
@@ -663,7 +663,7 @@ LIVE | security-camera-repair-flatlands-brooklyn-ny | Security Camera Repair | F
 LIVE | security-camera-repair-fort-greene-brooklyn-ny | Security Camera Repair | Fort Greene, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-fort-hamilton-brooklyn-ny | Security Camera Repair | Fort Hamilton, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-fulton-ferry-brooklyn-ny | Security Camera Repair | Fulton Ferry, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-16T13:58Z factory REBUILD | security-camera-repair-gerritsen-beach-brooklyn-ny | Security Camera Repair | Gerritsen Beach, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+LIVE | security-camera-repair-gerritsen-beach-brooklyn-ny | Security Camera Repair | Gerritsen Beach, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-gowanus-brooklyn-ny | Security Camera Repair | Gowanus, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-16T13:58Z factory REBUILD | security-camera-repair-gravesend-brooklyn-ny | Security Camera Repair | Gravesend, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-greenpoint-brooklyn-ny | Security Camera Repair | Greenpoint, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn

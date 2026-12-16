@@ -4199,3 +4199,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-ulster-county | QUEUED
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-queens | QUEUED
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-brooklyn | QUEUED
+2026-12-16 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-gerritsen-beach-brooklyn-ny | QUEUED
