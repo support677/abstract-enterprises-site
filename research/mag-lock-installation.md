@@ -829,3 +829,11 @@ To fill the EMPTY rows, run the target queries by hand in Google, Bing and DuckD
 - https://edc.nyc/industry/industrial/nyc-industrial-business-zones - 21 IBZs citywide, six in Brooklyn - used in: Commercial
 - https://industrycity.com/industry-city-surpasses-650-businesses/ - Apr 2025: 650+ businesses, 35 acres, 16 buildings - used in: Commercial
 - https://brooklyneagle.com/372434/ : not readable (site refused), not used. Reddit, Yelp, PAA/PASF, Answer the Public: EMPTY (not accessible in build env)
+
+## Long Island hub - service research refresh (max-burn, 2026-12-16)
+- Query "magnetic locks egress doors New York State Uniform Code fire marshal" - https://www.nysed.gov/facilities-planning/building-access-control-devices-electromagnetic-locking-devices - NYSED: "electromagnetic locking devices are not appropriate for school buildings"; will not approve; existing ones deactivated while occupied; alternative = electric strike with panic bars - used in: School Buildings, Reality Check, FAQ. APPLY TO EVERY NASSAU/SUFFOLK/HUDSON VALLEY MAG LOCK PAGE (never pitch mag locks for public schools).
+- https://www.amherst.ny.us/pdf/building/firesafety/260430_locks_latches_commercial.pdf - 2025 NYS codes: main-door key-lock allowance and sign "THIS DOOR TO REMAIN UNLOCKED WHEN THIS SPACE IS OCCUPIED" - used in: Codes and Approvals
+- https://www.longisland.com/news/06-08-26/ (Suffolk DA retail partnership) - petit larcenies 6,041 (2024), 5,774 (2025), 1,950 YTD June 2026; 18 defendants, 80 larcenies, over $110,000 - used in: The Neighborhood
+- https://www.cbsnews.com/newyork/news/small-businesses-burglarized-suffolk-county/ - Oct 8 2021, about a dozen break-ins, Holbrook area - used in: The Neighborhood, The Back Door
+- https://longisland.com/news/05-10-17/hia-li-unveils-economic-impact-study-of-hauppauge-industrial-park.html - 1,350+ businesses, 55,000+ employees, 1 in 20 LI jobs (2017) - used in: The Neighborhood, Commercial
+- Reddit, Yelp, PAA/PASF, Answer the Public: EMPTY (not accessible in build env)
