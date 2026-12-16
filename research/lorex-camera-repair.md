@@ -148,3 +148,39 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
 - https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-nyc
 - https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-queens-ny
+
+## Long Island hub, Long Island — /lorex-camera-repair-long-island (factory research, 2026-12-16)
+
+- A Long Island-area provider advertises Lorex camera installation and help with offline systems across Nassau and Suffolk; its page also says it handles other camera brands. This is a service-provider claim, not independent verification of repair outcomes — https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-long-island
+- A security-camera repair provider lists Lorex Cirrus app-pairing issues, DVR hard-drive replacement, HD-over-coax channel migration, and Smart Detection recalibration among its Lorex repair work. It advertises a Long Island average of $300–$660, but the search result does not establish how that estimate was calculated or whether it applies to a particular repair — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- A Suffolk County pricing page lists camera-body replacement using existing wiring from $540 and says most Suffolk County camera repairs cost $150–$2,500. These are provider-published prices, not independently verified market rates — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-suffolk-county
+- A Long Island property-management security page says low-voltage camera and access work rarely needs a building permit, while door-hardware changes affecting egress and work tied to a fire alarm may require one; it also says code enforcement is local. Verify requirements with the relevant town, village, or city department before work — https://www.abstractenterprisessecuritysystems.com/property-management-security-long-island
+- A Long Island service page from Sabre Integrated advertises security-camera installation, maintenance, repair, and configuration, and lists Lorex among supported brands — https://www.sabreintegrated.com/security-cameras/long-island
+- A Total Security page advertises Lorex system service and remote-viewing setup across Nassau and Suffolk, among other areas. The page is dated 2014, so current availability is unverified — https://www.totalsecurityny.com/security-cameras/lorex-swann-q-see-night-owl-security-camera-installations-service-remote-viewing/
+- EMPTY — No verified Long Island-specific building-type or entry/wiring/AV findings, HPD or 311 records, DOB permits, LPC rules, local-news coverage, Reddit threads, Yelp reviews, or block-level business findings were returned in the available search results.
+- EMPTY — Google PAA/PASF, AnswerThePublic-style results, Bing and DuckDuckGo question results, Quora, and other requested platform results were not available in the gathered results.
+
+### Questions people ask — Lorex Camera Repair in Long Island hub
+
+- EMPTY — No real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were found in the gathered results.
+
+### AI Overview — Lorex Camera Repair in Long Island hub
+
+- EMPTY — No Google AI Overview result or its cited sources were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.totalsecurityny.com/security-cameras/lorex-swann-q-see-night-owl-security-camera-installations-service-remote-viewing/
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-nyc
+- https://www.sabreintegrated.com/security-cameras
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.sabreintegrated.com/security-cameras/long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-canarsie-brooklyn-ny
