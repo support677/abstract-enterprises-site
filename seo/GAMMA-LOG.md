@@ -525,3 +525,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-16 | Network Cable Repair Nassau County | https://gamma.app/docs/eet45hyosgo1sv5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-nassau-county
 2026-12-16 | Network Cable Repair Orange County NY | https://gamma.app/docs/mlp3qd1b7bbyc98 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-orange-county
 2026-12-16 | Network Cable Repair Putnam County | https://gamma.app/docs/xr8sxkw8dsblbzo (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-putnam-county
+2026-12-16 | Network Cable Repair Queens | https://gamma.app/docs/jk7ias58k8fixj5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-queens
+2026-12-16 | Network Cable Repair Rockland County | https://gamma.app/docs/6ecswagloyv4n0n (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-rockland-county
+2026-12-16 | Network Cable Repair Staten Island | https://gamma.app/docs/zgju5yiz4t80pgz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-staten-island
+2026-12-16 | Network Cable Repair Suffolk County | https://gamma.app/docs/ll4xfr1i9pohx38 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-suffolk-county
+2026-12-16 | Network Cable Repair Westchester | https://gamma.app/docs/57kix7pylk6az2i (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-westchester-county
