@@ -5,10 +5,11 @@
   "brand": "doorbird",
   "model": "",
   "asked": 99,
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-16",
   "source": "identify (Anwar Dec 16 2026)",
-  "tries": 1
+  "tries": 1,
+  "built": "2026-12-16"
  },
  {
   "slug": "how-to-find-your-dahua-recorder-model-and-serial-number",
@@ -38,9 +39,10 @@
   "brand": "2gig",
   "model": "",
   "asked": 99,
-  "status": "todo",
+  "status": "skip",
   "added": "2026-12-16",
   "source": "identify (Anwar Dec 16 2026)",
-  "tries": 1
+  "tries": 1,
+  "reason": "writer skipped: Research too thin: official sources do not confirm that on-screen menus display model numbers, and no GC2/GC2e or app/we; fewer than 3 verified steps; verify fail: Research does not co"
  }
 ]

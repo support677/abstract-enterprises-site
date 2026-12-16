@@ -197,3 +197,4 @@ Current statistics and buyer's guides, every number sourced.
 ## How-to guides
 Step-by-step guides written from real customer questions.
 - [How to find your Akuvox intercom model number](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-find-your-akuvox-intercom-model-number/): To find your Akuvox intercom model number, log in to the device's web interface and go to Status > Basic > Product Information. The Model field on that page shows the model number. The default login i
+- [How to find your DoorBird intercom model and serial number](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-find-your-doorbird-intercom-model-and-serial-number/): For most DoorBird devices, the serial number is the MAC address. Find it in the DoorBird app under Settings → Users/Devices → [your device] at the bottom of the page, or on the silver sticker on the b
