@@ -87,7 +87,7 @@ LIVE | adt-camera-replacement-nyc | ADT Camera Replacement | NYC hub | up / | (8
 LIVE | vivint-camera-replacement-nyc | Vivint Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | lorex-camera-repair-nyc | Lorex Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | night-owl-camera-repair-nyc | Night Owl Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-LIVE | dvr-nvr-repair-nyc | DVR and NVR Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | dvr-nvr-repair-nyc | DVR and NVR Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | arlo-camera-repair-nyc | Arlo Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | eufy-camera-repair-nyc | eufy Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | reolink-camera-repair-nyc | Reolink Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -208,7 +208,7 @@ TODO | night-owl-camera-repair-dutchess-county | Night Owl Camera Repair | Dutch
 TODO | night-owl-camera-repair-ulster-county | Night Owl Camera Repair | Ulster | up /night-owl-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | night-owl-camera-repair-sullivan-county | Night Owl Camera Repair | Sullivan | up /night-owl-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | dvr-nvr-repair-manhattan | DVR and NVR Repair | Manhattan | up /dvr-nvr-repair-nyc | (929) 560-0737 | GBP Bronx
-LIVE | dvr-nvr-repair-brooklyn | DVR and NVR Repair | Brooklyn | up /dvr-nvr-repair-nyc | (347) 934-8335 | GBP Brooklyn
+REBUILD | dvr-nvr-repair-brooklyn | DVR and NVR Repair | Brooklyn | up /dvr-nvr-repair-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | dvr-nvr-repair-queens | DVR and NVR Repair | Queens | up /dvr-nvr-repair-nyc | (347) 434-6392 | GBP Bronx
 LIVE | dvr-nvr-repair-bronx | DVR and NVR Repair | Bronx | up /dvr-nvr-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | dvr-nvr-repair-staten-island | DVR and NVR Repair | Staten Island | up /dvr-nvr-repair-nyc | (347) 934-8335 | GBP Brooklyn
