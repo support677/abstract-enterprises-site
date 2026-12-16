@@ -118,3 +118,43 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan-beach-brooklyn-ny
 - https://www.abstractenterprisessecuritysystems.com/affordable-security-cameras-new-york
 - https://www.protectoramerica.com/services/security-camera-installation-nyc
+
+## Queens, Queens — /dvr-nvr-repair-queens (factory research, 2026-12-15)
+
+- A Queens-serving repair provider says it services analog DVRs, modern NVRs, and cloud video-management systems, including systems it did not install; its listed Queens areas include Astoria, Flushing, Jamaica, and Forest Hills. — https://senecasecurity.com/repair/security-cameras/
+- A Queens repair page describes service for CCTV, DVR, NVR, and IP-camera systems in local buildings and businesses. Its displayed customer testimonials concern camera installation and responsiveness, not specifically recorder repair. — https://www.imperasecurity.com/security-camera-repair-queens
+- A Queens service provider lists recorder problems, video loss, offline cameras, recording failure, remote-viewing problems, damaged cameras, and power issues among the faults it handles. It names two-family homes, apartment buildings, retail stores, offices, warehouses, restaurants, medical offices, and commercial properties as customer settings. — https://www.uasecurity.com/security-camera-system-repair-queens-new-york.htm
+- Another Queens service page describes troubleshooting analog and IP cameras, DVRs, NVRs, hard drives, power, network connections, remote viewing, and low-voltage camera cabling in homes, storefronts, offices, warehouses, and managed properties. — https://www.uasecurity.com/security-camera-systems-queens-new-york.htm
+- A Queens-focused provider describes service across single-family homes, two-family brick row houses, and other residential settings, as well as DVR, NVR, and wiring repair. These are provider-described service contexts, not independently verified building-stock data. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- A NYC troubleshooting page describes checking the camera feed, power, cabling, recorder, surveillance hard drive, recording schedule, system time, network connection, and remote-viewing settings. — https://www.uasecurity.com/dvr-nvr-troubleshooting-nyc.htm
+- A Queens pricing page lists DVR replacement and reconfiguration, including a new hard drive and app pairing, from $765 for an 8-channel unit and $985 for a 16-channel unit. These are that provider’s advertised starting prices, not a market-wide estimate. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- A NYC provider advertises a $150 starting service call for recorder, hard-drive, and recording-schedule testing; it says replacement is quoted after testing. — https://www.uasecurity.com/security-camera-systems.htm
+- A different NYC provider lists a $250 diagnostic service call for security-camera repair. The difference between advertised service-call prices shows that pricing varies by provider and scope. — https://www.imperasecurity.com/security-camera-repair
+- EMPTY — No verified HPD violations, 311 complaints, DOB permits, or LPC rules specifically bearing on DVR/NVR repair in Queens were found in the gathered results.
+- EMPTY — No verified local news reports, Reddit threads, Yelp reviews, or block-specific business evidence about DVR/NVR repair in Queens were found in the gathered results.
+- EMPTY — Google People Also Ask, People Also Search For/related searches, Bing, DuckDuckGo, AnswerThePublic-style results, Quora, and other requested question sources were not captured in the gathered results.
+
+### Questions people ask — DVR and NVR Repair in Queens
+
+- EMPTY — No real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were captured in the gathered results.
+
+### AI Overview — DVR and NVR Repair in Queens
+
+- EMPTY — No Google AI Overview was captured for “dvr and nvr repair Queens” or “dvr and nvr repair cost Queens”; no AI Overview claims or cited sources can be reported.
+
+Sources:
+- https://senecasecurity.com/repair/security-cameras/
+- https://www.imperasecurity.com/security-camera-repair-queens
+- https://www.uasecurity.com/security-camera-system-repair-queens-new-york.htm
+- https://www.uasecurity.com/security-camera-systems-queens-new-york.htm
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens
+- https://nycsecuritysystemspro.com/security-camera-repair-maintenance-nyc/
+- https://alphadoorsandsecuritynyc.com/security-systems/cctv-repair/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- https://www.paragonsecurityny.com/security-systems/security-cameras/security-cameras-repair/
+- https://www.uasecurity.com/dvr-nvr-troubleshooting-nyc.htm
+- https://security-systems.nyc/service/security-camera-repair/
+- https://www.imperasecurity.com/security-systems/security-system-repair
+- https://www.imperasecurity.com/security-camera-repair
+- https://www.uasecurity.com/security-camera-systems.htm
