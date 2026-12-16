@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-16 09:16 UTC)
+# Blueprint audit (2026-12-16 10:59 UTC)
 
-Checked so far: 3,305 of 3,322 service pages (sweep position 1,621).
-Pass the full blueprint check: 216. Fail: 3,089.
-Sent back to the factory for a rebuild this run: 1 (fire-alarm-installation-norwood-bronx-ny)
+Checked so far: 3,308 of 3,325 service pages (sweep position 1,921).
+Pass the full blueprint check: 219. Fail: 3,089.
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
