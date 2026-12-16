@@ -7,9 +7,11 @@
   "img": "camera|dome|bullet|turret",
   "area": "NYC",
   "year": 2027,
-  "status": "todo",
+  "status": "video-todo",
   "added": "2026-12-15",
-  "tries": 1
+  "tries": 1,
+  "scripted": "2026-12-16",
+  "title": "Best Security Camera Systems for NYC Homes in 2027"
  },
  {
   "topic": "Top 7 Video Intercoms for NYC Apartment Buildings (2027)",
