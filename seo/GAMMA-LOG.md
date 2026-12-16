@@ -520,3 +520,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-16 | Low Voltage Installation Suffolk County | https://gamma.app/docs/an2ru1jvn593q8y (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-suffolk-county
 2026-12-16 | Low Voltage Installation Ulster County NY | https://gamma.app/docs/008y91cy6yt7vjb (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-ulster-county
 2026-12-16 | Network Cable Repair Bronx | https://gamma.app/docs/19ki4mqf6kyhhk0 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-bronx
+2026-12-16 | Network Cable Repair Brooklyn | https://gamma.app/docs/gnqnpux88wx4bos (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-brooklyn
+2026-12-16 | Network Cable Repair Manhattan | https://gamma.app/docs/wqsvzcbi9q3zpd3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-manhattan
+2026-12-16 | Network Cable Repair Nassau County | https://gamma.app/docs/eet45hyosgo1sv5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-nassau-county
+2026-12-16 | Network Cable Repair Orange County NY | https://gamma.app/docs/mlp3qd1b7bbyc98 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-orange-county
+2026-12-16 | Network Cable Repair Putnam County | https://gamma.app/docs/xr8sxkw8dsblbzo (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-putnam-county
