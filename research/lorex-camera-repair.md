@@ -113,3 +113,38 @@ Sources:
 - https://focuscamera.com/products/lorex-cbl100c6rxu-computer-accessories-computer-cables
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+
+## Queens, Queens — /lorex-camera-repair-queens (factory research, 2026-12-15)
+
+- A Queens camera-repair provider lists Lorex work including app-pairing troubleshooting, DVR hard-drive replacement, HD-over-coax channel migration, and motion-detection sensitivity adjustment. Its page quotes a Queens average of $250–$550; this is a provider’s advertised estimate, not independently verified market data. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- A separate NYC repair page describes the same Lorex repair categories and quotes $250–$550 for NYC. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- A Queens repair-pricing page lists Lorex-compatible camera-body replacement using existing wiring from $495. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- A NYC repair company says it evaluates selected Lorex equipment and handles problems such as offline cameras, recorders that stop saving footage, and failed remote viewing; it says diagnostics are paid visits. — https://www.imperasecurity.com/security-camera-repair
+- A NYC security-systems provider lists Lorex cameras, recorders, cabling, and remote viewing among its services, including in Queens. — https://www.uasecurity.com/
+- **EMPTY** — No independently verified Queens-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news reports, Reddit threads, Quora questions, Yelp reviews, or block-level business evidence was found in the available search results.
+- **EMPTY** — No verified Google People Also Ask, People Also Search For, AnswerThePublic-style questions, Bing or DuckDuckGo question results, or Google AI Overview claims and cited sources were available in the search results.
+
+### Questions people ask — Lorex Camera Repair in Queens
+
+- **EMPTY** — No real search questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were available to record.
+
+### AI Overview — Lorex Camera Repair in Queens
+
+- **EMPTY** — No Google AI Overview result was available for “lorex camera repair Queens” or “lorex camera repair cost Queens.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- https://www.sabreintegrated.com/security-cameras
+- https://www.abstractenterprisessecuritysystems.com/alarm-com-camera-installation-nyc
+- https://www.uasecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/first-alert-camera-installation-nyc
+- https://www.imperasecurity.com/security-camera-repair
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/geovision-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-queens-ny

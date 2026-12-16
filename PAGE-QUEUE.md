@@ -181,7 +181,7 @@ TODO | vivint-camera-replacement-ulster-county | Vivint Camera Replacement | Uls
 TODO | vivint-camera-replacement-sullivan-county | Vivint Camera Replacement | Sullivan | up /vivint-camera-replacement-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | lorex-camera-repair-manhattan | Lorex Camera Repair | Manhattan | up /lorex-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | lorex-camera-repair-brooklyn | Lorex Camera Repair | Brooklyn | up /lorex-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-15T19:47Z factory | lorex-camera-repair-queens | Lorex Camera Repair | Queens | up /lorex-camera-repair-nyc | (347) 434-6392 | GBP Bronx
+LIVE | lorex-camera-repair-queens | Lorex Camera Repair | Queens | up /lorex-camera-repair-nyc | (347) 434-6392 | GBP Bronx
 LIVE | lorex-camera-repair-bronx | Lorex Camera Repair | Bronx | up /lorex-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | lorex-camera-repair-staten-island | Lorex Camera Repair | Staten Island | up /lorex-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | lorex-camera-repair-nassau-county | Lorex Camera Repair | Nassau | up /lorex-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
