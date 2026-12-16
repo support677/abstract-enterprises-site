@@ -357,3 +357,6 @@ UTC time | cost | summary
 2026-12-16T08:31Z | $0.61 | (factory) audit 300 pages (216/3305 pass so far), 2 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); FAIL §15.7 only 7 of 24 body H2s are questions (at least 40% must be the question people ask, ending in '?'); FAIL unbalanced <div>: 395 open vs 393 close; answer-first: first sentence under t
 2026-12-16T09:26Z | $0.04 | (factory) how-to guides: 1 built
 2026-12-16T09:56Z | $0.37 | (factory) audit 300 pages (216/3305 pass so far), 1 queued for rebuild; FAIL starting price unknown: no price page is mapped for silo 'mag-lock-installation' - get the starting price from Anwar and add it to START_PRICES (or map its price page in PRICE_PAGES); Service schema: no offers (Offer with the area's 
+2026-12-16T11:02Z | $0.38 | (factory) best-of: 1 scripts, 0 pages
+2026-12-16T11:22Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-16T11:46Z | $0.36 | (factory) audit 300 pages (219/3308 pass so far), 0 queued for rebuild; mag-lock-installation-bronx $0.05; dvr-nvr-repair-brooklyn $0.05; FAIL rendered word count 10,647 (required 12,000-25,000); meta description is 161 chars (required 150-160); unbalanced <section>: 21 open vs 20 close; smart-home-installati
