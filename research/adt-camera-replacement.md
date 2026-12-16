@@ -147,3 +147,44 @@ Sources:
 - https://www.roloelectronics.com/queens-ny-security-cameras
 - https://www.thumbtack.com/ny/queens/security-camera-install
 - https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+
+## Long Island hub, Long Island — /adt-camera-replacement-long-island (factory research, 2026-12-16)
+
+- Search results identify “Long Island hub” inconsistently: one result uses it as a page label, while ADT’s official Long Island City page refers to Long Island City, Queens—not Long Island proper. The exact intended locality is unclear. — https://www.adt.com/local/ny/longislandcity
+- A Suffolk County camera-repair page lists single-camera replacement at $300–$720 and replacement with reconfiguration at $300–$700. These are that provider’s published figures, not verified ADT prices or a Long Island-wide rate. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- ADT’s official Long Island City page says customers can add cameras to an ADT Smart Home System; it does not establish replacement terms, ownership, or compatibility. — https://www.adt.com/local/ny/longislandcity
+- Search results did not establish local building types, entry or wiring conditions, AV situations, HPD violations, 311 complaints, DOB permits, LPC rules, relevant local news, or block-specific business conditions for ADT camera replacement. — EMPTY
+- Search results did not verify whether ADT cameras in Long Island are leased or owned, or whether a third-party contractor can replace a particular customer’s camera. Confirm equipment ownership, warranty, and system compatibility before making service claims. — EMPTY
+
+### Questions people ask — ADT Camera Replacement in Long Island hub
+
+- Google People Also Ask questions — EMPTY
+- Google People Also Search For / related searches — EMPTY
+- AnswerThePublic-style question fan-out — EMPTY
+- Bing questions, including questions not shown by Google — EMPTY
+- DuckDuckGo questions, including questions not shown by Google — EMPTY
+- Reddit threads in the specified communities — EMPTY
+- Quora questions — EMPTY
+- Yelp complaints or praise about similar nearby services — EMPTY
+- X, YouTube, TikTok, Hacker News, or Polymarket questions — EMPTY
+
+### AI Overview — ADT Camera Replacement in Long Island hub
+
+EMPTY — no Google AI Overview text or cited sources were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-orange-county
+- https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-nyc
+- https://www.abstractenterprisessecuritysystems.com/resources/adt-blue-cameras-buyer-s-guide-and-alternatives/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-long-island-ny
+- https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/geovision-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/avycon-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.adt.com/local/ny/longislandcity
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.adt.com/local/ny/melville
+- https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-long-island
