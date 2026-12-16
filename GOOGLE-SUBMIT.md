@@ -4183,3 +4183,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-westchester-county | QUEUED
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-long-island | QUEUED
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-long-island | QUEUED
+2026-12-16 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-long-island | QUEUED

@@ -158,3 +158,40 @@ Sources:
 - https://www.imperasecurity.com/security-systems/security-system-repair
 - https://www.imperasecurity.com/security-camera-repair
 - https://www.uasecurity.com/security-camera-systems.htm
+
+## Long Island hub, Long Island — /dvr-nvr-repair-long-island (factory research, 2026-12-16)
+
+- **“Long Island hub” is ambiguous**: the available results identify Long Island and Nassau/Suffolk County, but do not establish a specific place or neighborhood called “Long Island hub.” https://www.pagetvcctv.com/
+- PAGE TV advertises surveillance/CCTV repair for DVRs, NVRs, hybrid recorders, IP cameras, and PTZ cameras, and says it provides repair estimates within 48 hours. https://www.pagetvcctv.com/
+- PAGE TV describes itself as a repair service center for surveillance NVR, DVR, and hybrid units. https://www.pagetvcctv.com/dvr-nvr-service
+- Call The Camera Guy advertises Long Island DVR/NVR troubleshooting, including diagnosis when a recorder stops saving footage. https://www.callthecameraguy.com/
+- CSI Security Systems advertises CCTV repair, upgrades, and modernization for businesses across Nassau and Suffolk, including DVR/NVR replacement. https://protectedbycsi.com/cctv-repair-upgrade-promo/
+- A Long Island repair page describes DVR work as including hard-drive replacement, firmware recovery, channel reassignment, BNC input repair, and recorder replacement. This is a service-provider description, not independent verification of completed repairs. https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- **Building types, entry/wiring/AV situations, local HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit threads, and relevant business blocks:** EMPTY — no supporting local evidence was found in the available search results.
+- **Google PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, and Polymarket findings:** EMPTY — the available results do not verify these platform-specific results.
+- **Google AI Overview for the requested searches:** EMPTY — no AI Overview result or its cited sources were available.
+
+### Questions people ask — DVR and NVR Repair in Long Island hub
+
+- EMPTY — no real platform questions were verified in the available results.
+
+### AI Overview — DVR and NVR Repair in Long Island hub
+
+- EMPTY — no AI Overview appeared in the available results.
+
+Sources:
+- https://www.pagetvcctv.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://www.pagetvcctv.com/dvr-nvr-service
+- https://www.callthecameraguy.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nassau-county-ny
+- https://protectedbycsi.com/cctv-repair-upgrade-promo/
+- https://www.abstractenterprisessecuritysystems.com/affordable-security-cameras-new-york
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+- https://www.abstractenterprisessecuritysystems.com/repair
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bergen-beach-brooklyn-ny
+- https://lockandtech.com/services/security-systems/security-camera-repair/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nassau-county
+- https://www.sabreintegrated.com/security-camera-installation-long-island
