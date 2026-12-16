@@ -150,3 +150,37 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
 - https://www.abstractenterprisessecuritysystems.com/security-camera-installation-long-island-ny
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+
+## Long Island hub, Long Island — /vivint-camera-replacement-long-island (factory research, 2026-12-16)
+
+- “Long Island hub” is ambiguous: the search results identify **Long Island, NY** broadly and **Long Island City** separately, but do not establish a specific place called “Long Island hub.” The findings below concern Long Island, New York, not Long Island City. — https://www.vivint.com/locations/new-york/long-island-city
+- A local security-camera repair page advertises single-camera replacement on Long Island for **$300–$720**, including camera and labor; this is a vendor’s stated price, not an independently verified market rate. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- Vivint’s own device-cost article gives general outdoor-camera pricing of **$100–$400** and indoor-camera pricing of **$50–$300**; it does not state a Long Island replacement-service price. — https://www.vivint.com/resources/article/how-much-do-security-systems-cost
+- Vivint’s Long Island City page concerns its home-security offerings, not camera replacement across Long Island. — https://www.vivint.com/locations/new-york/long-island-city
+- Building types and entry/wiring/AV situations; HPD violations, 311 complaints, DOB permits, LPC rules; local news, Reddit, businesses and blocks: **EMPTY** — no supporting results found in the available search results.
+- Google PAA/PASF, AnswerThePublic-style fan-out, Bing and DuckDuckGo questions, Reddit, Quora, Yelp, and Google AI Overview: **EMPTY** — no results for these features or sources were provided in the available search results.
+
+### Questions people ask — Vivint Camera Replacement in Long Island hub
+
+- **EMPTY** — no real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were found in the available results.
+
+### AI Overview — Vivint Camera Replacement in Long Island hub
+
+- **EMPTY** — no Google AI Overview result or its cited sources were available.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-putnam-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-long-island-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.vivint.com/locations/new-york/long-island-city
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.vivint.com/resources/article/how-much-do-security-systems-cost
+- https://vivintsecuritycameras.com/vivint-camera-cost/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.vivint.com/locations/new-york/west-islip
+- https://www.vivint.com/resources/article/how-much-does-alarm-monitoring-cost
+- https://www.vivint.com/locations/new-york/montauk
+- https://www.vivint.com/locations/new-york/west-babylon
