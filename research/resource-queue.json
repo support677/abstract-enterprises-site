@@ -52,10 +52,12 @@
   "img": "doorbell|camera|dome",
   "keywords": "keywords/support/can-a-renter-or-co-op-owner-install-security-cameras-in-nyc.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-16",
+  "title": "Can a renter or co-op owner install security cameras in NYC?"
  },
  {
   "kind": "support",
@@ -65,10 +67,12 @@
   "img": "doorbell|camera|dome",
   "keywords": "keywords/support/are-doorbell-and-hallway-security-cameras-legal-in-nyc.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-16",
+  "title": "Are Doorbell and Hallway Security Cameras Legal in NYC? (2026)"
  },
  {
   "kind": "support",
