@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-16 08:31 UTC)
+# Waiting on Anwar (2026-12-16 09:56 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -15,7 +15,6 @@ swiftlane-access-control | photos | 17
 smart-home-device-installation | photos | 17
 siedle-intercom | photos | 17
 pa-system-installation | keyword list + photos | 17
-mag-lock-installation | photos | 17
 butterflymx-installation | photos | 17
 brivo-access-control | photos | 17
 zosi-camera-installation | keyword list + photos | 16
