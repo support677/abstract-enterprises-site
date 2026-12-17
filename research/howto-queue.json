@@ -44,5 +44,295 @@
   "source": "identify (Anwar Dec 16 2026)",
   "tries": 1,
   "reason": "writer skipped: Research too thin: official sources do not confirm that on-screen menus display model numbers, and no GC2/GC2e or app/we; fewer than 3 verified steps; verify fail: Research does not co"
+ },
+ {
+  "slug": "how-to-fix-a-doorbird-app-that-says-it-can-t-connect",
+  "title": "How to fix a DoorBird app that says it can't connect",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-17"
+ },
+ {
+  "slug": "how-to-get-a-scan-code-username-and-passcode-for-the-doorbird-app",
+  "title": "How to get a scan code, username, and passcode for the DoorBird app",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-add-a-key-fob-to-a-doorbird-intercom",
+  "title": "How to add a key fob to a DoorBird intercom",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-turn-on-the-white-light-at-night-on-a-dahua-xvr-camera",
+  "title": "How to turn on the white light at night on a Dahua XVR camera",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-fix-a-doorbird-system-that-is-not-logging-on-and-is-not-working",
+  "title": "How to fix a DoorBird system that is not logging on and is not working",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-program-akuvox-key-fobs",
+  "title": "How to program Akuvox key fobs",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-get-power-to-the-akuvox-a02-intercom",
+  "title": "How to get power to the Akuvox A02 intercom",
+  "brand": "akuvox",
+  "model": "A02",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-scan-the-qr-code-to-set-up-the-doorbird-app",
+  "title": "How to scan the QR code to set up the DoorBird app",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-register-with-akuvox-for-app-access",
+  "title": "How to register with Akuvox for app access",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-fix-missing-morning-hours-in-a-dahua-camera-recording-schedule",
+  "title": "How to fix missing morning hours in a Dahua camera recording schedule",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-make-dahua-cameras-record-when-the-wifi-is-off",
+  "title": "How to make Dahua cameras record when the WiFi is off",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-enable-push-notifications-for-dahua-cameras-on-the-dmss-app",
+  "title": "How to enable push notifications for Dahua cameras on the DMSS app",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-display-the-name-date-and-time-on-a-dahua-camera-live-view",
+  "title": "How to display the name, date, and time on a Dahua camera live view",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-fix-a-blank-camera-screen-in-the-dmss-app",
+  "title": "How to fix a blank camera screen in the DMSS app",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-adjust-dahua-camera-motion-detection-sensitivity-to-reduce-false-alerts",
+  "title": "How to adjust Dahua camera motion detection sensitivity to reduce false alerts",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-fix-akuvox-intercom-bell-mapping-so-units-ring-correctly",
+  "title": "How to fix Akuvox intercom bell mapping so units ring correctly",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-fix-dahua-cameras-not-saving-recordings-in-the-dmss-app",
+  "title": "How to fix Dahua cameras not saving recordings in the DMSS app",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-unbind-a-dahua-nvr",
+  "title": "How to unbind a Dahua NVR",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-fix-cameras-not-recording-on-a-dahua-recorder",
+  "title": "How to fix cameras not recording on a Dahua recorder",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-fix-cameras-not-automatically-checked-on-the-search-screen-of-a-dahua-rec",
+  "title": "How to fix cameras not automatically checked on the Search screen of a Dahua recorder",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-fix-camera-list-not-showing-in-the-dmss-app",
+  "title": "How to fix camera list not showing in the DMSS app",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-fix-search-device-not-finding-cameras-in-smartpss-or-dmss",
+  "title": "How to fix search device not finding cameras in SmartPSS or DMSS",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-fix-a-temporary-code-that-does-not-work-on-an-akuvox-intercom",
+  "title": "How to fix a temporary code that does not work on an Akuvox intercom",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-fix-gate-controls-not-working-in-the-akuvox-smartplus-app",
+  "title": "How to fix gate controls not working in the Akuvox SmartPlus app",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-enable-camera-name-date-and-time-overlay-on-a-dahua-camera",
+  "title": "How to enable camera name, date and time overlay on a Dahua camera",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-stop-a-dahua-dvr-from-beeping",
+  "title": "How to stop a Dahua DVR from beeping",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-download-the-dmss-app",
+  "title": "How to download the DMSS app",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-fix-a-doorbird-key-fob-that-won-t-open-the-door",
+  "title": "How to fix a DoorBird key fob that won't open the door",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 2,
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-17"
+ },
+ {
+  "slug": "how-to-fix-a-door-code-that-stopped-working",
+  "title": "How to fix a door code that stopped working",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-set-up-a-door-code-for-multiple-apartments",
+  "title": "How to set up a door code for multiple apartments",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-add-a-door-code-for-a-resident",
+  "title": "How to add a door code for a resident",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-change-doorbird-keypad-settings-as-administrator",
+  "title": "How to change DoorBird keypad settings as administrator",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-17"
  }
 ]

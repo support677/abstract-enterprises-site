@@ -189,4 +189,9 @@ A longer version with every borough and county page is at https://www.abstracten
 ## Resources
 Current statistics and buyer's guides, every number sourced.
 - [Why Is My Apartment Buzzer Not Working? Causes, Fixes, NYC Rules](https://www.abstractenterprisessecuritysystems.com/resources/why-is-my-apartment-buzzer-not-working/): An apartment buzzer usually fails because of a fault in one of four places: your in-unit station, the lobby panel, the shared wiring or power supply, or the door's electric release. Your symptom (no r
-- [Who Fixes the Building Intercom: Landlord or Tenant in NYC?](https://www.abstractenterprisessecuritysystems.com/resources/who-fixes-the-building-intercom-landlord-or-tenant-in-nyc/): In NYC, the landlord or building owner is generally responsible for repairing a required building intercom, not the tenant. State guidance requires a two-way voice intercom with an entrance buzzer in 
+- [Who Fixes the Building Intercom: Landlord or Tenant in NYC?](https://www.abstractenterprisessecuritysystems.com/resources/who-fixes-the-building-intercom-landlord-or-tenant-in-nyc/): In NYC, the landlord or building owner is generally responsible for repairing a required building intercom, not the tenant. State guidance requires a two-way voice intercom with an entrance buzzer in
+
+## How-to guides
+Step-by-step guides written from real customer questions.
+- [How to fix a DoorBird key fob that won't open the door](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-fix-a-doorbird-key-fob-that-won-t-open-the-door/): A DoorBird key fob that won't open the door is usually a compatibility, frequency, authorization or distance problem. Confirm whether you have an RFID fob or the A8007 Bluetooth Keyfob Remote, check i
+- [How to fix a DoorBird app that says it can't connect](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-fix-a-doorbird-app-that-says-it-can-t-connect/): To fix a DoorBird app that says it can't connect, first check if the DoorBird device is online using DoorBird's Online Check. If it's offline, restore its network connection using your model's manual.
