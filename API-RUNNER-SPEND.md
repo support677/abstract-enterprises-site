@@ -364,3 +364,6 @@ UTC time | cost | summary
 2026-12-16T14:26Z | $0.32 | (factory) audit 300 pages (227/3320 pass so far), 6 queued for rebuild; mag-lock-installation-suffolk-county svc research failed: [Errno 103] Software caused connection abort; arlo-camera-repair-nyc svc research failed: [Errno 103] Software caused connection abort; Perplexity research: 2 passes ($0.00 so far)
 2026-12-16T17:07Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-16T17:26Z | $0.49 | (factory) audit 300 pages (241/3324 pass so far), 5 queued for rebuild; Perplexity research: 3 passes ($0.04 so far); FAIL unbalanced <div>: 358 open vs 356 close; 10 figure images (exactly 11 required); FAIL file size 245,498 B is within 2 KB of sibling security-camera-repair-gerritsen-beach-brooklyn-ny (244
+2026-12-16T20:09Z | $0.00 | (factory) resource pages: 0 built
+2026-12-16T20:11Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-16T20:37Z | $0.49 | (factory) audit 300 pages (250/3324 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.07 so far); FAIL question duplicated on sibling mag-lock-installation-nyc: 'How much holding force does a Hudson Valley door need?'; security-camera-repair-east-new-york-brooklyn-ny $0.04; FAIL duplicate 
