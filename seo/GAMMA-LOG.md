@@ -536,3 +536,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-16 | Network Installation Manhattan | https://gamma.app/docs/tu98erzl2mny1vn (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-installation-manhattan
 2026-12-16 | Network Installation Nassau County | https://gamma.app/docs/hs163sxtuo6fbbd (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-installation-nassau-county
 2026-12-16 | Structured Cabling Olinville Bronx NY | https://gamma.app/docs/wcfhplhx70wjy48 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-olinville-bronx-ny
+2026-12-17 | Door Buzzer Repair Beverley Square Brooklyn NY | https://gamma.app/docs/vzy3gweczojcmx4 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-beverley-square-brooklyn-ny
+2026-12-17 | Intercom Installation Brooklyn NY | https://gamma.app/docs/6vm2smbsje6csh1 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-new-york
+2026-12-17 | Intercom Installation Long Island NY | https://gamma.app/docs/cdixc3shlmu4y0f (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/intercom-installation-long-island-ny
+2026-12-17 | Security Camera Installation Mill Basin Brooklyn NY | https://gamma.app/docs/jq39yjk7q0dh51v (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-mill-basin-brooklyn-ny
+2026-12-17 | Door Buzzer Installation Brooklyn NY | https://gamma.app/docs/ge9gm5lsack0vm1 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-brooklyn-ny
