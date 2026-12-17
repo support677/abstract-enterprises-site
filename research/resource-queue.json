@@ -827,5 +827,53 @@
   "tries": 0,
   "built": "2026-12-15",
   "title": "Smart Home Installation in New York: Costs & Systems for 2027"
+ },
+ {
+  "topic": "Home security tips",
+  "slug": "home-security-tips",
+  "dead": "https://www.safewise.com/home-security-tips/",
+  "service": "alarm-installation",
+  "img": "keypad|panel",
+  "linkers": [
+   "https://freedomirondoors.com/elevate-your-home-with-custom-iron-doors-in-dallas-and-north-texas/",
+   "https://923thefox.com/rock-stars-scary-escape-from-home-burglary/",
+   "https://3dprintingmastery.com/2024/Nov/dont-let-your-castle-go-unprotected"
+  ],
+  "status": "todo",
+  "added": "2026-12-16",
+  "v": 4,
+  "tries": 0
+ },
+ {
+  "topic": "How to increase your property value with home security",
+  "slug": "how-to-increase-your-property-value-with-home-security",
+  "dead": "https://www.safewise.com/blog/how-to-increase-your-property-value-with-home-security/",
+  "service": "alarm-installation",
+  "img": "keypad|panel",
+  "linkers": [
+   "https://mrlocksmithvancouver.com/3-ways-security-upgrades-can-increase-homes-value/",
+   "https://www.ave4u.net/increase-the-resale-value-of-your-house-with-home-automation/",
+   "https://mrlocksmithdowntownvancouver.com/3-ways-security-upgrades-can-increase-homes-value/"
+  ],
+  "status": "todo",
+  "added": "2026-12-16",
+  "v": 4,
+  "tries": 0
+ },
+ {
+  "topic": "Smart homes how to use a moisture meter",
+  "slug": "smart-homes-how-to-use-a-moisture-meter",
+  "dead": "https://www.thisoldhouse.com/smart-homes/94988/how-to-use-a-moisture-meter",
+  "service": "alarm-installation",
+  "img": "keypad|panel",
+  "linkers": [
+   "https://www.yourairmatters.org/resources/moisture-meter",
+   "http://www.ahesa.org/how-to-use-a-moisture-meter.html",
+   "https://waterdamagerestorationservice.co/guides/moisture-meter-readings-explained/"
+  ],
+  "status": "todo",
+  "added": "2026-12-16",
+  "v": 4,
+  "tries": 0
  }
 ]
