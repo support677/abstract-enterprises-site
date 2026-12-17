@@ -375,3 +375,6 @@ UTC time | cost | summary
 2026-12-17T05:23Z | $0.73 | (factory) resource pages: 2 built
 2026-12-17T05:33Z | $0.07 | (factory) how-to guides: 2 built
 2026-12-17T06:02Z | $0.49 | (factory) audit 300 pages (253/3327 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); mag-lock-installation-rockland-county $0.03; FAIL file size 255,003 B is within 2 KB of sibling security-camera-repair-fort-hamilton-brooklyn-ny (256,708 B) and shares 33% of its wording - clo
+2026-12-17T07:49Z | $0.64 | (factory) resource pages: 2 built
+2026-12-17T07:59Z | $0.08 | (factory) how-to guides: 2 built
+2026-12-17T08:23Z | $0.49 | (factory) audit 300 pages (253/3327 pass so far), 0 queued for rebuild; Perplexity research: 4 passes ($0.06 so far); mag-lock-installation-dutchess-county $0.03; FAIL file size 267,771 B is within 2 KB of sibling security-camera-repair-east-new-york-brooklyn-ny (266,563 B) and shares 37% of its wording - clo
