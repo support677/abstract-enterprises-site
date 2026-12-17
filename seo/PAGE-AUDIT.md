@@ -1,7 +1,7 @@
-# Blueprint audit (2026-12-16 20:02 UTC)
+# Blueprint audit (2026-12-16 23:00 UTC)
 
-Checked so far: 3,324 of 3,332 service pages (sweep position 2,821).
-Pass the full blueprint check: 250. Fail: 3,074.
+Checked so far: 3,325 of 3,334 service pages (sweep position 3,121).
+Pass the full blueprint check: 251. Fail: 3,074.
 Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
