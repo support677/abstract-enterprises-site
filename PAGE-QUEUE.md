@@ -28,7 +28,7 @@ LIVE | mag-lock-installation-staten-island | Mag Lock Installation | Staten Isla
 LIVE | mag-lock-installation-nassau-county | Mag Lock Installation | Nassau | up /mag-lock-installation-long-island | (516) 346-5778 | GBP Brooklyn
 LIVE | mag-lock-installation-suffolk-county | Mag Lock Installation | Suffolk | up /mag-lock-installation-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | mag-lock-installation-westchester-county | Mag Lock Installation | Westchester | up /mag-lock-installation-hudson-valley | (914) 877-2578 | GBP Bronx
-BUILDING 2026-12-17T02:22Z factory | mag-lock-installation-rockland-county | Mag Lock Installation | Rockland | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | mag-lock-installation-rockland-county | Mag Lock Installation | Rockland | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-17T02:22Z factory | mag-lock-installation-orange-county | Mag Lock Installation | Orange | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-17T02:22Z factory | mag-lock-installation-putnam-county | Mag Lock Installation | Putnam | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-17T02:22Z factory | mag-lock-installation-dutchess-county | Mag Lock Installation | Dutchess | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -87,7 +87,7 @@ LIVE | adt-camera-replacement-nyc | ADT Camera Replacement | NYC hub | up / | (8
 LIVE | vivint-camera-replacement-nyc | Vivint Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | lorex-camera-repair-nyc | Lorex Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | night-owl-camera-repair-nyc | Night Owl Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-17T02:22Z factory REBUILD | dvr-nvr-repair-nyc | DVR and NVR Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+LIVE | dvr-nvr-repair-nyc | DVR and NVR Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | arlo-camera-repair-nyc | Arlo Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | eufy-camera-repair-nyc | eufy Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | reolink-camera-repair-nyc | Reolink Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
