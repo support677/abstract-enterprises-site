@@ -31,7 +31,7 @@ LIVE | mag-lock-installation-westchester-county | Mag Lock Installation | Westch
 LIVE | mag-lock-installation-rockland-county | Mag Lock Installation | Rockland | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | mag-lock-installation-orange-county | Mag Lock Installation | Orange | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | mag-lock-installation-putnam-county | Mag Lock Installation | Putnam | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-17T07:59Z factory | mag-lock-installation-dutchess-county | Mag Lock Installation | Dutchess | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | mag-lock-installation-dutchess-county | Mag Lock Installation | Dutchess | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | mag-lock-installation-ulster-county | Mag Lock Installation | Ulster | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-17T07:59Z factory | mag-lock-installation-sullivan-county | Mag Lock Installation | Sullivan | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 # Anwar Dec 12 2026: sent the smart home photos - build the smart home installation hubs, boroughs and counties next
