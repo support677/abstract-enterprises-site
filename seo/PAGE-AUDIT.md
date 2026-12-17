@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-16 17:00 UTC)
+# Blueprint audit (2026-12-16 20:02 UTC)
 
-Checked so far: 3,324 of 3,330 service pages (sweep position 2,521).
-Pass the full blueprint check: 241. Fail: 3,083.
-Sent back to the factory for a rebuild this run: 5 (security-camera-repair-clinton-hill-brooklyn-ny, security-camera-repair-ditmas-park-brooklyn-ny, security-camera-repair-dyker-heights-brooklyn-ny, security-camera-repair-east-new-york-brooklyn-ny, security-camera-repair-fiske-terrace-brooklyn-ny)
+Checked so far: 3,324 of 3,332 service pages (sweep position 2,821).
+Pass the full blueprint check: 250. Fail: 3,074.
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 

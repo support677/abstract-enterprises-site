@@ -72,7 +72,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 2521
+"cursor": 2821
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-15",
@@ -151043,203 +151043,73 @@
 "kinds": []
 },
 "smart-home-installation-nassau-county": {
-"checked": "2026-12-15",
-"fails": 7,
-"first": [
-"no cross-link to live sibling /smart-home-installation-bronx",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"no cross-link to live sibling /smart-home-installation-manhattan",
-"no cross-link to live sibling /smart-home-installation-orange-county"
-],
-"kinds": [
-"no cross-link to live sibling /smart-home-installation-bronx",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"no cross-link to live sibling /smart-home-installation-manhattan",
-"no cross-link to live sibling /smart-home-installation-orange-county",
-"no cross-link to live sibling /smart-home-installation-putnam-county",
-"no cross-link to live sibling /smart-home-installation-queens",
-"no cross-link to live sibling /smart-home-installation-rockland-county"
-]
+"checked": "2026-12-16",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "smart-home-installation-nyc": {
-"checked": "2026-12-15",
-"fails": 7,
-"first": [
-"no cross-link to live sibling /smart-home-installation-bronx",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"no cross-link to live sibling /smart-home-installation-manhattan",
-"no cross-link to live sibling /smart-home-installation-orange-county"
-],
-"kinds": [
-"no cross-link to live sibling /smart-home-installation-bronx",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"no cross-link to live sibling /smart-home-installation-manhattan",
-"no cross-link to live sibling /smart-home-installation-orange-county",
-"no cross-link to live sibling /smart-home-installation-putnam-county",
-"no cross-link to live sibling /smart-home-installation-queens",
-"no cross-link to live sibling /smart-home-installation-rockland-county"
-]
+"checked": "2026-12-16",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "smart-home-installation-orange-county": {
-"checked": "2026-12-15",
-"fails": 13,
-"first": [
-"live sibling smart-home-installation-bronx doesn't link back to /smart-home-installation-orange-county",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"live sibling smart-home-installation-hudson-valley doesn't link back to /smart-home-installation-orange-county",
-"live sibling smart-home-installation-long-island doesn't link back to /smart-home-installation-orange-county"
-],
-"kinds": [
-"live sibling smart-home-installation-bronx doesn't link back to /smart-home-installation-orange-coun",
-"live sibling smart-home-installation-hudson-valley doesn't link back to /smart-home-installation-ora",
-"live sibling smart-home-installation-long-island doesn't link back to /smart-home-installation-orang",
-"live sibling smart-home-installation-manhattan doesn't link back to /smart-home-installation-orange-",
-"live sibling smart-home-installation-nassau-county doesn't link back to /smart-home-installation-ora",
-"live sibling smart-home-installation-nyc doesn't link back to /smart-home-installation-orange-county",
-"live sibling smart-home-installation-queens doesn't link back to /smart-home-installation-orange-cou",
-"live sibling smart-home-installation-rockland-county doesn't link back to /smart-home-installation-o",
-"live sibling smart-home-installation-suffolk-county doesn't link back to /smart-home-installation-or",
-"live sibling smart-home-installation-westchester-county doesn't link back to /smart-home-installatio",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"no cross-link to live sibling /smart-home-installation-putnam-county",
-"parent hub smart-home-installation-hudson-valley doesn't link down to /smart-home-installation-orang"
-]
+"checked": "2026-12-16",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "smart-home-installation-putnam-county": {
-"checked": "2026-12-15",
-"fails": 13,
-"first": [
-"live sibling smart-home-installation-bronx doesn't link back to /smart-home-installation-putnam-county",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"live sibling smart-home-installation-hudson-valley doesn't link back to /smart-home-installation-putnam-county",
-"live sibling smart-home-installation-long-island doesn't link back to /smart-home-installation-putnam-county"
-],
-"kinds": [
-"live sibling smart-home-installation-bronx doesn't link back to /smart-home-installation-putnam-coun",
-"live sibling smart-home-installation-hudson-valley doesn't link back to /smart-home-installation-put",
-"live sibling smart-home-installation-long-island doesn't link back to /smart-home-installation-putna",
-"live sibling smart-home-installation-manhattan doesn't link back to /smart-home-installation-putnam-",
-"live sibling smart-home-installation-nassau-county doesn't link back to /smart-home-installation-put",
-"live sibling smart-home-installation-nyc doesn't link back to /smart-home-installation-putnam-county",
-"live sibling smart-home-installation-orange-county doesn't link back to /smart-home-installation-put",
-"live sibling smart-home-installation-queens doesn't link back to /smart-home-installation-putnam-cou",
-"live sibling smart-home-installation-rockland-county doesn't link back to /smart-home-installation-p",
-"live sibling smart-home-installation-suffolk-county doesn't link back to /smart-home-installation-pu",
-"live sibling smart-home-installation-westchester-county doesn't link back to /smart-home-installatio",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"parent hub smart-home-installation-hudson-valley doesn't link down to /smart-home-installation-putna"
-]
+"checked": "2026-12-16",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "smart-home-installation-queens": {
-"checked": "2026-12-15",
-"fails": 13,
-"first": [
-"live sibling smart-home-installation-bronx doesn't link back to /smart-home-installation-queens",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"live sibling smart-home-installation-hudson-valley doesn't link back to /smart-home-installation-queens",
-"live sibling smart-home-installation-long-island doesn't link back to /smart-home-installation-queens"
-],
-"kinds": [
-"live sibling smart-home-installation-bronx doesn't link back to /smart-home-installation-queens",
-"live sibling smart-home-installation-hudson-valley doesn't link back to /smart-home-installation-que",
-"live sibling smart-home-installation-long-island doesn't link back to /smart-home-installation-queen",
-"live sibling smart-home-installation-manhattan doesn't link back to /smart-home-installation-queens",
-"live sibling smart-home-installation-nassau-county doesn't link back to /smart-home-installation-que",
-"live sibling smart-home-installation-nyc doesn't link back to /smart-home-installation-queens",
-"live sibling smart-home-installation-suffolk-county doesn't link back to /smart-home-installation-qu",
-"live sibling smart-home-installation-westchester-county doesn't link back to /smart-home-installatio",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"no cross-link to live sibling /smart-home-installation-orange-county",
-"no cross-link to live sibling /smart-home-installation-putnam-county",
-"no cross-link to live sibling /smart-home-installation-rockland-county",
-"parent hub smart-home-installation-nyc doesn't link down to /smart-home-installation-queens"
-]
+"checked": "2026-12-16",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "smart-home-installation-rockland-county": {
-"checked": "2026-12-15",
-"fails": 13,
-"first": [
-"live sibling smart-home-installation-bronx doesn't link back to /smart-home-installation-rockland-county",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"live sibling smart-home-installation-hudson-valley doesn't link back to /smart-home-installation-rockland-county",
-"live sibling smart-home-installation-long-island doesn't link back to /smart-home-installation-rockland-county"
-],
-"kinds": [
-"live sibling smart-home-installation-bronx doesn't link back to /smart-home-installation-rockland-co",
-"live sibling smart-home-installation-hudson-valley doesn't link back to /smart-home-installation-roc",
-"live sibling smart-home-installation-long-island doesn't link back to /smart-home-installation-rockl",
-"live sibling smart-home-installation-manhattan doesn't link back to /smart-home-installation-rocklan",
-"live sibling smart-home-installation-nassau-county doesn't link back to /smart-home-installation-roc",
-"live sibling smart-home-installation-nyc doesn't link back to /smart-home-installation-rockland-coun",
-"live sibling smart-home-installation-queens doesn't link back to /smart-home-installation-rockland-c",
-"live sibling smart-home-installation-suffolk-county doesn't link back to /smart-home-installation-ro",
-"live sibling smart-home-installation-westchester-county doesn't link back to /smart-home-installatio",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"no cross-link to live sibling /smart-home-installation-orange-county",
-"no cross-link to live sibling /smart-home-installation-putnam-county",
-"parent hub smart-home-installation-hudson-valley doesn't link down to /smart-home-installation-rockl"
-]
+"checked": "2026-12-16",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "smart-home-installation-staten-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-suffolk-county": {
-"checked": "2026-12-15",
-"fails": 7,
-"first": [
-"no cross-link to live sibling /smart-home-installation-bronx",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"no cross-link to live sibling /smart-home-installation-manhattan",
-"no cross-link to live sibling /smart-home-installation-orange-county"
-],
-"kinds": [
-"no cross-link to live sibling /smart-home-installation-bronx",
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"no cross-link to live sibling /smart-home-installation-manhattan",
-"no cross-link to live sibling /smart-home-installation-orange-county",
-"no cross-link to live sibling /smart-home-installation-putnam-county",
-"no cross-link to live sibling /smart-home-installation-queens",
-"no cross-link to live sibling /smart-home-installation-rockland-county"
-]
+"checked": "2026-12-16",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "smart-home-installation-sullivan-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-ulster-county": {
-"checked": "2026-12-15",
-"fails": 1,
-"first": [
-"no cross-link to live sibling /smart-home-installation-brooklyn"
-],
-"kinds": [
-"no cross-link to live sibling /smart-home-installation-brooklyn"
-]
+"checked": "2026-12-16",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "smart-home-installation-westchester-county": {
-"checked": "2026-12-15",
-"fails": 5,
-"first": [
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"no cross-link to live sibling /smart-home-installation-orange-county",
-"no cross-link to live sibling /smart-home-installation-putnam-county",
-"no cross-link to live sibling /smart-home-installation-queens"
-],
-"kinds": [
-"no cross-link to live sibling /smart-home-installation-brooklyn",
-"no cross-link to live sibling /smart-home-installation-orange-county",
-"no cross-link to live sibling /smart-home-installation-putnam-county",
-"no cross-link to live sibling /smart-home-installation-queens",
-"no cross-link to live sibling /smart-home-installation-rockland-county"
-]
+"checked": "2026-12-16",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "smart-lock-installation-astoria-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151263,7 +151133,7 @@
 ]
 },
 "smart-lock-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151286,7 +151156,7 @@
 ]
 },
 "smart-lock-installation-bayside-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151310,7 +151180,7 @@
 ]
 },
 "smart-lock-installation-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151335,7 +151205,7 @@
 ]
 },
 "smart-lock-installation-bronx": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151360,7 +151230,7 @@
 ]
 },
 "smart-lock-installation-brooklyn": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151385,7 +151255,7 @@
 ]
 },
 "smart-lock-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151409,7 +151279,7 @@
 ]
 },
 "smart-lock-installation-chelsea-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151432,7 +151302,7 @@
 ]
 },
 "smart-lock-installation-dutchess-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151457,7 +151327,7 @@
 ]
 },
 "smart-lock-installation-flushing-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151481,7 +151351,7 @@
 ]
 },
 "smart-lock-installation-forest-hills-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151505,7 +151375,7 @@
 ]
 },
 "smart-lock-installation-great-kills-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151529,7 +151399,7 @@
 ]
 },
 "smart-lock-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151553,7 +151423,7 @@
 ]
 },
 "smart-lock-installation-harlem-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151577,7 +151447,7 @@
 ]
 },
 "smart-lock-installation-hudson-valley": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151603,7 +151473,7 @@
 ]
 },
 "smart-lock-installation-jackson-heights-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151627,7 +151497,7 @@
 ]
 },
 "smart-lock-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151651,7 +151521,7 @@
 ]
 },
 "smart-lock-installation-long-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151677,7 +151547,7 @@
 ]
 },
 "smart-lock-installation-long-island-city-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151701,7 +151571,7 @@
 ]
 },
 "smart-lock-installation-manhattan": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151726,7 +151596,7 @@
 ]
 },
 "smart-lock-installation-morris-park-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151750,7 +151620,7 @@
 ]
 },
 "smart-lock-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151774,7 +151644,7 @@
 ]
 },
 "smart-lock-installation-nassau-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151799,7 +151669,7 @@
 ]
 },
 "smart-lock-installation-new-dorp-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151823,7 +151693,7 @@
 ]
 },
 "smart-lock-installation-nyc": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151849,7 +151719,7 @@
 ]
 },
 "smart-lock-installation-orange-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151874,7 +151744,7 @@
 ]
 },
 "smart-lock-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151898,7 +151768,7 @@
 ]
 },
 "smart-lock-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151922,7 +151792,7 @@
 ]
 },
 "smart-lock-installation-putnam-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151947,7 +151817,7 @@
 ]
 },
 "smart-lock-installation-queens": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151972,7 +151842,7 @@
 ]
 },
 "smart-lock-installation-riverdale-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151997,7 +151867,7 @@
 ]
 },
 "smart-lock-installation-rockland-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152022,7 +151892,7 @@
 ]
 },
 "smart-lock-installation-st-george-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152046,7 +151916,7 @@
 ]
 },
 "smart-lock-installation-staten-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152071,7 +151941,7 @@
 ]
 },
 "smart-lock-installation-suffolk-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152096,7 +151966,7 @@
 ]
 },
 "smart-lock-installation-throgs-neck-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 8,
 "first": [
 "meta description is 192 chars (required 150-160)",
@@ -152116,7 +151986,7 @@
 ]
 },
 "smart-lock-installation-todt-hill-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152140,7 +152010,7 @@
 ]
 },
 "smart-lock-installation-tottenville-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152163,7 +152033,7 @@
 ]
 },
 "smart-lock-installation-tribeca-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152187,7 +152057,7 @@
 ]
 },
 "smart-lock-installation-ulster-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152212,7 +152082,7 @@
 ]
 },
 "smart-lock-installation-upper-east-side-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152237,7 +152107,7 @@
 ]
 },
 "smart-lock-installation-upper-west-side-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152262,7 +152132,7 @@
 ]
 },
 "smart-lock-installation-washington-heights-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152287,7 +152157,7 @@
 ]
 },
 "smart-lock-installation-west-brighton-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152310,7 +152180,7 @@
 ]
 },
 "smart-lock-installation-westchester-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152335,7 +152205,7 @@
 ]
 },
 "smart-lock-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152359,7 +152229,7 @@
 ]
 },
 "smart-pss-support-setup-bronx": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152384,7 +152254,7 @@
 ]
 },
 "smart-pss-support-setup-brooklyn": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 168,
 "first": [
 "rendered word count 5,252 (required 12,000-25,000)",
@@ -152468,7 +152338,7 @@
 ]
 },
 "smart-pss-support-setup-dutchess-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 168,
 "first": [
 "rendered word count 5,289 (required 12,000-25,000)",
@@ -152552,7 +152422,7 @@
 ]
 },
 "smart-pss-support-setup-hudson-valley": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 158,
 "first": [
 "rendered word count 5,269 (required 12,000-25,000)",
@@ -152626,7 +152496,7 @@
 ]
 },
 "smart-pss-support-setup-long-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 164,
 "first": [
 "rendered word count 5,247 (required 12,000-25,000)",
@@ -152706,7 +152576,7 @@
 ]
 },
 "smart-pss-support-setup-manhattan": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -152730,7 +152600,7 @@
 ]
 },
 "smart-pss-support-setup-nassau-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 168,
 "first": [
 "rendered word count 5,290 (required 12,000-25,000)",
@@ -152814,7 +152684,7 @@
 ]
 },
 "smart-pss-support-setup-nyc": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 161,
 "first": [
 "rendered word count 5,210 (required 12,000-25,000)",
@@ -152891,7 +152761,7 @@
 ]
 },
 "smart-pss-support-setup-orange-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 168,
 "first": [
 "rendered word count 5,281 (required 12,000-25,000)",
@@ -152975,7 +152845,7 @@
 ]
 },
 "smart-pss-support-setup-putnam-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 168,
 "first": [
 "rendered word count 5,267 (required 12,000-25,000)",
@@ -153059,7 +152929,7 @@
 ]
 },
 "smart-pss-support-setup-queens": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 168,
 "first": [
 "rendered word count 5,266 (required 12,000-25,000)",
@@ -153143,7 +153013,7 @@
 ]
 },
 "smart-pss-support-setup-rockland-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 168,
 "first": [
 "rendered word count 5,263 (required 12,000-25,000)",
@@ -153227,7 +153097,7 @@
 ]
 },
 "smart-pss-support-setup-staten-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 168,
 "first": [
 "rendered word count 5,289 (required 12,000-25,000)",
@@ -153311,7 +153181,7 @@
 ]
 },
 "smart-pss-support-setup-suffolk-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 168,
 "first": [
 "rendered word count 5,290 (required 12,000-25,000)",
@@ -153395,7 +153265,7 @@
 ]
 },
 "smart-pss-support-setup-ulster-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -153419,7 +153289,7 @@
 ]
 },
 "smart-pss-support-setup-westchester-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 168,
 "first": [
 "rendered word count 5,296 (required 12,000-25,000)",
@@ -153503,7 +153373,7 @@
 ]
 },
 "solar-surveillance-trailer-bronx": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 45,
 "first": [
 "rendered word count 10,066 (required 12,000-25,000)",
@@ -153550,7 +153420,7 @@
 ]
 },
 "solar-surveillance-trailer-brooklyn": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 44,
 "first": [
 "rendered word count 9,526 (required 12,000-25,000)",
@@ -153596,7 +153466,7 @@
 ]
 },
 "solar-surveillance-trailer-dutchess-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 74,
 "first": [
 "rendered word count 7,975 (required 12,000-25,000)",
@@ -153647,7 +153517,7 @@
 ]
 },
 "solar-surveillance-trailer-hudson-valley": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 36,
 "first": [
 "rendered word count 9,403 (required 12,000-25,000)",
@@ -153695,7 +153565,7 @@
 ]
 },
 "solar-surveillance-trailer-long-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 57,
 "first": [
 "rendered word count 9,686 (required 12,000-25,000)",
@@ -153752,7 +153622,7 @@
 ]
 },
 "solar-surveillance-trailer-manhattan": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 61,
 "first": [
 "rendered word count 11,517 (required 12,000-25,000)",
@@ -153804,7 +153674,7 @@
 ]
 },
 "solar-surveillance-trailer-nassau-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 66,
 "first": [
 "rendered word count 10,802 (required 12,000-25,000)",
@@ -153860,7 +153730,7 @@
 ]
 },
 "solar-surveillance-trailer-nyc": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 58,
 "first": [
 "rendered word count 8,392 (required 12,000-25,000)",
@@ -153909,7 +153779,7 @@
 ]
 },
 "solar-surveillance-trailer-orange-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 49,
 "first": [
 "rendered word count 10,828 (required 12,000-25,000)",
@@ -153960,7 +153830,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-bronx": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 128,
 "first": [
 "rendered word count 1,234 (required 12,000-25,000)",
@@ -154051,7 +153921,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-brooklyn": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 129,
 "first": [
 "rendered word count 1,220 (required 12,000-25,000)",
@@ -154141,7 +154011,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-dutchess-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 133,
 "first": [
 "rendered word count 1,291 (required 12,000-25,000)",
@@ -154236,7 +154106,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-hudson-valley": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 57,
 "first": [
 "rendered word count 430 (required 12,000-25,000)",
@@ -154303,7 +154173,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-long-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 61,
 "first": [
 "rendered word count 325 (required 12,000-25,000)",
@@ -154374,7 +154244,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-manhattan": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 134,
 "first": [
 "rendered word count 1,256 (required 12,000-25,000)",
@@ -154468,7 +154338,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-nassau-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 134,
 "first": [
 "rendered word count 1,259 (required 12,000-25,000)",
@@ -154562,7 +154432,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-nyc": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 58,
 "first": [
 "rendered word count 360 (required 12,000-25,000)",
@@ -154630,7 +154500,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-orange-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 134,
 "first": [
 "rendered word count 1,244 (required 12,000-25,000)",
@@ -154724,7 +154594,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-putnam-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 130,
 "first": [
 "rendered word count 1,165 (required 12,000-25,000)",
@@ -154817,7 +154687,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-queens": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 131,
 "first": [
 "rendered word count 1,219 (required 12,000-25,000)",
@@ -154910,7 +154780,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-rockland-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 134,
 "first": [
 "rendered word count 1,255 (required 12,000-25,000)",
@@ -155004,7 +154874,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-staten-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 132,
 "first": [
 "rendered word count 1,269 (required 12,000-25,000)",
@@ -155097,7 +154967,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-suffolk-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 134,
 "first": [
 "rendered word count 1,267 (required 12,000-25,000)",
@@ -155191,7 +155061,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-ulster-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 133,
 "first": [
 "rendered word count 1,379 (required 12,000-25,000)",
@@ -155286,7 +155156,7 @@
 ]
 },
 "solar-surveillance-trailer-pricing-westchester-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 130,
 "first": [
 "rendered word count 1,248 (required 12,000-25,000)",
@@ -155377,7 +155247,7 @@
 ]
 },
 "solar-surveillance-trailer-putnam-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 87,
 "first": [
 "rendered word count 8,047 (required 12,000-25,000)",
@@ -155442,7 +155312,7 @@
 ]
 },
 "solar-surveillance-trailer-queens": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 61,
 "first": [
 "rendered word count 9,822 (required 12,000-25,000)",
@@ -155493,7 +155363,7 @@
 ]
 },
 "solar-surveillance-trailer-rockland-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 51,
 "first": [
 "rendered word count 10,527 (required 12,000-25,000)",
@@ -155546,7 +155416,7 @@
 ]
 },
 "solar-surveillance-trailer-staten-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 51,
 "first": [
 "rendered word count 11,007 (required 12,000-25,000)",
@@ -155599,7 +155469,7 @@
 ]
 },
 "solar-surveillance-trailer-suffolk-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 71,
 "first": [
 "rendered word count 10,994 (required 12,000-25,000)",
@@ -155659,7 +155529,7 @@
 ]
 },
 "solar-surveillance-trailer-ulster-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 72,
 "first": [
 "rendered word count 8,067 (required 12,000-25,000)",
@@ -155710,7 +155580,7 @@
 ]
 },
 "solar-surveillance-trailer-westchester-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 51,
 "first": [
 "rendered word count 10,677 (required 12,000-25,000)",
@@ -155762,7 +155632,7 @@
 ]
 },
 "sonos-installation-astoria-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155785,7 +155655,7 @@
 ]
 },
 "sonos-installation-battery-park-city-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155809,7 +155679,7 @@
 ]
 },
 "sonos-installation-bayside-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 30,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155851,7 +155721,7 @@
 ]
 },
 "sonos-installation-bronx": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155875,7 +155745,7 @@
 ]
 },
 "sonos-installation-brooklyn": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155899,7 +155769,7 @@
 ]
 },
 "sonos-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155923,7 +155793,7 @@
 ]
 },
 "sonos-installation-chelsea-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 29,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155964,7 +155834,7 @@
 ]
 },
 "sonos-installation-city-island-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -155989,7 +155859,7 @@
 ]
 },
 "sonos-installation-cobble-hill-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156014,7 +155884,7 @@
 ]
 },
 "sonos-installation-country-club-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156039,7 +155909,7 @@
 ]
 },
 "sonos-installation-ditmas-park-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156064,7 +155934,7 @@
 ]
 },
 "sonos-installation-douglaston-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156087,7 +155957,7 @@
 ]
 },
 "sonos-installation-dutchess-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156112,7 +155982,7 @@
 ]
 },
 "sonos-installation-forest-hills-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156135,7 +156005,7 @@
 ]
 },
 "sonos-installation-fort-greene-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156177,7 +156047,7 @@
 ]
 },
 "sonos-installation-great-kills-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156202,7 +156072,7 @@
 ]
 },
 "sonos-installation-greenwich-village-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156226,7 +156096,7 @@
 ]
 },
 "sonos-installation-grymes-hill-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156251,7 +156121,7 @@
 ]
 },
 "sonos-installation-hudson-valley": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156276,7 +156146,7 @@
 ]
 },
 "sonos-installation-jackson-heights-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 31,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156319,7 +156189,7 @@
 ]
 },
 "sonos-installation-long-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156344,7 +156214,7 @@
 ]
 },
 "sonos-installation-long-island-city-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156367,7 +156237,7 @@
 ]
 },
 "sonos-installation-manhattan": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "meta description is 145 chars (required 150-160)",
@@ -156392,7 +156262,7 @@
 ]
 },
 "sonos-installation-morris-park-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 9,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Sonos installation in Morris Park starts with a question most installers never ask: what kind of internet does'",
@@ -156413,7 +156283,7 @@
 ]
 },
 "sonos-installation-nassau-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156438,7 +156308,7 @@
 ]
 },
 "sonos-installation-nyc": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156464,7 +156334,7 @@
 ]
 },
 "sonos-installation-orange-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156488,7 +156358,7 @@
 ]
 },
 "sonos-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156512,7 +156382,7 @@
 ]
 },
 "sonos-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 29,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156553,7 +156423,7 @@
 ]
 },
 "sonos-installation-putnam-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156577,7 +156447,7 @@
 ]
 },
 "sonos-installation-queens": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156602,7 +156472,7 @@
 ]
 },
 "sonos-installation-riverdale-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156627,7 +156497,7 @@
 ]
 },
 "sonos-installation-rockland-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156651,7 +156521,7 @@
 ]
 },
 "sonos-installation-st-george-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156677,7 +156547,7 @@
 ]
 },
 "sonos-installation-staten-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156702,7 +156572,7 @@
 ]
 },
 "sonos-installation-suffolk-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156726,7 +156596,7 @@
 ]
 },
 "sonos-installation-throgs-neck-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156751,7 +156621,7 @@
 ]
 },
 "sonos-installation-todt-hill-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156776,7 +156646,7 @@
 ]
 },
 "sonos-installation-tottenville-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 32,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156819,7 +156689,7 @@
 ]
 },
 "sonos-installation-tribeca-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156843,7 +156713,7 @@
 ]
 },
 "sonos-installation-ulster-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156867,7 +156737,7 @@
 ]
 },
 "sonos-installation-upper-east-side-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156892,7 +156762,7 @@
 ]
 },
 "sonos-installation-upper-west-side-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156917,7 +156787,7 @@
 ]
 },
 "sonos-installation-west-brighton-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Sonos installation in West Brighton, Staten Island usually starts at the router, not the speaker.'",
@@ -156939,7 +156809,7 @@
 ]
 },
 "sonos-installation-westchester-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156963,7 +156833,7 @@
 ]
 },
 "sonos-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -156988,7 +156858,7 @@
 ]
 },
 "soundbar-installation-astoria-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157013,7 +156883,7 @@
 ]
 },
 "soundbar-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157037,7 +156907,7 @@
 ]
 },
 "soundbar-installation-bayside-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157061,7 +156931,7 @@
 ]
 },
 "soundbar-installation-bronx": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157085,7 +156955,7 @@
 ]
 },
 "soundbar-installation-brooklyn": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157110,7 +156980,7 @@
 ]
 },
 "soundbar-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157134,7 +157004,7 @@
 ]
 },
 "soundbar-installation-chelsea-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "meta description is 142 chars (required 150-160)",
@@ -157161,7 +157031,7 @@
 ]
 },
 "soundbar-installation-dumbo-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157185,7 +157055,7 @@
 ]
 },
 "soundbar-installation-dutchess-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157210,7 +157080,7 @@
 ]
 },
 "soundbar-installation-flushing-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157234,7 +157104,7 @@
 ]
 },
 "soundbar-installation-forest-hills-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157258,7 +157128,7 @@
 ]
 },
 "soundbar-installation-great-kills-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157282,7 +157152,7 @@
 ]
 },
 "soundbar-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157307,7 +157177,7 @@
 ]
 },
 "soundbar-installation-greenwich-village-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "meta description is 143 chars (required 150-160)",
@@ -157333,7 +157203,7 @@
 ]
 },
 "soundbar-installation-harlem-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "meta description is 132 chars (required 150-160)",
@@ -157359,7 +157229,7 @@
 ]
 },
 "soundbar-installation-hudson-valley": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157384,7 +157254,7 @@
 ]
 },
 "soundbar-installation-jackson-heights-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157408,7 +157278,7 @@
 ]
 },
 "soundbar-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157433,7 +157303,7 @@
 ]
 },
 "soundbar-installation-long-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157459,7 +157329,7 @@
 ]
 },
 "soundbar-installation-long-island-city-queens-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157484,7 +157354,7 @@
 ]
 },
 "soundbar-installation-manhattan": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "meta description is 136 chars (required 150-160)",
@@ -157510,7 +157380,7 @@
 ]
 },
 "soundbar-installation-morris-park-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157535,7 +157405,7 @@
 ]
 },
 "soundbar-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157561,7 +157431,7 @@
 ]
 },
 "soundbar-installation-nassau-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157586,7 +157456,7 @@
 ]
 },
 "soundbar-installation-new-dorp-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157610,7 +157480,7 @@
 ]
 },
 "soundbar-installation-nyc": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157636,7 +157506,7 @@
 ]
 },
 "soundbar-installation-orange-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157660,7 +157530,7 @@
 ]
 },
 "soundbar-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157685,7 +157555,7 @@
 ]
 },
 "soundbar-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157710,7 +157580,7 @@
 ]
 },
 "soundbar-installation-putnam-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157735,7 +157605,7 @@
 ]
 },
 "soundbar-installation-queens": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157760,7 +157630,7 @@
 ]
 },
 "soundbar-installation-riverdale-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157785,7 +157655,7 @@
 ]
 },
 "soundbar-installation-rockland-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157810,7 +157680,7 @@
 ]
 },
 "soundbar-installation-st-george-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157835,7 +157705,7 @@
 ]
 },
 "soundbar-installation-staten-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157860,7 +157730,7 @@
 ]
 },
 "soundbar-installation-suffolk-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157886,7 +157756,7 @@
 ]
 },
 "soundbar-installation-throgs-neck-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157911,7 +157781,7 @@
 ]
 },
 "soundbar-installation-todt-hill-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157936,7 +157806,7 @@
 ]
 },
 "soundbar-installation-tottenville-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -157960,7 +157830,7 @@
 ]
 },
 "soundbar-installation-tribeca-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "meta description is 131 chars (required 150-160)",
@@ -157986,7 +157856,7 @@
 ]
 },
 "soundbar-installation-ulster-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -158010,7 +157880,7 @@
 ]
 },
 "soundbar-installation-upper-east-side-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -158036,7 +157906,7 @@
 ]
 },
 "soundbar-installation-upper-west-side-manhattan-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "meta description is 132 chars (required 150-160)",
@@ -158062,7 +157932,7 @@
 ]
 },
 "soundbar-installation-west-brighton-staten-island-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -158087,7 +157957,7 @@
 ]
 },
 "soundbar-installation-westchester-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "meta description is 139 chars (required 150-160)",
@@ -158113,7 +157983,7 @@
 ]
 },
 "soundbar-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -158138,7 +158008,7 @@
 ]
 },
 "speco-camera-installation-prices-bronx": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 306,
 "first": [
 "rendered word count 4,282 (required 12,000-25,000)",
@@ -158206,7 +158076,7 @@
 ]
 },
 "speco-camera-installation-prices-brooklyn": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 306,
 "first": [
 "rendered word count 4,238 (required 12,000-25,000)",
@@ -158274,7 +158144,7 @@
 ]
 },
 "speco-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 311,
 "first": [
 "rendered word count 4,282 (required 12,000-25,000)",
@@ -158345,7 +158215,7 @@
 ]
 },
 "speco-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 296,
 "first": [
 "rendered word count 4,326 (required 12,000-25,000)",
@@ -158415,7 +158285,7 @@
 ]
 },
 "speco-camera-installation-prices-long-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 310,
 "first": [
 "rendered word count 4,282 (required 12,000-25,000)",
@@ -158485,7 +158355,7 @@
 ]
 },
 "speco-camera-installation-prices-manhattan": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 311,
 "first": [
 "rendered word count 4,244 (required 12,000-25,000)",
@@ -158556,7 +158426,7 @@
 ]
 },
 "speco-camera-installation-prices-nassau-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 311,
 "first": [
 "rendered word count 4,282 (required 12,000-25,000)",
@@ -158627,7 +158497,7 @@
 ]
 },
 "speco-camera-installation-prices-nyc": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 309,
 "first": [
 "rendered word count 4,238 (required 12,000-25,000)",
@@ -158696,7 +158566,7 @@
 ]
 },
 "speco-camera-installation-prices-orange-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 311,
 "first": [
 "rendered word count 4,282 (required 12,000-25,000)",
@@ -158767,7 +158637,7 @@
 ]
 },
 "speco-camera-installation-prices-putnam-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 311,
 "first": [
 "rendered word count 4,282 (required 12,000-25,000)",
@@ -158838,7 +158708,7 @@
 ]
 },
 "speco-camera-installation-prices-queens": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 311,
 "first": [
 "rendered word count 4,238 (required 12,000-25,000)",
@@ -158909,7 +158779,7 @@
 ]
 },
 "speco-camera-installation-prices-rockland-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 311,
 "first": [
 "rendered word count 4,282 (required 12,000-25,000)",
@@ -158980,7 +158850,7 @@
 ]
 },
 "speco-camera-installation-prices-staten-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 306,
 "first": [
 "rendered word count 4,282 (required 12,000-25,000)",
@@ -159048,7 +158918,7 @@
 ]
 },
 "speco-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 311,
 "first": [
 "rendered word count 4,282 (required 12,000-25,000)",
@@ -159119,7 +158989,7 @@
 ]
 },
 "speco-camera-installation-prices-ulster-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 311,
 "first": [
 "rendered word count 4,282 (required 12,000-25,000)",
@@ -159190,7 +159060,7 @@
 ]
 },
 "speco-camera-installation-prices-westchester-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 311,
 "first": [
 "rendered word count 4,282 (required 12,000-25,000)",
@@ -159261,7 +159131,7 @@
 ]
 },
 "structured-cabling-installation-allerton-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -159478,7 +159348,7 @@
 ]
 },
 "structured-cabling-installation-bath-beach-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 32,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -159504,7 +159374,7 @@
 ]
 },
 "structured-cabling-installation-bathgate-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 25,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -159531,7 +159401,7 @@
 ]
 },
 "structured-cabling-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -159556,7 +159426,7 @@
 ]
 },
 "structured-cabling-installation-baychester-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -159582,7 +159452,7 @@
 ]
 },
 "structured-cabling-installation-bedford-park-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -159799,7 +159669,7 @@
 ]
 },
 "structured-cabling-installation-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,967 (required 12,000-25,000)",
@@ -159917,7 +159787,7 @@
 ]
 },
 "structured-cabling-installation-belmont-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -159942,7 +159812,7 @@
 ]
 },
 "structured-cabling-installation-bensonhurst-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,866 (required 12,000-25,000)",
@@ -160060,7 +159930,7 @@
 ]
 },
 "structured-cabling-installation-bergen-beach-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,956 (required 12,000-25,000)",
@@ -160178,7 +160048,7 @@
 ]
 },
 "structured-cabling-installation-beverley-square-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,938 (required 12,000-25,000)",
@@ -160296,7 +160166,7 @@
 ]
 },
 "structured-cabling-installation-boerum-hill-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in Boerum Hill means getting a fast internet line from the front wall of a cel'",
@@ -160318,7 +160188,7 @@
 ]
 },
 "structured-cabling-installation-borough-park-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,960 (required 12,000-25,000)",
@@ -160436,7 +160306,7 @@
 ]
 },
 "structured-cabling-installation-brighton-beach-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: \"Structured cabling installation in Brighton Beach is mostly a question of where a building's network can safel\"",
@@ -160458,7 +160328,7 @@
 ]
 },
 "structured-cabling-installation-bronx": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2481,
 "first": [
 "rendered word count 5,638 (required 12,000-25,000)",
@@ -160621,7 +160491,7 @@
 ]
 },
 "structured-cabling-installation-bronx-river-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -160645,7 +160515,7 @@
 ]
 },
 "structured-cabling-installation-bronxdale-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -160862,7 +160732,7 @@
 ]
 },
 "structured-cabling-installation-bronxwood-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $675 from /structured-cabling-pricing-bronx: 'Structured cabling installation in Bronxwood means planned, tested Cat6, Cat6A or fiber runs from the point wh'",
@@ -160885,7 +160755,7 @@
 ]
 },
 "structured-cabling-installation-brooklyn": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2439,
 "first": [
 "rendered word count 6,129 (required 12,000-25,000)",
@@ -161048,7 +160918,7 @@
 ]
 },
 "structured-cabling-installation-brooklyn-chinatown-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,935 (required 12,000-25,000)",
@@ -161166,7 +161036,7 @@
 ]
 },
 "structured-cabling-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,975 (required 12,000-25,000)",
@@ -161284,7 +161154,7 @@
 ]
 },
 "structured-cabling-installation-brooklyn-navy-yard-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 120,
 "first": [
 "rendered word count 4,014 (required 12,000-25,000)",
@@ -161405,7 +161275,7 @@
 ]
 },
 "structured-cabling-installation-brownsville-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,880 (required 12,000-25,000)",
@@ -161523,7 +161393,7 @@
 ]
 },
 "structured-cabling-installation-bruckner-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $675 from /structured-cabling-pricing-bronx: 'Structured cabling installation in Bruckner means planning copper and fiber for a part of the Bronx that the B'",
@@ -161545,7 +161415,7 @@
 ]
 },
 "structured-cabling-installation-bushwick-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 116,
 "first": [
 "rendered word count 3,875 (required 12,000-25,000)",
@@ -161662,7 +161532,7 @@
 ]
 },
 "structured-cabling-installation-cadman-plaza-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 55,
 "first": [
 "rendered word count 3,599 (required 12,000-25,000)",
@@ -161729,7 +161599,7 @@
 ]
 },
 "structured-cabling-installation-canarsie-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 116,
 "first": [
 "rendered word count 3,873 (required 12,000-25,000)",
@@ -161846,7 +161716,7 @@
 ]
 },
 "structured-cabling-installation-carroll-gardens-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,975 (required 12,000-25,000)",
@@ -161964,7 +161834,7 @@
 ]
 },
 "structured-cabling-installation-castle-hill-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('structured cabling installation'): 'Castle Hill packs four very different cabling jobs into one corner of the southeast Bronx.'",
@@ -161987,7 +161857,7 @@
 ]
 },
 "structured-cabling-installation-city-island-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -162204,7 +162074,7 @@
 ]
 },
 "structured-cabling-installation-city-line-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,960 (required 12,000-25,000)",
@@ -162322,7 +162192,7 @@
 ]
 },
 "structured-cabling-installation-claremont-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 11,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('structured cabling installation'): 'Claremont runs from East 167th Street up to the Cross Bronx Expressway between the Grand Concourse and the Web'",
@@ -162345,7 +162215,7 @@
 ]
 },
 "structured-cabling-installation-clason-point-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -162562,7 +162432,7 @@
 ]
 },
 "structured-cabling-installation-clinton-hill-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,971 (required 12,000-25,000)",
@@ -162680,7 +162550,7 @@
 ]
 },
 "structured-cabling-installation-co-op-city-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -162897,7 +162767,7 @@
 ]
 },
 "structured-cabling-installation-cobble-hill-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,957 (required 12,000-25,000)",
@@ -163015,7 +162885,7 @@
 ]
 },
 "structured-cabling-installation-columbia-street-waterfront-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 111,
 "first": [
 "rendered word count 4,036 (required 12,000-25,000)",
@@ -163127,7 +162997,7 @@
 ]
 },
 "structured-cabling-installation-concourse-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -163153,7 +163023,7 @@
 ]
 },
 "structured-cabling-installation-coney-island-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 118,
 "first": [
 "rendered word count 3,926 (required 12,000-25,000)",
@@ -163272,7 +163142,7 @@
 ]
 },
 "structured-cabling-installation-country-club-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -163489,7 +163359,7 @@
 ]
 },
 "structured-cabling-installation-crotona-park-east-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -163516,7 +163386,7 @@
 ]
 },
 "structured-cabling-installation-crown-heights-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -163543,7 +163413,7 @@
 ]
 },
 "structured-cabling-installation-cypress-hills-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,953 (required 12,000-25,000)",
@@ -163661,7 +163531,7 @@
 ]
 },
 "structured-cabling-installation-ditmas-park-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,945 (required 12,000-25,000)",
@@ -163779,7 +163649,7 @@
 ]
 },
 "structured-cabling-installation-downtown-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,848 (required 12,000-25,000)",
@@ -163897,7 +163767,7 @@
 ]
 },
 "structured-cabling-installation-dumbo-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -163923,7 +163793,7 @@
 ]
 },
 "structured-cabling-installation-dutchess-county": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2464,
 "first": [
 "rendered word count 5,863 (required 12,000-25,000)",
@@ -164105,7 +163975,7 @@
 ]
 },
 "structured-cabling-installation-dyker-heights-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,977 (required 12,000-25,000)",
@@ -164223,7 +164093,7 @@
 ]
 },
 "structured-cabling-installation-east-flatbush-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -164249,7 +164119,7 @@
 ]
 },
 "structured-cabling-installation-east-new-york-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 4,043 (required 12,000-25,000)",
@@ -164367,7 +164237,7 @@
 ]
 },
 "structured-cabling-installation-east-tremont-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -164584,7 +164454,7 @@
 ]
 },
 "structured-cabling-installation-east-williamsburg-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -164610,7 +164480,7 @@
 ]
 },
 "structured-cabling-installation-eastchester-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -164827,7 +164697,7 @@
 ]
 },
 "structured-cabling-installation-edenwald-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -164853,7 +164723,7 @@
 ]
 },
 "structured-cabling-installation-edgewater-park-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -164880,7 +164750,7 @@
 ]
 },
 "structured-cabling-installation-fairmount-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -165097,7 +164967,7 @@
 ]
 },
 "structured-cabling-installation-fieldston-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -165123,7 +164993,7 @@
 ]
 },
 "structured-cabling-installation-fiske-terrace-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -165149,7 +165019,7 @@
 ]
 },
 "structured-cabling-installation-flatbush-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in Flatbush means carrying a fast connection from the point where it enters a '",
@@ -165171,7 +165041,7 @@
 ]
 },
 "structured-cabling-installation-flatlands-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,878 (required 12,000-25,000)",
@@ -165289,7 +165159,7 @@
 ]
 },
 "structured-cabling-installation-fordham-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -165506,7 +165376,7 @@
 ]
 },
 "structured-cabling-installation-fort-greene-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,979 (required 12,000-25,000)",
@@ -165624,7 +165494,7 @@
 ]
 },
 "structured-cabling-installation-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in Fort Hamilton means getting a fast line from where it lands, usually a cell'",
@@ -165646,7 +165516,7 @@
 ]
 },
 "structured-cabling-installation-foxhurst-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -165673,7 +165543,7 @@
 ]
 },
 "structured-cabling-installation-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,968 (required 12,000-25,000)",
@@ -165791,7 +165661,7 @@
 ]
 },
 "structured-cabling-installation-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,981 (required 12,000-25,000)",
@@ -165909,7 +165779,7 @@
 ]
 },
 "structured-cabling-installation-gowanus-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $585 from /structured-cabling-pricing-brooklyn: 'Structured cabling installation in Gowanus means getting a tested, labeled network from the point where your p'",
@@ -165931,7 +165801,7 @@
 ]
 },
 "structured-cabling-installation-gravesend-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,863 (required 12,000-25,000)",
@@ -166049,7 +165919,7 @@
 ]
 },
 "structured-cabling-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,877 (required 12,000-25,000)",
@@ -166167,7 +166037,7 @@
 ]
 },
 "structured-cabling-installation-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -166193,7 +166063,7 @@
 ]
 },
 "structured-cabling-installation-harding-park-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -166410,7 +166280,7 @@
 ]
 },
 "structured-cabling-installation-highbridge-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -166627,7 +166497,7 @@
 ]
 },
 "structured-cabling-installation-highland-park-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,960 (required 12,000-25,000)",
@@ -166745,7 +166615,7 @@
 ]
 },
 "structured-cabling-installation-homecrest-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,866 (required 12,000-25,000)",
@@ -166863,7 +166733,7 @@
 ]
 },
 "structured-cabling-installation-hudson-hill-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -167080,7 +166950,7 @@
 ]
 },
 "structured-cabling-installation-hudson-valley": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2451,
 "first": [
 "rendered word count 5,853 (required 12,000-25,000)",
@@ -167251,7 +167121,7 @@
 ]
 },
 "structured-cabling-installation-hunts-point-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -167468,7 +167338,7 @@
 ]
 },
 "structured-cabling-installation-indian-village-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -167494,7 +167364,7 @@
 ]
 },
 "structured-cabling-installation-jerome-park-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -167711,7 +167581,7 @@
 ]
 },
 "structured-cabling-installation-kensington-brooklyn-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 117,
 "first": [
 "rendered word count 3,868 (required 12,000-25,000)",
@@ -167829,7 +167699,7 @@
 ]
 },
 "structured-cabling-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -167856,7 +167726,7 @@
 ]
 },
 "structured-cabling-installation-kingsbridge-heights-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2536,
 "first": [
 "rendered word count 5,850 (required 12,000-25,000)",
@@ -168074,7 +167944,7 @@
 ]
 },
 "structured-cabling-installation-laconia-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2535,
 "first": [
 "rendered word count 5,842 (required 12,000-25,000)",
@@ -168291,7 +168161,7 @@
 ]
 },
 "structured-cabling-installation-locust-point-bronx-ny": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -168317,7 +168187,7 @@
 ]
 },
 "structured-cabling-installation-long-island": {
-"checked": "2026-12-15",
+"checked": "2026-12-16",
 "fails": 2460,
 "first": [
 "rendered word count 5,834 (required 12,000-25,000)",
