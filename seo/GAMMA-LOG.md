@@ -541,3 +541,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-17 | Intercom Installation Long Island NY | https://gamma.app/docs/cdixc3shlmu4y0f (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/intercom-installation-long-island-ny
 2026-12-17 | Security Camera Installation Mill Basin Brooklyn NY | https://gamma.app/docs/jq39yjk7q0dh51v (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-mill-basin-brooklyn-ny
 2026-12-17 | Door Buzzer Installation Brooklyn NY | https://gamma.app/docs/ge9gm5lsack0vm1 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-brooklyn-ny
+2026-12-17 | Ring vs Nest | https://gamma.app/docs/cztn9874dzcrun3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ring-vs-nest
+2026-12-17 | Network Installation Orange County | https://gamma.app/docs/kd0yjelh190n9r6 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-installation-orange-county
+2026-12-17 | Network Installation Putnam County | https://gamma.app/docs/v73h19bztbor9f9 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-installation-putnam-county
+2026-12-17 | Network Installation Queens | https://gamma.app/docs/trxgbg85nioyxim (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-installation-queens
+2026-12-17 | Network Installation Rockland County | https://gamma.app/docs/7a2yhb2zj9q5npv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-installation-rockland-county
