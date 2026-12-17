@@ -378,3 +378,5 @@ UTC time | cost | summary
 2026-12-17T07:49Z | $0.64 | (factory) resource pages: 2 built
 2026-12-17T07:59Z | $0.08 | (factory) how-to guides: 2 built
 2026-12-17T08:23Z | $0.49 | (factory) audit 300 pages (253/3327 pass so far), 0 queued for rebuild; Perplexity research: 4 passes ($0.06 so far); mag-lock-installation-dutchess-county $0.03; FAIL file size 267,771 B is within 2 KB of sibling security-camera-repair-east-new-york-brooklyn-ny (266,563 B) and shares 37% of its wording - clo
+2026-12-17T11:20Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-17T11:47Z | $0.51 | (factory) audit 300 pages (256/3328 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image alt: "Link once to the area's arlo-camera-installation-prices page NYC hub, NYC"; duplicate image alt: 'Ne
