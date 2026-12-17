@@ -39,3 +39,4 @@
 2026-12-16 (off-site task) | Google Sites 0, HubSpot 0; NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)
 2026-12-17 | Docs 6, Pinterest 0, writer $0.03; NOT done: structured-cabling-installation-staten-island: writer returned no JSON / tv-installation-dutchess-county: writer returned no JSON / pin Smart Home Installation Rockland County: PINTEREST_CREATE_BOARD failed: Invalid request data provided
 - String should have at most 50 characters on parameter `na / structured-cabling-installation-olinville-bronx-ny: writer returned no JSON
+2026-12-17 (off-site task) | Google Sites 0, HubSpot 0; NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)
