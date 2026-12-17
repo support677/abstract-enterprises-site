@@ -172,10 +172,12 @@
   "img": "intercom|akuvox|aiphone|butterflymx|doorbird",
   "keywords": "keywords/support/akuvox-vs-aiphone-vs-butterflymx-vs-doorbird-for-apartment-buildings.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-17",
+  "title": "Akuvox vs Aiphone vs ButterflyMX vs DoorBird: Apartment Buildings"
  },
  {
   "topic": "Package theft statistics and how to stop porch pirates",
@@ -559,10 +561,12 @@
   "img": "alarm|keypad|panel|2gig|sensor",
   "keywords": "keywords/support/how-much-does-alarm-monitoring-cost-in-nyc.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-17",
+  "title": "How Much Does Alarm Monitoring Cost in NYC? 2026 Prices"
  },
  {
   "kind": "support",
