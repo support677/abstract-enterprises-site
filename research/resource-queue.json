@@ -142,10 +142,12 @@
   "img": "intercom|buzzer|akuvox|doorbird",
   "keywords": "keywords/support/how-much-does-intercom-installation-cost-in-nyc.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-17",
+  "title": "How Much Does Intercom Installation Cost in NYC? (2026)"
  },
  {
   "kind": "support",
@@ -155,10 +157,12 @@
   "img": "intercom|buzzer|akuvox|doorbird",
   "keywords": "keywords/support/video-intercom-vs-audio-intercom-for-nyc-buildings.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-17",
+  "title": "Video Intercom vs Audio Intercom for NYC Buildings (2026)"
  },
  {
   "kind": "support",
