@@ -4213,3 +4213,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-long-island | QUEUED
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-long-island | QUEUED
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-hudson-valley | QUEUED
+2026-12-16 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-bronx | QUEUED
