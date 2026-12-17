@@ -33,7 +33,7 @@ LIVE | mag-lock-installation-orange-county | Mag Lock Installation | Orange | up
 LIVE | mag-lock-installation-putnam-county | Mag Lock Installation | Putnam | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | mag-lock-installation-dutchess-county | Mag Lock Installation | Dutchess | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | mag-lock-installation-ulster-county | Mag Lock Installation | Ulster | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-17T07:59Z factory | mag-lock-installation-sullivan-county | Mag Lock Installation | Sullivan | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | mag-lock-installation-sullivan-county | Mag Lock Installation | Sullivan | up /mag-lock-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 # Anwar Dec 12 2026: sent the smart home photos - build the smart home installation hubs, boroughs and counties next
 LIVE | smart-home-installation-nyc | Smart Home Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | smart-home-installation-long-island | Smart Home Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -653,7 +653,7 @@ LIVE | security-camera-repair-cypress-hills-brooklyn-ny | Security Camera Repair
 LIVE | security-camera-repair-ditmas-park-brooklyn-ny | Security Camera Repair | Ditmas Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-downtown-brooklyn-ny | Security Camera Repair | Downtown Brooklyn, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-dumbo-brooklyn-ny | Security Camera Repair | DUMBO, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-17T07:59Z factory REBUILD | security-camera-repair-dyker-heights-brooklyn-ny | Security Camera Repair | Dyker Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-dyker-heights-brooklyn-ny | Security Camera Repair | Dyker Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-east-flatbush-brooklyn-ny | Security Camera Repair | East Flatbush, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-east-new-york-brooklyn-ny | Security Camera Repair | East New York, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-east-williamsburg-brooklyn-ny | Security Camera Repair | East Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
