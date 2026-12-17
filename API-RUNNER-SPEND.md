@@ -372,3 +372,6 @@ UTC time | cost | summary
 2026-12-17T02:07Z | $0.60 | (factory) resource pages: 2 built
 2026-12-17T02:22Z | $0.07 | (factory) how-to guides: 2 built
 2026-12-17T02:49Z | $0.53 | (factory) audit 300 pages (252/3326 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 6 passes ($0.10 so far); mag-lock-installation-westchester-county $0.04; security-camera-repair-ditmas-park-brooklyn-ny $0.04; FAIL unbalanced <div>: 373 open vs 372 close; og:image must be the hero 
+2026-12-17T05:23Z | $0.73 | (factory) resource pages: 2 built
+2026-12-17T05:33Z | $0.07 | (factory) how-to guides: 2 built
+2026-12-17T06:02Z | $0.49 | (factory) audit 300 pages (253/3327 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); mag-lock-installation-rockland-county $0.03; FAIL file size 255,003 B is within 2 KB of sibling security-camera-repair-fort-hamilton-brooklyn-ny (256,708 B) and shares 33% of its wording - clo
