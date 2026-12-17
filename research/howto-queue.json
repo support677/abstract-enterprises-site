@@ -61,8 +61,9 @@
   "brand": "doorbird",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-17"
  },
  {
   "slug": "how-to-add-a-key-fob-to-a-doorbird-intercom",
@@ -70,8 +71,9 @@
   "brand": "doorbird",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "skip",
+  "added": "2026-12-17",
+  "reason": "writer skipped: Research is too thin to write this page. The available sources confirm that DoorBird intercoms with an RFID reader (for ; fewer than 3 verified steps; no direct answer; verify fail: Re"
  },
  {
   "slug": "how-to-turn-on-the-white-light-at-night-on-a-dahua-xvr-camera",
@@ -79,8 +81,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-17"
  },
  {
   "slug": "how-to-fix-a-doorbird-system-that-is-not-logging-on-and-is-not-working",
