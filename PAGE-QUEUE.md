@@ -22,7 +22,7 @@ LIVE | mag-lock-installation-long-island | Mag Lock Installation | Long Island h
 TODO | mag-lock-installation-hudson-valley | Mag Lock Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | mag-lock-installation-manhattan | Mag Lock Installation | Manhattan | up /mag-lock-installation-nyc | (929) 560-0737 | GBP Bronx
 LIVE | mag-lock-installation-brooklyn | Mag Lock Installation | Brooklyn | up /mag-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-16T20:12Z factory REBUILD | mag-lock-installation-queens | Mag Lock Installation | Queens | up /mag-lock-installation-nyc | (347) 434-6392 | GBP Bronx
+LIVE | mag-lock-installation-queens | Mag Lock Installation | Queens | up /mag-lock-installation-nyc | (347) 434-6392 | GBP Bronx
 BUILDING 2026-12-16T20:12Z factory REBUILD | mag-lock-installation-bronx | Mag Lock Installation | Bronx | up /mag-lock-installation-nyc | (646) 490-0629 | GBP Bronx
 LIVE | mag-lock-installation-staten-island | Mag Lock Installation | Staten Island | up /mag-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | mag-lock-installation-nassau-county | Mag Lock Installation | Nassau | up /mag-lock-installation-long-island | (516) 346-5778 | GBP Brooklyn
@@ -102,7 +102,7 @@ LIVE | vivint-camera-replacement-long-island | Vivint Camera Replacement | Long 
 LIVE | lorex-camera-repair-long-island | Lorex Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | night-owl-camera-repair-long-island | Night Owl Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | dvr-nvr-repair-long-island | DVR and NVR Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-16T20:12Z factory | arlo-camera-repair-long-island | Arlo Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | arlo-camera-repair-long-island | Arlo Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-16T20:12Z factory | eufy-camera-repair-long-island | eufy Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-16T20:12Z factory | reolink-camera-repair-long-island | Reolink Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | swann-camera-repair-long-island | Swann Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
