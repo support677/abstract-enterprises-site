@@ -142,3 +142,40 @@ Sources:
 - https://abstractcameranewyork.net/
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
 - https://securityicam.com/locations/queens-ny/
+
+## Long Island hub, Long Island — /dahua-camera-repair-long-island (factory research, 2026-12-17)
+
+- A Long Island security-camera repair provider advertises repair of Dahua cameras, DVRs, NVRs, and wiring across Nassau and Suffolk Counties. The page does not identify a specific “Long Island hub” neighborhood. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- A Long Island CCTV installer says it services existing systems, including Dahua, and offers camera repair, DVR upgrades, and NVR installation. — https://www.abstractenterprisessecuritysystems.com/cctv-installation-long-island
+- A Long Island provider advertises repair and troubleshooting for systems installed by other companies, without naming Dahua specifically. — https://www.callthecameraguy.com/
+- A Suffolk County installer lists Dahua among supported brands and says it assesses existing cameras and NVRs to determine whether repair, recorder upgrade, or replacement is appropriate. — https://www.islandavns.com/security-camera-installation-mastic
+- A Dahua support page describes service involving Smart PSS setup, adding recorders and cameras, network troubleshooting, and recorder repair. — https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-nassau-county
+- A regional repair page lists Dahua-specific work including ConfigTool password recovery, DMSS pairing, EZ-IP and TiOC reconfiguration, firmware downgrade, and ONVIF re-pairing. These are advertised service capabilities, not independently verified repair outcomes. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- A published repair-price page gives a broad range of $150–$2,500 for security-camera repairs and lists a Long Island pricing multiplier. It does not establish a Dahua-specific Long Island quote. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nyc
+- EMPTY — No verified Long Island hub-specific building types, entry or wiring conditions, HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit threads, relevant business blocks, Yelp reviews, or other local records were found in the available search results.
+- EMPTY — No Google People Also Ask, People Also Search For, related searches, Bing or DuckDuckGo question results, AnswerThePublic-style results, Quora questions, or other platform-specific questions were present in the available search results.
+
+### Questions people ask — Dahua Camera Repair in Long Island hub
+
+EMPTY — No actual search questions or platform results were available to record.
+
+### AI Overview — Dahua Camera Repair in Long Island hub
+
+EMPTY — No Google AI Overview was available in the search results, so no AI Overview claims or cited sources can be reported.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.callthecameraguy.com/
+- https://www.islandavns.com/security-camera-installation-mastic
+- https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nyc
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation
+- https://www.abstractenterprisessecuritysystems.com/repair
+- https://bostonhitech.com/dahua/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
