@@ -112,10 +112,12 @@
   "img": "intercom|buzzer",
   "keywords": "keywords/support/why-is-my-apartment-buzzer-not-working.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-17",
+  "title": "Why Is My Apartment Buzzer Not Working? Causes, Fixes, NYC Rules"
  },
  {
   "kind": "support",
@@ -125,10 +127,12 @@
   "img": "intercom|buzzer",
   "keywords": "keywords/support/who-fixes-the-building-intercom-landlord-or-tenant-in-nyc.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-17",
+  "title": "Who Fixes the Building Intercom: Landlord or Tenant in NYC?"
  },
  {
   "kind": "support",
