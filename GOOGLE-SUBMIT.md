@@ -181,6 +181,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-16 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 10 requested, 8 indexed (repair hubs eufy-camera-repair-nyc, reolink-camera-repair-nyc, swann-camera-repair-nyc, simplisafe-camera-replacement-nyc, dahua-camera-repair-nyc went live and were already "URL is on Google"; school-security-camera-installation ulster-county/westchester-county; security-camera-maintenance-nassau-county), 0 failed, 2593 queued. 10 WAITING repair hubs now return 200; the 5 Long Island hubs (adt, vivint, lorex, night-owl, dvr-nvr) were "URL is unknown to Google" and were requested first; the other 21 still return 404 and stay WAITING. Then school-security-camera-installation-rockland-county and security-camera-maintenance hudson-valley/long-island/manhattan/staten-island (Crawled - currently not indexed). Started 14:53 UTC; adt long island may have been submitted twice (a stray Enter hit Request again), and dvr-nvr long island got one "Oops! Something went wrong" before succeeding. "Quota Exceeded" on the 11th request (security-camera-maintenance-suffolk-county, Crawled - currently not indexed), which stays QUEUED; next run starts there.
 2026-12-15 evening (scheduled, 01:56-02:00 UTC Dec 16, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2584 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-16T01:56:04Z, 3385 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1878 unique QUEUED URLs in 4 batches of up to 500: all 200. Inspected school-security-camera-installation-rockland-county (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance (rolling 24-hour window from about 15:00 UTC). Queue unchanged; next run starts at school-security-camera-installation-rockland-county.
 2026-12-16 evening (scheduled, 01:51-01:56 UTC Dec 17, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2615 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-17T01:51:22Z, 3417 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1883 unique QUEUED URLs in 4 batches of up to 500: all 200. 2 more WAITING repair hubs now return 200 (eufy-camera-repair-long-island, reolink-camera-repair-long-island); the other 19 still return 404. Inspected eufy-camera-repair-long-island (URL is not on Google; Discovered - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 10 requests this morning used the daily allowance (rolling 24-hour window from about 14:53 UTC). Queue unchanged; next run starts at eufy-camera-repair-long-island and reolink-camera-repair-long-island, then security-camera-maintenance-suffolk-county.
+2026-12-17 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 15 indexed, 0 failed, 2602 queued. 4 more WAITING repair hubs return 200: eufy/reolink/swann-camera-repair-long-island were already "URL is on Google"; simplisafe-camera-replacement-long-island (URL is unknown to Google) was requested first; the other 17 still return 404 and stay WAITING. Then requested security-camera-maintenance-suffolk-county and security-camera-repair-prices bronx/brooklyn/dutchess-county/hudson-valley/long-island/nassau-county/queens/suffolk-county/ulster-county (Crawled - currently not indexed). Already on Google: security-camera-maintenance-ulster-county; security-camera-repair-prices manhattan/nyc/orange-county/putnam-county/rockland-county/staten-island/westchester-county; smart-pss-support-setup brooklyn/dutchess-county/hudson-valley/long-island. "Quota Exceeded" on the 12th request (smart-pss-support-setup-nassau-county, Crawled - currently not indexed), which stays QUEUED; next run starts there.
+
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-12-09 (Anwar: "Yes" to requesting the new repair hubs first): REPAIR-INTENT HUBS GO FIRST - above every other line in this file, CCTV block included. These 42 hub pages are queued in PAGE-QUEUE.md (built by the Render factory). Lines start as WAITING: the Request-indexing run skips a WAITING line until its URL returns 200 (page is LIVE), then treats it as QUEUED and requests it before anything else. Only request a URL that returns 200. Borough/county pages of these silos go to the normal main queue. -->
@@ -207,10 +209,10 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-long-island | REQUESTED 2026-12-16
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-long-island | REQUESTED 2026-12-16
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-long-island | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-long-island | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-long-island | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-long-island | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-long-island | INDEXED 2026-12-17
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-long-island | INDEXED 2026-12-17
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-long-island | INDEXED 2026-12-17
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-long-island | REQUESTED 2026-12-17
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-long-island | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-long-island | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-hudson-valley | INDEXED 2026-12-10
@@ -1561,28 +1563,28 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-manhattan | REQUESTED 2026-12-16
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-nassau-county | INDEXED 2026-12-16
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-staten-island | REQUESTED 2026-12-16
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-manhattan | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-long-island | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-suffolk-county | REQUESTED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-ulster-county | INDEXED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-bronx | REQUESTED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-brooklyn | REQUESTED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-dutchess-county | REQUESTED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-hudson-valley | REQUESTED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-long-island | REQUESTED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-manhattan | INDEXED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nassau-county | REQUESTED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nyc | INDEXED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-orange-county | INDEXED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-putnam-county | INDEXED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens | REQUESTED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-rockland-county | INDEXED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-staten-island | INDEXED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-suffolk-county | REQUESTED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-ulster-county | REQUESTED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-westchester-county | INDEXED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-brooklyn | INDEXED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-dutchess-county | INDEXED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-hudson-valley | INDEXED 2026-12-17
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-long-island | INDEXED 2026-12-17
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-nassau-county | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-nyc | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-orange-county | QUEUED
@@ -4210,11 +4212,11 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-manhattan | QUEUED
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-clinton-hill-brooklyn-ny | QUEUED
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-queens | QUEUED
-2026-12-16 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-long-island | QUEUED
-2026-12-16 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-long-island | QUEUED
+2026-12-16 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-long-island | INDEXED 2026-12-17
+2026-12-16 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-long-island | INDEXED 2026-12-17
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-hudson-valley | QUEUED
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-bronx | QUEUED
-2026-12-16 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-long-island | QUEUED
+2026-12-16 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-long-island | INDEXED 2026-12-17
 2026-12-16 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-nyc | QUEUED
 2026-12-17 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-westchester-county | QUEUED
 2026-12-17 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-ditmas-park-brooklyn-ny | QUEUED
@@ -4225,4 +4227,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-17 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-orange-county | QUEUED
 2026-12-17 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-dutchess-county | QUEUED
 2026-12-17 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-sullivan-county | QUEUED
-2026-12-17 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-long-island | QUEUED
+2026-12-17 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-long-island | REQUESTED 2026-12-17
