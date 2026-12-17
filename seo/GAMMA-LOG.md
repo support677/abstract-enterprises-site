@@ -551,3 +551,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-17 | Network Installation Ulster County | https://gamma.app/docs/lme7rwlsb2vqiex (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-installation-ulster-county
 2026-12-17 | Network Installation Westchester County | https://gamma.app/docs/lcva5xe5aqire7g (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/network-installation-westchester-county
 2026-12-17 | NVR Installation Bronx NY | https://gamma.app/docs/70s2gm3p71qilzv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/nvr-installation-bronx
+2026-12-17 | NVR Installation Brooklyn | https://gamma.app/docs/51lt6d352piz2nz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/nvr-installation-brooklyn
+2026-12-17 | NVR Installation Dutchess County NY | https://gamma.app/docs/0nur7wanr8rq6g7 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/nvr-installation-dutchess-county
+2026-12-17 | NVR Installation Manhattan | https://gamma.app/docs/g5qrs212zcwyvtb (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/nvr-installation-manhattan
+2026-12-17 | NVR Installation Nassau County | https://gamma.app/docs/fbjtt1zh00vrl73 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/nvr-installation-nassau-county
+2026-12-17 | NVR Installation Orange County NY | https://gamma.app/docs/ismkpnptbb3o78c (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/nvr-installation-orange-county
