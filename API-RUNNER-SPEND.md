@@ -369,3 +369,6 @@ UTC time | cost | summary
 2026-12-16T20:37Z | $0.49 | (factory) audit 300 pages (250/3324 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.07 so far); FAIL question duplicated on sibling mag-lock-installation-nyc: 'How much holding force does a Hudson Valley door need?'; security-camera-repair-east-new-york-brooklyn-ny $0.04; FAIL duplicate 
 2026-12-16T23:01Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-16T23:29Z | $0.52 | (factory) audit 300 pages (251/3325 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.07 so far); mag-lock-installation-hudson-valley $0.03; FAIL file size 256,922 B is within 2 KB of sibling security-camera-repair-clinton-hill-brooklyn-ny (258,092 B) and shares 33% of its wording - clone 
+2026-12-17T02:07Z | $0.60 | (factory) resource pages: 2 built
+2026-12-17T02:22Z | $0.07 | (factory) how-to guides: 2 built
+2026-12-17T02:49Z | $0.53 | (factory) audit 300 pages (252/3326 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 6 passes ($0.10 so far); mag-lock-installation-westchester-county $0.04; security-camera-repair-ditmas-park-brooklyn-ny $0.04; FAIL unbalanced <div>: 373 open vs 372 close; og:image must be the hero 
