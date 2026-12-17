@@ -148,3 +148,38 @@ Sources:
 - https://www.paragonsecurityny.com/security-systems/security-cameras/security-cameras-repair/
 - https://support.simplisafe.com/articles/orders-warranty/how-to-buy-additional-products-sensors-or-cameras-for-your-existing-simplisafe-system
 - https://www.reddit.com/r/simplisafe/comments/1eotfl8/worst_cameras_ever/
+
+## Long Island hub, Long Island — /simplisafe-camera-replacement-long-island (factory research, 2026-12-17)
+
+- Search results identify “Long Island hub” as a service-page label, not a specific municipality; the relevant service area is Nassau and Suffolk counties. The source says permits are handled by the town, village, or city where the property is located: https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-long-island
+- A Long Island camera-repair page says SimpliSafe SimpliCam and Outdoor Camera units are sealed consumer products without field-serviceable parts; it recommends warranty replacement through SimpliSafe or buying a new unit: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- SimpliSafe’s support page says existing customers can shop for additional cameras through the “Expand My System” section of their account: https://support.simplisafe.com/articles/orders-warranty/how-to-buy-additional-products-sensors-or-cameras-for-your-existing-simplisafe-system
+- A Long Island service page describes possible doorbell-camera conditions including masonry mounting, Wi-Fi checks, lease or co-op compliance, and reuse of existing intercom wiring. This is adjacent service context, not evidence that every SimpliSafe camera replacement involves those conditions: https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-long-island
+- The search results state that HPD, NYC 311, NYC Department of Buildings, and NYC Landmarks Preservation Commission records do not apply to Nassau or Suffolk properties; local permits are handled by the relevant town, village, or city. No address-specific local records were found: https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-long-island
+- EMPTY — no verified Long Island-specific news reports, Reddit threads, Yelp reviews, or business/block-level findings about SimpliSafe camera replacement were returned.
+- EMPTY — no verified Google People Also Ask, People Also Search For, AnswerThePublic, Bing, DuckDuckGo, Quora, or other platform question results were returned.
+
+### Questions people ask — SimpliSafe Camera Replacement in Long Island hub
+
+- EMPTY — no real platform questions were found in the available search results.
+
+### AI Overview — SimpliSafe Camera Replacement in Long Island hub
+
+- EMPTY — no Google AI Overview result or its cited sources were available in the search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/eufy-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/geovision-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-nyc
+- https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-queens
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-suffolk-county
+- https://support.simplisafe.com/articles/orders-warranty/how-to-buy-additional-products-sensors-or-cameras-for-your-existing-simplisafe-system
+- https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/alarm-com-camera-installation-long-island
