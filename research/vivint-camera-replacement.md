@@ -184,3 +184,37 @@ Sources:
 - https://www.vivint.com/resources/article/how-much-does-alarm-monitoring-cost
 - https://www.vivint.com/locations/new-york/montauk
 - https://www.vivint.com/locations/new-york/west-babylon
+
+## Hudson Valley hub, Hudson Valley — /vivint-camera-replacement-hudson-valley (factory research, 2026-12-17)
+
+- The request does not identify a specific city or municipality called “Hudson Valley hub.” The available results refer broadly to the Hudson Valley region, including Westchester, Rockland, Orange, Putnam, Dutchess, and Ulster counties — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- A local security-camera repair page describes single-camera replacement on a working system in Putnam County as $315–$780, including camera, labor, and a stated travel markup. This is a provider’s published estimate, not a verified Vivint-specific quote — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-putnam-county
+- A separate provider page says it cannot service Vivint hardware while it is under contract; confirm contract status and equipment ownership before presenting third-party replacement as an option — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- Vivint’s Mid-Hudson page says its systems can be retrofitted into homes of different ages and designs. It does not provide camera-replacement procedures or local building-specific wiring details — https://www.vivint.com/locations/new-york/mid-hudson
+- EMPTY — verified local HPD violations, 311 complaints, DOB permits, LPC rules, building-type or wiring/AV findings, relevant businesses or blocks, and Hudson Valley-specific news or Reddit discussions about Vivint camera replacement were not found in the available search results.
+- EMPTY — Google People Also Ask, People Also Search For/related searches, AnswerThePublic-style results, Bing and DuckDuckGo question results, Quora questions, Yelp reviews, and Google AI Overview claims were not captured in the available search results.
+
+### Questions people ask — Vivint Camera Replacement in Hudson Valley hub
+
+- EMPTY — no real search-engine question results or relevant local questions were captured.
+
+### AI Overview — Vivint Camera Replacement in Hudson Valley hub
+
+- EMPTY — no Google AI Overview was captured for either requested query.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-putnam-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.vivint.com/locations/new-york/mid-hudson
+- https://www.vivint.com/locations/new-york/hudson
+- https://www.vivint.com/locations/new-york/new-hyde-park
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- https://www.vivint.com/locations/new-york/hicksville
+- https://www.vivint.com/locations/new-york/north-creek
+- https://www.vivint.com/locations/new-york/monsey
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nyc
+- https://www.reddit.com/r/VivintSmartHome/comments/1q62cnt/review_on_vivant_do_not_use_them/
+- https://www.reddit.com/r/VivintSmartHome/comments/u9dd9b/do_it_yourself_install/
+- https://www.vivint.com/locations/new-york/new-york
