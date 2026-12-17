@@ -1123,3 +1123,50 @@ Sources:
 - https://magneticlockinstallationkings.com/
 - https://www.intoxalock.com/locations/ny/kingston/881-ulster-ave-4336
 - https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-hudson-valley-ny
+
+## Sullivan, Sullivan County — /mag-lock-installation-sullivan-county (factory research, 2026-12-17)
+
+- The search results do not establish that “Sullivan” means the Town of Sullivan in Madison County or a specific Sullivan County municipality. The Town of Sullivan’s permit information below is therefore **not evidence of Sullivan County rules**. — https://www.townofsullivanny.gov/218/Building-Permits
+- Sullivan County building departments are municipal: the Town of Thompson says its department reviews plans, issues permits, and enforces building codes; New York State says code enforcement is administered by each city, town, village, or county within its jurisdiction. Confirm the project’s municipality before making permit claims. — https://thompsonny.gov/government/departments/building-planning-zoning/ ; https://dos.ny.gov/division-building-standards-and-codes-frequently-asked-questions
+- The Town of Sullivan, NY permit page lists building applications and detail requirements, and its code chapter addresses permits, means of egress, and proposed electrical and fire-protection systems. These sources concern the Town of Sullivan, not Sullivan County. — https://www.townofsullivanny.gov/218/Building-Permits ; https://ecode360.com/6214753
+- A Sullivan County property-management security page describes mag locks alongside electric strikes and exit devices, with release behavior during fire alarms or power loss. This is a service-provider page, not independent proof of local code requirements or completed local installations. — https://www.abstractenterprisessecuritysystems.com/property-management-security-sullivan-county
+- A Sullivan County intercom page discusses reusing existing wiring, fire-rated doors, cable routing, and municipal permits. It concerns intercom work and does not establish a specific mag-lock installation, local permit ruling, or field job. — https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-sullivan-county
+- Building types, local entry/wiring/AV conditions, HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit discussions, relevant businesses and blocks, and Sullivan County-specific mag-lock installation examples: **EMPTY**.
+- Google PAA/PASF, AnswerThePublic-style results, Bing and DuckDuckGo questions, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, and Polymarket findings: **EMPTY**. These were not verified in the available search results.
+
+### Questions people ask — Mag Lock Installation in Sullivan
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — Mag Lock Installation in Sullivan
+
+- EMPTY — No Google AI Overview claims or cited sources were available in the search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-sullivan-county
+- https://www.townofsullivanny.gov/DocumentCenter/View/383/Building-Detail-Requirements-for-Permit
+- https://www.townofsullivanny.gov/DocumentCenter/View/472/Local-Law-B-2025-Updating-Code-Enforcement-Program
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-sullivan-county
+- https://www.abstractenterprisessecuritysystems.com/condo-security-systems-sullivan-county
+- https://www.townofsullivanny.gov/218/Building-Permits
+- https://ecode360.com/6214753
+- https://www.townofsullivanny.gov/DocumentCenter/View/331/Fence-Permit-and-Regulations
+- https://www.paragonsecurityny.com/security-systems/access-control/card-access-systems/
+- https://www.townofsullivanny.gov/312/Forms-Documents
+- https://www.certified-contractors.org/business/sullivan-locksmith-new-york-1
+- https://www.mapquest.com/us/new-york/maglocks-1605363
+- https://thompsonny.gov/government/departments/building-planning-zoning/
+- https://dos.ny.gov/division-building-standards-and-codes-frequently-asked-questions
+- https://www.bbb.org/us/ny/alden-manor/category/access-control-systems
