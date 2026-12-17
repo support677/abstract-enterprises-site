@@ -887,3 +887,239 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/property-management-security-long-island
 - https://www.abstractenterprisessecuritysystems.com/
 - https://longislandlocking.com/school-security-lock-requirements/
+
+## Orange, Orange County — /mag-lock-installation-orange-county (factory research, 2026-12-17)
+
+- A local Orange County locksmith advertises magnetic-lock installation as part of intercom and buzzer-system work, alongside electrified traditional locks. Its page describes service in Goshen and surrounding areas; it does **not** establish a specific Orange-town installation or project. — https://www.orangecountyprolocksmith.com/commercial-locksmith/intercom-and-buzzer-system-installation/
+- An Orange County access-control provider describes magnetic locks among its commercial and residential offerings and gives examples involving apartment lobbies, offices, and warehouses across the county. These are provider examples, not independently verified local installations. — https://www.abstractenterprisessecuritysystems.com/access-control-installation-orange-county
+- A locksmith serving Orange County lists indoor, outdoor, single- and double-door, and gate magnetic locks. The page is for Orange County, California, so it is **not evidence of service or conditions in Orange, New York**. — https://www.atozlocksmith.com/services-and-products/magnetic-locks/
+- The search returned a building-security ordinance requiring a 1,600-pound minimum pulling force for a magnetic lock, but the result does not establish that the ordinance applies in Orange, New York. Do not use it as a local code requirement without confirming the jurisdiction. — https://ecode360.com/43565765
+- Search results did not establish Orange-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit discussions, or businesses/blocks where mag-lock installation is documented. **EMPTY** for those local findings.
+- Search results did not establish Orange-specific building types, entry configurations, wiring conditions, or AV/intercom situations beyond countywide provider marketing examples. **EMPTY** for verified town-specific conditions.
+- Google People Also Ask, People Also Search For, AnswerThePublic-style results, Bing, DuckDuckGo, Quora, Yelp, and other requested question/review sources were not returned in the available search results. **EMPTY** for verified questions and reviews.
+
+### Questions people ask — Mag Lock Installation in Orange
+
+- **EMPTY** — no real questions from the requested sources were present in the available search results.
+
+### AI Overview — Mag Lock Installation in Orange
+
+- **EMPTY** — no Google AI Overview or cited AI Overview sources were present in the available search results.
+
+Sources:
+- https://www.reddit.com/r/CAguns/comments/1k6uyx3/caught_the_ar_pistol_bug_dont_ask_me_how_i/
+- https://ecode360.com/43565765
+- https://www.orangecountyprolocksmith.com/commercial-locksmith/intercom-and-buzzer-system-installation/
+- https://action1st.com/downloads/action1st-access-control-buyers-guide-2026.pdf
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-orange-county
+- https://ashcraftsny.com/
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-long-island
+- https://www.atozlocksmith.com/services-and-products/magnetic-locks/
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-east-williamsburg-brooklyn-ny
+- https://action1st.com/services/
+- https://vertexsecurity.com/our-blog/nyc-building-access-control-compliance/
+- https://startpage.mapquest.com/us/new-york/ashcrafts-lock-door-hardware-co-1660900
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-orange-county
+- https://action1st.com/services/commercial-locksmith/
+
+## Rockland, Rockland — /mag-lock-installation-rockland-county (factory research, 2026-12-17)
+
+- Search results identify Rockland County, New York—not a city named Rockland—as the service area. The results do not establish a separate Rockland city. — https://www.abstractenterprisessecuritysystems.com/access-control-installation-rockland-county
+- Local access-control pages describe relevant building types as offices, clinics, schools, manufacturing and warehouse facilities, multi-tenant and multifamily buildings, and mixed-use properties. These are service-provider descriptions, not independently verified building-stock data. — https://www.secureitsecurities.com/services/access-control/
+- A Rockland County apartment-security page describes coordinating mag locks with the fire-alarm sequence, including release on alarm, power loss, and manual release; it also mentions intercoms, cameras, PoE switches, and riser cabling. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-rockland-county
+- A commercial-security page says local access-control systems may use maglocks or electric strikes, selected according to the opening’s egress role. Its stated standard-door price is for controlled openings generally, not a verified mag-lock-only quote. — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-rockland
+- A Village of Nyack code page says building-permit applications for construction, reconstruction, additions, or changes of use must meet fire-safety requirements and may be subject to additional requirements from fire officials. It does not specifically address mag locks. — https://ecode360.com/14869877
+- EMPTY — No verified Rockland-specific HPD violations, 311 complaints, DOB permits, or LPC rules bearing on mag-lock installation were found in the search results.
+- EMPTY — No local news reports, Reddit threads, Quora questions, or Yelp reviews specifically about mag-lock installation in Rockland were found in the search results.
+- EMPTY — No verified local business/block-level evidence specific to mag-lock installations was found beyond the general service-area descriptions above.
+- EMPTY — Google AI Overview claims and cited sources were not available in the search results.
+
+### Questions people ask — Mag Lock Installation in Rockland
+
+- EMPTY — No actual Google People Also Ask questions, People Also Search For / related searches, or AnswerThePublic-style questions were captured.
+- EMPTY — No actual Bing or DuckDuckGo question results were captured.
+- EMPTY — No Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions or discussions were captured.
+
+### AI Overview — Mag Lock Installation in Rockland
+
+EMPTY
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/2n-intercom-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-rockland-county
+- https://downtowndoorsandsecurity.com/
+- https://rockland-orange-security.com/
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-rockland
+- https://www.secureitsecurities.com/services/access-control/
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-long-island
+- https://ecode360.com/14869877
+- https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/smart-home-installation-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-rockland-county
+- https://beelocksmith.com/maglocks-strikes.html
+
+## Westchester, Westchester — /mag-lock-installation-westchester-county (factory research, 2026-12-17)
+
+- Local service listings describe mag-lock work for **commercial entrances, offices, storefronts, multifamily buildings, medical buildings, gates, and interior doors**. These are provider-reported service areas, not independently verified installation records. — https://beelocksmith.com/maglocks-strikes.html
+- A Westchester access-control provider describes magnetic locks used on **pedestrian gates**, released by keypad code or an app. — https://westchesterautomatedgate.com/access-control/
+- A provider’s Westchester daycare example combines an **intercom camera, inside release, and mag lock**; its page also identifies coordination with exit hardware and life-safety systems as part of the installation context. This is a provider-published example, not independent confirmation of a completed job. — https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-westchester-county
+- Local service pages describe wiring mag locks with **request-to-exit devices and fire-alarm release**, and integrating them with readers, intercoms, and door hardware. These are vendor descriptions; confirm the applicable code and design with the authority having jurisdiction and the project’s fire-alarm professional. — https://beelocksmith.com/access-control-installer-nyc.html
+- A regional access-control vendor publishes an indicative range of **$2,600–$4,500 per door** for a mag lock on an egress door with a sensor-release package, citing the motion sensor, exit station, emergency-lighting check, and fire-alarm coordination as cost factors. This is one vendor’s published estimate, not a verified Westchester market average. — https://gothamaccesscontrolny.com/services/access-control-installation/
+- **HPD violations, 311 complaints, DOB permits, and LPC rules:** EMPTY — no relevant records were found in the available search results.
+- **Local news, Reddit, Quora, Yelp, and other community or review discussions about mag-lock installation in Westchester:** EMPTY — no relevant results were found in the available search results.
+- **Google/Bing/DuckDuckGo question results, People Also Ask, related searches, and AnswerThePublic-style questions:** EMPTY — these search-result features were not available in the gathered results.
+
+### Questions people ask — Mag Lock Installation in Westchester
+
+- EMPTY — no real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were found in the available results.
+
+### AI Overview — Mag Lock Installation in Westchester
+
+- EMPTY — no Google AI Overview or its cited sources were available in the gathered results.
+
+Sources:
+- https://beelocksmith.com/maglocks-strikes.html
+- https://gothamaccesscontrolny.com/services/access-control-installation/
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-westchester-county
+- https://www.parkercustomsecurity.com/access-control-systems-nyc
+- https://beelocksmith.com/magnetic-lock-installation-nyc.html
+- https://abco.work/
+- https://libertylocksmithdoors.com/
+- https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-westchester-county
+- https://shiftctrl.net/services/access-control-installation
+- https://www.katsarsystems.com/services/commercial-doors-locks/
+- https://beelocksmith.com/access-control-installer-nyc.html
+- https://westchesterautomatedgate.com/access-control/
+- https://americanba.net/access-control.html
+- https://www.parkercustomsecurity.com/staten-island
+
+## Putnam, Putnam — /mag-lock-installation-putnam-county (factory research, 2026-12-17)
+
+- A Putnam County access-control provider advertises magnetic-lock hardware, concealed frame-mounted locks, interior wiring, and access-control upgrades. Its page also says egress doors need compliant request-to-exit and fire-alarm release provisions; treat these as the provider’s claims, not independent code verification. — https://www.abstractenterprisessecuritysystems.com/access-control-installation-putnam-county
+- A Putnam County condo-security page describes mag locks as an option for glass doors and gates, with exit devices and fire-alarm release where required. It lists access-control pricing of $1,900–$6,000 for a single door or gate and $5,000–$18,000 for a multi-door property; these are the page’s published estimates, not a verified mag-lock-only quote. — https://www.abstractenterprisessecuritysystems.com/condo-security-systems-putnam-county
+- A Putnam County property-management page says exit-route doors must allow egress from inside without a key, code, or card, and that magnetic locks on exit routes need release on power failure and fire alarm. It also states that security and fire-alarm system work requires a New York State license and that the county’s low-voltage license application assigns access control to state licensing. — https://www.abstractenterprisessecuritysystems.com/property-management-security-putnam-county
+- A local fire-alarm service page describes access-control/fire-alarm interfaces that unlock electrically locked egress doors during an alarm. — https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-putnam-county-ny
+- A locksmith serving Putnam County advertises keyless entry and access-control services, but the page does not specifically document mag-lock installations. — https://www.allamericanlocksmiths.net/coverage/putnam-county/
+- All Alert Alarms is listed at a Putnam Valley address and is described as offering access-control systems to residential and commercial customers across Putnam and nearby counties. This is a directory listing, not independent confirmation of specific mag-lock work. — https://www.mapquest.com/us/new-york/all-alert-alarms-ltd-416359724
+- A Mahopac listing describes All Alert Alarm as offering access control and integration with intrusion alarms and CCTV across Putnam and nearby counties. — https://www.mapquest.com/us/new-york/all-alert-alarm-ltd-370163086
+- **HPD violations, 311 complaints, DOB permits, LPC rules, local news, and Reddit findings specifically bearing on mag-lock installation in Putnam:** EMPTY.
+- **Google PAA/PASF, AnswerThePublic-style results, Bing, DuckDuckGo, Quora, Yelp, X, YouTube, TikTok, Hacker News, and Polymarket results:** EMPTY. Search results available here did not verify those features or questions.
+
+### Questions people ask — Mag Lock Installation in Putnam
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — Mag Lock Installation in Putnam
+
+- EMPTY — No Google AI Overview result or its cited sources were available to verify.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-putnam-county
+- https://www.allamericanlocksmiths.net/coverage/putnam-county/
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-putnam-county-ny
+- https://www.bbb.org/us/ny/category/locksmith-supplies/accredited
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-east-williamsburg-brooklyn-ny
+- https://www.bbb.org/us/ny/north-valley-stream/category/locksmith-supplies
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-long-island
+- https://www.mapquest.com/us/new-york/all-alert-alarms-ltd-416359724
+- https://www.mapquest.com/us/new-york/all-alert-alarm-ltd-370163086
+- https://www.abstractenterprisessecuritysystems.com/condo-security-systems-putnam-county
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-east-new-york-brooklyn-ny
+- https://sunnylocksmithny.com/maglock-system-installation/
+- https://www.paragonsecurityny.com/security-systems/access-control/card-access-systems/
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-putnam-county
+
+## Dutchess, Dutchess — /mag-lock-installation-dutchess-county (factory research, 2026-12-17)
+
+- A Dutchess County access-control provider describes mag locks as commercial door hardware used with access-control systems; its page also mentions electric strikes, encrypted RFID credentials, and cloud-managed visitor logs. This is a provider’s description, not independent verification of local installations — https://www.abstractenterprisessecuritysystems.com/access-control-installation-dutchess-county
+- A Dutchess apartment-security page says mag locks may be used where door and frame conditions make an electric strike unsuitable, and says egress doors need release on power loss and fire-alarm signal. Verify applicable code and the specific door design with the authority having jurisdiction; the page is not a code source — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-dutchess-county
+- A regional commercial-security page says Dutchess permitting is handled by municipalities and that work involving wall openings, exterior trenching, rated penetrations, or fire-alarm systems can change permit requirements. Confirm requirements with the relevant local building department — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-hudson-valley
+- A local service page lists readers, keypads, and controllers for shops, offices, gates, and multi-door building entrances. It does not establish how common those building types or installations are in Dutchess — https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-dutchess-county
+- A provider’s apartment-building page describes coordinating low-voltage access-control work with door hardware and fire-alarm release, and says new high-voltage circuits are outside its stated scope. Treat this as the provider’s scope description, not a universal licensing rule — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-dutchess-county
+- A locksmith serving Dutchess County advertises electronic strikes, magnetic locks, and releases integrated with access control, intercoms, or buzzer systems; its service-area statement does not confirm a Dutchess installation or a particular local project — https://ashcraftsny.com/services/
+- A Poughkeepsie locksmith listing advertises commercial-grade hardware and access-control systems, but does not specifically confirm mag-lock installation — https://www.thumbtack.com/ny/poughkeepsie/locksmiths/stat-locksmith/service/593537939984523282
+- EMPTY — No verified Dutchess-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news reports, Reddit threads, or Yelp reviews about mag-lock installation were found in the available search results.
+- EMPTY — No independently verified local business/block examples or Dutchess-specific building-entry and wiring case studies were found.
+
+### Questions people ask — Mag Lock Installation in Dutchess
+
+- EMPTY — No Google People Also Ask or People Also Search For results were available.
+- EMPTY — No AnswerThePublic-style question results were available.
+- EMPTY — No Bing or DuckDuckGo question results were available.
+- EMPTY — No Reddit or Quora questions about mag-lock installation in Dutchess were found.
+- EMPTY — No Yelp complaints or praise about comparable nearby services were found.
+- EMPTY — No X, YouTube, TikTok, Hacker News, or Polymarket questions were found.
+
+### AI Overview — Mag Lock Installation in Dutchess
+
+EMPTY — No Google AI Overview result or cited source was available for “mag lock installation Dutchess” or “mag lock installation cost Dutchess.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/
+- https://www.mapquest.com/us/new-york/all-alert-alarm-ltd-370163086
+- https://www.thumbtack.com/ny/poughkeepsie/locksmiths/stat-locksmith/service/593537939984523282
+- https://ashcraftsny.com/services/
+- https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc
+- https://www.bbb.org/us/ny/north-valley-stream/category/locksmith-supplies
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-hudson-valley
+- https://www.bbb.org/us/ny/category/locksmith-supplies/accredited
+- https://www.mapquest.com/us/new-york/all-alert-alarms-ltd-416359724
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-east-williamsburg-brooklyn-ny
+
+## Ulster, Ulster — /mag-lock-installation-ulster-county (factory research, 2026-12-17)
+
+- A search result advertises access-control installation in Ulster County and describes concealed magnetic-lock mounts, interior wiring, and access-control hardware. This is a contractor’s service-page claim, not independent evidence of local building conditions: https://www.abstractenterprisessecuritysystems.com/access-control-installation-ulster-county
+- A Hudson Valley door-buzzer service page says magnetic locks may be used for frameless-glass lobby doors and describes buzzer/access-control combinations. It does not establish how common those doors are in Ulster: https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-hudson-valley-ny
+- A New York access-control page describes mag locks, emergency release, and Ulster County coverage; its code statements are the provider’s claims and should be checked against the applicable local code and the specific door/egress design: https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc
+- A New York magnetic-lock installer advertises installation and evaluation services, but the result does not document Ulster-specific projects: https://www.vantagesecuritysystems.com/magnetic-locks.php
+- A Kingston listing identifies Hammer Electronics at 881 Ulster Ave as an ignition-interlock service location; this is not evidence of mag-lock or building access-control work: https://www.intoxalock.com/locations/ny/kingston/881-ulster-ave-4336
+- **EMPTY** — verified Ulster-specific building types, entry/wiring/AV conditions, HPD violations, 311 complaints, DOB permits, LPC rules, local news or Reddit discussions, relevant businesses/blocks, and Yelp reviews about mag-lock installation were not found in the gathered results.
+- **EMPTY** — Google PAA/PASF, AnswerThePublic-style results, Bing and DuckDuckGo question results, Quora, and other platform questions were not captured in the gathered results.
+
+### Questions people ask — Mag Lock Installation in Ulster
+
+- **EMPTY** — no real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were captured.
+
+### AI Overview — Mag Lock Installation in Ulster
+
+- **EMPTY** — no Google AI Overview result or its cited sources were captured.
+
+Sources:
+- https://criminaljustice.ny.gov/opca/pdfs/IID%20Installation%20&%20Service%20Provider%20Locations%205-26-2026.pdf
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-ulster-county
+- https://www.vantagesecuritysystems.com/magnetic-locks.php
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/
+- https://criminaljustice.ny.gov/system/files/documents/2026/05/iid-installation-service-provider-locations-2-3-2026.pdf
+- https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-hudson-valley
+- https://www.superpages.com/carle-place-ny/bpp/install-a-lock-469824455
+- https://ulstercountyny.gov/sites/default/files/documents/Qualified%20Manufacturer%20Listing.pdf
+- https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-bronx
+- https://www.mapquest.com/us/new-york/gravino-group-llc-357878647
+- https://magneticlockinstallationkings.com/
+- https://www.intoxalock.com/locations/ny/kingston/881-ulster-ave-4336
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-hudson-valley-ny
