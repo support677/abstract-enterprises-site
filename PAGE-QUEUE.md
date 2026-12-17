@@ -87,13 +87,13 @@ LIVE | adt-camera-replacement-nyc | ADT Camera Replacement | NYC hub | up / | (8
 LIVE | vivint-camera-replacement-nyc | Vivint Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | lorex-camera-repair-nyc | Lorex Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | night-owl-camera-repair-nyc | Night Owl Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-16T23:01Z factory REBUILD | dvr-nvr-repair-nyc | DVR and NVR Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+REBUILD | dvr-nvr-repair-nyc | DVR and NVR Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | arlo-camera-repair-nyc | Arlo Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | eufy-camera-repair-nyc | eufy Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | reolink-camera-repair-nyc | Reolink Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | swann-camera-repair-nyc | Swann Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | simplisafe-camera-replacement-nyc | SimpliSafe Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-16T23:01Z factory | hikvision-camera-repair-nyc | Hikvision Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | hikvision-camera-repair-nyc | Hikvision Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-16T23:01Z factory REBUILD | dahua-camera-repair-nyc | Dahua Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | blink-camera-repair-long-island | Blink Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | cctv-repair-long-island | CCTV Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -102,10 +102,10 @@ LIVE | vivint-camera-replacement-long-island | Vivint Camera Replacement | Long 
 LIVE | lorex-camera-repair-long-island | Lorex Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | night-owl-camera-repair-long-island | Night Owl Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | dvr-nvr-repair-long-island | DVR and NVR Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-16T23:01Z factory | arlo-camera-repair-long-island | Arlo Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | arlo-camera-repair-long-island | Arlo Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | eufy-camera-repair-long-island | eufy Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | reolink-camera-repair-long-island | Reolink Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-16T23:01Z factory | swann-camera-repair-long-island | Swann Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+LIVE | swann-camera-repair-long-island | Swann Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-16T23:01Z factory | simplisafe-camera-replacement-long-island | SimpliSafe Camera Replacement | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | hikvision-camera-repair-long-island | Hikvision Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | dahua-camera-repair-long-island | Dahua Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -653,7 +653,7 @@ LIVE | security-camera-repair-cypress-hills-brooklyn-ny | Security Camera Repair
 REBUILD | security-camera-repair-ditmas-park-brooklyn-ny | Security Camera Repair | Ditmas Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-downtown-brooklyn-ny | Security Camera Repair | Downtown Brooklyn, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-dumbo-brooklyn-ny | Security Camera Repair | DUMBO, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-16T23:01Z factory REBUILD | security-camera-repair-dyker-heights-brooklyn-ny | Security Camera Repair | Dyker Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-dyker-heights-brooklyn-ny | Security Camera Repair | Dyker Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-east-flatbush-brooklyn-ny | Security Camera Repair | East Flatbush, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-east-new-york-brooklyn-ny | Security Camera Repair | East New York, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-east-williamsburg-brooklyn-ny | Security Camera Repair | East Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn

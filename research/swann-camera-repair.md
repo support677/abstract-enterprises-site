@@ -138,3 +138,37 @@ Sources:
 - https://www.sabreintegrated.com/security-cameras/nyc
 - https://portal.311.nyc.gov/article/?kanumber=KA-02803
 - https://portal.311.nyc.gov/kacategory/?id=311-64
+
+## Long Island hub, Long Island — /swann-camera-repair-long-island (factory research, 2026-12-16)
+
+- A Long Island security-camera repair provider lists Swann among the brands it services and describes work on older Swann DVR systems, SwannView and HomeSafe app issues, and analog-to-IP migration. This is a provider’s service description, not independent verification of repair outcomes — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- A Long Island installer advertises Swann installation and remote-viewing setup for homes. The page does not provide neighborhood-specific building, wiring, or access details — https://www.totalsecurityny.com/security-cameras/lorex-swann-q-see-night-owl-security-camera-installations-service-remote-viewing/
+- A Melville-based technology provider lists Swann camera sales, repair, and installation among its services — https://www.otes.biz/service-areas/
+- **Long Island hub is not identifiable from the available search results as a specific Long Island neighborhood or municipality.** No reliable local building-type, block-level, HPD, 311, DOB-permit, LPC, news, or Reddit findings for that named place were established. EMPTY.
+- Google People Also Ask, People Also Search For/related searches, AnswerThePublic-style questions, Bing, DuckDuckGo, Quora, Yelp, X, YouTube, TikTok, Hacker News, and Polymarket findings: EMPTY. Search results available here do not establish those features or questions.
+- Reddit threads specifically asking about Swann camera repair in Long Island hub or Long Island: EMPTY.
+
+### Questions people ask — Swann Camera Repair in Long Island hub
+
+- EMPTY — source URL unavailable
+
+### AI Overview — Swann Camera Repair in Long Island hub
+
+- EMPTY — no AI Overview claims or cited sources were available in the search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-long-island
+- https://www.sabreintegrated.com/security-cameras/long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.sabreintegrated.com/security-cameras
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-long-island
+- https://www.otes.biz/service-areas/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.totalsecurityny.com/security-cameras/lorex-swann-q-see-night-owl-security-camera-installations-service-remote-viewing/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-canarsie-brooklyn-ny
