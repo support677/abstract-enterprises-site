@@ -158,7 +158,7 @@ LIVE | adt-camera-replacement-bronx | ADT Camera Replacement | Bronx | up /adt-c
 TODO | adt-camera-replacement-staten-island | ADT Camera Replacement | Staten Island | up /adt-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | adt-camera-replacement-nassau-county | ADT Camera Replacement | Nassau | up /adt-camera-replacement-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | adt-camera-replacement-suffolk-county | ADT Camera Replacement | Suffolk | up /adt-camera-replacement-long-island | (631) 407-2884 | GBP Brooklyn
-BUILDING 2026-12-17T14:35Z factory | adt-camera-replacement-westchester-county | ADT Camera Replacement | Westchester | up /adt-camera-replacement-hudson-valley | (914) 877-2578 | GBP Bronx
+LIVE | adt-camera-replacement-westchester-county | ADT Camera Replacement | Westchester | up /adt-camera-replacement-hudson-valley | (914) 877-2578 | GBP Bronx
 BUILDING 2026-12-17T14:35Z factory | adt-camera-replacement-rockland-county | ADT Camera Replacement | Rockland | up /adt-camera-replacement-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | adt-camera-replacement-orange-county | ADT Camera Replacement | Orange | up /adt-camera-replacement-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | adt-camera-replacement-putnam-county | ADT Camera Replacement | Putnam | up /adt-camera-replacement-hudson-valley | (845) 640-3835 | GBP Bronx

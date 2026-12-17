@@ -4230,3 +4230,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-17 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-long-island | REQUESTED 2026-12-17
 2026-12-17 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-dyker-heights-brooklyn-ny | QUEUED
 2026-12-17 | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-hudson-valley | QUEUED
+2026-12-17 | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-westchester-county | QUEUED

@@ -225,3 +225,73 @@ Sources:
 - https://www.reddit.com/r/adt/comments/1hoiy67/would_you_recommend_adt_for_someone_in_2025/
 - https://parade.com/select/how-much-do-security-cameras-cost
 - https://www.adt.com/local/ny
+
+## Westchester, Westchester — /adt-camera-replacement-westchester-county (factory research, 2026-12-17)
+
+- A Westchester County camera-repair page advertises single-camera replacement at $315–$780 and says ADT customers should contact ADT for warranty replacement; these are claims from a service provider, not independently verified local pricing or ADT policy. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- A Westchester apartment-building camera page describes service visits for repairs and single-camera replacements at $195 per hour with a three-hour minimum, plus any replacement camera. This is a provider’s published rate, not a market-wide estimate. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-westchester-county
+- A Westchester installation page raises questions about upgrading existing cameras and installing on historic homes, but the available search result does not establish specific wiring conditions or permit requirements. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- A search result claims local municipalities may require alarm registration and that permits may apply to wiring or commercial CCTV work; this is not an official municipal source, so verify requirements with the relevant building department before relying on it. — https://www.lowvoltagenation.com/posts/westchester-county-new-york-security-camera-permit-requirements
+- EMPTY — no verified Westchester HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit discussions, or block/business-specific findings about ADT camera replacement were found in the available search results.
+- EMPTY — no verified Google People Also Ask, People Also Search For, AnswerThePublic-style questions, Bing or DuckDuckGo questions, Quora questions, or Yelp reviews about ADT camera replacement in Westchester were found in the available search results.
+
+### Questions people ask — ADT Camera Replacement in Westchester
+
+EMPTY — no actual search-engine questions, forum posts, review questions, or social-media questions were captured in the available results.
+
+### AI Overview — ADT Camera Replacement in Westchester
+
+EMPTY — no Google AI Overview result or its cited sources were captured for “adt camera replacement Westchester” or “adt camera replacement cost Westchester.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-orange-county
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-westchester
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.lowvoltagenation.com/posts/westchester-county-new-york-security-camera-permit-requirements
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- https://www.houzz.com/professionals/home-automation-and-home-media/adt-security-pfvwus-pf~1202420228
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-riverdale-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/resources/adt-blue-cameras-buyer-s-guide-and-alternatives/
+- https://www.abstractenterprisessecuritysystems.com/alarm-com-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-nyc
+
+## Rockland, Rockland — /adt-camera-replacement-rockland-county (factory research, 2026-12-17)
+
+- A Rockland County security-camera repair page advertises single-camera replacement on an existing system for **$315–$780**, including camera and labor; it also says ADT warranty replacements must be handled through ADT. These are claims from a local service provider, not independently verified market averages: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-rockland-county
+- The same provider describes serving residential, commercial, retail, restaurant, and mixed-use properties across Rockland County, including New City, Nanuet, Spring Valley, Suffern, Nyack, and Pearl River. This is a provider’s stated service area, not evidence of specific ADT installations at those locations: https://www.abstractenterprisessecuritysystems.com/security-camera-installation-rockland-county-ny
+- A Rockland commercial-security page says camera-only work inside an owner’s space may not require a standalone permit, while town or village permits, county electrical licensing, alarm registration, and egress-related rules can apply depending on scope and jurisdiction. Verify requirements with the relevant local authority before making a definitive claim: https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-rockland
+- Rockland County’s building-permit code page lists replacement of equipment as exempt when the replacement does not alter its listing or make it inconsistent with original specifications. The search result does not establish how that provision applies to a particular camera, wiring change, or municipality: https://ecode360.com/45504932
+- A local repair-pricing page lists Rockland County at a 25% adjustment in its pricing table; this is the provider’s own pricing methodology, not an official county rate: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nyc
+- **EMPTY** — No verified Rockland-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news reports, Reddit threads, or business/block-specific camera-replacement findings were returned.
+- **EMPTY** — No verified building-specific entry, wiring, or AV conditions for ADT camera replacement in Rockland were returned.
+- **EMPTY** — No Google People Also Ask, People Also Search For/related searches, AnswerThePublic, Bing, DuckDuckGo, Quora, Yelp, or other platform question results were returned.
+
+### Questions people ask — ADT Camera Replacement in Rockland
+
+- **EMPTY** — No real questions from the requested search features or platforms were returned, so none can be listed with a source URL.
+
+### AI Overview — ADT Camera Replacement in Rockland
+
+- **EMPTY** — No Google AI Overview result or its cited sources were returned.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-rockland-county
+- https://www.houzz.com/professionals/home-automation-and-home-media/adt-security-pfvwus-pf~1202420228
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-rockland-county-ny
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-rockland-county
+- https://www.adt.com/blu/shop
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-gravesend-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-rockland
+- https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-long-island
+- https://www.nyscr.ny.gov/Ads/GenerateSearchPdf
+- https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-nyc
+- https://www.adt.com/local/ny/fishkill
+- https://ecode360.com/45504932
