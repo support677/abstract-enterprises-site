@@ -50,7 +50,7 @@
   "title": "How to fix a DoorBird app that says it can't connect",
   "brand": "doorbird",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -70,7 +70,7 @@
   "title": "How to add a key fob to a DoorBird intercom",
   "brand": "doorbird",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research is too thin to write this page. The available sources confirm that DoorBird intercoms with an RFID reader (for ; fewer than 3 verified steps; no direct answer; verify fail: Re"
@@ -80,7 +80,7 @@
   "title": "How to turn on the white light at night on a Dahua XVR camera",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -90,7 +90,7 @@
   "title": "How to fix a DoorBird system that is not logging on and is not working",
   "brand": "doorbird",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -100,17 +100,18 @@
   "title": "How to program Akuvox key fobs",
   "brand": "akuvox",
   "model": "",
-  "asked": 1,
-  "status": "todo",
+  "asked": 2,
+  "status": "skip",
   "added": "2026-12-17",
-  "tries": 1
+  "tries": 1,
+  "reason": "writer skipped: Research is too thin and contradicts itself: official sources describe different app paths, dated web paths, and model-s; fewer than 3 verified steps"
  },
  {
   "slug": "how-to-get-power-to-the-akuvox-a02-intercom",
   "title": "How to get power to the Akuvox A02 intercom",
   "brand": "akuvox",
   "model": "A02",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -147,25 +148,27 @@
   "title": "How to make Dahua cameras record when the WiFi is off",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "asked": 2,
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-18"
  },
  {
   "slug": "how-to-enable-push-notifications-for-dahua-cameras-on-the-dmss-app",
   "title": "How to enable push notifications for Dahua cameras on the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "asked": 2,
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-18"
  },
  {
   "slug": "how-to-display-the-name-date-and-time-on-a-dahua-camera-live-view",
   "title": "How to display the name, date, and time on a Dahua camera live view",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "todo",
   "added": "2026-12-17"
  },
@@ -174,7 +177,7 @@
   "title": "How to fix a blank camera screen in the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "todo",
   "added": "2026-12-17"
  },
@@ -201,7 +204,7 @@
   "title": "How to fix Dahua cameras not saving recordings in the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "todo",
   "added": "2026-12-17"
  },
@@ -300,7 +303,7 @@
   "title": "How to fix a DoorBird key fob that won't open the door",
   "brand": "doorbird",
   "model": "",
-  "asked": 2,
+  "asked": 5,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -340,5 +343,122 @@
   "asked": 1,
   "status": "todo",
   "added": "2026-12-17"
+ },
+ {
+  "slug": "how-to-set-up-the-doorbird-app-on-my-phone",
+  "title": "How to set up the DoorBird app on my phone",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-18"
+ },
+ {
+  "slug": "how-to-set-up-a-doorbird-intercom-in-the-doorbird-app-when-it-asks-for-a-qr-code",
+  "title": "How to set up a DoorBird intercom in the DoorBird app when it asks for a QR code",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-18"
+ },
+ {
+  "slug": "how-to-program-a-doorbird-key-fob",
+  "title": "How to program a DoorBird key fob",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-18"
+ },
+ {
+  "slug": "how-to-fix-an-akuvox-intercom-where-the-wrong-apartment-rings",
+  "title": "How to fix an Akuvox intercom where the wrong apartment rings",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-18"
+ },
+ {
+  "slug": "how-to-adjust-a-dahua-doorbell-camera-s-detection-zone-to-avoid-false-alerts",
+  "title": "How to adjust a Dahua doorbell camera's detection zone to avoid false alerts",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-18"
+ },
+ {
+  "slug": "how-to-set-dahua-cameras-to-alert-for-people-and-not-wind",
+  "title": "How to set Dahua cameras to alert for people and not wind",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-18"
+ },
+ {
+  "slug": "how-to-fix-missing-recording-hours-on-a-dahua-recorder",
+  "title": "How to fix missing recording hours on a Dahua recorder",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-18"
+ },
+ {
+  "slug": "how-to-check-if-a-new-dahua-dvr-is-compatible-with-existing-cameras",
+  "title": "How to check if a new Dahua DVR is compatible with existing cameras",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-18"
+ },
+ {
+  "slug": "how-to-select-a-different-hdmi-input-on-a-dahua-recorder",
+  "title": "How to select a different HDMI input on a Dahua recorder",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-18"
+ },
+ {
+  "slug": "how-to-add-a-user-code-to-a-2gig-alarm-panel",
+  "title": "How to add a user code to a 2GIG alarm panel",
+  "brand": "2gig",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-18"
+ },
+ {
+  "slug": "how-to-fix-a-doorbird-door-code-that-stopped-working",
+  "title": "How to fix a DoorBird door code that stopped working",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-18"
+ },
+ {
+  "slug": "how-to-add-a-door-code-for-multiple-apartments-on-an-akuvox-intercom",
+  "title": "How to add a door code for multiple apartments on an Akuvox intercom",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 2,
+  "status": "todo",
+  "added": "2026-12-18"
+ },
+ {
+  "slug": "how-to-change-the-doorbird-keypad-pin-after-installation",
+  "title": "How to change the DoorBird keypad PIN after installation",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-18"
  }
 ]

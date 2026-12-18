@@ -190,3 +190,8 @@ A longer version with every borough and county page is at https://www.abstracten
 Current statistics and buyer's guides, every number sourced.
 - [Wireless vs Hardwired Alarm Systems: NYC Guide for 2026](https://www.abstractenterprisessecuritysystems.com/resources/wireless-vs-hardwired-alarm-systems/): Wireless alarm systems send sensor signals by radio and avoid running cable through walls, so they usually suit existing homes and apartments. Hardwired alarm systems connect sensors to the panel by c
 - [Do You Need an Alarm Permit in NYC or on Long Island? (2026)](https://www.abstractenterprisessecuritysystems.com/resources/do-you-need-an-alarm-permit-in-nyc-or-on-long-island/): On Long Island, it depends on where you live. Nassau County requires a police-department permit for any alarm system that calls police, and Suffolk County Police run an Alarm Management Program with l
+
+## How-to guides
+Step-by-step guides written from real customer questions.
+- [How to make Dahua cameras record when the WiFi is off](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-make-dahua-cameras-record-when-the-wifi-is-off/): If the camera loses WiFi but still has power, the documented Dahua setup is to record to the camera’s SD card and enable ANR on the NVR. During the outage the camera records locally; after the network
+- [How to enable push notifications for Dahua cameras on the DMSS app](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-enable-push-notifications-for-dahua-cameras-on-the-dmss-app/): Open the camera's device page in the DMSS app, tap Notification, enable the alarm subscription, set the push period, then select the Alarm type and the specific alarm event you want pushed. Notificati
