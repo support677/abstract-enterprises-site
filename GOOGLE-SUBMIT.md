@@ -4238,3 +4238,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-17 | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-hudson-valley | QUEUED
 2026-12-17 | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-westchester-county | QUEUED
 2026-12-17 | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-rockland-county | QUEUED
+2026-12-17 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-brooklyn | QUEUED
