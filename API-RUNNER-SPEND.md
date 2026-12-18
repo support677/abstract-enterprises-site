@@ -394,3 +394,6 @@ UTC time | cost | summary
 2026-12-18T04:57Z | $0.65 | (factory) resource pages: 2 built
 2026-12-18T05:13Z | $0.12 | (factory) how-to guides: 2 built
 2026-12-18T05:44Z | $0.44 | (factory) audit 300 pages (268/3343 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); lorex-camera-repair-westchester-county $0.05; FAIL file size 258,621 B is within 2 KB of sibling security-camera-repair-clinton-hill-brooklyn-ny (258,092 B) and shares 36% of its wording - clo
+2026-12-18T08:04Z | $0.84 | (factory) resource pages: 2 built
+2026-12-18T08:15Z | $0.05 | (factory) how-to guides: 2 built
+2026-12-18T08:43Z | $0.46 | (factory) audit 300 pages (269/3344 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); FAIL question duplicated on sibling night-owl-camera-repair-nyc: 'How Is Night Owl Camera Repair Priced in Westchester County?'; FAIL 10 figure images (exactly 11 required); question duplicate
