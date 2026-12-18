@@ -391,3 +391,6 @@ UTC time | cost | summary
 2026-12-18T01:52Z | $0.57 | (factory) resource pages: 2 built
 2026-12-18T02:12Z | $0.11 | (factory) how-to guides: 2 built
 2026-12-18T02:32Z | $0.57 | (factory) audit 300 pages (267/3342 pass so far), 1 queued for rebuild; bing sitemap 200; Perplexity research: 6 passes ($0.10 so far); FAIL question duplicated on sibling lorex-camera-repair-nyc: "Where Does This Page's Westchester County Research Come From?"; FAIL file size 268,541 B is within 2 KB of sibli
+2026-12-18T04:57Z | $0.65 | (factory) resource pages: 2 built
+2026-12-18T05:13Z | $0.12 | (factory) how-to guides: 2 built
+2026-12-18T05:44Z | $0.44 | (factory) audit 300 pages (268/3343 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); lorex-camera-repair-westchester-county $0.05; FAIL file size 258,621 B is within 2 KB of sibling security-camera-repair-clinton-hill-brooklyn-ny (258,092 B) and shares 36% of its wording - clo
