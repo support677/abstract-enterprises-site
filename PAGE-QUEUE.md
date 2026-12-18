@@ -19,7 +19,7 @@ TODO | video-surveillance-installation-dutchess-county | Video Surveillance Inst
 TODO | video-surveillance-installation-ulster-county | Video Surveillance Installation | Ulster | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | mag-lock-installation-nyc | Mag Lock Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | mag-lock-installation-long-island | Mag Lock Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-17T22:35Z factory REBUILD | mag-lock-installation-hudson-valley | Mag Lock Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+REBUILD | mag-lock-installation-hudson-valley | Mag Lock Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 REBUILD | mag-lock-installation-manhattan | Mag Lock Installation | Manhattan | up /mag-lock-installation-nyc | (929) 560-0737 | GBP Bronx
 LIVE | mag-lock-installation-brooklyn | Mag Lock Installation | Brooklyn | up /mag-lock-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | mag-lock-installation-queens | Mag Lock Installation | Queens | up /mag-lock-installation-nyc | (347) 434-6392 | GBP Bronx
@@ -114,7 +114,7 @@ LIVE | cctv-repair-hudson-valley | CCTV Repair | Hudson Valley hub | up / | (800
 LIVE | adt-camera-replacement-hudson-valley | ADT Camera Replacement | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | vivint-camera-replacement-hudson-valley | Vivint Camera Replacement | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | lorex-camera-repair-hudson-valley | Lorex Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-BUILDING 2026-12-17T22:35Z factory | night-owl-camera-repair-hudson-valley | Night Owl Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+TODO | night-owl-camera-repair-hudson-valley | Night Owl Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | dvr-nvr-repair-hudson-valley | DVR and NVR Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | arlo-camera-repair-hudson-valley | Arlo Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | eufy-camera-repair-hudson-valley | eufy Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
@@ -666,7 +666,7 @@ LIVE | security-camera-repair-fulton-ferry-brooklyn-ny | Security Camera Repair 
 LIVE | security-camera-repair-gerritsen-beach-brooklyn-ny | Security Camera Repair | Gerritsen Beach, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-gowanus-brooklyn-ny | Security Camera Repair | Gowanus, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-gravesend-brooklyn-ny | Security Camera Repair | Gravesend, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-17T22:35Z factory REBUILD | security-camera-repair-greenpoint-brooklyn-ny | Security Camera Repair | Greenpoint, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-greenpoint-brooklyn-ny | Security Camera Repair | Greenpoint, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-greenwood-heights-brooklyn-ny | Security Camera Repair | Greenwood Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-highland-park-brooklyn-ny | Security Camera Repair | Highland Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-homecrest-brooklyn-ny | Security Camera Repair | Homecrest, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn

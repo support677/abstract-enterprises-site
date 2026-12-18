@@ -386,3 +386,5 @@ UTC time | cost | summary
 2026-12-17T17:28Z | $0.46 | (factory) audit 300 pages (260/3330 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image alt: "Link once to the area's arlo-camera-installation-prices page NYC hub, NYC"; duplicate image alt: 'Ne
 2026-12-17T19:49Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-17T20:17Z | $0.58 | (factory) audit 300 pages (260/3330 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); vivint-camera-replacement-westchester-county $0.04; FAIL unbalanced <div>: 280 open vs 278 close; 1 /api/contact forms (hero + detail required); no visible FAQ (.faq-question / .faq-answer); F
+2026-12-17T22:35Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-17T22:56Z | $0.53 | (factory) audit 300 pages (263/3342 pass so far), 15 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image alt: "Link once to the area's arlo-camera-installation-prices page NYC hub, NYC"; duplicate image alt: 'N
