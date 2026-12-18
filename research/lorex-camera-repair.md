@@ -218,3 +218,38 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
 - https://www.mapquest.com/us/new-york/lorex-industries-407500649
+
+## Westchester, Westchester — /lorex-camera-repair-westchester-county (factory research, 2026-12-18)
+
+- A Westchester County service page advertises Lorex repair for app pairing, DVR hard-drive replacement, HD-over-coax channel migration, and Smart Detection sensitivity recalibration; it lists an average price of $315–$715, but this is a provider’s own claim, not independently verified pricing — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- A Westchester camera-repair pricing page lists a broad $150–$2,500 range and “from” prices for some repairs, including app pairing and camera-body replacement; these are provider-published prices, not an independent market survey — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-westchester-county
+- A local provider says it services existing camera wiring and recorders, including Lorex, and serves Westchester subject to scheduling and project scope — https://www.uasecurity.com/
+- A Westchester installation page advertises camera repair, DVR/NVR troubleshooting, analog-to-digital upgrades, and maintenance. It does not establish which building types or wiring conditions are most common locally — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- **Building types, entry/wiring/AV situations, city data, local news, Reddit, Quora, Yelp, and block-level findings:** EMPTY — no supporting local evidence was returned in the available search results.
+- **Google PAA/PASF, AnswerThePublic-style questions, Bing, DuckDuckGo, and other platform question results:** EMPTY — these results were not available in the search output.
+- **Google AI Overview for “lorex camera repair Westchester” and “lorex camera repair cost Westchester”:** EMPTY — no AI Overview text or cited sources were returned.
+
+### Questions people ask — Lorex Camera Repair in Westchester
+
+- EMPTY — no real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were available in the search results.
+
+### AI Overview — Lorex Camera Repair in Westchester
+
+- EMPTY — no Google AI Overview claims or cited sources were available.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-westchester-county
+- https://www.mapquest.com/us/new-york/rolo-electronics-security-cameras-424508408
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.uasecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-long-island

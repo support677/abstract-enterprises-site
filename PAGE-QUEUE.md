@@ -186,7 +186,7 @@ LIVE | lorex-camera-repair-bronx | Lorex Camera Repair | Bronx | up /lorex-camer
 TODO | lorex-camera-repair-staten-island | Lorex Camera Repair | Staten Island | up /lorex-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | lorex-camera-repair-nassau-county | Lorex Camera Repair | Nassau | up /lorex-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | lorex-camera-repair-suffolk-county | Lorex Camera Repair | Suffolk | up /lorex-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
-BUILDING 2026-12-18T05:13Z factory | lorex-camera-repair-westchester-county | Lorex Camera Repair | Westchester | up /lorex-camera-repair-hudson-valley | (914) 877-2578 | GBP Bronx
+LIVE | lorex-camera-repair-westchester-county | Lorex Camera Repair | Westchester | up /lorex-camera-repair-hudson-valley | (914) 877-2578 | GBP Bronx
 TODO | lorex-camera-repair-rockland-county | Lorex Camera Repair | Rockland | up /lorex-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | lorex-camera-repair-orange-county | Lorex Camera Repair | Orange | up /lorex-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | lorex-camera-repair-putnam-county | Lorex Camera Repair | Putnam | up /lorex-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
