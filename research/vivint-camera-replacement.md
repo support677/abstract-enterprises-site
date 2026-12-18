@@ -218,3 +218,78 @@ Sources:
 - https://www.reddit.com/r/VivintSmartHome/comments/1q62cnt/review_on_vivant_do_not_use_them/
 - https://www.reddit.com/r/VivintSmartHome/comments/u9dd9b/do_it_yourself_install/
 - https://www.vivint.com/locations/new-york/new-york
+
+## Rockland, Rockland — /vivint-camera-replacement-rockland-county (factory research, 2026-12-17)
+
+- A Rockland County camera-repair page says its single-camera replacement range is $315–$780, but also says it cannot service Vivint hardware while it is under contract. This is a vendor’s published claim, not an independently verified local price or a Vivint quote — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-rockland-county
+- A Vivint page for “Rockland M P C” describes professional installation and Vivint system setup, but does not establish a camera-replacement process for Rockland County, New York — https://www.vivint.com/locations/new-york/rockland-m-p-c
+- A local wireless-camera installation page lists Rockland County service and discusses wired and wireless camera options; it does not provide verified details about Vivint replacement conditions at specific Rockland buildings — https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-rockland-county
+- A Rockland security-camera installation page advertises repair and DVR/NVR troubleshooting, but its comparisons and claims about Vivint equipment are the service provider’s own statements — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-rockland-county-ny
+- **Building types, entry/wiring/AV situations, city data (HPD, 311, DOB, LPC), local news, local businesses and blocks:** EMPTY — no relevant, verified Rockland-specific findings were returned in the available search results.
+- **Google PAA/PASF, AnswerThePublic-style questions, Bing and DuckDuckGo questions, Quora, Yelp, and other requested platforms:** EMPTY — no results for these sources were returned in the available search results.
+- A Reddit post asks about adding a replacement Gen 1 Vivint outdoor camera and reports difficulty getting it added; it is not Rockland-specific — https://www.reddit.com/r/VivintSmartHome/comments/1y0mdbp/replacing_bad_gen1_outdoor_pro_camera_unable_to/
+- A Reddit post discusses a dead Vivint outdoor camera and possible replacement/warranty options; it is not Rockland-specific — https://www.reddit.com/r/VivintSmartHome/comments/1vu0n74/dead_outdoor_camera/
+
+### Questions people ask — Vivint Camera Replacement in Rockland
+
+- “Is this a typical problem when purchasing a camera that wasn't directly obtained from Vivint?” — Reddit — https://www.reddit.com/r/VivintSmartHome/comments/1y0mdbp/replacing_bad_gen1_outdoor_pro_camera_unable_to/
+- “How much does Vivint camera replacement cost in NYC?” — vendor page FAQ, not one of the requested search-question sources — https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-nyc
+- Google PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Quora, Yelp, X, YouTube, TikTok, Hacker News and Polymarket questions: EMPTY — no results returned.
+
+### AI Overview — Vivint Camera Replacement in Rockland
+
+EMPTY — no Google AI Overview text or cited sources were returned for either requested query.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-rockland-county
+- https://www.vivint.com/locations/new-york/rockland-m-p-c
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-rockland-county-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.reddit.com/r/VivintSmartHome/comments/1y0mdbp/replacing_bad_gen1_outdoor_pro_camera_unable_to/
+- https://www.reddit.com/r/VivintSmartHome/comments/1vu0n74/dead_outdoor_camera/
+- https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-nyc
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
+
+## Westchester, Westchester — /vivint-camera-replacement-westchester-county (factory research, 2026-12-17)
+
+- A Westchester County camera-repair provider says it handles Vivint cameras, but its page also says it cannot service Vivint hardware while it is under contract. This is a provider’s claim, not a verified statement of Vivint policy: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- Vivint’s official Mid-Hudson page says its systems can be retrofitted into homes of different ages and designs and offers professional installation in the region. It does not specifically describe camera replacement in Westchester: https://www.vivint.com/locations/new-york/mid-hudson
+- Vivint’s official Yonkers page advertises professional installation for Yonkers residents; it does not provide local replacement terms or pricing: https://www.vivint.com/locations/new-york/yonkers
+- Vivint’s installation page says its professionals handle camera placement and wiring, and that Vivint can relocate and reinstall existing systems or assess equipment left by a previous homeowner. It also states free equipment replacement for one year after installation: https://www.vivint.com/professional-security-system-installation
+- Vivint’s published device-cost article gives broad equipment ranges, including $100–$400 for outdoor cameras and $20–$300 for indoor cameras. These are general device prices, not a Westchester replacement quote: https://www.vivint.com/resources/article/how-much-do-security-systems-cost
+- SafeWise lists Vivint camera prices and says additional cameras may add a monthly charge; these are not Westchester-specific replacement costs: https://www.safewise.com/how-much-does-vivint-cost/
+- A local repair provider publishes a $315–$780 single-camera replacement range for Westchester County, but the page does not establish that this applies to Vivint equipment under contract: https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- **Building types, entry/wiring/AV situations, HPD violations, 311 complaints, DOB permits, LPC rules, local news, relevant businesses and blocks, Reddit discussions, Yelp reviews, and local service-specific conditions:** EMPTY — no verified findings gathered.
+- **Google PAA/PASF, AnswerThePublic-style questions, Bing and DuckDuckGo question results, Quora, and other platform questions:** EMPTY — no verified results gathered.
+
+### Questions people ask — Vivint Camera Replacement in Westchester
+
+- EMPTY — no actual PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were gathered.
+
+### AI Overview — Vivint Camera Replacement in Westchester
+
+- EMPTY — no Google AI Overview claims or cited sources were gathered.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.vivint.com/resources/article/how-much-do-security-systems-cost
+- https://www.vivint.com/locations/new-york/mid-hudson
+- https://www.vivint.com/locations/new-york/yonkers
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-orange-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.vivint.com/locations/new-york/monsey
+- https://www.vivint.com/locations/new-york/new-york
+- https://www.vivint.com/resources/article/how-much-does-alarm-monitoring-cost
+- https://www.vivint.com/locations/new-york/manhasset
+- https://www.vivint.com/locations/new-york/hudson
+- https://www.safewise.com/how-much-does-vivint-cost/
+- https://www.vivint.com/professional-security-system-installation

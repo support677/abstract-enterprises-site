@@ -172,7 +172,7 @@ LIVE | vivint-camera-replacement-bronx | Vivint Camera Replacement | Bronx | up 
 TODO | vivint-camera-replacement-staten-island | Vivint Camera Replacement | Staten Island | up /vivint-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | vivint-camera-replacement-nassau-county | Vivint Camera Replacement | Nassau | up /vivint-camera-replacement-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | vivint-camera-replacement-suffolk-county | Vivint Camera Replacement | Suffolk | up /vivint-camera-replacement-long-island | (631) 407-2884 | GBP Brooklyn
-BUILDING 2026-12-17T19:50Z factory | vivint-camera-replacement-westchester-county | Vivint Camera Replacement | Westchester | up /vivint-camera-replacement-hudson-valley | (914) 877-2578 | GBP Bronx
+LIVE | vivint-camera-replacement-westchester-county | Vivint Camera Replacement | Westchester | up /vivint-camera-replacement-hudson-valley | (914) 877-2578 | GBP Bronx
 BUILDING 2026-12-17T19:50Z factory | vivint-camera-replacement-rockland-county | Vivint Camera Replacement | Rockland | up /vivint-camera-replacement-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | vivint-camera-replacement-orange-county | Vivint Camera Replacement | Orange | up /vivint-camera-replacement-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | vivint-camera-replacement-putnam-county | Vivint Camera Replacement | Putnam | up /vivint-camera-replacement-hudson-valley | (845) 640-3835 | GBP Bronx
