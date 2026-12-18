@@ -566,3 +566,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-17 | Parking Lot Camera Installation Bronx | https://gamma.app/docs/ubjvo97b7cn0nak (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-bronx
 2026-12-17 | Parking Lot Camera Installation Brooklyn | https://gamma.app/docs/gk36etjijxkakn6 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-brooklyn
 2026-12-17 | Parking Lot Camera Installation Dutchess County NY | https://gamma.app/docs/0713rwc64pymk2h (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-dutchess-county
+2026-12-17 | Parking Lot Camera Installation Manhattan | https://gamma.app/docs/ulu9zxhwt4qupm5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-manhattan
+2026-12-17 | Parking Lot Camera Installation Nassau County NY | https://gamma.app/docs/0vwlp1286tv7a8i (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-nassau-county
+2026-12-17 | Parking Lot Camera Installation Orange County NY | https://gamma.app/docs/ah8etramc14hau5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-orange-county
+2026-12-17 | Parking Lot Camera Installation Putnam County NY | https://gamma.app/docs/lbood2y3wm2l1lm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-putnam-county
+2026-12-17 | Parking Lot Camera Installation Rockland County NY | https://gamma.app/docs/yl5ec4zju1as0pl (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-rockland-county
