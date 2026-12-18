@@ -1,0 +1,296 @@
+{
+ "competitors": [],
+ "queue": [
+  {
+   "area": "nyc",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation nyc"
+  },
+  {
+   "area": "manhattan",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation manhattan"
+  },
+  {
+   "area": "brooklyn",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation brooklyn"
+  },
+  {
+   "area": "queens",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation queens"
+  },
+  {
+   "area": "bronx",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation bronx"
+  },
+  {
+   "area": "staten-island",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation staten island"
+  },
+  {
+   "area": "long-island",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation long island"
+  },
+  {
+   "area": "nassau-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation nassau county"
+  },
+  {
+   "area": "suffolk-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation suffolk county"
+  },
+  {
+   "area": "hudson-valley",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation hudson valley"
+  },
+  {
+   "area": "westchester-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation westchester county"
+  },
+  {
+   "area": "rockland-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation rockland county"
+  },
+  {
+   "area": "orange-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation orange county ny"
+  },
+  {
+   "area": "putnam-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation putnam county"
+  },
+  {
+   "area": "dutchess-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation dutchess county"
+  },
+  {
+   "area": "ulster-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation ulster county"
+  },
+  {
+   "area": "nyc",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation nyc"
+  },
+  {
+   "area": "manhattan",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation manhattan"
+  },
+  {
+   "area": "brooklyn",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation brooklyn"
+  },
+  {
+   "area": "queens",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation queens"
+  },
+  {
+   "area": "bronx",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation bronx"
+  },
+  {
+   "area": "staten-island",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation staten island"
+  },
+  {
+   "area": "long-island",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation long island"
+  },
+  {
+   "area": "nassau-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation nassau county"
+  },
+  {
+   "area": "suffolk-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation suffolk county"
+  },
+  {
+   "area": "hudson-valley",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation hudson valley"
+  },
+  {
+   "area": "westchester-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation westchester county"
+  },
+  {
+   "area": "rockland-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation rockland county"
+  },
+  {
+   "area": "orange-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation orange county ny"
+  },
+  {
+   "area": "putnam-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation putnam county"
+  },
+  {
+   "area": "dutchess-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation dutchess county"
+  },
+  {
+   "area": "ulster-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation ulster county"
+  },
+  {
+   "area": "nyc",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation nyc"
+  },
+  {
+   "area": "manhattan",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation manhattan"
+  },
+  {
+   "area": "brooklyn",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation brooklyn"
+  },
+  {
+   "area": "queens",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation queens"
+  },
+  {
+   "area": "bronx",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation bronx"
+  },
+  {
+   "area": "staten-island",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation staten island"
+  },
+  {
+   "area": "long-island",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation long island"
+  },
+  {
+   "area": "nassau-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation nassau county"
+  },
+  {
+   "area": "suffolk-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation suffolk county"
+  },
+  {
+   "area": "hudson-valley",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation hudson valley"
+  },
+  {
+   "area": "westchester-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation westchester county"
+  },
+  {
+   "area": "rockland-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation rockland county"
+  },
+  {
+   "area": "orange-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation orange county ny"
+  },
+  {
+   "area": "putnam-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation putnam county"
+  },
+  {
+   "area": "dutchess-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation dutchess county"
+  },
+  {
+   "area": "ulster-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation ulster county"
+  }
+ ],
+ "searched": [],
+ "seen": {},
+ "spend": 0.0
+}
