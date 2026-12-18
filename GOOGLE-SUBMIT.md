@@ -4250,3 +4250,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-18 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley | QUEUED
 2026-12-18 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-staten-island | QUEUED
 2026-12-18 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-westchester-county | QUEUED
+2026-12-18 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-manhattan | QUEUED
