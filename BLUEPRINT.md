@@ -340,6 +340,16 @@ Every off-site piece follows this blueprint: Anwar's keyword list (§ keywords/<
 - Questions found on Quora feed the pages' FAQ research (§3).
 - No API: Quora has no public API and no Composio toolkit. Post through Anwar's Chrome ("ABSTRACT" browser, signed in to Quora). Log each answer (date, question URL, answer URL, page linked) in seo/QUORA-LOG.md. Pace it like a person: a few answers a day, never bursts.
 
+### 13.8 Tier 2 links (Anwar, Dec 17 2026, NEW pieces only)
+- Tier 1 = our off-site copies that link to a site page (Gamma deck, Google Doc, guides-site article, Pinterest pin). Tier 2 = links pointing at those copies so they get crawled and carry weight.
+- Every NEW Google Doc, Gamma deck and guide ends with a short "More on <phrase> from Abstract Enterprises Security Systems" list linking to the same site page's other copies that already exist (page-runner/tier2.py). Published pieces are never edited for this.
+- Only our own properties link to each other. No bought links, link networks or PBNs — Google treats those as link spam.
+
+### 13.9 Google entity stack (Anwar, Dec 17 2026)
+- For each site page that has a Google Doc, Render builds a stack on support@'s Drive: a public folder per service, the page's Doc moved into it, a public Google Sheet "<phrase> - resources" (site page + every off-site copy + the page's real FAQ questions linked to the page), and a Google Slides deck once the Google Slides connection exists. Logged in seo/ENTITY-STACK.md, 6 a day (STACK_PER_DAY).
+- New Docs and Gamma decks link the page's resource Sheet once it exists (tier 2).
+- Google My Maps has no API: a service-area map (pins per county/neighborhood linking to their pages) is a Chrome step, not automated yet.
+
 ---
 
 *End of blueprint. Edit this file directly to evolve the spec — do not rely on memory or chat history.*
@@ -433,6 +443,12 @@ One of each in `<head>`:
 - Every `<img>` on the page carries a non-empty `alt` (keyword + area, Dec 4 2026 rule), not just the 11 figure photos: hero, badges, logos, product shots, video posters.
 - Only purely decorative images marked `aria-hidden="true"` or `role="presentation"` may use `alt=""` (e.g. the Google Favorites button icon).
 - A page with an image missing alt doesn't ship.
+
+### 15.10 Fact sentences / semantic triples (Anwar, Dec 17 2026, NEW pages only)
+- Besides the §15.1 answer-first line, every new page carries **at least 6 plain fact sentences** spread through the body, each "who – does what – where" (plus the price or detail when the price page or research backs it): *"Abstract Enterprises Security Systems installs DoorBird video intercoms in Park Slope, Brooklyn."*
+- Subject = the company name or the service, never "we" or "AESS"; one fact per sentence; only facts the brief supports — never invented.
+- Why: AI answers and Google's entity understanding lift clean subject–verb–object facts about who serves what, where.
+- Rebuilds and existing pages are never edited for this (Nov 28 rule). The page factory adds it to new pages only (`FACT_SENTENCES` in page-runner/factory.py).
 
 ### 15.6 Checker
 - `python3 tools/check_page.py <slug>` runs all of §15 by default. §15.7–15.9 run only on new pages (files not yet in git), so existing pages are never failed or touched for them.
