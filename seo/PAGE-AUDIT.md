@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-18 01:49 UTC)
+# Blueprint audit (2026-12-18 04:53 UTC)
 
-Checked so far: 3,342 of 3,352 service pages (sweep position 2,485).
-Pass the full blueprint check: 267. Fail: 3,075.
-Sent back to the factory for a rebuild this run: 1 (security-camera-repair-fort-hamilton-brooklyn-ny)
+Checked so far: 3,343 of 3,353 service pages (sweep position 2,785).
+Pass the full blueprint check: 268. Fail: 3,075.
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
