@@ -624,10 +624,12 @@
   "img": "mag|maglock|strike|lock|door",
   "keywords": "keywords/support/mag-lock-vs-electric-strike-for-nyc-storefronts-and-offices.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-18",
+  "title": "Mag Lock vs Electric Strike for NYC Storefronts and Offices"
  },
  {
   "kind": "support",
@@ -637,10 +639,12 @@
   "img": "fob|keypad|reader|access|akuvox",
   "keywords": "keywords/support/key-fob-vs-keypad-vs-phone-access-for-apartment-buildings.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-18",
+  "title": "Key Fob vs Keypad vs Phone Access for Apartment Buildings (2026)"
  },
  {
   "kind": "support",
