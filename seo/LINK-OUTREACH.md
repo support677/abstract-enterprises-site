@@ -173,3 +173,12 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - First email (tip only, no link ask): Hi - quick heads-up: your page links to safewise.com's page on smart lock buyer's guide (https://www.safewise.com/resources/smart-lock-buyers-guide/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
 - Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/smart-lock-buyer-s-guide/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
+## Home Security Tips 2026: NYC Rules, Data and a Buying Checklist
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/home-security-tips/
+- Replaces dead page: https://www.safewise.com/home-security-tips/
+- Sites to write (3): https://freedomirondoors.com/elevate-your-home-with-custom-iron-doors-in-dallas-and-north-texas/, https://923thefox.com/rock-stars-scary-escape-from-home-burglary/, https://3dprintingmastery.com/2024/Nov/dont-let-your-castle-go-unprotected
+- Status: waiting on Anwar OK
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to safewise.com's page on home security tips (https://www.safewise.com/home-security-tips/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-security-tips/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
+

@@ -656,7 +656,7 @@
   "linkers": [],
   "status": "todo",
   "added": "2026-12-14",
-  "tries": 0,
+  "tries": 1,
   "v": 4
  },
  {
@@ -667,10 +667,12 @@
   "img": "tv|mount|television",
   "keywords": "keywords/support/how-to-hide-tv-wires-in-nyc-walls-and-what-does-it-cost.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-18",
+  "title": "How to Hide TV Wires in NYC Walls (And What Does It Cost?)"
  },
  {
   "kind": "year-ahead",
@@ -859,10 +861,12 @@
    "https://923thefox.com/rock-stars-scary-escape-from-home-burglary/",
    "https://3dprintingmastery.com/2024/Nov/dont-let-your-castle-go-unprotected"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-16",
   "v": 4,
-  "tries": 0
+  "tries": 0,
+  "built": "2026-12-18",
+  "title": "Home Security Tips 2026: NYC Rules, Data and a Buying Checklist"
  },
  {
   "topic": "How to increase your property value with home security",
