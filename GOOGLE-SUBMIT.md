@@ -4244,3 +4244,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-18 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-hudson-valley | QUEUED
 2026-12-18 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-hudson-valley | QUEUED
 2026-12-18 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-westchester-county | QUEUED
+2026-12-18 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-long-island | QUEUED
