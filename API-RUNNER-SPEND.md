@@ -399,3 +399,5 @@ UTC time | cost | summary
 2026-12-18T08:43Z | $0.46 | (factory) audit 300 pages (269/3344 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); FAIL question duplicated on sibling night-owl-camera-repair-nyc: 'How Is Night Owl Camera Repair Priced in Westchester County?'; FAIL 10 figure images (exactly 11 required); question duplicate
 2026-12-18T11:19Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-18T11:53Z | $0.48 | (factory) audit 300 pages (272/3347 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL question duplicated on sibling night-owl-camera-repair-brooklyn: 'Why is my Night Owl recorder not recording even though live view works?'; question duplicated on sibling night-owl-camera
+2026-12-18T14:11Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-18T14:31Z | $0.61 | (factory) audit 300 pages (275/3350 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); night-owl-camera-repair-westchester-county $0.06; FAIL broken internal link: /fiber-optic-installation-fort-hamilton-brooklyn-ny; file size 254,779 B is within 2 KB of sibling security-camera-
