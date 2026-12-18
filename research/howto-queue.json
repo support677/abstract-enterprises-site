@@ -169,8 +169,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 2,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-18"
  },
  {
   "slug": "how-to-fix-a-blank-camera-screen-in-the-dmss-app",
@@ -178,8 +179,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 2,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "skip",
+  "added": "2026-12-17",
+  "reason": "writer skipped: Research is too thin and does not agree. No source provides a current, app-version-specific blank-screen fix for DMSS, s; fewer than 3 verified steps"
  },
  {
   "slug": "how-to-adjust-dahua-camera-motion-detection-sensitivity-to-reduce-false-alerts",
@@ -205,8 +207,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 2,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "skip",
+  "added": "2026-12-17",
+  "reason": "writer skipped: Research too thin: official sources do not provide a complete, current troubleshooting procedure for recordings not savi; fewer than 3 verified steps; no direct answer; verify fail: Dr"
  },
  {
   "slug": "how-to-unbind-a-dahua-nvr",
@@ -449,8 +452,9 @@
   "brand": "akuvox",
   "model": "",
   "asked": 2,
-  "status": "todo",
-  "added": "2026-12-18"
+  "status": "built",
+  "added": "2026-12-18",
+  "built": "2026-12-18"
  },
  {
   "slug": "how-to-change-the-doorbird-keypad-pin-after-installation",
