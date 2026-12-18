@@ -183,6 +183,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-16 evening (scheduled, 01:51-01:56 UTC Dec 17, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2615 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-17T01:51:22Z, 3417 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1883 unique QUEUED URLs in 4 batches of up to 500: all 200. 2 more WAITING repair hubs now return 200 (eufy-camera-repair-long-island, reolink-camera-repair-long-island); the other 19 still return 404. Inspected eufy-camera-repair-long-island (URL is not on Google; Discovered - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 10 requests this morning used the daily allowance (rolling 24-hour window from about 14:53 UTC). Queue unchanged; next run starts at eufy-camera-repair-long-island and reolink-camera-repair-long-island, then security-camera-maintenance-suffolk-county.
 2026-12-17 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 15 indexed, 0 failed, 2602 queued. 4 more WAITING repair hubs return 200: eufy/reolink/swann-camera-repair-long-island were already "URL is on Google"; simplisafe-camera-replacement-long-island (URL is unknown to Google) was requested first; the other 17 still return 404 and stay WAITING. Then requested security-camera-maintenance-suffolk-county and security-camera-repair-prices bronx/brooklyn/dutchess-county/hudson-valley/long-island/nassau-county/queens/suffolk-county/ulster-county (Crawled - currently not indexed). Already on Google: security-camera-maintenance-ulster-county; security-camera-repair-prices manhattan/nyc/orange-county/putnam-county/rockland-county/staten-island/westchester-county; smart-pss-support-setup brooklyn/dutchess-county/hudson-valley/long-island. "Quota Exceeded" on the 12th request (smart-pss-support-setup-nassau-county, Crawled - currently not indexed), which stays QUEUED; next run starts there.
 2026-12-17 evening (scheduled, 01:54-01:58 UTC Dec 18, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2611 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-18T01:54:30Z, 3447 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1876 unique QUEUED URLs in 4 batches of up to 500: all 200. 3 more WAITING repair hubs now return 200 (dahua-camera-repair-long-island, adt-camera-replacement-hudson-valley, vivint-camera-replacement-hudson-valley); the other 14 still return 404 and stay WAITING. Inspected smart-pss-support-setup-nassau-county (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. Queue unchanged; next run starts at the 3 newly live WAITING hubs, then smart-pss-support-setup-nassau-county.
+2026-12-18 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 7 indexed, 0 failed, 2608 queued. 6 WAITING repair hubs now return 200; the other 11 still return 404 and stay WAITING. Requested dahua-camera-repair-long-island and vivint-camera-replacement-hudson-valley (Discovered - currently not indexed), night-owl-camera-repair-hudson-valley and dvr-nvr-repair-hudson-valley (URL is unknown to Google). adt-camera-replacement-hudson-valley and lorex-camera-repair-hudson-valley were already "URL is on Google". Then requested smart-pss-support-setup nassau-county/orange-county/rockland-county/staten-island/suffolk-county/westchester-county and super-live-plus-app-support-repair-dutchess-county (Crawled - currently not indexed). Already on Google: smart-pss-support-setup nyc/putnam-county/queens; super-live-plus-app-support-repair brooklyn/hudson-valley. Note: rockland-county was clicked inside a browser batch that timed out, so its confirmation wasn't seen; counted as requested. "Quota Exceeded" on the 12th request (super-live-plus-app-support-repair-nassau-county, Crawled - currently not indexed), which stays QUEUED; next run starts there.
 
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
@@ -215,14 +216,14 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-long-island | INDEXED 2026-12-17
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-long-island | REQUESTED 2026-12-17
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-long-island | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-long-island | REQUESTED 2026-12-18
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-hudson-valley | INDEXED 2026-12-10
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley | INDEXED 2026-12-10
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-hudson-valley | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-hudson-valley | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-hudson-valley | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-hudson-valley | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-hudson-valley | INDEXED 2026-12-18
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-hudson-valley | REQUESTED 2026-12-18
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-hudson-valley | INDEXED 2026-12-18
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-hudson-valley | REQUESTED 2026-12-18
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley | REQUESTED 2026-12-18
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-hudson-valley | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-hudson-valley | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-hudson-valley | WAITING
@@ -1586,18 +1587,18 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-dutchess-county | INDEXED 2026-12-17
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-hudson-valley | INDEXED 2026-12-17
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-long-island | INDEXED 2026-12-17
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-queens | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-hudson-valley | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-nassau-county | REQUESTED 2026-12-18
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-nyc | INDEXED 2026-12-18
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-orange-county | REQUESTED 2026-12-18
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-putnam-county | INDEXED 2026-12-18
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-queens | INDEXED 2026-12-18
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-rockland-county | REQUESTED 2026-12-18
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-staten-island | REQUESTED 2026-12-18
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-suffolk-county | REQUESTED 2026-12-18
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-westchester-county | REQUESTED 2026-12-18
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-brooklyn | INDEXED 2026-12-18
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-dutchess-county | REQUESTED 2026-12-18
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-hudson-valley | INDEXED 2026-12-18
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-nassau-county | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-rockland-county | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-suffolk-county | QUEUED
