@@ -184,3 +184,37 @@ Sources:
 - https://www.sabreintegrated.com/security-cameras/long-island
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-canarsie-brooklyn-ny
+
+## Hudson Valley hub, Hudson Valley — /lorex-camera-repair-hudson-valley (factory research, 2026-12-17)
+
+- A Hudson Valley security-camera repair page advertises Lorex Cirrus app-pairing repair, DVR hard-drive replacement, HD-over-coax channel migration, and Smart Detection sensitivity recalibration. It lists an average Lorex repair price of $315–$715, including a travel markup; this is a service-provider claim, not an independently verified local price. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- A separate provider page lists Hudson Valley coverage across Westchester, Rockland, Orange, Putnam, Dutchess, and Ulster counties, and says it offers repair and upgrades for existing Lorex systems. — https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-nyc
+- A Hudson Valley installation page describes the service area as including varied property types, but the available search result does not provide verified local building or wiring data specific to Lorex repairs. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- EMPTY — No verified Hudson Valley-specific HPD violations, 311 complaints, DOB permits, or LPC rules relevant to Lorex camera repair were found in the available search results.
+- EMPTY — No independently verified local news reports, Reddit threads, Quora questions, or Yelp reviews about Lorex camera repair in Hudson Valley were found in the available search results.
+- EMPTY — No Google People Also Ask, People Also Search For, AnswerThePublic-style results, Bing or DuckDuckGo question results, or Google AI Overview claims were available in the search results.
+
+### Questions people ask — Lorex Camera Repair in Hudson Valley hub
+
+EMPTY — No real questions from the requested search features or platforms were available in the gathered results.
+
+### AI Overview — Lorex Camera Repair in Hudson Valley hub
+
+EMPTY — No Google AI Overview appeared in the available results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.mapquest.com/us/new-york/rolo-electronics-security-cameras-424508408
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/repair
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-east-new-york-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.mapquest.com/us/new-york/lorex-industries-407500649
