@@ -5,7 +5,8 @@
 Old site crawled Dec 17 2026 (Firecrawl map + scrape). Platform: Wix. 25 URLs.
 
 ## Found on the live site today — fix or note before the move
-- **The homepage is set to `noindex`** (`<meta name="robots" content="noindex">`). Google is told not to list it, which alone explains why the leads stopped. If the site stays on Wix for a while: Wix → Settings → SEO → "Let search engines index your site" ON (and the homepage's own SEO settings → indexing ON).
+- Indexing is fine (corrected Dec 17 2026, checked through the Wix API and the live page): the homepage itself carries no `noindex`, the site-level and homepage SEO settings have no robots tag, and its pages are showing in search. The `noindex` seen on the first scrape came from embedded third-party widgets (iframes), which don't affect the page.
+- 4 embedded Wix apps on the homepage show "App Unavailable", plus an old POWR hit counter: broken widgets, drop them on the new site.
 - Old prices on the homepage ($850 new install / $550 upgrade and up) — not Anwar's current prices. The new site uses only prices he sets.
 - Phone **718 550-5992** and Cash App are shown — not on Anwar's list of current lines. The new site gets the brand's own Quo number (Dec 13 2026 plan).
 - 12 Wix template product pages ("I'm a product") are still live — junk.
