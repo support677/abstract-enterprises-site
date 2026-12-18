@@ -401,3 +401,5 @@ UTC time | cost | summary
 2026-12-18T11:53Z | $0.48 | (factory) audit 300 pages (272/3347 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL question duplicated on sibling night-owl-camera-repair-brooklyn: 'Why is my Night Owl recorder not recording even though live view works?'; question duplicated on sibling night-owl-camera
 2026-12-18T14:11Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-18T14:31Z | $0.61 | (factory) audit 300 pages (275/3350 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); night-owl-camera-repair-westchester-county $0.06; FAIL broken internal link: /fiber-optic-installation-fort-hamilton-brooklyn-ny; file size 254,779 B is within 2 KB of sibling security-camera-
+2026-12-18T16:56Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-18T17:22Z | $0.55 | (factory) audit 300 pages (275/3350 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image alt: "Link once to the area's arlo-camera-installation-prices page NYC hub, NYC"; duplicate image alt: 'Ne
