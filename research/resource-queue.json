@@ -576,10 +576,12 @@
   "img": "alarm|keypad|panel|2gig|sensor",
   "keywords": "keywords/support/wireless-vs-hardwired-alarm-systems.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-18",
+  "title": "Wireless vs Hardwired Alarm Systems: NYC Guide for 2026"
  },
  {
   "kind": "support",
@@ -589,10 +591,12 @@
   "img": "alarm|keypad|panel|2gig|sensor",
   "keywords": "keywords/support/do-you-need-an-alarm-permit-in-nyc-or-on-long-island.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 0,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-18",
+  "title": "Do You Need an Alarm Permit in NYC or on Long Island? (2026)"
  },
  {
   "topic": "Smart lock buyer's guide",
