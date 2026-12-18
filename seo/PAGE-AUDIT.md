@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-17 19:37 UTC)
+# Blueprint audit (2026-12-17 22:31 UTC)
 
-Checked so far: 3,330 of 3,349 service pages (sweep position 1,885).
-Pass the full blueprint check: 260. Fail: 3,070.
-Sent back to the factory for a rebuild this run: 0
+Checked so far: 3,342 of 3,351 service pages (sweep position 2,185).
+Pass the full blueprint check: 263. Fail: 3,079.
+Sent back to the factory for a rebuild this run: 15 (mag-lock-installation-bronx, mag-lock-installation-brooklyn, mag-lock-installation-hudson-valley, mag-lock-installation-long-island, mag-lock-installation-manhattan, mag-lock-installation-nassau-county, mag-lock-installation-nyc, mag-lock-installation-orange-county, mag-lock-installation-putnam-county, mag-lock-installation-queens...)
 
 ## Most common failures
 
