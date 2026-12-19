@@ -192,8 +192,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-19"
  },
  {
   "slug": "how-to-fix-akuvox-intercom-bell-mapping-so-units-ring-correctly",
@@ -201,8 +202,9 @@
   "brand": "akuvox",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "skip",
+  "added": "2026-12-17",
+  "reason": "writer skipped: Research does not verify the exact bell-mapping procedure; official sources describe doorbell sound and relay settings b; fewer than 3 verified steps; no direct answer; verify fail: Dr"
  },
  {
   "slug": "how-to-fix-dahua-cameras-not-saving-recordings-in-the-dmss-app",
@@ -220,8 +222,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "skip",
+  "added": "2026-12-17",
+  "reason": "writer skipped: Research too thin. The gathered sources do not confirm the current DMSS unbind procedure, its exact menu labels or path,; fewer than 3 verified steps; no direct answer; verify fail: Th"
  },
  {
   "slug": "how-to-fix-cameras-not-recording-on-a-dahua-recorder",
@@ -229,8 +232,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-19"
  },
  {
   "slug": "how-to-fix-cameras-not-automatically-checked-on-the-search-screen-of-a-dahua-rec",
