@@ -191,3 +191,12 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - First email (tip only, no link ask): Hi - quick heads-up: your page links to safewise.com's page on how to increase your property value with home security (https://www.safewise.com/blog/how-to-increase-your-property-value-with-home-security/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
 - Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-increase-your-property-value-with-home-security/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
+## How to Use a Moisture Meter: Steps, Limits and NYC Rules
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/smart-homes-how-to-use-a-moisture-meter/
+- Replaces dead page: https://www.thisoldhouse.com/smart-homes/94988/how-to-use-a-moisture-meter
+- Sites to write (3): https://www.yourairmatters.org/resources/moisture-meter, http://www.ahesa.org/how-to-use-a-moisture-meter.html, https://waterdamagerestorationservice.co/guides/moisture-meter-readings-explained/
+- Status: waiting on Anwar OK
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to thisoldhouse.com's page on smart homes how to use a moisture meter (https://www.thisoldhouse.com/smart-homes/94988/how-to-use-a-moisture-meter), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/smart-homes-how-to-use-a-moisture-meter/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
+

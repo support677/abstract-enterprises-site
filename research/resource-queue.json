@@ -899,9 +899,11 @@
    "http://www.ahesa.org/how-to-use-a-moisture-meter.html",
    "https://waterdamagerestorationservice.co/guides/moisture-meter-readings-explained/"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-16",
   "v": 4,
-  "tries": 0
+  "tries": 0,
+  "built": "2026-12-19",
+  "title": "How to Use a Moisture Meter: Steps, Limits and NYC Rules"
  }
 ]
