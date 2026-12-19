@@ -4270,3 +4270,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley | REQUESTED 2026-12-19
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-westchester-county | QUEUED
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-orange-county | QUEUED
+2026-12-19 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-putnam-county | QUEUED
