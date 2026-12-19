@@ -242,7 +242,7 @@ LIVE | eufy-camera-repair-bronx | eufy Camera Repair | Bronx | up /eufy-camera-r
 TODO | eufy-camera-repair-staten-island | eufy Camera Repair | Staten Island | up /eufy-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | eufy-camera-repair-nassau-county | eufy Camera Repair | Nassau | up /eufy-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | eufy-camera-repair-suffolk-county | eufy Camera Repair | Suffolk | up /eufy-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
-BUILDING 2026-12-18T19:52Z factory | eufy-camera-repair-westchester-county | eufy Camera Repair | Westchester | up /eufy-camera-repair-hudson-valley | (914) 877-2578 | GBP Bronx
+LIVE | eufy-camera-repair-westchester-county | eufy Camera Repair | Westchester | up /eufy-camera-repair-hudson-valley | (914) 877-2578 | GBP Bronx
 TODO | eufy-camera-repair-rockland-county | eufy Camera Repair | Rockland | up /eufy-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | eufy-camera-repair-orange-county | eufy Camera Repair | Orange | up /eufy-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | eufy-camera-repair-putnam-county | eufy Camera Repair | Putnam | up /eufy-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
