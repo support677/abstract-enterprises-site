@@ -405,3 +405,5 @@ UTC time | cost | summary
 2026-12-18T17:22Z | $0.55 | (factory) audit 300 pages (275/3350 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image alt: "Link once to the area's arlo-camera-installation-prices page NYC hub, NYC"; duplicate image alt: 'Ne
 2026-12-18T19:52Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-18T20:13Z | $0.51 | (factory) audit 300 pages (276/3351 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); eufy-camera-repair-westchester-county $0.04; FAIL file size 254,509 B is within 2 KB of sibling security-camera-repair-ditmas-park-brooklyn-ny (252,878 B) and shares 35% of its wording - clone
+2026-12-18T23:00Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-18T23:20Z | $0.52 | (factory) audit 300 pages (278/3353 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL meta description is 148 chars (required 150-160); og:image must be the hero job photo used on the page (not found among page images): https://www.abstractenterprisessecuritysystems.com/im
