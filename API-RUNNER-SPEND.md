@@ -413,3 +413,5 @@ UTC time | cost | summary
 2026-12-19T04:50Z | $0.20 | (factory) resource pages: 1 built
 2026-12-19T05:03Z | $0.10 | (factory) how-to guides: 2 built
 2026-12-19T05:28Z | $0.49 | (factory) audit 300 pages (280/3355 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); reolink-camera-repair-westchester-county $0.03; FAIL meta description is 164 chars (required 150-160); file size 261,490 B is within 2 KB of sibling security-camera-repair-fulton-ferry-brookly
+2026-12-19T07:51Z | $0.09 | (factory) how-to guides: 2 built
+2026-12-19T08:15Z | $0.41 | (factory) audit 300 pages (297/3359 pass so far), 1 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); FAIL §15.7 only 9 of 24 body H2s are questions (at least 40% must be the question people ask, ending in '?'); duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image a
