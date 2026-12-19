@@ -206,3 +206,37 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-putnam-county
 - https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-long-island
 - https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-hudson-valley
+
+## Westchester, Westchester — /swann-camera-repair-westchester-county (factory research, 2026-12-19)
+
+- Swann’s support page says it does **not** offer component-level repair; for eligible products, confirmed hardware faults may be handled by replacement rather than repair. https://support.swann.com/hc/en-us/articles/54509125226649-Do-you-provide-repair-services
+- A Westchester-area security contractor advertises repair of Swann DVRs, NVRs, cameras, power supplies, cabling, and connectors, and lists its first on-site hour at $235. This is a provider’s advertised price, not an independently verified market rate. https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley
+- A local service page describes work on older Swann DVR systems, SwannView and HomeSafe app issues, and analog-to-IP migration; these are provider claims, not independently verified prevalence data. https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- A Westchester security-camera installer lists Swann among the brands it supports for installation, repair, configuration, and maintenance. https://nyitservice.com/cctv-security-camera-systems-new-york-city/
+- EMPTY — verified Westchester-specific building-entry or wiring conditions, HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit or Quora discussions, Yelp reviews, and affected businesses or blocks were not found in the gathered results.
+- EMPTY — Google PAA/PASF, AnswerThePublic-style results, Bing and DuckDuckGo question results, and Google AI Overview claims were not captured in the gathered results.
+
+### Questions people ask — Swann Camera Repair in Westchester
+
+- EMPTY — no real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured; source URL: EMPTY
+
+### AI Overview — Swann Camera Repair in Westchester
+
+- EMPTY — no Google AI Overview was captured for “swann camera repair Westchester” or “swann camera repair cost Westchester.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- https://nyitservice.com/cctv-security-camera-systems-new-york-city/
+- https://www.abstractenterprisessecuritysystems.com/cctv-repair-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nassau-county
+- https://support.swann.com/hc/en-us/articles/54509125226649-Do-you-provide-repair-services
+- https://city-smart.net/security-camera-installation-in-westchester/
+- https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://datawiresolutions.com/services/security-surveillance

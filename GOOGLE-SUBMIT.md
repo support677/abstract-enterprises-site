@@ -4268,3 +4268,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-fort-hamilton-brooklyn-ny | QUEUED
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-gravesend-brooklyn-ny | QUEUED
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley | REQUESTED 2026-12-19
+2026-12-19 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-westchester-county | QUEUED
