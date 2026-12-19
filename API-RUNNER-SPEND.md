@@ -417,3 +417,5 @@ UTC time | cost | summary
 2026-12-19T08:15Z | $0.41 | (factory) audit 300 pages (297/3359 pass so far), 1 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); FAIL §15.7 only 9 of 24 body H2s are questions (at least 40% must be the question people ask, ending in '?'); duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image a
 2026-12-19T10:49Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-19T11:13Z | $0.72 | (factory) audit 300 pages (299/3361 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL question duplicated on sibling swann-camera-repair-bronx: 'How Does a Westchester Swann Repair Move From First Call to Working System?'; question duplicated on sibling swann-camera-repair
+2026-12-19T14:01Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-19T14:25Z | $0.81 | (factory) audit 300 pages (300/3361 pass so far), 1 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); swann-camera-repair-westchester-county $0.04; FAIL og:image must be the hero job photo used on the page (not found among page images): https://www.abstractenterprisessecuritysystems.com/images
