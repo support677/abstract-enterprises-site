@@ -50,7 +50,7 @@
   "title": "How to fix a DoorBird app that says it can't connect",
   "brand": "doorbird",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -90,7 +90,7 @@
   "title": "How to fix a DoorBird system that is not logging on and is not working",
   "brand": "doorbird",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -111,7 +111,7 @@
   "title": "How to get power to the Akuvox A02 intercom",
   "brand": "akuvox",
   "model": "A02",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -121,7 +121,7 @@
   "title": "How to scan the QR code to set up the DoorBird app",
   "brand": "doorbird",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-18"
@@ -150,7 +150,7 @@
   "title": "How to make Dahua cameras record when the WiFi is off",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-18"
@@ -160,7 +160,7 @@
   "title": "How to enable push notifications for Dahua cameras on the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-18"
@@ -208,7 +208,7 @@
   "title": "How to fix Dahua cameras not saving recordings in the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research too thin: official sources do not provide a complete, current troubleshooting procedure for recordings not savi; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -290,9 +290,10 @@
   "title": "How to stop a Dahua DVR from beeping",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "asked": 2,
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-19"
  },
  {
   "slug": "how-to-download-the-dmss-app",
@@ -354,9 +355,10 @@
   "title": "How to set up the DoorBird app on my phone",
   "brand": "doorbird",
   "model": "",
-  "asked": 1,
-  "status": "todo",
-  "added": "2026-12-18"
+  "asked": 2,
+  "status": "built",
+  "added": "2026-12-18",
+  "built": "2026-12-19"
  },
  {
   "slug": "how-to-set-up-a-doorbird-intercom-in-the-doorbird-app-when-it-asks-for-a-qr-code",
@@ -408,7 +410,7 @@
   "title": "How to fix missing recording hours on a Dahua recorder",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "todo",
   "added": "2026-12-18"
  },
@@ -463,8 +465,152 @@
   "title": "How to change the DoorBird keypad PIN after installation",
   "brand": "doorbird",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "todo",
   "added": "2026-12-18"
+ },
+ {
+  "slug": "how-to-turn-on-the-white-light-on-dahua-xvr-cameras-when-it-gets-dark",
+  "title": "How to turn on the white light on Dahua XVR cameras when it gets dark",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-fix-a-dahua-recorder-that-only-shows-3-cameras-on-the-monitor",
+  "title": "How to fix a Dahua recorder that only shows 3 cameras on the monitor",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-fix-a-dahua-camera-that-is-not-working",
+  "title": "How to fix a Dahua camera that is not working",
+  "brand": "dahua",
+  "model": "",
+  "asked": 2,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-reset-the-password-on-a-dahua-security-camera-system",
+  "title": "How to reset the password on a Dahua security camera system",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-fix-the-infrared-light-on-a-dahua-camera",
+  "title": "How to fix the infrared light on a Dahua camera",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-retrieve-footage-from-a-dahua-camera-for-an-accident",
+  "title": "How to retrieve footage from a Dahua camera for an accident",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-fix-osd-name-and-time-not-displaying-on-dahua-cameras",
+  "title": "How to fix OSD name and time not displaying on Dahua cameras",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-fix-a-black-screen-with-no-mouse-arrow-in-smartpss",
+  "title": "How to fix a black screen with no mouse arrow in SmartPSS",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-view-a-dahua-dvr-from-the-phone-app",
+  "title": "How to view a Dahua DVR from the phone app",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-manage-user-accounts-on-an-akuvox-intercom",
+  "title": "How to manage user accounts on an Akuvox intercom",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-add-users-to-the-akuvox-smartplus-app",
+  "title": "How to add users to the Akuvox SmartPlus app",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-fix-dahua-cameras-that-stop-recording-at-a-specific-time",
+  "title": "How to fix Dahua cameras that stop recording at a specific time",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-fix-remote-access-to-dahua-cameras",
+  "title": "How to fix remote access to Dahua cameras",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-turn-off-a-temporary-access-code-on-an-akuvox-intercom",
+  "title": "How to turn off a temporary access code on an Akuvox intercom",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-program-a-gate-to-on-site-fobs",
+  "title": "How to program a gate to on-site fobs",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-access-the-dahua-camera-system-app-on-your-phone",
+  "title": "How to access the Dahua camera system app on your phone",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-19"
  }
 ]
