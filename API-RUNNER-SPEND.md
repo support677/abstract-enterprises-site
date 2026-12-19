@@ -415,3 +415,5 @@ UTC time | cost | summary
 2026-12-19T05:28Z | $0.49 | (factory) audit 300 pages (280/3355 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); reolink-camera-repair-westchester-county $0.03; FAIL meta description is 164 chars (required 150-160); file size 261,490 B is within 2 KB of sibling security-camera-repair-fulton-ferry-brookly
 2026-12-19T07:51Z | $0.09 | (factory) how-to guides: 2 built
 2026-12-19T08:15Z | $0.41 | (factory) audit 300 pages (297/3359 pass so far), 1 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); FAIL §15.7 only 9 of 24 body H2s are questions (at least 40% must be the question people ask, ending in '?'); duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image a
+2026-12-19T10:49Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-19T11:13Z | $0.72 | (factory) audit 300 pages (299/3361 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL question duplicated on sibling swann-camera-repair-bronx: 'How Does a Westchester Swann Repair Move From First Call to Working System?'; question duplicated on sibling swann-camera-repair
