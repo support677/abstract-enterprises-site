@@ -623,3 +623,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-19 | Smart PSS Support & Setup Putnam County | https://gamma.app/docs/nsrixsv7q2jrox2 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-putnam-county
 2026-12-19 | Smart PSS Support & Setup Rockland | https://gamma.app/docs/synhwj6ylg3egi3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-rockland-county
 2026-12-19 | Smart PSS Support & Setup Staten Island | https://gamma.app/docs/600bg3a0c6kvz0k (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-staten-island
+2026-12-19 | Smart PSS Support & Setup Queens | https://gamma.app/docs/z8hfxxeqtxb0fq2 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-queens
+2026-12-19 | Smart PSS Support & Setup Suffolk County | https://gamma.app/docs/44is3nbr08hj1os (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-suffolk-county
+2026-12-19 | Smart PSS Support & Setup Ulster County NY | https://gamma.app/docs/1dw6ijax6z6mkiq (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-ulster-county
+2026-12-19 | Smart PSS Support & Setup Westchester | https://gamma.app/docs/wx46qgf6d3mkp5m (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-westchester-county
+2026-12-19 | Super Live Plus Support & Repair Bronx NY | https://gamma.app/docs/gx47v9rnp1qizke (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-bronx
