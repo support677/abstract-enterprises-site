@@ -410,3 +410,6 @@ UTC time | cost | summary
 2026-12-19T02:15Z | $0.56 | (factory) resource pages: 2 built
 2026-12-19T02:30Z | $0.09 | (factory) how-to guides: 2 built
 2026-12-19T02:55Z | $0.54 | (factory) audit 300 pages (280/3355 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 6 passes ($0.09 so far); FAIL 10 figure images (exactly 11 required); question duplicated on sibling reolink-camera-repair-nyc: 'Which Westchester Buildings Give Reolink Cameras the Most Trouble?'; q
+2026-12-19T04:50Z | $0.20 | (factory) resource pages: 1 built
+2026-12-19T05:03Z | $0.10 | (factory) how-to guides: 2 built
+2026-12-19T05:28Z | $0.49 | (factory) audit 300 pages (280/3355 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); reolink-camera-repair-westchester-county $0.03; FAIL meta description is 164 chars (required 150-160); file size 261,490 B is within 2 KB of sibling security-camera-repair-fulton-ferry-brookly
