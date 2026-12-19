@@ -182,3 +182,12 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - First email (tip only, no link ask): Hi - quick heads-up: your page links to safewise.com's page on home security tips (https://www.safewise.com/home-security-tips/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
 - Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-security-tips/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
+## How to Increase Property Value With Home Security (2026 Facts)
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/how-to-increase-your-property-value-with-home-security/
+- Replaces dead page: https://www.safewise.com/blog/how-to-increase-your-property-value-with-home-security/
+- Sites to write (3): https://mrlocksmithvancouver.com/3-ways-security-upgrades-can-increase-homes-value/, https://www.ave4u.net/increase-the-resale-value-of-your-house-with-home-automation/, https://mrlocksmithdowntownvancouver.com/3-ways-security-upgrades-can-increase-homes-value/
+- Status: waiting on Anwar OK
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to safewise.com's page on how to increase your property value with home security (https://www.safewise.com/blog/how-to-increase-your-property-value-with-home-security/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-increase-your-property-value-with-home-security/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
+

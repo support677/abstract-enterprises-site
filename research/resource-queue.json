@@ -654,10 +654,12 @@
   "img": "tv|mount|television",
   "keywords": "keywords/support/can-you-mount-a-tv-on-brick-or-plaster-walls-in-nyc.md",
   "linkers": [],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-14",
   "tries": 1,
-  "v": 4
+  "v": 4,
+  "built": "2026-12-19",
+  "title": "Can You Mount a TV on Brick or Plaster Walls in NYC?"
  },
  {
   "kind": "support",
@@ -879,10 +881,12 @@
    "https://www.ave4u.net/increase-the-resale-value-of-your-house-with-home-automation/",
    "https://mrlocksmithdowntownvancouver.com/3-ways-security-upgrades-can-increase-homes-value/"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-16",
   "v": 4,
-  "tries": 0
+  "tries": 0,
+  "built": "2026-12-19",
+  "title": "How to Increase Property Value With Home Security (2026 Facts)"
  },
  {
   "topic": "Smart homes how to use a moisture meter",
