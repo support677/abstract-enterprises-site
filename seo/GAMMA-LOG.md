@@ -628,3 +628,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-19 | Smart PSS Support & Setup Ulster County NY | https://gamma.app/docs/1dw6ijax6z6mkiq (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-ulster-county
 2026-12-19 | Smart PSS Support & Setup Westchester | https://gamma.app/docs/wx46qgf6d3mkp5m (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-westchester-county
 2026-12-19 | Super Live Plus Support & Repair Bronx NY | https://gamma.app/docs/gx47v9rnp1qizke (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-bronx
+2026-12-19 | Super Live Plus Support & Repair Brooklyn | https://gamma.app/docs/yttm565fp1rda9m (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-brooklyn
+2026-12-19 | Super Live Plus Support & Repair Dutchess County | https://gamma.app/docs/blemsbl57ss2pfl (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-dutchess-county
+2026-12-19 | Super Live Plus App Support & Repair Manhattan NY | https://gamma.app/docs/1unktoi1eeo2pde (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-manhattan
+2026-12-19 | Super Live Plus Support & Repair Nassau County | https://gamma.app/docs/zjxf5w08z8gio2n (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-nassau-county
+2026-12-19 | Super Live Plus App Support & Repair Orange County NY | https://gamma.app/docs/srs3vktll4nxndo (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-orange-county
