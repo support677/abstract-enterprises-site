@@ -608,3 +608,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-18 | Security Camera Maintenance Nassau County NY | https://gamma.app/docs/wb9o7yk4fjmmik0 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-nassau-county
 2026-12-18 | Security Camera Maintenance Orange County NY | https://gamma.app/docs/u731ud6sq14cudr (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-orange-county
 2026-12-18 | Security Camera Maintenance Putnam County NY | https://gamma.app/docs/fdcxblsybbuf7a8 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-putnam-county
+2026-12-19 | Security Camera Maintenance Queens NY | https://gamma.app/docs/7c49ht2p3qthhmw (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-queens
+2026-12-19 | Security Camera Maintenance Rockland County NY | https://gamma.app/docs/onsundp31dsaaa8 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-rockland-county
+2026-12-19 | Security Camera Maintenance Staten Island NY | https://gamma.app/docs/rxf7gp5pv7mgk39 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-staten-island
+2026-12-19 | Security Camera Maintenance Suffolk County NY | https://gamma.app/docs/p2augyrhdsav78c (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-suffolk-county
+2026-12-19 | Security Camera Maintenance Ulster County NY | https://gamma.app/docs/t80bm9cojlgs21c (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-ulster-county
