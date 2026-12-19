@@ -4266,3 +4266,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-ulster-county | QUEUED
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-fort-hamilton-brooklyn-ny | QUEUED
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-gravesend-brooklyn-ny | QUEUED
+2026-12-19 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley | QUEUED
