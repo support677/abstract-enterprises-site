@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-19 07:37 UTC)
+# Blueprint audit (2026-12-19 10:26 UTC)
 
-Checked so far: 3,359 of 3,361 service pages (sweep position 2,130).
-Pass the full blueprint check: 297. Fail: 3,062.
-Sent back to the factory for a rebuild this run: 1 (mag-lock-installation-orange-county)
+Checked so far: 3,361 of 3,362 service pages (sweep position 2,430).
+Pass the full blueprint check: 299. Fail: 3,062.
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
