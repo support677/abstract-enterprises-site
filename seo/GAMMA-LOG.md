@@ -607,3 +607,4 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-18 | Security Camera Maintenance Manhattan NY | https://gamma.app/docs/sluvjvm4i6vsu32 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-manhattan
 2026-12-18 | Security Camera Maintenance Nassau County NY | https://gamma.app/docs/wb9o7yk4fjmmik0 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-nassau-county
 2026-12-18 | Security Camera Maintenance Orange County NY | https://gamma.app/docs/u731ud6sq14cudr (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-orange-county
+2026-12-18 | Security Camera Maintenance Putnam County NY | https://gamma.app/docs/fdcxblsybbuf7a8 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-putnam-county
