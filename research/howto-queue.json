@@ -142,8 +142,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-19"
  },
  {
   "slug": "how-to-make-dahua-cameras-record-when-the-wifi-is-off",
@@ -411,8 +412,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 2,
-  "status": "todo",
-  "added": "2026-12-18"
+  "status": "built",
+  "added": "2026-12-18",
+  "built": "2026-12-19"
  },
  {
   "slug": "how-to-check-if-a-new-dahua-dvr-is-compatible-with-existing-cameras",
@@ -466,8 +468,9 @@
   "brand": "doorbird",
   "model": "",
   "asked": 2,
-  "status": "todo",
-  "added": "2026-12-18"
+  "status": "skip",
+  "added": "2026-12-18",
+  "reason": "writer skipped: Research too thin. DoorBird's official sources confirm only that the D1101KH and D2101KH have keypad modules configurabl; fewer than 3 verified steps; no direct answer; verify fail: Re"
  },
  {
   "slug": "how-to-turn-on-the-white-light-on-dahua-xvr-cameras-when-it-gets-dark",
@@ -493,8 +496,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 2,
-  "status": "todo",
-  "added": "2026-12-19"
+  "status": "skip",
+  "added": "2026-12-19",
+  "reason": "writer skipped: Research is too thin and contradicts itself. The available Dahua sources cover different product families and different ; fewer than 3 verified steps; no direct answer"
  },
  {
   "slug": "how-to-reset-the-password-on-a-dahua-security-camera-system",
