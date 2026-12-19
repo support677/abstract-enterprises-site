@@ -185,6 +185,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-17 evening (scheduled, 01:54-01:58 UTC Dec 18, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2611 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-18T01:54:30Z, 3447 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1876 unique QUEUED URLs in 4 batches of up to 500: all 200. 3 more WAITING repair hubs now return 200 (dahua-camera-repair-long-island, adt-camera-replacement-hudson-valley, vivint-camera-replacement-hudson-valley); the other 14 still return 404 and stay WAITING. Inspected smart-pss-support-setup-nassau-county (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. Queue unchanged; next run starts at the 3 newly live WAITING hubs, then smart-pss-support-setup-nassau-county.
 2026-12-18 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 7 indexed, 0 failed, 2608 queued. 6 WAITING repair hubs now return 200; the other 11 still return 404 and stay WAITING. Requested dahua-camera-repair-long-island and vivint-camera-replacement-hudson-valley (Discovered - currently not indexed), night-owl-camera-repair-hudson-valley and dvr-nvr-repair-hudson-valley (URL is unknown to Google). adt-camera-replacement-hudson-valley and lorex-camera-repair-hudson-valley were already "URL is on Google". Then requested smart-pss-support-setup nassau-county/orange-county/rockland-county/staten-island/suffolk-county/westchester-county and super-live-plus-app-support-repair-dutchess-county (Crawled - currently not indexed). Already on Google: smart-pss-support-setup nyc/putnam-county/queens; super-live-plus-app-support-repair brooklyn/hudson-valley. Note: rockland-county was clicked inside a browser batch that timed out, so its confirmation wasn't seen; counted as requested. "Quota Exceeded" on the 12th request (super-live-plus-app-support-repair-nassau-county, Crawled - currently not indexed), which stays QUEUED; next run starts there.
 2026-12-18 evening (scheduled, 01:52-01:56 UTC Dec 19, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2617 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-19T01:52:32Z, 3467 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1872 unique QUEUED URLs in 4 batches of up to 500: all 200. 1 more WAITING repair hub now returns 200 (eufy-camera-repair-hudson-valley, URL is unknown to Google), changed to QUEUED; the other 10 still return 404 and stay WAITING. Inspected super-live-plus-app-support-repair-nassau-county (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. It stays QUEUED; next run starts at eufy-camera-repair-hudson-valley, then super-live-plus-app-support-repair-nassau-county.
+2026-12-19 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 14 indexed, 0 failed, 2601 queued. 2 more WAITING repair hubs now return 200 (reolink-camera-repair-hudson-valley, already on Google; swann-camera-repair-hudson-valley, URL is unknown to Google, requested first); the other 8 still return 404 and stay WAITING. Then requested super-live-plus-app-support-repair nassau-county/suffolk-county/westchester-county, warehouse-security-camera-installation orange-county/rockland-county/suffolk-county and wireless-camera-installation brooklyn/dutchess-county/long-island (Crawled - currently not indexed), plus wireless-camera-installation-brooklyn-ny (Alternate page with proper canonical tag in Google's June crawl; the live canonical now points to itself). Already on Google: eufy-camera-repair-hudson-valley; super-live-plus-app-support-repair-rockland-county; warehouse-security-camera-installation bronx/brooklyn/hudson-valley/long-island/nyc/putnam-county/staten-island/ulster-county/westchester-county; what-camera-app-do-i-have; wireless-camera-installation-bronx-ny. The first click at about 14:52 UTC got "Quota Exceeded" and succeeded a few minutes later (allowance looks like a rolling 24 hours). warehouse suffolk-county's first click closed with no confirmation and succeeded on retry. "Quota Exceeded" on the 12th request (wireless-camera-installation-orange-county; putnam-county got it too; both Crawled - currently not indexed); both stay QUEUED and the next run starts at orange-county.
 
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
@@ -226,9 +227,9 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-hudson-valley | REQUESTED 2026-12-18
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley | REQUESTED 2026-12-18
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-hudson-valley | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-hudson-valley | QUEUED
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-hudson-valley | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-hudson-valley | INDEXED 2026-12-19
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-hudson-valley | INDEXED 2026-12-19
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley | REQUESTED 2026-12-19
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-hudson-valley | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-hudson-valley | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-hudson-valley | WAITING
@@ -1600,28 +1601,28 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-brooklyn | INDEXED 2026-12-18
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-dutchess-county | REQUESTED 2026-12-18
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-hudson-valley | INDEXED 2026-12-18
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-nassau-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-bronx | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-hudson-valley | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-long-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-nyc | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-ulster-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-westchester-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/what-camera-app-do-i-have | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-brooklyn | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-brooklyn-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-dutchess-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-long-island | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-nassau-county | REQUESTED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-rockland-county | INDEXED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-suffolk-county | REQUESTED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/super-live-plus-app-support-repair-westchester-county | REQUESTED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-bronx | INDEXED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-brooklyn | INDEXED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-hudson-valley | INDEXED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-long-island | INDEXED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-nyc | INDEXED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-orange-county | REQUESTED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-putnam-county | INDEXED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-rockland-county | REQUESTED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-staten-island | INDEXED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-suffolk-county | REQUESTED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-ulster-county | INDEXED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-westchester-county | INDEXED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/what-camera-app-do-i-have | INDEXED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny | INDEXED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-brooklyn | REQUESTED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-brooklyn-ny | REQUESTED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-dutchess-county | REQUESTED 2026-12-19
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-long-island | REQUESTED 2026-12-19
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-orange-county | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-putnam-county | QUEUED
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-queens-ny | QUEUED
@@ -4254,10 +4255,10 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-18 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-manhattan | QUEUED
 2026-12-18 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-westchester-county | QUEUED
 2026-12-18 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-bronx | QUEUED
-2026-12-18 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-hudson-valley | QUEUED
+2026-12-18 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-hudson-valley | INDEXED 2026-12-19
 2026-12-18 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-suffolk-county | QUEUED
 2026-12-18 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-westchester-county | QUEUED
-2026-12-18 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-hudson-valley | QUEUED
+2026-12-18 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-hudson-valley | INDEXED 2026-12-19
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-nassau-county | QUEUED
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-westchester-county | QUEUED
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-rockland-county | QUEUED
@@ -4266,4 +4267,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-ulster-county | QUEUED
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-fort-hamilton-brooklyn-ny | QUEUED
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-gravesend-brooklyn-ny | QUEUED
-2026-12-19 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley | QUEUED
+2026-12-19 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley | REQUESTED 2026-12-19
