@@ -185,3 +185,8 @@ A longer version with every borough and county page is at https://www.abstracten
 - [Privacy policy](https://www.abstractenterprisessecuritysystems.com/privacy-policy)
 
 ---
+
+## How-to guides
+Step-by-step guides written from real customer questions.
+- [How to enable camera name, date and time overlay on a Dahua camera](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-enable-camera-name-date-and-time-overlay-on-a-dahua-camera/): In the Dahua camera web interface, open Camera > Encode > Overlay, enable Channel Title for the camera name and Time Title for the date and time, then save. Set the camera clock under System > General
+- [How to fix OSD name and time not displaying on Dahua cameras](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-fix-osd-name-and-time-not-displaying-on-dahua-cameras/): Open the camera’s web interface and enable the channel-title and time-title overlays under the correct menu path for your camera generation. Web 3.0 uses Setting > Camera > Video > Overlay; Web 5.0 us

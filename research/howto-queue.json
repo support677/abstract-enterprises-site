@@ -50,7 +50,7 @@
   "title": "How to fix a DoorBird app that says it can't connect",
   "brand": "doorbird",
   "model": "",
-  "asked": 3,
+  "asked": 4,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -80,7 +80,7 @@
   "title": "How to turn on the white light at night on a Dahua XVR camera",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -90,7 +90,7 @@
   "title": "How to fix a DoorBird system that is not logging on and is not working",
   "brand": "doorbird",
   "model": "",
-  "asked": 3,
+  "asked": 4,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -111,7 +111,7 @@
   "title": "How to get power to the Akuvox A02 intercom",
   "brand": "akuvox",
   "model": "A02",
-  "asked": 3,
+  "asked": 4,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -221,7 +221,7 @@
   "title": "How to unbind a Dahua NVR",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research too thin. The gathered sources do not confirm the current DMSS unbind procedure, its exact menu labels or path,; fewer than 3 verified steps; no direct answer; verify fail: Th"
@@ -277,25 +277,27 @@
   "title": "How to fix gate controls not working in the Akuvox SmartPlus app",
   "brand": "akuvox",
   "model": "",
-  "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "asked": 2,
+  "status": "skip",
+  "added": "2026-12-17",
+  "reason": "writer skipped: Research does not establish that a gate is controlled by the same Unlock function as a door, and provides no gate-contro; fewer than 3 verified steps; no direct answer; verify fail: Dr"
  },
  {
   "slug": "how-to-enable-camera-name-date-and-time-overlay-on-a-dahua-camera",
   "title": "How to enable camera name, date and time overlay on a Dahua camera",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "asked": 2,
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-20"
  },
  {
   "slug": "how-to-stop-a-dahua-dvr-from-beeping",
   "title": "How to stop a Dahua DVR from beeping",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-19"
@@ -360,7 +362,7 @@
   "title": "How to set up the DoorBird app on my phone",
   "brand": "doorbird",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-18",
   "built": "2026-12-19"
@@ -471,7 +473,7 @@
   "title": "How to change the DoorBird keypad PIN after installation",
   "brand": "doorbird",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "skip",
   "added": "2026-12-18",
   "reason": "writer skipped: Research too thin. DoorBird's official sources confirm only that the D1101KH and D2101KH have keypad modules configurabl; fewer than 3 verified steps; no direct answer; verify fail: Re"
@@ -499,7 +501,7 @@
   "title": "How to fix a Dahua camera that is not working",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "skip",
   "added": "2026-12-19",
   "reason": "writer skipped: Research is too thin and contradicts itself. The available Dahua sources cover different product families and different ; fewer than 3 verified steps; no direct answer"
@@ -536,9 +538,10 @@
   "title": "How to fix OSD name and time not displaying on Dahua cameras",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
-  "status": "todo",
-  "added": "2026-12-19"
+  "asked": 2,
+  "status": "built",
+  "added": "2026-12-19",
+  "built": "2026-12-20"
  },
  {
   "slug": "how-to-fix-a-black-screen-with-no-mouse-arrow-in-smartpss",
@@ -620,5 +623,41 @@
   "asked": 1,
   "status": "todo",
   "added": "2026-12-19"
+ },
+ {
+  "slug": "how-to-fix-cameras-that-are-not-recording-and-not-checked-on-the-search-screen-o",
+  "title": "How to fix cameras that are not recording and not checked on the Search screen on a Dahua NVR",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "how-to-see-the-camera-list-in-dmss",
+  "title": "How to see the camera list in DMSS",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "how-to-find-the-qr-code-to-set-up-the-dmss-app",
+  "title": "How to find the QR code to set up the DMSS app",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "how-to-fix-an-akuvox-intercom-when-talk-listen-and-buzz-do-not-work",
+  "title": "How to fix an Akuvox intercom when talk, listen, and buzz do not work",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-20"
  }
 ]
