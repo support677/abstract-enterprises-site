@@ -187,6 +187,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-18 evening (scheduled, 01:52-01:56 UTC Dec 19, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2617 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-19T01:52:32Z, 3467 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1872 unique QUEUED URLs in 4 batches of up to 500: all 200. 1 more WAITING repair hub now returns 200 (eufy-camera-repair-hudson-valley, URL is unknown to Google), changed to QUEUED; the other 10 still return 404 and stay WAITING. Inspected super-live-plus-app-support-repair-nassau-county (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. It stays QUEUED; next run starts at eufy-camera-repair-hudson-valley, then super-live-plus-app-support-repair-nassau-county.
 2026-12-19 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 14 indexed, 0 failed, 2601 queued. 2 more WAITING repair hubs now return 200 (reolink-camera-repair-hudson-valley, already on Google; swann-camera-repair-hudson-valley, URL is unknown to Google, requested first); the other 8 still return 404 and stay WAITING. Then requested super-live-plus-app-support-repair nassau-county/suffolk-county/westchester-county, warehouse-security-camera-installation orange-county/rockland-county/suffolk-county and wireless-camera-installation brooklyn/dutchess-county/long-island (Crawled - currently not indexed), plus wireless-camera-installation-brooklyn-ny (Alternate page with proper canonical tag in Google's June crawl; the live canonical now points to itself). Already on Google: eufy-camera-repair-hudson-valley; super-live-plus-app-support-repair-rockland-county; warehouse-security-camera-installation bronx/brooklyn/hudson-valley/long-island/nyc/putnam-county/staten-island/ulster-county/westchester-county; what-camera-app-do-i-have; wireless-camera-installation-bronx-ny. The first click at about 14:52 UTC got "Quota Exceeded" and succeeded a few minutes later (allowance looks like a rolling 24 hours). warehouse suffolk-county's first click closed with no confirmation and succeeded on retry. "Quota Exceeded" on the 12th request (wireless-camera-installation-orange-county; putnam-county got it too; both Crawled - currently not indexed); both stay QUEUED and the next run starts at orange-county.
 2026-12-19 evening (scheduled, 01:51-01:54 UTC Dec 20, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2604 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-20T01:51:34Z, 3480 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1851 unique QUEUED URLs in 4 batches of up to 500: all 200. The 8 remaining WAITING repair hubs still return 404 and stay WAITING. Inspected wireless-camera-installation-orange-county (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. Queue unchanged; next run starts at wireless-camera-installation-orange-county.
+2026-12-20 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 2 indexed (homepage, tv-installation-bath-beach-brooklyn-ny; URL is on Google), 0 failed, 2592 queued. 1 more WAITING repair hub now returns 200 (simplisafe-camera-replacement-hudson-valley, Discovered - currently not indexed) and was requested first; the other 7 still return 404 and stay WAITING. Then requested wireless-camera-installation orange-county/putnam-county/queens-ny/rockland-county/staten-island/suffolk-county/ulster-county/manhattan and tv-installation bay-ridge/bedford-stuyvesant (Crawled - currently not indexed). All 11 confirmed "Indexing requested". A first try at about 14:53 UTC returned "Quota Exceeded" (rolling 24-hour window); requests went through from 14:54 UTC. "Quota Exceeded" on the 12th request (tv-installation-bergen-beach-brooklyn-ny, Crawled - currently not indexed), which stays QUEUED; next run starts there, then tv-installation-beverley-square-brooklyn-ny (pre-inspected: Discovered - currently not indexed).
 
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
@@ -231,7 +232,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-hudson-valley | INDEXED 2026-12-19
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-hudson-valley | INDEXED 2026-12-19
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley | REQUESTED 2026-12-19
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-hudson-valley | REQUESTED 2026-12-20
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-hudson-valley | WAITING
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-hudson-valley | WAITING
 <!-- REPAIR-PRIORITY-END -->
@@ -1624,18 +1625,18 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-brooklyn-ny | REQUESTED 2026-12-19
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-dutchess-county | REQUESTED 2026-12-19
 2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-long-island | REQUESTED 2026-12-19
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-orange-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-putnam-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-queens-ny | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-rockland-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-staten-island | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-suffolk-county | QUEUED
-2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-ulster-county | QUEUED
-2026-05-05 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-manhattan | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/ | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bath-beach-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bay-ridge-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bedford-stuyvesant-brooklyn-ny | QUEUED
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-orange-county | REQUESTED 2026-12-20
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-putnam-county | REQUESTED 2026-12-20
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-queens-ny | REQUESTED 2026-12-20
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-rockland-county | REQUESTED 2026-12-20
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-staten-island | REQUESTED 2026-12-20
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-suffolk-county | REQUESTED 2026-12-20
+2026-09-02 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-ulster-county | REQUESTED 2026-12-20
+2026-05-05 | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-manhattan | REQUESTED 2026-12-20
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/ | INDEXED 2026-12-20
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bath-beach-brooklyn-ny | INDEXED 2026-12-20
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bay-ridge-brooklyn-ny | REQUESTED 2026-12-20
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bedford-stuyvesant-brooklyn-ny | REQUESTED 2026-12-20
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bergen-beach-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-beverley-square-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-boerum-hill-brooklyn-ny | QUEUED
@@ -3670,11 +3671,11 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-ridgewood-brooklyn-ny | QUEUED
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-wingate-brooklyn-ny | QUEUED
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-sunset-park-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bay-ridge-brooklyn-ny | QUEUED
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bay-ridge-brooklyn-ny | REQUESTED 2026-12-20
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/tv-installation-brighton-beach-brooklyn-ny | QUEUED
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/tv-installation-borough-park-brooklyn-ny | QUEUED
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/tv-installation-beverley-square-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bedford-stuyvesant-brooklyn-ny | QUEUED
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bedford-stuyvesant-brooklyn-ny | REQUESTED 2026-12-20
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/tv-installation-brooklyn-heights-brooklyn-ny | QUEUED
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/tv-installation-brooklyn-chinatown-brooklyn-ny | QUEUED
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/tv-installation-brooklyn-navy-yard-brooklyn-ny | QUEUED
@@ -4273,5 +4274,5 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-orange-county | QUEUED
 2026-12-19 | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-putnam-county | QUEUED
 2026-12-20 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-greenpoint-brooklyn-ny | QUEUED
-2026-12-20 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-hudson-valley | QUEUED
+2026-12-20 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-hudson-valley | REQUESTED 2026-12-20
 2026-12-20 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-kensington-brooklyn-ny | QUEUED
