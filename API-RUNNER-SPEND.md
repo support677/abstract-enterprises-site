@@ -432,3 +432,5 @@ UTC time | cost | summary
 2026-12-20T05:16Z | $0.62 | (factory) audit 300 pages (302/3363 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); FAIL duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image alt: "Link once to the area's arlo-camera-installation-prices page NYC hub, NYC"; duplicate image alt: 'Ne
 2026-12-20T08:09Z | $0.06 | (factory) how-to guides: 2 built
 2026-12-20T08:34Z | $0.55 | (factory) audit 300 pages (302/3363 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL §15.7 only 6 of 21 body H2s are questions (at least 40% must be the question people ask, ending in '?'); FAIL rendered word count 25,935 (required 12,000-25,000); FAIL duplicate image alt
+2026-12-20T11:23Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-20T11:40Z | $0.49 | (factory) audit 300 pages (302/3363 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); simplisafe-camera-replacement-westchester-county $0.04; FAIL file size 265,905 B is within 2 KB of sibling security-camera-repair-east-new-york-brooklyn-ny (267,700 B) and shares 33% of its wo
