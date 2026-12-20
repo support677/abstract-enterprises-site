@@ -242,8 +242,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-20"
  },
  {
   "slug": "how-to-fix-camera-list-not-showing-in-the-dmss-app",
@@ -251,8 +252,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "skip",
+  "added": "2026-12-17",
+  "reason": "writer skipped: The available research does not establish a complete, current troubleshooting procedure for a missing camera list in DMS; fewer than 3 verified steps; no direct answer; verify fail: Re"
  },
  {
   "slug": "how-to-fix-search-device-not-finding-cameras-in-smartpss-or-dmss",
@@ -260,8 +262,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "skip",
+  "added": "2026-12-17",
+  "reason": "writer skipped: Research does not establish current SmartPSS search steps, an official forum answer, or supported failure causes/fixes. ; fewer than 3 verified steps; no direct answer; verify fail: Re"
  },
  {
   "slug": "how-to-fix-a-temporary-code-that-does-not-work-on-an-akuvox-intercom",
@@ -269,8 +272,9 @@
   "brand": "akuvox",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "skip",
+  "added": "2026-12-17",
+  "reason": "writer skipped: Research is too thin for a complete, model-by-model troubleshooting procedure. Akuvox sources confirm different temporar; fewer than 3 verified steps; no direct answer; verify fail: No"
  },
  {
   "slug": "how-to-fix-gate-controls-not-working-in-the-akuvox-smartplus-app",
@@ -308,8 +312,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-20"
  },
  {
   "slug": "how-to-fix-a-doorbird-key-fob-that-won-t-open-the-door",
