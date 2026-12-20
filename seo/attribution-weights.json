@@ -4,7 +4,7 @@
   "bay-shore": 309.0,
   "bayside": 1.0,
   "bronx": 8484.49,
-  "brooklyn": 11882.04,
+  "brooklyn": 13101.91,
   "flushing": 154.5,
   "glendale": 1.0,
   "long-island-city": 1217.66,
@@ -12,13 +12,13 @@
   "mount-kisco": 185.4,
   "mount-tremper": 2792.07,
   "new-york": 3720.81,
-  "queens": 1445.14,
+  "queens": 2613.35,
   "rhinebeck": 567.97,
   "westchester": 185.4,
   "white-plains": 279.07,
   "woodside": 1.0
  },
- "generated": "2026-12-19T08:14:59.999548+00:00",
+ "generated": "2026-12-20T08:15:00.000116+00:00",
  "service": {
   "intercom-repair": 280.36,
   "security-camera-installation": 1.0
