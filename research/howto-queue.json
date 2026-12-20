@@ -332,17 +332,19 @@
   "brand": "akuvox",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-20"
  },
  {
   "slug": "how-to-set-up-a-door-code-for-multiple-apartments",
-  "title": "How to set up a door code for multiple apartments",
+  "title": "How to set up a door code for multiple apartments (Akuvox SmartPlus)",
   "brand": "akuvox",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-20"
  },
  {
   "slug": "how-to-add-a-door-code-for-a-resident",
