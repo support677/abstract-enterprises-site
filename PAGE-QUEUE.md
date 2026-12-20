@@ -284,7 +284,7 @@ LIVE | simplisafe-camera-replacement-bronx | SimpliSafe Camera Replacement | Bro
 TODO | simplisafe-camera-replacement-staten-island | SimpliSafe Camera Replacement | Staten Island | up /simplisafe-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | simplisafe-camera-replacement-nassau-county | SimpliSafe Camera Replacement | Nassau | up /simplisafe-camera-replacement-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | simplisafe-camera-replacement-suffolk-county | SimpliSafe Camera Replacement | Suffolk | up /simplisafe-camera-replacement-long-island | (631) 407-2884 | GBP Brooklyn
-BUILDING 2026-12-20T11:24Z factory | simplisafe-camera-replacement-westchester-county | SimpliSafe Camera Replacement | Westchester | up /simplisafe-camera-replacement-hudson-valley | (914) 877-2578 | GBP Bronx
+LIVE | simplisafe-camera-replacement-westchester-county | SimpliSafe Camera Replacement | Westchester | up /simplisafe-camera-replacement-hudson-valley | (914) 877-2578 | GBP Bronx
 TODO | simplisafe-camera-replacement-rockland-county | SimpliSafe Camera Replacement | Rockland | up /simplisafe-camera-replacement-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | simplisafe-camera-replacement-orange-county | SimpliSafe Camera Replacement | Orange | up /simplisafe-camera-replacement-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | simplisafe-camera-replacement-putnam-county | SimpliSafe Camera Replacement | Putnam | up /simplisafe-camera-replacement-hudson-valley | (845) 640-3835 | GBP Bronx

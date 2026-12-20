@@ -229,3 +229,43 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley
 - https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-dutchess
 - https://www.consumeraffairs.com/homeowners/simplisafe.html?page=3
+
+## Westchester, Westchester — /simplisafe-camera-replacement-westchester-county (factory research, 2026-12-20)
+
+- SimpliSafe’s support page says existing customers can buy additional products or cameras and distinguishes Gen 3 from Gen 2 systems. It does not establish local replacement labor or compatibility for a particular camera — https://support.simplisafe.com/articles/orders-warranty/how-to-buy-additional-products-sensors-or-cameras-for-your-existing-simplisafe-system
+- A security-camera repair provider describes SimpliSafe SimpliCam and Outdoor Camera units as sealed products without field-serviceable parts, and says replacement is generally through warranty service or buying a new unit. This is a provider’s assessment, not a SimpliSafe warranty determination — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- A local service provider says Wi-Fi-only cameras can struggle when far from the router or where stone-and-cedar construction weakens signal. This is provider-published local service guidance; no independent Westchester measurement was found in the available results — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- A Westchester camera-installation page describes homes, co-ops, condos, and apartments as local installation settings, but its results do not establish which building types have SimpliSafe replacement needs — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- A Westchester apartment-building camera page says local building departments may treat low-voltage cable differently from new electrical circuits and may scrutinize fire-rated penetrations, new recorder outlets, or work in landmark and architectural-review districts. This concerns building camera work generally, not a confirmed SimpliSafe-specific rule — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-westchester-county
+- A Westchester commercial camera page reports that some villages and historic districts have facade or exterior-mounting rules. No specific LPC rule or SimpliSafe replacement determination was verified — https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-westchester-county
+- **HPD violations:** EMPTY — no relevant result found in the available search results.
+- **311 complaints:** EMPTY — no relevant result found in the available search results.
+- **DOB permits:** EMPTY — no relevant result found in the available search results.
+- **Local news, Reddit, Quora, Yelp, and block- or business-specific evidence:** EMPTY — no relevant result found in the available search results.
+- **Google PAA/PASF, AnswerThePublic-style questions, Bing, and DuckDuckGo:** EMPTY — the available search results do not provide those result features or question lists.
+- **Google AI Overview for the requested searches:** EMPTY — no AI Overview text or cited sources were returned in the available search results.
+
+### Questions people ask — SimpliSafe Camera Replacement in Westchester
+
+- EMPTY — no real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were available to verify.
+
+### AI Overview — SimpliSafe Camera Replacement in Westchester
+
+- EMPTY — no AI Overview appeared in the available search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/smart-home-installation-westchester-county
+- https://www.lowvoltagenation.com/posts/westchester-county-new-york-security-camera-permit-requirements
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/alarm-com-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-queens
+- https://support.simplisafe.com/articles/orders-warranty/how-to-buy-additional-products-sensors-or-cameras-for-your-existing-simplisafe-system
+- https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-bronx
+- https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-nyc
