@@ -644,3 +644,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-19 | Ubiquiti UniFi Camera Installation Brooklyn NY | https://gamma.app/docs/2p97qght4pwxk1k (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-brooklyn
 2026-12-19 | Ubiquiti UniFi Camera Installation Dutchess County | https://gamma.app/docs/s26p6e0xv4tvzyj (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-dutchess-county
 2026-12-19 | Ubiquiti UniFi Camera Installation Manhattan NY | https://gamma.app/docs/1dhoqxexxaam9xw (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-manhattan
+2026-12-20 | Ubiquiti UniFi Camera Installation Nassau County | https://gamma.app/docs/uxcb6r4s0iowdys (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-nassau-county
+2026-12-20 | Ubiquiti UniFi Camera Installation Orange County | https://gamma.app/docs/vavg2xwigmpyc4v (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-orange-county
+2026-12-20 | Ubiquiti Camera Installation Putnam County NY | https://gamma.app/docs/woo8b42eolknubq (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-putnam-county
+2026-12-20 | Ubiquiti UniFi Camera Installation Queens NY | https://gamma.app/docs/zc1lew4dzjerxpb (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-queens
+2026-12-20 | Ubiquiti UniFi Camera Installation Rockland NY | https://gamma.app/docs/av03yfvpwm0adyj (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-rockland-county
