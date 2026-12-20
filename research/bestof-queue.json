@@ -21,8 +21,10 @@
   "img": "intercom|buzzer",
   "area": "NYC",
   "year": 2027,
-  "status": "todo",
-  "added": "2026-12-15"
+  "status": "video-todo",
+  "added": "2026-12-15",
+  "scripted": "2026-12-20",
+  "title": "Top 7 Video Intercoms for NYC Apartment Buildings (2027)"
  },
  {
   "topic": "Best Mag Lock and Buzzer Setups for NYC Bodegas and Stores (2027)",

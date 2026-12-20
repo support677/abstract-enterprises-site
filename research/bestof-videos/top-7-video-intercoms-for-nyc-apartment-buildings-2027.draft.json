@@ -1,0 +1,266 @@
+{
+ "title": "Top 7 Video Intercoms for NYC Apartment Buildings (2027)",
+ "meta": "A sourced shortlist of seven video intercoms for NYC apartment buildings: what each offers, what to verify, and what NYC rules require.",
+ "answer": "The seven video intercoms worth bidding for an NYC apartment building are ButterflyMX, 2N IP Verso, Aiphone IXG, Akuvox, DoorBird, Comelit and Swiftlane. This is a sourced shortlist, not a ranked test. NYC's intercom rule requires voice communication and door release, not video, so choose the system that fits your building's wiring, residents and door hardware.",
+ "picks": [
+  {
+   "name": "ButterflyMX",
+   "best_for": "Larger or managed buildings that want a cloud-based touchscreen entry panel with mobile access.",
+   "why": [
+    "A 2026 DoorVi comparison describes it as a cloud-based system with a touchscreen entry panel.",
+    "The same comparison reports mobile access and building access-control features.",
+    "Third-party reporting puts software at $30–$42 per apartment per year, with hardware quoted or priced separately.",
+    "EntryPoint Security's 2026 guide lists it for larger or more managed properties."
+   ],
+   "watch_out": "Software fees recur per apartment, and one Reddit resident reported the door showing unlocked while staying locked. That is a single anecdote, so ask about lock compatibility and commissioning tests.",
+   "ny_note": "NYC's rule requires voice communication and door release, and the in-apartment device must be readily accessible. Confirm an app-based setup satisfies that for your building."
+  },
+  {
+   "name": "2N IP Verso 2.0 (My2N)",
+   "best_for": "Buildings that want a modular IP intercom with a Full HD camera and mobile answering.",
+   "why": [
+    "2N's product page lists a modular IP intercom with a Full HD camera and QR-code reading.",
+    "The 2N mobile app supports Android 6+ and iOS 12+, per the manufacturer.",
+    "A 2026 WebPossible comparison describes PIN/QR guest credentials and mobile access through My2N.",
+    "EntryPoint Security's 2026 guide lists 2N for larger or more managed properties."
+   ],
+   "watch_out": "App cost and subscription terms are not established in the sources. The reported figures come from a third-party comparison, not a manufacturer quote.",
+   "ny_note": "The sources don't show how it performs in NYC brick or concrete buildings. Network and wiring have to be assessed on site."
+  },
+  {
+   "name": "Aiphone IXG",
+   "best_for": "Multi-tenant buildings that want a manufacturer-backed IP system with an app option, including some video upgrades.",
+   "why": [
+    "Aiphone's system catalog says the mobile app requires an IXGW-GW gateway and an internet connection.",
+    "The catalog lists up to eight apps per residential unit.",
+    "A 2026 4Wires comparison reports monthly, annual or lifetime app license choices.",
+    "EntryPoint Security's 2026 guide suggests Aiphone for smaller walk-ups with existing wiring and for some video upgrades."
+   ],
+   "watch_out": "Confirm which functions need a license, whether existing wiring can be reused, and the total cost of indoor stations and installation.",
+   "ny_note": "The in-apartment device must be readily accessible to the occupant under NYC's rule. Indoor stations help with that, but verify the design with a code professional."
+  },
+  {
+   "name": "Akuvox SmartPlus",
+   "best_for": "Buildings that want an IP intercom with a resident app and a property-manager portal.",
+   "why": [
+    "A 2026 4Wires comparison describes an IP intercom with a resident app and property-manager portal.",
+    "EntryPoint Security's 2026 guide lists Akuvox for some video upgrades and for larger or managed properties.",
+    "App fees are set through sales or an installer, so a written quote settles ongoing costs."
+   ],
+   "watch_out": "Ongoing service costs aren't published in the sources. Get them in writing before you commit.",
+   "ny_note": "The sources give no NYC-specific performance data for Akuvox. Check lock compatibility and network setup at your building."
+  },
+  {
+   "name": "DoorBird D21DKH",
+   "best_for": "Buildings that want a weather-rated multi-tenant IP video door station.",
+   "why": [
+    "DoorBird's datasheet lists 720p video and IP65 weather protection.",
+    "The datasheet lists calls to smartphones, tablets, IP phones and landlines.",
+    "A DoorBird shop page describes a model for buildings with up to 500 units, PoE-capable LAN, two-way audio, motion sensing and RFID."
+   ],
+   "watch_out": "Verify current model availability, directory capacity, service fees and compatibility with your locks and network. The only price comparison found is from 2021 and too old to use.",
+   "ny_note": "IP65 is the manufacturer's weather-protection rating for the station. The sources don't test it against NYC conditions."
+  },
+  {
+   "name": "Comelit",
+   "best_for": "Buildings that want a choice between a one-time license and a subscription, and may be doing a video upgrade.",
+   "why": [
+    "A 2026 4Wires comparison reports both one-time-license and subscription options.",
+    "EntryPoint Security's 2026 guide suggests Comelit for some video upgrades."
+   ],
+   "watch_out": "The sources don't establish current NYC installed pricing or which features each license includes. Ask for a model-specific quote.",
+   "ny_note": "No NYC-specific performance or approval data was found. Confirm wiring reuse and door-release hardware with your installer."
+  },
+  {
+   "name": "Swiftlane",
+   "best_for": "Larger or more managed properties that want a software-driven entry system.",
+   "why": [
+    "EntryPoint Security's 2026 buyer's guide lists Swiftlane among options for larger or more managed properties.",
+    "It is one of the seven systems that guide compares for multifamily and commercial buildings."
+   ],
+   "watch_out": "The sources give little product detail on Swiftlane beyond that guide, which is a vendor guide and not an independent test. Request current specs and terms.",
+   "ny_note": "The research doesn't cover NYC installation constraints for Swiftlane. Confirm with building management and your installer."
+  }
+ ],
+ "stats": [
+  {
+   "fact": "2N IP Verso 2.0 is a modular IP intercom with a Full HD camera and QR-code reading; the 2N mobile app supports Android 6+ and iOS 12+.",
+   "source": "2N (Axis Communications)",
+   "url": "https://www.2n.com/en-US/products/intercoms/2n-ip-verso-2/",
+   "date": "2026-10"
+  },
+  {
+   "fact": "DoorBird D21DKH datasheet lists 720p video, IP65 weather protection, and calls to smartphones, tablets, IP phones and landlines.",
+   "source": "Bird Home Automation GmbH (DoorBird)",
+   "url": "https://www.doorbird.com/downloads/datasheet/datasheet_d21dkh_en.pdf",
+   "date": "2026-10"
+  },
+  {
+   "fact": "A DoorBird shop page describes a model for buildings with up to 500 units, PoE-capable LAN, two-way audio, motion sensing and RFID.",
+   "source": "Bird Home Automation GmbH (DoorBird)",
+   "url": "https://www.doorbird.com/en/shop/?ean=4251489652242",
+   "date": "2026-12"
+  },
+  {
+   "fact": "The Aiphone IXG mobile app requires an IXGW-GW gateway and an internet connection; the catalog lists up to eight apps per residential unit.",
+   "source": "Aiphone",
+   "url": "https://www.aiphone.net/products/brochure/documents/pdf/ixg_system_catalog.pdf",
+   "date": "2026-10"
+  },
+  {
+   "fact": "ButterflyMX software is reported at $30–$42 per apartment per year, with hardware quoted or priced separately (third-party comparison).",
+   "source": "DoorVi",
+   "url": "https://www.doorvi.co/blog/best-video-intercom-system-apartment-buildings",
+   "date": "2026-12"
+  },
+  {
+   "fact": "Akuvox app fees are set through sales or an installer; Aiphone offers monthly, annual or lifetime license choices; Comelit offers one-time-license and subscription options.",
+   "source": "4Wires",
+   "url": "https://www.4wires.com/intercom-systems/butterflymx-alternatives/",
+   "date": "2026-12"
+  },
+  {
+   "fact": "2N / My2N is described with PIN/QR guest credentials and mobile access.",
+   "source": "WebPossible",
+   "url": "https://webpossible.com/property-management-software/multifamily-access-control/vendors/",
+   "date": "2026-12"
+  },
+  {
+   "fact": "A buyer's guide compares seven options (Akuvox, ButterflyMX, Aiphone, Lee Dan, Comelit, 2N, Swiftlane) and groups them by building scenario; it is a vendor guide, not an independent test.",
+   "source": "EntryPoint Security",
+   "url": "https://www.entrypointsecurity.net/resources/best-intercom-systems-nyc-apartment-buildings",
+   "date": "2026-12"
+  },
+  {
+   "fact": "NYC rule 1 RCNY §42-01 describes a bell/buzzer or speaking-and-listening device for voice communication with someone at the required main entrance, plus a mechanism to release the door lock; the in-apartment device must be readily accessible. It does not specify video.",
+   "source": "NYC Department of Buildings",
+   "url": "https://www.nyc.gov/assets/buildings/rules/1_RCNY_42-01.pdf",
+   "date": "2026-11"
+  },
+  {
+   "fact": "NYC Administrative Code §25-151: certain Class A multiple dwellings erected or converted after January 1, 1968, with eight or more apartments, must have self-closing, self-locking doors at specified entrances; apartment intercom devices must be readily accessible.",
+   "source": "NYC Administrative Code (American Legal Publishing)",
+   "url": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCrules/0-0-0-57173",
+   "date": "2026-12"
+  },
+  {
+   "fact": "NYCHA design guidance says user-operated intercom components, including base stations and directories, should be accessible and readily operable by residents and visitors with disabilities.",
+   "source": "NYCHA Design Guidelines",
+   "url": "https://designguidelines.nycha.info/entrances-exits/",
+   "date": "2026-11"
+  },
+  {
+   "fact": "NYPD reported 5,029 residential burglaries through November 2026, down 18.8%, and 10,246 total burglaries, down 13.3%, versus the same period in 2025. This does not show that intercoms caused the decline.",
+   "source": "NYPD",
+   "url": "https://www.nyc.gov/site/nypd/news/PR018/nypd-fewest-shooting-incidents-shooting-victims-murders-recorded-history-the",
+   "date": "2026-12"
+  }
+ ],
+ "sections": [
+  {
+   "h2": "What NYC requires before you choose a video intercom",
+   "paras": [
+    "NYC's rule, 1 RCNY §42-01, sets a voice-and-release baseline. It describes a bell or buzzer, or a speaking-and-listening device, that lets an apartment occupant talk by voice with someone at the required main entrance. It also requires a way to release the door lock, and the in-apartment device must be readily accessible. It does not mention video.",
+    "NYC Administrative Code §25-151 covers entrance doors, locks and intercommunication systems. It applies to certain Class A multiple dwellings erected or converted after January 1, 1968, with eight or more apartments. Whether it covers your building depends on the building and the entrance, so verify with the Department of Buildings or a qualified code professional."
+   ],
+   "bullets": [
+    "Video is an upgrade, not the legal minimum.",
+    "A panel alone doesn't establish compliance. The system needs communication and door release.",
+    "Ask your code professional whether a smartphone-only design satisfies the rule. The rule doesn't expressly say it does."
+   ]
+  },
+  {
+   "h2": "How to choose the best intercom system for apartment buildings",
+   "paras": [
+    "The sources don't support a ranking. They support matching a system to the building. EntryPoint Security's 2026 guide suggests Lee Dan or Aiphone for smaller walk-ups with existing wiring, Comelit, Akuvox or Aiphone for some video upgrades, and ButterflyMX, Akuvox, Aiphone, Swiftlane or 2N for larger or more managed properties. That is a vendor guide, not an independent test.",
+    "Start with the building: existing wiring, door and lock hardware, network, power and backup behavior, resident needs, and any co-op or landlord approvals."
+   ],
+   "bullets": [
+    "Specify the whole system: entrance station, apartment answering method, door-release hardware, wiring or network, power and access-control integration.",
+    "Ask for itemized bids that separate equipment, installation, wiring or network work, per-apartment software, cellular or VoIP service, licenses and maintenance.",
+    "Have residents test calls, video, door release and app access before sign-off."
+   ]
+  },
+  {
+   "h2": "NYC realities: accessibility, security context and what the research doesn't prove",
+   "paras": [
+    "NYCHA's design guidance says user-operated intercom components should be accessible and readily operable by residents and visitors with disabilities. That is NYCHA guidance, not a rule for every private building, but it is a useful check against an app-only design.",
+    "On security context, the NYPD reported 5,029 residential burglaries through November 2026, down 18.8% from the same period in 2025. Those figures don't show that video intercoms caused the decline or measure any product's effect on crime.",
+    "The sources also don't show how any system performs through NYC brick or concrete, whether a particular co-op will approve an install, or how often any product fails. Those answers depend on your building, so get a site survey."
+   ]
+  },
+  {
+   "h2": "Intercom installation cost: what the sources support",
+   "paras": [
+    "The sources don't give a dependable installed-cost range for NYC. The clearest recent figure is third-party: ButterflyMX software at $30–$42 per apartment per year, with hardware quoted or priced separately. Treat it as a reference and not a quote.",
+    "Panel prices rarely equal installed-system prices. Wiring, network work, accessories, service and licensing all change the total. Ask any installer for an itemized intercom installation quote based on your door count, apartment count and wiring."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the best intercom system for apartment buildings in NYC?",
+   "a": "The sources don't rank products. They support a shortlist of ButterflyMX, 2N, Aiphone IXG, Akuvox, DoorBird, Comelit and Swiftlane. The right one depends on your building's wiring, door hardware, size and residents. Get itemized bids from a licensed installer."
+  },
+  {
+   "q": "Does NYC law require a video intercom?",
+   "a": "No. The cited NYC rule, 1 RCNY §42-01, describes voice communication with someone at the main entrance plus a way to release the door lock. It doesn't specify video. Video is an optional upgrade."
+  },
+  {
+   "q": "How much does intercom installation cost in NYC?",
+   "a": "The sources don't establish a reliable NYC installed-cost range. A third-party 2026 comparison reports ButterflyMX software at $30–$42 per apartment per year, with hardware quoted separately. Ask for an itemized quote that covers equipment, installation, wiring, software, licenses and service."
+  },
+  {
+   "q": "Can I upgrade my apartment intercom system?",
+   "a": "Often, but it depends on the building. EntryPoint Security's 2026 guide points to Aiphone and Lee Dan for buildings with existing wiring, and to Comelit, Akuvox or Aiphone for some video upgrades. Confirm wiring reuse, door-release hardware and any approvals first."
+  },
+  {
+   "q": "Can a smartphone-only system meet the intercom requirement?",
+   "a": "Not established. The NYC rule calls for communication between the apartment occupant and the person at the entrance, plus door release, and says the in-apartment device must be readily accessible. It doesn't expressly say a smartphone-only setup is enough. Confirm the design with a code professional."
+  },
+  {
+   "q": "How does an apartment intercom system work?",
+   "a": "A visitor calls an apartment from the building entrance. The resident hears, or with video also sees, the visitor and releases the door remotely."
+  },
+  {
+   "q": "Do video intercoms reduce burglary?",
+   "a": "The sources don't show that. NYPD reported residential burglaries down 18.8% through November 2026 versus the same period in 2025, but those figures don't measure any intercom's effect."
+  }
+ ],
+ "video": {
+  "hook": "Top 7 Video Intercoms for NYC Apartment Buildings (2027), this is Abstract Enterprises Security Systems.",
+  "intro": "Here is the short answer. For an apartment building in New York City, the shortlist is ButterflyMX, 2N, Aiphone IXG, Akuvox, DoorBird, Comelit and Swiftlane. This is not a ranked test. We chose these from sourced facts: manufacturer specifications, 2026 comparison guides, and the NYC intercom rule. One fact first. The city rule requires voice communication and a door release. It does not require video. So video is an upgrade, and the right system depends on your building. Let's go through them.",
+  "chapters": [
+   {
+    "title": "ButterflyMX",
+    "script": "First, ButterflyMX. A 2026 DoorVi comparison describes it as a cloud-based system with a touchscreen entry panel, and reports mobile access and building access-control features. On cost, that same comparison reports software at thirty to forty-two dollars per apartment per year, with hardware quoted or priced separately. That is a third-party figure, so confirm current terms before you budget. One thing to ask about: a Reddit post from a resident describes the intercom saying the door was unlocked while it stayed locked. That is one person's report and doesn't show how common it is. But it is a good reason to ask about lock compatibility, commissioning tests and outage procedures. In an NYC building, remember the in-apartment device must be readily accessible to the occupant."
+   },
+   {
+    "title": "2N IP Verso 2.0",
+    "script": "Second, the 2N IP Verso 2.0. According to 2N, it is a modular IP intercom with a Full HD camera and QR-code reading. The 2N mobile app supports Android 6 and up, and iOS 12 and up. A 2026 WebPossible comparison describes PIN and QR guest credentials and mobile access through My2N. EntryPoint Security's 2026 guide lists 2N for larger or more managed properties. What to watch: the research doesn't establish the app's current cost or subscription terms. The figures reported come from a third-party comparison, not a manufacturer quote. And nothing in the sources shows how it performs through brick or concrete, so that needs a site survey."
+   },
+   {
+    "title": "Aiphone IXG",
+    "script": "Third, Aiphone IXG. Aiphone's own system catalog says the mobile app requires an IXGW-GW gateway and an internet connection. It lists up to eight apps per residential unit. A 2026 4Wires comparison reports monthly, annual or lifetime license choices. EntryPoint Security's guide suggests Aiphone for smaller walk-ups with existing wiring, and for some video upgrades. That makes it worth a look if you're upgrading in an older NYC building. Before you commit, confirm which functions need a license, whether your existing wiring can be reused, and the total cost of indoor stations and installation."
+   },
+   {
+    "title": "Akuvox SmartPlus",
+    "script": "Fourth, Akuvox SmartPlus. A 2026 4Wires comparison describes an IP intercom with a resident app and a property-manager portal. EntryPoint Security's 2026 guide lists Akuvox for some video upgrades and for larger or more managed properties. The cost detail to know: the comparison says app fees are set through sales or an installer. So there is no public number to rely on. Get a written quote, and ask exactly what ongoing service costs apply. The sources give no NYC-specific performance data for Akuvox, so check lock compatibility and network setup at your own building."
+   },
+   {
+    "title": "DoorBird D21DKH",
+    "script": "Fifth, DoorBird. The D21DKH is a multi-tenant IP video door station. DoorBird's datasheet lists 720p video, IP65 weather protection, and calls to smartphones, tablets, IP phones and landlines. A manufacturer shop page describes a model for buildings with up to 500 units, with PoE-capable LAN, two-way audio, motion sensing and RFID. IP65 is the manufacturer's weather rating, not a test against New York winters. What to verify: current model availability, directory capacity, service fees and compatibility with your locks and network. The only price comparison we found was from 2021, so don't use it for a budget."
+   },
+   {
+    "title": "Comelit",
+    "script": "Sixth, Comelit. A 2026 4Wires comparison reports that Comelit offers both one-time-license and subscription options. That matters if you'd rather pay once than pay per apartment every year. EntryPoint Security's guide also suggests Comelit for some video upgrades. The limits: the sources don't establish current NYC installed pricing, or which features each license includes. Ask for a model-specific quote, and have your installer check wiring reuse and door-release hardware before you sign anything."
+   },
+   {
+    "title": "Swiftlane",
+    "script": "Seventh, Swiftlane. EntryPoint Security's 2026 buyer's guide lists Swiftlane among the options for larger or more managed properties. It is one of seven systems that guide compares for multifamily and commercial buildings. I'll be straight about the limits. Our sources have less product detail on Swiftlane than on the others, and that guide is a vendor guide, not an independent test. So ask Swiftlane for current specifications and terms. Then check them against your building's door hardware, network and management requirements, the same checklist as every other system on this list."
+   }
+  ],
+  "outro": "Here is how to choose. Start with the NYC baseline: voice communication, door release, and an in-apartment device that is readily accessible. Then match the system to your wiring, door hardware, residents and management setup. Get itemized quotes that separate equipment, installation, per-apartment software and service. Have residents test calls, video and door release before you accept the job. The research doesn't prove how any product performs in a given building, which is why a site survey matters. Abstract Enterprises Security Systems has been licensed in New York since 2002. To book an assessment, use the link in the description."
+ },
+ "skip": ""
+}
