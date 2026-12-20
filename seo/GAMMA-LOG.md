@@ -654,3 +654,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-20 | Ubiquiti UniFi Camera Installation Ulster County | https://gamma.app/docs/t7l6talym2b3vkd (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-ulster-county
 2026-12-20 | Ubiquiti UniFi Camera Installation Westchester NY | https://gamma.app/docs/r8l92030v3qg6j4 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-westchester-county
 2026-12-20 | Uniview Camera Installation Bronx NY | https://gamma.app/docs/unbbnujvajhgcz0 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/uniview-camera-installation-bronx
+2026-12-20 | Uniview Camera Installation Brooklyn NY | https://gamma.app/docs/2yw886642hd0txq (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/uniview-camera-installation-brooklyn
+2026-12-20 | Uniview Camera Installation Dutchess County NY | https://gamma.app/docs/kpp8nvgi6jmk1jv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/uniview-camera-installation-dutchess-county
+2026-12-20 | Uniview Camera Installation Manhattan NY | https://gamma.app/docs/3n8eov5ojnepvtg (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/uniview-camera-installation-manhattan
+2026-12-20 | Uniview Camera Installation Nassau County NY | https://gamma.app/docs/o9k4dnxzhozq7ra (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/uniview-camera-installation-nassau-county
+2026-12-20 | Uniview Camera Installation Orange County | https://gamma.app/docs/i629f8fqjll4ivk (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/uniview-camera-installation-orange-county
