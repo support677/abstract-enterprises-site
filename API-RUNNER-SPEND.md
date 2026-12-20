@@ -430,3 +430,5 @@ UTC time | cost | summary
 2026-12-20T02:30Z | $0.82 | (factory) audit 300 pages (302/3363 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 6 passes ($0.09 so far); FAIL meta description is 177 chars (required 150-160); §15.7 only 7 of 22 body H2s are questions (at least 40% must be the question people ask, ending in '?'); duplicate imag
 2026-12-20T04:54Z | $0.12 | (factory) how-to guides: 2 built
 2026-12-20T05:16Z | $0.62 | (factory) audit 300 pages (302/3363 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); FAIL duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image alt: "Link once to the area's arlo-camera-installation-prices page NYC hub, NYC"; duplicate image alt: 'Ne
+2026-12-20T08:09Z | $0.06 | (factory) how-to guides: 2 built
+2026-12-20T08:34Z | $0.55 | (factory) audit 300 pages (302/3363 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL §15.7 only 6 of 21 body H2s are questions (at least 40% must be the question people ask, ending in '?'); FAIL rendered word count 25,935 (required 12,000-25,000); FAIL duplicate image alt
