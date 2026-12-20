@@ -643,3 +643,4 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-19 | Ubiquiti UniFi Camera Installation Bronx NY | https://gamma.app/docs/5yoytn2f66lcv2x (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-bronx
 2026-12-19 | Ubiquiti UniFi Camera Installation Brooklyn NY | https://gamma.app/docs/2p97qght4pwxk1k (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-brooklyn
 2026-12-19 | Ubiquiti UniFi Camera Installation Dutchess County | https://gamma.app/docs/s26p6e0xv4tvzyj (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-dutchess-county
+2026-12-19 | Ubiquiti UniFi Camera Installation Manhattan NY | https://gamma.app/docs/1dhoqxexxaam9xw (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-manhattan
