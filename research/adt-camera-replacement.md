@@ -295,3 +295,41 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-nyc
 - https://www.adt.com/local/ny/fishkill
 - https://ecode360.com/45504932
+
+## Suffolk, Suffolk — /adt-camera-replacement-suffolk-county (factory research, 2026-12-21)
+
+- A Long Island service page advertises ADT camera replacement across Nassau and Suffolk counties, with an assessment visit starting at $225 and additional work quoted in writing. This is a contractor’s advertised price, not an independently verified local market rate — https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-long-island
+- A Suffolk County camera-repair page lists single-camera replacement at $300–$720 and DVR/NVR replacement at $840–$1,800. These are the page’s stated prices, not independently verified estimates — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- A Suffolk County installation page describes work for residential homes, commercial properties, retail centers, offices, restaurants, wineries, and waterfront estates, and mentions camera replacement and analog-to-digital upgrades. It does not establish which building types have ADT equipment or how often replacement is needed — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+- A Long Island Reddit thread discusses an ADT quote for two outdoor cameras at $69.99 per month, with installation and equipment described as free. It is a user’s reported quote, not a verified replacement price or Suffolk-specific service record — https://www.reddit.com/r/longisland/comments/1wvcny4/house_security_systems/
+- **EMPTY** — No verified Suffolk-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news reports, or business/block-level evidence about ADT camera replacement was found in the available search results.
+- **EMPTY** — No verified local evidence about Suffolk building entry conditions, existing wiring, or AV configurations specific to ADT camera replacement was found.
+
+### Questions people ask — ADT Camera Replacement in Suffolk
+
+- **EMPTY** — No actual Google People Also Ask, People Also Search For, or related-search questions were captured.
+- **EMPTY** — No AnswerThePublic-style question results were captured.
+- **EMPTY** — No Bing or DuckDuckGo question results were captured.
+- **EMPTY** — No Reddit post asking specifically about ADT camera replacement in Suffolk was found; the available Long Island thread concerns an ADT camera quote, not replacement — https://www.reddit.com/r/longisland/comments/1wvcny4/house_security_systems/
+- **EMPTY** — No Quora questions, Yelp reviews about comparable nearby replacement services, or questions from X, YouTube, TikTok, Hacker News, or Polymarket were captured.
+
+### AI Overview — ADT Camera Replacement in Suffolk
+
+- **EMPTY** — No Google AI Overview text or cited sources were captured for “adt camera replacement Suffolk” or “adt camera replacement cost Suffolk.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-madison-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-suffolk-county
+- https://www.reddit.com/r/longisland/comments/1wvcny4/house_security_systems/
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-orange-county
+- https://www.yelp.com/biz/adt-security-services-west-henrietta
+- https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-brooklyn
