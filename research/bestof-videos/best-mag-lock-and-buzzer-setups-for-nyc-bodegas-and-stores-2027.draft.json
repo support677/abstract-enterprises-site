@@ -1,0 +1,258 @@
+{
+ "title": "Best Mag Lock and Buzzer Setups for NYC Bodegas and Stores (2027)",
+ "meta": "Mag lock and buzzer setups for NYC bodegas and stores, ranked by what the NYC code allows: power-loss release, UL 294 listing, and one-hand exit.",
+ "answer": "The best setup for an NYC bodega or store is a buzzer or intercom for entry, plus a code-compliant exit. If you use a mag lock, it needs a one-hand release that cuts power, release on power loss, and a UL 294 listing. The sources don't rank brands or models, so the picks below are setup types. Your door, occupancy and building decide which one is allowed.",
+ "picks": [
+  {
+   "name": "Audio intercom buzzer with remote release",
+   "best_for": "Stores that want staff to speak with a visitor before releasing the door, with no video needed.",
+   "why": [
+    "Staff can talk to the visitor first, then trigger a release relay (a general description of common operation).",
+    "It is the simplest option in the research, because it needs no camera, display or app.",
+    "It fits the design direction the research calls sensible: buzzer entry for visitors, free code-compliant egress from inside."
+   ],
+   "watch_out": "The research gives no product comparison or price. The buzzer cannot be the only way out of the store.",
+   "ny_note": "The NYC code excerpt requires an obvious, one-hand-operated release on a magnetically locked egress door. A buzzer release does not replace it."
+  },
+  {
+   "name": "Video intercom buzzer",
+   "best_for": "Stores where staff want to see who is at the door before buzzing them in.",
+   "why": [
+    "It adds a visual check on top of audio.",
+    "It needs a camera, a display or app, and suitable network or wiring.",
+    "It can drive the same release relay as an audio system."
+   ],
+   "watch_out": "No manufacturer or consumer-agency source in the research supports a specific model, cost or reliability claim.",
+   "ny_note": "The egress rules for the lock are the same however the visitor is identified. Confirm release behavior for the actual door."
+  },
+  {
+   "name": "Maglock with a switch-in-hardware release (NYC Building Code §1010.1.9.9)",
+   "best_for": "A storefront or tenant-space door in a permitted occupancy group where the code conditions can be met.",
+   "why": [
+    "The code allows electromagnetic locks on certain egress and tenant-space doors in Group A, B, E, M, R-1 or R-2 occupancies, under specified conditions. A typical retail store is often Group M, but the building's actual classification governs.",
+    "The release hardware must work with one hand and directly interrupt power so the door unlocks immediately.",
+    "The door must unlock on loss of power. Where panic or fire-exit hardware is required, operating it must also release the lock.",
+    "The locking-system units must be listed to UL 294."
+   ],
+   "watch_out": "A fail-safe label alone does not prove compliance. The code also governs how the hardware operates and requires the UL 294 listing.",
+   "ny_note": "This is the NYC 2022 Building Code provision. Have a qualified NYC door or access-control professional confirm that your opening qualifies and which approvals or fire-alarm connections apply."
+  },
+  {
+   "name": "Sensor-released electrically locked egress door (NYC Building Code §1010.1.9.8)",
+   "best_for": "Doors where a motion sensor or request-to-exit device, not a hardware switch, releases the lock from inside.",
+   "why": [
+    "NYC treats sensor-released locked egress doors in a separate provision with its own criteria.",
+    "Manufacturer instructions show request-to-exit devices wired to magnetic locks, with wiring that varies by lock, power supply and controller.",
+    "A private technical article says sensor-release locks must unlock when a provided building fire-alarm system activates and stay unlocked until reset. Verify that against the code and your approved plans."
+   ],
+   "watch_out": "Don't assume a motion-sensor arrangement meets the rules for a switch-in-hardware mag lock, or the reverse.",
+   "ny_note": "The NYC Fire Code says security devices affecting egress are subject to approval by the Buildings Commissioner in consultation with FDNY."
+  },
+  {
+   "name": "Keypad or card/fob access control paired with the buzzer",
+   "best_for": "Stores with staff or regular users who need to enter without a call, such as back or stockroom doors.",
+   "why": [
+    "It authorizes staff or regular users without a call.",
+    "It can be paired with an intercom.",
+    "It adds credential management and controller configuration."
+   ],
+   "watch_out": "The sources don't establish which access option is best for a given store. Wiring diagrams are product-specific, so don't reuse one from another controller.",
+   "ny_note": "Any lock on an egress door must still release as the NYC code requires. Check the lease and get the owner's approval for door, frame, wiring or fire-alarm changes."
+  },
+  {
+   "name": "Electric strike or electrified latch (non-maglock option)",
+   "best_for": "Doors where a mechanical latch with remote release is a better fit than a magnetic hold.",
+   "why": [
+    "An electric strike or electrified latch works with a mechanical latch, while a maglock holds by magnetic force and releases when power is removed.",
+    "It can still be buzzed open from an intercom or access-control station."
+   ],
+   "watch_out": "The research is insufficient to compare it with a maglock for a specific NYC storefront, door or occupancy.",
+   "ny_note": "Have the installer and the building's code professional confirm the egress requirements for the opening before purchase."
+  }
+ ],
+ "stats": [
+  {
+   "fact": "NYPD reported 52,696 retail-theft complaints in New York City in 2025, down 14% from 61,328 in 2024. This counts reported complaints, not losses, and does not show that any lock or buzzer caused the drop.",
+   "source": "NYPD",
+   "url": "https://home4.nyc.gov/site/nypd/news/PR001/nypd-safest-year-ever-gun-violence-fewest-shooting-incidents-shooting",
+   "date": "2026-01"
+  },
+  {
+   "fact": "NYPD citywide CompStat lists 44,350 retail-theft complaints for 2026 year to date, down 12.0% from 50,381 over the comparable 2025 period. The exact cutoff is not specified, so it is not a final count.",
+   "source": "NYPD CompStat citywide report",
+   "url": "https://home4.nyc.gov/assets/nypd/downloads/pdf/crime_statistics/cs-en-us-city.pdf",
+   "date": "2026-12"
+  },
+  {
+   "fact": "NYC Building Code §1010.1.9.9 requires the locking-system units for electromagnetically locked egress doors to be listed to UL 294.",
+   "source": "NYC Building Code 2022, ICC",
+   "url": "https://codes.iccsafe.org/s/NYNYCBC2022P1/chapter-10-means-of-egress/NYNYCBC2022P1-Ch10-Sec1010.1.9.9",
+   "date": "2022"
+  },
+  {
+   "fact": "NYC Building Code §1010.1.9.9 permits electromagnetic locks on certain egress and tenant-space doors in Group A, B, E, M, R-1 or R-2 occupancies, subject to hardware and operating conditions. The release must be operable with one hand, directly interrupt power to unlock immediately, and unlock on loss of power.",
+   "source": "NYC Administrative Code (American Legal)",
+   "url": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-173513",
+   "date": "2026-11"
+  },
+  {
+   "fact": "NYC Building Code §1010.1.9.8 is a separate provision for sensor-released electrically locked egress doors, with its own criteria.",
+   "source": "NYC Administrative Code (American Legal)",
+   "url": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-173505",
+   "date": "2026-11"
+  },
+  {
+   "fact": "NYC Fire Code §1027.3.2 says security devices affecting means of egress are subject to approval by the Buildings Commissioner in consultation with FDNY, and egress hardware must be maintained in good working order.",
+   "source": "FDNY, NYC Fire Code Chapter 10",
+   "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-10-2022.pdf",
+   "date": "2026-11"
+  },
+  {
+   "fact": "NYC Building Code Chapter 10 (2022) requires that, where panic hardware is required, operating it also releases the electromagnetic lock. It treats delayed egress in a separate provision with special review.",
+   "source": "NYC Department of Buildings",
+   "url": "https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter10_EgressWBwm.pdf",
+   "date": "2026-11"
+  }
+ ],
+ "sections": [
+  {
+   "h2": "How to choose a mag lock and buzzer setup for an NYC store",
+   "paras": [
+    "Start with the door, not the product. The NYC code decides whether a mag lock is allowed on a given opening. It depends on occupancy, whether the door is part of the means of egress, and which release method applies.",
+    "Think of the setup as two jobs. The buzzer or intercom controls who comes in. The release hardware controls how people get out. The code treats the exit side as the priority, and the research supports a buzzer for entry with free, code-compliant egress from inside as a sensible design direction.",
+    "This list ranks setup types, not brands. The research has no hands-on results and no dated 2027 product specifications, complaint or recall data, or consumer-agency comparisons. Picks are built only on what the NYC code and manufacturer installation documents say."
+   ]
+  },
+  {
+   "h2": "Commercial mag lock installation in NYC: what the code says",
+   "paras": [
+    "For electromagnetic lock installation on an NYC egress door, the 2022 Building Code requires an obvious release that works with one hand and directly interrupts power so the door unlocks immediately. The door must also unlock on loss of power. Where panic or fire-exit hardware is required, operating it must release the lock.",
+    "The locking-system units must be listed to UL 294. A product label or an installer's shorthand is not a substitute for checking the whole opening.",
+    "The provision applies to certain occupancy groups and door types. A typical store is often Group M, but the building's actual classification governs, so confirm it with the building's code professional or DOB records."
+   ],
+   "bullets": [
+    "Release on loss of power",
+    "One-hand, obvious release that interrupts power",
+    "Panic hardware releases the lock where panic hardware is required",
+    "UL 294 listing for the locking-system units"
+   ]
+  },
+  {
+   "h2": "Magnetic lock installation: questions for a licensed magnetic lock installer",
+   "paras": [
+    "Ask for the release design in writing before work starts. Manufacturer wiring documents are product-specific, so a diagram for one controller or sensor is not universal. Get a written wiring and commissioning plan for your equipment.",
+    "Ask these questions of any mag lock installer:"
+   ],
+   "bullets": [
+    "Which NYC Building Code release method applies to this door?",
+    "How does the door unlock from inside, on power loss, and through any fire-alarm interface?",
+    "Do the locking-system units carry the UL 294 listing?",
+    "Is FDNY or Buildings approval required for this security device?",
+    "Who documents the entry-control and exit-release functions?"
+   ]
+  },
+  {
+   "h2": "Sensor release, fire alarm and delayed egress",
+   "paras": [
+    "A motion-sensor release falls under a separate NYC provision from a switch-in-hardware mag lock. A private technical article says sensor-release locks must unlock when a provided fire-alarm system activates and stay unlocked until reset. That is not the code text, so verify it against your approved plans.",
+    "Delayed-egress locks are not a simple substitute for a standard mag lock. NYC treats them separately and the sources point to special review. Nothing in the research shows a typical bodega qualifies, so don't plan on delayed egress as a theft deterrent."
+   ]
+  },
+  {
+   "h2": "What the NYC retail-theft numbers do and don't tell you",
+   "paras": [
+    "NYPD reported 52,696 retail-theft complaints in 2025, down 14% from 61,328 in 2024. Its 2026 year-to-date CompStat report lists 44,350, down 12.0% from 50,381 for the comparable 2025 period.",
+    "These count reported complaints. They don't measure dollar losses, the number of affected stores, or whether a buzzer or mag lock works. The research has no statewide or national figure that can be compared directly."
+   ]
+  },
+  {
+   "h2": "Mag lock maintenance, repair and replacement",
+   "paras": [
+    "The NYC Fire Code requires egress hardware and components to be maintained in good working order. That makes magnetic lock maintenance part of owning the system, not an extra.",
+    "If a door isn't locking or releasing the way it should, call us and we diagnose and fix it. Mag lock repair on an egress door should keep the code release behavior intact, and replacement should be checked the same way as a new installation."
+   ]
+  },
+  {
+   "h2": "Insurance, landlord and building rules",
+   "paras": [
+    "The research found no universal NYC insurer rule requiring a mag lock, buzzer, camera or particular brand. Insurance conditions depend on the policy, so check with your broker and any written loss-control requirements.",
+    "It also found no universal landlord rule. Check the lease and get the owner's approval before changes to the door, frame, wiring, fire alarm or access control."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can I put a mag lock on my NYC store door?",
+   "a": "Sometimes. NYC code permits electromagnetic locks on certain egress and tenant-space doors in specified occupancy groups, including Group M, when conditions are met. A qualified NYC professional must confirm that your opening qualifies."
+  },
+  {
+   "q": "What happens to a mag lock when the power goes out?",
+   "a": "Under the NYC provision cited, loss of power must unlock the door for egress."
+  },
+  {
+   "q": "Can customers be buzzed in while staff exit freely?",
+   "a": "That is the design direction the research supports: buzzer or intercom entry, with free, code-compliant egress from inside. The sources give no universal wiring diagram, so the installer has to design and document it against the code."
+  },
+  {
+   "q": "Does a mag lock have to be UL listed in NYC?",
+   "a": "Yes. The cited NYC provision requires the locking-system units to be listed to UL 294."
+  },
+  {
+   "q": "Does a fire alarm have to release the lock?",
+   "a": "The official excerpts in the research don't settle this for every lock type. A private technical article says sensor-release locks must unlock on fire-alarm activation. Verify it against the code and your approved plans."
+  },
+  {
+   "q": "Can I use a delayed-egress lock to stop shoplifters?",
+   "a": "Don't assume so. NYC treats delayed egress separately and requires special review, and nothing in the research shows a typical bodega qualifies."
+  },
+  {
+   "q": "What does mag lock installation cost in NYC?",
+   "a": "Cost depends on the door and frame, wiring route, power supply and backup, intercom type, controller, labor and any required code work. We quote after we review the door, so book through the link in the description."
+  },
+  {
+   "q": "Do you offer emergency mag lock repair?",
+   "a": "Calls and texts are answered around the clock. Visits are booked ahead with an arrival window, and we make no same-day promises. We diagnose and fix mag lock problems on site."
+  },
+  {
+   "q": "Is a buzzer enough as the only way out?",
+   "a": "No. The NYC code requires an obvious, one-hand release that immediately unlocks the door when the hardware is operated."
+  },
+  {
+   "q": "Do insurers require a mag lock or buzzer?",
+   "a": "The research found no universal NYC rule. Check your own policy and broker."
+  }
+ ],
+ "video": {
+  "hook": "Best Mag Lock and Buzzer Setups for NYC Bodegas and Stores (2027): this is Abstract Enterprises Security Systems.",
+  "intro": "This list covers six setups for keeping an NYC store door controlled while keeping the exit safe. We chose them from sourced facts only: the 2022 NYC Building Code, the NYC Fire Code, and manufacturer installation documents. We haven't tested products, so we're ranking setup types, not brands. The one rule that runs through all of them is that the door has to let people out. Let's start with the simplest.",
+  "chapters": [
+   {
+    "title": "Audio intercom buzzer with remote release",
+    "script": "First pick: an audio intercom buzzer with remote release. A visitor presses the call button, staff talk to them, and staff trigger the release relay to let them in. It's the simplest option in the research, with no camera, display or app. It suits a store that doesn't need video. The catch is the exit. The buzzer can't be the only way out. The NYC code requires an obvious release that works with one hand on a magnetically locked egress door. So the buzzer handles entry, and the exit is designed separately. The research gives no product comparison or price for intercoms, so we won't pretend to rank models. Ask your installer to document both the entry function and the exit function for your door."
+   },
+   {
+    "title": "Video intercom buzzer",
+    "script": "Second pick: a video intercom buzzer. It does everything the audio setup does, and it adds a visual check, so staff can see who's at the door before buzzing them in. The trade-off is more to install and maintain: a camera, a display or app, and suitable network or wiring. The research doesn't support any specific model, cost or reliability claim, so we're not making one. What matters for an NYC store is that the lock rules don't change just because the buzzer has a camera. The release still has to behave the way the code says, including unlocking on power loss. Choose video if seeing the visitor matters to you, then have the exit side checked on its own."
+   },
+   {
+    "title": "Maglock with a switch-in-hardware release",
+    "script": "Third pick: a maglock with a switch-in-hardware release, under NYC Building Code section 1010.1.9.9. This is where code detail matters most. The code permits electromagnetic locks on certain egress and tenant-space doors in occupancy groups including Group M, which is often how a store is classified. The release must work with one hand and directly interrupt power so the door unlocks immediately. The door must unlock on loss of power. Where panic hardware is required, operating it must release the lock. And the locking-system units must be listed to UL 294. A fail-safe label alone doesn't prove compliance. Have a qualified NYC professional confirm your opening qualifies."
+   },
+   {
+    "title": "Sensor-released locked egress door",
+    "script": "Fourth pick: a sensor-released locked egress door, where a motion sensor or request-to-exit device releases the lock from inside. NYC treats this in a separate provision, section 1010.1.9.8, with its own criteria. So don't assume a motion-sensor setup meets the rules for a switch-in-hardware maglock, or the other way around. Manufacturer instructions show these devices wired to magnetic locks, but the wiring depends on the lock, power supply and controller, so never copy a generic diagram. A private technical article says these locks must unlock on fire-alarm activation, but that isn't the code text, so verify it against your approved plans. The Fire Code also puts security devices on egress under Buildings Commissioner approval, in consultation with FDNY."
+   },
+   {
+    "title": "Keypad or card access control with the buzzer",
+    "script": "Fifth pick: keypad or card and fob access control paired with the buzzer. This lets staff and regular users in without a call, and the intercom still handles visitors. It works well for stockroom or back doors. The cost is administration: you manage credentials, and the controller has to be configured. The research doesn't say which access option is best for a particular store, so match it to who actually uses the door. The same egress rules apply as before. Check your lease and get the owner's approval for changes to the door, frame, wiring, fire alarm or access control. Your insurer may have its own conditions, so check your policy and broker too."
+   },
+   {
+    "title": "Electric strike or electrified latch",
+    "script": "Sixth pick: an electric strike or electrified latch. Instead of holding the door with a magnet, it works with a mechanical latch, and it can still be buzzed open from an intercom or access-control station. A maglock releases when power is removed. The research is not enough to compare the two for a specific NYC storefront, so this is a conversation to have with your installer, not a verdict. Bring the door, the frame, your occupancy and your building's rules. One more thing to avoid: delayed-egress locks. NYC treats them separately and they need special review, so don't count on one as a theft deterrent for a typical bodega."
+   }
+  ],
+  "outro": "To choose, work backward from the exit. Confirm the door's occupancy and egress role, pick the release method the NYC code allows, check the UL 294 listing, and then add the buzzer or intercom that fits how your store runs. Keep the system maintained, because the Fire Code requires egress hardware to stay in good working order. Abstract Enterprises Security Systems has been licensed since 2002. To book a visit, use the link in the description.",
+  "skip": ""
+ },
+ "skip": ""
+}
