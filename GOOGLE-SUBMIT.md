@@ -4297,3 +4297,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-21 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-suffolk-county | QUEUED
 2026-12-21 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-homecrest-brooklyn-ny | QUEUED
 2026-12-21 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-suffolk-county | QUEUED
+2026-12-21 | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-suffolk-county | QUEUED
