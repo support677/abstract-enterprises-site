@@ -13,11 +13,12 @@
   "new-york": 3720.81,
   "queens": 2613.35,
   "rhinebeck": 567.97,
+  "suffolk-county": 242.5,
   "westchester": 185.4,
   "white-plains": 279.07,
   "woodside": 1.0
  },
- "generated": "2026-12-20T08:15:00.000116+00:00",
+ "generated": "2026-12-21T08:15:00.000362+00:00",
  "service": {
   "intercom-repair": 280.36,
   "security-camera-installation": 1.0
