@@ -705,3 +705,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-21 | Fiber Optic Installation Brooklyn NY | https://gamma.app/docs/fb5dg1ote5xaxls (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-brooklyn
 2026-12-21 | Smart Lock Installation Manhattan | https://gamma.app/docs/wtaic606giw0j8f (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-manhattan
 2026-12-21 | Smart Lock Installation Brooklyn NY | https://gamma.app/docs/ci09j7tciyihamb (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-brooklyn
+2026-12-21 | Smart Lock Installation Queens NY | https://gamma.app/docs/gkmpnpe3veg5e7z (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-queens
+2026-12-21 | Smart Lock Installation Bronx NY | https://gamma.app/docs/upiflzqch3e9ahh (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-bronx
+2026-12-21 | Smart Lock Installation Staten Island NY | https://gamma.app/docs/5cbadgr75ti7i9g (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-staten-island
+2026-12-21 | Smart Lock Installation Nassau County NY | https://gamma.app/docs/drxt7309d3aies2 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-nassau-county
+2026-12-21 | Soundbar Installation Manhattan | https://gamma.app/docs/5m9nae3sbslv6ka (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-manhattan
