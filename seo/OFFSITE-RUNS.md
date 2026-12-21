@@ -49,3 +49,4 @@
 2026-12-20 (off-site task) | Google Sites 0, HubSpot 0; NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)
 2026-12-21 | Docs 6, Pinterest 0, writer $0.05; NOT done: pin Structured Cabling Installation Staten Island NY: PINTEREST_CREATE_BOARD failed: Invalid request data provided
 - String should have at most 50 characters on parameter `na / annke-camera-installation-long-island: writer returned no JSON / alarm-com-camera-installation-hudson-valley: writer returned no JSON / capture-camera-installation-nyc: writer returned no JSON
+2026-12-21 (off-site task) | Google Sites 0, HubSpot 0; NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)

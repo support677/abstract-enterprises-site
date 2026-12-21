@@ -35,3 +35,4 @@ Date | Page | Post URL | Site page
 # 2026-12-18: NOT BUILT - HubSpot connector still missing blog scopes (cms.blogs.settings.read).
 # 2026-12-19: NOT BUILT - HubSpot connector still missing blog scopes (cms.blogs.settings.read).
 # 2026-12-20: NOT BUILT - HubSpot connector still missing blog scopes (cms.blogs.settings.read).
+# 2026-12-21: NOT BUILT - HubSpot connector still missing blog scopes (cms.blogs.settings.read).
