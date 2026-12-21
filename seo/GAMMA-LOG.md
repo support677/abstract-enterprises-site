@@ -679,3 +679,4 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-20 | Warehouse Security Camera Installation Suffolk County NY | https://gamma.app/docs/v8l7sf39e2qxk5a (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-suffolk-county
 2026-12-20 | Warehouse Security Camera Installation Ulster County NY | https://gamma.app/docs/2r08rlax3y55fcl (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-ulster-county
 2026-12-20 | Warehouse Security Camera Installation Westchester County | https://gamma.app/docs/w69vehr2fpshi9u (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-westchester-county
+2026-12-20 | Wireless Camera Installation Brooklyn NY | https://gamma.app/docs/f2kyuylvskoh12k (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-brooklyn
