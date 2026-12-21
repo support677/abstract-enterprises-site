@@ -352,8 +352,9 @@
   "brand": "akuvox",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "built",
+  "added": "2026-12-17",
+  "built": "2026-12-21"
  },
  {
   "slug": "how-to-change-doorbird-keypad-settings-as-administrator",
@@ -361,8 +362,9 @@
   "brand": "doorbird",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-17"
+  "status": "skip",
+  "added": "2026-12-17",
+  "reason": "writer skipped: Research is too thin to write a reliable how-to. The available DoorBird manuals confirm only that administrators open th; fewer than 3 verified steps; no direct answer; verify fail: Re"
  },
  {
   "slug": "how-to-set-up-the-doorbird-app-on-my-phone",
@@ -380,8 +382,9 @@
   "brand": "doorbird",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-18"
+  "status": "built",
+  "added": "2026-12-18",
+  "built": "2026-12-21"
  },
  {
   "slug": "how-to-program-a-doorbird-key-fob",
