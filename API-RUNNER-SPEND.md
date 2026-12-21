@@ -438,3 +438,5 @@ UTC time | cost | summary
 2026-12-20T14:09Z | $0.44 | (factory) audit 300 pages (302/3363 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image alt: "Link once to the area's arlo-camera-installation-prices page NYC hub, NYC"; duplicate image alt: 'Ne
 2026-12-20T16:38Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-20T16:53Z | $0.40 | (factory) audit 300 pages (304/3363 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image alt: "Link once to the area's arlo-camera-installation-prices page NYC hub, NYC"; duplicate image alt: 'Ne
+2026-12-20T20:10Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-20T20:24Z | $0.49 | (factory) audit 300 pages (304/3363 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image alt: "Link once to the area's arlo-camera-installation-prices page NYC hub, NYC"; duplicate image alt: 'Ne
