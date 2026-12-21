@@ -253,3 +253,43 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation
 - https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-nyc
 - https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-long-island
+
+## Suffolk, Suffolk — /lorex-camera-repair-suffolk-county (factory research, 2026-12-21)
+
+- A Long Island security contractor advertises Lorex repair across Nassau and Suffolk, including cameras, DVR/NVR recorders, hard drives, power supplies, PoE runs, cabling, and Cirrus app issues; its page lists a $225 starting price for the first diagnostic hour. — https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-long-island
+- A Suffolk County repair page describes Lorex service for Cirrus app pairing, DVR hard-drive replacement, HD-over-coax channel migration, and Smart Detection sensitivity; it states an average price range of $300–$660, but this is a contractor’s own claim, not independently verified pricing. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- A Suffolk-based technology provider says it services wired and Wi-Fi cameras, including Lorex, and offers repair as well as installation. — https://pietstechsolutions.com/security-cameras
+- A Long Island integrator lists Lorex among the camera systems it installs, troubleshoots, repairs, and maintains in Suffolk and Nassau. — https://trcintegrated.com/camera-systems
+- **Building types, entry/wiring/AV situations:** EMPTY — the search results gathered do not substantiate Suffolk-specific building or entry conditions for Lorex repair.
+- **HPD violations, 311 complaints, DOB permits, LPC rules:** EMPTY — no relevant Suffolk-specific municipal records or rules were found in the gathered results.
+- **Local news, Reddit, Quora, Yelp, or other community reports about Lorex repair in Suffolk:** EMPTY — no such source was returned in the gathered results.
+- **Businesses and blocks where Lorex repair matters:** EMPTY — no specific Suffolk businesses or blocks were substantiated.
+- **Local factors that change repair work:** EMPTY — no Suffolk-specific field conditions were verified in the gathered results.
+
+### Questions people ask — Lorex Camera Repair in Suffolk
+
+- EMPTY — no Google People Also Ask, People Also Search For, or related-search results were gathered.
+- EMPTY — no AnswerThePublic-style question results were gathered.
+- EMPTY — no Bing or DuckDuckGo question results were gathered.
+- EMPTY — no Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions or discussions were gathered.
+
+### AI Overview — Lorex Camera Repair in Suffolk
+
+EMPTY — no Google AI Overview was captured for “lorex camera repair Suffolk” or “lorex camera repair cost Suffolk.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- https://pietstechsolutions.com/security-cameras
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-long-island
+- https://trcintegrated.com/camera-systems
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-long-island
+- https://www.uasecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-gravesend-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+- https://www.sabreintegrated.com/security-cameras/long-island

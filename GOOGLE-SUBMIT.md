@@ -4284,3 +4284,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-20 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-fort-hamilton-brooklyn-ny | QUEUED
 2026-12-20 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-midwood-brooklyn-ny | QUEUED
 2026-12-21 | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-suffolk-county | QUEUED
+2026-12-21 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-suffolk-county | QUEUED
