@@ -240,3 +240,37 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
 - https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
 - https://datawiresolutions.com/services/security-surveillance
+
+## Suffolk, Suffolk — /swann-camera-repair-suffolk-county (factory research, 2026-12-21)
+
+- A Suffolk County service page advertises Swann camera, DVR/NVR, wiring, and remote-viewing repair across the county; this is a service-provider claim, not independent verification of completed local jobs — https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-long-island
+- A Suffolk County camera-repair page describes coverage from Huntington Village to Montauk, the Hamptons, North Fork, Fire Island, and Shelter Island, and quotes a broad repair range of $180–$1,800. The page attributes the range to its own pricing and travel markup — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- A Long Island technology provider lists Swann system sales, repair, and installation among its services and identifies Suffolk County as part of its service area — https://www.otes.biz/service-areas/
+- A Long Island security-camera provider lists Swann among the brands it installs and services, including remote-viewing setup — https://www.totalsecurityny.com/security-cameras/lorex-swann-q-see-night-owl-security-camera-installations-service-remote-viewing/
+- Swann says it does not offer component-level repair; for eligible confirmed hardware faults, it may provide a compatible replacement instead. Check warranty and model eligibility with Swann — https://support.swann.com/hc/en-us/articles/54509125226649-Do-you-provide-repair-services
+- EMPTY — no verified Suffolk-specific building-type, entry/wiring/AV, HPD, 311, DOB-permit, LPC, local-news, Reddit, Quora, or Yelp findings were returned in the available search results.
+
+### Questions people ask — Swann Camera Repair in Suffolk
+
+- EMPTY — no verifiable Google People Also Ask, People Also Search For/related searches, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were available in the search results.
+
+### AI Overview — Swann Camera Repair in Suffolk
+
+- EMPTY — no Google AI Overview text or cited sources were available in the search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-long-island
+- https://pietstechsolutions.com/security-cameras
+- https://support.swann.com/hc/en-us/articles/54509125226649-Do-you-provide-repair-services
+- https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley
+- https://www.sabreintegrated.com/security-cameras/long-island
+- https://www.callthecameraguy.com/
+- https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-rockland-county
+- https://www.otes.biz/service-areas/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-coney-island-brooklyn-ny
+- https://www.totalsecurityny.com/security-cameras/lorex-swann-q-see-night-owl-security-camera-installations-service-remote-viewing/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-canarsie-brooklyn-ny
