@@ -440,3 +440,5 @@ UTC time | cost | summary
 2026-12-20T16:53Z | $0.40 | (factory) audit 300 pages (304/3363 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image alt: "Link once to the area's arlo-camera-installation-prices page NYC hub, NYC"; duplicate image alt: 'Ne
 2026-12-20T20:10Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-20T20:24Z | $0.49 | (factory) audit 300 pages (304/3363 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); FAIL duplicate image alt: 'And every neighborhood page NYC hub, NYC'; duplicate image alt: "Link once to the area's arlo-camera-installation-prices page NYC hub, NYC"; duplicate image alt: 'Ne
+2026-12-20T22:44Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-20T22:58Z | $0.49 | (factory) audit 300 pages (310/3365 pass so far), 1 queued for rebuild; security-camera-repair-clinton-hill-brooklyn-ny prep failed: '/opt/render/project/site/images/security-camera-repair/security-camera-repair-clinton-hill-apartment-building-security-camera-installation-brooklyn-16-channel-desktop-re.webp' 
