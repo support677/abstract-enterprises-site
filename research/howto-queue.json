@@ -50,7 +50,7 @@
   "title": "How to fix a DoorBird app that says it can't connect",
   "brand": "doorbird",
   "model": "",
-  "asked": 4,
+  "asked": 5,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -90,7 +90,7 @@
   "title": "How to fix a DoorBird system that is not logging on and is not working",
   "brand": "doorbird",
   "model": "",
-  "asked": 4,
+  "asked": 5,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -111,7 +111,7 @@
   "title": "How to get power to the Akuvox A02 intercom",
   "brand": "akuvox",
   "model": "A02",
-  "asked": 4,
+  "asked": 5,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -211,7 +211,7 @@
   "title": "How to fix Dahua cameras not saving recordings in the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 3,
+  "asked": 4,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research too thin: official sources do not provide a complete, current troubleshooting procedure for recordings not savi; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -221,7 +221,7 @@
   "title": "How to unbind a Dahua NVR",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research too thin. The gathered sources do not confirm the current DMSS unbind procedure, its exact menu labels or path,; fewer than 3 verified steps; no direct answer; verify fail: Th"
@@ -321,7 +321,7 @@
   "title": "How to fix a DoorBird key fob that won't open the door",
   "brand": "doorbird",
   "model": "",
-  "asked": 5,
+  "asked": 6,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -545,7 +545,7 @@
   "title": "How to fix OSD name and time not displaying on Dahua cameras",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-20"
@@ -564,9 +564,10 @@
   "title": "How to view a Dahua DVR from the phone app",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
-  "status": "todo",
-  "added": "2026-12-19"
+  "asked": 2,
+  "status": "built",
+  "added": "2026-12-19",
+  "built": "2026-12-21"
  },
  {
   "slug": "how-to-manage-user-accounts-on-an-akuvox-intercom",
@@ -627,9 +628,10 @@
   "title": "How to access the Dahua camera system app on your phone",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
-  "status": "todo",
-  "added": "2026-12-19"
+  "asked": 2,
+  "status": "built",
+  "added": "2026-12-19",
+  "built": "2026-12-21"
  },
  {
   "slug": "how-to-fix-cameras-that-are-not-recording-and-not-checked-on-the-search-screen-o",
@@ -666,5 +668,41 @@
   "asked": 1,
   "status": "todo",
   "added": "2026-12-20"
+ },
+ {
+  "slug": "how-to-set-a-dahua-recorder-to-record-24-7-with-ai-events",
+  "title": "How to set a Dahua recorder to record 24/7 with AI events",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-21"
+ },
+ {
+  "slug": "how-to-fix-dmss-recording-system-that-keeps-failing",
+  "title": "How to fix DMSS recording system that keeps failing",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-21"
+ },
+ {
+  "slug": "how-to-access-doorbird-keypad-settings",
+  "title": "How to access DoorBird keypad settings",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-21"
+ },
+ {
+  "slug": "how-to-manage-user-accounts-and-delete-access-to-the-gate-in-the-doorbird-app",
+  "title": "How to manage user accounts and delete access to the gate in the DoorBird app",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-21"
  }
 ]

@@ -185,3 +185,8 @@ A longer version with every borough and county page is at https://www.abstracten
 - [Privacy policy](https://www.abstractenterprisessecuritysystems.com/privacy-policy)
 
 ---
+
+## How-to guides
+Step-by-step guides written from real customer questions.
+- [How to view a Dahua DVR from the phone app](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-view-a-dahua-dvr-from-the-phone-app/): To view a Dahua DVR from your phone, install the DMSS app, enable P2P on the DVR, then add the DVR in DMSS using its serial number or P2P QR code and your DVR password. Once added, open the device to
+- [How to access the Dahua camera system app on your phone](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-access-the-dahua-camera-system-app-on-your-phone/): Install the Dahua DMSS app from your phone’s app store, then add your Dahua camera or recorder using its QR code or serial number. For remote P2P access, the device must support P2P and be online. The
