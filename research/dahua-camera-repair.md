@@ -179,3 +179,39 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/repair
 - https://bostonhitech.com/dahua/
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+
+## Suffolk, Suffolk — /dahua-camera-repair-suffolk-county (factory research, 2026-12-21)
+
+- A Long Island provider advertises Dahua camera and NVR repair, with Suffolk County service; its page lists an on-site diagnostic starting at $225 for the first hour. This is a provider’s advertised price, not an independently verified market rate — https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-long-island
+- A Suffolk County-based provider says it services and repairs Dahua and other camera brands, including Wi‑Fi and hardwired systems — https://pietstechsolutions.com/security-cameras
+- A Long Island security-camera provider lists Dahua among supported brands and says it assesses existing cameras and NVRs to determine whether repair or replacement is appropriate — https://www.islandavns.com/security-cameras
+- A local provider advertises repair of existing cameras, cabling, recorders, and remote viewing, including Dahua equipment; Suffolk jobs are quoted per job — https://www.uasecurity.com/
+- A Long Island repair-price page lists Dahua camera-body replacement using existing wiring, but the search result does not establish that the listed price applies specifically to Suffolk — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-long-island
+- A provider’s Suffolk camera-installation page advertises general camera repair, DVR/NVR troubleshooting, and analog-to-digital upgrades; it does not provide Dahua-specific local building or wiring data — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county
+- **Building types, entry/wiring/AV situations, city data (HPD, 311, DOB, LPC), local news, Reddit, and business/block-specific findings:** EMPTY — no relevant evidence was returned in the available search results.
+- **Google PAA/PASF, AnswerThePublic-style questions, Bing, DuckDuckGo, Quora, Yelp, and other platform findings:** EMPTY — no results for these features were returned in the available search results.
+
+### Questions people ask — Dahua Camera Repair in Suffolk
+
+- EMPTY — no real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were returned in the available search results.
+
+### AI Overview — Dahua Camera Repair in Suffolk
+
+- EMPTY — no Google AI Overview or its cited sources were returned in the available search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://pietstechsolutions.com/residential
+- https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-nyc
+- https://pietstechsolutions.com/security-cameras
+- https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-fix-cameras-not-recording-on-a-dahua-recorder/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county-ny
+- https://www.islandavns.com/security-cameras
+- https://www.callthecameraguy.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-long-island
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-long-island
+- https://www.uasecurity.com/
