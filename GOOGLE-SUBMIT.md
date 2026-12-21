@@ -189,6 +189,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-19 evening (scheduled, 01:51-01:54 UTC Dec 20, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2604 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-20T01:51:34Z, 3480 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1851 unique QUEUED URLs in 4 batches of up to 500: all 200. The 8 remaining WAITING repair hubs still return 404 and stay WAITING. Inspected wireless-camera-installation-orange-county (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. Queue unchanged; next run starts at wireless-camera-installation-orange-county.
 2026-12-20 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 2 indexed (homepage, tv-installation-bath-beach-brooklyn-ny; URL is on Google), 0 failed, 2592 queued. 1 more WAITING repair hub now returns 200 (simplisafe-camera-replacement-hudson-valley, Discovered - currently not indexed) and was requested first; the other 7 still return 404 and stay WAITING. Then requested wireless-camera-installation orange-county/putnam-county/queens-ny/rockland-county/staten-island/suffolk-county/ulster-county/manhattan and tv-installation bay-ridge/bedford-stuyvesant (Crawled - currently not indexed). All 11 confirmed "Indexing requested". A first try at about 14:53 UTC returned "Quota Exceeded" (rolling 24-hour window); requests went through from 14:54 UTC. "Quota Exceeded" on the 12th request (tv-installation-bergen-beach-brooklyn-ny, Crawled - currently not indexed), which stays QUEUED; next run starts there, then tv-installation-beverley-square-brooklyn-ny (pre-inspected: Discovered - currently not indexed).
 2026-12-20 evening (scheduled, 01:50-01:53 UTC Dec 21, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2596 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-21T01:51:00Z, 3488 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1840 unique QUEUED URLs in 4 batches of up to 500: all 200. Inspected tv-installation-bergen-beach-brooklyn-ny (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance (rolling 24-hour window from about 14:54 UTC). Queue unchanged; next run starts at tv-installation-bergen-beach-brooklyn-ny.
+2026-12-21 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 5 indexed (tv-installation brooklyn-navy-yard/brownsville/carroll-gardens/cobble-hill/cypress-hills; URL is on Google), 0 failed, 2589 queued. The 7 WAITING repair hubs still return 404 and stay WAITING. Requested tv-installation bergen-beach/beverley-square/boerum-hill/borough-park/brighton-beach/brooklyn-chinatown/bushwick/cadman-plaza/clinton-hill/columbia-street-waterfront/crown-heights (brighton-beach and columbia-street-waterfront were URL is unknown to Google; the rest Crawled or Discovered - currently not indexed). All 11 confirmed "Indexing requested". A first try at 14:52 UTC returned "Quota Exceeded" (rolling 24-hour window); requests went through from 14:56 UTC. "Quota Exceeded" on the 12th request (tv-installation-ditmas-park-brooklyn-ny, URL is unknown to Google), which stays QUEUED; next run starts there.
 
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
@@ -1638,22 +1639,22 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bath-beach-brooklyn-ny | INDEXED 2026-12-20
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bay-ridge-brooklyn-ny | REQUESTED 2026-12-20
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bedford-stuyvesant-brooklyn-ny | REQUESTED 2026-12-20
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bergen-beach-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-beverley-square-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-boerum-hill-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-borough-park-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-brighton-beach-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-brooklyn-chinatown-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-brooklyn-navy-yard-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-brownsville-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bushwick-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-cadman-plaza-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-carroll-gardens-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-clinton-hill-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-cobble-hill-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-columbia-street-waterfront-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-crown-heights-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-cypress-hills-brooklyn-ny | QUEUED
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bergen-beach-brooklyn-ny | REQUESTED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-beverley-square-brooklyn-ny | REQUESTED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-boerum-hill-brooklyn-ny | REQUESTED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-borough-park-brooklyn-ny | REQUESTED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-brighton-beach-brooklyn-ny | REQUESTED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-brooklyn-chinatown-brooklyn-ny | REQUESTED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-brooklyn-navy-yard-brooklyn-ny | INDEXED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-brownsville-brooklyn-ny | INDEXED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-bushwick-brooklyn-ny | REQUESTED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-cadman-plaza-brooklyn-ny | REQUESTED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-carroll-gardens-brooklyn-ny | INDEXED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-clinton-hill-brooklyn-ny | REQUESTED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-cobble-hill-brooklyn-ny | INDEXED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-columbia-street-waterfront-brooklyn-ny | REQUESTED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-crown-heights-brooklyn-ny | REQUESTED 2026-12-21
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-cypress-hills-brooklyn-ny | INDEXED 2026-12-21
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-ditmas-park-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-downtown-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-dumbo-brooklyn-ny | QUEUED
