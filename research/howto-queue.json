@@ -392,8 +392,9 @@
   "brand": "doorbird",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-18"
+  "status": "skip",
+  "added": "2026-12-18",
+  "reason": "writer skipped: Research is too thin to write a reliable step-by-step page. The available official sources do not establish exact curren; fewer than 3 verified steps; no direct answer; verify fail: Th"
  },
  {
   "slug": "how-to-fix-an-akuvox-intercom-where-the-wrong-apartment-rings",
@@ -401,8 +402,9 @@
   "brand": "akuvox",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-18"
+  "status": "skip",
+  "added": "2026-12-18",
+  "reason": "writer skipped: Research is too thin: the available sources do not establish a single current, model-specific repair procedure for wrong; fewer than 3 verified steps; no direct answer; verify fail: Dr"
  },
  {
   "slug": "how-to-adjust-a-dahua-doorbell-camera-s-detection-zone-to-avoid-false-alerts",
@@ -410,8 +412,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-18"
+  "status": "built",
+  "added": "2026-12-18",
+  "built": "2026-12-21"
  },
  {
   "slug": "how-to-set-dahua-cameras-to-alert-for-people-and-not-wind",
@@ -419,8 +422,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-18"
+  "status": "built",
+  "added": "2026-12-18",
+  "built": "2026-12-21"
  },
  {
   "slug": "how-to-fix-missing-recording-hours-on-a-dahua-recorder",
