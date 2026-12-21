@@ -644,7 +644,7 @@ LIVE | security-camera-repair-cadman-plaza-brooklyn-ny | Security Camera Repair 
 LIVE | security-camera-repair-canarsie-brooklyn-ny | Security Camera Repair | Canarsie, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-carroll-gardens-brooklyn-ny | Security Camera Repair | Carroll Gardens, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-city-line-brooklyn-ny | Security Camera Repair | City Line, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-21T17:01Z factory REBUILD | security-camera-repair-clinton-hill-brooklyn-ny | Security Camera Repair | Clinton Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-clinton-hill-brooklyn-ny | Security Camera Repair | Clinton Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-cobble-hill-brooklyn-ny | Security Camera Repair | Cobble Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-columbia-street-waterfront-brooklyn-ny | Security Camera Repair | Columbia Street Waterfront, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-coney-island-brooklyn-ny | Security Camera Repair | Coney Island, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
@@ -946,7 +946,7 @@ LIVE | 2n-intercom-staten-island | 2N Intercom | Staten Island | up /2n-intercom
 LIVE | 2n-intercom-long-island | 2N Intercom | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | 2n-intercom-hudson-valley | 2N Intercom | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | 2n-intercom-nassau-county | 2N Intercom | Nassau | up /2n-intercom-long-island | (516) 346-5778 | GBP Brooklyn
-BUILDING 2026-12-21T17:01Z factory | 2n-intercom-suffolk-county | 2N Intercom | Suffolk | up /2n-intercom-long-island | (631) 407-2884 | GBP Brooklyn
+LIVE | 2n-intercom-suffolk-county | 2N Intercom | Suffolk | up /2n-intercom-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | 2n-intercom-westchester-county | 2N Intercom | Westchester | up /2n-intercom-hudson-valley | (914) 877-2578 | GBP Bronx
 LIVE | 2n-intercom-rockland-county | 2N Intercom | Rockland | up /2n-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | 2n-intercom-orange-county | 2N Intercom | Orange | up /2n-intercom-hudson-valley | (845) 640-3835 | GBP Bronx
