@@ -4292,3 +4292,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-21 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-new-lots-brooklyn-ny | QUEUED
 2026-12-21 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-suffolk-county | QUEUED
 2026-12-21 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-greenwood-heights-brooklyn-ny | QUEUED
+2026-12-21 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-suffolk-county | QUEUED
