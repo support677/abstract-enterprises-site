@@ -4278,3 +4278,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-20 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-kensington-brooklyn-ny | QUEUED
 2026-12-20 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-westchester-county | QUEUED
 2026-12-20 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan-beach-brooklyn-ny | QUEUED
+2026-12-20 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-highland-park-brooklyn-ny | QUEUED
