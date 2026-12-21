@@ -293,3 +293,38 @@ Sources:
 - https://www.vivint.com/locations/new-york/hudson
 - https://www.safewise.com/how-much-does-vivint-cost/
 - https://www.vivint.com/professional-security-system-installation
+
+## Suffolk, Suffolk — /vivint-camera-replacement-suffolk-county (factory research, 2026-12-21)
+
+- A Long Island installer advertises Vivint doorbell-camera replacement across Nassau and Suffolk County; its page discusses replacing a Vivint doorbell with a G4 Doorbell Pro, Ring, or Control4 Chime, and says it installs UniFi Protect cameras for indoor and outdoor use. — https://cesarssons.com/blogs/resources/replace-vivint-doorbell-camera
+- A Long Island security company advertises Vivint camera replacement in Nassau and Suffolk, with an assessment visit starting at $225 and additional equipment and work quoted per job. This is that company’s advertised pricing, not an independently verified local market rate. — https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-long-island
+- A Suffolk County camera-repair page lists single-camera replacement and replacement with reconfiguration price ranges, but also says it cannot service Vivint hardware while it is under contract. These are the provider’s claims, not independently verified prices or contract terms. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- Vivint’s New York page says its specialists install and activate systems and show customers how to use them; it does not establish a Suffolk-specific replacement policy. — https://www.vivint.com/locations/new-york
+- Vivint’s general device-cost article gives broad camera and installation cost ranges; it does not provide a Suffolk-specific Vivint replacement quote. — https://www.vivint.com/resources/article/how-much-do-security-systems-cost
+- Suffolk building types, entry/wiring/AV conditions, HPD or 311 records, DOB permits, LPC rules, local news, Reddit threads, and relevant businesses or blocks: EMPTY.
+- Google PAA/PASF, AnswerThePublic-style questions, Bing and DuckDuckGo question results, Quora, Yelp, and other platform findings: EMPTY. Search results available for this response did not establish these items.
+
+### Questions people ask — Vivint Camera Replacement in Suffolk
+
+- EMPTY — source URL: EMPTY
+
+### AI Overview — Vivint Camera Replacement in Suffolk
+
+- EMPTY — no AI Overview claims or cited sources were available in the search results.
+
+Sources:
+- https://cesarssons.com/blogs/resources/replace-vivint-doorbell-camera
+- https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- https://www.vivint.com/locations/new-york
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-long-island
+- https://www.vivint.com/locations/new-york/suffern
+- https://cesarssons.com/pages/vivint-alternative-long-island
+- https://vivint.security/support
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.vivint.com/locations/new-york/lake-ronkonkoma
+- https://www.vivint.com/locations
+- https://www.vivintsource.com/service-areas
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.vivint.com/locations/new-york/new-york
+- https://www.vivint.com/resources/article/how-much-do-security-systems-cost
