@@ -465,3 +465,5 @@ UTC time | cost | summary
 2026-12-22T05:32Z | $0.63 | (factory) audit 300 pages (317/3372 pass so far), 0 queued for rebuild; security-camera-repair-clinton-hill-brooklyn-ny prep failed: '/opt/render/project/site/images/security-camera-repair/security-camera-repair-clinton-hill-apartment-building-security-camera-installation-brooklyn-16-channel-desktop-re.webp' 
 2026-12-22T07:46Z | $0.06 | (factory) how-to guides: 2 built
 2026-12-22T08:14Z | $0.61 | (factory) audit 300 pages (325/3373 pass so far), 2 queued for rebuild; security-camera-repair-clinton-hill-brooklyn-ny prep failed: '/opt/render/project/site/images/security-camera-repair/security-camera-repair-clinton-hill-apartment-building-security-camera-installation-brooklyn-16-channel-desktop-re.webp' 
+2026-12-22T11:22Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-22T11:49Z | $0.74 | (factory) audit 300 pages (325/3373 pass so far), 0 queued for rebuild; security-camera-repair-clinton-hill-brooklyn-ny prep failed: '/opt/render/project/site/images/security-camera-repair/security-camera-repair-clinton-hill-apartment-building-security-camera-installation-brooklyn-16-channel-desktop-re.webp' 
