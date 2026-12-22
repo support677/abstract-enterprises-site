@@ -1,0 +1,9 @@
+{"slides": [
+ {"type": "cover", "kicker": "NETWORK CABLING · FLATLANDS, BROOKLYN", "title": "CARD MACHINE FROZE ON YOUR BUSIEST DAY?", "photo": "images/network-installation/ (crop of) runs.jpg"},
+ {"type": "point", "n": 1, "title": "Wire what can't drop", "body": "The card terminal, cameras and Wi-Fi access points each get their own Cat6 back to the rack. Not Wi-Fi."},
+ {"type": "point", "n": 2, "title": "Keep data away from power", "body": "Data cable run beside power lines or light fixtures picks up interference. That shows up as random dropouts."},
+ {"type": "point", "n": 3, "title": "Test and label both ends", "body": "Every run tested with a cable analyzer, labeled on both ends and written down. So a dead port is found fast."},
+ {"type": "point", "n": 4, "title": "Plenum cable up top", "body": "Above a drop ceiling with an open air return, fire code calls for plenum-rated cable. Ask before the ceiling closes."},
+ {"type": "photo", "photo": "images/network-installation/ (crop of) rack.jpg", "label": "Where every run comes home"},
+ {"type": "cta", "title": "SAVE THIS FOR LATER", "body": "Written quote first. Flatlands, Brooklyn"}],
+ "show_phone": true}
