@@ -2,8 +2,8 @@
  "area": {
   "bay-shore": 309.0,
   "bayside": 1.0,
-  "bronx": 8484.49,
-  "brooklyn": 12822.22,
+  "bronx": 10134.49,
+  "brooklyn": 13886.96,
   "flushing": 154.5,
   "glendale": 1.0,
   "long-island-city": 1217.66,
@@ -14,11 +14,12 @@
   "queens": 2613.35,
   "rhinebeck": 567.97,
   "suffolk-county": 242.5,
+  "the-bronx": 252.32,
   "westchester": 185.4,
   "white-plains": 279.07,
   "woodside": 1.0
  },
- "generated": "2026-12-21T08:15:00.000362+00:00",
+ "generated": "2026-12-22T08:15:00.000717+00:00",
  "service": {
   "intercom-repair": 280.36,
   "security-camera-installation": 1.0
