@@ -741,3 +741,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-22 | Fiber Optic Installation Nassau County NY | https://gamma.app/docs/i8lnnmug4y5fz45 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-nassau-county
 2026-12-22 | Fiber Optic Installation Suffolk County NY | https://gamma.app/docs/qsh6yth8s4r112l (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-suffolk-county
 2026-12-22 | Sonos Installation Bronx NY | https://gamma.app/docs/9xg1kywg0qbjen6 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-bronx
+2026-12-22 | Sonos Installation Staten Island NY | https://gamma.app/docs/ea1dgbk45skgybm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-staten-island
+2026-12-22 | Sonos Installation Nassau County NY | https://gamma.app/docs/nkowvp8ia1fy0l6 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-nassau-county
+2026-12-22 | Sonos Installation Suffolk County | https://gamma.app/docs/hf3yhigwbzdedbj (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-suffolk-county
+2026-12-22 | Sonos Installation Westchester County NY | https://gamma.app/docs/8r95mrttdrftv4j (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-westchester-county
+2026-12-22 | Sonos Installation Rockland County NY | https://gamma.app/docs/djs983e6gorv7nv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-rockland-county
