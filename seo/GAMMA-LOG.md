@@ -736,3 +736,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-22 | Fiber Optic Installation Orange County NY | https://gamma.app/docs/f461df846azfwac (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-orange-county
 2026-12-22 | Sonos Installation Manhattan NY | https://gamma.app/docs/d5wxypxsnocjfba (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-manhattan
 2026-12-22 | Sonos Installation Brooklyn | https://gamma.app/docs/ctpnvcqoh5uuf0u (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-brooklyn
+2026-12-22 | Sonos Installation Queens NY | https://gamma.app/docs/lr8793s4ujgf38v (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-queens
+2026-12-22 | Fiber Optic Installation Staten Island NY | https://gamma.app/docs/05qy3xjpcn1423u (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-staten-island
+2026-12-22 | Fiber Optic Installation Nassau County NY | https://gamma.app/docs/i8lnnmug4y5fz45 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-nassau-county
+2026-12-22 | Fiber Optic Installation Suffolk County NY | https://gamma.app/docs/qsh6yth8s4r112l (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-suffolk-county
+2026-12-22 | Sonos Installation Bronx NY | https://gamma.app/docs/9xg1kywg0qbjen6 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-bronx
