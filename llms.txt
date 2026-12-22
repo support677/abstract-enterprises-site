@@ -185,3 +185,8 @@ A longer version with every borough and county page is at https://www.abstracten
 - [Privacy policy](https://www.abstractenterprisessecuritysystems.com/privacy-policy)
 
 ---
+
+## How-to guides
+Step-by-step guides written from real customer questions.
+- [How to check if a new Dahua DVR is compatible with existing cameras](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-check-if-a-new-dahua-dvr-is-compatible-with-existing-cameras/): To check if a new Dahua DVR is compatible with existing cameras, identify the exact DVR and camera models, then compare the DVR’s supported camera inputs, formats, resolutions, and frame rates against
+- [How to turn on the white light on Dahua XVR cameras when it gets dark](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-turn-on-the-white-light-on-dahua-xvr-cameras-when-it-gets-dark/): To turn on the white light when it gets dark, set the camera's white light to Auto on the XVR under Main Menu > CAMERA > Image, or to White Light — Automatic in DMSS if that option appears. Smart Illu
