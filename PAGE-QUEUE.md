@@ -661,7 +661,7 @@ LIVE | security-camera-repair-fiske-terrace-brooklyn-ny | Security Camera Repair
 LIVE | security-camera-repair-flatbush-brooklyn-ny | Security Camera Repair | Flatbush, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-flatlands-brooklyn-ny | Security Camera Repair | Flatlands, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-fort-greene-brooklyn-ny | Security Camera Repair | Fort Greene, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-fort-hamilton-brooklyn-ny | Security Camera Repair | Fort Hamilton, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-fort-hamilton-brooklyn-ny | Security Camera Repair | Fort Hamilton, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-fulton-ferry-brooklyn-ny | Security Camera Repair | Fulton Ferry, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-gerritsen-beach-brooklyn-ny | Security Camera Repair | Gerritsen Beach, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-gowanus-brooklyn-ny | Security Camera Repair | Gowanus, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
@@ -670,7 +670,7 @@ LIVE | security-camera-repair-greenpoint-brooklyn-ny | Security Camera Repair | 
 LIVE | security-camera-repair-greenwood-heights-brooklyn-ny | Security Camera Repair | Greenwood Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-highland-park-brooklyn-ny | Security Camera Repair | Highland Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-homecrest-brooklyn-ny | Security Camera Repair | Homecrest, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-LIVE | security-camera-repair-kensington-brooklyn-ny | Security Camera Repair | Kensington, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-kensington-brooklyn-ny | Security Camera Repair | Kensington, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-madison-brooklyn-ny | Security Camera Repair | Madison, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-manhattan-beach-brooklyn-ny | Security Camera Repair | Manhattan Beach, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-mapleton-brooklyn-ny | Security Camera Repair | Mapleton, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn

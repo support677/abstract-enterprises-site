@@ -1,20 +1,20 @@
-# Blueprint audit (2026-12-22 04:54 UTC)
+# Blueprint audit (2026-12-22 07:35 UTC)
 
-Checked so far: 3,372 of 3,377 service pages (sweep position 2,300).
-Pass the full blueprint check: 317. Fail: 3,055.
-Sent back to the factory for a rebuild this run: 0
+Checked so far: 3,373 of 3,377 service pages (sweep position 2,600).
+Pass the full blueprint check: 325. Fail: 3,048.
+Sent back to the factory for a rebuild this run: 2 (security-camera-repair-fort-hamilton-brooklyn-ny, security-camera-repair-kensington-brooklyn-ny)
 
 ## Most common failures
 
-- 2,904 pages: missing <meta> twitter:image
-- 2,902 pages: no visible X date
-- 2,836 pages: missing <meta> twitter:description
-- 2,836 pages: missing <meta> twitter:title
-- 2,820 pages: missing <meta> twitter:card
+- 2,897 pages: missing <meta> twitter:image
+- 2,895 pages: no visible X date
+- 2,829 pages: missing <meta> twitter:description
+- 2,829 pages: missing <meta> twitter:title
+- 2,813 pages: missing <meta> twitter:card
 - 2,508 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
 - 2,502 pages: schema AggregateRating is not ratingValue N / reviewCount N
 - 2,492 pages: rating N / N not shown in visible text
-- 1,954 pages: missing <meta> og:description
+- 1,947 pages: missing <meta> og:description
 - 1,821 pages: rendered word count N (required N-N)
 - 1,811 pages: N figure images (exactly N required)
 - 1,779 pages: no dateModified in schema
@@ -24,8 +24,8 @@ Sent back to the factory for a rebuild this run: 0
 - 1,529 pages: no HowTo schema
 - 1,468 pages: N /api/contact forms (hero + detail required)
 - 1,464 pages: no BreadcrumbList schema
-- 1,439 pages: Service schema: no offers (Offer with the area's starting price)
-- 1,346 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
+- 1,432 pages: Service schema: no offers (Offer with the area's starting price)
+- 1,339 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
 - 1,300 pages: meta description is N chars (required N-N)
 - 979 pages: missing <meta> og:url
 - 973 pages: missing <meta> og:title

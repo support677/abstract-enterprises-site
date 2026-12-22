@@ -72,7 +72,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 2300
+"cursor": 2600
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-21",
@@ -140011,7 +140011,7 @@
 ]
 },
 "security-camera-installation-madison-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Madison, Brooklyn is mostly a question of distance.'",
@@ -140034,7 +140034,7 @@
 ]
 },
 "security-camera-installation-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 186,
 "first": [
 "rendered word count 3,935 (required 12,000-25,000)",
@@ -140158,10 +140158,10 @@
 ]
 },
 "security-camera-installation-manhattan-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 389,
 "first": [
-"rendered word count 6,597 (required 12,000-25,000)",
+"rendered word count 6,609 (required 12,000-25,000)",
 "meta description is 131 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)",
 "visible phone (347) 934-8335 is not approved for manhattan"
@@ -140240,7 +140240,7 @@
 ]
 },
 "security-camera-installation-mapleton-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 189,
 "first": [
 "rendered word count 3,786 (required 12,000-25,000)",
@@ -140367,7 +140367,7 @@
 ]
 },
 "security-camera-installation-marine-park-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 162,
 "first": [
 "rendered word count 4,692 (required 12,000-25,000)",
@@ -140467,7 +140467,7 @@
 ]
 },
 "security-camera-installation-melrose-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -140493,7 +140493,7 @@
 ]
 },
 "security-camera-installation-midwood-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Midwood has to start at the back of the house, because that is where the local'",
@@ -140516,7 +140516,7 @@
 ]
 },
 "security-camera-installation-mill-basin-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 164,
 "first": [
 "rendered word count 4,696 (required 12,000-25,000)",
@@ -140618,7 +140618,7 @@
 ]
 },
 "security-camera-installation-morris-heights-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -140643,7 +140643,7 @@
 ]
 },
 "security-camera-installation-morris-park-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -140668,7 +140668,7 @@
 ]
 },
 "security-camera-installation-morrisania-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -140693,7 +140693,7 @@
 ]
 },
 "security-camera-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-bronx: 'Security camera installation in Mott Haven covers a wider spread of buildings than almost any other corner of '",
@@ -140716,7 +140716,7 @@
 ]
 },
 "security-camera-installation-mount-eden-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-bronx: 'Security camera installation in Mount Eden works best when it is planned backward from the clip.'",
@@ -140738,7 +140738,7 @@
 ]
 },
 "security-camera-installation-mount-hope-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-bronx: 'Security camera installation in Mount Hope is mostly about the small, repeated losses that never make the news'",
@@ -140761,7 +140761,7 @@
 ]
 },
 "security-camera-installation-nassau-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 191,
 "first": [
 "rendered word count 4,084 (required 12,000-25,000)",
@@ -140858,10 +140858,10 @@
 ]
 },
 "security-camera-installation-nassau-county-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 515,
 "first": [
-"rendered word count 5,751 (required 12,000-25,000)",
+"rendered word count 5,763 (required 12,000-25,000)",
 "meta description is 136 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nassau-county (allowed: (516) 346-5778, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nassau-county"
@@ -140935,7 +140935,7 @@
 ]
 },
 "security-camera-installation-new-lots-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 164,
 "first": [
 "rendered word count 4,683 (required 12,000-25,000)",
@@ -141037,7 +141037,7 @@
 ]
 },
 "security-camera-installation-new-utrecht-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 188,
 "first": [
 "rendered word count 3,910 (required 12,000-25,000)",
@@ -141163,7 +141163,7 @@
 ]
 },
 "security-camera-installation-norwood-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-bronx: 'Security camera installation in Norwood is mostly about the hours between midnight and morning.'",
@@ -141185,7 +141185,7 @@
 ]
 },
 "security-camera-installation-nyc": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 145,
 "first": [
 "rendered word count 5,659 (required 12,000-25,000)",
@@ -141267,7 +141267,7 @@
 ]
 },
 "security-camera-installation-ocean-hill-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 186,
 "first": [
 "rendered word count 3,923 (required 12,000-25,000)",
@@ -141391,7 +141391,7 @@
 ]
 },
 "security-camera-installation-ocean-parkway-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Ocean Parkway means planning for a property with two very different faces: the'",
@@ -141414,7 +141414,7 @@
 ]
 },
 "security-camera-installation-olinville-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -141439,10 +141439,10 @@
 ]
 },
 "security-camera-installation-orange-county-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 514,
 "first": [
-"rendered word count 6,590 (required 12,000-25,000)",
+"rendered word count 6,602 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for orange-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for orange-county"
@@ -141520,7 +141520,7 @@
 ]
 },
 "security-camera-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Park Slope is mostly about one doorway and one problem: getting a clear face a'",
@@ -141543,10 +141543,10 @@
 ]
 },
 "security-camera-installation-park-versailles-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 648,
 "first": [
-"rendered word count 6,282 (required 12,000-25,000)",
+"rendered word count 6,294 (required 12,000-25,000)",
 "meta description is 123 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -141647,10 +141647,10 @@
 ]
 },
 "security-camera-installation-parkchester-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 647,
 "first": [
-"rendered word count 6,259 (required 12,000-25,000)",
+"rendered word count 6,271 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-parkchester-bronx-ny', extensionless)"
@@ -141750,7 +141750,7 @@
 ]
 },
 "security-camera-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -141777,7 +141777,7 @@
 ]
 },
 "security-camera-installation-pelham-gardens-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -141803,10 +141803,10 @@
 ]
 },
 "security-camera-installation-pelham-parkway-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 648,
 "first": [
-"rendered word count 6,282 (required 12,000-25,000)",
+"rendered word count 6,294 (required 12,000-25,000)",
 "meta description is 122 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -141907,7 +141907,7 @@
 ]
 },
 "security-camera-installation-port-morris-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -141932,7 +141932,7 @@
 ]
 },
 "security-camera-installation-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -141958,7 +141958,7 @@
 ]
 },
 "security-camera-installation-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Prospect Lefferts Gardens starts inside the building and behind it, not at the'",
@@ -141981,7 +141981,7 @@
 ]
 },
 "security-camera-installation-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Prospect Park South means covering a freestanding house from every side, not j'",
@@ -142004,10 +142004,10 @@
 ]
 },
 "security-camera-installation-putnam-county-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 515,
 "first": [
-"rendered word count 6,614 (required 12,000-25,000)",
+"rendered word count 6,626 (required 12,000-25,000)",
 "meta description is 145 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for putnam-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for putnam-county"
@@ -142086,10 +142086,10 @@
 ]
 },
 "security-camera-installation-queens": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 223,
 "first": [
-"rendered word count 4,232 (required 12,000-25,000)",
+"rendered word count 4,247 (required 12,000-25,000)",
 "meta description is 144 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for queens"
@@ -142187,10 +142187,10 @@
 ]
 },
 "security-camera-installation-queens-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 499,
 "first": [
-"rendered word count 5,710 (required 12,000-25,000)",
+"rendered word count 5,722 (required 12,000-25,000)",
 "meta description is 89 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for queens"
@@ -142267,7 +142267,7 @@
 ]
 },
 "security-camera-installation-remsen-village-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 186,
 "first": [
 "rendered word count 3,862 (required 12,000-25,000)",
@@ -142391,7 +142391,7 @@
 ]
 },
 "security-camera-installation-ridgewood-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Ridgewood works best when it starts on the inside of the street door, because '",
@@ -142414,7 +142414,7 @@
 ]
 },
 "security-camera-installation-riverdale-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -142440,10 +142440,10 @@
 ]
 },
 "security-camera-installation-rockland-county-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 513,
 "first": [
-"rendered word count 6,573 (required 12,000-25,000)",
+"rendered word count 6,585 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for rockland-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for rockland-county",
 "visible phone (347) 934-8335 is not approved for rockland-county"
@@ -142520,10 +142520,10 @@
 ]
 },
 "security-camera-installation-schuylerville-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 648,
 "first": [
-"rendered word count 6,259 (required 12,000-25,000)",
+"rendered word count 6,271 (required 12,000-25,000)",
 "meta description is 121 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -142624,7 +142624,7 @@
 ]
 },
 "security-camera-installation-sea-gate-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Sea Gate starts from a fact most buyers overlook: the gate checks cars and vis'",
@@ -142647,7 +142647,7 @@
 ]
 },
 "security-camera-installation-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -142673,7 +142673,7 @@
 ]
 },
 "security-camera-installation-silver-beach-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -142699,7 +142699,7 @@
 ]
 },
 "security-camera-installation-soundview-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -142724,7 +142724,7 @@
 ]
 },
 "security-camera-installation-south-slope-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in South Slope starts at the street door, because that is where the local record '",
@@ -142747,7 +142747,7 @@
 ]
 },
 "security-camera-installation-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in South Williamsburg is mostly about one stretch of ground: the few yards of sid'",
@@ -142770,7 +142770,7 @@
 ]
 },
 "security-camera-installation-spring-creek-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 162,
 "first": [
 "rendered word count 4,676 (required 12,000-25,000)",
@@ -142870,10 +142870,10 @@
 ]
 },
 "security-camera-installation-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 648,
 "first": [
-"rendered word count 6,282 (required 12,000-25,000)",
+"rendered word count 6,294 (required 12,000-25,000)",
 "meta description is 122 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -142974,7 +142974,7 @@
 ]
 },
 "security-camera-installation-starrett-city-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 188,
 "first": [
 "rendered word count 3,908 (required 12,000-25,000)",
@@ -143100,10 +143100,10 @@
 ]
 },
 "security-camera-installation-staten-island-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 303,
 "first": [
-"rendered word count 6,514 (required 12,000-25,000)",
+"rendered word count 6,526 (required 12,000-25,000)",
 "approved phone (347) 934-8335 for staten-island is not tel-linked",
 "phone (718) 957-1295 is tel-linked but not approved for staten-island (allowed: (347) 934-8335, (800) 486-0943)",
 "rating 4.7 / 201 not shown in visible text"
@@ -143173,7 +143173,7 @@
 ]
 },
 "security-camera-installation-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 185,
 "first": [
 "rendered word count 3,936 (required 12,000-25,000)",
@@ -143296,7 +143296,7 @@
 ]
 },
 "security-camera-installation-suffolk-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 191,
 "first": [
 "rendered word count 4,081 (required 12,000-25,000)",
@@ -143393,10 +143393,10 @@
 ]
 },
 "security-camera-installation-suffolk-county-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 507,
 "first": [
-"rendered word count 5,756 (required 12,000-25,000)",
+"rendered word count 5,768 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for suffolk-county (allowed: (631) 407-2884, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for suffolk-county",
 "visible phone (347) 934-8335 is not approved for suffolk-county"
@@ -143469,7 +143469,7 @@
 ]
 },
 "security-camera-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: 'Security camera installation in Sunset Park is mostly ground-floor work.'",
@@ -143492,10 +143492,10 @@
 ]
 },
 "security-camera-installation-the-hub-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 647,
 "first": [
-"rendered word count 6,282 (required 12,000-25,000)",
+"rendered word count 6,294 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-the-hub-bronx-ny', extensionless)"
@@ -143595,7 +143595,7 @@
 ]
 },
 "security-camera-installation-throggs-neck-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -143620,7 +143620,7 @@
 ]
 },
 "security-camera-installation-tremont-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -143645,7 +143645,7 @@
 ]
 },
 "security-camera-installation-ulster-county-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 99,
 "first": [
 "rendered word count 8,223 (required 12,000-25,000)",
@@ -143722,7 +143722,7 @@
 ]
 },
 "security-camera-installation-unionport-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -143747,7 +143747,7 @@
 ]
 },
 "security-camera-installation-university-heights-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -143772,7 +143772,7 @@
 ]
 },
 "security-camera-installation-van-cortlandt-village-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -143797,7 +143797,7 @@
 ]
 },
 "security-camera-installation-van-nest-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -143822,7 +143822,7 @@
 ]
 },
 "security-camera-installation-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 186,
 "first": [
 "rendered word count 3,948 (required 12,000-25,000)",
@@ -143946,7 +143946,7 @@
 ]
 },
 "security-camera-installation-wakefield-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -143971,7 +143971,7 @@
 ]
 },
 "security-camera-installation-washingtonville-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -143996,7 +143996,7 @@
 ]
 },
 "security-camera-installation-weeksville-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 136,
 "first": [
 "rendered word count 3,191 (required 12,000-25,000)",
@@ -144091,10 +144091,10 @@
 ]
 },
 "security-camera-installation-west-farms-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 647,
 "first": [
-"rendered word count 6,282 (required 12,000-25,000)",
+"rendered word count 6,294 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'security-camera-installation-west-farms-bronx-ny', extensionless)"
@@ -144194,10 +144194,10 @@
 ]
 },
 "security-camera-installation-westchester-county-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 502,
 "first": [
-"rendered word count 6,583 (required 12,000-25,000)",
+"rendered word count 6,595 (required 12,000-25,000)",
 "meta description is 104 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for westchester-county (allowed: (800) 486-0943, (914) 877-2578)",
 "visible phone (347) 934-8335 is not approved for westchester-county"
@@ -144273,7 +144273,7 @@
 ]
 },
 "security-camera-installation-westchester-heights-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -144298,7 +144298,7 @@
 ]
 },
 "security-camera-installation-westchester-square-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -144323,7 +144323,7 @@
 ]
 },
 "security-camera-installation-williamsbridge-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -144348,7 +144348,7 @@
 ]
 },
 "security-camera-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 160,
 "first": [
 "rendered word count 4,335 (required 12,000-25,000)",
@@ -144446,7 +144446,7 @@
 ]
 },
 "security-camera-installation-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $950 from /security-camera-pricing-brooklyn: \"Security camera installation in Windsor Terrace has to cover the three places the neighborhood's own crime sto\"",
@@ -144469,7 +144469,7 @@
 ]
 },
 "security-camera-installation-wingate-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 185,
 "first": [
 "rendered word count 3,766 (required 12,000-25,000)",
@@ -144592,10 +144592,10 @@
 ]
 },
 "security-camera-installation-woodlawn-heights-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 648,
 "first": [
-"rendered word count 6,282 (required 12,000-25,000)",
+"rendered word count 6,294 (required 12,000-25,000)",
 "meta description is 124 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -144696,7 +144696,7 @@
 ]
 },
 "security-camera-installation-woodstock-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -144721,7 +144721,7 @@
 ]
 },
 "security-camera-installation-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 188,
 "first": [
 "rendered word count 3,869 (required 12,000-25,000)",
@@ -144847,7 +144847,7 @@
 ]
 },
 "security-camera-installer-jobs-bronx": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 19,
 "first": [
 "rendered word count 1,184 (required 12,000-25,000)",
@@ -144878,7 +144878,7 @@
 ]
 },
 "security-camera-installer-jobs-brooklyn": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 17,
 "first": [
 "rendered word count 1,206 (required 12,000-25,000)",
@@ -144907,7 +144907,7 @@
 ]
 },
 "security-camera-installer-jobs-manhattan": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 19,
 "first": [
 "rendered word count 1,186 (required 12,000-25,000)",
@@ -144938,7 +144938,7 @@
 ]
 },
 "security-camera-installer-jobs-nyc": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 21,
 "first": [
 "rendered word count 1,589 (required 12,000-25,000)",
@@ -144965,7 +144965,7 @@
 ]
 },
 "security-camera-installer-jobs-queens": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 19,
 "first": [
 "rendered word count 1,185 (required 12,000-25,000)",
@@ -144996,7 +144996,7 @@
 ]
 },
 "security-camera-installer-jobs-staten-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 17,
 "first": [
 "rendered word count 1,186 (required 12,000-25,000)",
@@ -145025,7 +145025,7 @@
 ]
 },
 "security-camera-maintenance-bronx": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -145051,7 +145051,7 @@
 ]
 },
 "security-camera-maintenance-brooklyn": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -145076,7 +145076,7 @@
 ]
 },
 "security-camera-maintenance-dutchess-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -145101,7 +145101,7 @@
 ]
 },
 "security-camera-maintenance-hudson-valley": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 105,
 "first": [
 "rendered word count 7,311 (required 12,000-25,000)",
@@ -145158,7 +145158,7 @@
 ]
 },
 "security-camera-maintenance-long-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 106,
 "first": [
 "rendered word count 7,286 (required 12,000-25,000)",
@@ -145214,7 +145214,7 @@
 ]
 },
 "security-camera-maintenance-manhattan": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 110,
 "first": [
 "rendered word count 7,256 (required 12,000-25,000)",
@@ -145273,7 +145273,7 @@
 ]
 },
 "security-camera-maintenance-nassau-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 106,
 "first": [
 "rendered word count 7,259 (required 12,000-25,000)",
@@ -145328,7 +145328,7 @@
 ]
 },
 "security-camera-maintenance-nyc": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -145353,7 +145353,7 @@
 ]
 },
 "security-camera-maintenance-orange-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -145379,7 +145379,7 @@
 ]
 },
 "security-camera-maintenance-putnam-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -145404,7 +145404,7 @@
 ]
 },
 "security-camera-maintenance-queens": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -145429,7 +145429,7 @@
 ]
 },
 "security-camera-maintenance-rockland-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -145454,7 +145454,7 @@
 ]
 },
 "security-camera-maintenance-staten-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 108,
 "first": [
 "rendered word count 7,316 (required 12,000-25,000)",
@@ -145513,7 +145513,7 @@
 ]
 },
 "security-camera-maintenance-suffolk-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 106,
 "first": [
 "rendered word count 7,316 (required 12,000-25,000)",
@@ -145568,7 +145568,7 @@
 ]
 },
 "security-camera-maintenance-ulster-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 109,
 "first": [
 "rendered word count 7,348 (required 12,000-25,000)",
@@ -145626,7 +145626,7 @@
 ]
 },
 "security-camera-maintenance-westchester-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -145652,7 +145652,7 @@
 ]
 },
 "security-camera-pricing-bronx": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 59,
 "first": [
 "rendered word count 1,413 (required 12,000-25,000)",
@@ -145723,7 +145723,7 @@
 ]
 },
 "security-camera-pricing-brooklyn": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 60,
 "first": [
 "rendered word count 1,413 (required 12,000-25,000)",
@@ -145795,7 +145795,7 @@
 ]
 },
 "security-camera-pricing-dutchess-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 64,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -145869,7 +145869,7 @@
 ]
 },
 "security-camera-pricing-hudson-valley": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 57,
 "first": [
 "rendered word count 384 (required 12,000-25,000)",
@@ -145936,7 +145936,7 @@
 ]
 },
 "security-camera-pricing-long-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 61,
 "first": [
 "rendered word count 289 (required 12,000-25,000)",
@@ -146007,7 +146007,7 @@
 ]
 },
 "security-camera-pricing-manhattan": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 63,
 "first": [
 "rendered word count 1,413 (required 12,000-25,000)",
@@ -146080,7 +146080,7 @@
 ]
 },
 "security-camera-pricing-nassau-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 64,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -146154,7 +146154,7 @@
 ]
 },
 "security-camera-pricing-nyc": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 60,
 "first": [
 "rendered word count 347 (required 12,000-25,000)",
@@ -146223,7 +146223,7 @@
 ]
 },
 "security-camera-pricing-orange-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 64,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -146297,7 +146297,7 @@
 ]
 },
 "security-camera-pricing-putnam-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 64,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -146371,7 +146371,7 @@
 ]
 },
 "security-camera-pricing-queens": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 63,
 "first": [
 "rendered word count 1,413 (required 12,000-25,000)",
@@ -146444,7 +146444,7 @@
 ]
 },
 "security-camera-pricing-rockland-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 64,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -146518,7 +146518,7 @@
 ]
 },
 "security-camera-pricing-staten-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 62,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -146592,7 +146592,7 @@
 ]
 },
 "security-camera-pricing-suffolk-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 64,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -146666,7 +146666,7 @@
 ]
 },
 "security-camera-pricing-ulster-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 64,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -146740,7 +146740,7 @@
 ]
 },
 "security-camera-pricing-westchester-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 63,
 "first": [
 "rendered word count 1,416 (required 12,000-25,000)",
@@ -146813,61 +146813,61 @@
 ]
 },
 "security-camera-repair-bath-beach-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-bensonhurst-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-bergen-beach-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-beverley-square-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-boerum-hill-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-borough-park-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-brighton-beach-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-bronx": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 771,
 "first": [
 "meta description is 133 chars (required 150-160)",
@@ -146942,7 +146942,7 @@
 ]
 },
 "security-camera-repair-brooklyn": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 767,
 "first": [
 "meta description is 147 chars (required 150-160)",
@@ -147019,119 +147019,115 @@
 ]
 },
 "security-camera-repair-brooklyn-chinatown-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-brooklyn-navy-yard-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-brownsville-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-bushwick-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-cadman-plaza-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-canarsie-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-carroll-gardens-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-city-line-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-clinton-hill-brooklyn-ny": {
-"checked": "2026-12-20",
-"fails": 1,
-"first": [
-"file size 258,092 B is within 2 KB of sibling security-camera-repair-fort-hamilton-brooklyn-ny (257,049 B) and shares 35% of its wording - clone signature"
-],
-"kinds": [
-"file size N B is within N KB of sibling security-camera-repair-fort-hamilton-brooklyn-ny (N B) and s"
-]
+"checked": "2026-12-22",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "security-camera-repair-cobble-hill-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-columbia-street-waterfront-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-coney-island-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-crown-heights-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-cypress-hills-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-ditmas-park-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-downtown-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-dumbo-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-dutchess-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 802,
 "first": [
 "meta description is 128 chars (required 150-160)",
@@ -147214,145 +147210,113 @@
 ]
 },
 "security-camera-repair-dyker-heights-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-east-flatbush-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-east-new-york-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-east-williamsburg-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-fiske-terrace-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-flatbush-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-flatlands-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-fort-greene-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 1,
 "first": [
-"file size 257,049 B is within 2 KB of sibling security-camera-repair-clinton-hill-brooklyn-ny (258,092 B) and shares 34% of its wording - clone signature"
+"file size 266,839 B is within 2 KB of sibling security-camera-repair-mill-basin-brooklyn-ny (266,000 B) and shares 30% of its wording - clone signature"
 ],
 "kinds": [
-"file size N B is within N KB of sibling security-camera-repair-clinton-hill-brooklyn-ny (N B) and sh"
+"file size N B is within N KB of sibling security-camera-repair-mill-basin-brooklyn-ny (N B) and shar"
 ]
 },
 "security-camera-repair-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-gowanus-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-gravesend-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-greenpoint-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-20",
-"fails": 10,
-"first": [
-"answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Greenwood Heights starts with our $150 Brooklyn service call, which pays for the on-'",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"Service schema: no offers (Offer with the area's starting price)",
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /security-camera-repair-greenwood-heights-brooklyn-ny (found / > /security-camera-repair-brooklyn > /security-camera-repair-greenwood-heights-brooklyn-ny)"
-],
-"kinds": [
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /securit",
-"Service schema: no offers (Offer with the area's starting price)",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X",
-"missing <meta> og:description",
-"missing <meta> twitter:card",
-"missing <meta> twitter:description",
-"missing <meta> twitter:image",
-"missing <meta> twitter:title",
-"no visible X date"
-]
+"checked": "2026-12-22",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "security-camera-repair-highland-park-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-homecrest-brooklyn-ny": {
-"checked": "2026-12-20",
-"fails": 10,
-"first": [
-"answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Homecrest starts with our $150 Brooklyn service call, which covers the on-site diagn'",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"Service schema: no offers (Offer with the area's starting price)",
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /security-camera-repair-homecrest-brooklyn-ny (found / > /security-camera-repair-brooklyn > /security-camera-repair-homecrest-brooklyn-ny)"
-],
-"kinds": [
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /securit",
-"Service schema: no offers (Offer with the area's starting price)",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X",
-"missing <meta> og:description",
-"missing <meta> twitter:card",
-"missing <meta> twitter:description",
-"missing <meta> twitter:image",
-"missing <meta> twitter:title",
-"no visible X date"
-]
+"checked": "2026-12-22",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "security-camera-repair-hudson-valley": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 698,
 "first": [
 "meta description is 133 chars (required 150-160)",
@@ -147414,13 +147378,17 @@
 ]
 },
 "security-camera-repair-kensington-brooklyn-ny": {
-"checked": "2026-12-20",
-"fails": 0,
-"first": [],
-"kinds": []
+"checked": "2026-12-22",
+"fails": 1,
+"first": [
+"file size 254,937 B is within 2 KB of sibling security-camera-repair-homecrest-brooklyn-ny (256,504 B) and shares 30% of its wording - clone signature"
+],
+"kinds": [
+"file size N B is within N KB of sibling security-camera-repair-homecrest-brooklyn-ny (N B) and share"
+]
 },
 "security-camera-repair-long-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 736,
 "first": [
 "meta description is 140 chars (required 150-160)",
@@ -147492,29 +147460,13 @@
 ]
 },
 "security-camera-repair-madison-brooklyn-ny": {
-"checked": "2026-12-20",
-"fails": 10,
-"first": [
-"answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Madison starts with our $150 Brooklyn service call, which covers the on-site diagnos'",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"Service schema: no offers (Offer with the area's starting price)",
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /security-camera-repair-madison-brooklyn-ny (found / > /security-camera-repair-brooklyn > /security-camera-repair-madison-brooklyn-ny)"
-],
-"kinds": [
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /securit",
-"Service schema: no offers (Offer with the area's starting price)",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X",
-"missing <meta> og:description",
-"missing <meta> twitter:card",
-"missing <meta> twitter:description",
-"missing <meta> twitter:image",
-"missing <meta> twitter:title",
-"no visible X date"
-]
+"checked": "2026-12-22",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "security-camera-repair-manhattan": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 768,
 "first": [
 "meta description is 143 chars (required 150-160)",
@@ -147591,13 +147543,13 @@
 ]
 },
 "security-camera-repair-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-mapleton-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Mapleton starts with our $150 Brooklyn service call, which pays for the on-site diag'",
@@ -147619,57 +147571,25 @@
 ]
 },
 "security-camera-repair-marine-park-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "security-camera-repair-midwood-brooklyn-ny": {
-"checked": "2026-12-20",
-"fails": 10,
-"first": [
-"answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Midwood starts with our $150 Brooklyn service call, which pays for the on-site diagn'",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"Service schema: no offers (Offer with the area's starting price)",
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /security-camera-repair-midwood-brooklyn-ny (found / > /security-camera-repair-brooklyn > /security-camera-repair-midwood-brooklyn-ny)"
-],
-"kinds": [
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /securit",
-"Service schema: no offers (Offer with the area's starting price)",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X",
-"missing <meta> og:description",
-"missing <meta> twitter:card",
-"missing <meta> twitter:description",
-"missing <meta> twitter:image",
-"missing <meta> twitter:title",
-"no visible X date"
-]
+"checked": "2026-12-22",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "security-camera-repair-mill-basin-brooklyn-ny": {
-"checked": "2026-12-20",
-"fails": 10,
-"first": [
-"answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Mill Basin starts with our $150 Brooklyn service call, which pays for the on-site di'",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"Service schema: no offers (Offer with the area's starting price)",
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /security-camera-repair-mill-basin-brooklyn-ny (found / > /security-camera-repair-brooklyn > /security-camera-repair-mill-basin-brooklyn-ny)"
-],
-"kinds": [
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /securit",
-"Service schema: no offers (Offer with the area's starting price)",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X",
-"missing <meta> og:description",
-"missing <meta> twitter:card",
-"missing <meta> twitter:description",
-"missing <meta> twitter:image",
-"missing <meta> twitter:title",
-"no visible X date"
-]
+"checked": "2026-12-22",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "security-camera-repair-nassau-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 782,
 "first": [
 "meta description is 127 chars (required 150-160)",
@@ -147748,30 +147668,13 @@
 ]
 },
 "security-camera-repair-new-lots-brooklyn-ny": {
-"checked": "2026-12-20",
-"fails": 11,
-"first": [
-"answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in New Lots starts with our $150 Brooklyn service call, which pays for the on-site diag'",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"Service schema: no offers (Offer with the area's starting price)",
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /security-camera-repair-new-lots-brooklyn-ny (found / > /security-camera-repair-brooklyn > /security-camera-repair-new-lots-brooklyn-ny)"
-],
-"kinds": [
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /securit",
-"Service schema: no offers (Offer with the area's starting price)",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X",
-"missing <meta> og:description",
-"missing <meta> twitter:card",
-"missing <meta> twitter:description",
-"missing <meta> twitter:image",
-"missing <meta> twitter:title",
-"no visible X date",
-"price $N is below the starting price $N on START_PRICES (set by Anwar) - prices must match the price"
-]
+"checked": "2026-12-22",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "security-camera-repair-new-utrecht-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in New Utrecht starts with our $150 Brooklyn service call, which pays for the on-site d'",
@@ -147793,7 +147696,7 @@
 ]
 },
 "security-camera-repair-nyc": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 726,
 "first": [
 "meta description is 149 chars (required 150-160)",
@@ -147863,7 +147766,7 @@
 ]
 },
 "security-camera-repair-ocean-hill-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Ocean Hill costs a $150 Brooklyn service call to diagnose, and the $150 is credited '",
@@ -147885,30 +147788,13 @@
 ]
 },
 "security-camera-repair-ocean-parkway-brooklyn-ny": {
-"checked": "2026-12-20",
-"fails": 11,
-"first": [
-"answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Ocean Parkway starts with our $150 Brooklyn service call, which pays for the on-site'",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"Service schema: no offers (Offer with the area's starting price)",
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /security-camera-repair-ocean-parkway-brooklyn-ny (found / > /security-camera-repair-brooklyn > /security-camera-repair-ocean-parkway-brooklyn-ny)"
-],
-"kinds": [
-"BreadcrumbList must be / > /security-camera-repair-nyc > /security-camera-repair-brooklyn > /securit",
-"Service schema: no offers (Offer with the area's starting price)",
-"Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X",
-"missing <meta> og:description",
-"missing <meta> twitter:card",
-"missing <meta> twitter:description",
-"missing <meta> twitter:image",
-"missing <meta> twitter:title",
-"no visible X date",
-"price $N is below the starting price $N on START_PRICES (set by Anwar) - prices must match the price"
-]
+"checked": "2026-12-22",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "security-camera-repair-orange-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 802,
 "first": [
 "meta description is 130 chars (required 150-160)",
@@ -147992,7 +147878,7 @@
 ]
 },
 "security-camera-repair-park-slope-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Park Slope starts with our $150 Brooklyn service call, which pays for the on-site di'",
@@ -148015,7 +147901,7 @@
 ]
 },
 "security-camera-repair-prices-bronx": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 270,
 "first": [
 "rendered word count 4,516 (required 12,000-25,000)",
@@ -148080,7 +147966,7 @@
 ]
 },
 "security-camera-repair-prices-brooklyn": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 267,
 "first": [
 "rendered word count 4,485 (required 12,000-25,000)",
@@ -148145,7 +148031,7 @@
 ]
 },
 "security-camera-repair-prices-dutchess-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 271,
 "first": [
 "rendered word count 4,534 (required 12,000-25,000)",
@@ -148211,7 +148097,7 @@
 ]
 },
 "security-camera-repair-prices-hudson-valley": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 275,
 "first": [
 "rendered word count 4,576 (required 12,000-25,000)",
@@ -148278,7 +148164,7 @@
 ]
 },
 "security-camera-repair-prices-long-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 281,
 "first": [
 "rendered word count 4,617 (required 12,000-25,000)",
@@ -148345,7 +148231,7 @@
 ]
 },
 "security-camera-repair-prices-manhattan": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 280,
 "first": [
 "rendered word count 4,530 (required 12,000-25,000)",
@@ -148411,7 +148297,7 @@
 ]
 },
 "security-camera-repair-prices-nassau-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 279,
 "first": [
 "rendered word count 4,603 (required 12,000-25,000)",
@@ -148476,7 +148362,7 @@
 ]
 },
 "security-camera-repair-prices-nyc": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 183,
 "first": [
 "rendered word count 4,677 (required 12,000-25,000)",
@@ -148543,7 +148429,7 @@
 ]
 },
 "security-camera-repair-prices-orange-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 271,
 "first": [
 "rendered word count 4,594 (required 12,000-25,000)",
@@ -148609,7 +148495,7 @@
 ]
 },
 "security-camera-repair-prices-putnam-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 270,
 "first": [
 "rendered word count 4,494 (required 12,000-25,000)",
@@ -148674,7 +148560,7 @@
 ]
 },
 "security-camera-repair-prices-queens": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 271,
 "first": [
 "rendered word count 4,550 (required 12,000-25,000)",
@@ -148739,7 +148625,7 @@
 ]
 },
 "security-camera-repair-prices-rockland-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 274,
 "first": [
 "rendered word count 4,538 (required 12,000-25,000)",
@@ -148805,7 +148691,7 @@
 ]
 },
 "security-camera-repair-prices-staten-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 280,
 "first": [
 "rendered word count 4,575 (required 12,000-25,000)",
@@ -148871,7 +148757,7 @@
 ]
 },
 "security-camera-repair-prices-suffolk-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 276,
 "first": [
 "rendered word count 4,635 (required 12,000-25,000)",
@@ -148933,7 +148819,7 @@
 ]
 },
 "security-camera-repair-prices-ulster-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 271,
 "first": [
 "rendered word count 4,568 (required 12,000-25,000)",
@@ -148999,7 +148885,7 @@
 ]
 },
 "security-camera-repair-prices-westchester-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 274,
 "first": [
 "rendered word count 4,554 (required 12,000-25,000)",
@@ -149065,7 +148951,7 @@
 ]
 },
 "security-camera-repair-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Prospect Heights starts with our $150 Brooklyn service call, which covers the on-sit'",
@@ -149088,7 +148974,7 @@
 ]
 },
 "security-camera-repair-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Prospect Lefferts Gardens begins with our $150 Brooklyn service call, which pays for'",
@@ -149110,7 +148996,7 @@
 ]
 },
 "security-camera-repair-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Prospect Park South starts with our $150 Brooklyn service call, which covers the on-'",
@@ -149133,7 +149019,7 @@
 ]
 },
 "security-camera-repair-putnam-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 803,
 "first": [
 "meta description is 119 chars (required 150-160)",
@@ -149218,7 +149104,7 @@
 ]
 },
 "security-camera-repair-queens": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 770,
 "first": [
 "meta description is 134 chars (required 150-160)",
@@ -149295,7 +149181,7 @@
 ]
 },
 "security-camera-repair-remsen-village-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Remsen Village begins with our $150 Brooklyn service call, which pays for the on-sit'",
@@ -149317,7 +149203,7 @@
 ]
 },
 "security-camera-repair-ridgewood-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Ridgewood starts with a $150 service call from our Brooklyn list, which pays for the'",
@@ -149339,7 +149225,7 @@
 ]
 },
 "security-camera-repair-rockland-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 803,
 "first": [
 "meta description is 129 chars (required 150-160)",
@@ -149424,7 +149310,7 @@
 ]
 },
 "security-camera-repair-sea-gate-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Sea Gate starts with our $150 Brooklyn service call, which covers the on-site diagno'",
@@ -149446,7 +149332,7 @@
 ]
 },
 "security-camera-repair-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Sheepshead Bay starts with our $150 Brooklyn service call, which covers the on-site '",
@@ -149468,7 +149354,7 @@
 ]
 },
 "security-camera-repair-south-slope-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in South Slope begins with our $150 Brooklyn service call, which covers the on-site dia'",
@@ -149490,7 +149376,7 @@
 ]
 },
 "security-camera-repair-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in South Williamsburg starts with our $150 Brooklyn service call, which pays for the on'",
@@ -149512,7 +149398,7 @@
 ]
 },
 "security-camera-repair-spring-creek-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Spring Creek starts with our $150 Brooklyn service call, which covers the on-site di'",
@@ -149534,7 +149420,7 @@
 ]
 },
 "security-camera-repair-starrett-city-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Starrett City starts with our $150 Brooklyn service call, which pays for the on-site'",
@@ -149556,7 +149442,7 @@
 ]
 },
 "security-camera-repair-staten-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 751,
 "first": [
 "meta description is 137 chars (required 150-160)",
@@ -149630,7 +149516,7 @@
 ]
 },
 "security-camera-repair-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Stuyvesant Heights starts with our $150 Brooklyn service call, which pays for the on'",
@@ -149652,7 +149538,7 @@
 ]
 },
 "security-camera-repair-suffolk-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 758,
 "first": [
 "meta description is 129 chars (required 150-160)",
@@ -149735,7 +149621,7 @@
 ]
 },
 "security-camera-repair-sunset-park-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Sunset Park starts with our $150 Brooklyn service call, which pays for the on-site d'",
@@ -149757,7 +149643,7 @@
 ]
 },
 "security-camera-repair-ulster-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 802,
 "first": [
 "meta description is 126 chars (required 150-160)",
@@ -149840,7 +149726,7 @@
 ]
 },
 "security-camera-repair-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Vinegar Hill starts with our $150 Brooklyn service call, which pays for the on-site '",
@@ -149862,7 +149748,7 @@
 ]
 },
 "security-camera-repair-weeksville-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Weeksville starts with our $150 Brooklyn service call, which pays for the on-site di'",
@@ -149884,7 +149770,7 @@
 ]
 },
 "security-camera-repair-westchester-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 786,
 "first": [
 "meta description is 132 chars (required 150-160)",
@@ -149964,7 +149850,7 @@
 ]
 },
 "security-camera-repair-williamsburg-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Williamsburg starts with our $150 Brooklyn service call: a technician finds the faul'",
@@ -149986,7 +149872,7 @@
 ]
 },
 "security-camera-repair-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Windsor Terrace starts with our $150 Brooklyn service call, which pays for the on-si'",
@@ -150008,7 +149894,7 @@
 ]
 },
 "security-camera-repair-wingate-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Wingate starts with our $150 Brooklyn service call, which covers the on-site diagnos'",
@@ -150030,7 +149916,7 @@
 ]
 },
 "security-camera-repair-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Security camera repair in Wyckoff Heights starts with our $150 Brooklyn service call, which pays for the on-si'",
@@ -150052,7 +149938,7 @@
 ]
 },
 "security-cameras-bronx": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 33,
 "first": [
 "meta description is 190 chars (required 150-160)",
@@ -150097,7 +149983,7 @@
 ]
 },
 "security-cameras-brooklyn": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 33,
 "first": [
 "meta description is 189 chars (required 150-160)",
@@ -150142,7 +150028,7 @@
 ]
 },
 "security-cameras-dutchess-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 35,
 "first": [
 "title is 67 chars (max 60): Security Cameras Dutchess County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150189,7 +150075,7 @@
 ]
 },
 "security-cameras-hudson-valley": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 24,
 "first": [
 "title is 65 chars (max 60): Security Cameras Hudson Valley | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150225,7 +150111,7 @@
 ]
 },
 "security-cameras-long-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 33,
 "first": [
 "rendered word count 11,636 (required 12,000-25,000)",
@@ -150270,7 +150156,7 @@
 ]
 },
 "security-cameras-manhattan": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 36,
 "first": [
 "rendered word count 11,668 (required 12,000-25,000)",
@@ -150318,7 +150204,7 @@
 ]
 },
 "security-cameras-nassau-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 34,
 "first": [
 "title is 65 chars (max 60): Security Cameras Nassau County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150364,7 +150250,7 @@
 ]
 },
 "security-cameras-nyc": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 26,
 "first": [
 "rendered word count 11,610 (required 12,000-25,000)",
@@ -150402,7 +150288,7 @@
 ]
 },
 "security-cameras-orange-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 34,
 "first": [
 "title is 68 chars (max 60): Security Cameras Orange County NY | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150448,7 +150334,7 @@
 ]
 },
 "security-cameras-putnam-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 34,
 "first": [
 "title is 65 chars (max 60): Security Cameras Putnam County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150494,7 +150380,7 @@
 ]
 },
 "security-cameras-queens": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 33,
 "first": [
 "meta description is 187 chars (required 150-160)",
@@ -150539,7 +150425,7 @@
 ]
 },
 "security-cameras-rockland-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 34,
 "first": [
 "title is 67 chars (max 60): Security Cameras Rockland County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150585,7 +150471,7 @@
 ]
 },
 "security-cameras-staten-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 34,
 "first": [
 "title is 65 chars (max 60): Security Cameras Staten Island | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150631,7 +150517,7 @@
 ]
 },
 "security-cameras-suffolk-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 34,
 "first": [
 "title is 66 chars (max 60): Security Cameras Suffolk County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150677,7 +150563,7 @@
 ]
 },
 "security-cameras-ulster-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 34,
 "first": [
 "title is 65 chars (max 60): Security Cameras Ulster County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150723,7 +150609,7 @@
 ]
 },
 "security-cameras-westchester-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 34,
 "first": [
 "title is 70 chars (max 60): Security Cameras Westchester County | Buy 4K & 2K Cameras, NVRs & Kits",
@@ -150769,7 +150655,7 @@
 ]
 },
 "security-sales-jobs-bronx": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 37,
 "first": [
 "rendered word count 1,321 (required 12,000-25,000)",
@@ -150812,7 +150698,7 @@
 ]
 },
 "security-sales-jobs-brooklyn": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 35,
 "first": [
 "rendered word count 1,327 (required 12,000-25,000)",
@@ -150853,7 +150739,7 @@
 ]
 },
 "security-sales-jobs-manhattan": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 37,
 "first": [
 "rendered word count 1,302 (required 12,000-25,000)",
@@ -150896,7 +150782,7 @@
 ]
 },
 "security-sales-jobs-nyc": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 30,
 "first": [
 "rendered word count 1,450 (required 12,000-25,000)",
@@ -150933,7 +150819,7 @@
 ]
 },
 "security-sales-jobs-queens": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 34,
 "first": [
 "rendered word count 1,310 (required 12,000-25,000)",
@@ -150976,7 +150862,7 @@
 ]
 },
 "security-sales-jobs-staten-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 31,
 "first": [
 "rendered word count 1,320 (required 12,000-25,000)",
@@ -151016,151 +150902,157 @@
 ]
 },
 "simplisafe-camera-replacement-bronx": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "simplisafe-camera-replacement-brooklyn": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "simplisafe-camera-replacement-hudson-valley": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "simplisafe-camera-replacement-long-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "simplisafe-camera-replacement-nyc": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "simplisafe-camera-replacement-queens": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
+"fails": 0,
+"first": [],
+"kinds": []
+},
+"simplisafe-camera-replacement-suffolk-county": {
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "simplisafe-camera-replacement-westchester-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-bronx": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-brooklyn": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-dutchess-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-hudson-valley": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-long-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-manhattan": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-nassau-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-nyc": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-orange-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-putnam-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-queens": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-rockland-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-staten-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-suffolk-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-sullivan-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-ulster-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-home-installation-westchester-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "smart-lock-installation-astoria-queens-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151184,7 +151076,7 @@
 ]
 },
 "smart-lock-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151207,7 +151099,7 @@
 ]
 },
 "smart-lock-installation-bayside-queens-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151231,7 +151123,7 @@
 ]
 },
 "smart-lock-installation-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151256,7 +151148,7 @@
 ]
 },
 "smart-lock-installation-bronx": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151281,7 +151173,7 @@
 ]
 },
 "smart-lock-installation-brooklyn": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151306,7 +151198,7 @@
 ]
 },
 "smart-lock-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151330,7 +151222,7 @@
 ]
 },
 "smart-lock-installation-chelsea-manhattan-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151353,7 +151245,7 @@
 ]
 },
 "smart-lock-installation-dutchess-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151378,7 +151270,7 @@
 ]
 },
 "smart-lock-installation-flushing-queens-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151402,7 +151294,7 @@
 ]
 },
 "smart-lock-installation-forest-hills-queens-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151426,7 +151318,7 @@
 ]
 },
 "smart-lock-installation-great-kills-staten-island-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151450,7 +151342,7 @@
 ]
 },
 "smart-lock-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151474,7 +151366,7 @@
 ]
 },
 "smart-lock-installation-harlem-manhattan-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151498,7 +151390,7 @@
 ]
 },
 "smart-lock-installation-hudson-valley": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151524,7 +151416,7 @@
 ]
 },
 "smart-lock-installation-jackson-heights-queens-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151548,7 +151440,7 @@
 ]
 },
 "smart-lock-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151572,7 +151464,7 @@
 ]
 },
 "smart-lock-installation-long-island": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151598,7 +151490,7 @@
 ]
 },
 "smart-lock-installation-long-island-city-queens-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151622,7 +151514,7 @@
 ]
 },
 "smart-lock-installation-manhattan": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151647,7 +151539,7 @@
 ]
 },
 "smart-lock-installation-morris-park-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151671,7 +151563,7 @@
 ]
 },
 "smart-lock-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151695,7 +151587,7 @@
 ]
 },
 "smart-lock-installation-nassau-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151720,7 +151612,7 @@
 ]
 },
 "smart-lock-installation-new-dorp-staten-island-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151744,7 +151636,7 @@
 ]
 },
 "smart-lock-installation-nyc": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151770,7 +151662,7 @@
 ]
 },
 "smart-lock-installation-orange-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151795,7 +151687,7 @@
 ]
 },
 "smart-lock-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151819,7 +151711,7 @@
 ]
 },
 "smart-lock-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -151843,7 +151735,7 @@
 ]
 },
 "smart-lock-installation-putnam-county": {
-"checked": "2026-12-20",
+"checked": "2026-12-22",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
