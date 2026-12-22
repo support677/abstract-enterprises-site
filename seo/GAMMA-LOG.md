@@ -716,3 +716,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-21 | Soundbar Installation Westchester County | https://gamma.app/docs/4l3q73je5qckqiu (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-westchester-county
 2026-12-21 | Soundbar Installation Rockland County NY | https://gamma.app/docs/nogxoezlumaueq3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-rockland-county
 2026-12-21 | Soundbar Installation Orange County NY | https://gamma.app/docs/rtphnb97kd3hhpi (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-orange-county
+2026-12-22 | Soundbar Installation Staten Island NY | https://gamma.app/docs/4ng0pzg4l0cqseh (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-staten-island
+2026-12-22 | Soundbar Installation Nassau County | https://gamma.app/docs/5t3uc0dcnekzav5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-nassau-county
+2026-12-22 | Soundbar Installation Suffolk County NY | https://gamma.app/docs/zayuokdmvsrgcae (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-suffolk-county
+2026-12-22 | Soundbar Installation Putnam County NY | https://gamma.app/docs/r0591ow8cc76m54 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-putnam-county
+2026-12-22 | Soundbar Installation Dutchess County NY | https://gamma.app/docs/xutjda9dlb4nacl (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-dutchess-county
