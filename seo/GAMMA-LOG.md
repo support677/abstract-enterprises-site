@@ -710,3 +710,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-21 | Smart Lock Installation Staten Island NY | https://gamma.app/docs/5cbadgr75ti7i9g (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-staten-island
 2026-12-21 | Smart Lock Installation Nassau County NY | https://gamma.app/docs/drxt7309d3aies2 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-nassau-county
 2026-12-21 | Soundbar Installation Manhattan | https://gamma.app/docs/5m9nae3sbslv6ka (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-manhattan
+2026-12-21 | Soundbar Installation Brooklyn NY | https://gamma.app/docs/n51kuwck0ec4t71 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-brooklyn
+2026-12-21 | Soundbar Installation Queens NY | https://gamma.app/docs/tleogb7h01u35ww (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-queens
+2026-12-21 | Soundbar Installation Bronx NY | https://gamma.app/docs/jholam5aca566pm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-bronx
+2026-12-21 | Soundbar Installation Westchester County | https://gamma.app/docs/4l3q73je5qckqiu (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-westchester-county
+2026-12-21 | Soundbar Installation Rockland County NY | https://gamma.app/docs/nogxoezlumaueq3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/soundbar-installation-rockland-county
