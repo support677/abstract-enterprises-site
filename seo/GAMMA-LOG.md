@@ -731,3 +731,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-22 | Smart Lock Installation Ulster County NY | https://gamma.app/docs/9p5qhg30kw6lr16 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-ulster-county
 2026-12-22 | Fiber Optic Installation Queens NY | https://gamma.app/docs/g7ljfgro8huxpjm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-queens
 2026-12-22 | Fiber Optic Installation Bronx NY | https://gamma.app/docs/bhbzkn5nbj7h7qv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-bronx
+2026-12-22 | Fiber Optic Installation Westchester County NY | https://gamma.app/docs/rhtmesumawolrsm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-westchester-county
+2026-12-22 | Fiber Optic Installation Rockland County NY | https://gamma.app/docs/ppunrx67ck78dve (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-rockland-county
+2026-12-22 | Fiber Optic Installation Orange County NY | https://gamma.app/docs/f461df846azfwac (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-orange-county
+2026-12-22 | Sonos Installation Manhattan NY | https://gamma.app/docs/d5wxypxsnocjfba (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-manhattan
+2026-12-22 | Sonos Installation Brooklyn | https://gamma.app/docs/ctpnvcqoh5uuf0u (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-brooklyn
