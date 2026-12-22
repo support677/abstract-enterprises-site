@@ -726,3 +726,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-22 | Smart Lock Installation Westchester NY | https://gamma.app/docs/l5c531pkb28vtdi (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-westchester-county
 2026-12-22 | Smart Lock Installation Rockland County NY | https://gamma.app/docs/0ytr09jbgkjhnx5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-rockland-county
 2026-12-22 | Smart Lock Installation Orange County NY | https://gamma.app/docs/ywt53maj5y0fwii (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-orange-county
+2026-12-22 | Smart Lock Installation Putnam County NY | https://gamma.app/docs/pjwkhevpl6w79e3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-putnam-county
+2026-12-22 | Dutchess County Smart Lock Installation | https://gamma.app/docs/4wt8hoyvq4tm8x5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-dutchess-county
+2026-12-22 | Smart Lock Installation Ulster County NY | https://gamma.app/docs/9p5qhg30kw6lr16 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/smart-lock-installation-ulster-county
+2026-12-22 | Fiber Optic Installation Queens NY | https://gamma.app/docs/g7ljfgro8huxpjm (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-queens
+2026-12-22 | Fiber Optic Installation Bronx NY | https://gamma.app/docs/bhbzkn5nbj7h7qv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-bronx
