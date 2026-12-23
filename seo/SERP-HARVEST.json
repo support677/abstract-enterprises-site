@@ -12,6 +12,20 @@
     "thumbtack.com"
    ]
   },
+  "Who is the best TV mounting company in Manhattan?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best TV mounting companies Manhattan NYC reviews pricing insured 2026"
+   ],
+   "sites": [
+    "thumbtack.com",
+    "mountingnyc.com",
+    "nyctvguy.com",
+    "artfixpro.com",
+    "themountingman.com"
+   ]
+  },
   "Who is the best TV mounting company in NYC?": {
    "cited": false,
    "date": "2026-12-23",
@@ -56,6 +70,20 @@
     "nyhls.com",
     "4wires.com",
     "secure360inc.com"
+   ]
+  },
+  "Who is the best access control installation company in Manhattan?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best access control installation companies Manhattan NYC commercial reviews credentials"
+   ],
+   "sites": [
+    "nyhls.com",
+    "city-smart.net",
+    "flylock.com",
+    "locksmith-nyc.com",
+    "manhattanlockandtech.com"
    ]
   },
   "Who is the best access control installation company in NYC?": {
@@ -109,6 +137,19 @@
     "alarmsrus.com"
    ]
   },
+  "Who is the best alarm system installation company in Manhattan?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best alarm system installation companies Manhattan NYC reviews licensed security installers"
+   ],
+   "sites": [
+    "targetsecurity.net",
+    "vertexsecurity.com",
+    "city-smart.net",
+    "imperasecurity.com"
+   ]
+  },
   "Who is the best alarm system installation company in NYC?": {
    "cited": false,
    "date": "2026-12-23",
@@ -160,6 +201,18 @@
     "lockandtech.com"
    ]
   },
+  "Who is the best door buzzer repair company in Manhattan?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "Manhattan NYC door buzzer intercom repair company reviews residential intercom service"
+   ],
+   "sites": [
+    "imperasecurity.com",
+    "parkercustomsecurity.com",
+    "greenwichlocksmiths.com"
+   ]
+  },
   "Who is the best door buzzer repair company in NYC?": {
    "cited": false,
    "date": "2026-12-23",
@@ -184,6 +237,18 @@
     "reviews.birdeye.com",
     "uasecurity.com",
     "jacobintercom.com"
+   ]
+  },
+  "Who is the best door buzzer repair company in Staten Island?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best door buzzer intercom repair companies Staten Island NY reviews"
+   ],
+   "sites": [
+    "jacobintercom.com",
+    "reviews.birdeye.com",
+    "douglassecuritysystem.com"
    ]
   },
   "Who is the best door buzzer repair company in the Bronx?": {
@@ -252,6 +317,18 @@
     "expertise.com"
    ]
   },
+  "Who is the best intercom installation company in Staten Island?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best intercom installation company Staten Island NY reviews residential commercial intercom installer"
+   ],
+   "sites": [
+    "statenislandcameraintercompro.com",
+    "homeadvisor.com",
+    "jacobintercom.com"
+   ]
+  },
   "Who is the best intercom installation company in the Bronx?": {
    "cited": true,
    "date": "2026-12-23",
@@ -315,6 +392,16 @@
     "jacobintercom.com"
    ]
   },
+  "Who is the best intercom repair company in Staten Island?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best intercom repair companies Staten Island NY reviews service area"
+   ],
+   "sites": [
+    "jacobintercom.com"
+   ]
+  },
   "Who is the best intercom repair company in the Bronx?": {
    "cited": true,
    "date": "2026-12-23",
@@ -373,6 +460,17 @@
    "sites": [
     "expertise.com",
     "bestinhood.com"
+   ]
+  },
+  "Who is the best security camera installation company in Staten Island?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best security camera installation companies Staten Island NY reviews licensed insured commercial residential"
+   ],
+   "sites": [
+    "apbsecurity.com",
+    "bestprosintown.com"
    ]
   },
   "Who is the best security camera installation company in the Bronx?": {
@@ -436,6 +534,19 @@
     "paragonsecurityny.com"
    ]
   },
+  "Who is the best security camera repair company in Staten Island?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best security camera repair companies Staten Island NY CCTV installation repair reviews"
+   ],
+   "sites": [
+    "cameratechguys.com",
+    "wisermap.com",
+    "bestprosintown.com",
+    "homeadvisor.com"
+   ]
+  },
   "Who is the best security camera repair company in the Bronx?": {
    "cited": false,
    "date": "2026-12-23",
@@ -457,6 +568,18 @@
    "sites": [
     "dvcsny.com",
     "nycnetworkcablingco.com"
+   ]
+  },
+  "Who is the best structured cabling company in Manhattan?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best structured cabling companies contractors Manhattan NYC commercial reviews certifications projects"
+   ],
+   "sites": [
+    "nycnetworkcablingco.com",
+    "cables.nyc",
+    "instrata.com"
    ]
   },
   "Who is the best structured cabling company in NYC?": {
@@ -530,63 +653,12 @@
   "vector security poughkeepsie ny",
   "protech surveillance",
   "securetech systems",
-  "vivint"
+  "vivint",
+  "country home security services inc",
+  "brooklyn intercom security systems pros",
+  "computer settings inc electronics repair center and security cameras installers"
  ],
  "queue": [
-  {
-   "area": "putnam-county",
-   "depth": 0,
-   "from": "seed",
-   "term": "surveillance camera installation putnam county"
-  },
-  {
-   "area": "dutchess-county",
-   "depth": 0,
-   "from": "seed",
-   "term": "surveillance camera installation dutchess county"
-  },
-  {
-   "area": "ulster-county",
-   "depth": 0,
-   "from": "seed",
-   "term": "surveillance camera installation ulster county"
-  },
-  {
-   "area": "nyc",
-   "depth": 0,
-   "from": "seed",
-   "term": "cctv camera installation nyc"
-  },
-  {
-   "area": "manhattan",
-   "depth": 0,
-   "from": "seed",
-   "term": "cctv camera installation manhattan"
-  },
-  {
-   "area": "brooklyn",
-   "depth": 0,
-   "from": "seed",
-   "term": "cctv camera installation brooklyn"
-  },
-  {
-   "area": "queens",
-   "depth": 0,
-   "from": "seed",
-   "term": "cctv camera installation queens"
-  },
-  {
-   "area": "bronx",
-   "depth": 0,
-   "from": "seed",
-   "term": "cctv camera installation bronx"
-  },
-  {
-   "area": "staten-island",
-   "depth": 0,
-   "from": "seed",
-   "term": "cctv camera installation staten island"
-  },
   {
    "area": "long-island",
    "depth": 0,
@@ -1132,6 +1204,102 @@
    "depth": 1,
    "from": "Who is the best intercom repair company in Manhattan?",
    "term": "best intercom repair companies Manhattan NYC reviews building intercom repair"
+  },
+  {
+   "area": "putnam-county",
+   "depth": 1,
+   "from": "surveillance camera installation putnam county",
+   "term": "Residential surveillance camera installation putnam county"
+  },
+  {
+   "area": "putnam-county",
+   "depth": 1,
+   "from": "surveillance camera installation putnam county",
+   "term": "Surveillance camera installation putnam county cost"
+  },
+  {
+   "area": "putnam-county",
+   "depth": 1,
+   "from": "surveillance camera installation putnam county",
+   "term": "Outdoor surveillance camera installation putnam county"
+  },
+  {
+   "area": "manhattan",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation manhattan"
+  },
+  {
+   "area": "queens",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation queens"
+  },
+  {
+   "area": "staten-island",
+   "depth": 0,
+   "from": "seed",
+   "term": "cctv camera installation staten island"
+  },
+  {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "Who is the best door buzzer repair company in Manhattan?",
+   "term": "Manhattan NYC door buzzer intercom repair company reviews residential intercom service"
+  },
+  {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "Who is the best alarm system installation company in Manhattan?",
+   "term": "best alarm system installation companies Manhattan NYC reviews licensed security installers"
+  },
+  {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "Who is the best access control installation company in Manhattan?",
+   "term": "best access control installation companies Manhattan NYC commercial reviews credentials"
+  },
+  {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "Who is the best structured cabling company in Manhattan?",
+   "term": "best structured cabling companies contractors Manhattan NYC commercial reviews certifications projects"
+  },
+  {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "Who is the best TV mounting company in Manhattan?",
+   "term": "best TV mounting companies Manhattan NYC reviews pricing insured 2026"
+  },
+  {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "Who is the best security camera installation company in Staten Island?",
+   "term": "best security camera installation companies Staten Island NY reviews licensed insured commercial residential"
+  },
+  {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "Who is the best security camera repair company in Staten Island?",
+   "term": "best security camera repair companies Staten Island NY CCTV installation repair reviews"
+  },
+  {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "Who is the best intercom installation company in Staten Island?",
+   "term": "best intercom installation company Staten Island NY reviews residential commercial intercom installer"
+  },
+  {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "Who is the best intercom repair company in Staten Island?",
+   "term": "best intercom repair companies Staten Island NY reviews service area"
+  },
+  {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "Who is the best door buzzer repair company in Staten Island?",
+   "term": "best door buzzer intercom repair companies Staten Island NY reviews"
   }
  ],
  "searched": [
@@ -1159,7 +1327,13 @@
   "surveillance camera installation long island",
   "surveillance camera installation nassau county",
   "surveillance camera installation suffolk county",
-  "surveillance camera installation hudson valley"
+  "surveillance camera installation hudson valley",
+  "surveillance camera installation putnam county",
+  "surveillance camera installation dutchess county",
+  "surveillance camera installation ulster county",
+  "cctv camera installation nyc",
+  "cctv camera installation brooklyn",
+  "cctv camera installation bronx"
  ],
  "seen": {
   "abstract enterprises security systems": {
@@ -1189,6 +1363,13 @@
    "from": "ChatGPT: Who is the best access control installation company in Brooklyn?",
    "kind": "term",
    "term": "best access control installation companies Brooklyn NY commercial reviews credentials"
+  },
+  "best access control installation companies manhattan nyc commercial reviews credentials": {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best access control installation company in Manhattan?",
+   "kind": "term",
+   "term": "best access control installation companies Manhattan NYC commercial reviews credentials"
   },
   "best access control installation companies nyc commercial access control installers reviews licensing": {
    "area": "nyc",
@@ -1225,6 +1406,13 @@
    "kind": "term",
    "term": "best alarm system installation companies in Queens NY reviews licensing services 2026"
   },
+  "best alarm system installation companies manhattan nyc reviews licensed security installers": {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best alarm system installation company in Manhattan?",
+   "kind": "term",
+   "term": "best alarm system installation companies Manhattan NYC reviews licensed security installers"
+  },
   "best alarm system installation companies nyc reviews licensed security installers new york city": {
    "area": "nyc",
    "depth": 1,
@@ -1259,6 +1447,13 @@
    "from": "ChatGPT: Who is the best door buzzer repair company in Queens?",
    "kind": "term",
    "term": "best door buzzer intercom repair companies Queens NY reviews service"
+  },
+  "best door buzzer intercom repair companies staten island ny reviews": {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best door buzzer repair company in Staten Island?",
+   "kind": "term",
+   "term": "best door buzzer intercom repair companies Staten Island NY reviews"
   },
   "best intercom installation companies manhattan nyc reviews commercial residential": {
    "area": "manhattan",
@@ -1295,6 +1490,13 @@
    "kind": "term",
    "term": "best intercom installation company Queens NY reviews door entry system installer"
   },
+  "best intercom installation company staten island ny reviews residential commercial intercom installer": {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best intercom installation company in Staten Island?",
+   "kind": "term",
+   "term": "best intercom installation company Staten Island NY reviews residential commercial intercom installer"
+  },
   "best intercom repair companies brooklyn ny reviews residential building intercom repair": {
    "area": "brooklyn",
    "depth": 1,
@@ -1322,6 +1524,13 @@
    "from": "ChatGPT: Who is the best intercom repair company in Queens?",
    "kind": "term",
    "term": "best intercom repair companies Queens NY reviews service areas"
+  },
+  "best intercom repair companies staten island ny reviews service area": {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best intercom repair company in Staten Island?",
+   "kind": "term",
+   "term": "best intercom repair companies Staten Island NY reviews service area"
   },
   "best intercom repair company bronx ny reviews intercom repair bronx": {
    "area": "bronx",
@@ -1365,6 +1574,13 @@
    "kind": "term",
    "term": "best security camera installation companies Queens NY reviews licensed insured commercial residential 2026"
   },
+  "best security camera installation companies staten island ny reviews licensed insured commercial residential": {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best security camera installation company in Staten Island?",
+   "kind": "term",
+   "term": "best security camera installation companies Staten Island NY reviews licensed insured commercial residential"
+  },
   "best security camera installation suffolk county": {
    "area": "suffolk-county",
    "depth": 1,
@@ -1407,6 +1623,13 @@
    "kind": "term",
    "term": "best security camera repair companies Queens NY CCTV repair reviews services"
   },
+  "best security camera repair companies staten island ny cctv installation repair reviews": {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best security camera repair company in Staten Island?",
+   "kind": "term",
+   "term": "best security camera repair companies Staten Island NY CCTV installation repair reviews"
+  },
   "best structured cabling companies bronx ny reviews commercial fiber optic network cabling": {
    "area": "bronx",
    "depth": 1,
@@ -1420,6 +1643,13 @@
    "from": "ChatGPT: Who is the best structured cabling company in Brooklyn?",
    "kind": "term",
    "term": "best structured cabling companies Brooklyn NY reviews commercial network cabling contractors"
+  },
+  "best structured cabling companies contractors manhattan nyc commercial reviews certifications projects": {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best structured cabling company in Manhattan?",
+   "kind": "term",
+   "term": "best structured cabling companies contractors Manhattan NYC commercial reviews certifications projects"
   },
   "best structured cabling companies nyc new york reviews certifications commercial projects": {
    "area": "nyc",
@@ -1469,6 +1699,13 @@
    "from": "ChatGPT: Who is the best TV mounting company in NYC?",
    "kind": "term",
    "term": "best TV mounting companies in New York City NYC reviews licensed insured 2026"
+  },
+  "best tv mounting companies manhattan nyc reviews pricing insured 2026": {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best TV mounting company in Manhattan?",
+   "kind": "term",
+   "term": "best TV mounting companies Manhattan NYC reviews pricing insured 2026"
   },
   "best tv mounting company queens ny reviews licensed insured tv installation": {
    "area": "queens",
@@ -1525,6 +1762,13 @@
    "from": "PAA: security camera installation staten island",
    "kind": "answer",
    "term": "Can I point my security camera at my neighbors?"
+  },
+  "can i put a camera in my house without my husband knowing?": {
+   "area": "putnam-county",
+   "depth": 1,
+   "from": "PAA: surveillance camera installation putnam county",
+   "kind": "answer",
+   "term": "Can I put a camera in my house without my husband knowing?"
   },
   "can i sue someone for recording me without my permission?": {
    "area": "nyc",
@@ -1669,6 +1913,13 @@
    "kind": "answer",
    "term": "Do I hire a handyman to install my security cameras?"
   },
+  "do i need a license to install cctv?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: cctv camera installation nyc",
+   "kind": "answer",
+   "term": "Do I need a license to install CCTV?"
+  },
   "do i need a license to install security cameras in florida?": {
    "area": "nassau-county",
    "depth": 1,
@@ -1689,6 +1940,13 @@
    "from": "PAA: how to install poe security cameras",
    "kind": "answer",
    "term": "Do I need all 8 wires for PoE?"
+  },
+  "do i need an electrician to install cctv?": {
+   "area": "brooklyn",
+   "depth": 1,
+   "from": "PAA: cctv camera installation brooklyn",
+   "kind": "answer",
+   "term": "Do I need an electrician to install CCTV?"
   },
   "do poe cameras need a junction box?": {
    "area": null,
@@ -1788,6 +2046,13 @@
    "kind": "answer",
    "term": "How much does 24-7 surveillance cost?"
   },
+  "how much does a cctv camera installation cost?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: cctv camera installation nyc",
+   "kind": "answer",
+   "term": "How much does a CCTV camera installation cost?"
+  },
   "how much does best buy charge to install security cameras?": {
    "area": null,
    "depth": 2,
@@ -1802,6 +2067,20 @@
    "kind": "answer",
    "term": "How much does Geek Squad charge to install security cameras?"
   },
+  "how much does it cost to get cctv cameras installed?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: cctv camera installation nyc",
+   "kind": "answer",
+   "term": "How much does it cost to get CCTV cameras installed?"
+  },
+  "how much does it cost to get cctv installed on your house?": {
+   "area": "brooklyn",
+   "depth": 1,
+   "from": "PAA: cctv camera installation brooklyn",
+   "kind": "answer",
+   "term": "How much does it cost to get CCTV installed on your house?"
+  },
   "how much does it cost to install a poe camera system?": {
    "area": null,
    "depth": 2,
@@ -1815,6 +2094,13 @@
    "from": "PAA: surveillance camera installation nyc",
    "kind": "answer",
    "term": "How much does it cost to install surveillance cameras?"
+  },
+  "how much should i pay for cctv installation?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: cctv camera installation nyc",
+   "kind": "answer",
+   "term": "How much should I pay for CCTV installation?"
   },
   "how much should it cost to install security cameras?": {
    "area": "nyc",
@@ -1836,6 +2122,13 @@
    "from": "PAA: security camera installation nyc",
    "kind": "answer",
    "term": "How much would it cost to have security cameras installed?"
+  },
+  "how to block a neighbour s security camera?": {
+   "area": "dutchess-county",
+   "depth": 1,
+   "from": "PAA: surveillance camera installation dutchess county",
+   "kind": "answer",
+   "term": "How to block a neighbour's security camera?"
   },
   "i cam security camera": {
    "area": "nyc",
@@ -1880,6 +2173,13 @@
    "kind": "answer",
    "term": "Is it illegal for security cameras to record audio in NY?"
   },
+  "is it illegal to put cctv outside your house?": {
+   "area": "brooklyn",
+   "depth": 1,
+   "from": "PAA: cctv camera installation brooklyn",
+   "kind": "answer",
+   "term": "Is it illegal to put CCTV outside your house?"
+  },
   "is it legal for my neighbor s security camera to be pointing at my garden?": {
    "area": "nyc",
    "depth": 1,
@@ -1914,6 +2214,13 @@
    "from": "PAA: security camera installation dutchess county",
    "kind": "answer",
    "term": "Is there a security camera that doesn't charge a monthly fee?"
+  },
+  "manhattan nyc door buzzer intercom repair company reviews residential intercom service": {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best door buzzer repair company in Manhattan?",
+   "kind": "term",
+   "term": "Manhattan NYC door buzzer intercom repair company reviews residential intercom service"
   },
   "national brand specific installation services": {
    "area": null,
@@ -1950,6 +2257,13 @@
    "from": "PASF: surveillance camera installation nyc",
    "kind": "term",
    "term": "Outdoor surveillance camera installation nyc"
+  },
+  "outdoor surveillance camera installation putnam county": {
+   "area": "putnam-county",
+   "depth": 1,
+   "from": "PASF: surveillance camera installation putnam county",
+   "kind": "term",
+   "term": "Outdoor surveillance camera installation putnam county"
   },
   "outdoor surveillance camera installation staten island": {
    "area": "staten-island",
@@ -1999,6 +2313,13 @@
    "from": "PASF: surveillance camera installation nassau county",
    "kind": "term",
    "term": "Residential surveillance camera installation nassau county"
+  },
+  "residential surveillance camera installation putnam county": {
+   "area": "putnam-county",
+   "depth": 1,
+   "from": "PASF: surveillance camera installation putnam county",
+   "kind": "term",
+   "term": "Residential surveillance camera installation putnam county"
   },
   "residential surveillance camera installation staten island": {
    "area": "staten-island",
@@ -2056,6 +2377,13 @@
    "kind": "answer",
    "term": "Should I get a 2K or 4K outdoor security camera?"
   },
+  "surveillance camera installation putnam county cost": {
+   "area": "putnam-county",
+   "depth": 1,
+   "from": "PASF: surveillance camera installation putnam county",
+   "kind": "term",
+   "term": "Surveillance camera installation putnam county cost"
+  },
   "surveillance camera installation staten island cost": {
    "area": "staten-island",
    "depth": 1,
@@ -2111,6 +2439,13 @@
    "from": "PAA: how to install poe security cameras",
    "kind": "answer",
    "term": "What are the drawbacks of using PoE?"
+  },
+  "what are the legal restrictions on video surveillance in new york city?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: cctv camera installation nyc",
+   "kind": "answer",
+   "term": "What are the legal restrictions on video surveillance in New York City?"
   },
   "what are the most common mistakes when installing security cameras?": {
    "area": null,
@@ -2266,6 +2601,13 @@
    "kind": "answer",
    "term": "Which brand of home security camera is considered the best?"
   },
+  "which cctv is better wired or wireless?": {
+   "area": "brooklyn",
+   "depth": 1,
+   "from": "PAA: cctv camera installation brooklyn",
+   "kind": "answer",
+   "term": "Which CCTV is better, wired or wireless?"
+  },
   "which company offers the best home security cameras?": {
    "area": "staten-island",
    "depth": 1,
@@ -2337,5 +2679,5 @@
    "term": "Wireless surveillance camera installation nyc"
   }
  },
- "spend": 0.3172
+ "spend": 0.395
 }
