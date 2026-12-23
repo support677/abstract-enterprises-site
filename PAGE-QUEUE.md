@@ -93,7 +93,7 @@ LIVE | eufy-camera-repair-nyc | eufy Camera Repair | NYC hub | up / | (800) 486-
 LIVE | reolink-camera-repair-nyc | Reolink Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | swann-camera-repair-nyc | Swann Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | simplisafe-camera-replacement-nyc | SimpliSafe Camera Replacement | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-23T05:12Z factory | hikvision-camera-repair-nyc | Hikvision Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+LIVE | hikvision-camera-repair-nyc | Hikvision Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | dahua-camera-repair-nyc | Dahua Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | blink-camera-repair-long-island | Blink Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | cctv-repair-long-island | CCTV Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
