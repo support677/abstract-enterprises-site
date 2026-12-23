@@ -110,3 +110,156 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-hudson-valley
 - https://www.abstractenterprisessecuritysystems.com/tp-link-tapo-camera-installation-hudson-valley
 - https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+
+## Manhattan, Manhattan — /poe-camera-installation-manhattan (factory research, 2026-12-23)
+
+- A Manhattan installer describes PoE as a fit for steel-and-concrete high-rises because Cat5e/Cat6 cabling can carry power and data to cameras; this is a vendor claim, not independent building-stock data. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-manhattan-ny
+- Apartment-building installations may involve routing cable through halls and risers, coordinating resident access, fire-stopping penetrations, and supplying a certificate of insurance required by a co-op or condo. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc
+- A Manhattan apartment-building installer says exterior camera work on designated buildings or in historic districts may require Landmarks Preservation Commission review. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-manhattan
+- The NYC LPC Permit Guidebook says staff can approve security cameras when they meet its criteria; the guidebook is the primary source for landmark-related review. — https://www.nyc.gov/assets/lpc/downloads/pdf/LPC-Permit-Guidebook.pdf
+- A commercial installer says NYC Administrative Code § 28-105.4.7 exempts certain under-50-volt signaling, communication, alarm, and data wiring from electrical permits when performed by a qualifying person. Verify the current code and job scope with the relevant authority; this is a vendor’s interpretation. — https://www.commercialsecurityquotes.com/services/video-surveillance-cctv/new-york-ny
+- Manhattan-specific HPD violations, 311 complaints, DOB permit records, local news, Reddit threads, and business/block-level evidence: **EMPTY**.
+- Google PAA/PASF, AnswerThePublic-style results, Bing, DuckDuckGo, Quora, Yelp, and other platform results: **EMPTY**; no live results for those sources were available in the gathered material.
+
+### Questions people ask — PoE Camera Installation in Manhattan
+
+- **EMPTY** — no verified questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were available in the gathered material.
+
+### AI Overview — PoE Camera Installation in Manhattan
+
+- **EMPTY** — no Google AI Overview was available to verify or quote for either “poe camera installation Manhattan” or “poe camera installation cost Manhattan.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-manhattan-ny
+- https://www.commercialsecurityquotes.com/services/video-surveillance-cctv/new-york-ny
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-manhattan
+- https://www.abstractenterprisessecuritysystems.com/
+- https://www.abstractenterprisessecuritysystems.com/geovision-camera-installation-nyc
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPC-Permit-Guidebook.pdf
+- https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-manhattan
+- https://www.abstractenterprisessecuritysystems.com/annke-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-manhattan
+- https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/first-alert-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-manhattan
+- https://www.abstractenterprisessecuritysystems.com/construction-site-security-camera-installation-manhattan
+
+## Bronx, Bronx — /poe-camera-installation-bronx (factory research, 2026-12-23)
+
+- Local service pages describe PoE camera work for Bronx multifamily buildings, storefronts, offices, warehouses, schools, homes, and mixed-use properties. These are vendor descriptions, not independently verified market data — https://www.paxsecurity.com/security-installation-bronx
+- One Bronx installer specifically describes pre-war apartments, post-war towers, homes, and commercial buildings as building types for structured PoE cabling — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- Local installation pages mention concealed cable runs through walls and ceilings, conduit where masonry prevents concealed routing, weatherproof outdoor mounts, and fire-stopping penetrations. These are installer claims; confirm site conditions and applicable code requirements during a survey — https://senecasecurity.com/security-installation-bronx/
+- A Bronx apartment-building installation page describes routing PoE cabling through halls and risers and coordinating work around residents. It also mentions elevator shafts; that should not be treated as a generally permitted cable route without project-specific code and building review — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc
+- A Bronx commercial installer says older buildings can require additional wiring work and recommends surveying doors, corridors, and cable paths before installation — https://city-smart.net/security-camera-installation-bronx/
+- A local vendor advertises a four-to-eight-camera PoE/NVR system at $1,062–$2,500 and commercial CCTV at $1,500–$5,000+. These are that vendor’s advertised ranges, not a verified Bronx-wide price survey — https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx
+- EMPTY — no verified HPD violation, 311 complaint, DOB permit, or LPC rule specific to PoE camera installation in the Bronx was found in the gathered results.
+- EMPTY — no verified Bronx local-news report, Reddit thread, Quora question, Yelp review, or block/business-specific account about PoE camera installation was found in the gathered results.
+- EMPTY — Google/Bing/DuckDuckGo People Also Ask, related searches, AnswerThePublic-style results, and Google AI Overview claims were not captured in the gathered results.
+
+### Questions people ask — PoE Camera Installation in Bronx
+
+- EMPTY — no real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured.
+
+### AI Overview — PoE Camera Installation in Bronx
+
+- EMPTY — no Google AI Overview was captured for “poe camera installation Bronx” or “poe camera installation cost Bronx.”
+
+Sources:
+- https://www.paxsecurity.com/security-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- https://itgonyc.com/bronx/security-cameras/
+- https://senecasecurity.com/security-installation-bronx/
+- https://www.protectoramerica.com/services/security-systems-bronx
+- https://city-smart.net/security-camera-installation-bronx/
+- https://senecasecurity.com/security-cameras-bronx/
+- https://www.365securitysolution.com/security-camera-installation-bronx.html
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/cctv-camera-installation-bronx-ny
+- https://safezone.nyc/
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc
+
+## Brooklyn, Brooklyn — /poe-camera-installation-brooklyn (factory research, 2026-12-23)
+
+- Brooklyn installers describe PoE camera work in brownstones and other older buildings as involving plaster walls, tight or shared utility chases, and cable routes through walls, ceilings, basements, or conduit; one provider says it aims to avoid exposed cabling. These are provider descriptions, not independently verified building-stock data — https://senecasecurity.com/security-cameras-brooklyn/ — https://senecasecurity.com/security-installation-brooklyn/
+- A Brooklyn installer describes PoE cameras connected to an NVR, often kept in a closet or cellar, and notes that attached houses and mixed-use buildings can share walls and facades. It says electrical work and permits may be priced separately and advises checking with LPC or an architect for relevant exterior work — https://www.4wires.com/security-camera-installation/brooklyn/
+- Brooklyn apartment-building camera projects may overlap with intercom, access-control, elevator-access, and other low-voltage work; a local provider says combining systems can reduce duplicated labor and wiring — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-brooklyn-ny
+- A local low-voltage contractor describes camera home runs to a recorder or PoE switch, with switch power budget and cable distance checked, and mentions vestibule/lobby entry wiring and residential risers — https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-brooklyn
+- A provider says exterior camera work on landmarked NYC buildings or in historic districts may require Landmarks Preservation Commission review. The search results did not independently verify the applicable rule for a specific Brooklyn property — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc
+- A Cobble Hill service page claims LPC rule §2-20(c)(4) sets camera-count criteria for certain buildings. Treat this as an unverified provider claim; confirm current LPC requirements and property eligibility with LPC or the project architect before relying on it — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-cobble-hill-brooklyn-ny
+- **HPD violations, 311 complaints, DOB permits, and Brooklyn-specific camera-installation data:** EMPTY — no relevant city-data source was found in the available search results.
+- **Local news, Reddit threads, Quora questions, Yelp reviews, and neighborhood-specific business/block evidence:** EMPTY — no relevant results were found in the available search results.
+- **Google PAA/PASF, AnswerThePublic-style results, Bing, and DuckDuckGo question results:** EMPTY — the available search results did not provide these features or their questions.
+
+### Questions people ask — PoE Camera Installation in Brooklyn
+
+- Can you run security camera wiring through a Brooklyn brownstone without tearing up walls? — where seen (provider FAQ; not one of the listed search features) — https://senecasecurity.com/security-cameras-brooklyn/
+- Do you work in residential apartment buildings? — where seen (provider FAQ; not one of the listed search features) — https://senecasecurity.com/security-cameras-brooklyn/
+- Can you run security camera wiring through a pre-war brownstone without tearing up walls? — where seen (provider FAQ; not one of the listed search features) — https://senecasecurity.com/security-installation-brooklyn/
+- Can you install cameras on New York brownstones and historic buildings? — where seen (provider page; not one of the listed search features) — https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation
+- **PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket questions:** EMPTY — none were present in the available search results.
+
+### AI Overview — PoE Camera Installation in Brooklyn
+
+- EMPTY — no Google AI Overview result or cited source was available in the search results for “poe camera installation Brooklyn” or “poe camera installation cost Brooklyn.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-brooklyn-ny
+- https://senecasecurity.com/security-cameras-brooklyn/
+- https://www.4wires.com/security-camera-installation/brooklyn/
+- https://senecasecurity.com/security-installation-brooklyn/
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-nyc
+- https://senecasecurity.com/security-camera-installation-services/
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-nyc
+- https://shiftctrl.net/services/security-camera-installation
+- https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-cobble-hill-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-gravesend-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-city-line-brooklyn-ny
+- https://linkedsecurityny.com/blog/poe-security-cameras-how-power-over-ethernet-cctv-works/
+
+## Queens, Queens — /poe-camera-installation-queens (factory research, 2026-12-23)
+
+- Queens installers describe PoE camera work in homes, stores, apartment buildings, and industrial properties; typical systems send power and video over one network cable to an NVR. — https://www.4wires.com/security-camera-installation/queens/
+- A Queens installer identifies garden-apartment properties with multiple buildings on one lot as a situation that may require underground conduit, fence-line or aerial cable routes, or a point-to-point wireless link between buildings. — https://www.4wires.com/security-camera-installation/queens/
+- A Queens service page describes wiring through basements, ceilings, and exterior walls, with the recorder placed in a secure, ventilated location; it also notes that usable existing coax may support a DVR-based upgrade instead of new PoE cabling. — https://www.uasecurity.com/security-camera-system-installation-queens-new-york.htm
+- A Queens apartment-building installer describes Cat6 runs, patch panels, PoE switches, and surge protection for commercial buildings, and says exterior cameras in historic districts such as Jackson Heights or Sunnyside Gardens may require Landmarks Preservation Commission approval. This is an installer’s claim, not an independently verified LPC determination. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-queens
+- A Queens commercial-camera page describes routing PoE cabling through walls, ceilings, risers, and conduit, with fire-stopping. These are service-provider statements; the search results did not independently establish applicable code requirements for a particular building. — https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-queens
+- A Queens installer says apartment-building camera projects commonly involve lobbies, hallways, elevators, mailrooms, and entries, with cabling routed through halls and risers. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc
+- A Queens service provider describes work in attached row houses, mixed-use commercial buildings, restaurants, and warehouses, and emphasizes concealed cabling and avoiding reliance on Wi-Fi for wired PoE systems. — https://senecasecurity.com/security-installation-queens/
+- A Queens installer says it prices projects after a walkthrough because building construction and complexity vary; its page gives no universal flat rate. — https://senecasecurity.com/security-cameras-queens/
+- A Queens CCTV page advertises a four-to-eight-camera home system with NVR and PoE wiring at $1,062–$2,500. This is one provider’s advertised range, not a verified market average. — https://www.abstractenterprisessecuritysystems.com/cctv-installation-queens
+- EMPTY — No verified HPD violation, 311 complaint, DOB permit, or LPC database record specifically bearing on PoE camera installation in Queens was found in the available search results.
+- EMPTY — No local news report, Reddit thread, Quora question, or Yelp review specifically about PoE camera installation in Queens was found in the available search results.
+- EMPTY — No Google, Bing, or DuckDuckGo People Also Ask, related-search, or AnswerThePublic-style question results were captured in the available search results.
+
+### Questions people ask — PoE Camera Installation in Queens
+
+- EMPTY — No real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were captured in the available search results.
+
+### AI Overview — PoE Camera Installation in Queens
+
+- EMPTY — No Google AI Overview was captured for “poe camera installation Queens” or “poe camera installation cost Queens.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens
+- https://www.4wires.com/security-camera-installation/queens/
+- https://senecasecurity.com/security-installation-queens/
+- https://supergintelligence.com/services/security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-queens
+- https://senecasecurity.com/security-cameras-queens/
+- https://www.uasecurity.com/security-camera-system-installation-queens-new-york.htm
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens-ny
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc
+- https://senecasecurity.com/security-camera-installation-services/
+- https://shiftctrl.net/services/security-camera-installation
+- https://www.abstractenterprisessecuritysystems.com/affordable-security-cameras-new-york
+- https://www.paxsecurity.com/security-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-queens
