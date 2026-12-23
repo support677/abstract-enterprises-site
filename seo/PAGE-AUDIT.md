@@ -1,6 +1,6 @@
-# Blueprint audit (2026-12-23 04:56 UTC)
+# Blueprint audit (2026-12-23 07:48 UTC)
 
-Checked so far: 3,377 of 3,377 service pages (sweep position 1,323).
+Checked so far: 3,377 of 3,380 service pages (sweep position 1,623).
 Pass the full blueprint check: 329. Fail: 3,048.
 Sent back to the factory for a rebuild this run: 0
 
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 0
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,672) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,673) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
