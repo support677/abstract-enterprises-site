@@ -489,3 +489,5 @@ UTC time | cost | summary
 2026-12-23T13:36Z | $0.06 | (factory) chooser pages: 2 built
 2026-12-23T13:49Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-23T14:10Z | $0.47 | (factory) audit 300 pages (334/3382 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); FAIL question duplicated on sibling hikvision-camera-repair-nyc: 'What Do AI Answers Get Wrong About Hikvision Camera Repair in Queens?'; FAIL title doesn't name the area (Brooklyn): Security 
+2026-12-23T17:03Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-23T17:19Z | $0.57 | (factory) audit 300 pages (344/3382 pass so far), 1 queued for rebuild; Perplexity research: 5 passes ($0.09 so far); FAIL 9 figure images (exactly 11 required); question duplicated on sibling poe-camera-installation-nyc: 'What Do AI Answers Get Wrong About PoE Camera Installation in Brooklyn?'; FAIL file siz
