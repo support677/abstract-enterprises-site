@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-23 11:48 UTC)
+# Waiting on Anwar (2026-12-23 14:10 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -19,7 +19,6 @@ butterflymx-installation | photos | 17
 brivo-access-control | photos | 17
 zosi-camera-installation | keyword list + photos | 16
 wyze-camera-installation | keyword list + photos | 16
-video-surveillance-installation | photos | 16
 turing-camera-installation | keyword list + photos | 16
 tp-link-vigi-camera-installation | keyword list + photos | 16
 tp-link-tapo-camera-installation | keyword list | 16

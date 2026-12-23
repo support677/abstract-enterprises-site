@@ -485,3 +485,7 @@ UTC time | cost | summary
 2026-12-23T10:58Z | $0.11 | (factory) chooser pages: 1 built
 2026-12-23T11:21Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-23T11:48Z | $0.50 | (factory) audit 300 pages (334/3382 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); arlo-camera-repair-queens $0.04; FAIL title doesn't name the area (Brooklyn): Security Camera Repair Prospect Lefferts Gardens; question duplicated on sibling security-camera-repair-boerum-hil
+2026-12-23T13:33Z | $0.64 | (factory) resource pages: 2 built
+2026-12-23T13:36Z | $0.06 | (factory) chooser pages: 2 built
+2026-12-23T13:49Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-23T14:10Z | $0.47 | (factory) audit 300 pages (334/3382 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); FAIL question duplicated on sibling hikvision-camera-repair-nyc: 'What Do AI Answers Get Wrong About Hikvision Camera Repair in Queens?'; FAIL title doesn't name the area (Brooklyn): Security 
