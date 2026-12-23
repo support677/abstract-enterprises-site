@@ -193,6 +193,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-21 evening (scheduled, 01:51-01:54 UTC Dec 22, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2598 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-22T01:51:24Z, 3506 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1848 unique QUEUED URLs in 4 batches of up to 500: all 200. The 7 WAITING repair hubs still return 404 and stay WAITING. Inspected tv-installation-ditmas-park-brooklyn-ny (URL is not on Google; Discovered - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance (rolling 24-hour window from about 14:56 UTC). Queue unchanged; next run starts at tv-installation-ditmas-park-brooklyn-ny.
 2026-12-22 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 4 indexed (tv-installation flatbush/fort-greene/highland-park/homecrest; URL is on Google), 0 failed, 2576 queued. The 7 WAITING repair hubs still return 404 and stay WAITING. Requested tv-installation ditmas-park/downtown/dumbo/east-flatbush/east-williamsburg/flatlands/fort-hamilton/fulton-ferry/greenpoint/greenwood-heights/manhattan-beach (greenwood-heights was URL is unknown to Google; the rest Crawled or Discovered - currently not indexed). All 11 confirmed "Indexing requested". "Quota Exceeded" on the 12th request (tv-installation-mapleton-brooklyn-ny, Crawled - currently not indexed), which stays QUEUED; next run starts there.
 2026-12-22 evening (scheduled, 01:56-02:00 UTC Dec 23, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2581 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-23T01:56:51Z, 3512 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1833 unique QUEUED URLs in 4 batches of up to 500: all 200. The 7 WAITING repair hubs still return 404 and stay WAITING. Inspected tv-installation-mapleton-brooklyn-ny (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. Queue unchanged; next run starts at tv-installation-mapleton-brooklyn-ny.
+2026-12-23 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 0 indexed, 0 failed, 2587 queued. The last 7 WAITING repair hubs now return 200 and were requested first (arlo-camera-repair and hikvision-camera-repair nyc/long-island/hudson-valley, dahua-camera-repair-hudson-valley: URL is unknown to Google); no WAITING hubs remain. Then requested tv-installation mapleton/marine-park/midwood/prospect-heights (Crawled - currently not indexed). All 11 confirmed "Indexing requested". "Quota Exceeded" on tv-installation-ocean-parkway-brooklyn-ny and tv-installation-park-slope-brooklyn-ny (both Discovered - currently not indexed), which stay QUEUED; next run starts there.
 
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
@@ -205,12 +206,12 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-nyc | REQUESTED 2026-12-15
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-nyc | REQUESTED 2026-12-15
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-nyc | REQUESTED 2026-12-15
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-nyc | REQUESTED 2026-12-23
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-nyc | INDEXED 2026-12-16
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-nyc | INDEXED 2026-12-16
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-nyc | INDEXED 2026-12-16
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-nyc | INDEXED 2026-12-16
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-nyc | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-nyc | REQUESTED 2026-12-23
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-nyc | INDEXED 2026-12-16
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-long-island | REQUESTED 2026-12-10
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-long-island | INDEXED 2026-12-10
@@ -219,12 +220,12 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-long-island | REQUESTED 2026-12-16
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-long-island | REQUESTED 2026-12-16
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-long-island | REQUESTED 2026-12-16
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-long-island | REQUESTED 2026-12-23
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-long-island | INDEXED 2026-12-17
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-long-island | INDEXED 2026-12-17
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-long-island | INDEXED 2026-12-17
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-long-island | REQUESTED 2026-12-17
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-long-island | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-long-island | REQUESTED 2026-12-23
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-long-island | REQUESTED 2026-12-18
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-hudson-valley | INDEXED 2026-12-10
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley | INDEXED 2026-12-10
@@ -233,13 +234,13 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-hudson-valley | INDEXED 2026-12-18
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-hudson-valley | REQUESTED 2026-12-18
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley | REQUESTED 2026-12-18
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-hudson-valley | REQUESTED 2026-12-23
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-hudson-valley | INDEXED 2026-12-19
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-hudson-valley | INDEXED 2026-12-19
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley | REQUESTED 2026-12-19
 2026-12-09 | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-hudson-valley | REQUESTED 2026-12-20
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-hudson-valley | WAITING
-2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-hudson-valley | WAITING
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-hudson-valley | REQUESTED 2026-12-23
+2026-12-09 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-hudson-valley | REQUESTED 2026-12-23
 <!-- REPAIR-PRIORITY-END -->
 
 <!-- 2026-11-15 (Anwar): CCTV INSTALLATION HUBS GO FIRST — above every other line in this file. Big gap: 256 CCTV searches, 15,522 impressions, 4 clicks, no CCTV page. The builder adds each cctv-installation-* hub here as QUEUED the moment it ships; the morning Request-indexing run requests these before anything else. Only request a URL that returns 200. -->
@@ -1673,12 +1674,12 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-highland-park-brooklyn-ny | INDEXED 2026-12-22
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-homecrest-brooklyn-ny | INDEXED 2026-12-22
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-manhattan-beach-brooklyn-ny | REQUESTED 2026-12-22
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-mapleton-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-marine-park-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-midwood-brooklyn-ny | QUEUED
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-mapleton-brooklyn-ny | REQUESTED 2026-12-23
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-marine-park-brooklyn-ny | REQUESTED 2026-12-23
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-midwood-brooklyn-ny | REQUESTED 2026-12-23
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-ocean-parkway-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-park-slope-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-prospect-heights-brooklyn-ny | QUEUED
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-prospect-heights-brooklyn-ny | REQUESTED 2026-12-23
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-prospect-lefferts-gardens-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-remsen-village-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-ridgewood-brooklyn-ny | QUEUED
@@ -3575,7 +3576,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-kensington-brooklyn-ny | QUEUED
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-manhattan-beach-brooklyn-ny | REQUESTED 2026-12-22
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-new-lots-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-marine-park-brooklyn-ny | QUEUED
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-marine-park-brooklyn-ny | REQUESTED 2026-12-23
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-park-slope-brooklyn-ny | QUEUED
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-south-williamsburg-brooklyn-ny | QUEUED
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-wyckoff-heights-brooklyn-ny | QUEUED
@@ -4313,19 +4314,19 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-22 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-new-utrecht-brooklyn-ny | QUEUED
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-kensington-brooklyn-ny | QUEUED
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-remsen-village-brooklyn-ny | QUEUED
-2026-12-23 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-nyc | QUEUED
+2026-12-23 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-nyc | REQUESTED 2026-12-23
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-clinton-hill-brooklyn-ny | QUEUED
-2026-12-23 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-nyc | QUEUED
-2026-12-23 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-long-island | QUEUED
+2026-12-23 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-nyc | REQUESTED 2026-12-23
+2026-12-23 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-long-island | REQUESTED 2026-12-23
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-sea-gate-brooklyn-ny | QUEUED
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-sheepshead-bay-brooklyn-ny | QUEUED
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-brooklyn | QUEUED
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-park-slope-brooklyn-ny | QUEUED
-2026-12-23 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-long-island | QUEUED
+2026-12-23 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-long-island | REQUESTED 2026-12-23
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-brooklyn | QUEUED
-2026-12-23 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-hudson-valley | QUEUED
-2026-12-23 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-hudson-valley | QUEUED
+2026-12-23 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-hudson-valley | REQUESTED 2026-12-23
+2026-12-23 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-hudson-valley | REQUESTED 2026-12-23
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-starrett-city-brooklyn-ny | QUEUED
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-bronx | QUEUED
-2026-12-23 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-hudson-valley | QUEUED
+2026-12-23 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-hudson-valley | REQUESTED 2026-12-23
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-bronx | QUEUED
