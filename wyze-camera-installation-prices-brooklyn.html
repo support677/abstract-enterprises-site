@@ -567,7 +567,7 @@ function quote(D,B,Z,sel,bells,opts){
     else notes.push('Recorder for this mix is quoted on site.');}
   if(nip+nan&&labor<Z.min_visit){var add=c(Z.min_visit-labor);lines.push({k:'min',label:'3-hour minimum visit',qty:1,unit:add,amt:add});total+=add}
   var cc=Math.max(0,Math.min(opts.conceal||0,nip+nan));if(cc){lines.push({k:'conceal',label:'Hidden in-wall wiring (hollow drywall, up to 100 ft)',qty:cc,unit:CONCEAL,amt:CONCEAL*cc});total+=CONCEAL*cc}
-  if(Z.parking&&total){lines.push({k:'park',label:'Manhattan parking',qty:1,unit:Z.parking,amt:Z.parking});total+=Z.parking}
+  if(Z.parking&&total){lines.push({k:'park',label:'Manhattan service charge',qty:1,unit:Z.parking,amt:Z.parking});total+=Z.parking}
   var war=null;if(total&&opts.war>=0&&opts.war<3){war=c(total*WAR[opts.war]);lines.push({k:'war',label:'Extended warranty, '+(opts.war+1)+' yr (covers labor)',qty:1,unit:war,amt:war});total+=war}
   return {lines:lines,notes:notes,total:total,rec:pick&&pick.r,warOpts:WAR.map(function(w){return c((total-(war||0))*w)})}}
 function kitUnit(B,Z,k){var need=tbPer(k.mp)*k.c,d=drives(need,k.tb);return c(k.p+k.c*(Z.line+jb(B,Z))+Z.setup+d*DRIVE)}
