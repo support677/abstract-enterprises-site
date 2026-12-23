@@ -31,14 +31,15 @@ def one(slug):
     import hero_video
     m = hero_video.render(os.path.join(SITE, slug + ".html"), OUT)
     made = m.get("slug", slug)          # index.html renders as "home"; store it under the page's own file name
-    if made != slug:
+    key = pages.video_key(slug)
+    if made != key:
         for ext in (".mp4", ".jpg"):
-            os.replace(os.path.join(OUT, made + ext), os.path.join(OUT, slug + ext))
+            os.replace(os.path.join(OUT, made + ext), os.path.join(OUT, key + ext))
     for ext, ct in ((".mp4", "video/mp4"), (".jpg", "image/jpeg")):
-        s3.upload_file(os.path.join(OUT, slug + ext), os.environ.get("R2_BUCKET", "aess-videos"), f"hero/{slug}{ext}",
+        s3.upload_file(os.path.join(OUT, key + ext), os.environ.get("R2_BUCKET", "aess-videos"), f"hero/{key}{ext}",
                        ExtraArgs={"ContentType": ct, "CacheControl": "public, max-age=86400"})
-        os.remove(os.path.join(OUT, slug + ext))
-    return dict(v=2, slug=slug, seconds=m["seconds"], service=m["service"],
+        os.remove(os.path.join(OUT, key + ext))
+    return dict(v=2, slug=slug, title=(m.get("guide") or {}).get("title", ""), seconds=m["seconds"], service=m["service"],
                 place=m["neighborhood"] or (m["area"][1] if m["area"] else ""), price=m["price"])
 
 

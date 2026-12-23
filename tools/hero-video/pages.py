@@ -58,4 +58,19 @@ def candidates(site, force=False):
         if (not force and 'data-hero-video="' in s) or insert_point(s) is None:
             continue
         out.append(slug)
+    # Guide pages (Anwar, Dec 23 2026: "put a kinetic style video in there"): resources/<slug>/index.html pages that
+    # carry their own video steps in <script id="guide-video">
+    for f in sorted(glob.glob(os.path.join(site, "resources", "*", "index.html"))):
+        s = open(f, encoding="utf-8", errors="ignore").read()
+        if 'id="guide-video"' in s and GUIDE_SLOT in s and (force or 'data-hero-video="' not in s):
+            out.append(os.path.relpath(f, site)[:-5])
     return out
+
+
+GUIDE_SLOT = '<div class="rs-video" id="guide-slot"></div>'
+
+
+def video_key(slug):
+    """File name of a page's video: resources/how-to-x/index -> guide-how-to-x"""
+    m = re.match(r"resources/([a-z0-9-]+)/index$", slug)
+    return "guide-" + m.group(1) if m else slug

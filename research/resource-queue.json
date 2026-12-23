@@ -910,17 +910,16 @@
   "kind": "support",
   "topic": "How to install a wired PoE camera system in NYC",
   "slug": "how-to-install-a-wired-poe-security-camera-system",
-  "service": "nvr-installation",
+  "service": "poe-camera-installation",
   "img": "rear-poe-ports",
   "keywords": "keywords/support/how-to-install-a-wired-poe-security-camera-system.md",
   "brief": "A plain how-to for a homeowner or small business owner doing it themselves, in order: plan camera spots, count cable runs and check distance, choose recorder/PoE switch and hard drive, run and terminate Ethernet, mount, connect, set up viewing. Be honest about where people get stuck (brick and plaster walls, long runs, ladders, outdoor connections). Include a short 'when to call an installer' section. No mains electrical work steps: tell readers to use an electrician for that.",
   "linkers": [],
-  "status": "built",
+  "status": "ready",
   "added": "2026-12-23",
   "tries": 0,
   "v": 4,
   "source": "google-web-guide",
-  "built": "2026-12-23",
   "title": "How to Install a Wired PoE Camera System in NYC (2026 Guide)",
   "asks": [
    "the technical figures for wired PoE cameras: maximum Ethernet run in meters and feet, watts per port for 802.3af, 802.3at and 802.3bt, typical camera power draw, Cat5e vs Cat6 vs Cat6A, solid copper vs copper-clad aluminum, outdoor-rated and direct-burial cable, how to add up a PoE power budget with a worked example, recommended mounting height, storage per camera per day - from standards bodies, cable makers and camera manufacturers ({year} or newest)",
@@ -964,7 +963,17 @@
     "about": "when to call an installer",
     "rx": "installer|professional"
    }
-  ]
+  ],
+  "hub_name": "PoE camera installation",
+  "video_tag": "STEP BY STEP",
+  "photos": [
+   "images/poe-camera-installation/poe-camera-installation-cable-runs-over-camera-monitor.webp",
+   "images/poe-camera-installation/poe-camera-installation-rack-cable-bundles-at-recorder.webp",
+   "images/poe-camera-installation/poe-camera-installation-yellow-canopy-turret-camera.webp",
+   "images/poe-camera-installation/poe-camera-installation-network-cable-bundles-along-ceiling.webp"
+  ],
+  "guide": true,
+  "redo": true
  },
  {
   "kind": "support",
@@ -973,15 +982,23 @@
   "service": "security-camera-installation",
   "img": "dome|bullet|turret",
   "keywords": "keywords/support/diy-vs-professional-security-camera-installation-cost-in-new-york.md",
-  "brief": "Side-by-side: what DIY costs (equipment, tools, time) vs what hiring a pro costs on the market, what each is good for, and New York licensing facts. Fair to DIY: say plainly when it makes sense (one or two wireless cameras, renters). Market figures need a source; never state our own prices.",
+  "brief": "Side-by-side: what DIY costs (equipment, tools, time) vs what hiring a pro costs on the market, what each is good for, and New York licensing facts. Fair to DIY: say plainly when it makes sense (one or two wireless cameras, renters). Market figures need a source; never state our own prices. Each stat keeps its source. No more than 8 stats.",
   "linkers": [],
-  "status": "built",
+  "status": "ready",
   "added": "2026-12-23",
   "tries": 0,
   "v": 4,
   "source": "google-web-guide",
-  "built": "2026-12-23",
-  "title": "DIY vs Professional Security Camera Installation Cost in NY 2026"
+  "title": "DIY vs Professional Security Camera Installation Cost in NY 2026",
+  "hub_name": "security camera installation",
+  "video_tag": "NEW YORK COSTS",
+  "photos": [
+   "images/poe-camera-installation/poe-camera-installation-yellow-canopy-turret-camera.webp",
+   "images/poe-camera-installation/poe-camera-installation-office-ceiling-turret-camera.webp",
+   "images/poe-camera-installation/poe-camera-installation-cable-runs-over-camera-monitor.webp"
+  ],
+  "guide": true,
+  "redo": true
  },
  {
   "kind": "support",
@@ -1027,7 +1044,15 @@
     "about": "questions to ask before hiring",
     "rx": "\\bask\\b"
    }
-  ]
+  ],
+  "hub_name": "security camera installation",
+  "video_tag": "HOW TO CHOOSE",
+  "photos": [
+   "images/poe-camera-installation/poe-camera-installation-storefront-cameras-under-awning.webp",
+   "images/poe-camera-installation/poe-camera-installation-yellow-canopy-turret-camera.webp",
+   "images/poe-camera-installation/poe-camera-installation-rack-cable-bundles-at-recorder.webp"
+  ],
+  "guide": true
  },
  {
   "kind": "support",
@@ -1085,7 +1110,15 @@
     "about": "when wired cameras are the better choice",
     "rx": "wired"
    }
-  ]
+  ],
+  "hub_name": "wireless camera installation",
+  "video_tag": "STEP BY STEP",
+  "photos": [
+   "images/lorex-camera-installation/lorex-camera-installation-hudson-valley-lorex-wifi-pan-tilt-camera-with-two-antennas-product-photo.webp",
+   "images/property-management-security/property-management-security-long-island-wifi-dome-camera-with-antennas-on-dark-ceiling.webp",
+   "images/co-op-security-camera-installation/co-op-security-camera-installation-hudson-valley-wifi-dome-camera-under-eave-in-rain-product-photo.webp"
+  ],
+  "guide": true
  },
  {
   "kind": "support",
@@ -1135,7 +1168,16 @@
     "about": "which setup fits 2-5 sites and which fits more",
     "rx": "\\b(two|2|five|5|ten|10)\\b"
    }
-  ]
+  ],
+  "hub_name": "commercial security camera installation",
+  "video_tag": "EVERY LOCATION. ONE SCREEN.",
+  "photos": [
+   "images/video-surveillance-installation/video-surveillance-installation-equipment-room-camera-monitor.webp",
+   "images/video-surveillance-installation/video-surveillance-installation-camera-grid-on-store-monitor.webp",
+   "images/video-surveillance-installation/video-surveillance-installation-storefront-cameras-under-awning.webp",
+   "images/video-surveillance-installation/video-surveillance-installation-recorder-split-screen-lot-and-stockroom.webp"
+  ],
+  "guide": true
  },
  {
   "kind": "support",
@@ -1185,6 +1227,13 @@
     "about": "New York privacy and approval points",
     "rx": "New York"
    }
-  ]
+  ],
+  "hub_name": "commercial security camera installation",
+  "video_tag": "WHAT IT TAKES",
+  "photos": [
+   "images/apartment-building-security-camera-installation/apartment-building-security-camera-installation-staten-island-plate-reading-bullet-camera-product.webp",
+   "images/school-security-camera-installation/school-security-camera-installation-long-island-black-plate-reading-bullet-camera-product-photo.webp"
+  ],
+  "guide": true
  }
 ]

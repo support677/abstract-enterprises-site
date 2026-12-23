@@ -292,7 +292,13 @@ def parse(path):
             continue
         if h not in heads:
             heads.append(h)
-    return dict(slug=slug, h1=h1, service=service, area=area, neighborhood=nb, price=price, phone=phone,
+    guide = None
+    gm = re.search(r'<script type="application/json" id="guide-video">(.*?)</script>', raw, re.S)
+    if gm:
+        guide = json.loads(gm.group(1))
+        imgs = [s for s in guide.get("photos") or imgs if os.path.exists(os.path.join(SITE, s.lstrip("/")))]
+        phone, price, area, nb, service = "(800) 486-0943", None, None, None, guide["title"]
+    return dict(guide=guide, slug=slug, h1=h1, service=service, area=area, neighborhood=nb, price=price, phone=phone,
                 images=imgs[:8], towns=towns[:6], streets=streets[:6], badges=badges[:3], heads=heads[:9], url="/" + slug)
 
 
@@ -309,7 +315,21 @@ def _lc(h):
     return " ".join(w if (w.isupper() and len(w) > 1) else w.lower() for w in h.split())
 
 
+def guide_script(p):
+    """How-to video for a guide page (Anwar, Dec 23 2026): the page's own steps, then "need a professional? call us"."""
+    g = p["guide"]
+    lines = [dict(kind="hook", words=re.sub(r"[?:,]", "", g["hook"]).upper().split(), tag=g.get("tag", "STEP BY STEP").upper(), vo=g["hook_vo"])]
+    for i, st in enumerate(g["steps"][:7], 1):
+        lines.append(dict(kind="step", n=i if g.get("numbered", True) else 0, title=st["title"].upper(), vo=st["vo"]))
+    lines += [dict(kind="problem", words=["NEED A PRO?", "WE'LL", "HANDLE IT."], vo=g["pro_vo"]),
+              dict(kind="trust", vo="Licensed, insured, and in the security business for over twenty-five years."),
+              dict(kind="end", vo=f"Get your free quote. Call {spoken_phone(p['phone'])}.")]
+    return lines
+
+
 def build_script(p):
+    if p.get("guide"):
+        return guide_script(p)
     s = p["slug"]
     seed = int(hashlib.md5(s.encode()).hexdigest(), 16)
     fk, fw, fv = next(((k, w, v) for k, w, v in FAMILIES if k in s), ("", GENERIC[0], GENERIC[1]))
@@ -481,6 +501,19 @@ def scene(sc, lf, n, p, seed):
         stack(cv, rows, lf, [WHITE], size=132 if len(rows) < 3 else 104, cy=H // 2 - 40)
         sc_, al = slam(lf, 7 * len(rows) + 4)
         place(cv, pill(sc["tag"], 46, WHITE, BLUE), W // 2, H - 150, sc_, al)
+    elif k == "step":
+        im = p["images"][(seed + sc["n"]) % len(p["images"])] if p["images"] and sc["n"] % 2 else None
+        cv = kenburns(im, lf / n, 0.66) if im else bgc([NAVY, BLUE, BLACK][(seed + lf // 10 ** 6 + len(sc["title"])) % 3])
+        if sc["n"]:
+            place(cv, pill(f"STEP {sc['n']}", 50, NAVY, WHITE), W // 2, 120, *slam(lf, 0))
+        rows, row = [], ""
+        for w in sc["title"].split():
+            if row and len(row) + len(w) > 15:
+                rows.append(row); row = w
+            else:
+                row = (row + " " + w).strip()
+        rows.append(row)
+        stack(cv, rows, lf, [WHITE, SKY], size=132 if len(rows) < 3 else 104, start=5, cy=H // 2 + 40)
     elif k == "problem":
         cv = bgc([BLUE, BLACK, NAVY][seed % 3])
         stack(cv, sc["words"], lf, [WHITE, WHITE, SKY], size=150)
