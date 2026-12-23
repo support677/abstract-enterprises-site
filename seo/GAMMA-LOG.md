@@ -762,3 +762,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-23 | Cat6 Repair Suffolk County NY | https://gamma.app/docs/rc3nciadb0rsni2 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-suffolk-county
 2026-12-23 | Cat6 Repair Westchester County | https://gamma.app/docs/4fhgfzgtfhfk7kk (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-westchester-county
 2026-12-23 | Sonos Installation Ulster County NY | https://gamma.app/docs/pkvgl7892kxjuk9 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-ulster-county
+2026-12-23 | Cat6 Repair Manhattan | https://gamma.app/docs/62p4x1n4z75yrix (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-manhattan
+2026-12-23 | Cat6 Repair Brooklyn NY | https://gamma.app/docs/ihden071n6hd2fh (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-brooklyn
+2026-12-23 | Cat6 Repair Dutchess County NY | https://gamma.app/docs/kyi6kez29ke81uy (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-dutchess-county
+2026-12-23 | Cat6 Repair Ulster County NY | https://gamma.app/docs/94qcw4pytk6fcgp (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-ulster-county
+2026-12-23 | Mag Lock Installation Queens NY | https://gamma.app/docs/j5kr6i1dnoed1bp (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-queens
