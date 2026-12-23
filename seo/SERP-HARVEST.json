@@ -1,48 +1,160 @@
 {
- "competitors": [],
+ "blocked": "",
+ "chatgpt": {
+  "Who is the best TV mounting company in NYC?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best TV mounting companies in New York City NYC reviews licensed insured 2026"
+   ],
+   "sites": [
+    "thumbtack.com",
+    "nyctvguy.com"
+   ]
+  },
+  "Who is the best access control installation company in NYC?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best access control installation companies NYC commercial access control installers reviews licensing"
+   ],
+   "sites": [
+    "nyhls.com",
+    "sabreintegrated.com",
+    "city-smart.net",
+    "lockandtech.com",
+    "kastle.com"
+   ]
+  },
+  "Who is the best alarm system installation company in NYC?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best alarm system installation companies NYC reviews licensed security installers New York City"
+   ],
+   "sites": [
+    "alarmsrus.com",
+    "city-smart.net",
+    "vertexsecurity.com",
+    "threebestrated.com",
+    "expertise.com",
+    "needinstall.com",
+    "bestintowne.com"
+   ]
+  },
+  "Who is the best door buzzer repair company in NYC?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best door buzzer and apartment intercom repair companies NYC reviews service New York City"
+   ],
+   "sites": [
+    "nycintercom.com",
+    "douglassecuritysystem.com",
+    "greenwichlocksmiths.com",
+    "security-systems.nyc",
+    "parkercustomsecurity.com"
+   ]
+  },
+  "Who is the best intercom installation company in NYC?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best intercom installation companies NYC residential commercial reviews access control"
+   ],
+   "sites": [
+    "nycintercom.com",
+    "jacobintercom.com",
+    "linkedsecurityny.com",
+    "city-smart.net",
+    "imperasecurity.com"
+   ]
+  },
+  "Who is the best intercom repair company in NYC?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best intercom repair companies NYC New York City residential commercial reviews"
+   ],
+   "sites": [
+    "nycintercom.com",
+    "jacobintercom.com",
+    "paragonsecurityny.com",
+    "douglassecuritysystem.com"
+   ]
+  },
+  "Who is the best security camera installation company in Brooklyn?": {
+   "cited": true,
+   "date": "2026-12-23",
+   "queries": [
+    "best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer"
+   ],
+   "sites": [
+    "secure360inc.com",
+    "lockandtech.com",
+    "abstractenterprisessecuritysystems.com",
+    "expertise.com"
+   ]
+  },
+  "Who is the best security camera installation company in NYC?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best security camera installation companies NYC reviews licensed insured commercial residential"
+   ],
+   "sites": [
+    "lockandtech.com",
+    "linkedsecurityny.com"
+   ]
+  },
+  "Who is the best security camera repair company in NYC?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best security camera repair companies NYC CCTV repair service reviews"
+   ],
+   "sites": [
+    "threebestrated.com",
+    "lockandtech.com",
+    "reviews.birdeye.com"
+   ]
+  },
+  "Who is the best structured cabling company in NYC?": {
+   "cited": false,
+   "date": "2026-12-23",
+   "queries": [
+    "best structured cabling companies NYC New York reviews certifications commercial projects"
+   ],
+   "sites": [
+    "quantum-nyc.com",
+    "cables.nyc",
+    "icascorp.com",
+    "telbiz.com",
+    "360networks.com"
+   ]
+  }
+ },
+ "competitors": [
+  "ny security camera installers",
+  "city smart systems",
+  "nyc intercom security solutions",
+  "ny highline integrated security systems",
+  "eddies security systems",
+  "yda security systems nyc",
+  "abstract enterprises security systems",
+  "security hawk llc",
+  "security icam security camera installations",
+  "cctv solomon s security solutions",
+  "abstract enterprises security systems security camera installation cctv camera",
+  "jp security llc",
+  "apb security systems inc",
+  "security camera installation bilco electric and datacom",
+  "staten island camera intercom pro",
+  "all action alarm",
+  "greensite security systems",
+  "total security integrated systems security camera installations"
+ ],
  "queue": [
-  {
-   "area": "nyc",
-   "depth": 0,
-   "from": "seed",
-   "term": "security camera installation nyc"
-  },
-  {
-   "area": "manhattan",
-   "depth": 0,
-   "from": "seed",
-   "term": "security camera installation manhattan"
-  },
-  {
-   "area": "brooklyn",
-   "depth": 0,
-   "from": "seed",
-   "term": "security camera installation brooklyn"
-  },
-  {
-   "area": "queens",
-   "depth": 0,
-   "from": "seed",
-   "term": "security camera installation queens"
-  },
-  {
-   "area": "bronx",
-   "depth": 0,
-   "from": "seed",
-   "term": "security camera installation bronx"
-  },
-  {
-   "area": "staten-island",
-   "depth": 0,
-   "from": "seed",
-   "term": "security camera installation staten island"
-  },
-  {
-   "area": "long-island",
-   "depth": 0,
-   "from": "seed",
-   "term": "security camera installation long island"
-  },
   {
    "area": "nassau-county",
    "depth": 0,
@@ -288,9 +400,363 @@
    "depth": 0,
    "from": "seed",
    "term": "cctv camera installation ulster county"
+  },
+  {
+   "area": "brooklyn",
+   "depth": 1,
+   "from": "security camera installation brooklyn",
+   "term": "Wireless security camera installation brooklyn"
+  },
+  {
+   "area": "brooklyn",
+   "depth": 1,
+   "from": "security camera installation brooklyn",
+   "term": "Residential security camera installation brooklyn"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best security camera installation company in NYC?",
+   "term": "best security camera installation companies NYC reviews licensed insured commercial residential"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best security camera repair company in NYC?",
+   "term": "best security camera repair companies NYC CCTV repair service reviews"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best intercom installation company in NYC?",
+   "term": "best intercom installation companies NYC residential commercial reviews access control"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best intercom repair company in NYC?",
+   "term": "best intercom repair companies NYC New York City residential commercial reviews"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best door buzzer repair company in NYC?",
+   "term": "best door buzzer and apartment intercom repair companies NYC reviews service New York City"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best alarm system installation company in NYC?",
+   "term": "best alarm system installation companies NYC reviews licensed security installers New York City"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best access control installation company in NYC?",
+   "term": "best access control installation companies NYC commercial access control installers reviews licensing"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best structured cabling company in NYC?",
+   "term": "best structured cabling companies NYC New York reviews certifications commercial projects"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best TV mounting company in NYC?",
+   "term": "best TV mounting companies in New York City NYC reviews licensed insured 2026"
+  },
+  {
+   "area": "brooklyn",
+   "depth": 1,
+   "from": "Who is the best security camera installation company in Brooklyn?",
+   "term": "best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer"
   }
  ],
- "searched": [],
- "seen": {},
- "spend": 0.0
+ "searched": [
+  "security camera installation nyc",
+  "security camera installation manhattan",
+  "security camera installation brooklyn",
+  "security camera installation queens",
+  "security camera installation bronx",
+  "security camera installation staten island",
+  "security camera installation long island"
+ ],
+ "seen": {
+  "best access control installation companies nyc commercial access control installers reviews licensing": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best access control installation company in NYC?",
+   "kind": "term",
+   "term": "best access control installation companies NYC commercial access control installers reviews licensing"
+  },
+  "best alarm system installation companies nyc reviews licensed security installers new york city": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best alarm system installation company in NYC?",
+   "kind": "term",
+   "term": "best alarm system installation companies NYC reviews licensed security installers New York City"
+  },
+  "best door buzzer and apartment intercom repair companies nyc reviews service new york city": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best door buzzer repair company in NYC?",
+   "kind": "term",
+   "term": "best door buzzer and apartment intercom repair companies NYC reviews service New York City"
+  },
+  "best intercom installation companies nyc residential commercial reviews access control": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best intercom installation company in NYC?",
+   "kind": "term",
+   "term": "best intercom installation companies NYC residential commercial reviews access control"
+  },
+  "best intercom repair companies nyc new york city residential commercial reviews": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best intercom repair company in NYC?",
+   "kind": "term",
+   "term": "best intercom repair companies NYC New York City residential commercial reviews"
+  },
+  "best security camera installation companies brooklyn ny reviews licensed insured cctv installer": {
+   "area": "brooklyn",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best security camera installation company in Brooklyn?",
+   "kind": "term",
+   "term": "best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer"
+  },
+  "best security camera installation companies nyc reviews licensed insured commercial residential": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best security camera installation company in NYC?",
+   "kind": "term",
+   "term": "best security camera installation companies NYC reviews licensed insured commercial residential"
+  },
+  "best security camera repair companies nyc cctv repair service reviews": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best security camera repair company in NYC?",
+   "kind": "term",
+   "term": "best security camera repair companies NYC CCTV repair service reviews"
+  },
+  "best structured cabling companies nyc new york reviews certifications commercial projects": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best structured cabling company in NYC?",
+   "kind": "term",
+   "term": "best structured cabling companies NYC New York reviews certifications commercial projects"
+  },
+  "best tv mounting companies in new york city nyc reviews licensed insured 2026": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best TV mounting company in NYC?",
+   "kind": "term",
+   "term": "best TV mounting companies in New York City NYC reviews licensed insured 2026"
+  },
+  "can a neighbor point a camera at your house in nys?": {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "PAA: security camera installation staten island",
+   "kind": "answer",
+   "term": "Can a neighbor point a camera at your house in NYS?"
+  },
+  "can i point my security camera at my neighbors?": {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "PAA: security camera installation staten island",
+   "kind": "answer",
+   "term": "Can I point my security camera at my neighbors?"
+  },
+  "can i sue someone for recording me without my permission?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: security camera installation nyc",
+   "kind": "answer",
+   "term": "Can I sue someone for recording me without my permission?"
+  },
+  "can my husband put cameras in the house without my permission?": {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "PAA: security camera installation staten island",
+   "kind": "answer",
+   "term": "Can my husband put cameras in the house without my permission?"
+  },
+  "can my neighbor record me on my property?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: security camera installation nyc",
+   "kind": "answer",
+   "term": "Can my neighbor record me on my property?"
+  },
+  "can my neighbor take pictures of me in my backyard?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: security camera installation nyc",
+   "kind": "answer",
+   "term": "Can my neighbor take pictures of me in my backyard?"
+  },
+  "can someone video record me at work without my permission?": {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "PAA: security camera installation manhattan",
+   "kind": "answer",
+   "term": "Can someone video record me at work without my permission?"
+  },
+  "can you have a camera recording the side yard of your house where your neighbors in vuew?": {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "PAA: security camera installation staten island",
+   "kind": "answer",
+   "term": "Can you have a camera recording the side yard of your house where your neighbors in Vuew?"
+  },
+  "can you tell a neighbor to stay off your property?": {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "PAA: security camera installation manhattan",
+   "kind": "answer",
+   "term": "Can you tell a neighbor to stay off your property?"
+  },
+  "can your boss watch you on camera at work?": {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "PAA: security camera installation manhattan",
+   "kind": "answer",
+   "term": "Can your boss watch you on camera at work?"
+  },
+  "do i hire a handyman to install my security cameras?": {
+   "area": "queens",
+   "depth": 1,
+   "from": "PAA: security camera installation queens",
+   "kind": "answer",
+   "term": "Do I hire a handyman to install my security cameras?"
+  },
+  "do i need a license to install security cameras in new york?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: security camera installation nyc",
+   "kind": "answer",
+   "term": "Do I need a license to install security cameras in New York?"
+  },
+  "do you have to inform neighbors of a security camera?": {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "PAA: security camera installation staten island",
+   "kind": "answer",
+   "term": "Do you have to inform neighbors of a security camera?"
+  },
+  "do you need a license to install security cameras in ny?": {
+   "area": "staten-island",
+   "depth": 1,
+   "from": "PAA: security camera installation staten island",
+   "kind": "answer",
+   "term": "Do you need a license to install security cameras in NY?"
+  },
+  "how can you tell if someone is secretly recording you?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: security camera installation nyc",
+   "kind": "answer",
+   "term": "How can you tell if someone is secretly recording you?"
+  },
+  "how do i tell if my employer is monitoring me?": {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "PAA: security camera installation manhattan",
+   "kind": "answer",
+   "term": "How do I tell if my employer is monitoring me?"
+  },
+  "how much does geek squad charge to install security cameras?": {
+   "area": "queens",
+   "depth": 1,
+   "from": "PAA: security camera installation queens",
+   "kind": "answer",
+   "term": "How much does Geek Squad charge to install security cameras?"
+  },
+  "how much should it cost to install security cameras?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: security camera installation nyc",
+   "kind": "answer",
+   "term": "How much should it cost to install security cameras?"
+  },
+  "how much would it cost to have security cameras installed?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: security camera installation nyc",
+   "kind": "answer",
+   "term": "How much would it cost to have security cameras installed?"
+  },
+  "is it better to have wired or wireless security cameras?": {
+   "area": "queens",
+   "depth": 1,
+   "from": "PAA: security camera installation queens",
+   "kind": "answer",
+   "term": "Is it better to have wired or wireless security cameras?"
+  },
+  "is saying i will sue you a threat?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: security camera installation nyc",
+   "kind": "answer",
+   "term": "Is saying \"I will sue you\" a threat?"
+  },
+  "residential security camera installation brooklyn": {
+   "area": "brooklyn",
+   "depth": 1,
+   "from": "PASF: security camera installation brooklyn",
+   "kind": "term",
+   "term": "Residential security camera installation brooklyn"
+  },
+  "should i get a 2k or 4k outdoor security camera?": {
+   "area": "queens",
+   "depth": 1,
+   "from": "PAA: security camera installation queens",
+   "kind": "answer",
+   "term": "Should I get a 2K or 4K outdoor security camera?"
+  },
+  "what are the downsides of wireless security cameras?": {
+   "area": "queens",
+   "depth": 1,
+   "from": "PAA: security camera installation queens",
+   "kind": "answer",
+   "term": "What are the downsides of wireless security cameras?"
+  },
+  "what is the average cost to install security cameras?": {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "PAA: security camera installation manhattan",
+   "kind": "answer",
+   "term": "What is the average cost to install security cameras?"
+  },
+  "what scares hr the most?": {
+   "area": "manhattan",
+   "depth": 1,
+   "from": "PAA: security camera installation manhattan",
+   "kind": "answer",
+   "term": "What scares HR the most?"
+  },
+  "what to do if someone is videotaping you?": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "PAA: security camera installation nyc",
+   "kind": "answer",
+   "term": "What to do if someone is videotaping you?"
+  },
+  "which security camera is least likely to be hacked?": {
+   "area": "queens",
+   "depth": 1,
+   "from": "PAA: security camera installation queens",
+   "kind": "answer",
+   "term": "Which security camera is least likely to be hacked?"
+  },
+  "wireless security camera installation brooklyn": {
+   "area": "brooklyn",
+   "depth": 1,
+   "from": "PASF: security camera installation brooklyn",
+   "kind": "term",
+   "term": "Wireless security camera installation brooklyn"
+  }
+ },
+ "spend": 0.0838
 }
