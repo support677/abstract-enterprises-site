@@ -121,7 +121,7 @@ LIVE | eufy-camera-repair-hudson-valley | eufy Camera Repair | Hudson Valley hub
 LIVE | reolink-camera-repair-hudson-valley | Reolink Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | swann-camera-repair-hudson-valley | Swann Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | simplisafe-camera-replacement-hudson-valley | SimpliSafe Camera Replacement | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-BUILDING 2026-12-23T05:12Z factory | hikvision-camera-repair-hudson-valley | Hikvision Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+TODO | hikvision-camera-repair-hudson-valley | Hikvision Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | dahua-camera-repair-hudson-valley | Dahua Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | blink-camera-repair-manhattan | Blink Camera Repair | Manhattan | up /blink-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | blink-camera-repair-brooklyn | Blink Camera Repair | Brooklyn | up /blink-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
@@ -688,7 +688,7 @@ LIVE | security-camera-repair-prospect-park-south-brooklyn-ny | Security Camera 
 LIVE | security-camera-repair-remsen-village-brooklyn-ny | Security Camera Repair | Remsen Village, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-23T05:12Z factory REBUILD | security-camera-repair-ridgewood-brooklyn-ny | Security Camera Repair | Ridgewood, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-sea-gate-brooklyn-ny | Security Camera Repair | Sea Gate, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-23T05:12Z factory REBUILD | security-camera-repair-sheepshead-bay-brooklyn-ny | Security Camera Repair | Sheepshead Bay, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+LIVE | security-camera-repair-sheepshead-bay-brooklyn-ny | Security Camera Repair | Sheepshead Bay, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-south-slope-brooklyn-ny | Security Camera Repair | South Slope, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-south-williamsburg-brooklyn-ny | Security Camera Repair | South Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-spring-creek-brooklyn-ny | Security Camera Repair | Spring Creek, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
