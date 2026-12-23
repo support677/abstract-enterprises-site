@@ -682,8 +682,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-20"
+  "status": "built",
+  "added": "2026-12-20",
+  "built": "2026-12-23"
  },
  {
   "slug": "how-to-fix-an-akuvox-intercom-when-talk-listen-and-buzz-do-not-work",
@@ -691,8 +692,9 @@
   "brand": "akuvox",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-20"
+  "status": "skip",
+  "added": "2026-12-20",
+  "reason": "writer skipped: Research does not provide a verified, complete set of official steps for diagnosing or fixing simultaneous failure of ta; fewer than 3 verified steps; no direct answer; verify fail: No"
  },
  {
   "slug": "how-to-set-a-dahua-recorder-to-record-24-7-with-ai-events",
@@ -700,8 +702,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-21"
+  "status": "built",
+  "added": "2026-12-21",
+  "built": "2026-12-23"
  },
  {
   "slug": "how-to-fix-dmss-recording-system-that-keeps-failing",
