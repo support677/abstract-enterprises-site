@@ -767,3 +767,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-23 | Cat6 Repair Dutchess County NY | https://gamma.app/docs/kyi6kez29ke81uy (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-dutchess-county
 2026-12-23 | Cat6 Repair Ulster County NY | https://gamma.app/docs/94qcw4pytk6fcgp (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-ulster-county
 2026-12-23 | Mag Lock Installation Queens NY | https://gamma.app/docs/j5kr6i1dnoed1bp (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-queens
+2026-12-23 | Mag Lock Installation Brooklyn NY | https://gamma.app/docs/z25iv82l89gwe9w (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-brooklyn
+2026-12-23 | Mag Lock Installation Staten Island NY | https://gamma.app/docs/3wlgothhf5ls874 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-staten-island
+2026-12-23 | Mag Lock Installation Manhattan NY | https://gamma.app/docs/02z6q3b91iv5kh4 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-manhattan
+2026-12-23 | Reolink Camera Installation Brooklyn NY | https://gamma.app/docs/82rc35yxsi1u767 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-brooklyn
+2026-12-23 | Ring Camera Installation Brooklyn NY | https://gamma.app/docs/n0l7f0evzky3i4y (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ring-camera-installation-brooklyn
