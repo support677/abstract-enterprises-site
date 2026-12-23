@@ -622,8 +622,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-19"
+  "status": "skip",
+  "added": "2026-12-19",
+  "reason": "writer skipped: Research is too thin to write a reliable, universal how-to page. The sources are model-specific (e.g., PTZ camera, door ; fewer than 3 verified steps; no direct answer; verify fail: No"
  },
  {
   "slug": "how-to-turn-off-a-temporary-access-code-on-an-akuvox-intercom",
@@ -641,8 +642,9 @@
   "brand": "akuvox",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-19"
+  "status": "built",
+  "added": "2026-12-19",
+  "built": "2026-12-23"
  },
  {
   "slug": "how-to-access-the-dahua-camera-system-app-on-your-phone",
@@ -660,8 +662,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-20"
+  "status": "skip",
+  "added": "2026-12-20",
+  "reason": "writer skipped: Research does not verify the DMSS Search screen labels or the meaning of a camera being 'not checked' there. The availab; fewer than 3 verified steps; no direct answer; verify fail: Dr"
  },
  {
   "slug": "how-to-see-the-camera-list-in-dmss",
@@ -669,8 +672,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-20"
+  "status": "built",
+  "added": "2026-12-20",
+  "built": "2026-12-23"
  },
  {
   "slug": "how-to-find-the-qr-code-to-set-up-the-dmss-app",
