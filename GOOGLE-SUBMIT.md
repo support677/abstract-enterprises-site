@@ -4311,3 +4311,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-22 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-mapleton-brooklyn-ny | QUEUED
 2026-12-22 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prospect-park-south-brooklyn-ny | QUEUED
 2026-12-22 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-new-utrecht-brooklyn-ny | QUEUED
+2026-12-23 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-kensington-brooklyn-ny | QUEUED
