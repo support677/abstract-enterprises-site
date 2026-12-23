@@ -294,7 +294,7 @@ TODO | simplisafe-camera-replacement-sullivan-county | SimpliSafe Camera Replace
 TODO | hikvision-camera-repair-manhattan | Hikvision Camera Repair | Manhattan | up /hikvision-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | hikvision-camera-repair-brooklyn | Hikvision Camera Repair | Brooklyn | up /hikvision-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | hikvision-camera-repair-queens | Hikvision Camera Repair | Queens | up /hikvision-camera-repair-nyc | (347) 434-6392 | GBP Bronx
-TODO | hikvision-camera-repair-bronx | Hikvision Camera Repair | Bronx | up /hikvision-camera-repair-nyc | (646) 490-0629 | GBP Bronx
+BUILDING 2026-12-23T13:56Z max-burn | hikvision-camera-repair-bronx | Hikvision Camera Repair | Bronx | up /hikvision-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | hikvision-camera-repair-staten-island | Hikvision Camera Repair | Staten Island | up /hikvision-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | hikvision-camera-repair-nassau-county | Hikvision Camera Repair | Nassau | up /hikvision-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | hikvision-camera-repair-suffolk-county | Hikvision Camera Repair | Suffolk | up /hikvision-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
