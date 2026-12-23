@@ -196,7 +196,7 @@
     '<div class="atv-setup"><h4>Just need your TV &amp; devices set up?</h4>' +
     '<p>No mounting — we connect and program your TV, soundbar, streaming boxes, cable box and remotes. <b>' + money(firstHour) +
     ' for the first hour</b> in ' + where + ', then ' + money(half) + ' per extra 30 minutes (billed after the visit)' +
-    (Z.parking ? '. Manhattan parking $' + Z.parking + ' added' : '') + '.</p>' +
+    (Z.parking ? '. Manhattan service charge $' + Z.parking + ' added' : '') + '.</p>' +
     '<a href="#" id="atvSetup">Book a Setup Visit — ' + money(setupPrice) + ' →</a></div>' +
     '<div class="atv-setup"><h4>Projector &amp; screen installation</h4>' +
     '<p>Ceiling-mounted projector aligned and connected, and your screen hung level. Projector mount and screen are yours or quoted separately.</p>' +
@@ -224,7 +224,7 @@
     var addTotal = 0;
     ADDONS.forEach(function (a) { if (S.addons[a.id]) { addTotal += a.p; lines.push([a.t, a.p]); } });
     var park = Z.parking || 0;
-    if (park) lines.push(['Manhattan parking', park]);
+    if (park) lines.push(['Manhattan service charge', park]);
     var total = r2(one + extra + bracketTotal + addTotal + park);
     return { total: total, lines: lines, bracket: br };
   }
@@ -302,13 +302,13 @@
       if (!amt) return;
       amt = r2(amt + (Z.parking || 0));
       var what = [P.proj ? 'projector ceiling mount & hookup' : '', P.screen ? 'screen install' : ''].filter(Boolean).join(' + ');
-      window.location.href = '/pay?desc=' + encodeURIComponent('Projector: ' + what + (Z.parking ? ' + parking' : '') + ' — ' + Z.label.replace(/^the /, '')) +
+      window.location.href = '/pay?desc=' + encodeURIComponent('Projector: ' + what + (Z.parking ? ' + Manhattan service charge' : '') + ' — ' + Z.label.replace(/^the /, '')) +
         '&amount=' + amt + '&area=' + areaKey + '&policy=' + POLICY;
       return;
     }
     if (e.target.closest('#atvSetup')) {
       e.preventDefault();
-      window.location.href = '/pay?desc=' + encodeURIComponent('TV & devices setup, first hour' + (Z.parking ? ' + parking' : '') + ' — ' + Z.label.replace(/^the /, '')) +
+      window.location.href = '/pay?desc=' + encodeURIComponent('TV & devices setup, first hour' + (Z.parking ? ' + Manhattan service charge' : '') + ' — ' + Z.label.replace(/^the /, '')) +
         '&amount=' + setupPrice + '&area=' + areaKey + '&policy=' + POLICY;
     }
   });
