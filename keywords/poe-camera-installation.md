@@ -1,0 +1,323 @@
+# PoE Camera Installation - Anwar's Keyword List (Dec 23 2026)
+
+Applies to EVERY poe-camera-installation-* page: the NYC / Long Island / Hudson Valley hubs, then every borough and county page, neighborhood pages later per PAGE PRIORITY in DAILY-RUN.md.
+
+Source: Anwar's own list, sent in chat Dec 23 2026 (271 phrases). He approved the 16 pages the same day ("yes").
+
+Structure (same as every Anwar list): this list + the page's own area. Weave every phrase that fits naturally (title, H2/H3s, body, FAQ, alt text) with the page's hub, borough or county as the geo modifier. Local facts, building types, streets and stories make each page unique; the keywords are shared. Never paste the list, never stuff, never repeat sentences across pages.
+
+## Rules for these pages
+
+- **UNIQUE vs the camera, CCTV, video surveillance and NVR pages for the same area.** Angle here: ONE network cable per camera that carries power and video - cable type and distance, PoE switch vs PoE recorder, power budget, how the runs get through that area's buildings, and converting old coax systems. Not "which cameras" (security camera pages), not coax/DVR (CCTV pages), not recording and analytics (video surveillance pages), not recorder models (NVR pages). tools/check_page.py enforces it.
+- **Link once in context** to the area's security-camera-installation, nvr-installation, security-camera-repair and structured-cabling pages where they exist, and to /resources/how-to-install-a-wired-poe-security-camera-system/ once it is live. Existing pages are never edited to link back.
+- **Area phrases go only on their own area's page.** Brand phrases go in one "brands we install" section on every page.
+- **Prices:** the area's own security camera prices only (hubs show the highest in their region). "2 / 4 / 8 / 16 / 32-camera cost" phrases are answered with how the price works (equipment + the area's install rate per camera) from the prices already on that area's camera price page. No bundled packages, no invented totals, no 2027 price claims.
+- **Customer-supplied cameras / labor only:** yes, we install them at a labor price quoted by phone or text. No number.
+- **"Same-day" is never promised.** Visits are booked ahead in a 2-hour arrival window. "Black Friday" / "holiday" phrases: planning tips only, never a fake sale.
+- **How-to phrases** are answered in plain words and point to the resource page; no step-by-step DIY wiring instructions here (service-page rule).
+- **Repair phrases** ("not working", "offline", "NVR not detecting"): one short section, cause in plain words, link to the area's security-camera-repair page.
+- **Brands:** only Lorex, Luminys and Reolink are called partners. Never claim dealer or certified status for any other brand. NDAA only when the maker says so for that product.
+- **Laws and permits** (hallway cameras, landlords, audio, permits, fire-rated cable) only with real cited sources.
+- **We do not do mains electrical work.** Real job photos only. Always "Abstract Enterprises Security Systems", never "AESS".
+
+## US searches a month (DataForSEO, Dec 23 2026)
+
+- note: 6,600 PoE camera
+- note: 4,400 PoE security camera
+- note: 2,400 PoE camera system
+- note: 1,600 PoE security camera system
+- note: 1,300 what is a PoE camera
+- note: 1,000 PoE switch for IP camera
+- note: 1,000 PoE injector for IP camera
+- note: 1,000 PoE doorbell camera
+- note: 880 PoE switch for security camera
+- note: 720 best PoE security camera system
+- note: 720 outdoor PoE camera
+- note: 590 PoE IP camera
+- note: 390 how to install a security camera
+- note: 390 PoE PTZ camera
+- note: 260 install security camera system
+- note: 170 how to install wired security camera
+- note: 170 how to install security camera wires
+- note: 140 diy install security camera
+- note: 110 self install security camera system
+- note: 70 install PoE security camera
+- note: 50 how to install outdoor security camera wiring
+- note: 30 how to install security camera system at home
+- note: 20 install security camera on soffit
+- note: 20 install security camera on vinyl siding
+
+## Keywords (272)
+
+- How to install a wired PoE camera system NYC
+- PoE cameras
+- wired cameras
+- IP cameras
+- security cameras
+- CCTV cameras
+- PoE camera systems
+- NVR systems
+- surveillance cameras
+- Ethernet cameras
+- network cameras
+- wired surveillance systems
+- wired PoE camera installation
+- PoE security camera installation NYC
+- wired security cameras NYC
+- IP camera installation NYC
+- PoE surveillance systems NYC
+- NVR camera installation
+- Ethernet security camera installation
+- outdoor PoE cameras NYC
+- professional PoE camera installation
+- hardwired security camera systems
+- how to install PoE security cameras in an apartment
+- how to install wired security cameras in a Brooklyn brownstone
+- how to run Ethernet cable for security cameras
+- how to connect PoE cameras to an NVR
+- how to install outdoor PoE security cameras
+- how to install security cameras without existing wiring
+- how to install a commercial PoE surveillance system NYC
+- how to install PoE cameras in a commercial building
+- how to install wired security cameras in a brick building
+- how to install a 16-channel PoE camera system
+- how to install a 32-channel PoE camera system
+- PoE camera installation
+- wired camera installation
+- IP surveillance
+- network video recorder
+- security camera wiring
+- Cat6 installation
+- CCTV installation
+- PoE switch
+- security camera installer
+- video surveillance installation
+- Power over Ethernet
+- PoE+
+- PoE++
+- Cat5e cable
+- Cat6 cable
+- Cat6A cable
+- Ethernet wiring
+- RJ45 connectors
+- PoE network switch
+- PoE injector
+- IP camera configuration
+- ONVIF compatibility
+- camera bandwidth
+- network configuration
+- remote viewing
+- video storage
+- continuous recording
+- motion detection
+- night vision
+- 4K security cameras
+- waterproof security cameras
+- security camera mounting
+- structured cabling
+- conduit installation
+- network rack
+- surveillance hard drive
+- UPS battery backup
+- camera network segmentation
+- what is a PoE security camera
+- how do PoE cameras work
+- do PoE cameras need electricity
+- do PoE cameras need internet
+- can PoE cameras work without Wi-Fi
+- how far can PoE cameras run
+- how much power does a PoE camera use
+- what cable is best for PoE cameras
+- how many cameras can a PoE switch support
+- how long do PoE cameras record
+- can I install PoE cameras myself
+- do PoE cameras require an NVR
+- are PoE cameras better than wireless cameras
+- how to calculate PoE power budget
+- how to calculate security camera storage
+- how to view PoE cameras on a smartphone
+- hire PoE camera installer NYC
+- book wired security camera installation NYC
+- PoE camera installation quote NYC
+- affordable PoE camera installation NYC
+- professional security camera installation NYC
+- licensed security camera installer NYC
+- PoE camera installation service NYC
+- security camera installation labor only NYC
+- customer supplied PoE camera installation
+- same-day security camera installation NYC
+- request PoE camera installation estimate
+- commercial PoE camera installation services
+- best PoE camera systems NYC
+- best wired security cameras for businesses
+- best PoE cameras for apartment buildings
+- best 4K PoE camera systems
+- PoE camera installation cost NYC
+- wired security camera installation pricing
+- PoE vs wireless security cameras
+- PoE vs analog CCTV
+- NVR vs DVR security systems
+- 16-channel vs 32-channel NVR
+- best commercial PoE security cameras
+- best security camera installation companies NYC
+- affordable wired camera systems
+- professional installation vs DIY security cameras
+- Abstract Enterprises Security Systems PoE camera installation
+- UniFi PoE camera installation NYC
+- Reolink PoE camera installation NYC
+- Lorex PoE camera installation NYC
+- Hikvision PoE camera installation NYC
+- Dahua PoE camera installation NYC
+- Luma camera installation NYC
+- Axis security camera installation NYC
+- Hanwha security camera installation NYC
+- Annke PoE camera installation NYC
+- Ubiquiti security camera installation NYC
+- Amcrest PoE camera installation NYC
+- TP-Link VIGI camera installation NYC
+- Avigilon camera installation NYC
+- PoE camera installation Manhattan
+- PoE camera installation Brooklyn
+- PoE camera installation Queens
+- PoE camera installation Bronx
+- PoE camera installation Staten Island
+- PoE camera installation Long Island
+- PoE camera installation Nassau County
+- PoE camera installation Suffolk County
+- PoE camera installation Westchester County
+- PoE camera installation Rockland County
+- PoE camera installation Hudson Valley
+- PoE camera installation Orange County NY
+- PoE camera installation Dutchess County
+- PoE camera installation Putnam County
+- PoE camera installation Ulster County
+- wired security camera installer near me
+- PoE camera installation for apartment buildings
+- PoE camera installation for co-ops
+- PoE camera installation for condos
+- PoE camera installation for brownstones
+- PoE camera installation for restaurants
+- PoE camera installation for retail stores
+- PoE camera installation for pharmacies
+- PoE camera installation for warehouses
+- PoE camera installation for office buildings
+- PoE camera installation for schools
+- PoE camera installation for hotels
+- PoE camera installation for parking garages
+- PoE camera installation for construction sites
+- PoE camera installation for supermarkets
+- PoE camera installation for property management companies
+- PoE camera installation for residential homes
+- PoE camera installation for multifamily buildings
+- how much does PoE camera installation cost NYC
+- cost to install one PoE camera
+- two-camera PoE system installation cost
+- four-camera PoE system installation cost
+- six-camera PoE system installation cost
+- eight-camera PoE system installation cost
+- 12-camera PoE system installation cost
+- 16-camera PoE system installation cost
+- 24-camera PoE system installation cost
+- 32-camera PoE system installation cost
+- security camera installation cost per camera
+- security camera wiring cost per drop
+- Cat6 security camera wiring cost NYC
+- commercial security camera installation cost
+- residential PoE camera installation cost
+- labor-only security camera installation cost
+- who installs wired security cameras near me
+- where can I find a PoE camera installer in NYC
+- how much does it cost to install wired cameras in my house
+- can someone install security cameras I already purchased
+- who can run Ethernet cables for my security cameras
+- can I install PoE cameras in my apartment
+- what is the best wired security camera system for my business
+- do I need a professional to install PoE cameras
+- how long does it take to install wired security cameras
+- can security cameras work without internet
+- PoE camera not working
+- PoE camera not powering on
+- PoE camera offline
+- NVR not detecting PoE camera
+- PoE switch troubleshooting
+- security camera Ethernet cable repair
+- PoE camera losing connection
+- IP camera network troubleshooting
+- security camera not recording
+- PoE camera replacement NYC
+- NVR replacement NYC
+- PoE camera repair NYC
+- security camera wiring repair NYC
+- PoE switch replacement NYC
+- security camera system upgrade NYC
+- analog to PoE camera conversion
+- DVR to NVR upgrade NYC
+- best PoE camera systems 2026
+- best PoE camera systems 2027
+- PoE camera installation prices 2027
+- winter security camera installation NYC
+- weatherproof PoE camera installation
+- holiday retail security camera installation
+- Black Friday PoE camera installation
+- new business security camera installation
+- summer outdoor security camera installation
+- cold-weather PoE security cameras
+- AI-powered PoE camera systems
+- smart PoE surveillance systems
+- NYC security camera installation laws
+- NYC surveillance camera regulations
+- security camera installation permit NYC
+- low-voltage security camera installation NYC
+- licensed security system contractor NYC
+- apartment hallway security camera laws NYC
+- landlord security camera installation rules NYC
+- commercial surveillance camera regulations NYC
+- security camera privacy laws New York
+- outdoor security camera installation regulations NYC
+- security camera audio recording laws New York
+- fire-rated security camera cabling
+- NYC building security camera requirements
+- PoE camera network design
+- PoE camera wiring diagram
+- NVR wiring diagram
+- PoE switch installation diagram
+- security camera VLAN configuration
+- managed PoE switch configuration
+- unmanaged PoE switch installation
+- fiber optic security camera installation
+- long-distance PoE camera installation
+- PoE extender installation
+- security camera surge protection
+- outdoor Ethernet cable installation
+- direct burial Ethernet cable
+- plenum-rated Cat6 cable
+- shielded Ethernet cable
+- camera bitrate configuration
+- H.265 video compression
+- H.264 video compression
+- RAID surveillance storage
+- redundant NVR systems
+- edge recording security cameras
+- SD card backup recording
+- AI human detection cameras
+- license plate recognition PoE cameras
+- facial recognition security cameras
+- panoramic PoE cameras
+- PTZ PoE cameras
+- turret PoE cameras
+- dome PoE cameras
+- bullet PoE cameras
+- NDAA-compliant security cameras
+- how to install wired PoE cameras
+- PoE camera installation NYC
+- PoE camera installation costs
+- PoE camera wiring and cabling
+- PoE camera troubleshooting
+- commercial PoE camera systems
+- residential PoE camera systems
+- PoE camera installation by brand
+- PoE camera installation by location
+- PoE camera installation by property type
+- NYC camera laws and regulations
+- NVR installation and upgrades
+- AI-powered PoE surveillance

@@ -44,7 +44,9 @@ SIZE_CLUSTER_BYTES = 2048
 CLONE_TEXT_SHARE = 0.30
 # Dec 15 2026 (Anwar): security camera, CCTV and video surveillance pages must each have UNIQUE content -
 # "I don't want them repeating nothing." Same-area pages across these silos are compared on every check.
-CROSS_UNIQUE_SILOS = ("security-camera-installation", "cctv-installation", "video-surveillance-installation")
+CROSS_UNIQUE_SILOS = ("security-camera-installation", "cctv-installation", "video-surveillance-installation",
+                       "poe-camera-installation")   # Dec 23 2026 (Anwar: "yes"): PoE pages differ from camera, CCTV and NVR pages
+CROSS_ALSO = {"poe-camera-installation": ("nvr-installation",)}   # checked when the PoE page is built
 CROSS_TEXT_SHARE = 0.05          # max share of 8-word phrases a page may share with its same-area cousin
 CROSS_SENTENCE_WORDS = 12        # any identical sentence this long (geo words masked) fails
 REQUIRED_SCHEMA = ("LocalBusiness", "Service", "FAQPage", "BreadcrumbList", "ImageObject", "HowTo")
@@ -461,6 +463,7 @@ PRICE_PAGES = {
     "security-camera-installation": "security-camera-pricing",
     "cctv-installation": "security-camera-pricing",       # DAILY-RUN: same prices as the camera pages
     "video-surveillance-installation": "security-camera-pricing",  # Dec 15 2026 (Anwar): "Same price" as the camera pages
+    "poe-camera-installation": "security-camera-pricing",  # Dec 23 2026 (Anwar: "yes"): his security camera prices
     "condo-security-camera-installation": "security-camera-pricing",  # Nov 25 2026: camera-by-audience silo, area camera prices
     "co-op-security-camera-installation": "security-camera-pricing",  # Nov 25 2026: camera-by-audience silo, area camera prices
     # Dec 2 2026: services whose area price pages already exist (prices Anwar set, already published).
@@ -1133,7 +1136,7 @@ def check(root, slug, registration=True, stats=False, ai_search=True):
         mine_sh = shingle_set(mask(visible_text(page))) - chrome_sh
         my_sent = {mask(x) for x in re.split(r"(?<=[.!?])\s+", visible_text(page))
                    if len(mask(x).split()) >= CROSS_SENTENCE_WORDS} - chrome_sent
-        for other in CROSS_UNIQUE_SILOS:
+        for other in CROSS_UNIQUE_SILOS + CROSS_ALSO.get(silo, ()):
             if other == silo:
                 continue
             oslug = area_slug(other, area, root)
