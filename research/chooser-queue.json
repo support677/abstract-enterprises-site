@@ -10,15 +10,17 @@
  {
   "slug": "best-intercom-repair-company-nyc",
   "query": "Who is the best intercom repair company in NYC?",
-  "status": "todo",
+  "status": "built",
   "tries": 1,
-  "reason": "writer skipped: The research lacks three reliable statistics about NYC intercom repair companies. Only the FTC estim"
+  "reason": "",
+  "built": "2026-12-23"
  },
  {
   "slug": "best-door-buzzer-repair-company-nyc",
   "query": "Who is the best door buzzer repair company in NYC?",
-  "status": "todo",
+  "status": "built",
   "tries": 1,
-  "reason": "promise or claim we don't make"
+  "reason": "",
+  "built": "2026-12-23"
  }
 ]
