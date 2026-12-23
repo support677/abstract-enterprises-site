@@ -372,7 +372,7 @@ Every off-site piece follows this blueprint: Anwar's keyword list (§ keywords/<
 - The **first sentence under the H1** (the hero subhead; a short tag line like "DVR · NVR · PoE" above it doesn't count) states the **service, the area and the starting price** from that area's price page.
   - Example: *"Security camera installation in Canarsie starts at $950 for a 4-camera system."*
   - Neighborhood pages name the neighborhood and use their borough's price page.
-  - Hub pages (NYC / Long Island / Hudson Valley) use the lowest starting price of their child areas.
+  - Hub pages (NYC / Long Island / Hudson Valley) show the HIGHEST starting price of their child areas (Anwar, Dec 23 2026; replaces "lowest"). Borough and county pages keep their own prices. A price that names a borough or county stays that area's price.
 - Fire alarm pages (Hard Rule 13) state the service and area with no price.
 - This sentence is also the opening of the §12.1 quick answer. Don't restate the question.
 

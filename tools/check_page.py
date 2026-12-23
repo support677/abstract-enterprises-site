@@ -456,7 +456,7 @@ def resolves(root, href):
 
 NO_PRICE_SILOS = ("fire-alarm",)      # BLUEPRINT Hard Rule 13: no prices, no price schema
 # silo -> price-page prefix; the page is <prefix>-<area>.html and its starting price is the lowest
-# "price" in its MODELS list. Hub pages start at the lowest price of their child areas.
+# "price" in its MODELS list. Hub pages show the HIGHEST starting price of their child areas (Anwar, Dec 23 2026).
 PRICE_PAGES = {
     "security-camera-installation": "security-camera-pricing",
     "cctv-installation": "security-camera-pricing",       # DAILY-RUN: same prices as the camera pages
@@ -497,11 +497,11 @@ for _s in _SERVICE_CALL_SILOS:
     START_PRICES[_s]["sullivan-county"] = 400
 # Dec 2 2026 (Anwar): camera repair and camera-app support/setup start at ONE HOUR of the area's labor rate
 # (the 3-hour minimum broken down to the first hour). Area hourly rates from Airtable Labor Rates; a hub
-# starts at its lowest area. NVR installation starts at $550 everywhere (his cheapest NVR job).
+# shows its highest area (Anwar, Dec 23 2026). NVR installation starts at $550 everywhere (his cheapest NVR job).
 AREA_HOURLY = {"brooklyn": 195, "queens": 195, "bronx": 225, "staten-island": 225, "manhattan": 265,
                "nassau-county": 225, "suffolk-county": 250, "westchester-county": 235, "rockland-county": 235,
                "orange-county": 250, "putnam-county": 250, "dutchess-county": 275, "ulster-county": 275,
-               "sullivan-county": 400, "nyc": 195, "long-island": 225, "hudson-valley": 235}
+               "sullivan-county": 400, "nyc": 265, "long-island": 250, "hudson-valley": 275}
 for _s in ("security-camera-repair", "dmss-app-support-repair", "hik-connect-app-support-repair",
            "guarding-vision-app-support-repair", "super-live-plus-app-support-repair", "smart-pss-support-setup"):
     START_PRICES[_s] = dict(AREA_HOURLY)
@@ -521,8 +521,8 @@ START_PRICES["nvr-installation"] = {a: 550 for a in AREA_HOURLY}
 SERVICE_CALL_INTERCOM = {"brooklyn": 250, "queens": 250, "bronx": 290, "staten-island": 290, "manhattan": 340,
                          "nassau-county": 290, "suffolk-county": 320, "westchester-county": 300,
                          "rockland-county": 300, "orange-county": 320, "putnam-county": 320,
-                         "dutchess-county": 355, "ulster-county": 355, "sullivan-county": 400, "nyc": 250, "long-island": 290,
-                         "hudson-valley": 300}
+                         "dutchess-county": 355, "ulster-county": 355, "sullivan-county": 400, "nyc": 340, "long-island": 320,
+                         "hudson-valley": 355}
 for _s in ("security-camera-maintenance", "dvr-upgrade", "doorbell-camera-installation",
            "floodlight-camera-installation", "wireless-camera-installation", "cat6-installation", "cat6-repair",
            "network-cable-repair", "network-installation", "fiber-optic-installation", "low-voltage-installation",
@@ -537,14 +537,14 @@ for _s in ("alarm-installation", "burglar-alarm-installation", "home-security-sy
            "door-buzzer-installation", "door-buzzer-repair", "access-control-installation"):
     START_PRICES.setdefault(_s, dict(SERVICE_CALL_INTERCOM))
 # Dec 14 2026 (Anwar, APPROVED table in keywords/mag-lock-installation.md): mag lock package, installed. $1,350 is the
-# Brooklyn price; every other area goes up by its own rate, hubs start at their lowest area.
+# Brooklyn price; every other area goes up by its own rate, hubs show their highest area (Dec 23 2026).
 START_PRICES["mag-lock-installation"] = {
     "brooklyn": 1350, "queens": 1350, "bronx": 1440, "staten-island": 1440, "manhattan": 1560,
     "nassau-county": 1440, "suffolk-county": 1515, "westchester-county": 1470, "rockland-county": 1470,
     "orange-county": 1515, "putnam-county": 1515, "dutchess-county": 1590, "ulster-county": 1590,
-    "sullivan-county": 1965, "nyc": 1350, "long-island": 1440, "hudson-valley": 1470}
+    "sullivan-county": 1965, "nyc": 1560, "long-island": 1515, "hudson-valley": 1590}
 START_PRICES.setdefault("elevator-access-control-installation", {a: 1500 for a in AREA_HOURLY})
-START_PRICES.setdefault("sonos-installation", {a: (400 if a in ("manhattan", "sullivan-county") else 250) for a in AREA_HOURLY})
+START_PRICES.setdefault("sonos-installation", {a: (400 if a in ("manhattan", "nyc", "sullivan-county") else 250) for a in AREA_HOURLY})
 # Starting prices Anwar set that the price page doesn't show yet. They win over the price page.
 #   Brooklyn $950 (Anwar, Nov 19 2026). security-camera-pricing-brooklyn.html still starts at $850
 #   (A Series) until he decides on the A Series. Remove this line once that page starts at $950.
@@ -606,7 +606,7 @@ def start_price(root, silo, area):
         vals = [v for _, v in kids if v]
         if not vals:
             return None, f"no readable child price pages for hub {prefix}-{area}"
-        return min(vals), f"lowest of the {area} area price pages ({prefix}-*)"
+        return max(vals), f"highest of the {area} area price pages ({prefix}-*)"
     v = _models_min(os.path.join(root, f"{prefix}-{area}.html"))
     if v is None:
         return None, f"can't read a starting price from {prefix}-{area}.html (no MODELS list)"
@@ -857,11 +857,18 @@ def check_ai_search(root, slug, silo, area, kind, page, nodes, local, text, path
     if priced and price:
         blobs = [text, page.title, page.meta_description or ""] + [v for k in (
             "og:title", "og:description", "twitter:title", "twitter:description") for v in meta.get(k, [])]
+        # Dec 23 2026 (Anwar): a hub leads with its region's highest price but may still quote each borough's or
+        # county's own lower price, so in a hub's body the floor is its cheapest child area.
+        floor = price
+        if AREAS[area][1] == "hub":
+            kids = [start_price(root, silo, k)[0] for k, v in AREAS.items() if v[2] == area]
+            floor = min([k for k in kids if k] or [price])
         for b in blobs:
+            low = floor if b is text else price
             for x in re.findall(r"(?i)(?:\bstart(?:s|ing)?(?:\s+at)?|\bfrom)\s+(?:just\s+|only\s+)?\$(\d[\d,]*)", b):
                 n = int(x.replace(",", ""))
-                if n < price:
-                    fail(f"price {money(n)} is below the starting price {money(price)} on {source} - prices must match the price page")
+                if n < low:
+                    fail(f"price {money(n)} is below the starting price {money(low)} on {source} - prices must match the price page")
 
 
 def _currencies(offers):

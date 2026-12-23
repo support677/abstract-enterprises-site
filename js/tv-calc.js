@@ -5,6 +5,7 @@
  *  - Base mounting labor benchmarked to Best Buy Geek Squad TV Basic Mounting
  *    ($179.99 up to 90", customer's bracket) for the $195/hr zones; other zones
  *    scale with the AESS hourly rate for that area.
+ *  - Hubs (NYC, Long Island, Hudson Valley) use their region's highest rate (Anwar, Dec 23 2026).
  *  - Bracket is NOT included (same as Best Buy). Brackets sell at list price
  *    (Best Buy regular price, Oct 13 2026) with model numbers.
  *  - Bigger TVs (86"+) are priced as a two-technician job inside the size tier.
@@ -17,15 +18,15 @@
   var ZONES = {
     brooklyn:     { base: 179.99, hourly: 195, label: 'Brooklyn' },
     queens:       { base: 179.99, hourly: 195, label: 'Queens' },
-    nyc:          { base: 179.99, hourly: 195, label: 'NYC' },
+    nyc:          { base: 244.99, hourly: 265, label: 'NYC' },
     bronx:        { base: 209.99, hourly: 225, label: 'the Bronx' },
     statenisland: { base: 209.99, hourly: 225, label: 'Staten Island' },
     nassau:       { base: 209.99, hourly: 225, label: 'Nassau County' },
-    longisland:   { base: 209.99, hourly: 225, label: 'Long Island' },
+    longisland:   { base: 229.99, hourly: 250, label: 'Long Island' },
     manhattan:    { base: 244.99, hourly: 265, label: 'Manhattan' },
     westchester:  { base: 219.99, hourly: 235, label: 'Westchester' },
     rockland:     { base: 219.99, hourly: 235, label: 'Rockland County' },
-    hudsonvalley: { base: 219.99, hourly: 235, label: 'the Hudson Valley' },
+    hudsonvalley: { base: 254.99, hourly: 275, label: 'the Hudson Valley' },
     suffolk:      { base: 229.99, hourly: 250, label: 'Suffolk County' },
     orange:       { base: 229.99, hourly: 250, label: 'Orange County' },
     putnam:       { base: 229.99, hourly: 250, label: 'Putnam County' },
