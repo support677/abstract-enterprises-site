@@ -210,3 +210,38 @@ Sources:
 - https://www.coopcity.com/aboutus
 - https://www.parkchesternyc.com/about-us/history
 - https://edc.nyc/node/569
+
+## Queens, Queens — /hikvision-camera-repair-queens (factory research, 2026-12-23)
+
+- A Queens service page advertises troubleshooting for Hikvision cameras, DVRs/NVRs, hard drives, network settings, and remote viewing; it lists apartments, co-ops, condos, brownstones, offices, retail stores, and commercial properties as service settings. These are provider claims, not independently verified local building data — https://www.imperasecurity.com/security-camera-repair
+- A Queens-specific repair page lists a $250 diagnostic visit and says additional repair costs depend on the fault; it names Hikvision among the brands serviced. This is one provider’s published price, not a market-wide rate — https://www.imperasecurity.com/security-camera-repair-queens
+- A Queens Hikvision installation page advertises repair and upgrades for offline cameras, recording failures, remote-viewing problems, forgotten passwords, NVR failures, and blurry night footage. These are service-provider claims — https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-queens-ny
+- A NYC repair provider says it services existing cameras, cabling, and recorders, and describes a Park Slope Hikvision DVR hard-drive replacement. The example is in Brooklyn, not Queens — https://www.uasecurity.com/
+- EMPTY — No verified Queens-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news reports, or Reddit threads about Hikvision camera repair were available in the gathered results.
+- EMPTY — No verified block- or business-specific evidence establishing where Hikvision camera repair demand is concentrated in Queens was available in the gathered results.
+- EMPTY — No verified Google People Also Ask, People Also Search For, AnswerThePublic, Bing, DuckDuckGo, Quora, Yelp, or other platform question results were available in the gathered results.
+
+### Questions people ask — Hikvision Camera Repair in Queens
+
+- EMPTY — No real questions from the requested search surfaces were available in the gathered results.
+
+### AI Overview — Hikvision Camera Repair in Queens
+
+- EMPTY — No Google AI Overview was available in the gathered results for “hikvision camera repair Queens” or “hikvision camera repair cost Queens.”
+
+Sources:
+- https://www.imperasecurity.com/security-camera-repair
+- https://www.uasecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-queens-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens-ny
+- https://www.imperasecurity.com/security-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-queens
+- https://security-systems.nyc/service/security-camera-repair/
+- https://www.paragonsecurityny.com/brands/hikvision/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
