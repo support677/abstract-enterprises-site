@@ -482,3 +482,6 @@ UTC time | cost | summary
 2026-12-23T05:31Z | $0.42 | (factory) audit 300 pages (329/3377 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); arlo-camera-repair-nyc $0.03; security-camera-repair-clinton-hill-brooklyn-ny $0.03; hikvision-camera-repair-nyc $0.03; FAIL question duplicated on sibling security-camera-repair-boerum-hill-b
 2026-12-23T08:02Z | $0.10 | (factory) how-to guides: 2 built
 2026-12-23T08:19Z | $0.53 | (factory) audit 300 pages (329/3377 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.04 so far); arlo-camera-repair-brooklyn $0.05; security-camera-repair-park-slope-brooklyn-ny $0.05; hikvision-camera-repair-long-island $0.04; FAIL title doesn't name the area (Brooklyn): Security Camera 
+2026-12-23T10:58Z | $0.11 | (factory) chooser pages: 1 built
+2026-12-23T11:21Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-23T11:48Z | $0.50 | (factory) audit 300 pages (334/3382 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); arlo-camera-repair-queens $0.04; FAIL title doesn't name the area (Brooklyn): Security Camera Repair Prospect Lefferts Gardens; question duplicated on sibling security-camera-repair-boerum-hil
