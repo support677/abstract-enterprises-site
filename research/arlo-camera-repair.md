@@ -211,3 +211,87 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-marine-park-brooklyn-ny
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-beverley-square-brooklyn-ny
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-kensington-brooklyn-ny
+
+## Queens, Queens — /arlo-camera-repair-queens (factory research, 2026-12-23)
+
+- A Queens wireless-camera installer lists Arlo battery Wi‑Fi cameras among options for porches, entryways, garages, and indoor coverage where tenants cannot drill or run cable; it also describes solar-powered cameras for yards, driveways, and rooftop decks where outlets are impractical. This is a local installer’s service description, not independent evidence of how common those conditions are. — https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-queens-ny
+- A Queens security-camera repair page says Arlo products are sealed consumer devices without field-serviceable parts and directs failed units to manufacturer warranty replacement. This is one provider’s stated policy, not a verified Arlo-wide repair rule. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- A separate NYC repair page likewise says it does not service Arlo and describes warranty as the repair path. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- A Queens-based security installer advertises camera repair and upgrades, but the search result does not establish that it repairs Arlo devices specifically. — https://igtdone.com/
+- **HPD violations, 311 complaints, DOB permits, and LPC rules specifically tied to Arlo camera repair in Queens:** EMPTY.
+- **Local news, Reddit threads, businesses or blocks with independently verified Arlo-repair relevance:** EMPTY.
+- **Google, Bing, DuckDuckGo, AnswerThePublic, Yelp, Quora, and other platform question results:** EMPTY; the available search results did not provide those results.
+- **Google AI Overview claims for “arlo camera repair Queens” or “arlo camera repair cost Queens,” including cited sources:** EMPTY; no AI Overview result was provided.
+
+### Questions people ask — Arlo Camera Repair in Queens
+
+- EMPTY — no verifiable PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were available in the gathered results.
+
+### AI Overview — Arlo Camera Repair in Queens
+
+- EMPTY — no AI Overview or its cited sources were available.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-queens-ny
+- https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/arlo-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-queens
+- https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-queens
+- https://igtdone.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-nyc
+- https://www.imperasecurity.com/security-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens-ny
+- https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/alarm-com-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/first-alert-camera-installation-nyc
+
+## Westchester, Westchester — /arlo-camera-repair-westchester-county (factory research, 2026-12-23)
+
+- A Westchester security-camera repair provider says it does **not** service Arlo cameras, describing them as sealed consumer products without field-serviceable parts. This is one provider’s position, not a universal repair rule. — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- Another provider advertises service and repair for Arlo systems, including Wi-Fi and hardwired cameras, and says it quotes jobs individually. — https://pietstechsolutions.com/
+- A Westchester-area tech-support listing includes Arlo among smart-device hookup products; it describes installation/setup, not camera repair. — https://www.hellotech.com/us/ny/tarrytown
+- A Tarrytown handyman advertises video-doorbell and security-camera setup, including Arlo, across Westchester County; the listing does not establish repair capability. — https://handytech-chris.com/
+- A Westchester smart-home service advertises camera mounting, low-voltage wiring, Wi-Fi/app configuration, and Arlo doorbell transformer wiring. This supports installation context, not a claim about local building prevalence. — https://www.herehandyman.com/smart-home-installation
+- A regional Arlo installation page says sudden failures may follow a router change, power interruption, or cold weather; this is the provider’s troubleshooting guidance, not independently verified local failure data. — https://www.abstractenterprisessecuritysystems.com/arlo-camera-installation-hudson-valley
+- **Local building types, entry/wiring/AV situations, city data (HPD, 311, DOB, LPC), local news, Reddit, Yelp, and block/business-specific evidence:** EMPTY. The available search results did not substantiate these items.
+- **Google PAA/PASF, AnswerThePublic-style results, Bing, DuckDuckGo, Quora, and other platform question results:** EMPTY. Search-result snippets available here do not verify those features or questions.
+
+### Questions people ask — Arlo Camera Repair in Westchester
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — Arlo Camera Repair in Westchester
+
+- EMPTY — No Google AI Overview text or cited sources were available to verify for “arlo camera repair Westchester” or “arlo camera repair cost Westchester.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-westchester-county
+- http://www.mytechneighbor.com/
+- https://www.abstractenterprisessecuritysystems.com/arlo-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://pietstechsolutions.com/
+- https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/arlo-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-suffolk-county
+- https://www.herehandyman.com/smart-home-installation
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+- https://www.hellotech.com/us/ny/tarrytown
+- https://www.abstractenterprisessecuritysystems.com/arlo-camera-installation-prices-westchester-county
+- https://handytech-chris.com/

@@ -223,7 +223,7 @@ TODO | dvr-nvr-repair-ulster-county | DVR and NVR Repair | Ulster | up /dvr-nvr-
 TODO | dvr-nvr-repair-sullivan-county | DVR and NVR Repair | Sullivan | up /dvr-nvr-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | arlo-camera-repair-manhattan | Arlo Camera Repair | Manhattan | up /arlo-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | arlo-camera-repair-brooklyn | Arlo Camera Repair | Brooklyn | up /arlo-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-23T11:21Z factory | arlo-camera-repair-queens | Arlo Camera Repair | Queens | up /arlo-camera-repair-nyc | (347) 434-6392 | GBP Bronx
+LIVE | arlo-camera-repair-queens | Arlo Camera Repair | Queens | up /arlo-camera-repair-nyc | (347) 434-6392 | GBP Bronx
 LIVE | arlo-camera-repair-bronx | Arlo Camera Repair | Bronx | up /arlo-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | arlo-camera-repair-staten-island | Arlo Camera Repair | Staten Island | up /arlo-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | arlo-camera-repair-nassau-county | Arlo Camera Repair | Nassau | up /arlo-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
