@@ -155,3 +155,58 @@ Sources:
 - https://www.1800install.com/brands/hikvision/
 - https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
 - https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-brooklyn
+
+## Bronx, Bronx — /hikvision-camera-repair-bronx (factory research, 2026-12-23)
+
+- FCC Report and Order FCC 22-84 (released Nov 25, 2022) added Hikvision's video surveillance equipment to the equipment-authorization prohibition; the FCC's equipment authorization page says that since Feb 6, 2023, covered equipment cannot get FCC authorization, and the prohibition does not apply to equipment authorized before Feb 6, 2023 — https://www.fcc.gov/laboratory-division/equipment-authorization-approval-guide/equipment-authorization-system ; https://docs.fcc.gov/public/attachments/FCC-22-84A1_Rcd.pdf
+- FCC Second Report and Order FCC 25-71 (adopted Oct 28, 2025; released Oct 29, 2025) created a procedure to stop further importation and marketing of already-authorized covered equipment "without prohibiting the continued use of such devices" — https://docs.fcc.gov/public/attachments/FCC-25-71A1.pdf
+- FCC Public Notice DA 26-635 (released June 26, 2026) prohibits continued importation and marketing of previously authorized covered equipment added to the Covered List in 2024 or earlier (Hikvision included), effective 10 days after Federal Register publication; it does not revoke existing authorizations and says "consumers may continue to use any device or equipment that they currently possess" if legally purchased with an existing authorization — https://docs.fcc.gov/public/attachments/DA-26-635A1.txt
+- FCC Third Report and Order FCC 26-50 (adopted July 22, 2026; released July 23, 2026) says previously authorized equipment may not be modified in a way that would render it covered equipment — https://docs.fcc.gov/public/attachments/FCC-26-50A1.txt
+- FDD policy brief (June 30, 2026): firms already operating banned equipment are not required to replace it — https://www.fdd.org/analysis/fcc-introduces-new-bans-on-chinese-produced-equipment-linked-to-cyber-risks/
+- CISA alert on Hikvision camera remote code execution vulnerability CVE-2021-36260 encourages users to review Hikvision advisory HSRC-202109-01 and "apply the latest firmware updates" — https://cisa.gov/news-events/alerts/2021/09/28/rce-vulnerability-hikvision-cameras-cve-2021-36260
+- Hikvision US support article: an audible HDD error warning can come from abnormal HDD status, an HDD slot showing blank / "Does Not Exist", or the drive not detected (loose power or SATA cables, faulty bay) — https://supportusa.hikvision.com/support/solutions/articles/17000128918-audible-warning-is-saying-there-is-a-hdd-error
+- Distributor guide lists causes of a Hikvision camera showing offline / network disconnected: bad cable or port, weak PoE (drops when load rises at night with IR), duplicate IP or wrong subnet/gateway, NVR's private PoE subnet, mismatched camera credentials, wrong protocol or stale channel settings after a camera swap — https://www.securitywholesalers.com.au/guides/hikvision/hikvision-camera-offline-network-disconnected-troubleshooting/
+- Morris Heights, Feb 4, 2024: burglars pried the steel back door of Los Castillo Mini Market and Deli on University Avenue, damaged the security cameras and cut Wi-Fi wiring and alert equipment; about $100,000 taken (United Bodegas of America) — https://abc7ny.com/post/bronx-bodega-robbery-burglary-morris-heights/14396570/
+- News 12 Bronx (Feb 8, 2024) on the same burglary: suspects spray painted at least three surveillance cameras black and cut the Wi-Fi and wiring — https://bronx.news12.com/police-suspects-cut-off-wiring-spray-paint-cameras-to-steal-100000-from-bodega
+- CBS New York (Apr 2, 2015): three suspects damaged numerous inside and outside surveillance cameras in several apartment buildings on Davidson Avenue, Morris Heights — https://cbsnews.com/newyork/news/police-suspects-busted-surveillance-cameras-in-multiple-bronx-buildings
+- News 12 (July 8, 2024): Bodega & Small Business Group and Assembly Member Amanda Septimo program giving free security cameras and panic buttons to bodegas in the Bronx, Washington Heights and Harlem; 75 cameras, "nearly $1 million investment" — https://bronx.news12.com/this-is-going-to-be-our-armor-new-free-program-aims-to-increase-security-in-nyc-bodegas
+- News 12 (Sept 13, 2024): panic buttons and cameras installed at 80 Bronx delis (Iron Grill in Melrose profiled), goal of about 300 bodegas — https://brooklyn.news12.com/bronx-bodega-owner-says-workers-feel-safer-following-installation-of-panic-buttons-cameras
+- Fordham Road: more than 300 big-box and mom-and-pop shops, Webster Avenue to Jerome Avenue, largest shopping district in the Bronx; DOT calls it the third-busiest commercial strip in NYC (amNY) — https://www.amny.com/real-estate/city-living/bronx/fordham-the-bronx-what-to-do-see-and-more-in-the-borough-s-largest-shopping-district-1.11410139
+- Co-op City: 15,372 residential units, 35 high-rise buildings, seven townhouse clusters, eight parking garages, 320 acres; groundbreaking May 14, 1966 (Riverbay) — https://www.coopcity.com/aboutus
+- Parkchester: 51 building clusters with 171 building entrances, 12,271 apartments, 129 acres; construction began 1938, first families 1940 — https://www.parkchesternyc.com/about-us/history
+- Hunts Point Food Distribution Center: over 100 wholesalers, distributors and manufacturers, about 8,500 direct jobs, about 12% of food distributed to NYC; produce market alone over 100 acres (NYCEDC) — https://edc.nyc/node/569
+- Bronx HPD data (shared background): 49,368 buildings; 9,334 with eight or more apartments hold about 84% of legal Class A apartments — https://data.cityofnewyork.us/resource/kj4p-ruqc.json
+- EMPTY — Bronx-specific Reddit, Yelp, Bing/DuckDuckGo results about Hikvision repair; Bronx 311/DOB/LPC rules specific to camera repair.
+
+### Questions people ask — Hikvision Camera Repair in Bronx
+
+- Can I still legally use my Hikvision cameras after the FCC ban? — search results / IPCamTalk thread "FCC ban, future viability of Hikvision systems in the U.S.?" — https://ipcamtalk.com/goto/post?id=961616 ; answered by https://docs.fcc.gov/public/attachments/DA-26-635A1.txt
+- Why can't my Hikvision NVR see the cameras after a power failure? — IPCamTalk thread title — https://ipcamtalk.com/goto/post?id=642447
+- After a power outage the NVR was reset and no camera is identified — IPCamTalk thread — https://www.ipcamtalk.com/goto/post?id=880545
+- Why did my Hikvision NVR stop recording after an extended power outage? — use-ip forum thread — https://www.use-ip.co.uk/forum/threads/hikvision-ds-7608ni-m2-8p-%E2%80%93-recording-failure-following-extended-power-outage.13120/
+- Can a power surge corrupt camera passwords on an NVR? — IPCamTalk thread "Camera Password Corrupted - Power Surge Knocks off NVR" — https://ipcamtalk.com/posts/999577/
+- Why is my Hikvision recorder beeping with an HDD error? — Hikvision US support — https://supportusa.hikvision.com/support/solutions/articles/17000128918-audible-warning-is-saying-there-is-a-hdd-error
+- Why does a Hikvision camera show offline / network disconnected? — distributor guide — https://www.securitywholesalers.com.au/guides/hikvision/hikvision-camera-offline-network-disconnected-troubleshooting/
+- Should old Hikvision firmware be updated? — CISA alert — https://cisa.gov/news-events/alerts/2021/09/28/rce-vulnerability-hikvision-cameras-cve-2021-36260
+- What happens if burglars spray paint or cut the cameras? — News 12 Bronx / ABC7 Morris Heights bodega story — https://bronx.news12.com/police-suspects-cut-off-wiring-spray-paint-cameras-to-steal-100000-from-bodega
+
+### AI Overview — Hikvision Camera Repair in Bronx
+
+- EMPTY — no Google AI Overview was visible to this research run.
+
+Sources:
+- https://docs.fcc.gov/public/attachments/DA-26-635A1.txt
+- https://docs.fcc.gov/public/attachments/FCC-25-71A1.pdf
+- https://docs.fcc.gov/public/attachments/FCC-26-50A1.txt
+- https://www.fcc.gov/laboratory-division/equipment-authorization-approval-guide/equipment-authorization-system
+- https://www.fdd.org/analysis/fcc-introduces-new-bans-on-chinese-produced-equipment-linked-to-cyber-risks/
+- https://cisa.gov/news-events/alerts/2021/09/28/rce-vulnerability-hikvision-cameras-cve-2021-36260
+- https://supportusa.hikvision.com/support/solutions/articles/17000128918-audible-warning-is-saying-there-is-a-hdd-error
+- https://abc7ny.com/post/bronx-bodega-robbery-burglary-morris-heights/14396570/
+- https://bronx.news12.com/police-suspects-cut-off-wiring-spray-paint-cameras-to-steal-100000-from-bodega
+- https://cbsnews.com/newyork/news/police-suspects-busted-surveillance-cameras-in-multiple-bronx-buildings
+- https://bronx.news12.com/this-is-going-to-be-our-armor-new-free-program-aims-to-increase-security-in-nyc-bodegas
+- https://www.amny.com/real-estate/city-living/bronx/fordham-the-bronx-what-to-do-see-and-more-in-the-borough-s-largest-shopping-district-1.11410139
+- https://www.coopcity.com/aboutus
+- https://www.parkchesternyc.com/about-us/history
+- https://edc.nyc/node/569

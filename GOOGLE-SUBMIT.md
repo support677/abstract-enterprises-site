@@ -4326,3 +4326,6 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-hudson-valley | QUEUED
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-hudson-valley | QUEUED
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-starrett-city-brooklyn-ny | QUEUED
+2026-12-23 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-bronx | QUEUED
+2026-12-23 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-hudson-valley | QUEUED
+2026-12-23 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-bronx | QUEUED

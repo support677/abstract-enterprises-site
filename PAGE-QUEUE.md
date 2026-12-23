@@ -122,7 +122,7 @@ LIVE | reolink-camera-repair-hudson-valley | Reolink Camera Repair | Hudson Vall
 LIVE | swann-camera-repair-hudson-valley | Swann Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | simplisafe-camera-replacement-hudson-valley | SimpliSafe Camera Replacement | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | hikvision-camera-repair-hudson-valley | Hikvision Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-BUILDING 2026-12-23T13:56Z max-burn | dahua-camera-repair-hudson-valley | Dahua Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+LIVE | dahua-camera-repair-hudson-valley | Dahua Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | blink-camera-repair-manhattan | Blink Camera Repair | Manhattan | up /blink-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | blink-camera-repair-brooklyn | Blink Camera Repair | Brooklyn | up /blink-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | blink-camera-repair-queens | Blink Camera Repair | Queens | up /blink-camera-repair-nyc | (347) 434-6392 | GBP Bronx
@@ -224,7 +224,7 @@ TODO | dvr-nvr-repair-sullivan-county | DVR and NVR Repair | Sullivan | up /dvr-
 TODO | arlo-camera-repair-manhattan | Arlo Camera Repair | Manhattan | up /arlo-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | arlo-camera-repair-brooklyn | Arlo Camera Repair | Brooklyn | up /arlo-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | arlo-camera-repair-queens | Arlo Camera Repair | Queens | up /arlo-camera-repair-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-23T13:55Z max-burn | arlo-camera-repair-bronx | Arlo Camera Repair | Bronx | up /arlo-camera-repair-nyc | (646) 490-0629 | GBP Bronx
+LIVE | arlo-camera-repair-bronx | Arlo Camera Repair | Bronx | up /arlo-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | arlo-camera-repair-staten-island | Arlo Camera Repair | Staten Island | up /arlo-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | arlo-camera-repair-nassau-county | Arlo Camera Repair | Nassau | up /arlo-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | arlo-camera-repair-suffolk-county | Arlo Camera Repair | Suffolk | up /arlo-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
@@ -294,7 +294,7 @@ TODO | simplisafe-camera-replacement-sullivan-county | SimpliSafe Camera Replace
 TODO | hikvision-camera-repair-manhattan | Hikvision Camera Repair | Manhattan | up /hikvision-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | hikvision-camera-repair-brooklyn | Hikvision Camera Repair | Brooklyn | up /hikvision-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | hikvision-camera-repair-queens | Hikvision Camera Repair | Queens | up /hikvision-camera-repair-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-23T13:56Z max-burn | hikvision-camera-repair-bronx | Hikvision Camera Repair | Bronx | up /hikvision-camera-repair-nyc | (646) 490-0629 | GBP Bronx
+LIVE | hikvision-camera-repair-bronx | Hikvision Camera Repair | Bronx | up /hikvision-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | hikvision-camera-repair-staten-island | Hikvision Camera Repair | Staten Island | up /hikvision-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | hikvision-camera-repair-nassau-county | Hikvision Camera Repair | Nassau | up /hikvision-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | hikvision-camera-repair-suffolk-county | Hikvision Camera Repair | Suffolk | up /hikvision-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
