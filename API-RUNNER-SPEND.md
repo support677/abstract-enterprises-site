@@ -478,3 +478,5 @@ UTC time | cost | summary
 2026-12-23T01:55Z | $0.40 | (factory) best-of: 1 scripts, 0 pages
 2026-12-23T02:08Z | $0.12 | (factory) how-to guides: 2 built
 2026-12-23T02:42Z | $0.49 | (factory) audit 300 pages (329/3377 pass so far), 0 queued for rebuild; bing sitemap 200; security-camera-repair-clinton-hill-brooklyn-ny prep failed: '/opt/render/project/site/images/security-camera-repair/security-camera-repair-clinton-hill-apartment-building-security-camera-installation-brooklyn-16-channel
+2026-12-23T05:12Z | $0.10 | (factory) how-to guides: 2 built
+2026-12-23T05:31Z | $0.42 | (factory) audit 300 pages (329/3377 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.09 so far); arlo-camera-repair-nyc $0.03; security-camera-repair-clinton-hill-brooklyn-ny $0.03; hikvision-camera-repair-nyc $0.03; FAIL question duplicated on sibling security-camera-repair-boerum-hill-b
