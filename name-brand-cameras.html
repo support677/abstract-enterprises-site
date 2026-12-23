@@ -417,7 +417,7 @@ var INFO={"ring":{"name":"Ring","series":"Ring app \u00b7 Alexa","site":"https:/
 var GROUPS=[["Most popular home brands", ["ring", "lorex", "nest", "arlo", "blink", "wyze", "tapo", "alarmcom", "firstalert"]], ["No-monthly-fee camera systems", ["reolink", "eufy", "unifi", "swann", "nightowl", "annke", "zosi", "gwsecurity", "amcrest", "dlink", "vigi", "qsee"]], ["Professional and commercial brands", ["uniview", "luminys", "hanwha", "axis", "speco", "dw", "invid", "ens", "eyemax", "honeywell", "lilin", "geovision", "avycon", "turing", "capture"]]];
 function fm(n){return '$'+Number(n).toLocaleString('en-US')}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function pick(){var AL={'hudson-valley':'westchester-county','long-island':'nassau-county','nyc':'brooklyn'};var q=new URLSearchParams(location.search).get('area');q=AL[q]||q;if(q&&DATA[q])return q;try{var s=localStorage.getItem('aessArea');if(s&&DATA[s])return s}catch(e){}return 'brooklyn'}
+function pick(){var AL={'hudson-valley':'dutchess-county','long-island':'suffolk-county','nyc':'manhattan'};var q=new URLSearchParams(location.search).get('area');q=AL[q]||q;if(q&&DATA[q])return q;try{var s=localStorage.getItem('aessArea');if(s&&DATA[s])return s}catch(e){}return 'brooklyn'}
 function render(a){var d=DATA[a],h='';
  document.getElementById('cmp').innerHTML='<span>Our house-brand packages in <b>'+esc(d.label)+'</b> start at <b>'+fm(d.from)+'</b> with 2 weeks of recording.</span><a class="lnk" href="/security-camera-pricing-'+a+'">See house-brand packages &rarr;</a>';
  GROUPS.forEach(function(g){h+='<h2 class="grp">'+esc(g[0])+'</h2>';g[1].forEach(function(b){var p=d.brands[b],i=INFO[b];if(!p)return;
