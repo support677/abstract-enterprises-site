@@ -921,7 +921,50 @@
   "v": 4,
   "source": "google-web-guide",
   "built": "2026-12-23",
-  "title": "How to Install a Wired PoE Camera System in NYC (2026 Guide)"
+  "title": "How to Install a Wired PoE Camera System in NYC (2026 Guide)",
+  "asks": [
+   "the technical figures for wired PoE cameras: maximum Ethernet run in meters and feet, watts per port for 802.3af, 802.3at and 802.3bt, typical camera power draw, Cat5e vs Cat6 vs Cat6A, solid copper vs copper-clad aluminum, outdoor-rated and direct-burial cable, how to add up a PoE power budget with a worked example, recommended mounting height, storage per camera per day - from standards bodies, cable makers and camera manufacturers ({year} or newest)",
+   "the step-by-step way to install a PoE camera system from manufacturers' own install guides and support pages (for example Reolink, Lorex, Amcrest, Axis, Hanwha, Ubiquiti): planning spots, drilling and fishing cable, keeping cable away from power lines, terminating RJ45 to T568B, testing the run, waterproofing the outdoor connection and drip loop, mounting and aiming, plugging into the NVR or PoE switch, installing the hard drive, first setup, passwords and phone viewing, and fixes when a camera does not show up",
+   "New York State and New York City rules that apply (Department of State installer license, landlord / co-op / condo approval, landmarks, audio-recording consent law, privacy), from official pages, plus the questions people most often ask about it with sourced answers"
+  ],
+  "must": [
+   {
+    "about": "planning camera spots and mounting height",
+    "rx": "height|feet high|\\bft\\b"
+   },
+   {
+    "about": "choosing the cable and the maximum run",
+    "rx": "328|100 ?m"
+   },
+   {
+    "about": "PoE switch or PoE recorder, with a worked power budget",
+    "rx": "\\d+ ?(W|watts)\\b"
+   },
+   {
+    "about": "running the cable through walls, attic or outside",
+    "rx": "drill|fish"
+   },
+   {
+    "about": "putting connectors on and testing the cable",
+    "rx": "T568B|RJ-?45"
+   },
+   {
+    "about": "mounting and weatherproofing the camera",
+    "rx": "weatherproof|waterproof|drip loop"
+   },
+   {
+    "about": "connecting to the recorder and setting up phone viewing",
+    "rx": "\\bapp\\b|phone"
+   },
+   {
+    "about": "what to check when a camera does not come up",
+    "rx": "troubleshoot|not (show|power|detect|com|appear)|offline"
+   },
+   {
+    "about": "when to call an installer",
+    "rx": "installer|professional"
+   }
+  ]
  },
  {
   "kind": "support",
@@ -947,13 +990,44 @@
   "service": "security-camera-installation",
   "img": "dome|bullet|turret",
   "keywords": "keywords/support/best-buy-vs-local-licensed-security-camera-installer-in-new-york.md",
-  "brief": "Compare the INSTALLATION SERVICE only (what is included, wiring, building types, business work, licensing, who shows up, follow-up). Never compare equipment prices with Best Buy or any store. Every statement about Best Buy, Geek Squad, HelloTech or OnTech must come from their own published pages with the date, neutral wording, no insults, no guesses; if their page does not say, write that it does not say. State once that we are not affiliated with them. Say honestly when a retail installer is the better fit (one wireless camera or doorbell).",
+  "brief": "Compare the INSTALLATION SERVICE only (what is included, wiring, building types, business work, licensing, who shows up, follow-up). Never compare equipment prices with Best Buy or any store. Every statement about Best Buy, Geek Squad, HelloTech or OnTech must come from their own published pages with the date, neutral wording, no insults, no guesses; if their page does not say, write that it does not say. State once that we are not affiliated with them. Say honestly when a retail installer is the better fit (one wireless camera or doorbell). If a store's page could not be read, say so instead of filling in.",
   "linkers": [],
-  "status": "hold",
+  "status": "ready",
   "added": "2026-12-23",
   "tries": 0,
   "v": 4,
-  "source": "google-web-guide"
+  "source": "google-web-guide",
+  "asks": [
+   "what Best Buy and Geek Squad's own pages say about security camera and doorbell installation: which services, published prices, what is included, what is NOT included (wiring, new cable runs, height limits, number of cameras, business locations, cameras bought elsewhere), trip charges, and workmanship guarantee - quote the page and date ({year})",
+   "the same details from HelloTech's and OnTech's own pages for camera installation, and what independent sources say a local low-voltage camera installer typically does differently (running cable through walls, NVR systems, multi-family and commercial buildings, insurance certificates)",
+   "New York State and New York City rules that apply (Department of State installer license, landlord / co-op / condo approval, landmarks, audio-recording consent law, privacy), from official pages, plus the questions people most often ask about it with sourced answers. Include how to look up an installer's license with the New York Department of State and what to ask before hiring"
+  ],
+  "must": [
+   {
+    "about": "what Best Buy / Geek Squad installs and what it leaves out",
+    "rx": "Geek Squad"
+   },
+   {
+    "about": "what HelloTech and OnTech offer",
+    "rx": "HelloTech"
+   },
+   {
+    "about": "what a local licensed installer does",
+    "rx": "licens"
+   },
+   {
+    "about": "side-by-side by job type",
+    "rx": "apartment|building|business"
+   },
+   {
+    "about": "when the store service is the better fit",
+    "rx": "better fit|makes sense|good (choice|fit)|enough"
+   },
+   {
+    "about": "questions to ask before hiring",
+    "rx": "\\bask\\b"
+   }
+  ]
  },
  {
   "kind": "support",
@@ -964,11 +1038,54 @@
   "keywords": "keywords/support/how-to-install-wireless-security-cameras.md",
   "brief": "Generic beginner how-to that works for any brand: pick spots, check Wi-Fi at each spot, test the angle with the app before drilling, mount, secure the account. Cover indoor and outdoor and renters. Be plain that a wireless camera depends on the owner's Wi-Fi. Link the reader to getting wired cameras installed when the signal will not hold.",
   "linkers": [],
-  "status": "hold",
+  "status": "ready",
   "added": "2026-12-23",
   "tries": 0,
   "v": 4,
-  "source": "google-web-guide"
+  "source": "google-web-guide",
+  "asks": [
+   "the practical figures for wireless cameras: recommended mounting height, Wi-Fi signal strength (dBm) and upload speed per camera, 2.4 GHz vs 5 GHz range, battery life claims, operating temperature, field of view - from manufacturers' own support pages (Ring, Google Nest, Arlo, eufy, Reolink, Blink, Wyze; {year} or newest)",
+   "the step-by-step way to install a wireless camera indoors and outdoors from manufacturers' own install guides: checking Wi-Fi at the spot, charging and pairing in the app before mounting, testing the angle, drilling into wood, brick, stucco and vinyl siding, no-drill mounts, plug-in and solar power, motion zones, two-step login and passwords (CISA / FTC advice), and fixes when it keeps going offline",
+   "New York State and New York City rules that apply (Department of State installer license, landlord / co-op / condo approval, landmarks, audio-recording consent law, privacy), from official pages, plus the questions people most often ask about it with sourced answers"
+  ],
+  "must": [
+   {
+    "about": "checking the Wi-Fi where the camera will go",
+    "rx": "signal|Mbps|dBm"
+   },
+   {
+    "about": "where to put it and how high",
+    "rx": "feet|\\bft\\b"
+   },
+   {
+    "about": "setting it up in the app before mounting",
+    "rx": "\\bapp\\b"
+   },
+   {
+    "about": "mounting outdoors on brick, siding or wood",
+    "rx": "brick|siding|drill"
+   },
+   {
+    "about": "mounting indoors and options without drilling",
+    "rx": "without drilling|no-drill|adhesive|indoor"
+   },
+   {
+    "about": "power: battery, plug-in or solar",
+    "rx": "batter"
+   },
+   {
+    "about": "securing the account",
+    "rx": "two-(step|factor)|password"
+   },
+   {
+    "about": "fixing a camera that keeps going offline",
+    "rx": "offline|disconnect"
+   },
+   {
+    "about": "when wired cameras are the better choice",
+    "rx": "wired"
+   }
+  ]
  },
  {
   "kind": "support",
@@ -979,11 +1096,46 @@
   "keywords": "keywords/support/multi-site-business-security-camera-systems.md",
   "brief": "For an owner or manager with 2 to 50 locations (stores, restaurants, buildings). Explain cloud-managed vs NVR-per-site vs central VMS with trade-offs, user permissions, bandwidth, retention, adding sites. Verkada and other brands may be described only from their own published pages; never say or imply we are a Verkada dealer, partner or installer.",
   "linkers": [],
-  "status": "hold",
+  "status": "ready",
   "added": "2026-12-23",
   "tries": 0,
   "v": 4,
-  "source": "google-web-guide"
+  "source": "google-web-guide",
+  "asks": [
+   "the figures that matter for multi-location camera systems: bandwidth per camera stream (H.264 vs H.265, main vs sub stream), storage per camera per day, how many sites or cameras common platforms support, cloud camera license costs published by vendors - from manufacturers' own documentation ({year} or newest)",
+   "how multi-site camera systems are built and run, from vendors' own documentation (for example Hanwha, Axis, Milestone, Genetec, Eagle Eye, Verkada, Ubiquiti, Dahua): cloud-managed cameras vs a recorder at each site vs a central video management system, remote viewing without opening ports, user roles per location, health alerts, adding a site, pros and cons",
+   "New York State and New York City rules that apply (Department of State installer license, landlord / co-op / condo approval, landmarks, audio-recording consent law, privacy), from official pages, plus the questions people most often ask about it with sourced answers. Include New York City's biometric identifier signage law for businesses and any retention rules by business type"
+  ],
+  "must": [
+   {
+    "about": "the three ways to build it, compared",
+    "rx": "cloud"
+   },
+   {
+    "about": "internet bandwidth per site",
+    "rx": "Mbps"
+   },
+   {
+    "about": "recording and how long to keep it",
+    "rx": "days|retention"
+   },
+   {
+    "about": "who can see what: user permissions",
+    "rx": "permission|role"
+   },
+   {
+    "about": "knowing when a camera is down",
+    "rx": "alert|health|offline"
+   },
+   {
+    "about": "adding a location later",
+    "rx": "add(ing)? (a|another|new)"
+   },
+   {
+    "about": "which setup fits 2-5 sites and which fits more",
+    "rx": "\\b(two|2|five|5|ten|10)\\b"
+   }
+  ]
  },
  {
   "kind": "support",
@@ -994,10 +1146,45 @@
   "keywords": "keywords/support/license-plate-camera-installation-guide.md",
   "brief": "For property owners, parking lots, gated driveways and businesses that want to capture plates. Explain why an ordinary camera usually misses plates, placement (distance, angle, height, speed, light), dedicated LPR cameras vs reading software, gate/access use, New York privacy points with sources. Nothing about defeating, blocking or hiding from plate cameras, looking up a plate's owner, or police/Flock networks beyond one neutral line.",
   "linkers": [],
-  "status": "hold",
+  "status": "ready",
   "added": "2026-12-23",
   "tries": 0,
   "v": 4,
-  "source": "google-web-guide"
+  "source": "google-web-guide",
+  "asks": [
+   "the technical figures for capturing license plates, from camera makers' own LPR/ANPR guides (Axis, Hanwha, Dahua, Hikvision, Uniview, Reolink, Milesight): pixels needed across the plate or pixels per foot, maximum horizontal and vertical angle, mounting height, capture distance, shutter speed by vehicle speed, infrared and glare at night, one lane per camera ({year} or newest)",
+   "how a license plate camera system works and is set up: dedicated LPR camera vs software on a server or recorder, allow lists and alerts, opening a gate or garage, search by plate, network and storage needs, published market prices for cameras and software, and why ordinary security cameras miss plates",
+   "New York State and New York City rules on private license plate readers, plate data and video privacy from official pages, landlord / co-op / condo approval, installer licensing, plus the questions people most often ask with sourced answers"
+  ],
+  "must": [
+   {
+    "about": "why a regular camera misses the plate",
+    "rx": "shutter|glare|blur"
+   },
+   {
+    "about": "angle, height and distance",
+    "rx": "degrees|°"
+   },
+   {
+    "about": "speed, night and weather",
+    "rx": "infrared|night"
+   },
+   {
+    "about": "LPR camera or LPR software",
+    "rx": "software"
+   },
+   {
+    "about": "driveways, parking lots and gates",
+    "rx": "driveway|gate"
+   },
+   {
+    "about": "what it costs on the market",
+    "rx": "\\$"
+   },
+   {
+    "about": "New York privacy and approval points",
+    "rx": "New York"
+   }
+  ]
  }
 ]
