@@ -185,3 +185,8 @@ A longer version with every borough and county page is at https://www.abstracten
 - [Privacy policy](https://www.abstractenterprisessecuritysystems.com/privacy-policy)
 
 ---
+
+## How-to guides
+Step-by-step guides written from real customer questions.
+- [How to turn off a temporary access code on an Akuvox intercom](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-turn-off-a-temporary-access-code-on-an-akuvox-intercom/): Akuvox does not document a separate turn-off switch for a temporary access code. In the SmartPlus app, delete it from Me > Intercom Permission Management > Temp Keys by swiping left and tapping Delete
+- [How to fix Dahua cameras that stop recording at a specific time](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-fix-dahua-cameras-that-stop-recording-at-a-specific-time/): Start by checking the recording schedule on your Dahua NVR, camera web interface, or DMSS app. Make sure auto record is enabled and the recording mode is set to Auto, not Manual. If the schedule looks

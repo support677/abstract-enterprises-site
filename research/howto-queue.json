@@ -50,7 +50,7 @@
   "title": "How to fix a DoorBird app that says it can't connect",
   "brand": "doorbird",
   "model": "",
-  "asked": 6,
+  "asked": 7,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -80,7 +80,7 @@
   "title": "How to turn on the white light at night on a Dahua XVR camera",
   "brand": "dahua",
   "model": "",
-  "asked": 4,
+  "asked": 5,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -111,7 +111,7 @@
   "title": "How to get power to the Akuvox A02 intercom",
   "brand": "akuvox",
   "model": "A02",
-  "asked": 6,
+  "asked": 7,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -141,7 +141,7 @@
   "title": "How to fix missing morning hours in a Dahua camera recording schedule",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-19"
@@ -171,7 +171,7 @@
   "title": "How to display the name, date, and time on a Dahua camera live view",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-18"
@@ -211,7 +211,7 @@
   "title": "How to fix Dahua cameras not saving recordings in the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 5,
+  "asked": 6,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research too thin: official sources do not provide a complete, current troubleshooting procedure for recordings not savi; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -221,7 +221,7 @@
   "title": "How to unbind a Dahua NVR",
   "brand": "dahua",
   "model": "",
-  "asked": 4,
+  "asked": 5,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research too thin. The gathered sources do not confirm the current DMSS unbind procedure, its exact menu labels or path,; fewer than 3 verified steps; no direct answer; verify fail: Th"
@@ -371,7 +371,7 @@
   "title": "How to set up the DoorBird app on my phone",
   "brand": "doorbird",
   "model": "",
-  "asked": 4,
+  "asked": 5,
   "status": "built",
   "added": "2026-12-18",
   "built": "2026-12-19"
@@ -491,7 +491,7 @@
   "title": "How to change the DoorBird keypad PIN after installation",
   "brand": "doorbird",
   "model": "",
-  "asked": 4,
+  "asked": 5,
   "status": "skip",
   "added": "2026-12-18",
   "reason": "writer skipped: Research too thin. DoorBird's official sources confirm only that the D1101KH and D2101KH have keypad modules configurabl; fewer than 3 verified steps; no direct answer; verify fail: Re"
@@ -521,7 +521,7 @@
   "title": "How to fix a Dahua camera that is not working",
   "brand": "dahua",
   "model": "",
-  "asked": 3,
+  "asked": 4,
   "status": "skip",
   "added": "2026-12-19",
   "reason": "writer skipped: Research is too thin and contradicts itself. The available Dahua sources cover different product families and different ; fewer than 3 verified steps; no direct answer"
@@ -572,15 +572,16 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-19"
+  "status": "skip",
+  "added": "2026-12-19",
+  "reason": "writer skipped: Research too thin. No official Dahua SmartPSS article, manual section, or forum post was found that addresses a black sc; fewer than 3 verified steps; no direct answer; verify fail: No"
  },
  {
   "slug": "how-to-view-a-dahua-dvr-from-the-phone-app",
   "title": "How to view a Dahua DVR from the phone app",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-21"
@@ -590,9 +591,10 @@
   "title": "How to manage user accounts on an Akuvox intercom",
   "brand": "akuvox",
   "model": "",
-  "asked": 1,
-  "status": "todo",
-  "added": "2026-12-19"
+  "asked": 2,
+  "status": "skip",
+  "added": "2026-12-19",
+  "reason": "writer skipped: Research is too thin: official sources identify different account types (resident, commercial personnel, family member) ; fewer than 3 verified steps"
  },
  {
   "slug": "how-to-add-users-to-the-akuvox-smartplus-app",
@@ -600,8 +602,9 @@
   "brand": "akuvox",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-19"
+  "status": "skip",
+  "added": "2026-12-19",
+  "reason": "writer skipped: Research too thin: official guides do not expose complete steps, required fields, prerequisites, failure causes, or supp; fewer than 3 verified steps; no direct answer; verify fail: Dr"
  },
  {
   "slug": "how-to-fix-dahua-cameras-that-stop-recording-at-a-specific-time",
@@ -609,8 +612,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-19"
+  "status": "built",
+  "added": "2026-12-19",
+  "built": "2026-12-23"
  },
  {
   "slug": "how-to-fix-remote-access-to-dahua-cameras",
@@ -626,9 +630,10 @@
   "title": "How to turn off a temporary access code on an Akuvox intercom",
   "brand": "akuvox",
   "model": "",
-  "asked": 1,
-  "status": "todo",
-  "added": "2026-12-19"
+  "asked": 2,
+  "status": "built",
+  "added": "2026-12-19",
+  "built": "2026-12-23"
  },
  {
   "slug": "how-to-program-a-gate-to-on-site-fobs",
@@ -774,5 +779,32 @@
   "asked": 1,
   "status": "todo",
   "added": "2026-12-22"
+ },
+ {
+  "slug": "how-to-set-up-human-detection-alerts-on-dahua-cameras",
+  "title": "How to set up human detection alerts on Dahua cameras",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-23"
+ },
+ {
+  "slug": "how-to-fix-dmss-when-the-recording-system-keeps-failing-and-cameras-are-not-reco",
+  "title": "How to fix DMSS when the recording system keeps failing and cameras are not recording",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-23"
+ },
+ {
+  "slug": "how-to-fix-a-doorbird-doorbell-camera-issue",
+  "title": "How to fix a DoorBird doorbell camera issue",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-23"
  }
 ]
