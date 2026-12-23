@@ -47,8 +47,10 @@
   "img": "access|reader|keypad|lock",
   "area": "Long Island",
   "year": 2027,
-  "status": "todo",
-  "added": "2026-12-15"
+  "status": "video-todo",
+  "added": "2026-12-15",
+  "scripted": "2026-12-23",
+  "title": "Best Mag Lock and Buzzer Setups for Long Island Stores and Offices"
  },
  {
   "topic": "Best Mag Lock and Buzzer Setups for Hudson Valley Stores and Offices (2027)",

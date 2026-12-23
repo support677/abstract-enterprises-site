@@ -1,0 +1,270 @@
+{
+ "title": "Best Mag Lock and Buzzer Setups for Long Island Stores and Offices",
+ "meta": "Best mag lock and buzzer setups for Long Island stores and offices: Aiphone IX/IXG, DoorBird D2101V and UL 294 maglock systems, plus code checks.",
+ "answer": "For a Long Island office with a staffed desk or several tenants, the best-documented buzzer is Aiphone IX/IXG. For a single entrance, it is DoorBird D2101V. Neither one is a lock. The maglock is a separate, UL 294-listed piece, and its egress and fire-alarm release must be designed for the specific door and approved by the local authority.",
+ "picks": [
+  {
+   "name": "Aiphone IX / IXG video intercom",
+   "best_for": "Offices, multi-tenant buildings and sites that need a staffed guard or lobby station.",
+   "why": [
+    "Aiphone describes the system for commercial buildings, offices and apartments, with video guard stations and remote unlocking by app or telephone.",
+    "The IXG catalog lists door stations, master and handset stations, VoIP phone and software options, and system capacities for stations and gateways.",
+    "The IXG app is free to download, but it needs an IXGW-GW gateway and an internet connection."
+   ],
+   "watch_out": "The gateway and network dependency is a planning point. The sources reviewed show no documented recall or substantiated complaint pattern, but that is not a clean bill of health.",
+   "ny_note": "The sources give no masonry or weather guidance for this product. Have the installer survey the wall, conduit path, power and network before ordering, and get landlord approval for work in shared areas."
+  },
+  {
+   "name": "DoorBird D2101V IP video door station",
+   "best_for": "A single entrance at a small office or commercial building that wants video intercom answered on a smartphone.",
+   "why": [
+    "The manufacturer datasheet describes a one-button IP video door station for a one-unit commercial building.",
+    "It lists smartphone, tablet and SIP-phone answering, an automatic door buzzer, and app configuration.",
+    "The reviewed manufacturer source does not specify a required subscription."
+   ],
+   "watch_out": "The datasheet is not enough to judge long-term reliability, cloud dependence or support. It also shows no recall or complaint evidence either way.",
+   "ny_note": "The search did not expose an operating-temperature range, so winter limits are unverified. Ask the installer to confirm the exact model's rating and whether the spot needs a weather hood."
+  },
+  {
+   "name": "UL 294-listed maglock with keypad or card reader",
+   "best_for": "A door that needs credential-based entry, without relying on a receptionist to release it.",
+   "why": [
+    "It is a system design, not one brand. The maglock, power supply, reader, exit devices and fire-alarm interface have to work together.",
+    "A manufacturer's single-door diagram shows keypad entry, a request-to-exit motion sensor for exit, and fire-alarm release of the lock.",
+    "The NYC code path cited requires UL 294 listing. The NYS sensor-release section specifies UL 294 or UL 1034."
+   ],
+   "watch_out": "A maglock is fail-safe, so loss of power releases it. That affects security during outages. Compliance depends on release method, occupancy, fire-alarm interface and listed equipment, not on holding force.",
+   "ny_note": "NYC code is not automatically the code for every Long Island municipality. The local building and fire officials confirm what applies at the address."
+  },
+  {
+   "name": "Intercom + keypad/card reader + maglock",
+   "best_for": "Stores and offices that want to screen visitors and also give staff routine credentialed entry.",
+   "why": [
+    "It supports both visitor screening and credentialed entry.",
+    "The buzzer controls entry only. It does not supply the egress hardware, so the release design stays separate.",
+    "Aiphone IX/IXG or DoorBird can serve as the visitor-facing part, with the lock designed alongside it."
+   ],
+   "watch_out": "There is more equipment to configure, test and maintain, and credentials need someone to administer them.",
+   "ny_note": "Storefront glass or aluminum doors may need special brackets and extra exit hardware, according to one regional installer. Co-op and landlord approval for common-area wiring should be in writing."
+  },
+  {
+   "name": "Delayed-egress maglock",
+   "best_for": "Specific applications where the code permits a delay and an alarm on unauthorized exit.",
+   "why": [
+    "Schlage describes a 15-second delayed-egress maglock model with an audible alarm.",
+    "It can sound an alarm and delay unauthorized exit in certain applications.",
+    "It suits only the doors where the code and the local authority allow it."
+   ],
+   "watch_out": "It is not a general substitute for ordinary egress hardware. Use it only where the code permits and the AHJ approves.",
+   "ny_note": "Whether it is allowed depends on the occupancy and the code edition in force locally. The sources do not establish Long Island rules, so confirm with the local building and fire officials."
+  }
+ ],
+ "stats": [
+  {
+   "fact": "Aiphone describes IX/IXG for commercial buildings, offices and apartments, with video guard stations and remote unlocking by app or telephone.",
+   "source": "Aiphone",
+   "url": "https://www.aiphone.com/products/ix-ixg-series/",
+   "date": "2024-04"
+  },
+  {
+   "fact": "The IXG app is free to download, but using it requires an IXGW-GW gateway and an internet connection. The catalog also lists door stations, master/handset stations, VoIP phone and software options.",
+   "source": "Aiphone IXG System Catalog",
+   "url": "https://www.aiphone.net/products/brochure/documents/pdf/ixg_system_catalog.pdf",
+   "date": "2026"
+  },
+  {
+   "fact": "The DoorBird D2101V is a one-button IP video door station for a one-unit commercial building, with smartphone/tablet and SIP-phone answering, an automatic door buzzer and app configuration. The reviewed source does not specify a required subscription or an operating-temperature range.",
+   "source": "DoorBird D2101V datasheet",
+   "url": "https://www.doorbird.com/downloads/datasheet/datasheet_d2101v_02_en.pdf",
+   "date": "2026"
+  },
+  {
+   "fact": "The NYC code path cited for electromagnetic-locking egress doors (§ 1010.1.9.9) requires UL 294-listed locking-system units and hardware incorporating a built-in switch, for specified occupancies.",
+   "source": "NYC Administrative/Building Code (American Legal Publishing)",
+   "url": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-173513",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Under the 2025 NYS Building Code § 1010.2.11 (sensor-release electrically locked egress doors), the building fire alarm automatically unlocks the lock until reset, and the locking device is specified as UL 294 or UL 1034 listed.",
+   "source": "2025 Building Code of New York State",
+   "url": "https://codes.iccsafe.org/s/NYSBC2025P1/chapter-10-means-of-egress/NYSBC2025P1-Ch10-Sec1010.2.11",
+   "date": "2026-12"
+  },
+  {
+   "fact": "The NYC 2022 Building Code Chapter 10 excerpt says the controlled-egress locks unlock on specified fire-protection-system activation and stay unlocked until the fire alarm is reset, and that loss of power automatically unlocks the electromagnetic locking system.",
+   "source": "NYC Building Code 2022, Chapter 10",
+   "url": "https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter10_EgressWBwm.pdf",
+   "date": "2026-11"
+  },
+  {
+   "fact": "NYSED says entrance doors in Group A, B, E or M school buildings may not be secured from the egress side while open to the public, and concludes electromagnetic locking devices are not appropriate for school buildings.",
+   "source": "NYSED",
+   "url": "https://www.nysed.gov/facilities-planning/building-access-control-devices-electromagnetic-locking-devices",
+   "date": "2026-08"
+  },
+  {
+   "fact": "Schlage describes a 15-second delayed-egress electromagnetic lock model (M490DE) with an audible alarm.",
+   "source": "Allegion/Schlage",
+   "url": "https://commercial.schlage.com/en/products/electromagnetic-locks/m490de-delayed-egress-electromagnetic-locks.html",
+   "date": "2026"
+  },
+  {
+   "fact": "The NFPA revision report says new installations of the covered electromechanical or electromagnetic locking hardware are to be listed to UL 294 or UL 1034.",
+   "source": "NFPA 101-2024 First Revision No. 6570 report",
+   "url": "https://docinfofiles.nfpa.org/files/AboutTheCodes/101/101_A2026_SAF_MEA_FD_FRReport.pdf",
+   "date": "2026-11"
+  },
+  {
+   "fact": "A single-door manufacturer diagram describes keypad access, a request-to-exit motion sensor for egress, and a fire-alarm signal that releases the maglock.",
+   "source": "SDC Security, IP Pro Access Control Solution",
+   "url": "https://www.sdcsecurity.com/docs/IP-Magnetic-Lock-Application.pdf",
+   "date": "2026"
+  },
+  {
+   "fact": "A regional installer's vendor estimate puts a storefront maglock setup at $1,950–$3,600 installed, covering aluminum or glass doors, brackets, dual exit devices and fire relays. It is not an independently verified market average.",
+   "source": "365 Security Solution",
+   "url": "https://www.365securitysolution.com/blog/cost-to-install-buzzer-door-lock-systems-for-offices-and-storefronts",
+   "date": "2026-10"
+  },
+  {
+   "fact": "The same vendor lists $110–$280 for certain egress items, including an under-desk toggle, a push-to-exit button and an infrared motion sensor. This is a component estimate, not a complete system price.",
+   "source": "365 Security Solution",
+   "url": "https://www.365securitysolution.com/blog/cost-to-install-buzzer-door-lock-systems-for-offices-and-storefronts",
+   "date": "2026-10"
+  },
+  {
+   "fact": "A maglock is fail-safe: loss of power releases it. Code compliance depends on release method, occupancy, fire-alarm interface and listed equipment, not just holding force.",
+   "source": "Abstract Enterprises Security Systems",
+   "url": "https://www.abstractenterprisessecuritysystems.com/resources/mag-lock-vs-electric-strike-for-nyc-storefronts-and-offices/",
+   "date": "2026-12"
+  }
+ ],
+ "sections": [
+  {
+   "h2": "How to choose a mag lock and buzzer setup",
+   "paras": [
+    "A maglock-and-buzzer setup has two parts that people often confuse. The buzzer or intercom is the visitor-facing part. A visitor calls, staff check who it is, and staff release the door. The maglock holds the door closed until that release.",
+    "The intercom does not provide the required safe-egress hardware. Aiphone IX/IXG and DoorBird D2101V are intercom and door-entry products. The lock, exit devices, fire-alarm release and installation are a separate life-safety design."
+   ],
+   "bullets": [
+    "Staffed desk or multi-tenant building: Aiphone IX/IXG.",
+    "One entrance, small office: DoorBird D2101V.",
+    "Credential-based entry: a UL 294-listed maglock with a keypad or card reader.",
+    "Both visitor screening and credentials: intercom plus reader plus maglock."
+   ]
+  },
+  {
+   "h2": "Commercial magnetic lock installation on Long Island: what to check first",
+   "paras": [
+    "Start with the door and the code path. Ask the installer to name the locking arrangement, the required egress hardware, the fire-alarm and sprinkler interface, and to confirm the design with the local authority. Sensor-release, door-hardware-release and delayed-egress arrangements have different conditions, so a generic \"code-compliant maglock\" claim is not enough.",
+    "Ask for listed equipment. The NYS and NFPA material cited specifies UL 294 or UL 1034 listing for covered locking hardware. A marketing description alone does not show compliance.",
+    "The sources do not say which code edition or local amendments will apply across Long Island in 2027. NYC code is useful context but does not automatically govern Nassau or Suffolk. Confirm with the building and fire officials for the actual address and occupancy."
+   ]
+  },
+  {
+   "h2": "Mag lock system installation: Long Island building realities",
+   "paras": [
+    "The sources reviewed give no verified guidance on drilling brick or concrete for these products. Treat masonry, conduit routing, power and network paths, and door-frame reinforcement as questions for a site survey.",
+    "For co-ops, landlords and supers, the sources do not set approval rules. Get written approval for drilling, wiring through common areas, fire-alarm tie-ins and changes to shared entry doors. Confirm who controls the network and who responds to lockouts.",
+    "Storefront glass or aluminum doors may need special brackets and extra exit hardware. For cold weather, the DoorBird temperature range was not verified, so have the installer confirm the rating for the exact model."
+   ]
+  },
+  {
+   "h2": "Magnetic lock installation cost and scope: what a written quote should list",
+   "paras": [
+    "Ask for a written scope that names the lock, brackets, power supply, controls, visitor intercom or reader, egress devices, fire-alarm connection, wiring, programming, testing and any ongoing service or subscription charges. Door count, existing hardware, cable routes and credential administration all change the scope.",
+    "For context only, one regional installer's October 2026 estimate for a storefront maglock setup is $1,950–$3,600 installed. The same vendor lists $110–$280 for certain egress items. These are vendor figures, not market averages. For a magnetic lock installation estimate for your door, book a site visit through the link in the description."
+   ]
+  },
+  {
+   "h2": "Mag lock repair, maintenance and replacement",
+   "paras": [
+    "If an existing maglock is not holding or not releasing, we diagnose and fix it. Because the lock is tied to egress and fire-alarm release, we treat repair, replacement and testing as part of the same life-safety design. We do not publish DIY wiring steps. Calls and texts are answered around the clock, and visits are booked ahead in an arrival window, with no same-day promises.",
+    "After any repair or replacement, test the whole sequence: authorized entry, egress release, power-loss behavior and fire-alarm release where required. Ask for the test results and operating instructions."
+   ]
+  },
+  {
+   "h2": "Common mistakes",
+   "paras": [
+    "These mistakes come up in the code-focused and installer sources."
+   ],
+   "bullets": [
+    "Treating the buzzer as an egress device. A receptionist release controls entry, not safe exit.",
+    "Assuming every maglock uses the same release method.",
+    "Leaving out fire-alarm or power-loss release where required.",
+    "Underestimating door-specific hardware and labor on glass and aluminum storefronts.",
+    "Using a maglock on a school entrance. NYSED says electromagnetic locking devices are not appropriate for school buildings."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the best buzzer system for a Long Island office?",
+   "a": "Aiphone IX/IXG is the more clearly documented choice for offices, multi-tenant buildings and sites with a staffed or lobby station. DoorBird D2101V is the simpler documented fit for a single entrance. Both are intercoms, so the lock and egress design are separate."
+  },
+  {
+   "q": "Does a maglock have to release when power fails?",
+   "a": "A maglock is fail-safe, so loss of power releases it. The NYC 2022 code excerpt says loss of power automatically unlocks the electromagnetic locking system for the provision it describes. Confirm what applies to your Long Island address with the local authority."
+  },
+  {
+   "q": "Does the fire alarm have to release the maglock?",
+   "a": "The 2025 NYS sensor-release provision says the building fire alarm automatically unlocks the electric lock until the alarm is reset. Which provision applies depends on the door and jurisdiction."
+  },
+  {
+   "q": "Does the lock need a UL listing?",
+   "a": "The NYS provisions for sensor-release and certain controlled-egress doors specify UL 294 or UL 1034. The NYC path cited requires UL 294. Verify the exact listing for your door and code pathway."
+  },
+  {
+   "q": "Does NYC code apply on Long Island?",
+   "a": "Not automatically. NYC provisions are useful context, but the local building and fire officials decide what applies at a Nassau or Suffolk address."
+  },
+  {
+   "q": "Can a store keep a maglocked door secured during business hours?",
+   "a": "The sources do not give a universal yes or no. It depends on occupancy, door and code, and the local authority assesses the actual door. NYSED bars securing certain school entrance doors from the egress side while open to the public."
+  },
+  {
+   "q": "Do Aiphone IX/IXG and DoorBird need a subscription?",
+   "a": "The IXG app is free to download, but it requires an IXGW-GW gateway and an internet connection. The reviewed DoorBird datasheet does not specify a required subscription."
+  },
+  {
+   "q": "Are there recalls or common complaints for these products?",
+   "a": "The sources reviewed did not document a recall or a substantiated complaint pattern for Aiphone IX/IXG or DoorBird D2101V. That means not verified, not proven clean."
+  },
+  {
+   "q": "Do you handle mag lock repair near me on Long Island?",
+   "a": "Yes. We diagnose and fix maglock problems and handle replacement and maintenance. Calls and texts are answered around the clock, and visits are booked ahead through the link in the description."
+  },
+  {
+   "q": "Is there a mag lock installer near me in Nassau and Suffolk who can give a quote?",
+   "a": "Abstract Enterprises Security Systems is a licensed New York low-voltage security contractor, licensed since 2002. Book a site visit through the link in the description to get a quote for your door."
+  }
+ ],
+ "video": {
+  "hook": "Best Mag Lock and Buzzer Setups for Long Island Stores and Offices, this is Abstract Enterprises Security Systems.",
+  "intro": "Here is the short answer. For a Long Island office with a front desk or several tenants, the best-documented buzzer is Aiphone IX/IXG. For a single entrance, it is DoorBird D2101V. But a buzzer is not a lock, and the maglock is its own life-safety design. We built this list only from manufacturer documents, code text and installer pages. We have not tested these products ourselves. We will go through five setups, then how to choose.",
+  "chapters": [
+   {
+    "title": "Aiphone IX / IXG video intercom",
+    "script": "First, Aiphone IX and IXG. Aiphone describes this system for commercial buildings, offices and apartments, with video guard stations, and remote unlocking by app or by telephone. The IXG catalog lists door stations, master and handset stations, VoIP phone and software options, and the system capacities. That makes it the better documented fit when you have a staffed lobby, a receptionist, or several tenants sharing one entrance. One practical point. The IXG app is free to download, but it needs an IXGW-GW gateway and an internet connection, so plan the network early. The sources we reviewed show no documented recall and no substantiated pattern of complaints, but we are not claiming a clean record, just that it is not verified. On Long Island, the sources give no masonry or weather guidance for this product, so have the wall, the conduit path and the power surveyed before you order, and get landlord approval in writing for anything in common areas."
+   },
+   {
+    "title": "DoorBird D2101V IP video door station",
+    "script": "Second, the DoorBird D2101V. The manufacturer datasheet describes a one-button IP video door station for a one-unit commercial building. You can answer on a smartphone, a tablet or a SIP phone, there is an automatic door buzzer, and you configure it in the app. That makes it the simpler documented fit for a single entrance at a small office. The reviewed datasheet does not name a required subscription, but it also is not enough to judge long-term reliability, cloud dependence or support, and we found no recall evidence either way. Here is a Long Island point. Winters are cold, and the search did not turn up an operating-temperature range for this model. So ask your installer to confirm the exact rating, and whether the spot needs a weather hood. Remember, this is the visitor side only. The lock is separate."
+   },
+   {
+    "title": "UL 294-listed maglock with keypad or card reader",
+    "script": "Third, a UL 294-listed maglock with a keypad or card reader. This is a system design, not one brand. A manufacturer's single-door diagram shows entry by keypad, exit by a request-to-exit motion sensor, and a fire-alarm signal that releases the lock. The NYC code path we reviewed requires UL 294 listing. The New York State sensor-release section says the building fire alarm unlocks the lock until it is reset, and specifies UL 294 or UL 1034 listing. A maglock is fail-safe, which means loss of power releases it. That matters during outages. Compliance depends on the release method, the occupancy, the fire-alarm interface and listed equipment, not on how hard the magnet holds. And NYC code does not automatically govern Long Island, so the local building and fire officials confirm what applies at your address."
+   },
+   {
+    "title": "Intercom plus keypad or card reader plus maglock",
+    "script": "Fourth, the combined setup: intercom, reader and maglock together. This supports both visitor screening and routine credentialed entry, so staff do not have to buzz in every employee. The trade-off is more equipment, more to configure, test and maintain, and someone has to administer credentials. The key rule is that the buzzer controls entry only. A receptionist release button does not prove that people can exit safely. The egress hardware and fire-alarm release have to be designed on their own. Storefront glass or aluminum doors may need special brackets and extra exit hardware, according to one regional installer. Their October 2026 estimate for a storefront maglock setup was between nineteen hundred fifty and thirty-six hundred dollars installed. That is a vendor figure, not a market average. Get a written scope that names every part, the wiring, the testing and any service charges."
+   },
+   {
+    "title": "Delayed-egress maglock",
+    "script": "Fifth, the delayed-egress maglock. This is a specialty option. Schlage describes a model with a fifteen-second delay and an audible alarm, which can delay unauthorized exit in certain applications. It is not a general substitute for ordinary egress hardware. Use it only where the code permits it and the authority having jurisdiction approves it. The sources we reviewed do not establish which code edition or local amendments will apply across Long Island in 2027, so this one needs a local official's sign-off before anyone orders hardware. One more caution from the state level. NYSED says electromagnetic locks are not appropriate for school buildings, so if your space is anything like a school, stop and ask first. For stores and offices, the answer depends on the actual door and occupancy."
+   }
+  ],
+  "outro": "So how do you choose? Staffed desk or several tenants, look at Aiphone IX/IXG. One entrance, look at DoorBird D2101V. Need credentials, add a UL 294-listed maglock with a reader. Whatever you pick, confirm the door's egress, fire-alarm and power-loss release with the local authority before anything is installed, and have the whole sequence tested at handover. Abstract Enterprises Security Systems is a licensed New York low-voltage security contractor, licensed since 2002. We install maglocks, and we diagnose and fix them too. Book a site visit through the link in the description, and we will design it for your door."
+ },
+ "skip": ""
+}
