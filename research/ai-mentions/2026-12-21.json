@@ -410,5 +410,234 @@
    "https://cgcg.biz/low-voltage-cabling/",
    "https://cables.nyc/localtechcompaniescom-alternatives-6/"
   ]
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "security camera installation",
+  "area": "Brooklyn",
+  "q": "Who are the best security camera installation companies in Brooklyn, NY? Give me a short list with their websites.",
+  "text": "Here are a few **well-regarded security camera installation companies in Brooklyn, NY** to start with:\n\n1. **VDS Integrators** — Brooklyn-based, serving the five boroughs; does home and business security camera installation. Website: vdsintegrators.com. ([vdsintegrators.com](https://vdsintegrators.com/?utm_source=openai))  \n2. **718-USA-CCTV** — Brooklyn CCTV installer with a local Brooklyn address and residential/commercial surveillance services. Website: 718usacctv.com. ([718usacctv.com](https://718usacctv.com/?utm_source=openai))  \n3. **AJN Security** — Serves Brooklyn and the tri-state area; offers security camera installation, HD/4K surveillance, alarms, and access control. Website: ajnsecurity.com. ([ajnsecurity.com](https://www.ajnsecurity.com/?utm_source=openai))  \n4. **4Wires Communications** — Installs security camera systems in Brooklyn for homes and businesses; has a dedicated Brooklyn page and licensing info. Website: 4wires.com. ([4wires.com](https://www.4wires.com/security-camera-installation/brooklyn/?utm_source=openai))  \n5. **Electrified** — Brooklyn-based installer offering security camera installation and remote monitoring. Website: electrifiedny.com. ([electrifiedny.com](https://electrifiedny.com/security-camera-installation/?utm_source=openai))  \n\nIf you want, I can also narrow this down to the **best budget option**, **best for businesses**, or **best for brownstones/apartments**.",
+  "urls": [
+   "https://vdsintegrators.com/?utm_source=openai",
+   "https://718usacctv.com/?utm_source=openai",
+   "https://www.ajnsecurity.com/?utm_source=openai",
+   "https://www.4wires.com/security-camera-installation/brooklyn/?utm_source=openai",
+   "https://electrifiedny.com/security-camera-installation/?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "security camera installation",
+  "area": "Bronx",
+  "q": "Who are the best security camera installation companies in Bronx, NY? Give me a short list with their websites.",
+  "text": "Here’s a short list of solid security camera installation companies that serve the Bronx, NY:\n\n1. **Total Security** — Bronx service area; installs and maintains camera systems for homes and businesses.  \n   Website: **totalsecurityny.com** ([totalsecurityny.com](https://www.totalsecurityny.com/?utm_source=openai))\n\n2. **Seneca Security** — Offers security camera installation in the Bronx and NYC, including wired IP camera systems.  \n   Website: **senecasecurity.com** ([senecasecurity.com](https://senecasecurity.com/security-cameras-bronx/?utm_source=openai))\n\n3. **Basil Security Corp** — Bronx-based company that installs and services CCTV, access control, and related systems.  \n   Website: **basilsecurity.com** ([basilsecurity.com](https://basilsecurity.com/?utm_source=openai))\n\n4. **MAS Electric & Technologies** — Bronx-based low-voltage/electrical contractor that installs security cameras and access control.  \n   Website: **maselectrictech.com** ([maselectrictech.com](https://maselectrictech.com/?utm_source=openai))\n\n5. **Security Camera NY** — New York installer with surveillance, intercom, alarm, and access-control experience serving the Bronx area.  \n   Website: **securitycamerany.com** ([securitycamerany.com](https://securitycamerany.com/?utm_source=openai))\n\nIf you want, I can also narrow this down to **the best budget option, best for homes, or best for businesses**.",
+  "urls": [
+   "https://www.totalsecurityny.com/?utm_source=openai",
+   "https://senecasecurity.com/security-cameras-bronx/?utm_source=openai",
+   "https://basilsecurity.com/?utm_source=openai",
+   "https://maselectrictech.com/?utm_source=openai",
+   "https://securitycamerany.com/?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "security camera installation",
+  "area": "Queens",
+  "q": "Who are the best security camera installation companies in Queens, NY? Give me a short list with their websites.",
+  "text": "Here’s a short list of security camera installation companies serving Queens, NY that look like solid options:\n\n1. **Lock and Tech USA** — local Queens service, camera/access control installs, and lots of Queens-specific pages. Website: **queenslockandtech.com** ([queenslockandtech.com](https://queenslockandtech.com/?utm_source=openai))  \n2. **Sun World Security** — based in Flushing, Queens; installs cameras and 24/7 video alarm monitoring. Website: **sunworldsecurityny.com** ([sunworldsecurityny.com](https://www.sunworldsecurityny.com/?utm_source=openai))  \n3. **FlyLock Security Solutions (Queens)** — commercial-focused camera installation for Queens businesses. Website: **flylock.com/locations/queens/security-cameras/** ([flylock.com](https://flylock.com/locations/queens/security-cameras/?utm_source=openai))  \n4. **Security Camera NY** — established surveillance installer serving NYC, with Queens/Brooklyn references. Website: **securitycamerany.com** ([securitycamerany.com](https://securitycamerany.com/?utm_source=openai))  \n5. **Affordable Home Electronics (AHE)** — Rego Park, Queens-based, sells cameras and arranges installation across Queens. Website: **affordablehomeelectronics.com/security-cameras-queens** ([affordablehomeelectronics.com](https://affordablehomeelectronics.com/security-cameras-queens?utm_source=openai))  \n\nIf you want, I can also narrow this down to **best for homes**, **best for businesses**, or **best-reviewed** and give you a tighter top 3.",
+  "urls": [
+   "https://queenslockandtech.com/?utm_source=openai",
+   "https://www.sunworldsecurityny.com/?utm_source=openai",
+   "https://flylock.com/locations/queens/security-cameras/?utm_source=openai",
+   "https://securitycamerany.com/?utm_source=openai",
+   "https://affordablehomeelectronics.com/security-cameras-queens?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "security camera installation",
+  "area": "Manhattan",
+  "q": "Who are the best security camera installation companies in Manhattan, NY? Give me a short list with their websites.",
+  "text": "Here’s a short list of well-established security camera installation companies that serve Manhattan, NY:\n\n- **Total Security** — Manhattan/NYC coverage, with BBB A+ rating and full-service camera design, installation, maintenance, and repair. Website: ([totalsecurityny.com](https://www.totalsecurityny.com/?utm_source=openai))\n- **PSE Audio Visual** — Manhattan camera installation for homes and offices, with integrated alarm/intercom/access control options. Website: ([pse-av.com](https://www.pse-av.com/services/security-camera-installation-manhattan?utm_source=openai))\n- **Seneca Security** — Manhattan low-voltage/security camera installs, including wired systems and access control. Website: ([senecasecurity.com](https://senecasecurity.com/security-installation-manhattan/?utm_source=openai))\n- **Impera Security Systems** — NYC security camera installation with Manhattan service and remote viewing setup. Website: ([imperasecurity.com](https://www.imperasecurity.com/security-systems/security-cameras?utm_source=openai))\n- **Security iCam** — Manhattan location page for camera/security system installation and repair. Website: ([securityicam.com](https://securityicam.com/locations/manhattan/?utm_source=openai))\n- **Security Camera NY** — NYC-based installer with an office in Manhattan (18 East 41st St) and camera/intercom/alarm services. Website: ([securitycamerany.com](https://securitycamerany.com/?utm_source=openai))\n\nIf you want, I can also narrow this down to the **best for apartments, co-ops/condos, or businesses**.",
+  "urls": [
+   "https://www.totalsecurityny.com/?utm_source=openai",
+   "https://www.pse-av.com/services/security-camera-installation-manhattan?utm_source=openai",
+   "https://senecasecurity.com/security-installation-manhattan/?utm_source=openai",
+   "https://www.imperasecurity.com/security-systems/security-cameras?utm_source=openai",
+   "https://securityicam.com/locations/manhattan/?utm_source=openai",
+   "https://securitycamerany.com/?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "security camera installation",
+  "area": "Staten Island",
+  "q": "Who are the best security camera installation companies in Staten Island, NY? Give me a short list with their websites.",
+  "text": "Here’s a short list of **Staten Island security camera installation companies** to start with:\n\n1. **Staten Island Security Cameras** — https://statenislandsecuritycameras.com/  \n   Local Staten Island company focused on security camera system design, installation, and maintenance. ([statenislandsecuritycameras.com](https://statenislandsecuritycameras.com/?utm_source=openai))\n\n2. **Nio Tech Corp** — https://nio-tech.net/staten-island/  \n   Offers security and automation work in Staten Island, including camera installation, smart home automation, and access control. ([nio-tech.net](https://nio-tech.net/staten-island/?utm_source=openai))\n\n3. **Alarmingly Affordable** — https://www.alarminglyaffordable.com/  \n   NYC-area security company that serves Staten Island and installs home and business security systems, including camera setups. ([alarminglyaffordable.com](https://www.alarminglyaffordable.com/?utm_source=openai))\n\n4. **Sabre Integrated Security** — https://www.sabreintegrated.com/security-cameras/staten-island  \n   Provides security camera installation for homes and businesses in Staten Island, with support for surveillance and related security systems. ([sabreintegrated.com](https://www.sabreintegrated.com/security-cameras/staten-island?utm_source=openai))\n\n5. **VELAR Security & Access** — https://velar-security.com/  \n   Serves Staten Island with IP camera installation, wiring, NVR setup, and system upgrades for residential and commercial properties. ([velar-security.com](https://velar-security.com/?utm_source=openai))\n\nIf you want, I can also narrow this down to the **best 3 for homes**, **best 3 for businesses**, or **best budget options**.",
+  "urls": [
+   "https://statenislandsecuritycameras.com/?utm_source=openai",
+   "https://nio-tech.net/staten-island/?utm_source=openai",
+   "https://www.alarminglyaffordable.com/?utm_source=openai",
+   "https://www.sabreintegrated.com/security-cameras/staten-island?utm_source=openai",
+   "https://velar-security.com/?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "security camera installation",
+  "area": "Long Island",
+  "q": "Who are the best security camera installation companies in Long Island, NY? Give me a short list with their websites.",
+  "text": "Here’s a short list of Long Island security camera installation companies to start with:\n\n- **Total Security** — Long Island/NYC security camera installation, with an A+ BBB rating noted on its site. ([totalsecurityny.com](https://www.totalsecurityny.com/?utm_source=openai))\n- **ET Security Inc.** — Serves Nassau County, Suffolk County, and the East End of Long Island; offers on-site consultations and professional installation. ([etsecurity.com](https://etsecurity.com/?utm_source=openai))\n- **Interactive Control Systems** — Provides customized video security installation in Long Island and surrounding areas. ([interactivecontrolsystems.com](https://www.interactivecontrolsystems.com/?utm_source=openai))\n- **CWC Security** — Based on Long Island, serving Nassau and Suffolk County with CCTV camera systems and related security services. ([cwcsny.com](https://cwcsny.com/?utm_source=openai))\n- **Netsource Partners** — Smithtown-based company offering security cameras, access control, and related IT services. ([netsourcepartners.com](https://netsourcepartners.com/?utm_source=openai))\n- **CRC Security / CRC Video Surveillance** — Wantagh-based company with Long Island camera installation experience, including small to large systems. ([crcsecurity.com](https://crcsecurity.com/contact-us.html?utm_source=openai))\n\nIf you want, I can also narrow this down by **best for homes**, **best for businesses**, or **best budget options**.",
+  "urls": [
+   "https://www.totalsecurityny.com/?utm_source=openai",
+   "https://etsecurity.com/?utm_source=openai",
+   "https://www.interactivecontrolsystems.com/?utm_source=openai",
+   "https://cwcsny.com/?utm_source=openai",
+   "https://netsourcepartners.com/?utm_source=openai",
+   "https://crcsecurity.com/contact-us.html?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "security camera installation",
+  "area": "Westchester",
+  "q": "Who are the best security camera installation companies in Westchester, NY? Give me a short list with their websites.",
+  "text": "Here’s a short list of Westchester-area security camera installation companies to check out:\n\n1. **Illumi-Tech** — local Westchester systems integrator that offers security camera installation.  \n   Website: https://www.illumi-tech.com/ ([illumi-tech.com](https://www.illumi-tech.com/?utm_source=openai))\n\n2. **Red Eye CCTV** — specializes in security camera installation in Westchester, Putnam, and Long Island.  \n   Website: https://redeyecctv.com/ ([redeyecctv.com](https://redeyecctv.com/?utm_source=openai))\n\n3. **EmpireSTS** — provides custom security camera and low-voltage tech solutions in Westchester County.  \n   Website: https://www.empirests.com/ ([empirests.com](https://www.empirests.com/?utm_source=openai))\n\n4. **DBD Electronics** — offers security camera installation in Westchester County for homes and businesses.  \n   Website: https://dbd-electronics.com/security-camera-installation/ ([dbd-electronics.com](https://dbd-electronics.com/security-camera-installation/?utm_source=openai))\n\n5. **King Security Systems** — installs surveillance camera systems throughout Westchester.  \n   Website: https://kingsecuritysystem.com/ ([kingsecuritysystem.com](https://kingsecuritysystem.com/?utm_source=openai))\n\nIf you want, I can also narrow this to the **best-reviewed residential installers**, **commercial installers**, or **budget-friendly options**.",
+  "urls": [
+   "https://www.illumi-tech.com/?utm_source=openai",
+   "https://redeyecctv.com/?utm_source=openai",
+   "https://www.empirests.com/?utm_source=openai",
+   "https://dbd-electronics.com/security-camera-installation/?utm_source=openai",
+   "https://kingsecuritysystem.com/?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "intercom installation",
+  "area": "Brooklyn",
+  "q": "Who are the best intercom installation companies in Brooklyn, NY? Give me a short list with their websites.",
+  "text": "Here’s a short list of well-reviewed/established intercom installation companies serving Brooklyn, NY:\n\n1. **Jacob Intercom** — Brooklyn-based; intercom installation, repair, and upgrades.  \n   Website: **jacobintercom.com** ([jacobintercom.com](https://jacobintercom.com/?utm_source=openai))\n\n2. **Douglas Security System (DSS)** — Brooklyn intercom company serving all five boroughs; installs audio, video, and app-based systems.  \n   Website: **douglassecuritysystem.com** ([douglassecuritysystem.com](https://douglassecuritysystem.com/about-us/?utm_source=openai))\n\n3. **Impera Security Systems** — Offers Brooklyn intercom installation and works with modern audio/video/IP systems.  \n   Website: **imperasecurity.com** ([imperasecurity.com](https://www.imperasecurity.com/security-systems/intercom-brooklyn?utm_source=openai))\n\n4. **Abstract Enterprises Security Systems** — Brooklyn-based security/intercom installer with on-site assessments and same-day repair.  \n   Website: **abstractenterprisessecuritysystems.com** ([abstractenterprisessecuritysystems.com](https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-ny?utm_source=openai))\n\n5. **Lock and Tech** — NYC security company that installs intercoms and has strong review signals on its site.  \n   Website: **lockandtech.com** ([lockandtech.com](https://lockandtech.com/services/security-systems/intercoms/?utm_source=openai))\n\nIf you want, I can also narrow this to the **best for apartment buildings**, **best for video intercoms**, or **best budget option**.",
+  "urls": [
+   "https://jacobintercom.com/?utm_source=openai",
+   "https://douglassecuritysystem.com/about-us/?utm_source=openai",
+   "https://www.imperasecurity.com/security-systems/intercom-brooklyn?utm_source=openai",
+   "https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-ny?utm_source=openai",
+   "https://lockandtech.com/services/security-systems/intercoms/?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "intercom repair",
+  "area": "Bronx",
+  "q": "Who are the best intercom repair companies in Bronx, NY? Give me a short list with their websites.",
+  "text": "Here’s a short list of intercom repair companies that appear to serve the Bronx, NY:\n\n1. **Jacob Intercom** — https://jacobintercom.com  \n   Bronx-specific service page, with repair and installation work listed for the borough. ([jacobintercom.com](https://jacobintercom.com/intercom-installation-bronx/?utm_source=openai))\n\n2. **Atlantic Intercoms** — https://www.atlanticintercomny.com  \n   Says it offers intercom repair, service, and installation throughout the Bronx. ([atlanticintercomny.com](https://www.atlanticintercomny.com/intercom-system/?utm_source=openai))\n\n3. **Douglas Security System** — https://douglassecuritysystem.com  \n   Offers intercom repair and installation across the Bronx and other NYC boroughs. ([douglassecuritysystem.com](https://douglassecuritysystem.com/?utm_source=openai))\n\n4. **Unlimited Applications Security Company** — https://www.uasecurity.com  \n   Bronx page specifically advertises intercom repair, installation, and buzzer service. ([uasecurity.com](https://www.uasecurity.com/Intercom-Systems-Bronx-New-York.htm?utm_source=openai))\n\n5. **Intercom Repair NY** — https://www.intercomrepairny.com  \n   Lists Bronx service among its NYC coverage areas. ([intercomrepairny.com](https://www.intercomrepairny.com/?utm_source=openai))\n\nIf you want, I can also narrow this to **the most affordable**, **best-reviewed**, or **24/7 emergency** options.",
+  "urls": [
+   "https://jacobintercom.com/intercom-installation-bronx/?utm_source=openai",
+   "https://www.atlanticintercomny.com/intercom-system/?utm_source=openai",
+   "https://douglassecuritysystem.com/?utm_source=openai",
+   "https://www.uasecurity.com/Intercom-Systems-Bronx-New-York.htm?utm_source=openai",
+   "https://www.intercomrepairny.com/?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "intercom installation",
+  "area": "Manhattan",
+  "q": "Who are the best intercom installation companies in Manhattan, NY? Give me a short list with their websites.",
+  "text": "Here’s a short list of Manhattan intercom installation companies to check out. “Best” is subjective, but these are established NYC-area providers that explicitly serve Manhattan and offer intercom installation/upgrade services. ([sabreintegrated.com](https://www.sabreintegrated.com/intercom-systems/manhattan?utm_source=openai))\n\n- **Sabre Integrated Security** — https://www.sabreintegrated.com/intercom-systems/manhattan ([sabreintegrated.com](https://www.sabreintegrated.com/intercom-systems/manhattan?utm_source=openai))\n- **Impera Security Systems** — https://www.imperasecurity.com/security-systems/intercom-manhattan ([imperasecurity.com](https://www.imperasecurity.com/security-systems/intercom-manhattan?utm_source=openai))\n- **Total Security Integrated Systems** — https://www.totalsecurityny.com/intercom-systems/manhattan-intercom-system-installations/ ([totalsecurityny.com](https://www.totalsecurityny.com/intercom-systems/manhattan-intercom-system-installations/?utm_source=openai))\n- **Greenwich Locksmiths** — https://www.greenwichlocksmiths.com/intercom-systems-installation-repair-nyc/ ([greenwichlocksmiths.com](https://www.greenwichlocksmiths.com/intercom-systems-installation-repair-nyc/?utm_source=openai))\n- **Jacob Intercom** — https://jacobintercom.com/ ([jacobintercom.com](https://jacobintercom.com/?utm_source=openai))\n\nIf you want, I can also narrow this down to:\n1. **best for apartment buildings/co-ops**,  \n2. **best for video intercom upgrades**, or  \n3. **best budget options**.",
+  "urls": [
+   "https://www.sabreintegrated.com/intercom-systems/manhattan?utm_source=openai",
+   "https://www.imperasecurity.com/security-systems/intercom-manhattan?utm_source=openai",
+   "https://www.totalsecurityny.com/intercom-systems/manhattan-intercom-system-installations/?utm_source=openai",
+   "https://www.greenwichlocksmiths.com/intercom-systems-installation-repair-nyc/?utm_source=openai",
+   "https://jacobintercom.com/?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "alarm system installation",
+  "area": "NYC",
+  "q": "Who are the best alarm system installation companies in NYC, NY? Give me a short list with their websites.",
+  "text": "Here’s a short list of solid NYC alarm/security system installation companies to look at:\n\n- **APB Security** — `apbsecurity.com` ([apbsecurity.com](https://apbsecurity.com/?utm_source=openai))\n- **Vertex Security** — `vertexsecurity.com` ([vertexsecurity.com](https://vertexsecurity.com/?utm_source=openai))\n- **Teltech Security** — `teltechsecurity.com` ([teltechsecurity.com](https://teltechsecurity.com/?utm_source=openai))\n- **Safe and Sound Security (NYC)** — `getsafeandsound.com` ([getsafeandsound.com](https://getsafeandsound.com/locations/new-york-city/?utm_source=openai))\n- **Target Security** — `targetsecurity.net` ([targetsecurity.net](https://targetsecurity.net/about-us/?utm_source=openai))\n\nIf you want, I can also narrow this down to **residential vs. commercial**, or give you a **top 3 based on reviews/price/value**.",
+  "urls": [
+   "https://apbsecurity.com/?utm_source=openai",
+   "https://vertexsecurity.com/?utm_source=openai",
+   "https://teltechsecurity.com/?utm_source=openai",
+   "https://getsafeandsound.com/locations/new-york-city/?utm_source=openai",
+   "https://targetsecurity.net/about-us/?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "fire alarm company",
+  "area": "Westchester",
+  "q": "Who are the best fire alarm company companies in Westchester, NY? Give me a short list with their websites.",
+  "text": "Here’s a short list of well-known fire alarm companies that serve Westchester, NY, with websites. I’m not ranking them definitively, but these are reputable options based on local service footprint, longevity, and fire-alarm-specific offerings. ([marshallalarm.com](https://www.marshallalarm.com/?utm_source=openai))\n\n- **Marshall Alarm Systems** — https://www.marshallalarm.com/ ([marshallalarm.com](https://www.marshallalarm.com/?utm_source=openai))  \n- **Alarm Specialists, Inc.** — https://www.alarmspecialist.com/ ([alarmspecialist.com](https://www.alarmspecialist.com/?utm_source=openai))  \n- **AFA Protective Systems** — https://afap.com/our-company/locations/westchester-county-commercial-fire-alarm-systems-fire-and-security-systems/ ([afap.com](https://afap.com/our-company/locations/westchester-county-commercial-fire-alarm-systems-fire-and-security-systems/?utm_source=openai))  \n- **Star Fire Protection Co.** — https://www.starfireny.com/ ([starfireny.com](https://www.starfireny.com/?utm_source=openai))  \n- **Statewide Fire Alarm Systems** — https://statewidefirealarmsystems.com/ ([statewidefirealarmsystems.com](https://statewidefirealarmsystems.com/?utm_source=openai))  \n\nIf you want, I can also narrow this down to **commercial-only**, **residential-only**, or **the best-reviewed local companies near your town in Westchester**.",
+  "urls": [
+   "https://www.marshallalarm.com/?utm_source=openai",
+   "https://www.alarmspecialist.com/?utm_source=openai",
+   "https://afap.com/our-company/locations/westchester-county-commercial-fire-alarm-systems-fire-and-security-systems/?utm_source=openai",
+   "https://www.starfireny.com/?utm_source=openai",
+   "https://statewidefirealarmsystems.com/?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "access control installation",
+  "area": "NYC",
+  "q": "Who are the best access control installation companies in NYC, NY? Give me a short list with their websites.",
+  "text": "Here’s a short shortlist of well-established NYC access control installers to check out:\n\n- **Target Security** — https://targetsecurity.net/ ([targetsecurity.net](https://targetsecurity.net/?utm_source=openai))\n- **Vertex Security** — https://vertexsecurity.com/access-control/ ([vertexsecurity.com](https://vertexsecurity.com/access-control/?utm_source=openai))\n- **Sabre Integrated** — https://www.sabreintegrated.com/access-control-installation ([sabreintegrated.com](https://www.sabreintegrated.com/access-control-installation?utm_source=openai))\n- **City Smart Systems** — https://city-smart.net/access-control-systems-installation-service/ ([city-smart.net](https://city-smart.net/access-control-systems-installation-service/?utm_source=openai))\n- **NYC Intercom** — https://www.nycintercom.com/services/access-control ([nycintercom.com](https://www.nycintercom.com/services/access-control?utm_source=openai))\n- **Manhattan Lock and Tech** — https://manhattanlockandtech.com/ ([manhattanlockandtech.com](https://manhattanlockandtech.com/?utm_source=openai))\n\nIf you want, I can also narrow these down by **commercial vs. residential**, **budget**, or **best for co-ops/condos**.",
+  "urls": [
+   "https://targetsecurity.net/?utm_source=openai",
+   "https://vertexsecurity.com/access-control/?utm_source=openai",
+   "https://www.sabreintegrated.com/access-control-installation?utm_source=openai",
+   "https://city-smart.net/access-control-systems-installation-service/?utm_source=openai",
+   "https://www.nycintercom.com/services/access-control?utm_source=openai",
+   "https://manhattanlockandtech.com/?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "TV mounting",
+  "area": "Brooklyn",
+  "q": "Who are the best TV mounting companies in Brooklyn, NY? Give me a short list with their websites.",
+  "text": "Here’s a short list of well-reviewed or well-established TV mounting companies that serve Brooklyn, NY, with their websites:\n\n- **Brooklyn TV Guys** — Local Brooklyn-focused TV mounting and installation service. Website: brooklyntvguysny.com. ([brooklyntvguysny.com](https://brooklyntvguysny.com/?utm_source=openai))\n- **The Mounting Man New York** — Offers TV mounting across Brooklyn and other NYC boroughs. Website: themountingman.com. ([themountingman.com](https://www.themountingman.com/new-york/brooklyn/?utm_source=openai))\n- **Mounting Building Services** — Brooklyn-based mounting service that lists TV mounting among its services. Website: mountingbs.com. ([mountingbs.com](https://www.mountingbs.com/service-page/tv-mounting-per-tv?utm_source=openai))\n- **TVMounting.nyc** — NYC TV mounting service that says it covers most parts of Brooklyn. Website: tvmounting.nyc. ([tvmounting.nyc](https://www.tvmounting.nyc/?utm_source=openai))\n- **Red Blue Service** — NYC service based in Brooklyn offering TV mounting and related home services. Website: redblueservicenyc.com. ([redblueservicenyc.com](https://redblueservicenyc.com/?utm_source=openai))\n\nIf you want, I can also narrow this down to the **cheapest**, **highest-rated**, or **same-day** options.",
+  "urls": [
+   "https://brooklyntvguysny.com/?utm_source=openai",
+   "https://www.themountingman.com/new-york/brooklyn/?utm_source=openai",
+   "https://www.mountingbs.com/service-page/tv-mounting-per-tv?utm_source=openai",
+   "https://www.tvmounting.nyc/?utm_source=openai",
+   "https://redblueservicenyc.com/?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
+ },
+ {
+  "engine": "ChatGPT",
+  "service": "structured cabling contractor",
+  "area": "NYC",
+  "q": "Who are the best structured cabling contractor companies in NYC, NY? Give me a short list with their websites.",
+  "text": "Here’s a short list of NYC-area structured cabling contractors worth checking out:\n\n- **Cable Wise Solutions** — structured cabling, Cat6/Cat6A, fiber optic, rack/patch panel installation. Website: **cablewisesolutions.com** ([cablewisesolutions.com](https://www.cablewisesolutions.com/?utm_source=openai))\n- **APB Telecom** — structured cabling, low-voltage cabling, telecom cabling, cable management. Website: **apbtelecom.com** ([apbtelecom.com](https://apbtelecom.com/?utm_source=openai))\n- **Tech UNLT Inc.** — NYC-based low-voltage contractor with structured cabling, voice/data, access control, surveillance. Website: **techunlt.com** ([techunlt.com](https://techunlt.com/?utm_source=openai))\n- **DV Comm Systems** — structured cabling, Cat6A, fiber optic cabling across NYC. Website: **dvcsny.com** ([dvcsny.com](https://www.dvcsny.com/?utm_source=openai))\n- **TBS (Telephone Business Systems)** — structured cabling for offices and commercial spaces across NYC. Website: **telbiz.com** ([telbiz.com](https://telbiz.com/structured-cabling-nyc/?utm_source=openai))\n- **Cables & Chips** — NYC commercial structured cabling, Wi‑Fi, rack organization, and low-voltage work. Website: **cables.nyc** ([cables.nyc](https://cables.nyc/?utm_source=openai))\n\nIf you want, I can also narrow this to:\n1. **largest/most established firms**,  \n2. **best for commercial office buildouts**, or  \n3. **best for fiber/data center work**.",
+  "urls": [
+   "https://www.cablewisesolutions.com/?utm_source=openai",
+   "https://apbtelecom.com/?utm_source=openai",
+   "https://techunlt.com/?utm_source=openai",
+   "https://www.dvcsny.com/?utm_source=openai",
+   "https://telbiz.com/structured-cabling-nyc/?utm_source=openai",
+   "https://cables.nyc/?utm_source=openai"
+  ],
+  "model": "~openai/gpt-mini-latest"
  }
 ]
