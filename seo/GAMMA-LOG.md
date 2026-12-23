@@ -746,3 +746,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-22 | Sonos Installation Suffolk County | https://gamma.app/docs/hf3yhigwbzdedbj (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-suffolk-county
 2026-12-22 | Sonos Installation Westchester County NY | https://gamma.app/docs/8r95mrttdrftv4j (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-westchester-county
 2026-12-22 | Sonos Installation Rockland County NY | https://gamma.app/docs/djs983e6gorv7nv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-rockland-county
+2026-12-22 | Sonos Installation Orange County NY | https://gamma.app/docs/uy36w6wc2lg02cp (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-orange-county
+2026-12-22 | Sonos Installation Putnam County NY | https://gamma.app/docs/sett0tljjn54fhp (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-putnam-county
+2026-12-22 | Sonos Installation Dutchess County NY | https://gamma.app/docs/w0ph0k50jdstall (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/sonos-installation-dutchess-county
+2026-12-22 | Cat6 Repair Queens NY | https://gamma.app/docs/afx77x06k24d3h3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-queens
+2026-12-22 | Cat6 Repair Bronx NY | https://gamma.app/docs/wectdm5niu2uw8n (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-bronx
