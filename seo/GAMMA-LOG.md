@@ -752,3 +752,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-22 | Cat6 Repair Queens NY | https://gamma.app/docs/afx77x06k24d3h3 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-queens
 2026-12-22 | Cat6 Repair Bronx NY | https://gamma.app/docs/wectdm5niu2uw8n (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-bronx
 2026-12-22 | Cat6 Repair Staten Island NY | https://gamma.app/docs/u1hwvizwh7r8s7b (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-staten-island
+2026-12-23 | Cat6 Repair Rockland County NY | https://gamma.app/docs/261j3waadccf166 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-rockland-county
+2026-12-23 | Cat6 Repair Orange County NY | https://gamma.app/docs/i084rhseo5uv6b8 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-orange-county
+2026-12-23 | Cat6 Repair Putnam County NY | https://gamma.app/docs/jbq9ri8fmzwf4y5 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cat6-repair-putnam-county
+2026-12-23 | Fiber Optic Installation Putnam County NY | https://gamma.app/docs/2b2dxi4npo7roix (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-putnam-county
+2026-12-23 | Fiber Optic Installation Dutchess County NY | https://gamma.app/docs/v3t7lnq6oy8vdws (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-dutchess-county
