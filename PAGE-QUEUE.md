@@ -244,7 +244,7 @@ LIVE | arlo-camera-repair-queens | Arlo Camera Repair | Queens | up /arlo-camera
 LIVE | arlo-camera-repair-bronx | Arlo Camera Repair | Bronx | up /arlo-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | arlo-camera-repair-staten-island | Arlo Camera Repair | Staten Island | up /arlo-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | arlo-camera-repair-nassau-county | Arlo Camera Repair | Nassau | up /arlo-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
-BUILDING 2026-12-24T02:12Z factory | arlo-camera-repair-suffolk-county | Arlo Camera Repair | Suffolk | up /arlo-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
+LIVE | arlo-camera-repair-suffolk-county | Arlo Camera Repair | Suffolk | up /arlo-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | arlo-camera-repair-westchester-county | Arlo Camera Repair | Westchester | up /arlo-camera-repair-hudson-valley | (914) 877-2578 | GBP Bronx
 TODO | arlo-camera-repair-rockland-county | Arlo Camera Repair | Rockland | up /arlo-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | arlo-camera-repair-orange-county | Arlo Camera Repair | Orange | up /arlo-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
