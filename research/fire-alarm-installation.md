@@ -10788,3 +10788,39 @@ Rebuild of a "Crawled – currently not indexed" page. Scope: NFPA 72 commercial
 - FAQ: Can a heat detector in a Throggs Neck boat storage shed tell the difference between a warm engine and a fire?
 - FAQ: What should a Throggs Neck owner receive when a fire alarm job is finished?
 - Meaning check: these were screened against every question/question-heading on all 163 sibling pages, including the three parallel rebuilds (The Hub, Starrett City, Stuyvesant Heights); 15 earlier drafts were replaced for overlapping in meaning (copper-line retirement, store staying open during work, records when tenants change, volunteer FD, FDNY companies responding, panel relocation, one design for several buildings, etc.).
+
+## Queens, Queens — /fire-alarm-installation-queens-new-york (factory research, 2026-12-24)
+
+- NYC FDNY guidance says fire-alarm plans must be certified by a registered design professional and filed with a TM-1 application and proof of occupancy, such as a Certificate of Occupancy or approved Schedule A. After plan approval, installation must be done by a NYC Licensed Electrician or fire-alarm vendor holding an FDNY Fire Alarm Company Certificate. — https://home4.nyc.gov/assets/fdny/downloads/pdf/business/tips-fire-alarm-systems.pdf
+- NYC’s fire-alarm application guidance says the proposed design must match the building’s occupancy and include floor plans, a riser diagram, and an operating-sequence matrix; asbestos, landmark, or flood-hazard compliance documents may also apply. It says the system must be complete and pre-tested before an FDNY inspection is requested. — https://ar.nyc-business.nyc.gov/nycbusiness/description/fire-alarm-application
+- NYC Fire Code requires design and installation documents to be submitted for department review and approval before installation. — https://www.nyc.gov/assets/fdny/downloads/pdf/codes/fire-code-local-law.pdf
+- NYC Building Code says required fire-alarm systems must be monitored by a central supervising station and that construction documents must be submitted to FDNY for review and approval before installation. — https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter09_FireProtectionWBwm.pdf
+- NYC Fire Code guidance identifies the applicable construction, electrical, and NFPA 72 requirements for system design and installation. — https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf
+- Queens-specific building types, entry/wiring/AV conditions, HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit threads, businesses and blocks: EMPTY.
+- Google People Also Ask, People Also Search For/related searches, AnswerThePublic-style questions, Bing and DuckDuckGo questions, Reddit, Quora, Yelp, and other platform findings: EMPTY. The available search results did not establish these items.
+- Google AI Overview claims for “fire alarm installation Queens” and “fire alarm installation cost Queens,” including cited sources: EMPTY. The available search results did not show an AI Overview or its citations.
+
+### Questions people ask — Fire Alarm Installation in Queens
+
+EMPTY — no verifiable questions from the requested search features or platforms were present in the available results.
+
+### AI Overview — Fire Alarm Installation in Queens
+
+EMPTY — no Google AI Overview was available in the gathered results.
+
+Sources:
+- https://home4.nyc.gov/assets/fdny/downloads/pdf/business/tips-fire-alarm-systems.pdf
+- https://www.nyc.gov/assets/fdny/downloads/pdf/codes/fire-code-local-law.pdf
+- https://ar.nyc-business.nyc.gov/nycbusiness/description/fire-alarm-application
+- https://es.nyc-business.nyc.gov/nycbusiness/description/fire-alarm-application/apply
+- https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf
+- https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf
+- https://rules.cityofnewyork.us/wp-content/uploads/2022/08/fire-alarm-rule-amendments-104-02-104-04-105-01-8-15-22-publication.pdf
+- https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf
+- https://nyc-business.nyc.gov/nycbusiness/description/engineering-application
+- https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter09_FireProtectionWBwm.pdf
+- https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s98-noe-study-materials.pdf
+- https://www.nyc.gov/assets/buildings/pdf/req_items_ref_guide.pdf
+- https://www.nyc.gov/html/dob/downloads/bldgs_code/bcrs17.pdf
+- https://rules.cityofnewyork.us/wp-content/uploads/2022/08/fire-alarm-rule-amendments-104-02-104-04-105-01-3-16-23-revised-promulgation-final.pdf
+- https://www.nyc.gov/assets/fdny/downloads/pdf/business/doc-app-requirements-by-type.pdf
