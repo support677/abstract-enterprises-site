@@ -1,6 +1,136 @@
 {
  "blocked": "",
  "chatgpt": {
+  "How much does TV mounting cost in NYC?": {
+   "cited": true,
+   "date": "2026-12-24",
+   "queries": [
+    "NYC TV mounting cost 2026 average price standard installation drywall brick fireplace wire concealment"
+   ],
+   "sites": [
+    "angi.com",
+    "mountingnyc.com",
+    "friendstouchinstallations.com",
+    "107percent.com",
+    "abstractenterprisessecuritysystems.com"
+   ]
+  },
+  "How much does access control installation cost in NYC?": {
+   "cited": false,
+   "date": "2026-12-24",
+   "queries": [
+    "NYC access control system installation cost 2026 commercial door card reader keypad labor pricing"
+   ],
+   "sites": [
+    "nyhls.com",
+    "lockandtech.com",
+    "alolocksmithmanhattan.com",
+    "vertexsecurity.com"
+   ]
+  },
+  "How much does alarm system installation cost in NYC?": {
+   "cited": false,
+   "date": "2026-12-24",
+   "queries": [
+    "New York City alarm system installation cost 2026 residential commercial equipment labor pricing"
+   ],
+   "sites": [
+    "lockandtech.com",
+    "linkedsecurityny.com",
+    "nyhls.com",
+    "paxsecurity.com"
+   ]
+  },
+  "How much does door buzzer repair cost in NYC?": {
+   "cited": false,
+   "date": "2026-12-24",
+   "queries": [
+    "NYC door buzzer intercom repair cost typical service call pricing 2026"
+   ],
+   "sites": [
+    "douglassecuritysystem.com",
+    "uasecurity.com",
+    "jacobintercom.com"
+   ]
+  },
+  "How much does intercom installation cost in NYC?": {
+   "cited": false,
+   "date": "2026-12-24",
+   "queries": [
+    "NYC intercom installation cost residential apartment building 2026 pricing electrician intercom installer"
+   ],
+   "sites": [
+    "douglassecuritysystem.com",
+    "gothamaccesscontrolny.com",
+    "imperasecurity.com",
+    "entrypointsecurity.net",
+    "vertexsecurity.com"
+   ]
+  },
+  "How much does intercom repair cost in NYC?": {
+   "cited": false,
+   "date": "2026-12-24",
+   "queries": [
+    "NYC intercom repair cost pricing service call labor parts 2026"
+   ],
+   "sites": [
+    "jacobintercom.com",
+    "douglassecuritysystem.com",
+    "uasecurity.com",
+    "imperasecurity.com"
+   ]
+  },
+  "How much does security camera installation cost in Long Island?": {
+   "cited": true,
+   "date": "2026-12-24",
+   "queries": [
+    "Long Island NY security camera installation cost 2026 residential commercial pricing"
+   ],
+   "sites": [
+    "revolvis.com",
+    "abstractenterprisessecuritysystems.com",
+    "matthewstechli.com",
+    "crcsecurity.com",
+    "technicoss.com"
+   ]
+  },
+  "How much does security camera installation cost in NYC?": {
+   "cited": false,
+   "date": "2026-12-24",
+   "queries": [
+    "2026 NYC security camera installation cost per camera residential commercial labor wiring pricing"
+   ],
+   "sites": [
+    "revolvis.com",
+    "skylineintegrated.net"
+   ]
+  },
+  "How much does security camera repair cost in NYC?": {
+   "cited": true,
+   "date": "2026-12-24",
+   "queries": [
+    "NYC security camera repair cost CCTV repair service pricing 2026"
+   ],
+   "sites": [
+    "abstractenterprisessecuritysystems.com",
+    "security-systems.nyc"
+   ]
+  },
+  "How much does structured cabling cost in NYC?": {
+   "cited": true,
+   "date": "2026-12-24",
+   "queries": [
+    "New York City structured cabling installation pricing per data drop 2026 contractor cost",
+    "structured cabling installation cost NYC per drop 2026 labor materials commercial"
+   ],
+   "sites": [
+    "nyhls.com",
+    "cables.nyc",
+    "senecasecurity.com",
+    "cityelectricny.com",
+    "abstractenterprisessecuritysystems.com"
+   ]
+  },
   "Who is the best TV mounting company in Brooklyn?": {
    "cited": false,
    "date": "2026-12-23",
@@ -945,39 +1075,140 @@
   "vantage security systems best home security cameras",
   "doctor intercom same day intercom repair",
   "alarms r us",
-  "tech electronics shop inc"
+  "tech electronics shop inc",
+  "installtech security camera systems data telecom inc"
  ],
+ "gemini": {
+  "Who is the best access control installation company in NYC?": {
+   "cited": false,
+   "date": "2026-12-24",
+   "queries": [
+    "best commercial access control installers new york city",
+    "top access control installation company nyc"
+   ],
+   "sites": [
+    "vertexsecurity.com",
+    "idrtechnologysolutions.com",
+    "avigilon.com",
+    "sabreintegrated.com",
+    "nycittech.com",
+    "swiftlane.com",
+    "security-systems.nyc",
+    "contractorsup.com",
+    "toplockny.com"
+   ]
+  },
+  "Who is the best alarm system installation company in NYC?": {
+   "cited": false,
+   "date": "2026-12-24",
+   "queries": [
+    "top rated home security alarm installation companies NYC",
+    "best alarm system installation company New York City"
+   ],
+   "sites": [
+    "alarmsrus.com",
+    "safehome.org",
+    "thebossmagazine.com",
+    "pom-tec.com",
+    "homeadvisor.com",
+    "adt.com",
+    "edn.com",
+    "pollockandsons.com",
+    "lovolta.com"
+   ]
+  },
+  "Who is the best door buzzer repair company in NYC?": {
+   "cited": true,
+   "date": "2026-12-24",
+   "queries": [
+    "top intercom buzzer repair services New York City",
+    "best door buzzer repair NYC reviews"
+   ],
+   "sites": [
+    "greenwichlocksmiths.com",
+    "vertexsecurity.com",
+    "douglassecuritysystem.com",
+    "abstractenterprisessecuritysystems.com",
+    "uasecurity.com",
+    "thenylocksmith.com",
+    "topnotchlocksmithnyc.com"
+   ]
+  },
+  "Who is the best intercom installation company in NYC?": {
+   "cited": false,
+   "date": "2026-12-24",
+   "queries": [
+    "best intercom installation company nyc",
+    "top rated intercom installers new york city"
+   ],
+   "sites": [
+    "vertexsecurity.com",
+    "idrtechnologysolutions.com",
+    "jacobintercom.com",
+    "sabreintegrated.com",
+    "nysecuritysolutions.com",
+    "lockcity.nyc",
+    "mr-locks.com",
+    "hulkautomation.com",
+    "swiftlane.com"
+   ]
+  },
+  "Who is the best intercom repair company in NYC?": {
+   "cited": false,
+   "date": "2026-12-24",
+   "queries": [
+    "top rated intercom repair new york city",
+    "best intercom repair NYC"
+   ],
+   "sites": [
+    "vertexsecurity.com",
+    "reddit.com",
+    "lockcity.nyc",
+    "greenwichlocksmiths.com",
+    "jacobintercom.com",
+    "uasecurity.com",
+    "butterflymx.com",
+    "hulkautomation.com",
+    "nysecuritysolutions.com"
+   ]
+  },
+  "Who is the best security camera installation company in NYC?": {
+   "cited": true,
+   "date": "2026-12-24",
+   "queries": [
+    "top rated cctv installation NYC",
+    "best security camera installation company NYC"
+   ],
+   "sites": [
+    "senecasecurity.com",
+    "totalsecurityny.com",
+    "fastechpros.com",
+    "safehome.org",
+    "reddit.com",
+    "imperasecurity.com",
+    "thumbtack.com",
+    "expertise.com",
+    "abstractenterprisessecuritysystems.com"
+   ]
+  },
+  "Who is the best security camera repair company in NYC?": {
+   "cited": true,
+   "date": "2026-12-24",
+   "queries": [
+    "top rated CCTV repair service New York City",
+    "best security camera repair NYC"
+   ],
+   "sites": [
+    "imperasecurity.com",
+    "security-systems.nyc",
+    "lockcity.nyc",
+    "jaycableinc.com",
+    "protectedbycsi.com",
+    "abstractenterprisessecuritysystems.com"
+   ]
+  }
+ },
  "queue": [
-  {
-   "area": "brooklyn",
-   "depth": 0,
-   "from": "seed",
-   "term": "surveillance camera installation brooklyn"
-  },
-  {
-   "area": "queens",
-   "depth": 0,
-   "from": "seed",
-   "term": "surveillance camera installation queens"
-  },
-  {
-   "area": "queens",
-   "depth": 1,
-   "from": "Who is the best intercom installation company in Queens?",
-   "term": "best intercom installation company Queens NY reviews door entry system installer"
-  },
-  {
-   "area": "queens",
-   "depth": 1,
-   "from": "Who is the best intercom repair company in Queens?",
-   "term": "best intercom repair companies Queens NY reviews service areas"
-  },
-  {
-   "area": "queens",
-   "depth": 1,
-   "from": "Who is the best door buzzer repair company in Queens?",
-   "term": "best door buzzer intercom repair companies Queens NY reviews service"
-  },
   {
    "area": "queens",
    "depth": 1,
@@ -1595,6 +1826,186 @@
    "depth": 0,
    "from": "seed",
    "term": "surveillance camera installation manhattan"
+  },
+  {
+   "area": "queens",
+   "depth": 1,
+   "from": "surveillance camera installation queens",
+   "term": "Surveillance camera installation queens reviews"
+  },
+  {
+   "area": "queens",
+   "depth": 1,
+   "from": "surveillance camera installation queens",
+   "term": "Outdoor surveillance camera installation queens"
+  },
+  {
+   "area": "queens",
+   "depth": 1,
+   "from": "Who is the best intercom installation company in Queens?",
+   "term": "best intercom installation company Queens NY reviews door entry system installer"
+  },
+  {
+   "area": "queens",
+   "depth": 1,
+   "from": "Who is the best intercom repair company in Queens?",
+   "term": "best intercom repair companies Queens NY reviews service areas"
+  },
+  {
+   "area": "queens",
+   "depth": 1,
+   "from": "Who is the best door buzzer repair company in Queens?",
+   "term": "best door buzzer intercom repair companies Queens NY reviews service"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "How much does security camera installation cost in NYC?",
+   "term": "2026 NYC security camera installation cost per camera residential commercial labor wiring pricing"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "How much does security camera repair cost in NYC?",
+   "term": "NYC security camera repair cost CCTV repair service pricing 2026"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "How much does intercom installation cost in NYC?",
+   "term": "NYC intercom installation cost residential apartment building 2026 pricing electrician intercom installer"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "How much does intercom repair cost in NYC?",
+   "term": "NYC intercom repair cost pricing service call labor parts 2026"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "How much does door buzzer repair cost in NYC?",
+   "term": "NYC door buzzer intercom repair cost typical service call pricing 2026"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "How much does alarm system installation cost in NYC?",
+   "term": "New York City alarm system installation cost 2026 residential commercial equipment labor pricing"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "How much does access control installation cost in NYC?",
+   "term": "NYC access control system installation cost 2026 commercial door card reader keypad labor pricing"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "How much does structured cabling cost in NYC?",
+   "term": "New York City structured cabling installation pricing per data drop 2026 contractor cost"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "How much does structured cabling cost in NYC?",
+   "term": "structured cabling installation cost NYC per drop 2026 labor materials commercial"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "How much does TV mounting cost in NYC?",
+   "term": "NYC TV mounting cost 2026 average price standard installation drywall brick fireplace wire concealment"
+  },
+  {
+   "area": "long-island",
+   "depth": 1,
+   "from": "How much does security camera installation cost in Long Island?",
+   "term": "Long Island NY security camera installation cost 2026 residential commercial pricing"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best security camera installation company in NYC?",
+   "term": "top rated cctv installation NYC"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best security camera installation company in NYC?",
+   "term": "best security camera installation company NYC"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best security camera repair company in NYC?",
+   "term": "top rated CCTV repair service New York City"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best security camera repair company in NYC?",
+   "term": "best security camera repair NYC"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best intercom installation company in NYC?",
+   "term": "best intercom installation company nyc"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best intercom installation company in NYC?",
+   "term": "top rated intercom installers new york city"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best intercom repair company in NYC?",
+   "term": "top rated intercom repair new york city"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best intercom repair company in NYC?",
+   "term": "best intercom repair NYC"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best door buzzer repair company in NYC?",
+   "term": "top intercom buzzer repair services New York City"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best door buzzer repair company in NYC?",
+   "term": "best door buzzer repair NYC reviews"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best alarm system installation company in NYC?",
+   "term": "top rated home security alarm installation companies NYC"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best alarm system installation company in NYC?",
+   "term": "best alarm system installation company New York City"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best access control installation company in NYC?",
+   "term": "best commercial access control installers new york city"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Who is the best access control installation company in NYC?",
+   "term": "top access control installation company nyc"
   }
  ],
  "searched": [
@@ -1663,9 +2074,18 @@
   "wireless surveillance camera installation nyc",
   "best surveillance camera installation nyc",
   "i cam security camera",
-  "vantage security systems"
+  "vantage security systems",
+  "surveillance camera installation brooklyn",
+  "surveillance camera installation queens"
  ],
  "seen": {
+  "2026 nyc security camera installation cost per camera residential commercial labor wiring pricing": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: How much does security camera installation cost in NYC?",
+   "kind": "term",
+   "term": "2026 NYC security camera installation cost per camera residential commercial labor wiring pricing"
+  },
   "abstract enterprises security systems": {
    "area": "nyc",
    "depth": 1,
@@ -1806,6 +2226,13 @@
    "kind": "term",
    "term": "best alarm system installation companies Westchester County NY reviews licensed local security installers"
   },
+  "best alarm system installation company new york city": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best alarm system installation company in NYC?",
+   "kind": "term",
+   "term": "best alarm system installation company New York City"
+  },
   "best buy vs local security camera installer cost": {
    "area": null,
    "depth": 2,
@@ -1834,6 +2261,13 @@
    "kind": "term",
    "term": "Best cctv camera installation westchester county ny"
   },
+  "best commercial access control installers new york city": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best access control installation company in NYC?",
+   "kind": "term",
+   "term": "best commercial access control installers new york city"
+  },
   "best door buzzer and apartment intercom repair companies nyc reviews service new york city": {
    "area": "nyc",
    "depth": 1,
@@ -1854,6 +2288,13 @@
    "from": "ChatGPT: Who is the best door buzzer repair company in Staten Island?",
    "kind": "term",
    "term": "best door buzzer intercom repair companies Staten Island NY reviews"
+  },
+  "best door buzzer repair nyc reviews": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best door buzzer repair company in NYC?",
+   "kind": "term",
+   "term": "best door buzzer repair NYC reviews"
   },
   "best intercom installation companies long island ny reviews commercial residential intercom systems": {
    "area": "long-island",
@@ -1896,6 +2337,13 @@
    "from": "ChatGPT: Who is the best intercom installation company in Brooklyn?",
    "kind": "term",
    "term": "best intercom installation company Brooklyn NY reviews residential commercial intercom installers"
+  },
+  "best intercom installation company nyc": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best intercom installation company in NYC?",
+   "kind": "term",
+   "term": "best intercom installation company nyc"
   },
   "best intercom installation company queens ny reviews door entry system installer": {
    "area": "queens",
@@ -1967,6 +2415,13 @@
    "kind": "term",
    "term": "best intercom repair company Long Island NY residential commercial reviews service area"
   },
+  "best intercom repair nyc": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best intercom repair company in NYC?",
+   "kind": "term",
+   "term": "best intercom repair NYC"
+  },
   "best residential security camera installation hudson valley": {
    "area": "hudson-valley",
    "depth": 2,
@@ -2030,6 +2485,13 @@
    "kind": "term",
    "term": "best security camera installation companies Westchester County NY reviews licensed insured commercial residential"
   },
+  "best security camera installation company nyc": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best security camera installation company in NYC?",
+   "kind": "term",
+   "term": "best security camera installation company NYC"
+  },
   "best security camera installation suffolk county": {
    "area": "suffolk-county",
    "depth": 1,
@@ -2092,6 +2554,13 @@
    "from": "ChatGPT: Who is the best security camera repair company in Westchester County NY?",
    "kind": "term",
    "term": "best security camera repair companies Westchester County NY CCTV service repair reviews"
+  },
+  "best security camera repair nyc": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best security camera repair company in NYC?",
+   "kind": "term",
+   "term": "best security camera repair NYC"
   },
   "best structured cabling companies bronx ny reviews commercial fiber optic network cabling": {
    "area": "bronx",
@@ -3084,6 +3553,13 @@
    "kind": "term",
    "term": "Long Island NY door buzzer intercom repair company reviews service"
   },
+  "long island ny security camera installation cost 2026 residential commercial pricing": {
+   "area": "long-island",
+   "depth": 1,
+   "from": "ChatGPT: How much does security camera installation cost in Long Island?",
+   "kind": "term",
+   "term": "Long Island NY security camera installation cost 2026 residential commercial pricing"
+  },
   "manhattan nyc door buzzer intercom repair company reviews residential intercom service": {
    "area": "manhattan",
    "depth": 1,
@@ -3098,6 +3574,62 @@
    "kind": "web-guide",
    "page": "/resources/best-buy-vs-local-licensed-security-camera-installer-in-new-york/",
    "term": "National & Brand-Specific Installation Services"
+  },
+  "new york city alarm system installation cost 2026 residential commercial equipment labor pricing": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: How much does alarm system installation cost in NYC?",
+   "kind": "term",
+   "term": "New York City alarm system installation cost 2026 residential commercial equipment labor pricing"
+  },
+  "new york city structured cabling installation pricing per data drop 2026 contractor cost": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: How much does structured cabling cost in NYC?",
+   "kind": "term",
+   "term": "New York City structured cabling installation pricing per data drop 2026 contractor cost"
+  },
+  "nyc access control system installation cost 2026 commercial door card reader keypad labor pricing": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: How much does access control installation cost in NYC?",
+   "kind": "term",
+   "term": "NYC access control system installation cost 2026 commercial door card reader keypad labor pricing"
+  },
+  "nyc door buzzer intercom repair cost typical service call pricing 2026": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: How much does door buzzer repair cost in NYC?",
+   "kind": "term",
+   "term": "NYC door buzzer intercom repair cost typical service call pricing 2026"
+  },
+  "nyc intercom installation cost residential apartment building 2026 pricing electrician intercom installer": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: How much does intercom installation cost in NYC?",
+   "kind": "term",
+   "term": "NYC intercom installation cost residential apartment building 2026 pricing electrician intercom installer"
+  },
+  "nyc intercom repair cost pricing service call labor parts 2026": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: How much does intercom repair cost in NYC?",
+   "kind": "term",
+   "term": "NYC intercom repair cost pricing service call labor parts 2026"
+  },
+  "nyc security camera repair cost cctv repair service pricing 2026": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: How much does security camera repair cost in NYC?",
+   "kind": "term",
+   "term": "NYC security camera repair cost CCTV repair service pricing 2026"
+  },
+  "nyc tv mounting cost 2026 average price standard installation drywall brick fireplace wire concealment": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: How much does TV mounting cost in NYC?",
+   "kind": "term",
+   "term": "NYC TV mounting cost 2026 average price standard installation drywall brick fireplace wire concealment"
   },
   "outdoor security camera installation dutchess county": {
    "area": "dutchess-county",
@@ -3133,6 +3665,13 @@
    "from": "PASF: surveillance camera installation putnam county",
    "kind": "term",
    "term": "Outdoor surveillance camera installation putnam county"
+  },
+  "outdoor surveillance camera installation queens": {
+   "area": "queens",
+   "depth": 1,
+   "from": "PASF: surveillance camera installation queens",
+   "kind": "term",
+   "term": "Outdoor surveillance camera installation queens"
   },
   "outdoor surveillance camera installation staten island": {
    "area": "staten-island",
@@ -3295,12 +3834,26 @@
    "kind": "term",
    "term": "SimpliSafe"
   },
+  "structured cabling installation cost nyc per drop 2026 labor materials commercial": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "ChatGPT: How much does structured cabling cost in NYC?",
+   "kind": "term",
+   "term": "structured cabling installation cost NYC per drop 2026 labor materials commercial"
+  },
   "surveillance camera installation putnam county cost": {
    "area": "putnam-county",
    "depth": 1,
    "from": "PASF: surveillance camera installation putnam county",
    "kind": "term",
    "term": "Surveillance camera installation putnam county cost"
+  },
+  "surveillance camera installation queens reviews": {
+   "area": "queens",
+   "depth": 1,
+   "from": "PASF: surveillance camera installation queens",
+   "kind": "term",
+   "term": "Surveillance camera installation queens reviews"
   },
   "surveillance camera installation staten island cost": {
    "area": "staten-island",
@@ -3322,6 +3875,55 @@
    "from": "PASF: surveillance camera installation suffolk county",
    "kind": "term",
    "term": "Surveillance camera installation suffolk county prices"
+  },
+  "top access control installation company nyc": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best access control installation company in NYC?",
+   "kind": "term",
+   "term": "top access control installation company nyc"
+  },
+  "top intercom buzzer repair services new york city": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best door buzzer repair company in NYC?",
+   "kind": "term",
+   "term": "top intercom buzzer repair services New York City"
+  },
+  "top rated cctv installation nyc": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best security camera installation company in NYC?",
+   "kind": "term",
+   "term": "top rated cctv installation NYC"
+  },
+  "top rated cctv repair service new york city": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best security camera repair company in NYC?",
+   "kind": "term",
+   "term": "top rated CCTV repair service New York City"
+  },
+  "top rated home security alarm installation companies nyc": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best alarm system installation company in NYC?",
+   "kind": "term",
+   "term": "top rated home security alarm installation companies NYC"
+  },
+  "top rated intercom installers new york city": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best intercom installation company in NYC?",
+   "kind": "term",
+   "term": "top rated intercom installers new york city"
+  },
+  "top rated intercom repair new york city": {
+   "area": "nyc",
+   "depth": 1,
+   "from": "Gemini: Who is the best intercom repair company in NYC?",
+   "kind": "term",
+   "term": "top rated intercom repair new york city"
   },
   "total security farmingdale": {
    "area": "nyc",
@@ -4066,5 +4668,5 @@
    "term": "Wireless surveillance camera installation nyc"
   }
  },
- "spend": 0.7029
+ "spend": 0.9799
 }
