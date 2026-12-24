@@ -4384,3 +4384,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-bronx | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-ridgewood-brooklyn-ny | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-stuyvesant-heights-brooklyn-ny | QUEUED
+2026-12-24 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-williamsburg-brooklyn-ny | QUEUED
