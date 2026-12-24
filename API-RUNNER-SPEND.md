@@ -497,3 +497,7 @@ UTC time | cost | summary
 2026-12-23T22:59Z | $1.07 | (factory) resource pages: 3 built
 2026-12-23T23:08Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-23T23:28Z | $0.51 | (factory) audit 300 pages (348/3382 pass so far), 0 queued for rebuild; Perplexity research: 3 passes ($0.05 so far); poe-camera-installation-bronx $0.06; FAIL file size 237,747 B is within 2 KB of sibling security-camera-repair-south-slope-brooklyn-ny (238,754 B) and shares 31% of its wording - clone signatu
+2026-12-24T01:44Z | $1.05 | (factory) resource pages: 3 built
+2026-12-24T01:47Z | $0.38 | (factory) best-of: 1 scripts, 0 pages
+2026-12-24T02:12Z | $0.09 | (factory) how-to guides: 2 built
+2026-12-24T02:52Z | $0.81 | (factory) audit 300 pages (348/3382 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 9 passes ($0.15 so far); poe-camera-installation-suffolk-county $0.03; elevator-access-control-installation-bronx $0.11; poe-camera-installation-nassau-county $0.04; security-camera-repair-midwood-br
