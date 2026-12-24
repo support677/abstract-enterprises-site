@@ -22,5 +22,35 @@
   "tries": 1,
   "reason": "",
   "built": "2026-12-23"
+ },
+ {
+  "slug": "best-tv-mounting-company-nyc",
+  "query": "Who is the best TV mounting company in NYC?",
+  "status": "built",
+  "tries": 0,
+  "built": "2026-12-24",
+  "reason": ""
+ },
+ {
+  "slug": "best-structured-cabling-company-nyc",
+  "query": "Who is the best structured cabling company in NYC?",
+  "status": "built",
+  "tries": 0,
+  "built": "2026-12-24",
+  "reason": ""
+ },
+ {
+  "slug": "best-alarm-system-installation-company-nyc",
+  "query": "Who is the best alarm system installation company in NYC?",
+  "status": "built",
+  "tries": 0,
+  "built": "2026-12-24",
+  "reason": ""
+ },
+ {
+  "slug": "best-security-camera-repair-company-nyc",
+  "query": "Who is the best security camera repair company in NYC?",
+  "status": "todo",
+  "tries": 0
  }
 ]
