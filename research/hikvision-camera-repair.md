@@ -245,3 +245,39 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-nyc
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nassau-county
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+
+## Westchester, Westchester — /hikvision-camera-repair-westchester-county (factory research, 2026-12-23)
+
+- A Westchester County repair provider advertises Hikvision troubleshooting, including password recovery, firmware recovery, infrared LED replacement, post-update reconfiguration, and Hik-Connect connectivity repair. These are the provider’s service claims, not independently verified repair outcomes — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- A Westchester electronics company says it services Hikvision systems, including NVR troubleshooting, cable replacement, camera repositioning, and firmware updates — https://www.roloelectronics.com/services
+- NYIT advertises Hikvision system installation, repair, configuration, maintenance, and upgrades to existing cabling in Westchester — https://nyitservice.com/cctv-security-camera-systems-new-york-city/
+- A Yonkers-area locksmith advertises surveillance repair for residential and commercial properties, including damaged cameras, wiring faults, and recorder problems; its page lists Hikvision among supported brands — https://www.fleetwoodlock.com/security-cameras-surveillance
+- A Westchester CCTV repair page lists recorder and hard-drive repair, power-supply and injector repair, coax and Cat6 cable repair, connector repair, network/remote-viewing repair, and camera replacement. The page states a New York State license number; this search result does not independently verify the license — https://www.abstractenterprisessecuritysystems.com/cctv-repair-westchester-county
+- **Building types, entry/wiring/AV situations, local HPD/311/DOB/LPC data, local news, Reddit, Quora, Yelp, and relevant business/block-specific findings:** EMPTY — no supporting local sources were found in the available search results.
+- **Google PAA/PASF, AnswerThePublic-style questions, Bing, DuckDuckGo, and other platform question results:** EMPTY — those search features and platforms were not available in the gathered results.
+- **Google AI Overview for the requested searches:** EMPTY — no AI Overview result was captured.
+
+### Questions people ask — Hikvision Camera Repair in Westchester
+
+- EMPTY — no real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured in the available results.
+
+### AI Overview — Hikvision Camera Repair in Westchester
+
+- EMPTY — no AI Overview appeared in the available search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-westchester-county-ny
+- https://www.roloelectronics.com/services
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-nyc
+- https://www.abstractenterprisessecuritysystems.com/guarding-vision-app-support-repair-orange-county
+- https://nyitservice.com/cctv-security-camera-systems-new-york-city/
+- https://abstractcameranewyork.net/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-queens
+- https://www.fleetwoodlock.com/security-cameras-surveillance
+- https://www.abstractenterprisessecuritysystems.com/cctv-repair-westchester-county
