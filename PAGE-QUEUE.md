@@ -152,7 +152,7 @@ LIVE | blink-camera-repair-rockland-county | Blink Camera Repair | Rockland | up
 LIVE | blink-camera-repair-orange-county | Blink Camera Repair | Orange | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | blink-camera-repair-putnam-county | Blink Camera Repair | Putnam | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | blink-camera-repair-dutchess-county | Blink Camera Repair | Dutchess | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-24T10:41Z factory | blink-camera-repair-ulster-county | Blink Camera Repair | Ulster | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | blink-camera-repair-ulster-county | Blink Camera Repair | Ulster | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | blink-camera-repair-sullivan-county | Blink Camera Repair | Sullivan | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | cctv-repair-manhattan | CCTV Repair | Manhattan | up /cctv-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | cctv-repair-brooklyn | CCTV Repair | Brooklyn | up /cctv-repair-nyc | (347) 934-8335 | GBP Brooklyn
