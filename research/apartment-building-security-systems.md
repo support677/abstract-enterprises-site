@@ -1753,3 +1753,39 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
 - https://www.geoarm.com/sullivan-county-new-york.html
 - https://www.bbb.org/us/ny/category/surveillance-equipment
+
+## Bronx, Bronx — /apartment-building-security-systems-bronx (factory research, 2026-12-24)
+
+- Bronx apartment-building security offerings found include lobby intercoms, key-fob or card access, cameras, and low-voltage cabling; one local provider describes integrating visitor calling, door release, and cameras as a coordinated system. — https://www.4wires.com/areas/bronx/
+- A Bronx-focused provider describes large multifamily buildings and Co-op City, Tremont, and Belmont as service contexts, with cameras and access points such as entrances, service doors, garages, roofs, laundry areas, and basements. This is a provider’s description, not independent building-stock data. — https://senecasecurity.com/security-installation-bronx/
+- Existing riser wiring may sometimes be reused for video intercom upgrades, potentially avoiding opening walls in occupied apartments; confirm feasibility on site because wiring conditions vary. — https://metropolitansecurity.us/video-intercom-apartment-buildings-bronx/
+- A provider describes apartment systems using a lobby panel, riser wiring, a cellar power supply, and either in-unit stations or phone apps. Treat this as a system example, not a universal Bronx configuration. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+- Bronx service listings also describe camera, intercom, access-control, and cabling work for mixed-use and commercial properties, including garages and storefronts. — https://www.protectoramerica.com/services/security-systems-bronx
+- HPD violations, 311 complaints, DOB permits, and LPC rules: **EMPTY** — no relevant official records or rules were verified in the available search results.
+- Bronx local news, Reddit threads, Quora questions, Yelp reviews, and block- or business-specific evidence: **EMPTY** — none were verified in the available search results.
+- Google PAA/PASF, AnswerThePublic-style results, Bing and DuckDuckGo question results, and Google AI Overview claims: **EMPTY** — these live search features were not verified in the available results.
+
+### Questions people ask — Apartment Building Security Systems in Bronx
+
+- **EMPTY** — no real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were verified.
+
+### AI Overview — Apartment Building Security Systems in Bronx
+
+- **EMPTY** — no Google AI Overview was verified for either “apartment building security systems Bronx” or “apartment building security systems cost Bronx.”
+
+Sources:
+- https://www.4wires.com/areas/bronx/
+- https://www.protectoramerica.com/services/security-systems-bronx
+- https://nycsecuritysystemspro.com/
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+- https://senecasecurity.com/security-installation-bronx/
+- https://metropolitansecurity.us/video-intercom-apartment-buildings-bronx/
+- https://nycsecuritysystemspro.com/apartment-building-security-systems-nyc/
+- https://www.connectdirectinc.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- https://senecasecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/cctv-camera-installation-bronx-ny
+- https://www.uasecurity.com/bronx-alarm-monitoring.htm
+- https://douglassecuritysystem.com/intercom-systems-bronx-ny/
+- https://www.uasecurity.com/
