@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-23 19:47 UTC)
+# Blueprint audit (2026-12-23 22:53 UTC)
 
-Checked so far: 3,382 of 3,394 service pages (sweep position 2,823).
+Checked so far: 3,382 of 3,397 service pages (sweep position 3,123).
 Pass the full blueprint check: 348. Fail: 3,034.
-Sent back to the factory for a rebuild this run: 2 (security-camera-repair-spring-creek-brooklyn-ny, security-camera-repair-starrett-city-brooklyn-ny)
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
@@ -26,7 +26,7 @@ Sent back to the factory for a rebuild this run: 2 (security-camera-repair-sprin
 - 1,464 pages: no BreadcrumbList schema
 - 1,417 pages: Service schema: no offers (Offer with the area's starting price)
 - 1,324 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
-- 1,301 pages: meta description is N chars (required N-N)
+- 1,310 pages: meta description is N chars (required N-N)
 - 979 pages: missing <meta> og:url
 - 973 pages: missing <meta> og:title
 - 734 pages: no LocalBusiness schema
