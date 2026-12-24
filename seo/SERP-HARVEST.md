@@ -2,6 +2,8 @@
 
 Searches run: 68 · terms found: 369 · queue left: 133 · DataForSEO spend: $0.98
 
+**BLOCKED: DataForSEO is out of credit - top up the balance to restart this (HTTP 402)**
+
 Silo linking: term page -> its area page (neighborhood -> borough/county -> hub).
 
 ## Google Web Guide headings (5)
