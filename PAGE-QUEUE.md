@@ -329,7 +329,7 @@ LIVE | dahua-camera-repair-bronx | Dahua Camera Repair | Bronx | up /dahua-camer
 TODO | dahua-camera-repair-staten-island | Dahua Camera Repair | Staten Island | up /dahua-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | dahua-camera-repair-nassau-county | Dahua Camera Repair | Nassau | up /dahua-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
 LIVE | dahua-camera-repair-suffolk-county | Dahua Camera Repair | Suffolk | up /dahua-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
-BUILDING 2026-12-23T23:08Z factory | dahua-camera-repair-westchester-county | Dahua Camera Repair | Westchester | up /dahua-camera-repair-hudson-valley | (914) 877-2578 | GBP Bronx
+LIVE | dahua-camera-repair-westchester-county | Dahua Camera Repair | Westchester | up /dahua-camera-repair-hudson-valley | (914) 877-2578 | GBP Bronx
 TODO | dahua-camera-repair-rockland-county | Dahua Camera Repair | Rockland | up /dahua-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | dahua-camera-repair-orange-county | Dahua Camera Repair | Orange | up /dahua-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | dahua-camera-repair-putnam-county | Dahua Camera Repair | Putnam | up /dahua-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -713,7 +713,7 @@ LIVE | security-camera-repair-starrett-city-brooklyn-ny | Security Camera Repair
 REBUILD | security-camera-repair-stuyvesant-heights-brooklyn-ny | Security Camera Repair | Stuyvesant Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-sunset-park-brooklyn-ny | Security Camera Repair | Sunset Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-vinegar-hill-brooklyn-ny | Security Camera Repair | Vinegar Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-23T23:08Z factory REBUILD | security-camera-repair-weeksville-brooklyn-ny | Security Camera Repair | Weeksville, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-weeksville-brooklyn-ny | Security Camera Repair | Weeksville, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-23T23:08Z factory REBUILD | security-camera-repair-williamsburg-brooklyn-ny | Security Camera Repair | Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-windsor-terrace-brooklyn-ny | Security Camera Repair | Windsor Terrace, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-wingate-brooklyn-ny | Security Camera Repair | Wingate, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn

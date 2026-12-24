@@ -261,3 +261,49 @@ Sources:
 ### AI Overview — Dahua Camera Repair in Hudson Valley hub
 
 - EMPTY — no Google AI Overview was visible in the search tools available for "Dahua camera repair Hudson Valley" or "Dahua NVR not working".
+
+## Westchester, Westchester — /dahua-camera-repair-westchester-county (factory research, 2026-12-23)
+
+- A Westchester County security-camera provider advertises repair and maintenance for Dahua systems, including NVR troubleshooting, cable replacement, camera repositioning, and firmware updates. The page lists Rye, White Plains, Port Chester, Scarsdale, and Harrison among its service locations — https://www.roloelectronics.com/services
+- A local repair page describes Dahua-specific work including DMSS app pairing, EZ-IP and TiOC reconfiguration, firmware troubleshooting, and ONVIF re-pairing for mixed-brand systems. These are provider claims, not independently verified service outcomes — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- A Westchester repair page says service may involve cameras, recorders, hard drives, power supplies, coax and Cat6 wiring, network paths, or remote viewing; it recommends diagnosing which component failed before repair — https://www.abstractenterprisessecuritysystems.com/cctv-repair-westchester-county
+- A provider publishes Westchester repair prices, including “from $560” for camera-body replacement using existing wiring and “from $245” for Dahua/Hikvision/Lorex app pairing. These are that provider’s listed starting prices, not a countywide price survey — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-westchester-county
+- Search results did not establish Westchester-specific building-type patterns, HPD violations, 311 complaints, DOB permits, LPC rules, local news or Reddit discussions tied to Dahua camera repair. — EMPTY
+- Search results did not establish specific Westchester businesses or blocks where Dahua camera repair is especially relevant beyond the provider’s listed service locations above. — EMPTY
+
+### Questions people ask — Dahua Camera Repair in Westchester
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — Dahua Camera Repair in Westchester
+
+- EMPTY — no AI Overview claims or cited sources were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.roloelectronics.com/services
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-hudson-valley
+- https://abstractcameranewyork.net/
+- https://www.abstractenterprisessecuritysystems.com/smart-pss-support-setup-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/warehouse-security-camera-installation-westchester-county
+- https://gradeatech.us/home-security-cameras
+- https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-nyc
+- https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/cctv-repair-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
