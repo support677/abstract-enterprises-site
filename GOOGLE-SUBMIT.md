@@ -4378,3 +4378,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-nyc | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-manhattan | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-queens | QUEUED
+2026-12-24 | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-dutchess-county | QUEUED
