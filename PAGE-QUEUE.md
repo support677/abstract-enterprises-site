@@ -6,7 +6,7 @@ LIVE | poe-camera-installation-nyc | PoE Camera Installation | NYC hub | up / | 
 BUILDING 2026-12-23T20:19Z factory | poe-camera-installation-long-island | PoE Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | poe-camera-installation-hudson-valley | PoE Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 BUILDING 2026-12-23T20:19Z factory | poe-camera-installation-manhattan | PoE Camera Installation | Manhattan | up /poe-camera-installation-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-23T20:19Z factory | poe-camera-installation-brooklyn | PoE Camera Installation | Brooklyn | up /poe-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | poe-camera-installation-brooklyn | PoE Camera Installation | Brooklyn | up /poe-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | poe-camera-installation-queens | PoE Camera Installation | Queens | up /poe-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 BUILDING 2026-12-23T20:19Z factory | poe-camera-installation-bronx | PoE Camera Installation | Bronx | up /poe-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | poe-camera-installation-staten-island | PoE Camera Installation | Staten Island | up /poe-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
