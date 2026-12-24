@@ -1,6 +1,6 @@
-# Blueprint audit (2026-12-23 22:53 UTC)
+# Blueprint audit (2026-12-24 01:38 UTC)
 
-Checked so far: 3,382 of 3,397 service pages (sweep position 3,123).
+Checked so far: 3,382 of 3,403 service pages (sweep position 20).
 Pass the full blueprint check: 348. Fail: 3,034.
 Sent back to the factory for a rebuild this run: 0
 
@@ -25,8 +25,8 @@ Sent back to the factory for a rebuild this run: 0
 - 1,468 pages: N /api/contact forms (hero + detail required)
 - 1,464 pages: no BreadcrumbList schema
 - 1,417 pages: Service schema: no offers (Offer with the area's starting price)
+- 1,334 pages: meta description is N chars (required N-N)
 - 1,324 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
-- 1,310 pages: meta description is N chars (required N-N)
 - 979 pages: missing <meta> og:url
 - 973 pages: missing <meta> og:title
 - 734 pages: no LocalBusiness schema
