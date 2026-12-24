@@ -762,8 +762,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-22"
+  "status": "skip",
+  "added": "2026-12-22",
+  "reason": "writer skipped: Research does not provide verifiable current DMSS menu labels, model-specific steps, or troubleshooting. Official source; fewer than 3 verified steps; no direct answer; verify fail: Th"
  },
  {
   "slug": "how-to-make-cameras-automatically-checked-on-the-search-screen",
@@ -771,8 +772,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-22"
+  "status": "skip",
+  "added": "2026-12-22",
+  "reason": "writer skipped: Research does not confirm that 'automatically checked on the Search screen' is a DMSS feature; the DMSS manual describes; fewer than 3 verified steps; no direct answer; verify fail: Th"
  },
  {
   "slug": "how-to-fix-cameras-that-are-not-recording",
@@ -780,8 +782,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-22"
+  "status": "built",
+  "added": "2026-12-22",
+  "built": "2026-12-24"
  },
  {
   "slug": "how-to-fix-a-camera-that-is-not-visible-or-is-duplicated-on-an-nvr-monitor",
@@ -789,8 +792,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-22"
+  "status": "skip",
+  "added": "2026-12-22",
+  "reason": "writer skipped: Research is too thin for the requested task. The official Dahua and DMSS sources support some add-camera and live-view f; fewer than 3 verified steps; verify fail: Research lacks verif"
  },
  {
   "slug": "how-to-set-up-human-detection-alerts-on-dahua-cameras",
@@ -798,8 +802,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-23"
+  "status": "built",
+  "added": "2026-12-23",
+  "built": "2026-12-24"
  },
  {
   "slug": "how-to-fix-dmss-when-the-recording-system-keeps-failing-and-cameras-are-not-reco",
