@@ -133,7 +133,7 @@ LIVE | vivint-camera-replacement-hudson-valley | Vivint Camera Replacement | Hud
 LIVE | lorex-camera-repair-hudson-valley | Lorex Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | night-owl-camera-repair-hudson-valley | Night Owl Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | dvr-nvr-repair-hudson-valley | DVR and NVR Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-BUILDING 2026-12-24T08:04Z factory REBUILD | arlo-camera-repair-hudson-valley | Arlo Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+LIVE | arlo-camera-repair-hudson-valley | Arlo Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | eufy-camera-repair-hudson-valley | eufy Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | reolink-camera-repair-hudson-valley | Reolink Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | swann-camera-repair-hudson-valley | Swann Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
