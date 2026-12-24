@@ -944,63 +944,10 @@
   "brooklyn security systems masters",
   "vantage security systems best home security cameras",
   "doctor intercom same day intercom repair",
-  "alarms r us"
+  "alarms r us",
+  "tech electronics shop inc"
  ],
  "queue": [
-  {
-   "area": "queens",
-   "depth": 1,
-   "from": "Who is the best security camera installation company in Queens?",
-   "term": "best security camera installation companies Queens NY reviews licensed insured commercial residential 2026"
-  },
-  {
-   "area": "queens",
-   "depth": 1,
-   "from": "Who is the best security camera repair company in Queens?",
-   "term": "best security camera repair companies Queens NY CCTV repair reviews services"
-  },
-  {
-   "area": "nyc",
-   "depth": 1,
-   "from": "surveillance camera installation nyc",
-   "term": "Wireless surveillance camera installation nyc"
-  },
-  {
-   "area": "nyc",
-   "depth": 1,
-   "from": "surveillance camera installation nyc",
-   "term": "Outdoor surveillance camera installation nyc"
-  },
-  {
-   "area": "nyc",
-   "depth": 1,
-   "from": "surveillance camera installation nyc",
-   "term": "Best surveillance camera installation nyc"
-  },
-  {
-   "area": "brooklyn",
-   "depth": 1,
-   "from": "surveillance camera installation nyc",
-   "term": "Security camera installation Brooklyn"
-  },
-  {
-   "area": "nyc",
-   "depth": 1,
-   "from": "surveillance camera installation nyc",
-   "term": "I cam security camera"
-  },
-  {
-   "area": "nyc",
-   "depth": 1,
-   "from": "surveillance camera installation nyc",
-   "term": "Vantage Security Systems"
-  },
-  {
-   "area": "manhattan",
-   "depth": 0,
-   "from": "seed",
-   "term": "surveillance camera installation manhattan"
-  },
   {
    "area": "brooklyn",
    "depth": 0,
@@ -1612,6 +1559,42 @@
    "depth": 1,
    "from": "Who is the best TV mounting company in Brooklyn?",
    "term": "best TV mounting companies Brooklyn NY reviews licensed insured 2026"
+  },
+  {
+   "area": "queens",
+   "depth": 1,
+   "from": "Who is the best security camera installation company in Queens?",
+   "term": "best security camera installation companies Queens NY reviews licensed insured commercial residential 2026"
+  },
+  {
+   "area": "nyc",
+   "depth": 1,
+   "from": "surveillance camera installation nyc",
+   "term": "Outdoor surveillance camera installation nyc"
+  },
+  {
+   "area": "nyc",
+   "depth": 2,
+   "from": "Best surveillance camera installation nyc",
+   "term": "Security cameras NYC"
+  },
+  {
+   "area": "nyc",
+   "depth": 2,
+   "from": "Best surveillance camera installation nyc",
+   "term": "Total security farmingdale"
+  },
+  {
+   "area": "nyc",
+   "depth": 2,
+   "from": "Best surveillance camera installation nyc",
+   "term": "Total Security NY"
+  },
+  {
+   "area": "manhattan",
+   "depth": 0,
+   "from": "seed",
+   "term": "surveillance camera installation manhattan"
   }
  ],
  "searched": [
@@ -1675,7 +1658,12 @@
   "best intercom installation company brooklyn ny reviews residential commercial intercom installers",
   "best intercom repair companies brooklyn ny reviews residential building intercom repair",
   "best alarm system installation companies brooklyn ny reviews licensed security installers",
-  "best access control installation companies brooklyn ny commercial reviews credentials"
+  "best access control installation companies brooklyn ny commercial reviews credentials",
+  "best security camera repair companies queens ny cctv repair reviews services",
+  "wireless surveillance camera installation nyc",
+  "best surveillance camera installation nyc",
+  "i cam security camera",
+  "vantage security systems"
  ],
  "seen": {
   "abstract enterprises security systems": {
@@ -2406,6 +2394,13 @@
    "kind": "answer",
    "term": "Can neighbours complain about ring doorbells?"
   },
+  "can someone access your camera without you knowing?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: I cam security camera",
+   "kind": "answer",
+   "term": "Can someone access your camera without you knowing?"
+  },
   "can someone have access to my ring camera without me knowing?": {
    "area": null,
    "depth": 2,
@@ -2499,6 +2494,13 @@
    "from": "PAA: best alarm system installation companies NYC reviews licensed security installers New York City",
    "kind": "answer",
    "term": "Do burglars avoid houses with alarms?"
+  },
+  "do cameras record if the wi fi is off?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: Vantage Security Systems",
+   "kind": "answer",
+   "term": "Do cameras record if the Wi-Fi is off?"
   },
   "do cctv cameras need servicing?": {
    "area": "nyc",
@@ -2605,6 +2607,13 @@
    "kind": "answer",
    "term": "Does Best Buy Geek Squad install security cameras?"
   },
+  "does icam365 require a subscription?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: I cam security camera",
+   "kind": "answer",
+   "term": "Does iCam365 require a subscription?"
+  },
   "essential security systems": {
    "area": "brooklyn",
    "depth": 2,
@@ -2633,6 +2642,20 @@
    "kind": "answer",
    "term": "How do I block my neighbor's camera?"
   },
+  "how do i connect my phone to my security camera?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: I cam security camera",
+   "kind": "answer",
+   "term": "How do I connect my phone to my security camera?"
+  },
+  "how do i install a security camera at home?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: I cam security camera",
+   "kind": "answer",
+   "term": "How do I install a security camera at home?"
+  },
   "how do i set up my wireless home security camera?": {
    "area": null,
    "depth": 2,
@@ -2646,6 +2669,13 @@
    "from": "PAA: security camera installation manhattan",
    "kind": "answer",
    "term": "How do I tell if my employer is monitoring me?"
+  },
+  "how do you install the camera?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: I cam security camera",
+   "kind": "answer",
+   "term": "How do you install the camera?"
   },
   "how does a wireless security camera get power?": {
    "area": null,
@@ -2689,12 +2719,26 @@
    "kind": "answer",
    "term": "How much does 24-7 surveillance cost?"
   },
+  "how much does a cctv camera cost?": {
+   "area": "queens",
+   "depth": 2,
+   "from": "PAA: best security camera repair companies Queens NY CCTV repair reviews services",
+   "kind": "answer",
+   "term": "How much does a CCTV camera cost?"
+  },
   "how much does a cctv camera installation cost?": {
    "area": "nyc",
    "depth": 1,
    "from": "PAA: cctv camera installation nyc",
    "kind": "answer",
    "term": "How much does a CCTV camera installation cost?"
+  },
+  "how much does a good cctv camera cost?": {
+   "area": "queens",
+   "depth": 2,
+   "from": "PAA: best security camera repair companies Queens NY CCTV repair reviews services",
+   "kind": "answer",
+   "term": "How much does a good CCTV camera cost?"
   },
   "how much does an adt house alarm cost?": {
    "area": "brooklyn",
@@ -2870,6 +2914,20 @@
    "from": "PAA: best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer",
    "kind": "answer",
    "term": "How to deal with spying neighbors?"
+  },
+  "how to install icam365 camera?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: I cam security camera",
+   "kind": "answer",
+   "term": "How to install icam365 camera?"
+  },
+  "how to set up a camera for beginners?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: I cam security camera",
+   "kind": "answer",
+   "term": "How to set up a camera for beginners?"
   },
   "i cam security camera": {
    "area": "nyc",
@@ -3195,6 +3253,13 @@
    "kind": "term",
    "term": "Security camera installation suffolk county prices"
   },
+  "security cameras nyc": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PASF: Best surveillance camera installation nyc",
+   "kind": "term",
+   "term": "Security cameras NYC"
+  },
   "security icam": {
    "area": "brooklyn",
    "depth": 2,
@@ -3215,6 +3280,13 @@
    "from": "PAA: security camera installation queens",
    "kind": "answer",
    "term": "Should I get a 2K or 4K outdoor security camera?"
+  },
+  "should you leave your wi fi on all the time?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: Vantage Security Systems",
+   "kind": "answer",
+   "term": "Should you leave your Wi-Fi on all the time?"
   },
   "simplisafe": {
    "area": "westchester-county",
@@ -3251,6 +3323,20 @@
    "kind": "term",
    "term": "Surveillance camera installation suffolk county prices"
   },
+  "total security farmingdale": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PASF: Best surveillance camera installation nyc",
+   "kind": "term",
+   "term": "Total security farmingdale"
+  },
+  "total security ny": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PASF: Best surveillance camera installation nyc",
+   "kind": "term",
+   "term": "Total Security NY"
+  },
   "vantage security systems": {
    "area": "nyc",
    "depth": 1,
@@ -3285,6 +3371,13 @@
    "from": "PAA: how to install wireless security cameras",
    "kind": "answer",
    "term": "What are people replacing Ring cameras with?"
+  },
+  "what are some home security systems that include cameras?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: Vantage Security Systems",
+   "kind": "answer",
+   "term": "What are some home security systems that include cameras?"
   },
   "what are the 3 best camera brands?": {
    "area": "brooklyn",
@@ -3363,6 +3456,13 @@
    "kind": "answer",
    "term": "What are the drawbacks of using PoE?"
   },
+  "what are the four types of cctv cameras?": {
+   "area": "queens",
+   "depth": 2,
+   "from": "PAA: best security camera repair companies Queens NY CCTV repair reviews services",
+   "kind": "answer",
+   "term": "What are the four types of CCTV cameras?"
+  },
   "what are the legal restrictions on video surveillance in new york city?": {
    "area": "nyc",
    "depth": 1,
@@ -3426,6 +3526,13 @@
    "kind": "answer",
    "term": "What are the top intercom companies?"
   },
+  "what brand of cctv is the best?": {
+   "area": "queens",
+   "depth": 2,
+   "from": "PAA: best security camera repair companies Queens NY CCTV repair reviews services",
+   "kind": "answer",
+   "term": "What brand of CCTV is the best?"
+  },
   "what do police recommend for home security?": {
    "area": "dutchess-county",
    "depth": 1,
@@ -3453,6 +3560,13 @@
    "from": "PAA: surveillance camera installation nyc",
    "kind": "answer",
    "term": "What is considered illegal surveillance in New York?"
+  },
+  "what is needed to install a camera?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: I cam security camera",
+   "kind": "answer",
+   "term": "What is needed to install a camera?"
   },
   "what is the average cost of a home security system installation?": {
    "area": "brooklyn",
@@ -3517,6 +3631,13 @@
    "kind": "answer",
    "term": "What is the best camera security system for businesses?"
   },
+  "what is the best cctv security system for home use?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: Vantage Security Systems",
+   "kind": "answer",
+   "term": "What is the best CCTV security system for home use?"
+  },
   "what is the best home security system in 2026?": {
    "area": "nyc",
    "depth": 2,
@@ -3573,6 +3694,20 @@
    "kind": "answer",
    "term": "What is the cheapest home surveillance system?"
   },
+  "what is the common problem of a cctv camera?": {
+   "area": "queens",
+   "depth": 2,
+   "from": "PAA: best security camera repair companies Queens NY CCTV repair reviews services",
+   "kind": "answer",
+   "term": "What is the common problem of a CCTV camera?"
+  },
+  "what is the cost of fixing a cctv camera?": {
+   "area": "queens",
+   "depth": 2,
+   "from": "PAA: best security camera repair companies Queens NY CCTV repair reviews services",
+   "kind": "answer",
+   "term": "What is the cost of fixing a CCTV camera?"
+  },
   "what is the disadvantage of a poe camera?": {
    "area": null,
    "depth": 2,
@@ -3586,6 +3721,13 @@
    "from": "PAA: Outdoor security camera installation putnam county",
    "kind": "answer",
    "term": "What is the easiest home security camera system to install?"
+  },
+  "what is the lifespan of a cctv camera?": {
+   "area": "queens",
+   "depth": 2,
+   "from": "PAA: best security camera repair companies Queens NY CCTV repair reviews services",
+   "kind": "answer",
+   "term": "What is the lifespan of a CCTV camera?"
   },
   "what is the typical cost of installing an intercom system?": {
    "area": "nyc",
@@ -3755,6 +3897,13 @@
    "kind": "answer",
    "term": "Which company offers the best home security cameras?"
   },
+  "which company offers the best surveillance camera systems?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: Best surveillance camera installation nyc",
+   "kind": "answer",
+   "term": "Which company offers the best surveillance camera systems?"
+  },
   "which company wall mount is best?": {
    "area": "nyc",
    "depth": 2,
@@ -3782,6 +3931,13 @@
    "from": "PAA: Residential security camera installation dutchess county",
    "kind": "answer",
    "term": "Which security camera system has the best resolution?"
+  },
+  "who are some major manufacturers of security cameras?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: Vantage Security Systems",
+   "kind": "answer",
+   "term": "Who are some major manufacturers of security cameras?"
   },
   "who can install an intercom system?": {
    "area": "nyc",
@@ -3824,6 +3980,13 @@
    "from": "PAA: best access control installation companies Brooklyn NY commercial reviews credentials",
    "kind": "answer",
    "term": "Who is the biggest Security company in the USA?"
+  },
+  "who is vantage?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: Vantage Security Systems",
+   "kind": "answer",
+   "term": "Who is Vantage?"
   },
   "who would fix an intercom?": {
    "area": "nyc",
@@ -3903,5 +4066,5 @@
    "term": "Wireless surveillance camera installation nyc"
   }
  },
- "spend": 0.6714
+ "spend": 0.7029
 }

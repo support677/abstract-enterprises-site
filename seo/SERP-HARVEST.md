@@ -1,6 +1,6 @@
 # SERP harvest - every term Google shows, its own page
 
-Searches run: 61 · terms found: 317 · queue left: 111 · DataForSEO spend: $0.67
+Searches run: 66 · terms found: 342 · queue left: 108 · DataForSEO spend: $0.70
 
 Silo linking: term page -> its area page (neighborhood -> borough/county -> hub).
 
@@ -14,7 +14,7 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | Installation Costs & Pricing Estimates | - | 1 | Web Guide: security camera installation |
 | National & Brand-Specific Installation Services | - | 1 | Web Guide: security camera installation |
 
-## Answer pages (PAA questions) (188)
+## Answer pages (PAA questions) (210)
 
 | term | area | depth | found on |
 |---|---|---|---|
@@ -87,13 +87,19 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | Can my neighbor put a doorbell camera facing my backyard? | nyc | 1 | PAA: surveillance camera installation nyc |
 | Can my neighbor record me on my property? | nyc | 1 | PAA: security camera installation nyc |
 | Can my neighbor take pictures of me in my backyard? | nyc | 1 | PAA: security camera installation nyc |
+| Can someone access your camera without you knowing? | nyc | 2 | PAA: I cam security camera |
 | Do CCTV cameras need servicing? | nyc | 2 | PAA: best security camera repair companies NYC CCTV repair service reviews |
 | Do I need a license to install CCTV? | nyc | 1 | PAA: cctv camera installation nyc |
 | Do I need a license to install security cameras in New York? | nyc | 1 | PAA: security camera installation nyc |
 | Do burglars avoid houses with alarms? | nyc | 2 | PAA: best alarm system installation companies NYC reviews licensed security installers New York City |
+| Do cameras record if the Wi-Fi is off? | nyc | 2 | PAA: Vantage Security Systems |
 | Do people still put intercoms in houses? | nyc | 2 | PAA: best intercom installation companies NYC residential commercial reviews access control |
+| Does iCam365 require a subscription? | nyc | 2 | PAA: I cam security camera |
 | How can I fix my intercom? | nyc | 2 | PAA: best intercom repair companies NYC New York City residential commercial reviews |
 | How can you tell if someone is secretly recording you? | nyc | 1 | PAA: security camera installation nyc |
+| How do I connect my phone to my security camera? | nyc | 2 | PAA: I cam security camera |
+| How do I install a security camera at home? | nyc | 2 | PAA: I cam security camera |
+| How do you install the camera? | nyc | 2 | PAA: I cam security camera |
 | How many years does a digital camera last? | nyc | 2 | PAA: best security camera repair companies NYC CCTV repair service reviews |
 | How much does a CCTV camera installation cost? | nyc | 1 | PAA: cctv camera installation nyc |
 | How much does it cost to get CCTV cameras installed? | nyc | 1 | PAA: cctv camera installation nyc |
@@ -108,12 +114,16 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | How much should it cost to install security cameras? | nyc | 1 | PAA: security camera installation nyc |
 | How much should it cost to pay someone to mount a TV? | nyc | 2 | PAA: best TV mounting companies in New York City NYC reviews licensed insured 2026 |
 | How much would it cost to have security cameras installed? | nyc | 1 | PAA: security camera installation nyc |
+| How to install icam365 camera? | nyc | 2 | PAA: I cam security camera |
+| How to set up a camera for beginners? | nyc | 2 | PAA: I cam security camera |
 | Is it legal for my neighbor to have a camera pointed at my backyard? | nyc | 1 | PAA: surveillance camera installation nyc |
 | Is it legal for my neighbor's security camera to be pointing at my garden? | nyc | 1 | PAA: surveillance camera installation nyc |
 | Is it possible to repair a CCTV camera? | nyc | 2 | PAA: best security camera repair companies NYC CCTV repair service reviews |
 | Is it worth repairing a digital camera? | nyc | 2 | PAA: best security camera repair companies NYC CCTV repair service reviews |
 | Is saying "I will sue you" a threat? | nyc | 1 | PAA: security camera installation nyc |
+| Should you leave your Wi-Fi on all the time? | nyc | 2 | PAA: Vantage Security Systems |
 | What alarm company is better than ADT? | nyc | 2 | PAA: best alarm system installation companies NYC reviews licensed security installers New York City |
+| What are some home security systems that include cameras? | nyc | 2 | PAA: Vantage Security Systems |
 | What are the best TV wall mounts according to reviews? | nyc | 2 | PAA: best TV mounting companies in New York City NYC reviews licensed insured 2026 |
 | What are the best access control systems for commercial doors? | nyc | 2 | PAA: best intercom installation companies NYC residential commercial reviews access control |
 | What are the best home security systems according to reviews? | nyc | 2 | PAA: best alarm system installation companies NYC reviews licensed security installers New York City |
@@ -121,6 +131,8 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | What are the legal restrictions on video surveillance in New York City? | nyc | 1 | PAA: cctv camera installation nyc |
 | What are the top five security systems? | nyc | 2 | PAA: best alarm system installation companies NYC reviews licensed security installers New York City |
 | What is considered illegal surveillance in New York? | nyc | 1 | PAA: surveillance camera installation nyc |
+| What is needed to install a camera? | nyc | 2 | PAA: I cam security camera |
+| What is the best CCTV security system for home use? | nyc | 2 | PAA: Vantage Security Systems |
 | What is the best TV wall mount in 2026? | nyc | 2 | PAA: best TV mounting companies in New York City NYC reviews licensed insured 2026 |
 | What is the best home security system in 2026? | nyc | 2 | PAA: best alarm system installation companies NYC reviews licensed security installers New York City |
 | What is the best residential intercom system? | nyc | 2 | PAA: best intercom installation companies NYC residential commercial reviews access control |
@@ -132,9 +144,12 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | Which brand of house alarm system is best for my home? | nyc | 2 | PAA: best alarm system installation companies NYC reviews licensed security installers New York City |
 | Which company is considered the best for intercom systems? | nyc | 2 | PAA: best intercom installation companies NYC residential commercial reviews access control |
 | Which company is the best for CCTV cameras? | nyc | 2 | PAA: best security camera repair companies NYC CCTV repair service reviews |
+| Which company offers the best surveillance camera systems? | nyc | 2 | PAA: Best surveillance camera installation nyc |
 | Which company wall mount is best? | nyc | 2 | PAA: best TV mounting companies in New York City NYC reviews licensed insured 2026 |
 | Which is the best intercom system? | nyc | 2 | PAA: best intercom installation companies NYC residential commercial reviews access control |
+| Who are some major manufacturers of security cameras? | nyc | 2 | PAA: Vantage Security Systems |
 | Who can install an intercom system? | nyc | 2 | PAA: best intercom installation companies NYC residential commercial reviews access control |
+| Who is Vantage? | nyc | 2 | PAA: Vantage Security Systems |
 | Who is the best alarm system company? | nyc | 2 | PAA: best alarm system installation companies NYC reviews licensed security installers New York City |
 | Who is the best security camera company? | nyc | 2 | PAA: best security camera repair companies NYC CCTV repair service reviews |
 | Who would fix an intercom? | nyc | 2 | PAA: best intercom repair companies NYC New York City residential commercial reviews |
@@ -146,9 +161,16 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | What is the easiest home security camera system to install? | putnam-county | 2 | PAA: Outdoor security camera installation putnam county |
 | Do I hire a handyman to install my security cameras? | queens | 1 | PAA: security camera installation queens |
 | How much does Geek Squad charge to install security cameras? | queens | 1 | PAA: security camera installation queens |
+| How much does a CCTV camera cost? | queens | 2 | PAA: best security camera repair companies Queens NY CCTV repair reviews services |
+| How much does a good CCTV camera cost? | queens | 2 | PAA: best security camera repair companies Queens NY CCTV repair reviews services |
 | Is it better to have wired or wireless security cameras? | queens | 1 | PAA: security camera installation queens |
 | Should I get a 2K or 4K outdoor security camera? | queens | 1 | PAA: security camera installation queens |
 | What are the downsides of wireless security cameras? | queens | 1 | PAA: security camera installation queens |
+| What are the four types of CCTV cameras? | queens | 2 | PAA: best security camera repair companies Queens NY CCTV repair reviews services |
+| What brand of CCTV is the best? | queens | 2 | PAA: best security camera repair companies Queens NY CCTV repair reviews services |
+| What is the common problem of a CCTV camera? | queens | 2 | PAA: best security camera repair companies Queens NY CCTV repair reviews services |
+| What is the cost of fixing a CCTV camera? | queens | 2 | PAA: best security camera repair companies Queens NY CCTV repair reviews services |
+| What is the lifespan of a CCTV camera? | queens | 2 | PAA: best security camera repair companies Queens NY CCTV repair reviews services |
 | Which security camera is least likely to be hacked? | queens | 1 | PAA: security camera installation queens |
 | How much does it cost to have a security company install cameras? | rockland-county | 1 | PAA: security camera installation rockland county |
 | Is Blink or ring better? | rockland-county | 1 | PAA: security camera installation rockland county |
@@ -207,7 +229,7 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | Why are people getting rid of ring doorbells? | - | 2 | PAA: best buy vs local security camera installer |
 | Why is everyone getting rid of ring cameras? | - | 2 | PAA: how to install wireless security cameras |
 
-## Term pages (PASF / related searches) (119)
+## Term pages (PASF / related searches) (122)
 
 | term | area | depth | found on |
 |---|---|---|---|
@@ -269,6 +291,9 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | Best surveillance camera installation nyc | nyc | 1 | PASF: surveillance camera installation nyc |
 | I cam security camera | nyc | 1 | PASF: surveillance camera installation nyc |
 | Outdoor surveillance camera installation nyc | nyc | 1 | PASF: surveillance camera installation nyc |
+| Security cameras NYC | nyc | 2 | PASF: Best surveillance camera installation nyc |
+| Total Security NY | nyc | 2 | PASF: Best surveillance camera installation nyc |
+| Total security farmingdale | nyc | 2 | PASF: Best surveillance camera installation nyc |
 | Vantage Security Systems | nyc | 1 | PASF: surveillance camera installation nyc |
 | Wireless surveillance camera installation nyc | nyc | 1 | PASF: surveillance camera installation nyc |
 | best TV mounting companies in New York City NYC reviews licensed insured 2026 | nyc | 1 | ChatGPT: Who is the best TV mounting company in NYC? |
@@ -430,4 +455,4 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 
 ## Competitors seen
 
-4wires communications, access control nyc, alarms r us, all action alarm, apb security systems inc, bob s security systems inc, brooklyn intercom security systems pros, brooklyn security systems masters, catskill security systems, cctv solomon s security solutions, city smart systems, computer settings inc electronics repair center and security cameras installers, country home security services inc, cyber technologies, doctor intercom same day intercom repair, douglas security system, downtown door repair security intercoms, doyle security systems, dv comm systems cabling nyc, eddies security systems, elite security group, ez security ny, greensite security systems, intercoms access control security systems alarm installation lock and tech usa, jp security llc, knight security systems, linkedup security, long island security systems, maximum cabling, mounting nyc, new tech cabling, new york empire intercom security systems, no fear security, ny highline integrated security systems, ny security camera installers, nyc intercom security solutions, nyc tv guy, protech surveillance, rockland orange security cameras and low voltage installers, safe sound ny, securetech systems, security camera installation bilco electric and datacom, security camera ny, security hawk llc, security icam security camera installations, simon security systems, staten island camera intercom pro, suffolk security systems, total security integrated systems security camera installations, tvmounting nyc tv mounting service in nyc, vantage security systems best home security cameras, vector security poughkeepsie ny, vivint, westchester security systems, yda security systems nyc
+4wires communications, access control nyc, alarms r us, all action alarm, apb security systems inc, bob s security systems inc, brooklyn intercom security systems pros, brooklyn security systems masters, catskill security systems, cctv solomon s security solutions, city smart systems, computer settings inc electronics repair center and security cameras installers, country home security services inc, cyber technologies, doctor intercom same day intercom repair, douglas security system, downtown door repair security intercoms, doyle security systems, dv comm systems cabling nyc, eddies security systems, elite security group, ez security ny, greensite security systems, intercoms access control security systems alarm installation lock and tech usa, jp security llc, knight security systems, linkedup security, long island security systems, maximum cabling, mounting nyc, new tech cabling, new york empire intercom security systems, no fear security, ny highline integrated security systems, ny security camera installers, nyc intercom security solutions, nyc tv guy, protech surveillance, rockland orange security cameras and low voltage installers, safe sound ny, securetech systems, security camera installation bilco electric and datacom, security camera ny, security hawk llc, security icam security camera installations, simon security systems, staten island camera intercom pro, suffolk security systems, tech electronics shop inc, total security integrated systems security camera installations, tvmounting nyc tv mounting service in nyc, vantage security systems best home security cameras, vector security poughkeepsie ny, vivint, westchester security systems, yda security systems nyc
