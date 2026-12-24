@@ -15,7 +15,7 @@ LIVE | poe-camera-installation-suffolk-county | PoE Camera Installation | Suffol
 LIVE | poe-camera-installation-westchester-county | PoE Camera Installation | Westchester | up /poe-camera-installation-hudson-valley | (914) 877-2578 | GBP Bronx
 LIVE | poe-camera-installation-rockland-county | PoE Camera Installation | Rockland | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | poe-camera-installation-orange-county | PoE Camera Installation | Orange | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-24T05:17Z factory | poe-camera-installation-putnam-county | PoE Camera Installation | Putnam | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | poe-camera-installation-putnam-county | PoE Camera Installation | Putnam | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-24T05:17Z factory | poe-camera-installation-dutchess-county | PoE Camera Installation | Dutchess | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-24T05:17Z factory | poe-camera-installation-ulster-county | PoE Camera Installation | Ulster | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-24T05:17Z factory | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
