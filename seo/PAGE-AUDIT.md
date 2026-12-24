@@ -1,16 +1,16 @@
-# Blueprint audit (2026-12-24 14:06 UTC)
+# Blueprint audit (2026-12-24 16:45 UTC)
 
-Checked so far: 3,393 of 3,417 service pages (sweep position 1,220).
-Pass the full blueprint check: 354. Fail: 3,039.
-Sent back to the factory for a rebuild this run: 1 (elevator-access-control-installation-bronx)
+Checked so far: 3,393 of 3,418 service pages (sweep position 1,520).
+Pass the full blueprint check: 341. Fail: 3,052.
+Sent back to the factory for a rebuild this run: 14 (fire-alarm-installation-prospect-lefferts-gardens-brooklyn-ny, fire-alarm-installation-prospect-park-south-brooklyn-ny, fire-alarm-installation-ridgewood-brooklyn-ny, fire-alarm-installation-schuylerville-bronx-ny, fire-alarm-installation-sea-gate-brooklyn-ny, fire-alarm-installation-silver-beach-bronx-ny, fire-alarm-installation-soundview-bronx-ny, fire-alarm-installation-south-slope-brooklyn-ny, fire-alarm-installation-south-williamsburg-brooklyn-ny, fire-alarm-installation-spuyten-duyvil-bronx-ny...)
 
 ## Most common failures
 
-- 2,881 pages: missing <meta> twitter:image
-- 2,879 pages: no visible X date
-- 2,813 pages: missing <meta> twitter:description
-- 2,813 pages: missing <meta> twitter:title
-- 2,797 pages: missing <meta> twitter:card
+- 2,880 pages: missing <meta> twitter:image
+- 2,878 pages: no visible X date
+- 2,812 pages: missing <meta> twitter:description
+- 2,812 pages: missing <meta> twitter:title
+- 2,796 pages: missing <meta> twitter:card
 - 2,508 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
 - 2,502 pages: schema AggregateRating is not ratingValue N / reviewCount N
 - 2,492 pages: rating N / N not shown in visible text
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 1 (elevator-access-control-inst
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,672) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,673) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
