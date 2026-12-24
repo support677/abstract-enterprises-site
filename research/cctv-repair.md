@@ -452,3 +452,39 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
 - https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nyc
+
+## Nassau, Nassau — /cctv-repair-nassau-county (factory research, 2026-12-24)
+
+- Search results identify **Nassau County, New York**, not a municipality named Nassau. Local service pages advertise CCTV and security-camera repair across the county, including camera, DVR/NVR, wiring, power, storage, and remote-viewing troubleshooting. https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nassau-county
+- A Long Island repair provider describes diagnosing whether the fault is in the camera, cable, power, recorder, or network before recommending work. https://www.abstractenterprisessecuritysystems.com/cctv-repair-long-island
+- A local provider lists lens replacement, infrared LED replacement, cable splicing, BNC retermination, weatherproof resealing, and PoE-port repair as repair tasks. These are provider claims, not independently verified service outcomes. https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nassau-county
+- Search results show providers advertising service for residential and commercial systems, including systems installed by other companies. https://www.callthecameraguy.com/
+- A provider advertises CCTV repair, upgrades, and modernization for businesses across Nassau and Suffolk counties. https://protectedbycsi.com/cctv-repair-upgrade-promo/
+- Search results did not establish Nassau-specific building types, entry/wiring/AV conditions, HPD violations, 311 complaints, DOB permits, LPC rules, local news, or block-level demand relevant to CCTV repair. **EMPTY**.
+- Search results did not surface independently verifiable local Reddit threads, Quora questions, Yelp reviews, or Google/Bing/DuckDuckGo question panels for the requested query. **EMPTY**.
+- A search result advertises a Nassau County repair-price range of $150–$2,500, but the result does not provide independently verifiable pricing evidence. https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nassau-county
+
+### Questions people ask — CCTV Repair in Nassau
+
+- **EMPTY** — no real Google People Also Ask, People Also Search For, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were available in the gathered results.
+
+### AI Overview — CCTV Repair in Nassau
+
+- **EMPTY** — no Google AI Overview result or its cited sources were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/cctv-repair-long-island
+- https://www.callthecameraguy.com/
+- https://avmsecuritysystems.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nassau-county-ny
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-nassau-county
+- https://protectedbycsi.com/cctv-repair-upgrade-promo/
+- https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nassau-county
+- https://www.uasecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/
+- https://770doorswindows.com/access-control/security-camera-installation-massapequa-nassau-county/
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-long-island
+- https://www.uasecurity.com/areas.htm
