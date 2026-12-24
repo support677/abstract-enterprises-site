@@ -145,7 +145,7 @@ LIVE | blink-camera-repair-brooklyn | Blink Camera Repair | Brooklyn | up /blink
 LIVE | blink-camera-repair-queens | Blink Camera Repair | Queens | up /blink-camera-repair-nyc | (347) 434-6392 | GBP Bronx
 LIVE | blink-camera-repair-bronx | Blink Camera Repair | Bronx | up /blink-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 LIVE | blink-camera-repair-staten-island | Blink Camera Repair | Staten Island | up /blink-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-24T08:04Z factory | blink-camera-repair-nassau-county | Blink Camera Repair | Nassau | up /blink-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
+LIVE | blink-camera-repair-nassau-county | Blink Camera Repair | Nassau | up /blink-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
 LIVE | blink-camera-repair-suffolk-county | Blink Camera Repair | Suffolk | up /blink-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | blink-camera-repair-westchester-county | Blink Camera Repair | Westchester | up /blink-camera-repair-hudson-valley | (914) 877-2578 | GBP Bronx
 LIVE | blink-camera-repair-rockland-county | Blink Camera Repair | Rockland | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx

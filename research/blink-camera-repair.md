@@ -538,3 +538,37 @@ Sources:
 - https://www.orangetown.com/groups/department/building/
 - https://abstractcameranewyork.net/cctv-camera-installation-hudson-valley
 - https://search.211newyork.org/search/00e2708c-4b8a-5ac1-ad1e-59d3e25dacd6
+
+## Putnam, Putnam — /blink-camera-repair-putnam-county (factory research, 2026-12-24)
+
+- A Hudson Valley service page says Blink camera repair is offered in Putnam County and starts at **$275 for the first hour on site**; further work is quoted after the fault is identified. This is a provider’s advertised price, not an independently verified local market rate — https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-hudson-valley
+- A separate Putnam County security-camera repair page lists a **$220 service call** and repair ranges for conventional camera systems. It does not establish Blink-specific pricing, so it should not be presented as a Blink repair quote — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-putnam-county
+- A Putnam County camera-installation page says the provider offers security-camera repair and DVR/NVR troubleshooting in the county; it does not provide Blink-specific repair details — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-putnam-county-ny
+- **Building types, entry/wiring/AV situations; HPD violations, 311 complaints, DOB permits, LPC rules; local news, Reddit, businesses and blocks:** EMPTY — no supporting local evidence was returned in the available search results.
+- **Google PAA/PASF, AnswerThePublic-style questions, Bing, DuckDuckGo, Quora, Yelp, and other platform results:** EMPTY — the available results do not show those question panels, threads, or reviews.
+- **Google AI Overview for “blink camera repair Putnam” and “blink camera repair cost Putnam”:** EMPTY — no AI Overview text or cited sources were returned.
+
+### Questions people ask — Blink Camera Repair in Putnam
+
+EMPTY — no real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were present in the available search results.
+
+### AI Overview — Blink Camera Repair in Putnam
+
+EMPTY — no AI Overview appeared in the available search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-putnam-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-westchester-county
+- https://abstractcameranewyork.net/cctv-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-putnam-county
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-orange-county
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-queens
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-putnam-county
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-rockland-county
+- https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-putnam-county-ny
