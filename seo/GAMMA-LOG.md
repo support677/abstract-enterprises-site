@@ -787,3 +787,4 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-23 | Intercom Repair Orange County | https://gamma.app/docs/shersj3iidnfvsz (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
 2026-12-23 | Ring vs Arlo | https://gamma.app/docs/4pohcwwi0hwe7q7 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ring-vs-arlo
 2026-12-23 | CCTV Installation Queens | https://gamma.app/docs/atrsv13yql77rmo (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-queens
+2026-12-23 | CCTV Installation Bronx | https://gamma.app/docs/parh15vfn88ox13 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx
