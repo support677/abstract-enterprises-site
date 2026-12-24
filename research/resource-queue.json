@@ -917,7 +917,7 @@
   "linkers": [],
   "status": "ready",
   "added": "2026-12-23",
-  "tries": 0,
+  "tries": 1,
   "v": 4,
   "source": "google-web-guide",
   "title": "How to Install a Wired PoE Camera System in NYC (2026 Guide)",
@@ -984,12 +984,12 @@
   "keywords": "keywords/support/diy-vs-professional-security-camera-installation-cost-in-new-york.md",
   "brief": "Side-by-side: what DIY costs (equipment, tools, time) vs what hiring a pro costs on the market, what each is good for, and New York licensing facts. Fair to DIY: say plainly when it makes sense (one or two wireless cameras, renters). Market figures need a source; never state our own prices. Each stat keeps its source. No more than 8 stats.",
   "linkers": [],
-  "status": "ready",
+  "status": "built",
   "added": "2026-12-23",
   "tries": 0,
   "v": 4,
   "source": "google-web-guide",
-  "title": "DIY vs Professional Security Camera Installation Cost in NY 2026",
+  "title": "DIY vs professional security camera installation: NY cost 2026",
   "hub_name": "security camera installation",
   "video_tag": "NEW YORK COSTS",
   "photos": [
@@ -998,7 +998,7 @@
    "images/poe-camera-installation/poe-camera-installation-cable-runs-over-camera-monitor.webp"
   ],
   "guide": true,
-  "redo": true
+  "built": "2026-12-23"
  },
  {
   "kind": "support",
@@ -1009,7 +1009,7 @@
   "keywords": "keywords/support/best-buy-vs-local-licensed-security-camera-installer-in-new-york.md",
   "brief": "Compare the INSTALLATION SERVICE only (what is included, wiring, building types, business work, licensing, who shows up, follow-up). Never compare equipment prices with Best Buy or any store. Every statement about Best Buy, Geek Squad, HelloTech or OnTech must come from their own published pages with the date, neutral wording, no insults, no guesses; if their page does not say, write that it does not say. State once that we are not affiliated with them. Say honestly when a retail installer is the better fit (one wireless camera or doorbell). If a store's page could not be read, say so instead of filling in.",
   "linkers": [],
-  "status": "ready",
+  "status": "built",
   "added": "2026-12-23",
   "tries": 0,
   "v": 4,
@@ -1052,7 +1052,9 @@
    "images/poe-camera-installation/poe-camera-installation-yellow-canopy-turret-camera.webp",
    "images/poe-camera-installation/poe-camera-installation-rack-cable-bundles-at-recorder.webp"
   ],
-  "guide": true
+  "guide": true,
+  "built": "2026-12-23",
+  "title": "Best Buy vs a Local Licensed Security Camera Installer in NY"
  },
  {
   "kind": "support",
@@ -1065,7 +1067,7 @@
   "linkers": [],
   "status": "ready",
   "added": "2026-12-23",
-  "tries": 0,
+  "tries": 1,
   "v": 4,
   "source": "google-web-guide",
   "asks": [
@@ -1131,7 +1133,7 @@
   "linkers": [],
   "status": "ready",
   "added": "2026-12-23",
-  "tries": 0,
+  "tries": 1,
   "v": 4,
   "source": "google-web-guide",
   "asks": [
@@ -1190,7 +1192,7 @@
   "linkers": [],
   "status": "ready",
   "added": "2026-12-23",
-  "tries": 0,
+  "tries": 1,
   "v": 4,
   "source": "google-web-guide",
   "asks": [
@@ -1235,5 +1237,38 @@
    "images/school-security-camera-installation/school-security-camera-installation-long-island-black-plate-reading-bullet-camera-product-photo.webp"
   ],
   "guide": true
+ },
+ {
+  "topic": "Amazons ring takes heat for considering facial recognition for its video doorbells",
+  "slug": "amazons-ring-takes-heat-for-considering-facial-recognition-for-its-video-doorbel",
+  "dead": "https://www.cnet.com/news/amazons-ring-takes-heat-for-considering-facial-recognition-for-its-video-doorbells/",
+  "service": "doorbell-camera-installation",
+  "img": "doorbell",
+  "linkers": [
+   "https://img1.wsimg.com/blobby/go/c5848136-2777-4f85-875a-9db631cc8e92/Amazon's%20neighborhood%20watch%20app%20raises-4166d4d.pdf",
+   "https://www.vice.com/en/article/amazon-home-surveillance-company-ring-law-enforcement-advertisements/",
+   "https://www.axios.com/2019/05/03/amazons-neighborhood-watch-app-raises-discrimination-privacy-fears",
+   "https://cincodias.elpais.com/smartlife/2018/12/18/gadgets/1545134213_604912.html"
+  ],
+  "status": "todo",
+  "added": "2026-12-23",
+  "v": 4,
+  "tries": 0
+ },
+ {
+  "topic": "How to fix a doorbell",
+  "slug": "how-to-fix-a-doorbell",
+  "dead": "https://www.familyhandyman.com/project/how-to-fix-a-doorbell/",
+  "service": "doorbell-camera-installation",
+  "img": "doorbell",
+  "linkers": [
+   "https://www.numberanalytics.com/blog/ultimate-doorbell-repair-guide",
+   "https://bojackgo.bscs.org/depressed-doorbell.html",
+   "https://stream.cadenanoticias.com/article/depressed-doorbell"
+  ],
+  "status": "todo",
+  "added": "2026-12-23",
+  "v": 4,
+  "tries": 0
  }
 ]
