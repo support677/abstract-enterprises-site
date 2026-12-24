@@ -18,9 +18,9 @@ LIVE | poe-camera-installation-orange-county | PoE Camera Installation | Orange 
 LIVE | poe-camera-installation-putnam-county | PoE Camera Installation | Putnam | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | poe-camera-installation-dutchess-county | PoE Camera Installation | Dutchess | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | poe-camera-installation-ulster-county | PoE Camera Installation | Ulster | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+BUILDING 2026-12-24T10:41Z factory | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+BUILDING 2026-12-24T10:41Z factory | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+BUILDING 2026-12-24T10:41Z factory | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | video-surveillance-installation-manhattan | Video Surveillance Installation | Manhattan | up /video-surveillance-installation-nyc | (929) 560-0737 | GBP Bronx
 TODO | video-surveillance-installation-brooklyn | Video Surveillance Installation | Brooklyn | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | video-surveillance-installation-queens | Video Surveillance Installation | Queens | up /video-surveillance-installation-nyc | (347) 434-6392 | GBP Bronx
@@ -105,7 +105,7 @@ LIVE | vivint-camera-replacement-nyc | Vivint Camera Replacement | NYC hub | up 
 LIVE | lorex-camera-repair-nyc | Lorex Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | night-owl-camera-repair-nyc | Night Owl Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | dvr-nvr-repair-nyc | DVR and NVR Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-REBUILD | arlo-camera-repair-nyc | Arlo Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+BUILDING 2026-12-24T10:41Z factory REBUILD | arlo-camera-repair-nyc | Arlo Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | eufy-camera-repair-nyc | eufy Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | reolink-camera-repair-nyc | Reolink Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | swann-camera-repair-nyc | Swann Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -140,7 +140,7 @@ LIVE | swann-camera-repair-hudson-valley | Swann Camera Repair | Hudson Valley h
 LIVE | simplisafe-camera-replacement-hudson-valley | SimpliSafe Camera Replacement | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | hikvision-camera-repair-hudson-valley | Hikvision Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | dahua-camera-repair-hudson-valley | Dahua Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-TODO | blink-camera-repair-manhattan | Blink Camera Repair | Manhattan | up /blink-camera-repair-nyc | (929) 560-0737 | GBP Bronx
+BUILDING 2026-12-24T10:41Z factory | blink-camera-repair-manhattan | Blink Camera Repair | Manhattan | up /blink-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | blink-camera-repair-brooklyn | Blink Camera Repair | Brooklyn | up /blink-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | blink-camera-repair-queens | Blink Camera Repair | Queens | up /blink-camera-repair-nyc | (347) 434-6392 | GBP Bronx
 LIVE | blink-camera-repair-bronx | Blink Camera Repair | Bronx | up /blink-camera-repair-nyc | (646) 490-0629 | GBP Bronx
@@ -151,8 +151,8 @@ LIVE | blink-camera-repair-westchester-county | Blink Camera Repair | Westcheste
 LIVE | blink-camera-repair-rockland-county | Blink Camera Repair | Rockland | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | blink-camera-repair-orange-county | Blink Camera Repair | Orange | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | blink-camera-repair-putnam-county | Blink Camera Repair | Putnam | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | blink-camera-repair-dutchess-county | Blink Camera Repair | Dutchess | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | blink-camera-repair-ulster-county | Blink Camera Repair | Ulster | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+BUILDING 2026-12-24T10:41Z factory | blink-camera-repair-dutchess-county | Blink Camera Repair | Dutchess | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+BUILDING 2026-12-24T10:41Z factory | blink-camera-repair-ulster-county | Blink Camera Repair | Ulster | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | blink-camera-repair-sullivan-county | Blink Camera Repair | Sullivan | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | cctv-repair-manhattan | CCTV Repair | Manhattan | up /cctv-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | cctv-repair-brooklyn | CCTV Repair | Brooklyn | up /cctv-repair-nyc | (347) 934-8335 | GBP Brooklyn
@@ -240,8 +240,8 @@ TODO | dvr-nvr-repair-ulster-county | DVR and NVR Repair | Ulster | up /dvr-nvr-
 TODO | dvr-nvr-repair-sullivan-county | DVR and NVR Repair | Sullivan | up /dvr-nvr-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | arlo-camera-repair-manhattan | Arlo Camera Repair | Manhattan | up /arlo-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | arlo-camera-repair-brooklyn | Arlo Camera Repair | Brooklyn | up /arlo-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
-REBUILD | arlo-camera-repair-queens | Arlo Camera Repair | Queens | up /arlo-camera-repair-nyc | (347) 434-6392 | GBP Bronx
-REBUILD | arlo-camera-repair-bronx | Arlo Camera Repair | Bronx | up /arlo-camera-repair-nyc | (646) 490-0629 | GBP Bronx
+BUILDING 2026-12-24T10:41Z factory REBUILD | arlo-camera-repair-queens | Arlo Camera Repair | Queens | up /arlo-camera-repair-nyc | (347) 434-6392 | GBP Bronx
+BUILDING 2026-12-24T10:41Z factory REBUILD | arlo-camera-repair-bronx | Arlo Camera Repair | Bronx | up /arlo-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | arlo-camera-repair-staten-island | Arlo Camera Repair | Staten Island | up /arlo-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | arlo-camera-repair-nassau-county | Arlo Camera Repair | Nassau | up /arlo-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
 LIVE | arlo-camera-repair-suffolk-county | Arlo Camera Repair | Suffolk | up /arlo-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
@@ -703,17 +703,17 @@ LIVE | security-camera-repair-prospect-heights-brooklyn-ny | Security Camera Rep
 LIVE | security-camera-repair-prospect-lefferts-gardens-brooklyn-ny | Security Camera Repair | Prospect Lefferts Gardens, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-prospect-park-south-brooklyn-ny | Security Camera Repair | Prospect Park South, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-remsen-village-brooklyn-ny | Security Camera Repair | Remsen Village, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-REBUILD | security-camera-repair-ridgewood-brooklyn-ny | Security Camera Repair | Ridgewood, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-24T10:41Z factory REBUILD | security-camera-repair-ridgewood-brooklyn-ny | Security Camera Repair | Ridgewood, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-sea-gate-brooklyn-ny | Security Camera Repair | Sea Gate, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-sheepshead-bay-brooklyn-ny | Security Camera Repair | Sheepshead Bay, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-south-slope-brooklyn-ny | Security Camera Repair | South Slope, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-south-williamsburg-brooklyn-ny | Security Camera Repair | South Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-spring-creek-brooklyn-ny | Security Camera Repair | Spring Creek, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-starrett-city-brooklyn-ny | Security Camera Repair | Starrett City, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-REBUILD | security-camera-repair-stuyvesant-heights-brooklyn-ny | Security Camera Repair | Stuyvesant Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-24T10:41Z factory REBUILD | security-camera-repair-stuyvesant-heights-brooklyn-ny | Security Camera Repair | Stuyvesant Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-sunset-park-brooklyn-ny | Security Camera Repair | Sunset Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-vinegar-hill-brooklyn-ny | Security Camera Repair | Vinegar Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-REBUILD | security-camera-repair-weeksville-brooklyn-ny | Security Camera Repair | Weeksville, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-24T10:41Z factory REBUILD | security-camera-repair-weeksville-brooklyn-ny | Security Camera Repair | Weeksville, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-williamsburg-brooklyn-ny | Security Camera Repair | Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-windsor-terrace-brooklyn-ny | Security Camera Repair | Windsor Terrace, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-wingate-brooklyn-ny | Security Camera Repair | Wingate, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
