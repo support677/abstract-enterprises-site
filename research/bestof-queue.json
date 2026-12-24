@@ -60,8 +60,10 @@
   "img": "access|reader|keypad|lock",
   "area": "Hudson Valley",
   "year": 2027,
-  "status": "todo",
-  "added": "2026-12-15"
+  "status": "video-todo",
+  "added": "2026-12-15",
+  "scripted": "2026-12-24",
+  "title": "Best Mag Lock and Buzzer Setups for Hudson Valley Stores and Offices"
  },
  {
   "topic": "Best Alarm Systems for NYC Homes in 2027",

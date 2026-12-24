@@ -1,0 +1,241 @@
+{
+ "title": "Best Mag Lock and Buzzer Setups for Hudson Valley Stores and Offices",
+ "meta": "Mag lock and buzzer setups for Hudson Valley stores and offices: video intercom, audio buzzer, reader, weather-rated lock, strike. NY code points inside.",
+ "answer": "For most Hudson Valley stores and offices, the best setup is a video intercom tied to a UL 294 or UL 1034 listed mag lock, such as an Aiphone IXG-style system with a 600-lb lock. A plain audio buzzer suits a staffed front desk, and a weather-rated listed lock like the AccessPro MAG600WS-UL suits exposed doors. A mag lock is not a buzzer system by itself. The lock, intercom, power supply, exit hardware and fire-alarm release are separate choices, and New York code requires the lock to release on power loss and, in some arrangements, on fire-alarm activation.",
+ "picks": [
+  {
+   "name": "Video intercom + listed mag lock (Aiphone IXG as the example platform)",
+   "best_for": "Multi-tenant buildings and offices that want to see a visitor before releasing the door.",
+   "why": [
+    "Aiphone's IXG catalog says the system supports up to 8 smartphones per tenant and guard unit, so several staff can answer.",
+    "Video lets staff see the visitor before releasing the door. Intercom relays can operate electromagnetic locks (VBTronics).",
+    "The lock itself must still be listed to UL 294 or UL 1034 under the 2025 NY Building Code."
+   ],
+   "watch_out": "Aiphone's smartphone use needs an IXGW-GW gateway adaptor and an internet connection. The research does not say whether there are ongoing fees, so confirm that before you buy.",
+   "ny_note": "The research documents no cold-weather performance or masonry mounting details for this system. Confirm both with Aiphone and your installer. Video does not replace required exit hardware or fire-alarm release."
+  },
+  {
+   "name": "Audio buzzer + mag lock",
+   "best_for": "A staffed reception point that needs a simple call-and-release entry.",
+   "why": [
+    "A buzzer or intercom is the entry-request layer. A receptionist's release button can cut power to the lock to grant entry (2025 BCNYS §1010.2.10).",
+    "It has fewer parts than video or credential systems, which suits a single staffed door.",
+    "The lock must be a listed device, UL 294 or UL 1034."
+   ],
+   "watch_out": "There is no visual confirmation of who is at the door. A buzzer alone does not make the door's egress and fire-alarm release code-compliant.",
+   "ny_note": "NY code treats release methods differently. The door-hardware-release rule requires unlocking on power loss, and required panic or fire-exit hardware must also release the lock. Have the local code official and installer confirm the path for your door."
+  },
+  {
+   "name": "Keypad/card/mobile reader + mag lock (Security Brands 57-600MAG as a candidate lock)",
+   "best_for": "Offices that want credential-based entry, with an intercom added if needed.",
+   "why": [
+    "A product listing reports 600-lb holding force and selectable 12/24 VDC.",
+    "The same listing reports fail-safe operation and an integrated lock-status sensor.",
+    "Readers support credential entry and can be combined with an intercom."
+   ],
+   "watch_out": "The listing states an operating range of 14°F to 158°F, so it does not support assuming operation below 14°F. It is a third-party listing, not manufacturer documentation. Verify the exact model.",
+   "ny_note": "This is a candidate for a compatible access-control system, not a standalone buzzer. Readers add controller, software and credential administration, and the exit side must still work as code requires."
+  },
+  {
+   "name": "Weather-rated listed mag lock (AccessPro MAG600WS-UL)",
+   "best_for": "Exposed or exterior-facing doors that need a weather-resistant, listed lock.",
+   "why": [
+    "A product listing reports 600-lb holding force.",
+    "The same listing reports IP68 and ETL listing to UL 294/1034.",
+    "UL 294 or UL 1034 listing is what the cited NY code provisions require for the locking device."
+   ],
+   "watch_out": "The listing gives no cold-temperature rating, app requirements or complaint and recall history, and it is not the manufacturer's page. IP68 alone does not prove a winter installation will work.",
+   "ny_note": "Confirm the door and egress design first. The research does not verify mounting on brick or concrete, so have the installer confirm it."
+  },
+  {
+   "name": "Electric strike with intercom (alternative to a mag lock)",
+   "best_for": "Doors where the existing latch and frame can accept a strike.",
+   "why": [
+    "It may fit better than a mag lock where the existing latch and frame suit it.",
+    "It can be paired with the same buzzer or intercom entry layer.",
+    "NYSED guidance points to electric strikes with panic bars as the alternative to mag locks in school buildings."
+   ],
+   "watch_out": "Compatibility depends on the door and frame. A strike is not automatically simpler or cheaper, and a local installer's guidance that mag locks suit doors a strike won't fit is vendor guidance, not a code ruling.",
+   "ny_note": "The NYSED school guidance is school-specific and is not a rule for Hudson Valley stores or offices."
+  }
+ ],
+ "stats": [
+  {
+   "fact": "Aiphone IXG supports up to 8 smartphones per tenant and guard unit; the app is free but use requires an IXGW-GW gateway adaptor and an internet connection.",
+   "source": "Aiphone IXG system catalog",
+   "url": "https://www.aiphone.net/products/brochure/documents/pdf/ixg_system_catalog.pdf",
+   "date": "undated"
+  },
+  {
+   "fact": "Security Brands 57-600MAG listing reports 600-lb holding force, selectable 12/24 VDC, fail-safe operation, integrated lock-status sensor.",
+   "source": "Gatepoint Solutions product listing",
+   "url": "https://gatepointsolutions.com/products/security-brands-57-600mag-600-lb-magnetic-lock",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Security Brands 57-600MAG listing reports an operating range of 14°F to 158°F.",
+   "source": "Gatepoint Solutions product listing",
+   "url": "https://gatepointsolutions.com/products/security-brands-57-600mag-600-lb-magnetic-lock",
+   "date": "2026-05"
+  },
+  {
+   "fact": "AccessPro MAG600WS-UL listing reports 600-lb holding force, IP68, and ETL listing to UL 294/1034.",
+   "source": "EPCOM product listing",
+   "url": "https://www.epcom.net/products/MAG600WS-UL-ACCESSPRO-230420.html",
+   "date": "2026-12"
+  },
+  {
+   "fact": "2025 NY Building Code door-hardware-release provision: loss of power must unlock the lock, required panic/fire-exit hardware must also release it, and the device must be listed to UL 294 or UL 1034.",
+   "source": "2025 Building Code of New York State, §1010.2.10",
+   "url": "https://codes.iccsafe.org/s/NYSBC2025P1/chapter-10-means-of-egress/NYSBC2025P1-Ch10-Sec1010.2.10",
+   "date": "2025"
+  },
+  {
+   "fact": "2025 NY Building Code sensor-release provision: the fire alarm must unlock the electric lock and keep it unlocked until the alarm is reset, among other conditions.",
+   "source": "2025 Building Code of New York State, §1010.2.11",
+   "url": "https://codes.iccsafe.org/s/NYSBC2025P1/chapter-10-means-of-egress/NYSBC2025P1-Ch10-Sec1010.2.11",
+   "date": "2025"
+  },
+  {
+   "fact": "The 2025 Fire Code of New York State says an electromechanical or electromagnetic locking device must be listed to UL 294 or UL 1034.",
+   "source": "NY Department of State, 2025 Fire Code of New York State",
+   "url": "https://dos.ny.gov/system/files/documents/2025/07/2025fcnys_noa_2025-07-24.pdf",
+   "date": "2025-07"
+  },
+  {
+   "fact": "A buzzer or video intercom can operate an electromagnetic lock through a relay; a buzzer alone does not establish egress and fire-alarm code compliance.",
+   "source": "VBTronics, Door Buzzer & Video Intercom Systems",
+   "url": "https://vbtronics.com/solutions/intercom-systems/door-buzzer-video-intercom-systems/",
+   "date": "2026-08"
+  },
+  {
+   "fact": "One NYC-area installer publishes $1,500–$4,500 per door for fully installed access control. This is a published NYC-area range with its own scope, not a Hudson Valley survey.",
+   "source": "Vertex Security, Access Control Costs in NYC",
+   "url": "https://vertexsecurity.com/our-blog/access-control-costs-nyc/",
+   "date": "2026-08"
+  },
+  {
+   "fact": "NYSED guidance says electromagnetic locking devices are not appropriate for school buildings and points to electric strikes with panic bars as an alternative.",
+   "source": "NYSED, Building Access Control Devices",
+   "url": "https://www.nysed.gov/facilities-planning/building-access-control-devices-electromagnetic-locking-devices",
+   "date": "undated"
+  }
+ ],
+ "sections": [
+  {
+   "h2": "How to choose a mag lock and buzzer setup",
+   "paras": [
+    "A mag lock and a buzzer are separate parts. The mag lock is an electromagnet on the frame that holds the door while powered. The buzzer or intercom is how a visitor asks to come in. The research does not establish that any one mag lock is a complete buzzer setup. The lock, reader or intercom, power supply, egress hardware and fire-alarm interface are separate design choices.",
+    "Choose the entry layer by how your door is staffed. Use an audio buzzer for a staffed front desk. Use video intercom when staff need to see who is at the door. Add a keypad, card or mobile reader when you manage credentials. If the existing latch and frame can take it, ask about an electric strike too."
+   ],
+   "bullets": [
+    "Staffed reception: audio buzzer + mag lock",
+    "Multiple answering staff or tenants: video intercom + mag lock",
+    "Staff and tenants with credentials: reader + mag lock, with an intercom if needed",
+    "Door and frame that accept a strike: ask about a strike instead"
+   ]
+  },
+  {
+   "h2": "New York code: what the cited rules say about electromagnetic locks",
+   "paras": [
+    "The 2025 Building Code of New York State requires listing to UL 294 or UL 1034 for the locking device in the covered arrangements. Under the door-hardware-release provision, loss of power must unlock the lock and required panic or fire-exit hardware must also release it. Under the sensor-release provision, the fire alarm must unlock the lock and keep it unlocked until the alarm is reset. The 2025 Fire Code of New York State also specifies the UL 294 or UL 1034 listing.",
+    "The exact rule depends on the door, occupancy and release method. Have the local code official and a qualified access-control installer approve the design. Specify the full release sequence in writing: normal exit, power failure, fire-alarm activation where required, and any panic hardware."
+   ],
+   "bullets": [
+    "A buzzer release button does not satisfy the egress-release conditions by itself.",
+    "Do not assume every mag lock needs the same fire-alarm wiring.",
+    "The NYC code excerpts in the research cover the 2022 NYC code. Do not apply them automatically to towns outside New York City."
+   ]
+  },
+  {
+   "h2": "Hudson Valley building and winter realities",
+   "paras": [
+    "Only one cited listing gives a temperature range. The Security Brands 57-600MAG listing starts at 14°F, and the other cited listings give no cold-weather ratings. Ask for a written low-temperature rating before you choose a lock for an exposed door.",
+    "The sources do not verify mounting hardware, cable routing or installation methods for brick or concrete walls. They also do not say who can authorize drilling, wiring, fire-alarm tie-ins or changes to a shared entrance in a co-op or landlord building. Get written building approval and confirm who maintains the system before ordering."
+   ]
+  },
+  {
+   "h2": "Mag lock installation quotes and cost: compare the same scope",
+   "paras": [
+    "Published prices vary because they cover different scopes. One NYC-area installer publishes $1,500–$4,500 per door for fully installed access control. That is not a Hudson Valley survey, and the pages are dated 2026, not 2027. Ask each bidder to itemize the lock, brackets, power supply, wiring, reader or intercom, exit hardware, fire-alarm work, permits, testing, software and any ongoing fees.",
+    "For a commercial mag lock installation quote in the Hudson Valley, we review the door and then give a written quote for that door."
+   ]
+  },
+  {
+   "h2": "Mag lock repair, replacement and upgrades",
+   "paras": [
+    "If a mag lock isn't locking or isn't releasing, don't work on the wiring yourself. We diagnose and fix it. Calls and texts are answered 24/7, and visits are booked ahead with a 2-hour arrival window. We don't promise same-day visits. The same visit can cover replacement or an upgrade to a listed lock with a new buzzer or intercom."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the best mag lock and buzzer setup for a Hudson Valley store?",
+   "a": "For a staffed counter, an audio buzzer with a UL 294 or UL 1034 listed mag lock is the simplest setup. If staff need to see visitors, use a video intercom instead. In both cases the door still needs code-compliant exit and fire-alarm release, which the local code official and installer must approve."
+  },
+  {
+   "q": "Is a mag lock the same as a buzzer system?",
+   "a": "No. The mag lock holds the door. The buzzer or intercom requests entry, and it can operate the lock through a relay. The research does not establish that one product is a complete system. Power supply, egress hardware and fire-alarm interface are separate choices."
+  },
+  {
+   "q": "Does a mag lock have to unlock when the power fails?",
+   "a": "Yes, under the door-hardware-release provision of the 2025 New York State Building Code (§1010.2.10). Loss of power must unlock the lock, and required panic or fire-exit hardware must also release it."
+  },
+  {
+   "q": "Does a mag lock have to release on a fire alarm?",
+   "a": "Under the sensor-release provision (§1010.2.11), the fire alarm must unlock the electric lock and keep it unlocked until the alarm is reset, among other conditions. Requirements differ by release method and occupancy, so confirm the path for your door with the code official."
+  },
+  {
+   "q": "What listing should a New York mag lock have?",
+   "a": "The cited provisions in the 2025 Building Code and 2025 Fire Code of New York State require UL 294 or UL 1034 listing."
+  },
+  {
+   "q": "Do Hudson Valley winters affect mag lock choice?",
+   "a": "Check each lock's published temperature rating. One cited listing, the Security Brands 57-600MAG, shows 14°F to 158°F. The AccessPro MAG600WS-UL listing reports IP68 but no cold rating. Ask the maker and installer for written cold-weather limits before you choose a lock for an exposed door."
+  },
+  {
+   "q": "How much does mag lock installation cost in the Hudson Valley?",
+   "a": "The cost depends on the door and what the package includes. We give a written quote after reviewing the door. For comparison, one NYC-area installer publishes $1,500–$4,500 per door for fully installed access control, and that range has its own scope. Ask every bidder to itemize the work so the quotes are comparable."
+  },
+  {
+   "q": "My mag lock isn't locking or isn't releasing. What should I do?",
+   "a": "Don't open it up yourself. We diagnose and fix it. Call or text us any time, since calls and texts are answered 24/7. Visits are booked ahead with a 2-hour arrival window, and we don't promise same-day visits."
+  },
+  {
+   "q": "Do I need landlord approval for a mag lock and buzzer?",
+   "a": "Get written building approval before ordering. The research does not establish who can authorize drilling, wiring, fire-alarm tie-ins or changes to a shared entrance. Confirm who maintains the system too."
+  },
+  {
+   "q": "Can a school use a mag lock?",
+   "a": "NYSED guidance says electromagnetic locking devices are not appropriate for school buildings and advises deactivating existing ones while the building is occupied. That is school-specific guidance, not a general rule for retail or office premises."
+  }
+ ],
+ "video": {
+  "hook": "Best Mag Lock and Buzzer Setups for Hudson Valley Stores and Offices, this is Abstract Enterprises Security Systems.",
+  "intro": "This list covers five setups for Hudson Valley stores and offices: video intercom with a mag lock, a plain audio buzzer, a reader-based setup, a weather-rated lock, and an electric strike as the alternative. We didn't test any of these products. The picks come from sourced facts: manufacturer catalog data, product listings, and the 2025 New York building and fire codes. One thing first. A mag lock is not a buzzer system. The lock, the intercom, the power supply, the exit hardware and the fire-alarm release are separate choices.",
+  "chapters": [
+   {
+    "title": "Video intercom + listed mag lock (Aiphone IXG as the example platform)",
+    "script": "First pick: a video intercom paired with a listed mag lock. Aiphone's IXG catalog is our example platform. It says the system supports up to eight smartphones per tenant and guard unit, so more than one person can answer the door. Video lets staff see the visitor before they release the door, and intercom relays can operate electromagnetic locks. Watch out for two things. Smartphone use needs an IXGW-GW gateway adaptor and an internet connection. The catalog doesn't say whether there are ongoing fees, and it gives no cold-weather or masonry installation details. Ask Aiphone and your installer before you commit. And video doesn't replace the exit hardware or the fire-alarm release that New York code requires."
+   },
+   {
+    "title": "Audio buzzer + mag lock",
+    "script": "Second pick: an audio buzzer with a mag lock. This suits a staffed front desk where someone can walk over, hear the visitor, and press a release button. That button interrupts power to the lock and lets the visitor in. It has the fewest parts of any setup here. The trade-off is that there's no picture, so you can't see who's at the door. More important, a buzzer is not the safety system. Under the 2025 New York State Building Code, the door-hardware-release rule says loss of power must unlock the lock, and required panic or fire-exit hardware must also release it. The lock must be listed to UL 294 or UL 1034. A buzzer button alone doesn't meet those conditions."
+   },
+   {
+    "title": "Reader + mag lock (Security Brands 57-600MAG as a candidate lock)",
+    "script": "Third pick: a keypad, card or mobile reader with a mag lock, and an intercom on top if you want one. This fits offices that manage credentials. As a candidate lock, one product listing for the Security Brands 57-600MAG reports 600 pounds of holding force, selectable 12 or 24 volts DC, fail-safe operation, and a built-in lock-status sensor. Here's the Hudson Valley catch. The listing gives an operating range of 14 degrees to 158 degrees Fahrenheit. That doesn't support assuming it works below 14 degrees. It's also a third-party listing, not the manufacturer's own documentation, so verify the exact model. Readers add a controller, software, and credential administration, and the exit side still has to work as code requires."
+   },
+   {
+    "title": "Weather-rated listed mag lock (AccessPro MAG600WS-UL)",
+    "script": "Fourth pick: a weather-rated listed lock, the AccessPro MAG600WS-UL. A product listing reports 600 pounds of holding force, an IP68 rating, and ETL listing to UL 294 and UL 1034. That listing matters, because the cited New York code provisions require a lock listed to UL 294 or UL 1034. This is a candidate for exposed doors. But the listing gives no cold-temperature rating, no app requirements, and no complaint or recall history, and it isn't the manufacturer's own page. IP68 alone doesn't prove a winter installation will work. Confirm the door and egress design first. The research doesn't verify mounting on brick or concrete, so have the installer confirm that too."
+   },
+   {
+    "title": "Electric strike with intercom (alternative to a mag lock)",
+    "script": "Fifth pick, and it's the alternative: an electric strike with an intercom. If your existing latch and frame can take a strike, it may fit better than a mag lock. It can use the same buzzer or intercom for entry requests. But compatibility depends on the door and frame, and it isn't automatically simpler or cheaper. Some installer guidance says mag locks suit doors where a strike won't fit. That's vendor guidance, not a code ruling. New York State Education Department guidance points to electric strikes with panic bars as the alternative for school buildings. That's school-specific, so don't treat it as a rule for Hudson Valley stores or offices."
+   }
+  ],
+  "outro": "To choose, start with the door. Decide who answers it, then match the lock to your winter conditions, and get the release sequence in writing: normal exit, power failure, and fire alarm where required. Have the local code official and your installer approve it. Get written landlord approval before drilling. We've been licensed since 2002. For a Hudson Valley mag lock installation quote, repair or upgrade, book through the link in the description."
+ },
+ "skip": ""
+}
