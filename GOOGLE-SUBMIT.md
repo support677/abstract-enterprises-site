@@ -195,6 +195,7 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-22 evening (scheduled, 01:56-02:00 UTC Dec 23, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2581 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-23T01:56:51Z, 3512 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1833 unique QUEUED URLs in 4 batches of up to 500: all 200. The 7 WAITING repair hubs still return 404 and stay WAITING. Inspected tv-installation-mapleton-brooklyn-ny (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. Queue unchanged; next run starts at tv-installation-mapleton-brooklyn-ny.
 2026-12-23 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 0 indexed, 0 failed, 2587 queued. The last 7 WAITING repair hubs now return 200 and were requested first (arlo-camera-repair and hikvision-camera-repair nyc/long-island/hudson-valley, dahua-camera-repair-hudson-valley: URL is unknown to Google); no WAITING hubs remain. Then requested tv-installation mapleton/marine-park/midwood/prospect-heights (Crawled - currently not indexed). All 11 confirmed "Indexing requested". "Quota Exceeded" on tv-installation-ocean-parkway-brooklyn-ny and tv-installation-park-slope-brooklyn-ny (both Discovered - currently not indexed), which stay QUEUED; next run starts there.
 2026-12-23 evening (scheduled, 01:51-01:54 UTC Dec 24, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2602 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-24T01:51:45Z, 3544 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1842 unique QUEUED URLs in 4 batches of up to 500: all 200. Inspected tv-installation-ocean-parkway-brooklyn-ny (URL is not on Google; Discovered - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. Queue unchanged; next run starts at tv-installation-ocean-parkway-brooklyn-ny.
+2026-12-24 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 9 indexed (tv-installation prospect-lefferts-gardens/remsen-village/sea-gate/sheepshead-bay/south-slope/spring-creek/vinegar-hill/weeksville/williamsburg; URL is on Google), 0 failed, 2603 queued. Requested tv-installation ocean-parkway/park-slope/ridgewood/stuyvesant-heights/sunset-park/windsor-terrace/wingate/wyckoff-heights and access-control-installation bath-beach/bedford-stuyvesant/bergen-beach (ocean-parkway was URL is unknown to Google, park-slope Discovered, the rest Crawled - currently not indexed). All 11 confirmed "Indexing requested". A first try at about 14:52 UTC returned "Quota Exceeded" (rolling 24-hour window); requests went through from 15:00 UTC. "Quota Exceeded" on the 12th request (access-control-installation-beverley-square-brooklyn-ny, Crawled - currently not indexed), which stays QUEUED; next run starts there, then access-control-installation-borough-park-brooklyn-ny (pre-inspected: Crawled - currently not indexed).
 
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
@@ -1678,27 +1679,27 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-mapleton-brooklyn-ny | REQUESTED 2026-12-23
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-marine-park-brooklyn-ny | REQUESTED 2026-12-23
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-midwood-brooklyn-ny | REQUESTED 2026-12-23
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-ocean-parkway-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-park-slope-brooklyn-ny | QUEUED
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-ocean-parkway-brooklyn-ny | REQUESTED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-park-slope-brooklyn-ny | REQUESTED 2026-12-24
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-prospect-heights-brooklyn-ny | REQUESTED 2026-12-23
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-prospect-lefferts-gardens-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-remsen-village-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-ridgewood-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-sea-gate-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-sheepshead-bay-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-south-slope-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-spring-creek-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-stuyvesant-heights-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-sunset-park-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-vinegar-hill-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-weeksville-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-williamsburg-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-windsor-terrace-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-wingate-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-wyckoff-heights-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bath-beach-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bedford-stuyvesant-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bergen-beach-brooklyn-ny | QUEUED
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-prospect-lefferts-gardens-brooklyn-ny | INDEXED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-remsen-village-brooklyn-ny | INDEXED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-ridgewood-brooklyn-ny | REQUESTED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-sea-gate-brooklyn-ny | INDEXED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-sheepshead-bay-brooklyn-ny | INDEXED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-south-slope-brooklyn-ny | INDEXED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-spring-creek-brooklyn-ny | INDEXED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-stuyvesant-heights-brooklyn-ny | REQUESTED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-sunset-park-brooklyn-ny | REQUESTED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-vinegar-hill-brooklyn-ny | INDEXED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-weeksville-brooklyn-ny | INDEXED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-williamsburg-brooklyn-ny | INDEXED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-windsor-terrace-brooklyn-ny | REQUESTED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-wingate-brooklyn-ny | REQUESTED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/tv-installation-wyckoff-heights-brooklyn-ny | REQUESTED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bath-beach-brooklyn-ny | REQUESTED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bedford-stuyvesant-brooklyn-ny | REQUESTED 2026-12-24
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bergen-beach-brooklyn-ny | REQUESTED 2026-12-24
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-beverley-square-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-borough-park-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-brooklyn-chinatown-brooklyn-ny | QUEUED
@@ -2972,8 +2973,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-10-28 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-navy-yard-brooklyn-ny | QUEUED
 2026-10-28 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-fiske-terrace-brooklyn-ny | QUEUED
 2026-10-28 | https://www.abstractenterprisessecuritysystems.com/tv-installation-woodlawn-heights-bronx-ny | QUEUED
-2026-10-28 | https://www.abstractenterprisessecuritysystems.com/tv-installation-wingate-brooklyn-ny | QUEUED
-2026-10-28 | https://www.abstractenterprisessecuritysystems.com/tv-installation-windsor-terrace-brooklyn-ny | QUEUED
+2026-10-28 | https://www.abstractenterprisessecuritysystems.com/tv-installation-wingate-brooklyn-ny | REQUESTED 2026-12-24
+2026-10-28 | https://www.abstractenterprisessecuritysystems.com/tv-installation-windsor-terrace-brooklyn-ny | REQUESTED 2026-12-24
 2026-10-30 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-cadman-plaza-brooklyn-ny | QUEUED
 2026-10-30 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-fort-greene-brooklyn-ny | QUEUED
 2026-10-30 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-fulton-ferry-brooklyn-ny | QUEUED
@@ -3578,14 +3579,14 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-manhattan-beach-brooklyn-ny | REQUESTED 2026-12-22
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-new-lots-brooklyn-ny | QUEUED
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-marine-park-brooklyn-ny | REQUESTED 2026-12-23
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-park-slope-brooklyn-ny | QUEUED
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-park-slope-brooklyn-ny | REQUESTED 2026-12-24
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-south-williamsburg-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-wyckoff-heights-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bath-beach-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bergen-beach-brooklyn-ny | QUEUED
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/tv-installation-wyckoff-heights-brooklyn-ny | REQUESTED 2026-12-24
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bath-beach-brooklyn-ny | REQUESTED 2026-12-24
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bergen-beach-brooklyn-ny | REQUESTED 2026-12-24
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-brooklyn-chinatown-brooklyn-ny | QUEUED
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-borough-park-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bedford-stuyvesant-brooklyn-ny | QUEUED
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bedford-stuyvesant-brooklyn-ny | REQUESTED 2026-12-24
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-east-new-york-brooklyn-ny | QUEUED
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-the-hub-bronx-ny | QUEUED
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/unifi-protect-vs-hikvision | QUEUED
