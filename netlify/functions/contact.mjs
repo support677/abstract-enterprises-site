@@ -1,15 +1,12 @@
 // Website contact-form gate.
 // Every form on the site posts here instead of straight to Web3Forms.
-// Real leads are forwarded to Web3Forms (same inbox as before).
+// Real leads go to aess-hcp-webhooks, which texts/emails the customer and emails the office.
+// Dec 24 2026: Web3Forms removed. It rejects server-side posts on the free plan (HTTP 403), so
+// every real customer was told "please call us" even though the webhook already had the lead.
 // Spam (SEO / marketing pitches, bots that tick the hidden honeypot,
 // link dumps) is dropped. The sender still sees "success" so they
 // have no reason to retry, and every blocked submission is written to
 // the function log in full, so a wrongly blocked lead can be found.
-
-// Server-side key. Set WEB3FORMS_KEY in Netlify env to rotate it;
-// once rotated, the old key in the page source stops working and
-// bots that post directly to Web3Forms are cut off.
-const KEY = process.env.WEB3FORMS_KEY || "88890030-1770-483e-a622-0e054d8e14b1";
 
 // Phrases that only show up in sales pitches to the business, not in
 // requests from customers who need security work done.
@@ -60,6 +57,7 @@ const PH_KEY = process.env.POSTHOG_KEY || "phc_wJyrBYx3gBLsevhvXiMhFUSFt2JjFeK6i
 
 // Server-side lead event: ad-blockers can stop the browser event, not this one.
 // Carries the visitor's distinct_id so it joins their pageviews, replay and first-touch source.
+// Returns true only when the webhook confirmed it has the lead.
 async function captureLead(data) {
   const props = { $lib: "aess-contact-fn", source_form: "website" };
   for (const k of ATTR_KEYS) if (data[k]) props[k] = String(data[k]).slice(0, 300);
@@ -82,26 +80,42 @@ async function captureLead(data) {
   }
   // Same lead to the attribution store (Airtable "Web Touches" via aess-hcp-webhooks),
   // with phone/email so the nightly match can tie it to the HCP customer and paid jobs.
-  if (!process.env.TOUCH_KEY) { console.log("TOUCH_KEY not set; form touch not recorded"); return; }
+  if (!process.env.TOUCH_KEY) { console.log("TOUCH_KEY not set; form touch not recorded"); return false; }
   try {
     const touch = { ...props, touch_id: `form-${data.ph_session_id || ""}-${Date.now()}`.slice(0, 80),
       ts: new Date().toISOString(), phone: data.phone || data.Phone || data.tel || "",
       email: data.email || data.Email || "", name: data.name || data.Name || data.full_name || "",
       // Nov 17 2026: the webhook now answers every form lead itself (Web3Forms emails stopped arriving in June),
       // so it needs what they wrote.
-      message: String(data.message || data.Message || data.details || data.notes || "").slice(0, 1500),
+      message: leadDetails(data).slice(0, 1500),
       sms_consent: data.sms_consent || "",
       test: data.aess_test === "1" };
     const r = await fetch("https://aess-hcp-webhooks.onrender.com/touch/form", {
       method: "POST",
       headers: { "Content-Type": "application/json", "X-Touch-Key": process.env.TOUCH_KEY },
       body: JSON.stringify(touch),
-      signal: AbortSignal.timeout(6000),
+      signal: AbortSignal.timeout(8000),
     });
     if (!r.ok) console.log("FORM TOUCH FAILED", r.status);
+    return r.ok;
   } catch (e) {
     console.log("FORM TOUCH ERROR", String(e));
+    return false;
   }
+}
+
+// Everything the customer filled in besides name/phone/email. Forms use different field names
+// (project_details, address, symptom, cam_count...), so send them all, their own words first.
+function leadDetails(data) {
+  const own = ["message", "Message", "project_details", "details", "notes", "symptom"];
+  const skip = new Set(["access_key", "subject", "from_name", "redirect", "botcheck", "submit", "sms_consent",
+    "consent", "landing_page", "page", // set by the page, not typed by the customer
+    "name", "Name", "full_name", "phone", "Phone", "tel", "email", "Email", ...own, ...ATTR_KEYS]);
+  const filled = (v) => v && !/^(not provided|none|n\/a)$/i.test(String(v).trim());
+  const words = own.filter((k) => filled(data[k])).map((k) => String(data[k]).trim());
+  const rest = Object.entries(data).filter(([k, v]) => !skip.has(k) && filled(v))
+    .map(([k, v]) => `${k.replace(/_/g, " ")}: ${String(v).trim()}`);
+  return [...words, ...rest].join("\n");
 }
 
 // Turn any body shape (JSON, form-urlencoded, multipart) into a plain object.
@@ -181,34 +195,13 @@ export default async (req) => {
     return reply(req, true);
   }
 
-  data.access_key = KEY;
   delete data.botcheck;
-
-  // One readable line in the lead email: which page/service/area and which channel produced it.
-  const src = [data.utm_source, data.utm_medium, data.utm_campaign].filter(Boolean).join(" / ");
-  const ref = data.first_referrer && data.first_referrer !== "$direct" ? data.first_referrer : "direct";
-  if (data.page_slug) {
-    data["Lead source"] = `${data.lead_service || "?"} — ${data.lead_area || "?"} (${data.page_slug}) · ` +
-      (src ? `campaign ${src}` : `first came from ${ref}`) +
-      (data.first_landing && data.first_landing !== data.page_slug ? ` · first landed on ${data.first_landing}` : "");
-  }
-  await captureLead(data);
-  // End-to-end test submissions (aess_test=1) are tracked but never emailed to the office.
+  const ok = await captureLead(data);
+  // End-to-end test submissions (aess_test=1) are tracked but never sent to the office.
   if (data.aess_test === "1") return reply(req, true);
-
-  try {
-    const r = await fetch("https://api.web3forms.com/submit", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify(data),
-    });
-    const d = await r.json().catch(() => ({}));
-    if (!d.success) console.log("WEB3FORMS FAILED", r.status, JSON.stringify(d), JSON.stringify(data));
-    return reply(req, !!d.success);
-  } catch (e) {
-    console.log("WEB3FORMS ERROR", String(e), JSON.stringify(data));
-    return reply(req, false);
-  }
+  // Last resort: the lead is written to the log in full and the customer is told to call.
+  if (!ok) console.log("LEAD NOT DELIVERED", JSON.stringify(data));
+  return reply(req, ok);
 };
 
 // Rate limit (Dec 3 2026 security pass): stops bots from flooding this endpoint;
