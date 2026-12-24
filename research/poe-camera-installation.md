@@ -300,3 +300,47 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
 - https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
 - https://www.abstractenterprisessecuritysystems.com/amcrest-camera-installation-hudson-valley
+
+## Staten Island, Staten Island — /poe-camera-installation-staten-island (factory research, 2026-12-23)
+
+- Local service pages describe PoE installations for Staten Island homes, co-ops, condos, apartments, and businesses, with cable routed through basements, attics, soffits, walls, or raceway; these are provider descriptions, not independently verified building surveys — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-staten-island-ny
+- A Staten Island installer describes detached homes, townhouse developments, and commercial strips as local service contexts, noting longer cable runs than in denser boroughs — https://senecasecurity.com/service-areas/
+- A local provider says its wired PoE installations cover single-family homes, small businesses, medical offices, auto dealerships, and light-industrial buildings — https://senecasecurity.com/security-installation-staten-island/
+- A Staten Island service page says exterior cable runs may need protection and describes routing through basements, attics, and soffits; actual routes depend on the site — https://senecasecurity.com/security-cameras-staten-island/
+- A local installer says most low-voltage camera work does not require a Department of Buildings permit, while new electrical circuits or structural work may trigger permitting. This is a contractor’s general guidance, not a project-specific DOB determination — https://statenislandlockandtech.com/
+- A local provider says exterior hardware in NYC landmark districts may require Landmarks Preservation Commission approval. Confirm applicability with LPC for the specific property and proposed work — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-staten-island-ny
+- A Staten Island commercial-security page describes Cat6/Cat6A cabling, PoE switching, UPS backup, VLAN separation, and camera-health monitoring as options for commercial installations; these are provider offerings, not city requirements — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-staten-island
+- **HPD violations relevant to PoE camera installation:** EMPTY
+- **311 complaints relevant to PoE camera installation:** EMPTY
+- **DOB permit records or project-specific permit findings:** EMPTY
+- **Local news reporting on PoE camera installation:** EMPTY
+- **Reddit threads about PoE camera installation in Staten Island:** EMPTY
+- **Quora questions about PoE camera installation in Staten Island:** EMPTY
+- **Yelp complaints or praise about nearby comparable services:** EMPTY
+- **Google PAA, PASF/related searches, AnswerThePublic-style questions, Bing questions, and DuckDuckGo questions:** EMPTY; these search features were not verified.
+- **Google AI Overview claims for the installation and cost queries:** EMPTY; no AI Overview text or cited sources were verified.
+
+### Questions people ask — PoE Camera Installation in Staten Island
+
+- EMPTY — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — EMPTY
+
+### AI Overview — PoE Camera Installation in Staten Island
+
+- EMPTY
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-staten-island-ny
+- https://senecasecurity.com/security-cameras-staten-island/
+- https://statenislandlockandtech.com/
+- https://nycsecuritysystemspro.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://senecasecurity.com/security-installation-staten-island/
+- https://shiftctrl.net/services/security-camera-installation
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-nyc
+- https://www.securitycameraprosinc.com/
+- https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-staten-island
+- https://senecasecurity.com/
+- https://senecasecurity.com/service-areas/
+- https://www.abstractenterprisessecuritysystems.com/annke-camera-installation-nyc
