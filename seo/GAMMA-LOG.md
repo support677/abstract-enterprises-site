@@ -788,3 +788,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-23 | Ring vs Arlo | https://gamma.app/docs/4pohcwwi0hwe7q7 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/ring-vs-arlo
 2026-12-23 | CCTV Installation Queens | https://gamma.app/docs/atrsv13yql77rmo (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-queens
 2026-12-23 | CCTV Installation Bronx | https://gamma.app/docs/parh15vfn88ox13 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx
+2026-12-24 | CCTV Installation Staten Island | https://gamma.app/docs/vw5cjpcoh6o47rc (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-staten-island
+2026-12-24 | CCTV Installation Nassau County | https://gamma.app/docs/e9scqi8etbekp3a (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-nassau-county
+2026-12-24 | CCTV Installation Suffolk County | https://gamma.app/docs/uy4rcqiue9c28dv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-suffolk-county
+2026-12-24 | CCTV Installation Rockland County | https://gamma.app/docs/9wazz9g0srox04u (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-rockland-county
+2026-12-24 | CCTV Installation Orange County NY | https://gamma.app/docs/rx3jsygf42joy2o (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-orange-county
