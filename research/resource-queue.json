@@ -915,12 +915,12 @@
   "keywords": "keywords/support/how-to-install-a-wired-poe-security-camera-system.md",
   "brief": "A plain how-to for a homeowner or small business owner doing it themselves, in order: plan camera spots, count cable runs and check distance, choose recorder/PoE switch and hard drive, run and terminate Ethernet, mount, connect, set up viewing. Be honest about where people get stuck (brick and plaster walls, long runs, ladders, outdoor connections). Include a short 'when to call an installer' section. No mains electrical work steps: tell readers to use an electrician for that.",
   "linkers": [],
-  "status": "ready",
+  "status": "built",
   "added": "2026-12-23",
   "tries": 1,
   "v": 4,
   "source": "google-web-guide",
-  "title": "How to Install a Wired PoE Camera System in NYC (2026 Guide)",
+  "title": "How to Install a Wired PoE Camera System in NYC (2026 DIY Guide)",
   "asks": [
    "the technical figures for wired PoE cameras: maximum Ethernet run in meters and feet, watts per port for 802.3af, 802.3at and 802.3bt, typical camera power draw, Cat5e vs Cat6 vs Cat6A, solid copper vs copper-clad aluminum, outdoor-rated and direct-burial cable, how to add up a PoE power budget with a worked example, recommended mounting height, storage per camera per day - from standards bodies, cable makers and camera manufacturers ({year} or newest)",
    "the step-by-step way to install a PoE camera system from manufacturers' own install guides and support pages (for example Reolink, Lorex, Amcrest, Axis, Hanwha, Ubiquiti): planning spots, drilling and fishing cable, keeping cable away from power lines, terminating RJ45 to T568B, testing the run, waterproofing the outdoor connection and drip loop, mounting and aiming, plugging into the NVR or PoE switch, installing the hard drive, first setup, passwords and phone viewing, and fixes when a camera does not show up",
@@ -973,7 +973,7 @@
    "images/poe-camera-installation/poe-camera-installation-network-cable-bundles-along-ceiling.webp"
   ],
   "guide": true,
-  "redo": true
+  "built": "2026-12-23"
  },
  {
   "kind": "support",
@@ -1065,7 +1065,7 @@
   "keywords": "keywords/support/how-to-install-wireless-security-cameras.md",
   "brief": "Generic beginner how-to that works for any brand: pick spots, check Wi-Fi at each spot, test the angle with the app before drilling, mount, secure the account. Cover indoor and outdoor and renters. Be plain that a wireless camera depends on the owner's Wi-Fi. Link the reader to getting wired cameras installed when the signal will not hold.",
   "linkers": [],
-  "status": "ready",
+  "status": "built",
   "added": "2026-12-23",
   "tries": 1,
   "v": 4,
@@ -1120,7 +1120,9 @@
    "images/property-management-security/property-management-security-long-island-wifi-dome-camera-with-antennas-on-dark-ceiling.webp",
    "images/co-op-security-camera-installation/co-op-security-camera-installation-hudson-valley-wifi-dome-camera-under-eave-in-rain-product-photo.webp"
   ],
-  "guide": true
+  "guide": true,
+  "built": "2026-12-23",
+  "title": "How to install a wireless security camera (indoor and outdoor)"
  },
  {
   "kind": "support",
@@ -1131,7 +1133,7 @@
   "keywords": "keywords/support/multi-site-business-security-camera-systems.md",
   "brief": "For an owner or manager with 2 to 50 locations (stores, restaurants, buildings). Explain cloud-managed vs NVR-per-site vs central VMS with trade-offs, user permissions, bandwidth, retention, adding sites. Verkada and other brands may be described only from their own published pages; never say or imply we are a Verkada dealer, partner or installer.",
   "linkers": [],
-  "status": "ready",
+  "status": "built",
   "added": "2026-12-23",
   "tries": 1,
   "v": 4,
@@ -1179,7 +1181,9 @@
    "images/video-surveillance-installation/video-surveillance-installation-storefront-cameras-under-awning.webp",
    "images/video-surveillance-installation/video-surveillance-installation-recorder-split-screen-lot-and-stockroom.webp"
   ],
-  "guide": true
+  "guide": true,
+  "built": "2026-12-23",
+  "title": "Multi-site security camera systems: every location on one screen"
  },
  {
   "kind": "support",
