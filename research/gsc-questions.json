@@ -1,1 +1,60 @@
-[]
+[
+ {
+  "query": "Do burglars avoid houses with alarms?",
+  "slug": "do-burglars-avoid-houses-with-alarms",
+  "status": "todo",
+  "added": "2026-12-24",
+  "source": "ai-search",
+  "also": [
+   "What houses do burglars avoid?"
+  ],
+  "page": "https://www.abstractenterprisessecuritysystems.com/burglar-alarm-installation-nyc"
+ },
+ {
+  "query": "What is the best TV wall mount in 2026?",
+  "slug": "what-is-the-best-tv-wall-mount-in-2026",
+  "status": "todo",
+  "added": "2026-12-24",
+  "source": "ai-search",
+  "also": [
+   "What are the best TV wall mounts according to reviews?"
+  ],
+  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc"
+ },
+ {
+  "query": "What to avoid when mounting a TV?",
+  "slug": "what-to-avoid-when-mounting-a-tv",
+  "status": "todo",
+  "added": "2026-12-24",
+  "source": "ai-search",
+  "also": [],
+  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc"
+ },
+ {
+  "query": "What alarm company is better than ADT?",
+  "slug": "what-alarm-company-is-better-than-adt",
+  "status": "todo",
+  "added": "2026-12-24",
+  "source": "ai-search",
+  "also": [],
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+ },
+ {
+  "query": "Can I use a regular Ethernet cable for PoE?",
+  "slug": "can-i-use-a-regular-ethernet-cable-for-poe",
+  "status": "todo",
+  "added": "2026-12-24",
+  "source": "ai-search",
+  "also": [],
+  "page": "https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-nyc"
+ },
+ {
+  "query": "Which brand of house alarm system is best for my home?",
+  "slug": "which-brand-of-house-alarm-system-is-best-for-my-home",
+  "status": "todo",
+  "added": "2026-12-24",
+  "source": "ai-search",
+  "also": [],
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+ }
+]
