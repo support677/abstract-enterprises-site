@@ -15,11 +15,11 @@ LIVE | poe-camera-installation-suffolk-county | PoE Camera Installation | Suffol
 LIVE | poe-camera-installation-westchester-county | PoE Camera Installation | Westchester | up /poe-camera-installation-hudson-valley | (914) 877-2578 | GBP Bronx
 LIVE | poe-camera-installation-rockland-county | PoE Camera Installation | Rockland | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | poe-camera-installation-orange-county | PoE Camera Installation | Orange | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | poe-camera-installation-putnam-county | PoE Camera Installation | Putnam | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | poe-camera-installation-dutchess-county | PoE Camera Installation | Dutchess | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | poe-camera-installation-ulster-county | PoE Camera Installation | Ulster | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+BUILDING 2026-12-24T05:17Z factory | poe-camera-installation-putnam-county | PoE Camera Installation | Putnam | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+BUILDING 2026-12-24T05:17Z factory | poe-camera-installation-dutchess-county | PoE Camera Installation | Dutchess | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+BUILDING 2026-12-24T05:17Z factory | poe-camera-installation-ulster-county | PoE Camera Installation | Ulster | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+BUILDING 2026-12-24T05:17Z factory | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+BUILDING 2026-12-24T05:17Z factory | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | video-surveillance-installation-manhattan | Video Surveillance Installation | Manhattan | up /video-surveillance-installation-nyc | (929) 560-0737 | GBP Bronx
 TODO | video-surveillance-installation-brooklyn | Video Surveillance Installation | Brooklyn | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
@@ -314,7 +314,7 @@ LIVE | hikvision-camera-repair-queens | Hikvision Camera Repair | Queens | up /h
 LIVE | hikvision-camera-repair-bronx | Hikvision Camera Repair | Bronx | up /hikvision-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | hikvision-camera-repair-staten-island | Hikvision Camera Repair | Staten Island | up /hikvision-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | hikvision-camera-repair-nassau-county | Hikvision Camera Repair | Nassau | up /hikvision-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
-TODO | hikvision-camera-repair-suffolk-county | Hikvision Camera Repair | Suffolk | up /hikvision-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
+BUILDING 2026-12-24T05:17Z factory | hikvision-camera-repair-suffolk-county | Hikvision Camera Repair | Suffolk | up /hikvision-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | hikvision-camera-repair-westchester-county | Hikvision Camera Repair | Westchester | up /hikvision-camera-repair-hudson-valley | (914) 877-2578 | GBP Bronx
 TODO | hikvision-camera-repair-rockland-county | Hikvision Camera Repair | Rockland | up /hikvision-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | hikvision-camera-repair-orange-county | Hikvision Camera Repair | Orange | up /hikvision-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
@@ -710,13 +710,13 @@ LIVE | security-camera-repair-south-slope-brooklyn-ny | Security Camera Repair |
 LIVE | security-camera-repair-south-williamsburg-brooklyn-ny | Security Camera Repair | South Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-spring-creek-brooklyn-ny | Security Camera Repair | Spring Creek, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-starrett-city-brooklyn-ny | Security Camera Repair | Starrett City, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-REBUILD | security-camera-repair-stuyvesant-heights-brooklyn-ny | Security Camera Repair | Stuyvesant Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-24T05:17Z factory REBUILD | security-camera-repair-stuyvesant-heights-brooklyn-ny | Security Camera Repair | Stuyvesant Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-sunset-park-brooklyn-ny | Security Camera Repair | Sunset Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-vinegar-hill-brooklyn-ny | Security Camera Repair | Vinegar Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-REBUILD | security-camera-repair-weeksville-brooklyn-ny | Security Camera Repair | Weeksville, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-REBUILD | security-camera-repair-williamsburg-brooklyn-ny | Security Camera Repair | Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-REBUILD | security-camera-repair-windsor-terrace-brooklyn-ny | Security Camera Repair | Windsor Terrace, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-REBUILD | security-camera-repair-wingate-brooklyn-ny | Security Camera Repair | Wingate, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-24T05:17Z factory REBUILD | security-camera-repair-weeksville-brooklyn-ny | Security Camera Repair | Weeksville, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-24T05:17Z factory REBUILD | security-camera-repair-williamsburg-brooklyn-ny | Security Camera Repair | Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-24T05:17Z factory REBUILD | security-camera-repair-windsor-terrace-brooklyn-ny | Security Camera Repair | Windsor Terrace, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-24T05:17Z factory REBUILD | security-camera-repair-wingate-brooklyn-ny | Security Camera Repair | Wingate, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-wyckoff-heights-brooklyn-ny | Security Camera Repair | Wyckoff Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 # Anwar Nov 11 2026: rebuild every Brooklyn door buzzer repair neighborhood page with keywords/door-buzzer-repair.md (list + neighborhood as geo modifier).
 REBUILD | door-buzzer-repair-bath-beach-brooklyn-ny | Door Buzzer Repair | Bath Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -1110,7 +1110,7 @@ REBUILD | fire-alarm-installation-new-york | Fire Alarm Installation | NYC hub |
 REBUILD | fire-alarm-installation-ny | Fire Alarm Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | fire-alarm-installation-manhattan-ny | Fire Alarm Installation | Manhattan | up /fire-alarm-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | fire-alarm-installation-brooklyn-ny | Fire Alarm Installation | Brooklyn | up /fire-alarm-installation-nyc | (347) 934-8335 | GBP Brooklyn
-REBUILD | fire-alarm-installation-queens-new-york | Fire Alarm Installation | Queens | up /fire-alarm-installation-nyc | (347) 434-6392 | GBP Bronx
+BUILDING 2026-12-24T05:17Z factory REBUILD | fire-alarm-installation-queens-new-york | Fire Alarm Installation | Queens | up /fire-alarm-installation-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | fire-alarm-installation-bronx-ny | Fire Alarm Installation | Bronx | up /fire-alarm-installation-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | fire-alarm-installation-staten-island-ny | Fire Alarm Installation | Staten Island | up /fire-alarm-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | fire-alarm-installation-long-island-ny | Fire Alarm Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
