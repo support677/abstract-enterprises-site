@@ -4387,3 +4387,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-williamsburg-brooklyn-ny | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-bath-beach-brooklyn-ny | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-staten-island | QUEUED
+2026-12-24 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-cadman-plaza-brooklyn-ny | QUEUED
