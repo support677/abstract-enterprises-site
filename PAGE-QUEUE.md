@@ -754,7 +754,7 @@ REBUILD | elevator-access-control-installation-hudson-valley | Elevator Access C
 REBUILD | elevator-access-control-installation-manhattan | Elevator Access Control Installation | Manhattan | up /elevator-access-control-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | elevator-access-control-installation-brooklyn | Elevator Access Control Installation | Brooklyn | up /elevator-access-control-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | elevator-access-control-installation-queens | Elevator Access Control Installation | Queens | up /elevator-access-control-installation-nyc | (347) 434-6392 | GBP Bronx
-LIVE | elevator-access-control-installation-bronx | Elevator Access Control Installation | Bronx | up /elevator-access-control-installation-nyc | (646) 490-0629 | GBP Bronx
+REBUILD | elevator-access-control-installation-bronx | Elevator Access Control Installation | Bronx | up /elevator-access-control-installation-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | elevator-access-control-installation-staten-island | Elevator Access Control Installation | Staten Island | up /elevator-access-control-installation-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | elevator-access-control-installation-nassau-county | Elevator Access Control Installation | Nassau | up /elevator-access-control-installation-long-island | (516) 346-5778 | GBP Brooklyn
 REBUILD | elevator-access-control-installation-suffolk-county | Elevator Access Control Installation | Suffolk | up /elevator-access-control-installation-long-island | (631) 407-2884 | GBP Brooklyn

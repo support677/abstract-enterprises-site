@@ -1,20 +1,20 @@
-# Blueprint audit (2026-12-24 10:28 UTC)
+# Blueprint audit (2026-12-24 14:06 UTC)
 
-Checked so far: 3,393 of 3,414 service pages (sweep position 920).
+Checked so far: 3,393 of 3,417 service pages (sweep position 1,220).
 Pass the full blueprint check: 354. Fail: 3,039.
-Sent back to the factory for a rebuild this run: 0
+Sent back to the factory for a rebuild this run: 1 (elevator-access-control-installation-bronx)
 
 ## Most common failures
 
-- 2,882 pages: missing <meta> twitter:image
-- 2,880 pages: no visible X date
-- 2,814 pages: missing <meta> twitter:description
-- 2,814 pages: missing <meta> twitter:title
-- 2,798 pages: missing <meta> twitter:card
+- 2,881 pages: missing <meta> twitter:image
+- 2,879 pages: no visible X date
+- 2,813 pages: missing <meta> twitter:description
+- 2,813 pages: missing <meta> twitter:title
+- 2,797 pages: missing <meta> twitter:card
 - 2,508 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
 - 2,502 pages: schema AggregateRating is not ratingValue N / reviewCount N
 - 2,492 pages: rating N / N not shown in visible text
-- 1,932 pages: missing <meta> og:description
+- 1,931 pages: missing <meta> og:description
 - 1,821 pages: rendered word count N (required N-N)
 - 1,811 pages: N figure images (exactly N required)
 - 1,779 pages: no dateModified in schema
@@ -24,9 +24,9 @@ Sent back to the factory for a rebuild this run: 0
 - 1,529 pages: no HowTo schema
 - 1,468 pages: N /api/contact forms (hero + detail required)
 - 1,464 pages: no BreadcrumbList schema
-- 1,417 pages: Service schema: no offers (Offer with the area's starting price)
-- 1,334 pages: meta description is N chars (required N-N)
-- 1,324 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
+- 1,416 pages: Service schema: no offers (Offer with the area's starting price)
+- 1,344 pages: meta description is N chars (required N-N)
+- 1,323 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
 - 979 pages: missing <meta> og:url
 - 973 pages: missing <meta> og:title
 - 734 pages: no LocalBusiness schema
