@@ -3,7 +3,7 @@
 # Anwar Dec 14 2026: "of course we need that mag lock installation page" - build the mag lock installation hubs, boroughs and counties next (keyword list + approved photos on file since Dec 7)
 # Anwar Dec 23 2026: "yes" - 16 PoE Camera Installation pages, hubs first (his keyword list on file)
 LIVE | poe-camera-installation-nyc | PoE Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-23T20:19Z factory | poe-camera-installation-long-island | PoE Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+LIVE | poe-camera-installation-long-island | PoE Camera Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | poe-camera-installation-hudson-valley | PoE Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 BUILDING 2026-12-23T20:19Z factory | poe-camera-installation-manhattan | PoE Camera Installation | Manhattan | up /poe-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 LIVE | poe-camera-installation-brooklyn | PoE Camera Installation | Brooklyn | up /poe-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
@@ -692,7 +692,7 @@ LIVE | security-camera-repair-madison-brooklyn-ny | Security Camera Repair | Mad
 LIVE | security-camera-repair-manhattan-beach-brooklyn-ny | Security Camera Repair | Manhattan Beach, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-mapleton-brooklyn-ny | Security Camera Repair | Mapleton, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-marine-park-brooklyn-ny | Security Camera Repair | Marine Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-23T20:19Z factory REBUILD | security-camera-repair-midwood-brooklyn-ny | Security Camera Repair | Midwood, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-midwood-brooklyn-ny | Security Camera Repair | Midwood, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-mill-basin-brooklyn-ny | Security Camera Repair | Mill Basin, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-new-lots-brooklyn-ny | Security Camera Repair | New Lots, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-new-utrecht-brooklyn-ny | Security Camera Repair | New Utrecht, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
