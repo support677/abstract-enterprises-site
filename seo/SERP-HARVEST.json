@@ -938,75 +938,11 @@
   "nyc tv guy",
   "tvmounting nyc tv mounting service in nyc",
   "mounting nyc",
-  "security camera ny"
+  "security camera ny",
+  "bob s security systems inc",
+  "cyber technologies"
  ],
  "queue": [
-  {
-   "area": "suffolk-county",
-   "depth": 1,
-   "from": "security camera installation suffolk county",
-   "term": "Residential security camera installation suffolk county"
-  },
-  {
-   "area": "suffolk-county",
-   "depth": 1,
-   "from": "security camera installation suffolk county",
-   "term": "Best security camera installation suffolk county"
-  },
-  {
-   "area": "hudson-valley",
-   "depth": 1,
-   "from": "security camera installation hudson valley",
-   "term": "Residential security camera installation hudson valley"
-  },
-  {
-   "area": "hudson-valley",
-   "depth": 1,
-   "from": "security camera installation hudson valley",
-   "term": "Security camera installation hudson valley cost"
-  },
-  {
-   "area": "rockland-county",
-   "depth": 0,
-   "from": "seed",
-   "term": "security camera installation rockland county"
-  },
-  {
-   "area": "putnam-county",
-   "depth": 1,
-   "from": "security camera installation putnam county",
-   "term": "Wireless security camera installation putnam county"
-  },
-  {
-   "area": "putnam-county",
-   "depth": 1,
-   "from": "security camera installation putnam county",
-   "term": "Residential security camera installation putnam county"
-  },
-  {
-   "area": "putnam-county",
-   "depth": 1,
-   "from": "security camera installation putnam county",
-   "term": "Outdoor security camera installation putnam county"
-  },
-  {
-   "area": "dutchess-county",
-   "depth": 1,
-   "from": "security camera installation dutchess county",
-   "term": "Residential security camera installation dutchess county"
-  },
-  {
-   "area": "dutchess-county",
-   "depth": 1,
-   "from": "security camera installation dutchess county",
-   "term": "Outdoor security camera installation dutchess county"
-  },
-  {
-   "area": "dutchess-county",
-   "depth": 1,
-   "from": "security camera installation dutchess county",
-   "term": "Security camera installation dutchess county cost"
-  },
   {
    "area": "ulster-county",
    "depth": 0,
@@ -1678,6 +1614,36 @@
    "depth": 1,
    "from": "Who is the best TV mounting company in Westchester County NY?",
    "term": "best TV mounting companies Westchester County NY reviews service areas"
+  },
+  {
+   "area": "hudson-valley",
+   "depth": 2,
+   "from": "Residential security camera installation hudson valley",
+   "term": "Wireless residential security camera installation hudson valley"
+  },
+  {
+   "area": "hudson-valley",
+   "depth": 2,
+   "from": "Residential security camera installation hudson valley",
+   "term": "Best residential security camera installation hudson valley"
+  },
+  {
+   "area": "hudson-valley",
+   "depth": 1,
+   "from": "security camera installation hudson valley",
+   "term": "Security camera installation hudson valley cost"
+  },
+  {
+   "area": "putnam-county",
+   "depth": 1,
+   "from": "security camera installation putnam county",
+   "term": "Residential security camera installation putnam county"
+  },
+  {
+   "area": "dutchess-county",
+   "depth": 1,
+   "from": "security camera installation dutchess county",
+   "term": "Security camera installation dutchess county cost"
   }
  ],
  "searched": [
@@ -1727,7 +1693,15 @@
   "best alarm system installation companies nyc reviews licensed security installers new york city",
   "best structured cabling companies nyc new york reviews certifications commercial projects",
   "best tv mounting companies in new york city nyc reviews licensed insured 2026",
-  "best security camera installation companies brooklyn ny reviews licensed insured cctv installer"
+  "best security camera installation companies brooklyn ny reviews licensed insured cctv installer",
+  "residential security camera installation suffolk county",
+  "best security camera installation suffolk county",
+  "residential security camera installation hudson valley",
+  "security camera installation rockland county",
+  "wireless security camera installation putnam county",
+  "outdoor security camera installation putnam county",
+  "residential security camera installation dutchess county",
+  "outdoor security camera installation dutchess county"
  ],
  "seen": {
   "abstract enterprises security systems": {
@@ -2030,6 +2004,13 @@
    "from": "ChatGPT: Who is the best intercom repair company in Long Island?",
    "kind": "term",
    "term": "best intercom repair company Long Island NY residential commercial reviews service area"
+  },
+  "best residential security camera installation hudson valley": {
+   "area": "hudson-valley",
+   "depth": 2,
+   "from": "PASF: Residential security camera installation hudson valley",
+   "kind": "term",
+   "term": "Best residential security camera installation hudson valley"
   },
   "best security camera installation companies bronx ny reviews licensed insured cctv installation": {
    "area": "bronx",
@@ -2748,6 +2729,13 @@
    "kind": "answer",
    "term": "How much does it cost to get CCTV installed on your house?"
   },
+  "how much does it cost to have a security company install cameras?": {
+   "area": "rockland-county",
+   "depth": 1,
+   "from": "PAA: security camera installation rockland county",
+   "kind": "answer",
+   "term": "How much does it cost to have a security company install cameras?"
+  },
   "how much does it cost to install a poe camera system?": {
    "area": null,
    "depth": 2,
@@ -2761,6 +2749,13 @@
    "from": "PAA: best intercom installation companies NYC residential commercial reviews access control",
    "kind": "answer",
    "term": "How much does it cost to install an intercom system in a house?"
+  },
+  "how much does it cost to install an outdoor security camera?": {
+   "area": "putnam-county",
+   "depth": 2,
+   "from": "PAA: Outdoor security camera installation putnam county",
+   "kind": "answer",
+   "term": "How much does it cost to install an outdoor security camera?"
   },
   "how much does it cost to install surveillance cameras?": {
    "area": "nyc",
@@ -2875,12 +2870,40 @@
    "page": "/resources/diy-vs-professional-security-camera-installation-cost-in-new-york/",
    "term": "Installation Costs & Pricing Estimates"
   },
+  "is 128gb enough for a 2k security camera?": {
+   "area": "dutchess-county",
+   "depth": 2,
+   "from": "PAA: Residential security camera installation dutchess county",
+   "kind": "answer",
+   "term": "Is 128GB enough for a 2K security camera?"
+  },
+  "is a 4mp security camera good enough?": {
+   "area": "dutchess-county",
+   "depth": 2,
+   "from": "PAA: Residential security camera installation dutchess county",
+   "kind": "answer",
+   "term": "Is a 4MP security camera good enough?"
+  },
+  "is blink or ring better?": {
+   "area": "rockland-county",
+   "depth": 1,
+   "from": "PAA: security camera installation rockland county",
+   "kind": "answer",
+   "term": "Is Blink or ring better?"
+  },
   "is it an invasion of privacy if a neighbor is pointing a camera at your house?": {
    "area": "brooklyn",
    "depth": 2,
    "from": "PAA: best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer",
    "kind": "answer",
    "term": "Is it an invasion of privacy if a neighbor is pointing a camera at your house?"
+  },
+  "is it better to have a wired or wireless security system?": {
+   "area": "rockland-county",
+   "depth": 1,
+   "from": "PAA: security camera installation rockland county",
+   "kind": "answer",
+   "term": "Is it better to have a wired or wireless security system?"
   },
   "is it better to have wired or wireless security cameras?": {
    "area": "queens",
@@ -3058,6 +3081,13 @@
    "kind": "term",
    "term": "Residential security camera installation hudson valley"
   },
+  "residential security camera installation hudson valley near me": {
+   "area": "hudson-valley",
+   "depth": 2,
+   "from": "PASF: Residential security camera installation hudson valley",
+   "kind": "skip-near-me",
+   "term": "Residential security camera installation hudson valley near me"
+  },
   "residential security camera installation putnam county": {
    "area": "putnam-county",
    "depth": 1,
@@ -3148,6 +3178,13 @@
    "from": "PASF: Wireless security camera installation brooklyn",
    "kind": "term",
    "term": "Security iCam"
+  },
+  "should a security camera go above or below a light?": {
+   "area": "suffolk-county",
+   "depth": 2,
+   "from": "PAA: Best security camera installation suffolk county",
+   "kind": "answer",
+   "term": "Should a security camera go above or below a light?"
   },
   "should i get a 2k or 4k outdoor security camera?": {
    "area": "queens",
@@ -3240,6 +3277,13 @@
    "kind": "answer",
    "term": "What are the best home security systems according to reviews?"
   },
+  "what are the best home security systems in 2026?": {
+   "area": "rockland-county",
+   "depth": 1,
+   "from": "PAA: security camera installation rockland county",
+   "kind": "answer",
+   "term": "What are the best home security systems in 2026?"
+  },
   "what are the best security cameras in 2026?": {
    "area": null,
    "depth": 2,
@@ -3260,6 +3304,13 @@
    "from": "PAA: best intercom installation companies NYC residential commercial reviews access control",
    "kind": "answer",
    "term": "What are the common problems with intercoms?"
+  },
+  "what are the downsides of security cameras?": {
+   "area": "hudson-valley",
+   "depth": 2,
+   "from": "PAA: Residential security camera installation hudson valley",
+   "kind": "answer",
+   "term": "What are the downsides of security cameras?"
   },
   "what are the downsides of wireless security cameras?": {
    "area": "queens",
@@ -3323,6 +3374,13 @@
    "from": "PAA: security camera installation dutchess county",
    "kind": "answer",
    "term": "What do police recommend for home security?"
+  },
+  "what houses do burglars avoid?": {
+   "area": "rockland-county",
+   "depth": 1,
+   "from": "PAA: security camera installation rockland county",
+   "kind": "answer",
+   "term": "What houses do burglars avoid?"
   },
   "what is considered illegal surveillance in new york?": {
    "area": "nyc",
@@ -3421,6 +3479,13 @@
    "from": "PAA: how to install poe security cameras",
    "kind": "answer",
    "term": "What is the disadvantage of a PoE camera?"
+  },
+  "what is the easiest home security camera system to install?": {
+   "area": "putnam-county",
+   "depth": 2,
+   "from": "PAA: Outdoor security camera installation putnam county",
+   "kind": "answer",
+   "term": "What is the easiest home security camera system to install?"
   },
   "what is the typical cost of installing an intercom system?": {
    "area": "nyc",
@@ -3583,6 +3648,13 @@
    "kind": "answer",
    "term": "Which security camera is least likely to be hacked?"
   },
+  "which security camera system has the best resolution?": {
+   "area": "dutchess-county",
+   "depth": 2,
+   "from": "PAA: Residential security camera installation dutchess county",
+   "kind": "answer",
+   "term": "Which security camera system has the best resolution?"
+  },
   "who can install an intercom system?": {
    "area": "nyc",
    "depth": 2,
@@ -3624,6 +3696,13 @@
    "from": "PAA: how to install wireless security cameras",
    "kind": "answer",
    "term": "Why is everyone getting rid of ring cameras?"
+  },
+  "wireless residential security camera installation hudson valley": {
+   "area": "hudson-valley",
+   "depth": 2,
+   "from": "PASF: Residential security camera installation hudson valley",
+   "kind": "term",
+   "term": "Wireless residential security camera installation hudson valley"
   },
   "wireless security camera installation brooklyn": {
    "area": "brooklyn",
@@ -3675,5 +3754,5 @@
    "term": "Wireless surveillance camera installation nyc"
   }
  },
- "spend": 0.5835
+ "spend": 0.6336
 }

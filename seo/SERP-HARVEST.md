@@ -1,6 +1,6 @@
 # SERP harvest - every term Google shows, its own page
 
-Searches run: 47 · terms found: 277 · queue left: 123 · DataForSEO spend: $0.58
+Searches run: 55 · terms found: 292 · queue left: 117 · DataForSEO spend: $0.63
 
 Silo linking: term page -> its area page (neighborhood -> borough/county -> hub).
 
@@ -14,7 +14,7 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | Installation Costs & Pricing Estimates | - | 1 | Web Guide: security camera installation |
 | National & Brand-Specific Installation Services | - | 1 | Web Guide: security camera installation |
 
-## Answer pages (PAA questions) (151)
+## Answer pages (PAA questions) (163)
 
 | term | area | depth | found on |
 |---|---|---|---|
@@ -33,12 +33,16 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | What are the top 3 camera brands? | brooklyn | 2 | PAA: Residential security camera installation brooklyn |
 | Which CCTV is better, wired or wireless? | brooklyn | 1 | PAA: cctv camera installation brooklyn |
 | How to block a neighbour's security camera? | dutchess-county | 1 | PAA: surveillance camera installation dutchess county |
+| Is 128GB enough for a 2K security camera? | dutchess-county | 2 | PAA: Residential security camera installation dutchess county |
+| Is a 4MP security camera good enough? | dutchess-county | 2 | PAA: Residential security camera installation dutchess county |
 | Is there a security camera that doesn't charge a monthly fee? | dutchess-county | 1 | PAA: security camera installation dutchess county |
 | What do police recommend for home security? | dutchess-county | 1 | PAA: security camera installation dutchess county |
 | Which brand of home security camera is considered the best? | dutchess-county | 1 | PAA: security camera installation dutchess county |
+| Which security camera system has the best resolution? | dutchess-county | 2 | PAA: Residential security camera installation dutchess county |
 | Can my boss watch me on camera all day? | hudson-valley | 1 | PAA: surveillance camera installation hudson valley |
 | Can my employer listen to my conversations on CCTV? | hudson-valley | 1 | PAA: surveillance camera installation hudson valley |
 | Can your neighbor record you in your backyard? | hudson-valley | 1 | PAA: security camera installation hudson valley |
+| What are the downsides of security cameras? | hudson-valley | 2 | PAA: Residential security camera installation hudson valley |
 | Is it illegal for my neighbor to have a camera pointing directly at my property? | long-island | 1 | PAA: surveillance camera installation long island |
 | Can someone video record me at work without my permission? | manhattan | 1 | PAA: security camera installation manhattan |
 | Can you tell a neighbor to stay off your property? | manhattan | 1 | PAA: security camera installation manhattan |
@@ -112,14 +116,21 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | Who would fix an intercom? | nyc | 2 | PAA: best intercom repair companies NYC New York City residential commercial reviews |
 | Can I install CCTV myself? | putnam-county | 1 | PAA: cctv camera installation putnam county |
 | Can I put a camera in my house without my husband knowing? | putnam-county | 1 | PAA: surveillance camera installation putnam county |
+| How much does it cost to install an outdoor security camera? | putnam-county | 2 | PAA: Outdoor security camera installation putnam county |
 | What is the average cost of installing security cameras? | putnam-county | 1 | PAA: security camera installation putnam county |
 | What is the average labor cost to install security cameras? | putnam-county | 1 | PAA: security camera installation putnam county |
+| What is the easiest home security camera system to install? | putnam-county | 2 | PAA: Outdoor security camera installation putnam county |
 | Do I hire a handyman to install my security cameras? | queens | 1 | PAA: security camera installation queens |
 | How much does Geek Squad charge to install security cameras? | queens | 1 | PAA: security camera installation queens |
 | Is it better to have wired or wireless security cameras? | queens | 1 | PAA: security camera installation queens |
 | Should I get a 2K or 4K outdoor security camera? | queens | 1 | PAA: security camera installation queens |
 | What are the downsides of wireless security cameras? | queens | 1 | PAA: security camera installation queens |
 | Which security camera is least likely to be hacked? | queens | 1 | PAA: security camera installation queens |
+| How much does it cost to have a security company install cameras? | rockland-county | 1 | PAA: security camera installation rockland county |
+| Is Blink or ring better? | rockland-county | 1 | PAA: security camera installation rockland county |
+| Is it better to have a wired or wireless security system? | rockland-county | 1 | PAA: security camera installation rockland county |
+| What are the best home security systems in 2026? | rockland-county | 1 | PAA: security camera installation rockland county |
+| What houses do burglars avoid? | rockland-county | 1 | PAA: security camera installation rockland county |
 | Can I point my security camera at my neighbors? | staten-island | 1 | PAA: security camera installation staten island |
 | Can a neighbor point a camera at your house in NYS? | staten-island | 1 | PAA: security camera installation staten island |
 | Can my husband put cameras in the house without my permission? | staten-island | 1 | PAA: security camera installation staten island |
@@ -131,6 +142,7 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | What is the cheapest home surveillance system? | staten-island | 1 | PAA: surveillance camera installation staten island |
 | Which company offers the best home security cameras? | staten-island | 1 | PAA: surveillance camera installation staten island |
 | Are your neighbours allowed to use surveillance cameras? | suffolk-county | 1 | PAA: surveillance camera installation suffolk county |
+| Should a security camera go above or below a light? | suffolk-county | 2 | PAA: Best security camera installation suffolk county |
 | What is the best way to hide a security camera? | suffolk-county | 1 | PAA: surveillance camera installation suffolk county |
 | Can I install CCTV by myself? | westchester-county | 1 | PAA: cctv camera installation westchester county |
 | Is it illegal for security cameras to record audio in NY? | westchester-county | 1 | PAA: security camera installation westchester county |
@@ -170,7 +182,7 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | Why are people getting rid of ring doorbells? | - | 2 | PAA: best buy vs local security camera installer |
 | Why is everyone getting rid of ring cameras? | - | 2 | PAA: how to install wireless security cameras |
 
-## Term pages (PASF / related searches) (117)
+## Term pages (PASF / related searches) (119)
 
 | term | area | depth | found on |
 |---|---|---|---|
@@ -203,8 +215,10 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | Outdoor security camera installation dutchess county | dutchess-county | 1 | PASF: security camera installation dutchess county |
 | Residential security camera installation dutchess county | dutchess-county | 1 | PASF: security camera installation dutchess county |
 | Security camera installation dutchess county cost | dutchess-county | 1 | PASF: security camera installation dutchess county |
+| Best residential security camera installation hudson valley | hudson-valley | 2 | PASF: Residential security camera installation hudson valley |
 | Residential security camera installation hudson valley | hudson-valley | 1 | PASF: security camera installation hudson valley |
 | Security camera installation hudson valley cost | hudson-valley | 1 | PASF: security camera installation hudson valley |
+| Wireless residential security camera installation hudson valley | hudson-valley | 2 | PASF: Residential security camera installation hudson valley |
 | Long Island NY door buzzer intercom repair company reviews service | long-island | 1 | ChatGPT: Who is the best door buzzer repair company in Long Island? |
 | Outdoor surveillance camera installation long island | long-island | 1 | PASF: surveillance camera installation long island |
 | Wireless surveillance camera installation long island | long-island | 1 | PASF: surveillance camera installation long island |
@@ -298,10 +312,11 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 |---|---|---|---|
 | Best buy vs local security camera installer reddit | - | 2 | PASF: best buy vs local security camera installer |
 
-## Skipped - near me (2)
+## Skipped - near me (3)
 
 | term | area | depth | found on |
 |---|---|---|---|
+| Residential security camera installation hudson valley near me | hudson-valley | 2 | PASF: Residential security camera installation hudson valley |
 | Security camera installation near me | nyc | 1 | PASF: surveillance camera installation nyc |
 | Cctv camera installation westchester county near me | westchester-county | 1 | PASF: cctv camera installation westchester county |
 
@@ -390,4 +405,4 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 
 ## Competitors seen
 
-4wires communications, access control nyc, all action alarm, apb security systems inc, brooklyn intercom security systems pros, catskill security systems, cctv solomon s security solutions, city smart systems, computer settings inc electronics repair center and security cameras installers, country home security services inc, douglas security system, downtown door repair security intercoms, doyle security systems, dv comm systems cabling nyc, eddies security systems, elite security group, ez security ny, greensite security systems, intercoms access control security systems alarm installation lock and tech usa, jp security llc, knight security systems, linkedup security, long island security systems, maximum cabling, mounting nyc, new tech cabling, new york empire intercom security systems, no fear security, ny highline integrated security systems, ny security camera installers, nyc intercom security solutions, nyc tv guy, protech surveillance, rockland orange security cameras and low voltage installers, safe sound ny, securetech systems, security camera installation bilco electric and datacom, security camera ny, security hawk llc, security icam security camera installations, simon security systems, staten island camera intercom pro, suffolk security systems, total security integrated systems security camera installations, tvmounting nyc tv mounting service in nyc, vector security poughkeepsie ny, vivint, westchester security systems, yda security systems nyc
+4wires communications, access control nyc, all action alarm, apb security systems inc, bob s security systems inc, brooklyn intercom security systems pros, catskill security systems, cctv solomon s security solutions, city smart systems, computer settings inc electronics repair center and security cameras installers, country home security services inc, cyber technologies, douglas security system, downtown door repair security intercoms, doyle security systems, dv comm systems cabling nyc, eddies security systems, elite security group, ez security ny, greensite security systems, intercoms access control security systems alarm installation lock and tech usa, jp security llc, knight security systems, linkedup security, long island security systems, maximum cabling, mounting nyc, new tech cabling, new york empire intercom security systems, no fear security, ny highline integrated security systems, ny security camera installers, nyc intercom security solutions, nyc tv guy, protech surveillance, rockland orange security cameras and low voltage installers, safe sound ny, securetech systems, security camera installation bilco electric and datacom, security camera ny, security hawk llc, security icam security camera installations, simon security systems, staten island camera intercom pro, suffolk security systems, total security integrated systems security camera installations, tvmounting nyc tv mounting service in nyc, vector security poughkeepsie ny, vivint, westchester security systems, yda security systems nyc
