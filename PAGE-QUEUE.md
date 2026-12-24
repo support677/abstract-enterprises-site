@@ -9,7 +9,7 @@ LIVE | poe-camera-installation-manhattan | PoE Camera Installation | Manhattan |
 LIVE | poe-camera-installation-brooklyn | PoE Camera Installation | Brooklyn | up /poe-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | poe-camera-installation-queens | PoE Camera Installation | Queens | up /poe-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 LIVE | poe-camera-installation-bronx | PoE Camera Installation | Bronx | up /poe-camera-installation-nyc | (646) 490-0629 | GBP Bronx
-BUILDING 2026-12-23T23:08Z factory | poe-camera-installation-staten-island | PoE Camera Installation | Staten Island | up /poe-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | poe-camera-installation-staten-island | PoE Camera Installation | Staten Island | up /poe-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | poe-camera-installation-nassau-county | PoE Camera Installation | Nassau | up /poe-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | poe-camera-installation-suffolk-county | PoE Camera Installation | Suffolk | up /poe-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | poe-camera-installation-westchester-county | PoE Camera Installation | Westchester | up /poe-camera-installation-hudson-valley | (914) 877-2578 | GBP Bronx
@@ -710,7 +710,7 @@ LIVE | security-camera-repair-south-slope-brooklyn-ny | Security Camera Repair |
 LIVE | security-camera-repair-south-williamsburg-brooklyn-ny | Security Camera Repair | South Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-repair-spring-creek-brooklyn-ny | Security Camera Repair | Spring Creek, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-starrett-city-brooklyn-ny | Security Camera Repair | Starrett City, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-23T23:08Z factory REBUILD | security-camera-repair-stuyvesant-heights-brooklyn-ny | Security Camera Repair | Stuyvesant Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-stuyvesant-heights-brooklyn-ny | Security Camera Repair | Stuyvesant Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-sunset-park-brooklyn-ny | Security Camera Repair | Sunset Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-vinegar-hill-brooklyn-ny | Security Camera Repair | Vinegar Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-23T23:08Z factory REBUILD | security-camera-repair-weeksville-brooklyn-ny | Security Camera Repair | Weeksville, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
