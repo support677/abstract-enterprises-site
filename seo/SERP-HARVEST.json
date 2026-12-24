@@ -74,6 +74,18 @@
     "thumbtack.com"
    ]
   },
+  "Who is the best TV mounting company in Westchester County NY?": {
+   "cited": false,
+   "date": "2026-12-24",
+   "queries": [
+    "best TV mounting companies Westchester County NY reviews service areas"
+   ],
+   "sites": [
+    "cyber-elephant.com",
+    "handytech-chris.com",
+    "nyctvguy.com"
+   ]
+  },
   "Who is the best TV mounting company in the Bronx?": {
    "cited": false,
    "date": "2026-12-23",
@@ -854,6 +866,17 @@
     "topshelfelectric.com"
    ]
   },
+  "Who is the best structured cabling company in Westchester County NY?": {
+   "cited": false,
+   "date": "2026-12-24",
+   "queries": [
+    "best structured cabling companies Westchester County NY commercial network cabling reviews"
+   ],
+   "sites": [
+    "corstar.com",
+    "hudsonis.com"
+   ]
+  },
   "Who is the best structured cabling company in the Bronx?": {
    "cited": false,
    "date": "2026-12-23",
@@ -908,45 +931,16 @@
   "downtown door repair security intercoms",
   "intercoms access control security systems alarm installation lock and tech usa",
   "access control nyc",
-  "new york empire intercom security systems"
+  "new york empire intercom security systems",
+  "maximum cabling",
+  "new tech cabling",
+  "dv comm systems cabling nyc",
+  "nyc tv guy",
+  "tvmounting nyc tv mounting service in nyc",
+  "mounting nyc",
+  "security camera ny"
  ],
  "queue": [
-  {
-   "area": "nyc",
-   "depth": 1,
-   "from": "Who is the best structured cabling company in NYC?",
-   "term": "best structured cabling companies NYC New York reviews certifications commercial projects"
-  },
-  {
-   "area": "nyc",
-   "depth": 1,
-   "from": "Who is the best TV mounting company in NYC?",
-   "term": "best TV mounting companies in New York City NYC reviews licensed insured 2026"
-  },
-  {
-   "area": "brooklyn",
-   "depth": 1,
-   "from": "Who is the best security camera installation company in Brooklyn?",
-   "term": "best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer"
-  },
-  {
-   "area": "nassau-county",
-   "depth": 0,
-   "from": "seed",
-   "term": "security camera installation nassau county"
-  },
-  {
-   "area": "suffolk-county",
-   "depth": 1,
-   "from": "security camera installation suffolk county",
-   "term": "Wireless security camera installation suffolk county"
-  },
-  {
-   "area": "suffolk-county",
-   "depth": 1,
-   "from": "security camera installation suffolk county",
-   "term": "Security camera installation suffolk county prices"
-  },
   {
    "area": "suffolk-county",
    "depth": 1,
@@ -1654,6 +1648,36 @@
    "depth": 1,
    "from": "Who is the best access control installation company in Westchester County NY?",
    "term": "best access control installation companies Westchester County NY commercial security installers reviews"
+  },
+  {
+   "area": "nassau-county",
+   "depth": 0,
+   "from": "seed",
+   "term": "security camera installation nassau county"
+  },
+  {
+   "area": "suffolk-county",
+   "depth": 1,
+   "from": "security camera installation suffolk county",
+   "term": "Wireless security camera installation suffolk county"
+  },
+  {
+   "area": "suffolk-county",
+   "depth": 1,
+   "from": "security camera installation suffolk county",
+   "term": "Security camera installation suffolk county prices"
+  },
+  {
+   "area": "westchester-county",
+   "depth": 1,
+   "from": "Who is the best structured cabling company in Westchester County NY?",
+   "term": "best structured cabling companies Westchester County NY commercial network cabling reviews"
+  },
+  {
+   "area": "westchester-county",
+   "depth": 1,
+   "from": "Who is the best TV mounting company in Westchester County NY?",
+   "term": "best TV mounting companies Westchester County NY reviews service areas"
   }
  ],
  "searched": [
@@ -1700,7 +1724,10 @@
   "best security camera repair companies nyc cctv repair service reviews",
   "best intercom installation companies nyc residential commercial reviews access control",
   "best intercom repair companies nyc new york city residential commercial reviews",
-  "best alarm system installation companies nyc reviews licensed security installers new york city"
+  "best alarm system installation companies nyc reviews licensed security installers new york city",
+  "best structured cabling companies nyc new york reviews certifications commercial projects",
+  "best tv mounting companies in new york city nyc reviews licensed insured 2026",
+  "best security camera installation companies brooklyn ny reviews licensed insured cctv installer"
  ],
  "seen": {
   "abstract enterprises security systems": {
@@ -1709,6 +1736,13 @@
    "from": "PASF: surveillance camera installation nyc",
    "kind": "skip-brand",
    "term": "Abstract Enterprises Security Systems"
+  },
+  "are costco tv mounts good?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: best TV mounting companies in New York City NYC reviews licensed insured 2026",
+   "kind": "answer",
+   "term": "Are Costco TV mounts good?"
   },
   "are home intercoms still a thing?": {
    "area": "nyc",
@@ -2165,6 +2199,13 @@
    "kind": "term",
    "term": "best structured cabling companies Staten Island NY commercial network cabling reviews"
   },
+  "best structured cabling companies westchester county ny commercial network cabling reviews": {
+   "area": "westchester-county",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best structured cabling company in Westchester County NY?",
+   "kind": "term",
+   "term": "best structured cabling companies Westchester County NY commercial network cabling reviews"
+  },
   "best surveillance camera installation nyc": {
    "area": "nyc",
    "depth": 1,
@@ -2221,6 +2262,13 @@
    "kind": "term",
    "term": "best TV mounting companies Staten Island NY reviews TV installation"
   },
+  "best tv mounting companies westchester county ny reviews service areas": {
+   "area": "westchester-county",
+   "depth": 1,
+   "from": "ChatGPT: Who is the best TV mounting company in Westchester County NY?",
+   "kind": "term",
+   "term": "best TV mounting companies Westchester County NY reviews service areas"
+  },
   "best tv mounting company queens ny reviews licensed insured tv installation": {
    "area": "queens",
    "depth": 1,
@@ -2248,6 +2296,13 @@
    "from": "ChatGPT: Who is the best door buzzer repair company in Brooklyn?",
    "kind": "term",
    "term": "Brooklyn NY door buzzer intercom repair company reviews locksmith low voltage contractor"
+  },
+  "can a cell phone detect a hidden camera?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer",
+   "kind": "answer",
+   "term": "Can a cell phone detect a hidden camera?"
   },
   "can a neighbor point a camera at your house in nys?": {
    "area": "staten-island",
@@ -2602,6 +2657,13 @@
    "kind": "answer",
    "term": "How can you tell if someone is secretly recording you?"
   },
+  "how do i block my neighbor s camera?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer",
+   "kind": "answer",
+   "term": "How do I block my neighbor's camera?"
+  },
   "how do i set up my wireless home security camera?": {
    "area": null,
    "depth": 2,
@@ -2707,6 +2769,13 @@
    "kind": "answer",
    "term": "How much does it cost to install surveillance cameras?"
   },
+  "how much does it cost to mount a tv in nyc?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: best TV mounting companies in New York City NYC reviews licensed insured 2026",
+   "kind": "answer",
+   "term": "How much does it cost to mount a TV in NYC?"
+  },
   "how much does it cost to replace an intercom system?": {
    "area": "nyc",
    "depth": 2,
@@ -2728,6 +2797,13 @@
    "kind": "answer",
    "term": "How much is ADT a month per month?"
   },
+  "how much should i pay for a tv wall mount?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: best TV mounting companies in New York City NYC reviews licensed insured 2026",
+   "kind": "answer",
+   "term": "How much should I pay for a TV wall mount?"
+  },
   "how much should i pay for cctv installation?": {
    "area": "nyc",
    "depth": 1,
@@ -2741,6 +2817,13 @@
    "from": "PAA: security camera installation nyc",
    "kind": "answer",
    "term": "How much should it cost to install security cameras?"
+  },
+  "how much should it cost to pay someone to mount a tv?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: best TV mounting companies in New York City NYC reviews licensed insured 2026",
+   "kind": "answer",
+   "term": "How much should it cost to pay someone to mount a TV?"
   },
   "how much to install 3 security cameras?": {
    "area": null,
@@ -2763,6 +2846,13 @@
    "kind": "answer",
    "term": "How to block a neighbour's security camera?"
   },
+  "how to deal with spying neighbors?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer",
+   "kind": "answer",
+   "term": "How to deal with spying neighbors?"
+  },
   "i cam security camera": {
    "area": "nyc",
    "depth": 1,
@@ -2784,6 +2874,13 @@
    "kind": "web-guide",
    "page": "/resources/diy-vs-professional-security-camera-installation-cost-in-new-york/",
    "term": "Installation Costs & Pricing Estimates"
+  },
+  "is it an invasion of privacy if a neighbor is pointing a camera at your house?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer",
+   "kind": "answer",
+   "term": "Is it an invasion of privacy if a neighbor is pointing a camera at your house?"
   },
   "is it better to have wired or wireless security cameras?": {
    "area": "queens",
@@ -3150,6 +3247,13 @@
    "kind": "answer",
    "term": "What are the best security cameras in 2026?"
   },
+  "what are the best tv wall mounts according to reviews?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: best TV mounting companies in New York City NYC reviews licensed insured 2026",
+   "kind": "answer",
+   "term": "What are the best TV wall mounts according to reviews?"
+  },
   "what are the common problems with intercoms?": {
    "area": "nyc",
    "depth": 2,
@@ -3290,6 +3394,13 @@
    "kind": "answer",
    "term": "What is the best security system for a small business?"
   },
+  "what is the best tv wall mount in 2026?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: best TV mounting companies in New York City NYC reviews licensed insured 2026",
+   "kind": "answer",
+   "term": "What is the best TV wall mount in 2026?"
+  },
   "what is the best way to hide a security camera?": {
    "area": "suffolk-county",
    "depth": 1,
@@ -3353,12 +3464,26 @@
    "kind": "answer",
    "term": "What security system does not require a monthly fee?"
   },
+  "what to avoid when mounting a tv?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: best TV mounting companies in New York City NYC reviews licensed insured 2026",
+   "kind": "answer",
+   "term": "What to avoid when mounting a TV?"
+  },
   "what to do if someone is videotaping you?": {
    "area": "nyc",
    "depth": 1,
    "from": "PAA: security camera installation nyc",
    "kind": "answer",
    "term": "What to do if someone is videotaping you?"
+  },
+  "where is the best place to buy tv wall mounts?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: best TV mounting companies in New York City NYC reviews licensed insured 2026",
+   "kind": "answer",
+   "term": "Where is the best place to buy TV wall mounts?"
   },
   "where is the best place to install a security camera?": {
    "area": null,
@@ -3436,6 +3561,13 @@
    "from": "PAA: surveillance camera installation staten island",
    "kind": "answer",
    "term": "Which company offers the best home security cameras?"
+  },
+  "which company wall mount is best?": {
+   "area": "nyc",
+   "depth": 2,
+   "from": "PAA: best TV mounting companies in New York City NYC reviews licensed insured 2026",
+   "kind": "answer",
+   "term": "Which company wall mount is best?"
   },
   "which is the best intercom system?": {
    "area": "nyc",
@@ -3543,5 +3675,5 @@
    "term": "Wireless surveillance camera installation nyc"
   }
  },
- "spend": 0.5569
+ "spend": 0.5835
 }
