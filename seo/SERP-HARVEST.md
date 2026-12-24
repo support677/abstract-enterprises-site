@@ -1,6 +1,6 @@
 # SERP harvest - every term Google shows, its own page
 
-Searches run: 55 · terms found: 292 · queue left: 117 · DataForSEO spend: $0.63
+Searches run: 61 · terms found: 317 · queue left: 111 · DataForSEO spend: $0.67
 
 Silo linking: term page -> its area page (neighborhood -> borough/county -> hub).
 
@@ -14,24 +14,48 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | Installation Costs & Pricing Estimates | - | 1 | Web Guide: security camera installation |
 | National & Brand-Specific Installation Services | - | 1 | Web Guide: security camera installation |
 
-## Answer pages (PAA questions) (163)
+## Answer pages (PAA questions) (188)
 
 | term | area | depth | found on |
 |---|---|---|---|
 | Do thieves avoid homes with cameras? | bronx | 1 | PAA: surveillance camera installation bronx |
 | Do you need a permit to install cameras? | bronx | 1 | PAA: surveillance camera installation bronx |
 | Can a cell phone detect a hidden camera? | brooklyn | 2 | PAA: best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer |
+| Can you replace an old intercom system? | brooklyn | 2 | PAA: best intercom repair companies Brooklyn NY reviews residential building intercom repair |
 | Do I need an electrician to install CCTV? | brooklyn | 1 | PAA: cctv camera installation brooklyn |
 | How do I block my neighbor's camera? | brooklyn | 2 | PAA: best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer |
+| How long does an intercom system last? | brooklyn | 2 | PAA: best intercom installation company Brooklyn NY reviews residential commercial intercom installers |
+| How much does an ADT house alarm cost? | brooklyn | 2 | PAA: best alarm system installation companies Brooklyn NY reviews licensed security installers |
+| How much does an apartment intercom cost? | brooklyn | 2 | PAA: best intercom repair companies Brooklyn NY reviews residential building intercom repair |
 | How much does it cost to get CCTV installed on your house? | brooklyn | 1 | PAA: cctv camera installation brooklyn |
+| How much does it cost to install an intercom in your house? | brooklyn | 2 | PAA: best intercom installation company Brooklyn NY reviews residential commercial intercom installers |
+| How much does it cost to install an intercom system? | brooklyn | 2 | PAA: best intercom installation company Brooklyn NY reviews residential commercial intercom installers |
 | How to deal with spying neighbors? | brooklyn | 2 | PAA: best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer |
 | Is it an invasion of privacy if a neighbor is pointing a camera at your house? | brooklyn | 2 | PAA: best security camera installation companies Brooklyn NY reviews licensed insured CCTV installer |
 | Is it illegal to put CCTV outside your house? | brooklyn | 1 | PAA: cctv camera installation brooklyn |
 | Is it worth installing security cameras? | brooklyn | 2 | PAA: Wireless security camera installation brooklyn |
+| What Security company does Elon Musk use? | brooklyn | 2 | PAA: best access control installation companies Brooklyn NY commercial reviews credentials |
+| What are the 3 best camera brands? | brooklyn | 2 | PAA: best security camera repair companies Brooklyn NY reviews CCTV repair |
+| What are the best commercial security systems? | brooklyn | 2 | PAA: best access control installation companies Brooklyn NY commercial reviews credentials |
 | What are the most reliable home security cameras? | brooklyn | 2 | PAA: Residential security camera installation brooklyn |
 | What are the three best home security systems? | brooklyn | 2 | PAA: Residential security camera installation brooklyn |
+| What are the top 10 security companies? | brooklyn | 2 | PAA: best access control installation companies Brooklyn NY commercial reviews credentials |
 | What are the top 3 camera brands? | brooklyn | 2 | PAA: Residential security camera installation brooklyn |
+| What are the top five security companies? | brooklyn | 2 | PAA: best access control installation companies Brooklyn NY commercial reviews credentials |
+| What are the top intercom companies? | brooklyn | 2 | PAA: best intercom repair companies Brooklyn NY reviews residential building intercom repair |
+| What is a common problem for CCTV? | brooklyn | 2 | PAA: best security camera repair companies Brooklyn NY reviews CCTV repair |
+| What is the average cost of a home security system installation? | brooklyn | 2 | PAA: best alarm system installation companies Brooklyn NY reviews licensed security installers |
+| What is the average lifespan of a security camera? | brooklyn | 2 | PAA: best security camera repair companies Brooklyn NY reviews CCTV repair |
+| What is the best anti-theft alarm system for a home door? | brooklyn | 2 | PAA: best alarm system installation companies Brooklyn NY reviews licensed security installers |
+| What is the best camera on the market right now? | brooklyn | 2 | PAA: best security camera repair companies Brooklyn NY reviews CCTV repair |
+| What is the best intercom system for apartment buildings? | brooklyn | 2 | PAA: best intercom repair companies Brooklyn NY reviews residential building intercom repair |
 | Which CCTV is better, wired or wireless? | brooklyn | 1 | PAA: cctv camera installation brooklyn |
+| Which camera brand is No. 1? | brooklyn | 2 | PAA: best security camera repair companies Brooklyn NY reviews CCTV repair |
+| Which camera brand is most reliable? | brooklyn | 2 | PAA: best security camera repair companies Brooklyn NY reviews CCTV repair |
+| Which company is the best Security company? | brooklyn | 2 | PAA: best access control installation companies Brooklyn NY commercial reviews credentials |
+| Who is ADT security's biggest competitor? | brooklyn | 2 | PAA: best access control installation companies Brooklyn NY commercial reviews credentials |
+| Who is the best alarm monitoring company? | brooklyn | 2 | PAA: best access control installation companies Brooklyn NY commercial reviews credentials |
+| Who is the biggest Security company in the USA? | brooklyn | 2 | PAA: best access control installation companies Brooklyn NY commercial reviews credentials |
 | How to block a neighbour's security camera? | dutchess-county | 1 | PAA: surveillance camera installation dutchess county |
 | Is 128GB enough for a 2K security camera? | dutchess-county | 2 | PAA: Residential security camera installation dutchess county |
 | Is a 4MP security camera good enough? | dutchess-county | 2 | PAA: Residential security camera installation dutchess county |
@@ -144,6 +168,7 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 | Are your neighbours allowed to use surveillance cameras? | suffolk-county | 1 | PAA: surveillance camera installation suffolk county |
 | Should a security camera go above or below a light? | suffolk-county | 2 | PAA: Best security camera installation suffolk county |
 | What is the best way to hide a security camera? | suffolk-county | 1 | PAA: surveillance camera installation suffolk county |
+| Can neighbours complain about ring doorbells? | ulster-county | 1 | PAA: security camera installation ulster county |
 | Can I install CCTV by myself? | westchester-county | 1 | PAA: cctv camera installation westchester county |
 | Is it illegal for security cameras to record audio in NY? | westchester-county | 1 | PAA: security camera installation westchester county |
 | What's the difference between CCTV and security cameras? | westchester-county | 1 | PAA: cctv camera installation westchester county |
@@ -405,4 +430,4 @@ Silo linking: term page -> its area page (neighborhood -> borough/county -> hub)
 
 ## Competitors seen
 
-4wires communications, access control nyc, all action alarm, apb security systems inc, bob s security systems inc, brooklyn intercom security systems pros, catskill security systems, cctv solomon s security solutions, city smart systems, computer settings inc electronics repair center and security cameras installers, country home security services inc, cyber technologies, douglas security system, downtown door repair security intercoms, doyle security systems, dv comm systems cabling nyc, eddies security systems, elite security group, ez security ny, greensite security systems, intercoms access control security systems alarm installation lock and tech usa, jp security llc, knight security systems, linkedup security, long island security systems, maximum cabling, mounting nyc, new tech cabling, new york empire intercom security systems, no fear security, ny highline integrated security systems, ny security camera installers, nyc intercom security solutions, nyc tv guy, protech surveillance, rockland orange security cameras and low voltage installers, safe sound ny, securetech systems, security camera installation bilco electric and datacom, security camera ny, security hawk llc, security icam security camera installations, simon security systems, staten island camera intercom pro, suffolk security systems, total security integrated systems security camera installations, tvmounting nyc tv mounting service in nyc, vector security poughkeepsie ny, vivint, westchester security systems, yda security systems nyc
+4wires communications, access control nyc, alarms r us, all action alarm, apb security systems inc, bob s security systems inc, brooklyn intercom security systems pros, brooklyn security systems masters, catskill security systems, cctv solomon s security solutions, city smart systems, computer settings inc electronics repair center and security cameras installers, country home security services inc, cyber technologies, doctor intercom same day intercom repair, douglas security system, downtown door repair security intercoms, doyle security systems, dv comm systems cabling nyc, eddies security systems, elite security group, ez security ny, greensite security systems, intercoms access control security systems alarm installation lock and tech usa, jp security llc, knight security systems, linkedup security, long island security systems, maximum cabling, mounting nyc, new tech cabling, new york empire intercom security systems, no fear security, ny highline integrated security systems, ny security camera installers, nyc intercom security solutions, nyc tv guy, protech surveillance, rockland orange security cameras and low voltage installers, safe sound ny, securetech systems, security camera installation bilco electric and datacom, security camera ny, security hawk llc, security icam security camera installations, simon security systems, staten island camera intercom pro, suffolk security systems, total security integrated systems security camera installations, tvmounting nyc tv mounting service in nyc, vantage security systems best home security cameras, vector security poughkeepsie ny, vivint, westchester security systems, yda security systems nyc

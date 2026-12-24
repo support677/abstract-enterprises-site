@@ -940,63 +940,13 @@
   "mounting nyc",
   "security camera ny",
   "bob s security systems inc",
-  "cyber technologies"
+  "cyber technologies",
+  "brooklyn security systems masters",
+  "vantage security systems best home security cameras",
+  "doctor intercom same day intercom repair",
+  "alarms r us"
  ],
  "queue": [
-  {
-   "area": "ulster-county",
-   "depth": 0,
-   "from": "seed",
-   "term": "security camera installation ulster county"
-  },
-  {
-   "area": "brooklyn",
-   "depth": 1,
-   "from": "Who is the best security camera repair company in Brooklyn?",
-   "term": "best security camera repair companies Brooklyn NY reviews CCTV repair"
-  },
-  {
-   "area": "brooklyn",
-   "depth": 1,
-   "from": "Who is the best intercom installation company in Brooklyn?",
-   "term": "best intercom installation company Brooklyn NY reviews residential commercial intercom installers"
-  },
-  {
-   "area": "brooklyn",
-   "depth": 1,
-   "from": "Who is the best intercom repair company in Brooklyn?",
-   "term": "best intercom repair companies Brooklyn NY reviews residential building intercom repair"
-  },
-  {
-   "area": "brooklyn",
-   "depth": 1,
-   "from": "Who is the best door buzzer repair company in Brooklyn?",
-   "term": "Brooklyn NY door buzzer intercom repair company reviews locksmith low voltage contractor"
-  },
-  {
-   "area": "brooklyn",
-   "depth": 1,
-   "from": "Who is the best alarm system installation company in Brooklyn?",
-   "term": "best alarm system installation companies Brooklyn NY reviews licensed security installers"
-  },
-  {
-   "area": "brooklyn",
-   "depth": 1,
-   "from": "Who is the best access control installation company in Brooklyn?",
-   "term": "best access control installation companies Brooklyn NY commercial reviews credentials"
-  },
-  {
-   "area": "brooklyn",
-   "depth": 1,
-   "from": "Who is the best structured cabling company in Brooklyn?",
-   "term": "best structured cabling companies Brooklyn NY reviews commercial network cabling contractors"
-  },
-  {
-   "area": "brooklyn",
-   "depth": 1,
-   "from": "Who is the best TV mounting company in Brooklyn?",
-   "term": "best TV mounting companies Brooklyn NY reviews licensed insured 2026"
-  },
   {
    "area": "queens",
    "depth": 1,
@@ -1644,6 +1594,24 @@
    "depth": 1,
    "from": "security camera installation dutchess county",
    "term": "Security camera installation dutchess county cost"
+  },
+  {
+   "area": "brooklyn",
+   "depth": 1,
+   "from": "Who is the best door buzzer repair company in Brooklyn?",
+   "term": "Brooklyn NY door buzzer intercom repair company reviews locksmith low voltage contractor"
+  },
+  {
+   "area": "brooklyn",
+   "depth": 1,
+   "from": "Who is the best structured cabling company in Brooklyn?",
+   "term": "best structured cabling companies Brooklyn NY reviews commercial network cabling contractors"
+  },
+  {
+   "area": "brooklyn",
+   "depth": 1,
+   "from": "Who is the best TV mounting company in Brooklyn?",
+   "term": "best TV mounting companies Brooklyn NY reviews licensed insured 2026"
   }
  ],
  "searched": [
@@ -1701,7 +1669,13 @@
   "wireless security camera installation putnam county",
   "outdoor security camera installation putnam county",
   "residential security camera installation dutchess county",
-  "outdoor security camera installation dutchess county"
+  "outdoor security camera installation dutchess county",
+  "security camera installation ulster county",
+  "best security camera repair companies brooklyn ny reviews cctv repair",
+  "best intercom installation company brooklyn ny reviews residential commercial intercom installers",
+  "best intercom repair companies brooklyn ny reviews residential building intercom repair",
+  "best alarm system installation companies brooklyn ny reviews licensed security installers",
+  "best access control installation companies brooklyn ny commercial reviews credentials"
  ],
  "seen": {
   "abstract enterprises security systems": {
@@ -2425,6 +2399,13 @@
    "kind": "answer",
    "term": "Can my wife put cameras in the house without my permission?"
   },
+  "can neighbours complain about ring doorbells?": {
+   "area": "ulster-county",
+   "depth": 1,
+   "from": "PAA: security camera installation ulster county",
+   "kind": "answer",
+   "term": "Can neighbours complain about ring doorbells?"
+  },
   "can someone have access to my ring camera without me knowing?": {
    "area": null,
    "depth": 2,
@@ -2445,6 +2426,13 @@
    "from": "PAA: security camera installation staten island",
    "kind": "answer",
    "term": "Can you have a camera recording the side yard of your house where your neighbors in Vuew?"
+  },
+  "can you replace an old intercom system?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best intercom repair companies Brooklyn NY reviews residential building intercom repair",
+   "kind": "answer",
+   "term": "Can you replace an old intercom system?"
   },
   "can you tell a neighbor to stay off your property?": {
    "area": "manhattan",
@@ -2673,6 +2661,13 @@
    "kind": "answer",
    "term": "How far can a wireless camera be from the router?"
   },
+  "how long does an intercom system last?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best intercom installation company Brooklyn NY reviews residential commercial intercom installers",
+   "kind": "answer",
+   "term": "How long does an intercom system last?"
+  },
   "how many security cameras should a house have?": {
    "area": null,
    "depth": 2,
@@ -2700,6 +2695,20 @@
    "from": "PAA: cctv camera installation nyc",
    "kind": "answer",
    "term": "How much does a CCTV camera installation cost?"
+  },
+  "how much does an adt house alarm cost?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best alarm system installation companies Brooklyn NY reviews licensed security installers",
+   "kind": "answer",
+   "term": "How much does an ADT house alarm cost?"
+  },
+  "how much does an apartment intercom cost?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best intercom repair companies Brooklyn NY reviews residential building intercom repair",
+   "kind": "answer",
+   "term": "How much does an apartment intercom cost?"
   },
   "how much does best buy charge to install security cameras?": {
    "area": null,
@@ -2743,12 +2752,26 @@
    "kind": "answer",
    "term": "How much does it cost to install a PoE camera system?"
   },
+  "how much does it cost to install an intercom in your house?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best intercom installation company Brooklyn NY reviews residential commercial intercom installers",
+   "kind": "answer",
+   "term": "How much does it cost to install an intercom in your house?"
+  },
   "how much does it cost to install an intercom system in a house?": {
    "area": "nyc",
    "depth": 2,
    "from": "PAA: best intercom installation companies NYC residential commercial reviews access control",
    "kind": "answer",
    "term": "How much does it cost to install an intercom system in a house?"
+  },
+  "how much does it cost to install an intercom system?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best intercom installation company Brooklyn NY reviews residential commercial intercom installers",
+   "kind": "answer",
+   "term": "How much does it cost to install an intercom system?"
   },
   "how much does it cost to install an outdoor security camera?": {
    "area": "putnam-county",
@@ -3263,12 +3286,26 @@
    "kind": "answer",
    "term": "What are people replacing Ring cameras with?"
   },
+  "what are the 3 best camera brands?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best security camera repair companies Brooklyn NY reviews CCTV repair",
+   "kind": "answer",
+   "term": "What are the 3 best camera brands?"
+  },
   "what are the best access control systems for commercial doors?": {
    "area": "nyc",
    "depth": 2,
    "from": "PAA: best intercom installation companies NYC residential commercial reviews access control",
    "kind": "answer",
    "term": "What are the best access control systems for commercial doors?"
+  },
+  "what are the best commercial security systems?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best access control installation companies Brooklyn NY commercial reviews credentials",
+   "kind": "answer",
+   "term": "What are the best commercial security systems?"
   },
   "what are the best home security systems according to reviews?": {
    "area": "nyc",
@@ -3354,6 +3391,13 @@
    "kind": "answer",
    "term": "What are the three best home security systems?"
   },
+  "what are the top 10 security companies?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best access control installation companies Brooklyn NY commercial reviews credentials",
+   "kind": "answer",
+   "term": "What are the top 10 security companies?"
+  },
   "what are the top 3 camera brands?": {
    "area": "brooklyn",
    "depth": 2,
@@ -3361,12 +3405,26 @@
    "kind": "answer",
    "term": "What are the top 3 camera brands?"
   },
+  "what are the top five security companies?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best access control installation companies Brooklyn NY commercial reviews credentials",
+   "kind": "answer",
+   "term": "What are the top five security companies?"
+  },
   "what are the top five security systems?": {
    "area": "nyc",
    "depth": 2,
    "from": "PAA: best alarm system installation companies NYC reviews licensed security installers New York City",
    "kind": "answer",
    "term": "What are the top five security systems?"
+  },
+  "what are the top intercom companies?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best intercom repair companies Brooklyn NY reviews residential building intercom repair",
+   "kind": "answer",
+   "term": "What are the top intercom companies?"
   },
   "what do police recommend for home security?": {
    "area": "dutchess-county",
@@ -3382,12 +3440,26 @@
    "kind": "answer",
    "term": "What houses do burglars avoid?"
   },
+  "what is a common problem for cctv?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best security camera repair companies Brooklyn NY reviews CCTV repair",
+   "kind": "answer",
+   "term": "What is a common problem for CCTV?"
+  },
   "what is considered illegal surveillance in new york?": {
    "area": "nyc",
    "depth": 1,
    "from": "PAA: surveillance camera installation nyc",
    "kind": "answer",
    "term": "What is considered illegal surveillance in New York?"
+  },
+  "what is the average cost of a home security system installation?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best alarm system installation companies Brooklyn NY reviews licensed security installers",
+   "kind": "answer",
+   "term": "What is the average cost of a home security system installation?"
   },
   "what is the average cost of installing security cameras?": {
    "area": "putnam-county",
@@ -3410,12 +3482,33 @@
    "kind": "answer",
    "term": "What is the average labor cost to install security cameras?"
   },
+  "what is the average lifespan of a security camera?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best security camera repair companies Brooklyn NY reviews CCTV repair",
+   "kind": "answer",
+   "term": "What is the average lifespan of a security camera?"
+  },
+  "what is the best anti theft alarm system for a home door?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best alarm system installation companies Brooklyn NY reviews licensed security installers",
+   "kind": "answer",
+   "term": "What is the best anti-theft alarm system for a home door?"
+  },
   "what is the best cable for poe cameras?": {
    "area": null,
    "depth": 2,
    "from": "PAA: how to install poe security cameras",
    "kind": "answer",
    "term": "What is the best cable for PoE cameras?"
+  },
+  "what is the best camera on the market right now?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best security camera repair companies Brooklyn NY reviews CCTV repair",
+   "kind": "answer",
+   "term": "What is the best camera on the market right now?"
   },
   "what is the best camera security system for businesses?": {
    "area": null,
@@ -3430,6 +3523,13 @@
    "from": "PAA: best alarm system installation companies NYC reviews licensed security installers New York City",
    "kind": "answer",
    "term": "What is the best home security system in 2026?"
+  },
+  "what is the best intercom system for apartment buildings?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best intercom repair companies Brooklyn NY reviews residential building intercom repair",
+   "kind": "answer",
+   "term": "What is the best intercom system for apartment buildings?"
   },
   "what is the best multi camera security system?": {
    "area": null,
@@ -3515,6 +3615,13 @@
    "kind": "answer",
    "term": "What scares HR the most?"
   },
+  "what security company does elon musk use?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best access control installation companies Brooklyn NY commercial reviews credentials",
+   "kind": "answer",
+   "term": "What Security company does Elon Musk use?"
+  },
   "what security system do burglars hate?": {
    "area": null,
    "depth": 2,
@@ -3592,6 +3699,20 @@
    "kind": "answer",
    "term": "Which brand of house alarm system is best for my home?"
   },
+  "which camera brand is most reliable?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best security camera repair companies Brooklyn NY reviews CCTV repair",
+   "kind": "answer",
+   "term": "Which camera brand is most reliable?"
+  },
+  "which camera brand is no 1?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best security camera repair companies Brooklyn NY reviews CCTV repair",
+   "kind": "answer",
+   "term": "Which camera brand is No. 1?"
+  },
   "which cctv brand is best for home?": {
    "area": "westchester-county",
    "depth": 1,
@@ -3619,6 +3740,13 @@
    "from": "PAA: best security camera repair companies NYC CCTV repair service reviews",
    "kind": "answer",
    "term": "Which company is the best for CCTV cameras?"
+  },
+  "which company is the best security company?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best access control installation companies Brooklyn NY commercial reviews credentials",
+   "kind": "answer",
+   "term": "Which company is the best Security company?"
   },
   "which company offers the best home security cameras?": {
    "area": "staten-island",
@@ -3662,6 +3790,20 @@
    "kind": "answer",
    "term": "Who can install an intercom system?"
   },
+  "who is adt security s biggest competitor?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best access control installation companies Brooklyn NY commercial reviews credentials",
+   "kind": "answer",
+   "term": "Who is ADT security's biggest competitor?"
+  },
+  "who is the best alarm monitoring company?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best access control installation companies Brooklyn NY commercial reviews credentials",
+   "kind": "answer",
+   "term": "Who is the best alarm monitoring company?"
+  },
   "who is the best alarm system company?": {
    "area": "nyc",
    "depth": 2,
@@ -3675,6 +3817,13 @@
    "from": "PAA: best security camera repair companies NYC CCTV repair service reviews",
    "kind": "answer",
    "term": "Who is the best security camera company?"
+  },
+  "who is the biggest security company in the usa?": {
+   "area": "brooklyn",
+   "depth": 2,
+   "from": "PAA: best access control installation companies Brooklyn NY commercial reviews credentials",
+   "kind": "answer",
+   "term": "Who is the biggest Security company in the USA?"
   },
   "who would fix an intercom?": {
    "area": "nyc",
@@ -3754,5 +3903,5 @@
    "term": "Wireless surveillance camera installation nyc"
   }
  },
- "spend": 0.6336
+ "spend": 0.6714
 }
