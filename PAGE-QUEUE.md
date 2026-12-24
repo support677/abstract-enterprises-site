@@ -20,7 +20,7 @@ LIVE | poe-camera-installation-dutchess-county | PoE Camera Installation | Dutch
 LIVE | poe-camera-installation-ulster-county | PoE Camera Installation | Ulster | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-24T10:41Z factory | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+TODO | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | video-surveillance-installation-manhattan | Video Surveillance Installation | Manhattan | up /video-surveillance-installation-nyc | (929) 560-0737 | GBP Bronx
 TODO | video-surveillance-installation-brooklyn | Video Surveillance Installation | Brooklyn | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | video-surveillance-installation-queens | Video Surveillance Installation | Queens | up /video-surveillance-installation-nyc | (347) 434-6392 | GBP Bronx
@@ -140,7 +140,7 @@ LIVE | swann-camera-repair-hudson-valley | Swann Camera Repair | Hudson Valley h
 LIVE | simplisafe-camera-replacement-hudson-valley | SimpliSafe Camera Replacement | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | hikvision-camera-repair-hudson-valley | Hikvision Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | dahua-camera-repair-hudson-valley | Dahua Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-BUILDING 2026-12-24T10:41Z factory | blink-camera-repair-manhattan | Blink Camera Repair | Manhattan | up /blink-camera-repair-nyc | (929) 560-0737 | GBP Bronx
+LIVE | blink-camera-repair-manhattan | Blink Camera Repair | Manhattan | up /blink-camera-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | blink-camera-repair-brooklyn | Blink Camera Repair | Brooklyn | up /blink-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | blink-camera-repair-queens | Blink Camera Repair | Queens | up /blink-camera-repair-nyc | (347) 434-6392 | GBP Bronx
 LIVE | blink-camera-repair-bronx | Blink Camera Repair | Bronx | up /blink-camera-repair-nyc | (646) 490-0629 | GBP Bronx
@@ -710,7 +710,7 @@ LIVE | security-camera-repair-south-slope-brooklyn-ny | Security Camera Repair |
 LIVE | security-camera-repair-south-williamsburg-brooklyn-ny | Security Camera Repair | South Williamsburg, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-spring-creek-brooklyn-ny | Security Camera Repair | Spring Creek, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-starrett-city-brooklyn-ny | Security Camera Repair | Starrett City, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-24T10:41Z factory REBUILD | security-camera-repair-stuyvesant-heights-brooklyn-ny | Security Camera Repair | Stuyvesant Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-repair-stuyvesant-heights-brooklyn-ny | Security Camera Repair | Stuyvesant Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-sunset-park-brooklyn-ny | Security Camera Repair | Sunset Park, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-repair-vinegar-hill-brooklyn-ny | Security Camera Repair | Vinegar Hill, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-24T10:41Z factory REBUILD | security-camera-repair-weeksville-brooklyn-ny | Security Camera Repair | Weeksville, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
