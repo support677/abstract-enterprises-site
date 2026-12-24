@@ -50,7 +50,9 @@
  {
   "slug": "best-security-camera-repair-company-nyc",
   "query": "Who is the best security camera repair company in NYC?",
-  "status": "todo",
-  "tries": 0
+  "status": "built",
+  "tries": 0,
+  "built": "2026-12-24",
+  "reason": ""
  }
 ]
