@@ -637,3 +637,39 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-hudson-valley
 - https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-nyc
 - https://www.abstractenterprisessecuritysystems.com/security-camera-installation-ulster-county-ny
+
+## Sullivan, Sullivan County — /blink-camera-repair-sullivan-county (factory research, 2026-12-24)
+
+- A search result identifies a Sullivan County security contractor offering camera systems and service in Liberty and throughout the county; it does not establish Blink-specific repair availability. — https://alarmtech.com/security-systems-liberty-ny/
+- A local Wurtsboro-based page discusses Blink Outdoor 4 setup in Monticello, including Sync Module choices; it is setup information, not evidence of repair service or local repair demand. — https://ntekmaker.com/guides/blink-outdoor-camera-setup-monticello
+- Fallsburg’s Code Enforcement page lists building-permit, electrical-permit, and complaint resources. The search result does not establish which requirements apply to a particular Blink repair; confirm with the town for work involving new wiring or electrical changes. — https://www.fallsburgny.gov/187/Code-Enforcement-Applications
+- The Town of Sullivan’s Building, Planning, and Zoning page directs residents to contact the Building and Codes office about permits. This is the Town of Sullivan in Madison County, not Sullivan County; it should not be used as Sullivan County permitting guidance. — https://www.townofsullivanny.gov/217/Building-Planning-and-Zoning
+- Sullivan County HPD violations, 311 complaints, DOB permits, and LPC rules relevant to Blink camera repair: EMPTY. The search results did not establish these as applicable local datasets or identify relevant records.
+- Local news, Reddit threads, Quora questions, Yelp complaints or praise, and business/block-specific Blink repair evidence: EMPTY.
+- Building types and local entry, wiring, or AV conditions specific to Blink repair: EMPTY; the search results did not substantiate these details.
+- Google, Bing, DuckDuckGo, AnswerThePublic-style question fan-out, People Also Ask, People Also Search For, and related-search findings: EMPTY. The available search results do not show those interfaces or their question lists.
+
+### Questions people ask — Blink Camera Repair in Sullivan
+
+- EMPTY — PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket — EMPTY
+
+### AI Overview — Blink Camera Repair in Sullivan
+
+- EMPTY — no Google AI Overview text or cited sources were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-sullivan-county
+- https://ntekmaker.com/guides/blink-outdoor-camera-setup-monticello
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-hudson-valley
+- https://ntekmaker.com/guides/smart-doorbell-camera-setup
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-hudson-valley
+- https://211midyork.org/detail.php?id=85916108
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.fallsburgny.gov/187/Code-Enforcement-Applications
+- https://portal.311.nyc.gov/all-articles/
+- https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-prices-hudson-valley
+- https://alarmtech.com/security-systems-liberty-ny/
+- https://hometechoncall.com/
+- https://www.townofsullivanny.gov/217/Building-Planning-and-Zoning
