@@ -793,3 +793,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-24 | CCTV Installation Suffolk County | https://gamma.app/docs/uy4rcqiue9c28dv (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-suffolk-county
 2026-12-24 | CCTV Installation Rockland County | https://gamma.app/docs/9wazz9g0srox04u (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-rockland-county
 2026-12-24 | CCTV Installation Orange County NY | https://gamma.app/docs/rx3jsygf42joy2o (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-orange-county
+2026-12-24 | CCTV Installation Putnam County NY | https://gamma.app/docs/55klqe5nivznytg (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-putnam-county
+2026-12-24 | CCTV Installation Dutchess County NY | https://gamma.app/docs/93yzuu1u2vwal90 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-dutchess-county
+2026-12-24 | CCTV Installation Ulster County NY | https://gamma.app/docs/bk5rsp1sxdg6kik (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-ulster-county
+2026-12-24 | Elevator Access Control Installation in Manhattan | https://gamma.app/docs/r91fyfmdwkyiv5v (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-manhattan
+2026-12-24 | Elevator Access Control Installation in Brooklyn | https://gamma.app/docs/cgkoqs1j7rorfo9 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-brooklyn
