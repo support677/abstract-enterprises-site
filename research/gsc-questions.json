@@ -26,20 +26,22 @@
  {
   "query": "What to avoid when mounting a TV?",
   "slug": "what-to-avoid-when-mounting-a-tv",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-24",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc",
+  "built": "2026-12-24"
  },
  {
   "query": "What alarm company is better than ADT?",
   "slug": "what-alarm-company-is-better-than-adt",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-24",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc",
+  "built": "2026-12-24"
  },
  {
   "query": "Can I use a regular Ethernet cable for PoE?",

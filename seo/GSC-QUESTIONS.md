@@ -10,7 +10,7 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 |---|---|---|---|---|
 | Do burglars avoid houses with alarms? |  |  |  | built |
 | What is the best TV wall mount in 2026? |  |  |  | built |
-| What to avoid when mounting a TV? |  |  |  | todo |
-| What alarm company is better than ADT? |  |  |  | todo |
+| What to avoid when mounting a TV? |  |  |  | built |
+| What alarm company is better than ADT? |  |  |  | built |
 | Can I use a regular Ethernet cable for PoE? |  |  |  | todo |
 | Which brand of house alarm system is best for my home? |  |  |  | todo |
