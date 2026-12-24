@@ -1,20 +1,20 @@
-# Blueprint audit (2026-12-23 16:52 UTC)
+# Blueprint audit (2026-12-23 19:47 UTC)
 
-Checked so far: 3,382 of 3,392 service pages (sweep position 2,523).
-Pass the full blueprint check: 344. Fail: 3,038.
-Sent back to the factory for a rebuild this run: 1 (security-camera-repair-midwood-brooklyn-ny)
+Checked so far: 3,382 of 3,394 service pages (sweep position 2,823).
+Pass the full blueprint check: 348. Fail: 3,034.
+Sent back to the factory for a rebuild this run: 2 (security-camera-repair-spring-creek-brooklyn-ny, security-camera-repair-starrett-city-brooklyn-ny)
 
 ## Most common failures
 
-- 2,888 pages: missing <meta> twitter:image
-- 2,886 pages: no visible X date
-- 2,820 pages: missing <meta> twitter:description
-- 2,820 pages: missing <meta> twitter:title
-- 2,804 pages: missing <meta> twitter:card
+- 2,882 pages: missing <meta> twitter:image
+- 2,880 pages: no visible X date
+- 2,814 pages: missing <meta> twitter:description
+- 2,814 pages: missing <meta> twitter:title
+- 2,798 pages: missing <meta> twitter:card
 - 2,508 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
 - 2,502 pages: schema AggregateRating is not ratingValue N / reviewCount N
 - 2,492 pages: rating N / N not shown in visible text
-- 1,938 pages: missing <meta> og:description
+- 1,932 pages: missing <meta> og:description
 - 1,821 pages: rendered word count N (required N-N)
 - 1,811 pages: N figure images (exactly N required)
 - 1,779 pages: no dateModified in schema
@@ -24,8 +24,8 @@ Sent back to the factory for a rebuild this run: 1 (security-camera-repair-midwo
 - 1,529 pages: no HowTo schema
 - 1,468 pages: N /api/contact forms (hero + detail required)
 - 1,464 pages: no BreadcrumbList schema
-- 1,423 pages: Service schema: no offers (Offer with the area's starting price)
-- 1,330 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
+- 1,417 pages: Service schema: no offers (Offer with the area's starting price)
+- 1,324 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
 - 1,301 pages: meta description is N chars (required N-N)
 - 979 pages: missing <meta> og:url
 - 973 pages: missing <meta> og:title
