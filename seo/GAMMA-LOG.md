@@ -798,3 +798,8 @@ Date | Phrase | Gamma URL | AESS page
 2026-12-24 | CCTV Installation Ulster County NY | https://gamma.app/docs/bk5rsp1sxdg6kik (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/cctv-installation-ulster-county
 2026-12-24 | Elevator Access Control Installation in Manhattan | https://gamma.app/docs/r91fyfmdwkyiv5v (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-manhattan
 2026-12-24 | Elevator Access Control Installation in Brooklyn | https://gamma.app/docs/cgkoqs1j7rorfo9 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-brooklyn
+2026-12-24 | Elevator Access Control Installation in Queens | https://gamma.app/docs/8brsz4xtupjtkoi (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-queens
+2026-12-24 | Elevator Access Control Installation Bronx NY | https://gamma.app/docs/351rqtt25gdme67 (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-bronx
+2026-12-24 | Elevator Access Control Installation in Staten Island | https://gamma.app/docs/17bf4fcjj7ffcrr (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-staten-island
+2026-12-24 | Elevator Access Control Installation Nassau County NY | https://gamma.app/docs/zd7h1e6q1ko6enk (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-nassau-county
+2026-12-24 | Elevator Access Control Installation Suffolk County NY | https://gamma.app/docs/yvwvm9x0o3roc2o (indexing OFF) | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-suffolk-county
