@@ -885,3 +885,43 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/2n-intercom-rockland-county
 - https://www.bbb.org/us/ny/fair-haven/category/home-elevator
 - https://www.bbb.org/us/ny/oaks-corners/category/home-elevator
+
+## Bronx, Bronx — /elevator-access-control-installation-bronx (factory research, 2026-12-24)
+
+- A Bronx service page describes elevator access control as using a reader, keypad, phone credential, or face reader to limit elevator use and floor access. This is a service-provider description, not independent verification of local installations — https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-bronx
+- A Bronx access-control provider lists apartment buildings, co-ops, storefronts, offices, warehouses, and institutional properties among the building types it serves; it specifically mentions pre-war elevator buildings in Riverdale and Kingsbridge — https://www.uasecurity.com/Access-Control-Systems-Bronx-New-York.htm
+- A Bronx-focused page describes floor restriction in University Heights high-rises and Co-op City towers, with cab readers interfacing with existing elevator controllers — https://www.abstractenterprisessecuritysystems.com/access-control-installation-university-heights-bronx-ny
+- A local provider says elevator readers may be used in Bronx co-ops and condos to limit residents to their floors or lock elevator access to the lobby after hours; it describes the reader/controller connection as coordinated with the elevator contractor — https://www.abstractenterprisessecuritysystems.com/2n-intercom-bronx
+- A property-management security page identifies two use cases: restricting commercial tenants’ floors after hours and limiting access to residential amenities such as gyms, roofs, or storage floors — https://www.abstractenterprisessecuritysystems.com/property-management-security-nyc
+- One provider says a mid-rise building seeking to keep non-residents off upper landings or the roof may use a lobby reader and stair/bulkhead-door hardware instead of a cab reader and traveling-cable connection. This is a provider’s suggested approach, not a universal design rule — https://gothamaccesscontrolny.com/locations/bronx/
+- A provider’s apartment-building page says its low-voltage contractor handles the reader and wiring to the car, while a licensed elevator agency handles the connection inside the controller; it says the visits are coordinated — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-nyc
+- A Bronx service page publishes starting prices of $1,500 per car for card, fob, or code readers and $2,500 per car for face or fingerprint readers. These are that provider’s advertised starting prices, not a market-wide estimate — https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-bronx
+- **HPD violations, 311 complaints, DOB permits, and LPC rules specifically tied to elevator access-control installation in the Bronx:** EMPTY
+- **Local news, Reddit threads, Yelp complaints or praise specifically about Bronx elevator access-control installation:** EMPTY
+- **Google/Bing/DuckDuckGo question results, AnswerThePublic-style results, Quora, and other platform-specific question findings:** EMPTY
+- **Google AI Overview claims and cited sources for the requested queries:** EMPTY
+
+### Questions people ask — Elevator Access Control Installation in Bronx
+
+- EMPTY — where seen: PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket — source URL: EMPTY
+
+### AI Overview — Elevator Access Control Installation in Bronx
+
+- EMPTY
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-bronx
+- https://gothamaccesscontrolny.com/locations/bronx/
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-westchester-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-nyc
+- https://safezone.nyc/
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-nyc
+- https://www.abstractenterprisessecuritysystems.com/access-control-installation-university-heights-bronx-ny
+- https://www.uasecurity.com/Access-Control-Systems-Bronx-New-York.htm
+- https://www.abstractenterprisessecuritysystems.com/2n-intercom-bronx
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-bronx-ny
