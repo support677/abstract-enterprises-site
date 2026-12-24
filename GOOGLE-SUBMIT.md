@@ -4362,3 +4362,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-rockland-county | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-orange-county | QUEUED
+2026-12-24 | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-suffolk-county | QUEUED

@@ -314,7 +314,7 @@ LIVE | hikvision-camera-repair-queens | Hikvision Camera Repair | Queens | up /h
 LIVE | hikvision-camera-repair-bronx | Hikvision Camera Repair | Bronx | up /hikvision-camera-repair-nyc | (646) 490-0629 | GBP Bronx
 TODO | hikvision-camera-repair-staten-island | Hikvision Camera Repair | Staten Island | up /hikvision-camera-repair-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | hikvision-camera-repair-nassau-county | Hikvision Camera Repair | Nassau | up /hikvision-camera-repair-long-island | (516) 346-5778 | GBP Brooklyn
-BUILDING 2026-12-24T05:17Z factory | hikvision-camera-repair-suffolk-county | Hikvision Camera Repair | Suffolk | up /hikvision-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
+LIVE | hikvision-camera-repair-suffolk-county | Hikvision Camera Repair | Suffolk | up /hikvision-camera-repair-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | hikvision-camera-repair-westchester-county | Hikvision Camera Repair | Westchester | up /hikvision-camera-repair-hudson-valley | (914) 877-2578 | GBP Bronx
 TODO | hikvision-camera-repair-rockland-county | Hikvision Camera Repair | Rockland | up /hikvision-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | hikvision-camera-repair-orange-county | Hikvision Camera Repair | Orange | up /hikvision-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
