@@ -371,3 +371,84 @@ Sources:
 - https://www.yelp.com/biz/rockland-security-monsey
 - https://network.procore.com/us/ny/rockland/electronic-security
 - https://www.abstractenterprisessecuritysystems.com/about-us
+
+## Manhattan, Manhattan — /cctv-repair-manhattan (factory research, 2026-12-24)
+
+- Manhattan service listings describe CCTV repair across co-ops, condos, brownstones, high-rises, walk-ups, offices, storefronts, and mixed-use properties. These are provider descriptions, not independently verified building surveys — https://manhattansecuritysystems.com/
+- Repair issues providers list include offline cameras, failed recording, DVR/NVR and hard-drive faults, wiring or power problems, network connectivity, blurry video, night-visibility problems, playback, and remote-viewing/app failures — https://www.imperasecurity.com/security-camera-repair
+- Manhattan repair listings mention analog CCTV and IP/PoE systems, recorders, low-voltage wiring, network equipment, and remote-viewing applications — https://www.imperasecurity.com/security-camera-repair
+- A Manhattan provider says work in apartment buildings may require coordinated access, clean cable routing, compact equipment placement, and minimizing disruption to residents, staff, or customers — https://www.uasecurity.com/security-camera-systems.htm
+- A Manhattan security provider advertises service for co-ops, condos, brownstones, and high-rises, including cameras, intercoms, access control, and door buzzers — https://manhattansecuritysystems.com/
+- A local provider lists a $250 diagnostic service call for Manhattan camera repair; this is that provider’s published price, not a market-wide rate — https://www.imperasecurity.com/security-camera-repair-manhattan
+- Another provider advertises Manhattan repair prices of $150–$350 for certain connector or PoE-port repairs and says full rewiring or pre-war system overhauls start at $1,500. These are provider-published estimates, not independently verified typical costs — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- A Manhattan camera-installation page asserts that commercial surveillance work may involve NYC building-code, electrical, structural-penetration, and local-law requirements. Verify applicable requirements with the relevant authorities and licensed professionals; this search did not independently establish the specific rules — https://flylock.com/locations/manhattan/security-cameras/
+- HPD violations, 311 complaints, DOB permits, and LPC rules specifically bearing on CCTV repair in Manhattan: EMPTY.
+- Manhattan-specific local news or Reddit threads about CCTV repair: EMPTY.
+- Yelp complaints or praise about nearby CCTV repair services: EMPTY.
+- Google People Also Ask, People Also Search For/related searches, AnswerThePublic-style results, Bing and DuckDuckGo question results, Quora questions, and other platform questions: EMPTY. The available search results did not expose those result features or questions.
+- Google AI Overview for “cctv repair Manhattan” and “cctv repair cost Manhattan,” including its claims and cited sources: EMPTY. The available search results did not show an AI Overview.
+
+### Questions people ask — CCTV Repair in Manhattan
+
+EMPTY — no real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were available in the gathered results.
+
+### AI Overview — CCTV Repair in Manhattan
+
+EMPTY — no AI Overview or its cited sources were available in the gathered results.
+
+Sources:
+- https://manhattansecuritysystems.com/
+- https://www.imperasecurity.com/security-camera-repair
+- https://www.protectoramerica.com/services/security-systems-manhattan
+- https://nycsecuritysystemspro.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
+- https://manhattanlockandtech.com/
+- https://senecasecurity.com/
+- https://www.imperasecurity.com/security-camera-repair-manhattan
+- https://www.uasecurity.com/
+- https://nycsecuritysystemspro.com/security-camera-repair-maintenance-nyc/
+- https://flylock.com/locations/manhattan/security-cameras/
+- https://www.nycintercom.com/
+- https://www.paragonsecurityny.com/security-systems/security-cameras/security-cameras-repair/
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation
+- https://www.uasecurity.com/security-camera-systems.htm
+
+## Staten Island, Staten Island — /cctv-repair-staten-island (factory research, 2026-12-24)
+
+- A Staten Island repair-service page advertises troubleshooting for weather-exposed exterior cameras, recorder problems, remote-viewing failures, and image issues at entrances, driveways, and parking areas. This is a service provider’s description, not independent evidence about how common those problems are — https://www.uasecurity.com/security-camera-system-repair-staten-island-new-york.htm
+- A local service provider lists homes, multifamily properties, retail stores, offices, houses of worship, parking areas, and commercial buildings as customer types for camera repair. This establishes advertised service scope, not verified building prevalence — https://www.uasecurity.com/security-camera-system-repair-staten-island-new-york.htm
+- A Staten Island installation page describes the borough as mostly one- and two-family homes and frames residential camera coverage around driveways, side yards, garages, and porches. This is a provider’s characterization; no city dataset was found in the gathered results to verify it — https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc
+- NYC-wide repair listings identify common repair categories including offline cameras, failed recording, DVR/NVR issues, app or remote-viewing failures, blurry video, weak night visibility, power problems, and playback issues. The page covers NYC generally, not Staten Island-specific incident data — https://nycsecuritysystemspro.com/security-camera-repair-maintenance-nyc/
+- A NYC repair provider says its work can include recorders, drives, power supplies, injectors, coax, Cat6, connectors, cameras, domes, night vision, and remote viewing. This is a provider’s stated scope, not independent confirmation of local wiring conditions — https://www.abstractenterprisessecuritysystems.com/cctv-repair-nyc
+- A Staten Island service page advertises repair and maintenance for existing systems, alongside upgrades and troubleshooting; it does not provide independent evidence about local system brands or failure rates — https://www.paragonsecurityny.com/service-area/staten-island/security-cameras/
+- A NYC security-camera repair page says it serves Staten Island and advertises wiring, power, and connectivity repair. It does not specify Staten Island projects or building types — https://www.paragonsecurityny.com/security-systems/security-cameras/security-cameras-repair/
+- One provider advertises Staten Island CCTV repair at $150–$1,500 plus a stated 10% travel surcharge. This is that provider’s advertised range, not a verified market average — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- Another NYC provider lists camera/DVR/NVR repair service calls starting at $150. This is a provider’s starting price, not a Staten Island-specific quote — https://www.uasecurity.com/security-camera-systems.htm
+- EMPTY — no verified HPD violations, 311 complaints, DOB permits, or LPC rules bearing specifically on CCTV repair in Staten Island were found in the gathered results.
+- EMPTY — no verified local news reports, Reddit threads, Quora questions, Yelp reviews, or block/business-specific CCTV repair findings were found in the gathered results.
+- EMPTY — no verified Google, Bing, or DuckDuckGo People Also Ask, related-search, or AnswerThePublic-style results were captured.
+
+### Questions people ask — CCTV Repair in Staten Island
+
+- EMPTY — no real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured in the gathered results.
+
+### AI Overview — CCTV Repair in Staten Island
+
+- EMPTY — no Google AI Overview was captured for “cctv repair Staten Island” or “cctv repair cost Staten Island.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-staten-island
+- https://www.uasecurity.com/security-camera-system-repair-staten-island-new-york.htm
+- https://nycsecuritysystemspro.com/security-camera-repair-maintenance-nyc/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-staten-island-ny
+- https://alphadoorsandsecuritynyc.com/security-systems/cctv-repair/
+- https://www.abstractenterprisessecuritysystems.com/cctv-repair-nyc
+- https://security-systems.nyc/service/cctv-home-security-cameras-installation/
+- https://www.paragonsecurityny.com/service-area/staten-island/security-cameras/
+- https://www.uasecurity.com/areas.htm
+- https://www.uasecurity.com/security-camera-systems.htm
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://www.paragonsecurityny.com/security-systems/security-cameras/security-cameras-repair/
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-nyc
