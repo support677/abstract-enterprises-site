@@ -200,3 +200,21 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - First email (tip only, no link ask): Hi - quick heads-up: your page links to thisoldhouse.com's page on smart homes how to use a moisture meter (https://www.thisoldhouse.com/smart-homes/94988/how-to-use-a-moisture-meter), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
 - Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/smart-homes-how-to-use-a-moisture-meter/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
+## Ring Facial Recognition: What Changed Since 2018 and NY Rules
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/amazons-ring-takes-heat-for-considering-facial-recognition-for-its-video-doorbel/
+- Replaces dead page: https://www.cnet.com/news/amazons-ring-takes-heat-for-considering-facial-recognition-for-its-video-doorbells/
+- Sites to write (4): https://img1.wsimg.com/blobby/go/c5848136-2777-4f85-875a-9db631cc8e92/Amazon's%20neighborhood%20watch%20app%20raises-4166d4d.pdf, https://www.vice.com/en/article/amazon-home-surveillance-company-ring-law-enforcement-advertisements/, https://www.axios.com/2019/05/03/amazons-neighborhood-watch-app-raises-discrimination-privacy-fears, https://cincodias.elpais.com/smartlife/2018/12/18/gadgets/1545134213_604912.html
+- Status: waiting on Anwar OK
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to cnet.com's page on amazons ring takes heat for considering facial recognition for its video doorbells (https://www.cnet.com/news/amazons-ring-takes-heat-for-considering-facial-recognition-for-its-video-doorbells/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/amazons-ring-takes-heat-for-considering-facial-recognition-for-its-video-doorbel/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
+
+## How to Fix a Doorbell: Wired, Wireless and Video (2026 Guide)
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/how-to-fix-a-doorbell/
+- Replaces dead page: https://www.familyhandyman.com/project/how-to-fix-a-doorbell/
+- Sites to write (3): https://www.numberanalytics.com/blog/ultimate-doorbell-repair-guide, https://bojackgo.bscs.org/depressed-doorbell.html, https://stream.cadenanoticias.com/article/depressed-doorbell
+- Status: waiting on Anwar OK
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to familyhandyman.com's page on how to fix a doorbell (https://www.familyhandyman.com/project/how-to-fix-a-doorbell/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-fix-a-doorbell/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
+

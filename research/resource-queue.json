@@ -1194,7 +1194,7 @@
   "keywords": "keywords/support/license-plate-camera-installation-guide.md",
   "brief": "For property owners, parking lots, gated driveways and businesses that want to capture plates. Explain why an ordinary camera usually misses plates, placement (distance, angle, height, speed, light), dedicated LPR cameras vs reading software, gate/access use, New York privacy points with sources. Nothing about defeating, blocking or hiding from plate cameras, looking up a plate's owner, or police/Flock networks beyond one neutral line.",
   "linkers": [],
-  "status": "ready",
+  "status": "built",
   "added": "2026-12-23",
   "tries": 1,
   "v": 4,
@@ -1240,7 +1240,9 @@
    "images/apartment-building-security-camera-installation/apartment-building-security-camera-installation-staten-island-plate-reading-bullet-camera-product.webp",
    "images/school-security-camera-installation/school-security-camera-installation-long-island-black-plate-reading-bullet-camera-product-photo.webp"
   ],
-  "guide": true
+  "guide": true,
+  "built": "2026-12-24",
+  "title": "License Plate Camera Installation: How LPR Cameras Work (2026)"
  },
  {
   "topic": "Amazons ring takes heat for considering facial recognition for its video doorbells",
@@ -1254,10 +1256,12 @@
    "https://www.axios.com/2019/05/03/amazons-neighborhood-watch-app-raises-discrimination-privacy-fears",
    "https://cincodias.elpais.com/smartlife/2018/12/18/gadgets/1545134213_604912.html"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-23",
   "v": 4,
-  "tries": 0
+  "tries": 0,
+  "built": "2026-12-24",
+  "title": "Ring Facial Recognition: What Changed Since 2018 and NY Rules"
  },
  {
   "topic": "How to fix a doorbell",
@@ -1270,9 +1274,11 @@
    "https://bojackgo.bscs.org/depressed-doorbell.html",
    "https://stream.cadenanoticias.com/article/depressed-doorbell"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-23",
   "v": 4,
-  "tries": 0
+  "tries": 0,
+  "built": "2026-12-24",
+  "title": "How to Fix a Doorbell: Wired, Wireless and Video (2026 Guide)"
  }
 ]
