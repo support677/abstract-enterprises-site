@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-24 07:51 UTC)
+# Blueprint audit (2026-12-24 10:28 UTC)
 
-Checked so far: 3,391 of 3,412 service pages (sweep position 620).
-Pass the full blueprint check: 352. Fail: 3,039.
-Sent back to the factory for a rebuild this run: 6 (arlo-camera-repair-bronx, arlo-camera-repair-brooklyn, arlo-camera-repair-hudson-valley, arlo-camera-repair-long-island, arlo-camera-repair-nyc, arlo-camera-repair-queens)
+Checked so far: 3,393 of 3,414 service pages (sweep position 920).
+Pass the full blueprint check: 354. Fail: 3,039.
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
@@ -32,7 +32,7 @@ Sent back to the factory for a rebuild this run: 6 (arlo-camera-repair-bronx, ar
 - 734 pages: no LocalBusiness schema
 - 694 pages: no Service schema
 
-## Failing pages with no factory queue line (1,673) - need a queue line before the factory can rebuild them
+## Failing pages with no factory queue line (1,672) - need a queue line before the factory can rebuild them
 
 - access-control-installation-allerton-bronx-ny
 - access-control-installation-beverley-square-brooklyn-ny
