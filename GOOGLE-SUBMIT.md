@@ -4369,3 +4369,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-ulster-county | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-windsor-terrace-brooklyn-ny | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-wingate-brooklyn-ny | QUEUED
+2026-12-24 | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-brooklyn | QUEUED
