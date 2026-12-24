@@ -1,26 +1,34 @@
 # Dead pages other sites still link to - weekly
 
-_Generated 2026-12-17 by page-runner/deadpage_links.py (Render) from Ahrefs broken backlinks (filter v2)._
+_Generated 2026-12-24 by page-runner/deadpage_links.py (Render) from Ahrefs broken backlinks (filter v2)._
 
 Scanned 24 niche sites. Each row is a dead page (404 today) on our topics that 3+ sites still link to. Needs your OK for each: (1) we build a NEW page on our site on that topic, with this year's sourced numbers, (2) the notes go out from an Abstract address, tracked. Nothing is built or sent without your OK.
 
 ## 1. blog package theft report (safewise.com)
 
 - Dead page: https://www.safewise.com/blog/package-theft-report/
-- Sites still linking: 11 (strongest rank 380)
+- Sites still linking: 11 (strongest rank 390)
 - What it covered: https://web.archive.org/web/2024*/https://www.safewise.com/blog/package-theft-report/
-- Linking pages: https://www.iies.gusec.edu.in/how-to-make-a-porch-pirate-exploding-box, https://dotnetliberty.com/mail-boxes-at-home-depot-hcn7wpn, https://blog.gremi.app/i-ship-ups-store, https://elearning.asc.edu.ag/mail-boxes-home-depot, https://trueartists.com/make-porch-pirate-exploding-box, https://papai.org.br/i-sign-ups-package-online, https://ubuntu-guia.com/i-ship-ups-store, https://theemuparadise.com/i-sign-ups-package-online
+- Linking pages: https://www.iies.gusec.edu.in/how-to-make-a-porch-pirate-exploding-box, https://dotnetliberty.com/mail-boxes-at-home-depot-hcn7wpn, https://elearning.asc.edu.ag/mail-boxes-home-depot, https://theemuparadise.com/i-sign-ups-package-online, https://trueartists.com/make-porch-pirate-exploding-box, https://papai.org.br/i-sign-ups-package-online, https://blog.gremi.app/i-ship-ups-store, https://ubuntu-guia.com/i-ship-ups-store
 - Draft note: Hi - your page links to safewise.com's blog package theft report page (https://www.safewise.com/blog/package-theft-report/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 2. article what is a smart doorbell (familyhandyman.com)
+## 2. security cameras netatmo review welcome (security.org)
+
+- Dead page: https://www.security.org/security-cameras/netatmo/review/welcome/
+- Sites still linking: 7 (strongest rank 850)
+- What it covered: https://web.archive.org/web/2024*/https://www.security.org/security-cameras/netatmo/review/welcome/
+- Linking pages: https://www.wikiwand.com/en/Netatmo, https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Netatmo, https://iiab.live/kiwix/content/wikipedia_en_top1m_maxi_2024-05/A/Netatmo, https://wikiland.org/wiki/Netatmo, https://wikipedia.blackbriarcomputing.com/content/wikipedia_en_all_maxi_2024-01/A/Netatmo, https://olps.co.za/kiwix/content/wikipedia_en_all_maxi_2024-01/A/Netatmo, https://wikipedia.nlaha.com/content/wikipedia_en_all_maxi_2024-01/A/Netatmo
+- Draft note: Hi - your page links to security.org's security cameras netatmo review welcome page (https://www.security.org/security-cameras/netatmo/review/welcome/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
+## 3. article what is a smart doorbell (familyhandyman.com)
 
 - Dead page: https://www.familyhandyman.com/article/what-is-a-smart-doorbell/
 - Sites still linking: 7 (strongest rank 800)
 - What it covered: https://web.archive.org/web/2024*/https://www.familyhandyman.com/article/what-is-a-smart-doorbell/
-- Linking pages: https://www.theseus.fi/server/api/core/bitstreams/c924751a-34c0-4ddf-bb77-c1fd59c1b464/content, https://technewsenglish.com/how-to-improve-your-home/, https://www.thepinnaclelist.com/articles/secure-your-peace-of-mind-top-smart-video-doorbells-unveiled/, https://www.thebraggingmommy.com/empower-your-entryway-tips-for-picking-the-best-smart-video-doorbell/, https://adorable-home.com/smart-home/4-safety-tips-to-protect-your-home-74529/, https://wayssay.com/how-to-install-a-doorbell/, https://www.orangemarigolds.com/the-best-tech-for-a-smart-home/
+- Linking pages: https://www.theseus.fi/server/api/core/bitstreams/c924751a-34c0-4ddf-bb77-c1fd59c1b464/content, https://www.thepinnaclelist.com/articles/secure-your-peace-of-mind-top-smart-video-doorbells-unveiled/, https://technewsenglish.com/how-to-improve-your-home/, https://www.thebraggingmommy.com/empower-your-entryway-tips-for-picking-the-best-smart-video-doorbell/, https://adorable-home.com/smart-home/4-safety-tips-to-protect-your-home-74529/, https://wayssay.com/how-to-install-a-doorbell/, https://www.orangemarigolds.com/the-best-tech-for-a-smart-home/
 - Draft note: Hi - your page links to familyhandyman.com's article what is a smart doorbell page (https://www.familyhandyman.com/article/what-is-a-smart-doorbell/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 3. home safety home alarm systems (thisoldhouse.com)
+## 4. home safety home alarm systems (thisoldhouse.com)
 
 - Dead page: https://www.thisoldhouse.com/home-safety/21332404/home-alarm-systems
 - Sites still linking: 7 (strongest rank 670)
@@ -28,26 +36,18 @@ Scanned 24 niche sites. Each row is a dead page (404 today) on our topics that 3
 - Linking pages: https://www.techdigest.tv/2020/10/benefits-from-a-home-alarm-system.html, https://luxatic.com/10-ways-smart-technology-will-make-your-home-more-luxurious/, https://p.eurekster.com/?id=ODAoPyI&apdiv=Submit&search=House%20Alarm%20Systems, https://www.aptgadget.com/home-alarm-systems-you-need-to-know/, https://www.wanderingeducators.com/best/traveling/how-to-prepare-for-long-trip, https://www.homeinside.net/essential-considerations-in-home-security/, https://amprorealty.com/5-tips-for-first-time-florida-homeowners/
 - Draft note: Hi - your page links to thisoldhouse.com's home safety home alarm systems page (https://www.thisoldhouse.com/home-safety/21332404/home-alarm-systems), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 4. home security systems best pet owners (security.org)
+## 5. home security systems best pet owners (security.org)
 
 - Dead page: https://www.security.org/home-security-systems/best/pet-owners/
 - Sites still linking: 6 (strongest rank 900)
 - What it covered: https://web.archive.org/web/2024*/https://www.security.org/home-security-systems/best/pet-owners/
-- Linking pages: https://blogs.ubc.ca/technut/author/man-luu/page/2/, https://infolific.com/pets/dogs/security-alarms-for-dog-heres-what-you-need-to-know/, https://ipuppee.com/blogs/news/dog-alert-options-guide-2025, https://www.dogowner.co.uk/index.html@p=4310.html, https://houstonsuburb.com/real-estate-blog/pet-approved-home-security-protecting-your-property-and-your-furry-friend/, https://www.varmahomes.com/blogs/pet-friendly-features-apartment
+- Linking pages: https://blogs.ubc.ca/technut/author/man-luu/page/2/, https://infolific.com/pets/dogs/security-alarms-for-dog-heres-what-you-need-to-know/, https://ipuppee.com/blogs/news/dog-alert-options-guide-2025, https://www.dogowner.co.uk/index.html@p=4310.html, https://houstonsuburb.com/real-estate-blog/pet-approved-home-security-protecting-your-property-and-your-furry-friend/, https://www.hallandnixon.com/smart-home-features-2025-elizabeth-city-realty/
 - Draft note: Hi - your page links to security.org's home security systems best pet owners page (https://www.security.org/home-security-systems/best/pet-owners/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
-
-## 5. security cameras netatmo review welcome (security.org)
-
-- Dead page: https://www.security.org/security-cameras/netatmo/review/welcome/
-- Sites still linking: 6 (strongest rank 850)
-- What it covered: https://web.archive.org/web/2024*/https://www.security.org/security-cameras/netatmo/review/welcome/
-- Linking pages: https://www.wikiwand.com/en/Netatmo, https://iiab.live/kiwix/content/wikipedia_en_top1m_maxi_2024-05/A/Netatmo, https://wikiland.org/wiki/Netatmo, https://wikipedia.blackbriarcomputing.com/content/wikipedia_en_all_maxi_2024-01/A/Netatmo, https://olps.co.za/kiwix/content/wikipedia_en_all_maxi_2024-01/A/Netatmo, https://wikipedia.nlaha.com/content/wikipedia_en_all_maxi_2024-01/A/Netatmo
-- Draft note: Hi - your page links to security.org's security cameras netatmo review welcome page (https://www.security.org/security-cameras/netatmo/review/welcome/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
 ## 6. list 15 things to consider before buying a home security system (familyhandyman.com)
 
 - Dead page: https://www.familyhandyman.com/list/15-things-to-consider-before-buying-a-home-security-system/
-- Sites still linking: 6 (strongest rank 500)
+- Sites still linking: 6 (strongest rank 490)
 - What it covered: https://web.archive.org/web/2024*/https://www.familyhandyman.com/list/15-things-to-consider-before-buying-a-home-security-system/
 - Linking pages: https://consciouslifenews.com/protecting-yourself-in-a-dangerous-world/11173397/, https://wikileaks.info/lifestyle/8-benefits-to-owning-a-home-alarm-system/, https://www.homeheartcraft.com/5-best-buy-home-security-systems/, https://www.eaglecountryradio.com/happier-home, https://homesafetyhub.org/home-safety-measures-every-family-should-heed/, https://www.aisprotect.com/home-security-system-should-you-diy-or-hire-professionals/
 - Draft note: Hi - your page links to familyhandyman.com's list 15 things to consider before buying a home security system page (https://www.familyhandyman.com/list/15-things-to-consider-before-buying-a-home-security-system/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
@@ -68,7 +68,15 @@ Scanned 24 niche sites. Each row is a dead page (404 today) on our topics that 3
 - Linking pages: https://staysafe.org/how-outdoor-security-cameras-can-protect-your-home-and-family/, https://www.jenreviews.com/best-surveillance-camera/, https://maktechblog.com/3-crucial-things-to-consider-when-buying-a-security-camera-system/, https://thegreatdevice.com/arlo-q-plus-review/, https://www.healthyliving.com.ua/19568-yak-vstanoviti-v-budinku-kameri-sposterezhennya-dlya-sistemi-bezpeki.html
 - Draft note: Hi - your page links to familyhandyman.com's project how to install outdoor surveillance cameras page (https://www.familyhandyman.com/project/how-to-install-outdoor-surveillance-cameras/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 9. home safety best fire escape ladder (thisoldhouse.com)
+## 9. news amazons ring takes heat for considering facial recognition for its video doorbells (cnet.com)
+
+- Dead page: https://www.cnet.com/news/amazons-ring-takes-heat-for-considering-facial-recognition-for-its-video-doorbells/
+- Sites still linking: 4 (strongest rank 930)
+- What it covered: https://web.archive.org/web/2024*/https://www.cnet.com/news/amazons-ring-takes-heat-for-considering-facial-recognition-for-its-video-doorbells/
+- Linking pages: https://img1.wsimg.com/blobby/go/c5848136-2777-4f85-875a-9db631cc8e92/Amazon's%20neighborhood%20watch%20app%20raises-4166d4d.pdf, https://www.vice.com/en/article/amazon-home-surveillance-company-ring-law-enforcement-advertisements/, https://www.axios.com/2019/05/03/amazons-neighborhood-watch-app-raises-discrimination-privacy-fears, https://cincodias.elpais.com/smartlife/2018/12/18/gadgets/1545134213_604912.html
+- Draft note: Hi - your page links to cnet.com's news amazons ring takes heat for considering facial recognition for its video doorbells page (https://www.cnet.com/news/amazons-ring-takes-heat-for-considering-facial-recognition-for-its-video-doorbells/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
+## 10. home safety best fire escape ladder (thisoldhouse.com)
 
 - Dead page: https://www.thisoldhouse.com/home-safety/23154958/best-fire-escape-ladder
 - Sites still linking: 4 (strongest rank 900)
@@ -76,7 +84,7 @@ Scanned 24 niche sites. Each row is a dead page (404 today) on our topics that 3
 - Linking pages: https://publicsafety.tufts.edu/news-events/news/comments-tufts-university-fire-marshal, https://erneroy.com/blog-details/hausse-3-story-fire-escape-ladder-your-safety-solution, http://blominko.com/RynpN/do-i-need-a-fire-escape-ladder, https://readywhenstuffhappens.com/three-items-to-have-in-your-home-in-case-of-fire/
 - Draft note: Hi - your page links to thisoldhouse.com's home safety best fire escape ladder page (https://www.thisoldhouse.com/home-safety/23154958/best-fire-escape-ladder), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 10. home safety best carbon monoxide detector (thisoldhouse.com)
+## 11. home safety best carbon monoxide detector (thisoldhouse.com)
 
 - Dead page: https://www.thisoldhouse.com/home-safety/22813597/best-carbon-monoxide-detector
 - Sites still linking: 4 (strongest rank 690)
@@ -84,15 +92,23 @@ Scanned 24 niche sites. Each row is a dead page (404 today) on our topics that 3
 - Linking pages: https://www.cinchhomeservices.com/homeowners/blog/guide-to-hvac-inspections, https://www.urdesignmag.com/enhancing-interior-design-with-smart-fire-safety-solutions/, https://www.colorfil.com/blogs/articles/how-to-test-air-quality-in-your-home, https://firesafetysupport.com/blinking-green-light-on-first-alert-smoke-detector/
 - Draft note: Hi - your page links to thisoldhouse.com's home safety best carbon monoxide detector page (https://www.thisoldhouse.com/home-safety/22813597/best-carbon-monoxide-detector), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 11. home security cameras night owl reviews (safehome.org)
+## 12. home security systems best vacation (security.org)
+
+- Dead page: https://www.security.org/home-security-systems/best/vacation/
+- Sites still linking: 4 (strongest rank 210)
+- What it covered: https://web.archive.org/web/2024*/https://www.security.org/home-security-systems/best/vacation/
+- Linking pages: https://itsmynest.com/buying-a-second-home-in-usa/, https://blog.rentaltrader.com/improved-guest-experience-amenities/, https://www.pmisolisproperties.com/blog/screening-guests-for-your-vacation-rental-dos-and-donts-in-phoenix-az, https://itscabintime.blog/tag/real-estate/
+- Draft note: Hi - your page links to security.org's home security systems best vacation page (https://www.security.org/home-security-systems/best/vacation/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
+## 13. home security cameras night owl reviews (safehome.org)
 
 - Dead page: https://www.safehome.org/home-security-cameras/night-owl/reviews/
-- Sites still linking: 4 (strongest rank 130)
+- Sites still linking: 4 (strongest rank 120)
 - What it covered: https://web.archive.org/web/2024*/https://www.safehome.org/home-security-cameras/night-owl/reviews/
 - Linking pages: https://cyberfights2.com/app/webroot/albumimage/ei368b/4k-ultra-hd-wired-security-system-night-owl.html, http://www.holzkuenstler.at/ccp66/night-owl-motion-detection-notification, http://www.yumichan-fx.jp/thank-you/night-owl-motion-detection-notification, https://www.ucalybooks.com/jeguh0g/night-owl-motion-detection-notification
 - Draft note: Hi - your page links to safehome.org's home security cameras night owl reviews page (https://www.safehome.org/home-security-cameras/night-owl/reviews/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 12. news smart homebuying guide home automation (cnet.com)
+## 14. news smart homebuying guide home automation (cnet.com)
 
 - Dead page: https://www.cnet.com/news/smart-homebuying-guide-home-automation/
 - Sites still linking: 3 (strongest rank 940)
@@ -100,7 +116,7 @@ Scanned 24 niche sites. Each row is a dead page (404 today) on our topics that 3
 - Linking pages: https://aem.dropbox.com/cms/content/dam/dropbox/blog/files/2018/01/carpenter-amicus-brief.pdf, https://www.supremecourt.gov/DocketPDF/23/23-7462/309259/20240507165602920_Combined%20Appendices%20A-H%20-%20Bates.pdf, https://assets.aclu.org/live/uploads/legal-documents/No._16-402_ac_Technology_Companies.pdf
 - Draft note: Hi - your page links to cnet.com's news smart homebuying guide home automation page (https://www.cnet.com/news/smart-homebuying-guide-home-automation/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 13. homesecurity cameras wyze (safehome.org)
+## 15. homesecurity cameras wyze (safehome.org)
 
 - Dead page: https://www.safehome.org/homesecurity-cameras/wyze/
 - Sites still linking: 3 (strongest rank 910)
@@ -108,7 +124,7 @@ Scanned 24 niche sites. Each row is a dead page (404 today) on our topics that 3
 - Linking pages: https://www.cs.princeton.edu/~ravian/publications/reducto_sigcomm20.pdf, https://web.cs.ucla.edu/~harryxu/papers/li-sigcomm20.pdf, https://d-nb.info/1318036089/34
 - Draft note: Hi - your page links to safehome.org's homesecurity cameras wyze page (https://www.safehome.org/homesecurity-cameras/wyze/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 14. adt bluecamera review (safewise.com)
+## 16. adt bluecamera review (safewise.com)
 
 - Dead page: https://www.safewise.com/adt-bluecamera-review/
 - Sites still linking: 3 (strongest rank 790)
@@ -116,31 +132,23 @@ Scanned 24 niche sites. Each row is a dead page (404 today) on our topics that 3
 - Linking pages: https://www.ndss-symposium.org/wp-content/uploads/2026-s1454-paper.pdf, http://gbppr.net/mil/irdefeat/2026-s1454-paper.pdf, http://www.savemycs.com/ndss.pdf
 - Draft note: Hi - your page links to safewise.com's adt bluecamera review page (https://www.safewise.com/adt-bluecamera-review/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 15. blog comparing top aftermarket car alarm products (safewise.com)
+## 17. project how to fix a doorbell (familyhandyman.com)
 
-- Dead page: https://www.safewise.com/blog/comparing-top-aftermarket-car-alarm-products/
-- Sites still linking: 3 (strongest rank 250)
-- What it covered: https://web.archive.org/web/2024*/https://www.safewise.com/blog/comparing-top-aftermarket-car-alarm-products/
-- Linking pages: https://automotivelocksmiths.com/3-common-aftermarket-car-alarm-products/, https://sunbusterstint.com/alarms-remote-starters, https://costopedia.org/car-alarm-installation/
-- Draft note: Hi - your page links to safewise.com's blog comparing top aftermarket car alarm products page (https://www.safewise.com/blog/comparing-top-aftermarket-car-alarm-products/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+- Dead page: https://www.familyhandyman.com/project/how-to-fix-a-doorbell/
+- Sites still linking: 3 (strongest rank 740)
+- What it covered: https://web.archive.org/web/2024*/https://www.familyhandyman.com/project/how-to-fix-a-doorbell/
+- Linking pages: https://www.numberanalytics.com/blog/ultimate-doorbell-repair-guide, https://bojackgo.bscs.org/depressed-doorbell.html, https://stream.cadenanoticias.com/article/depressed-doorbell
+- Draft note: Hi - your page links to familyhandyman.com's project how to fix a doorbell page (https://www.familyhandyman.com/project/how-to-fix-a-doorbell/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 16. home security cameras edge vs cloud (safehome.org)
+## 18. home security cameras edge vs cloud (safehome.org)
 
 - Dead page: https://www.safehome.org/home-security-cameras/edge-vs-cloud/
-- Sites still linking: 3 (strongest rank 220)
+- Sites still linking: 3 (strongest rank 240)
 - What it covered: https://web.archive.org/web/2024*/https://www.safehome.org/home-security-cameras/edge-vs-cloud/
 - Linking pages: https://video2ppt.com/guides/video-to-powerpoint-conversion-with-video2ppt-for-professionals, https://thetechtrends.tech/future-of-smart-home-technology-innovations-2025/, https://www.sacramentocctvtechs.com/can-cctv-cameras-work-without-the-internet/
 - Draft note: Hi - your page links to safehome.org's home security cameras edge vs cloud page (https://www.safehome.org/home-security-cameras/edge-vs-cloud/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 17. home security systems best vacation (security.org)
-
-- Dead page: https://www.security.org/home-security-systems/best/vacation/
-- Sites still linking: 3 (strongest rank 200)
-- What it covered: https://web.archive.org/web/2024*/https://www.security.org/home-security-systems/best/vacation/
-- Linking pages: https://itsmynest.com/buying-a-second-home-in-usa/, https://blog.rentaltrader.com/improved-guest-experience-amenities/, https://www.pmisolisproperties.com/blog/screening-guests-for-your-vacation-rental-dos-and-donts-in-phoenix-az
-- Draft note: Hi - your page links to security.org's home security systems best vacation page (https://www.security.org/home-security-systems/best/vacation/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
-
-## 18. home security tips (safewise.com)
+## 19. home security tips (safewise.com)
 
 - Dead page: https://www.safewise.com/home-security-tips/
 - Sites still linking: 3 (strongest rank 170)
@@ -148,7 +156,7 @@ Scanned 24 niche sites. Each row is a dead page (404 today) on our topics that 3
 - Linking pages: https://freedomirondoors.com/elevate-your-home-with-custom-iron-doors-in-dallas-and-north-texas/, https://923thefox.com/rock-stars-scary-escape-from-home-burglary/, https://3dprintingmastery.com/2024/Nov/dont-let-your-castle-go-unprotected
 - Draft note: Hi - your page links to safewise.com's home security tips page (https://www.safewise.com/home-security-tips/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 19. blog how to increase your property value with home security (safewise.com)
+## 20. blog how to increase your property value with home security (safewise.com)
 
 - Dead page: https://www.safewise.com/blog/how-to-increase-your-property-value-with-home-security/
 - Sites still linking: 3 (strongest rank 170)
@@ -156,7 +164,7 @@ Scanned 24 niche sites. Each row is a dead page (404 today) on our topics that 3
 - Linking pages: https://mrlocksmithvancouver.com/3-ways-security-upgrades-can-increase-homes-value/, https://www.ave4u.net/increase-the-resale-value-of-your-house-with-home-automation/, https://mrlocksmithdowntownvancouver.com/3-ways-security-upgrades-can-increase-homes-value/
 - Draft note: Hi - your page links to safewise.com's blog how to increase your property value with home security page (https://www.safewise.com/blog/how-to-increase-your-property-value-with-home-security/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 20. home security statistics (safehome.org)
+## 21. home security statistics (safehome.org)
 
 - Dead page: https://www.safehome.org/home-security-statistics/
 - Sites still linking: 3 (strongest rank 150)
@@ -164,11 +172,19 @@ Scanned 24 niche sites. Each row is a dead page (404 today) on our topics that 3
 - Linking pages: https://www.unforgettablegadgets.com/clean/duckvac.php, https://www.techtowntony.com/smart-home-installation-cedar-park-tx/, https://hacksinsider.com/walmart-deals/mini-camera/
 - Draft note: Hi - your page links to safehome.org's home security statistics page (https://www.safehome.org/home-security-statistics/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
-## 21. smart homes how to use a moisture meter (thisoldhouse.com)
+## 22. smart homes how to use a moisture meter (thisoldhouse.com)
 
 - Dead page: https://www.thisoldhouse.com/smart-homes/94988/how-to-use-a-moisture-meter
-- Sites still linking: 3 (strongest rank 140)
+- Sites still linking: 3 (strongest rank 130)
 - What it covered: https://web.archive.org/web/2024*/https://www.thisoldhouse.com/smart-homes/94988/how-to-use-a-moisture-meter
 - Linking pages: https://www.yourairmatters.org/resources/moisture-meter, http://www.ahesa.org/how-to-use-a-moisture-meter.html, https://waterdamagerestorationservice.co/guides/moisture-meter-readings-explained/
 - Draft note: Hi - your page links to thisoldhouse.com's smart homes how to use a moisture meter page (https://www.thisoldhouse.com/smart-homes/94988/how-to-use-a-moisture-meter), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
+
+## 23. resources smart lock buyers guide (safewise.com)
+
+- Dead page: https://www.safewise.com/resources/smart-lock-buyers-guide/
+- Sites still linking: 3 (strongest rank 39)
+- What it covered: https://web.archive.org/web/2024*/https://www.safewise.com/resources/smart-lock-buyers-guide/
+- Linking pages: https://www.renewpower.org/blog/j5ljzx8xzfpk963-bng3x, https://www.bullstarlocksmith.com/post/office-locksmith-emergency-lockouts, https://honorlockandkey.com/blog/b/top-tips-to-prevent-home-lockouts-a-guide-for-ohio-residents
+- Draft note: Hi - your page links to safewise.com's resources smart lock buyers guide page (https://www.safewise.com/resources/smart-lock-buyers-guide/), which now returns a 404. We published an up-to-date 2026 version, with every number linked to its source: [OUR PAGE URL]. Feel free to swap it in if it's useful to your readers. - Abstract Enterprises Security Systems
 
