@@ -4355,3 +4355,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-23 | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-westchester-county | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-suffolk-county | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-bronx | QUEUED
+2026-12-24 | https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-nassau-county | QUEUED
