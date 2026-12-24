@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-24 05:05 UTC)
+# Blueprint audit (2026-12-24 07:51 UTC)
 
-Checked so far: 3,382 of 3,408 service pages (sweep position 320).
-Pass the full blueprint check: 348. Fail: 3,034.
-Sent back to the factory for a rebuild this run: 0
+Checked so far: 3,391 of 3,412 service pages (sweep position 620).
+Pass the full blueprint check: 352. Fail: 3,039.
+Sent back to the factory for a rebuild this run: 6 (arlo-camera-repair-bronx, arlo-camera-repair-brooklyn, arlo-camera-repair-hudson-valley, arlo-camera-repair-long-island, arlo-camera-repair-nyc, arlo-camera-repair-queens)
 
 ## Most common failures
 

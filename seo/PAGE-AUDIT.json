@@ -78,7 +78,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 320
+"cursor": 620
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-24",
@@ -19264,10 +19264,10 @@
 ]
 },
 "alarm-installation-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 229,
 "first": [
-"rendered word count 6,286 (required 12,000-25,000)",
+"rendered word count 6,287 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for long-island"
@@ -19416,10 +19416,10 @@
 ]
 },
 "alarm-installation-longwood-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 141 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -19636,7 +19636,7 @@
 ]
 },
 "alarm-installation-madison-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -19661,10 +19661,10 @@
 ]
 },
 "alarm-installation-manhattan": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 315,
 "first": [
-"rendered word count 6,160 (required 12,000-25,000)",
+"rendered word count 6,161 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)",
 "visible phone (347) 934-8335 is not approved for manhattan"
@@ -19821,7 +19821,7 @@
 ]
 },
 "alarm-installation-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -19847,7 +19847,7 @@
 ]
 },
 "alarm-installation-mapleton-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -19875,7 +19875,7 @@
 ]
 },
 "alarm-installation-marine-park-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -19901,10 +19901,10 @@
 ]
 },
 "alarm-installation-melrose-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -20121,7 +20121,7 @@
 ]
 },
 "alarm-installation-midwood-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Midwood starts at the back of the house, not the front door.'",
@@ -20145,10 +20145,10 @@
 ]
 },
 "alarm-installation-mill-basin-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 297,
 "first": [
-"rendered word count 6,244 (required 12,000-25,000)",
+"rendered word count 6,237 (required 12,000-25,000)",
 "title doesn't name the area (Brooklyn): Alarm Installation Mill Basin NY",
 "meta description is 135 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -20367,10 +20367,10 @@
 ]
 },
 "alarm-installation-morris-heights-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -20587,10 +20587,10 @@
 ]
 },
 "alarm-installation-morris-park-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 144 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -20807,10 +20807,10 @@
 ]
 },
 "alarm-installation-morrisania-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -21027,10 +21027,10 @@
 ]
 },
 "alarm-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -21247,10 +21247,10 @@
 ]
 },
 "alarm-installation-mount-eden-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -21467,10 +21467,10 @@
 ]
 },
 "alarm-installation-mount-hope-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -21687,10 +21687,10 @@
 ]
 },
 "alarm-installation-nassau-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 319,
 "first": [
-"rendered word count 6,121 (required 12,000-25,000)",
+"rendered word count 6,122 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nassau-county (allowed: (516) 346-5778, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nassau-county"
@@ -21851,7 +21851,7 @@
 ]
 },
 "alarm-installation-new-lots-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -21876,7 +21876,7 @@
 ]
 },
 "alarm-installation-new-utrecht-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in New Utrecht means protecting buildings that sit right under the D train and share roofs '",
@@ -21900,10 +21900,10 @@
 ]
 },
 "alarm-installation-norwood-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -22120,10 +22120,10 @@
 ]
 },
 "alarm-installation-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 304,
 "first": [
-"rendered word count 6,165 (required 12,000-25,000)",
+"rendered word count 6,166 (required 12,000-25,000)",
 "meta description is 124 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -22269,7 +22269,7 @@
 ]
 },
 "alarm-installation-ocean-hill-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -22294,7 +22294,7 @@
 ]
 },
 "alarm-installation-ocean-parkway-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -22319,10 +22319,10 @@
 ]
 },
 "alarm-installation-olinville-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -22539,10 +22539,10 @@
 ]
 },
 "alarm-installation-orange-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 317,
 "first": [
-"rendered word count 6,185 (required 12,000-25,000)",
+"rendered word count 6,186 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for orange-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for orange-county"
@@ -22701,7 +22701,7 @@
 ]
 },
 "alarm-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -22725,10 +22725,10 @@
 ]
 },
 "alarm-installation-park-versailles-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -22945,10 +22945,10 @@
 ]
 },
 "alarm-installation-parkchester-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 144 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -23165,10 +23165,10 @@
 ]
 },
 "alarm-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -23385,7 +23385,7 @@
 ]
 },
 "alarm-installation-pelham-gardens-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -23408,10 +23408,10 @@
 ]
 },
 "alarm-installation-pelham-parkway-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -23628,10 +23628,10 @@
 ]
 },
 "alarm-installation-port-morris-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 144 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -23848,7 +23848,7 @@
 ]
 },
 "alarm-installation-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -23873,7 +23873,7 @@
 ]
 },
 "alarm-installation-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 16,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Prospect Lefferts Gardens is mostly about the back of the building.'",
@@ -23897,7 +23897,7 @@
 ]
 },
 "alarm-installation-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -23921,10 +23921,10 @@
 ]
 },
 "alarm-installation-putnam-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 318,
 "first": [
-"rendered word count 6,186 (required 12,000-25,000)",
+"rendered word count 6,187 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for putnam-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for putnam-county"
@@ -24084,10 +24084,10 @@
 ]
 },
 "alarm-installation-queens": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 307,
 "first": [
-"rendered word count 6,088 (required 12,000-25,000)",
+"rendered word count 6,089 (required 12,000-25,000)",
 "meta description is 137 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for queens"
@@ -24236,7 +24236,7 @@
 ]
 },
 "alarm-installation-remsen-village-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -24263,7 +24263,7 @@
 ]
 },
 "alarm-installation-ridgewood-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -24288,10 +24288,10 @@
 ]
 },
 "alarm-installation-riverdale-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -24508,10 +24508,10 @@
 ]
 },
 "alarm-installation-rockland-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 316,
 "first": [
-"rendered word count 6,196 (required 12,000-25,000)",
+"rendered word count 6,197 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for rockland-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for rockland-county",
 "visible phone (347) 934-8335 is not approved for rockland-county"
@@ -24669,10 +24669,10 @@
 ]
 },
 "alarm-installation-schuylerville-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 146 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -24889,7 +24889,7 @@
 ]
 },
 "alarm-installation-sea-gate-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -24914,7 +24914,7 @@
 ]
 },
 "alarm-installation-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 16,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Sheepshead Bay starts lower than it does in most of Brooklyn: in the cellars, sunken gar'",
@@ -24938,10 +24938,10 @@
 ]
 },
 "alarm-installation-silver-beach-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 145 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -25158,10 +25158,10 @@
 ]
 },
 "alarm-installation-soundview-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -25378,7 +25378,7 @@
 ]
 },
 "alarm-installation-south-slope-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -25403,7 +25403,7 @@
 ]
 },
 "alarm-installation-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in South Williamsburg comes down to two stretches of time: the hours before dawn, when a la'",
@@ -25427,7 +25427,7 @@
 ]
 },
 "alarm-installation-spring-creek-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -25452,7 +25452,7 @@
 ]
 },
 "alarm-installation-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 10,
 "first": [
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -25474,7 +25474,7 @@
 ]
 },
 "alarm-installation-starrett-city-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -25500,10 +25500,10 @@
 ]
 },
 "alarm-installation-staten-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 312,
 "first": [
-"rendered word count 6,114 (required 12,000-25,000)",
+"rendered word count 6,115 (required 12,000-25,000)",
 "approved phone (347) 934-8335 for staten-island is not tel-linked",
 "phone (718) 957-1295 is tel-linked but not approved for staten-island (allowed: (347) 934-8335, (800) 486-0943)",
 "rating 4.7 / 201 not shown in visible text"
@@ -25659,7 +25659,7 @@
 ]
 },
 "alarm-installation-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Alarm installation in Stuyvesant Heights means fitting a modern system into houses built between the 1880s and'",
@@ -25683,10 +25683,10 @@
 ]
 },
 "alarm-installation-suffolk-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 318,
 "first": [
-"rendered word count 6,144 (required 12,000-25,000)",
+"rendered word count 6,145 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for suffolk-county (allowed: (631) 407-2884, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for suffolk-county",
 "visible phone (347) 934-8335 is not approved for suffolk-county"
@@ -25846,7 +25846,7 @@
 ]
 },
 "alarm-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -25871,10 +25871,10 @@
 ]
 },
 "alarm-installation-the-hub-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -26091,10 +26091,10 @@
 ]
 },
 "alarm-installation-throggs-neck-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 145 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -26311,7 +26311,7 @@
 ]
 },
 "alarm-installation-tremont-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 11,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -26334,10 +26334,10 @@
 ]
 },
 "alarm-installation-ulster-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 318,
 "first": [
-"rendered word count 6,194 (required 12,000-25,000)",
+"rendered word count 6,195 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for ulster-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for ulster-county"
@@ -26497,10 +26497,10 @@
 ]
 },
 "alarm-installation-unionport-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -26717,10 +26717,10 @@
 ]
 },
 "alarm-installation-university-heights-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 372,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -26936,10 +26936,10 @@
 ]
 },
 "alarm-installation-van-cortlandt-village-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 372,
 "first": [
-"rendered word count 6,112 (required 12,000-25,000)",
+"rendered word count 6,108 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -27155,10 +27155,10 @@
 ]
 },
 "alarm-installation-van-nest-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 141 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -27375,7 +27375,7 @@
 ]
 },
 "alarm-installation-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -27401,10 +27401,10 @@
 ]
 },
 "alarm-installation-wakefield-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -27621,10 +27621,10 @@
 ]
 },
 "alarm-installation-washingtonville-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -27841,7 +27841,7 @@
 ]
 },
 "alarm-installation-weeksville-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -27866,10 +27866,10 @@
 ]
 },
 "alarm-installation-west-farms-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -28086,10 +28086,10 @@
 ]
 },
 "alarm-installation-westchester-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 319,
 "first": [
-"rendered word count 6,202 (required 12,000-25,000)",
+"rendered word count 6,203 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for westchester-county (allowed: (800) 486-0943, (914) 877-2578)",
 "visible phone (347) 934-8335 is not approved for westchester-county"
@@ -28250,10 +28250,10 @@
 ]
 },
 "alarm-installation-westchester-heights-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 372,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -28469,10 +28469,10 @@
 ]
 },
 "alarm-installation-westchester-square-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 372,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "1 /api/contact forms (hero + detail required)"
@@ -28688,10 +28688,10 @@
 ]
 },
 "alarm-installation-williamsbridge-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -28908,7 +28908,7 @@
 ]
 },
 "alarm-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -28933,10 +28933,10 @@
 ]
 },
 "alarm-installation-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 296,
 "first": [
-"rendered word count 6,244 (required 12,000-25,000)",
+"rendered word count 6,237 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -29154,7 +29154,7 @@
 ]
 },
 "alarm-installation-wingate-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -29179,10 +29179,10 @@
 ]
 },
 "alarm-installation-woodlawn-heights-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,101 (required 12,000-25,000)",
+"rendered word count 6,097 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -29399,10 +29399,10 @@
 ]
 },
 "alarm-installation-woodstock-bronx-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 373,
 "first": [
-"rendered word count 6,090 (required 12,000-25,000)",
+"rendered word count 6,086 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -29619,7 +29619,7 @@
 ]
 },
 "alarm-installation-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -29646,7 +29646,7 @@
 ]
 },
 "amcrest-camera-installation-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -29658,7 +29658,7 @@
 "BreadcrumbList must be / > /amcrest-camera-installation-hudson-valley (found / > / > /amcrest-camera",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "answer-first: first sentence under the HN doesnXamcrest camera installationXThe Hudson Valley is not",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
@@ -29672,19 +29672,19 @@
 ]
 },
 "amcrest-camera-installation-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "schema AggregateRating is not ratingValue 4.7 / reviewCount 201",
-"answer-first: first sentence must give the starting price $293 from lowest of the long-island area price pages (amcrest-camera-installation-prices-*): 'Amcrest camera installation on Long Island means wiring a budget-friendly, subscription-optional camera brand '"
+"answer-first: first sentence must give the starting price $311 from highest of the long-island area price pages (amcrest-camera-installation-prices-*): 'Amcrest camera installation on Long Island means wiring a budget-friendly, subscription-optional camera brand '"
 ],
 "kinds": [
 "BreadcrumbList must be / > /amcrest-camera-installation-long-island (found / > / > /amcrest-camera-i",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
 "missing <meta> twitter:card",
@@ -29697,7 +29697,7 @@
 ]
 },
 "amcrest-camera-installation-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -29709,7 +29709,7 @@
 "BreadcrumbList must be / > /amcrest-camera-installation-nyc (found / > / > /amcrest-camera-installat",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "answer-first: first sentence under the HN doesnXamcrest camera installationXNew York City is not one",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
@@ -29723,11 +29723,11 @@
 ]
 },
 "amcrest-camera-installation-prices-bronx": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 166,
 "first": [
 "rendered word count 1,847 (required 12,000-25,000)",
-"title is 64 chars (max 60): Amcrest Camera Installation Prices Bronx | 4 Cameras from $1,703",
+"title is 64 chars (max 60): Amcrest Camera Installation Prices Bronx | 4 Cameras from $1,874",
 "meta description is 220 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
 ],
@@ -29791,11 +29791,11 @@
 ]
 },
 "amcrest-camera-installation-prices-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 166,
 "first": [
 "rendered word count 1,802 (required 12,000-25,000)",
-"title is 67 chars (max 60): Amcrest Camera Installation Prices Brooklyn | 4 Cameras from $1,561",
+"title is 67 chars (max 60): Amcrest Camera Installation Prices Brooklyn | 4 Cameras from $1,732",
 "meta description is 219 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
 ],
@@ -29859,11 +29859,11 @@
 ]
 },
 "amcrest-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 171,
 "first": [
 "rendered word count 1,847 (required 12,000-25,000)",
-"title is 74 chars (max 60): Amcrest Camera Installation Prices Dutchess County | 4 Cameras from $2,031",
+"title is 74 chars (max 60): Amcrest Camera Installation Prices Dutchess County | 4 Cameras from $2,202",
 "meta description is 226 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
 ],
@@ -29930,11 +29930,11 @@
 ]
 },
 "amcrest-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 156,
 "first": [
 "rendered word count 1,892 (required 12,000-25,000)",
-"title is 72 chars (max 60): Amcrest Camera Installation Prices Hudson Valley | 4 Cameras from $1,827",
+"title is 72 chars (max 60): Amcrest Camera Installation Prices Hudson Valley | 4 Cameras from $2,202",
 "meta description is 228 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
 ],
@@ -29942,7 +29942,7 @@
 "LocalBusiness schema is not the Bronx GBP (N E / #bronx)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "answer-first: first sentence under the HN doesnXAmcrest makes NDAA-compliant AMLINK and HELIX camera",
 "answer-first: first sentence under the HN doesnXamcrest camera installation pricesXAmcrest makes NDA",
 "broken image path: /.netlify/images?url=https%NA%NF%NFcdn.shopify.com%NFs%NFfiles%NFN%NFN%NFN%NFN%NF",
@@ -30000,11 +30000,11 @@
 ]
 },
 "amcrest-camera-installation-prices-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 170,
 "first": [
 "rendered word count 1,847 (required 12,000-25,000)",
-"title is 70 chars (max 60): Amcrest Camera Installation Prices Long Island | 4 Cameras from $1,751",
+"title is 70 chars (max 60): Amcrest Camera Installation Prices Long Island | 4 Cameras from $2,006",
 "meta description is 222 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
 ],
@@ -30012,7 +30012,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "answer-first: first sentence under the HN doesnXAmcrest makes NDAA-compliant AMLINK and HELIX camera",
 "answer-first: first sentence under the HN doesnXamcrest camera installation pricesXAmcrest makes NDA",
 "broken image path: /.netlify/images?url=https%NA%NF%NFcdn.shopify.com%NFs%NFfiles%NFN%NFN%NFN%NFN%NF",
@@ -30070,11 +30070,11 @@
 ]
 },
 "amcrest-camera-installation-prices-manhattan": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 171,
 "first": [
-"rendered word count 1,808 (required 12,000-25,000)",
-"title is 68 chars (max 60): Amcrest Camera Installation Prices Manhattan | 4 Cameras from $2,053",
+"rendered word count 1,802 (required 12,000-25,000)",
+"title is 68 chars (max 60): Amcrest Camera Installation Prices Manhattan | 4 Cameras from $2,224",
 "meta description is 220 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
 ],
@@ -30141,11 +30141,11 @@
 ]
 },
 "amcrest-camera-installation-prices-nassau-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 171,
 "first": [
 "rendered word count 1,847 (required 12,000-25,000)",
-"title is 72 chars (max 60): Amcrest Camera Installation Prices Nassau County | 4 Cameras from $1,751",
+"title is 72 chars (max 60): Amcrest Camera Installation Prices Nassau County | 4 Cameras from $1,922",
 "meta description is 224 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
 ],
@@ -30212,11 +30212,11 @@
 ]
 },
 "amcrest-camera-installation-prices-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 170,
 "first": [
 "rendered word count 1,802 (required 12,000-25,000)",
-"title is 62 chars (max 60): Amcrest Camera Installation Prices NYC | 4 Cameras from $1,561",
+"title is 62 chars (max 60): Amcrest Camera Installation Prices NYC | 4 Cameras from $2,224",
 "meta description is 214 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)"
 ],
@@ -30224,7 +30224,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "answer-first: first sentence under the HN doesnXAmcrest makes NDAA-compliant AMLINK and HELIX camera",
 "answer-first: first sentence under the HN doesnXamcrest camera installation pricesXAmcrest makes NDA",
 "broken image path: /.netlify/images?url=https%NA%NF%NFcdn.shopify.com%NFs%NFfiles%NFN%NFN%NFN%NFN%NF",
@@ -30282,11 +30282,11 @@
 ]
 },
 "amcrest-camera-installation-prices-orange-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 171,
 "first": [
 "rendered word count 1,847 (required 12,000-25,000)",
-"title is 72 chars (max 60): Amcrest Camera Installation Prices Orange County | 4 Cameras from $1,922",
+"title is 72 chars (max 60): Amcrest Camera Installation Prices Orange County | 4 Cameras from $2,093",
 "meta description is 224 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
 ],
@@ -30353,11 +30353,11 @@
 ]
 },
 "amcrest-camera-installation-prices-putnam-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 171,
 "first": [
 "rendered word count 1,847 (required 12,000-25,000)",
-"title is 72 chars (max 60): Amcrest Camera Installation Prices Putnam County | 4 Cameras from $1,922",
+"title is 72 chars (max 60): Amcrest Camera Installation Prices Putnam County | 4 Cameras from $2,093",
 "meta description is 224 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
 ],
@@ -30424,11 +30424,11 @@
 ]
 },
 "amcrest-camera-installation-prices-queens": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 171,
 "first": [
 "rendered word count 1,802 (required 12,000-25,000)",
-"title is 65 chars (max 60): Amcrest Camera Installation Prices Queens | 4 Cameras from $1,672",
+"title is 65 chars (max 60): Amcrest Camera Installation Prices Queens | 4 Cameras from $1,843",
 "meta description is 217 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
 ],
@@ -30495,11 +30495,11 @@
 ]
 },
 "amcrest-camera-installation-prices-rockland-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 171,
 "first": [
 "rendered word count 1,847 (required 12,000-25,000)",
-"title is 74 chars (max 60): Amcrest Camera Installation Prices Rockland County | 4 Cameras from $1,827",
+"title is 74 chars (max 60): Amcrest Camera Installation Prices Rockland County | 4 Cameras from $1,998",
 "meta description is 226 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
 ],
@@ -30566,11 +30566,11 @@
 ]
 },
 "amcrest-camera-installation-prices-staten-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 166,
 "first": [
 "rendered word count 1,847 (required 12,000-25,000)",
-"title is 72 chars (max 60): Amcrest Camera Installation Prices Staten Island | 4 Cameras from $1,751",
+"title is 72 chars (max 60): Amcrest Camera Installation Prices Staten Island | 4 Cameras from $1,922",
 "meta description is 224 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
 ],
@@ -30634,11 +30634,11 @@
 ]
 },
 "amcrest-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 171,
 "first": [
 "rendered word count 1,847 (required 12,000-25,000)",
-"title is 73 chars (max 60): Amcrest Camera Installation Prices Suffolk County | 4 Cameras from $1,835",
+"title is 73 chars (max 60): Amcrest Camera Installation Prices Suffolk County | 4 Cameras from $2,006",
 "meta description is 225 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
 ],
@@ -30705,11 +30705,11 @@
 ]
 },
 "amcrest-camera-installation-prices-ulster-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 171,
 "first": [
 "rendered word count 1,847 (required 12,000-25,000)",
-"title is 72 chars (max 60): Amcrest Camera Installation Prices Ulster County | 4 Cameras from $2,031",
+"title is 72 chars (max 60): Amcrest Camera Installation Prices Ulster County | 4 Cameras from $2,202",
 "meta description is 224 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
 ],
@@ -30776,11 +30776,11 @@
 ]
 },
 "amcrest-camera-installation-prices-westchester-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 171,
 "first": [
 "rendered word count 1,847 (required 12,000-25,000)",
-"title is 77 chars (max 60): Amcrest Camera Installation Prices Westchester County | 4 Cameras from $1,827",
+"title is 77 chars (max 60): Amcrest Camera Installation Prices Westchester County | 4 Cameras from $1,998",
 "meta description is 229 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
 ],
@@ -30847,19 +30847,19 @@
 ]
 },
 "annke-camera-installation-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "schema AggregateRating is not ratingValue 4.7 / reviewCount 201",
-"answer-first: first sentence must give the starting price $282 from lowest of the hudson-valley area price pages (annke-camera-installation-prices-*): 'ANNKE camera installation in the Hudson Valley is a different job from the same kit in a city apartment.'"
+"answer-first: first sentence must give the starting price $327 from highest of the hudson-valley area price pages (annke-camera-installation-prices-*): 'ANNKE camera installation in the Hudson Valley is a different job from the same kit in a city apartment.'"
 ],
 "kinds": [
 "BreadcrumbList must be / > /annke-camera-installation-hudson-valley (found / > / > /annke-camera-ins",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
 "missing <meta> twitter:card",
@@ -30872,19 +30872,19 @@
 ]
 },
 "annke-camera-installation-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "schema AggregateRating is not ratingValue 4.7 / reviewCount 201",
-"answer-first: first sentence must give the starting price $265 from lowest of the long-island area price pages (annke-camera-installation-prices-*): 'ANNKE camera installation on Long Island is mostly a cabling job that happens to end in cameras.'"
+"answer-first: first sentence must give the starting price $283 from highest of the long-island area price pages (annke-camera-installation-prices-*): 'ANNKE camera installation on Long Island is mostly a cabling job that happens to end in cameras.'"
 ],
 "kinds": [
 "BreadcrumbList must be / > /annke-camera-installation-long-island (found / > / > /annke-camera-insta",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
 "missing <meta> twitter:card",
@@ -30897,7 +30897,7 @@
 ]
 },
 "annke-camera-installation-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 17,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -30909,7 +30909,7 @@
 "BreadcrumbList must be / > /annke-camera-installation-nyc (found / > / > /annke-camera-installation-",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "answer-first: first sentence under the HN doesnXANNKE sells PoE cameras, recorders and complete kits",
 "answer-first: first sentence under the HN doesnXannke camera installationXANNKE sells PoE cameras, r",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -30919,17 +30919,17 @@
 "missing <meta> twitter:image",
 "missing <meta> twitter:title",
 "no visible X date",
-"price $N is below the starting price $N on lowest of the nyc area price pages (annke-camera-installa",
+"price $N is below the starting price $N on highest of the nyc area price pages (annke-camera-install",
 "rating N / N not shown in visible text",
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
 },
 "annke-camera-installation-prices-bronx": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 388,
 "first": [
 "rendered word count 8,947 (required 12,000-25,000)",
-"title is 62 chars (max 60): ANNKE Camera Installation Prices Bronx | 4 Cameras from $1,519",
+"title is 62 chars (max 60): ANNKE Camera Installation Prices Bronx | 4 Cameras from $1,690",
 "meta description is 214 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
 ],
@@ -30993,11 +30993,11 @@
 ]
 },
 "annke-camera-installation-prices-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 388,
 "first": [
 "rendered word count 8,902 (required 12,000-25,000)",
-"title is 65 chars (max 60): ANNKE Camera Installation Prices Brooklyn | 4 Cameras from $1,377",
+"title is 65 chars (max 60): ANNKE Camera Installation Prices Brooklyn | 4 Cameras from $1,548",
 "meta description is 213 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
 ],
@@ -31061,11 +31061,11 @@
 ]
 },
 "annke-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 393,
 "first": [
 "rendered word count 8,947 (required 12,000-25,000)",
-"title is 72 chars (max 60): ANNKE Camera Installation Prices Dutchess County | 4 Cameras from $1,847",
+"title is 72 chars (max 60): ANNKE Camera Installation Prices Dutchess County | 4 Cameras from $2,018",
 "meta description is 220 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
 ],
@@ -31132,11 +31132,11 @@
 ]
 },
 "annke-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 378,
 "first": [
 "rendered word count 8,992 (required 12,000-25,000)",
-"title is 70 chars (max 60): ANNKE Camera Installation Prices Hudson Valley | 4 Cameras from $1,643",
+"title is 70 chars (max 60): ANNKE Camera Installation Prices Hudson Valley | 4 Cameras from $2,018",
 "meta description is 222 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
 ],
@@ -31144,7 +31144,7 @@
 "LocalBusiness schema is not the Bronx GBP (N E / #bronx)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "answer-first: first sentence under the HN doesnXANNKE sells affordable NK PoE NVR and DVR systems wi",
 "answer-first: first sentence under the HN doesnXannke camera installation pricesXANNKE sells afforda",
 "broken image path: /.netlify/images?url=https%NA%NF%NFcdn.shopify.com%NFs%NFfiles%NFN%NFN%NFN%NFN%NF",
@@ -31202,11 +31202,11 @@
 ]
 },
 "annke-camera-installation-prices-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 392,
 "first": [
 "rendered word count 8,947 (required 12,000-25,000)",
-"title is 68 chars (max 60): ANNKE Camera Installation Prices Long Island | 4 Cameras from $1,567",
+"title is 68 chars (max 60): ANNKE Camera Installation Prices Long Island | 4 Cameras from $1,822",
 "meta description is 216 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
 ],
@@ -31214,7 +31214,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "answer-first: first sentence under the HN doesnXANNKE sells affordable NK PoE NVR and DVR systems wi",
 "answer-first: first sentence under the HN doesnXannke camera installation pricesXANNKE sells afforda",
 "broken image path: /.netlify/images?url=https%NA%NF%NFcdn.shopify.com%NFs%NFfiles%NFN%NFN%NFN%NFN%NF",
@@ -31272,11 +31272,11 @@
 ]
 },
 "annke-camera-installation-prices-manhattan": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 393,
 "first": [
-"rendered word count 8,908 (required 12,000-25,000)",
-"title is 66 chars (max 60): ANNKE Camera Installation Prices Manhattan | 4 Cameras from $1,869",
+"rendered word count 8,902 (required 12,000-25,000)",
+"title is 66 chars (max 60): ANNKE Camera Installation Prices Manhattan | 4 Cameras from $2,040",
 "meta description is 214 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
 ],
@@ -31343,11 +31343,11 @@
 ]
 },
 "annke-camera-installation-prices-nassau-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 393,
 "first": [
 "rendered word count 8,947 (required 12,000-25,000)",
-"title is 70 chars (max 60): ANNKE Camera Installation Prices Nassau County | 4 Cameras from $1,567",
+"title is 70 chars (max 60): ANNKE Camera Installation Prices Nassau County | 4 Cameras from $1,738",
 "meta description is 218 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
 ],
@@ -31414,7 +31414,7 @@
 ]
 },
 "annke-camera-installation-prices-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 391,
 "first": [
 "rendered word count 8,902 (required 12,000-25,000)",
@@ -31426,7 +31426,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "answer-first: first sentence under the HN doesnXANNKE sells affordable NK PoE NVR and DVR systems wi",
 "answer-first: first sentence under the HN doesnXannke camera installation pricesXANNKE sells afforda",
 "broken image path: /.netlify/images?url=https%NA%NF%NFcdn.shopify.com%NFs%NFfiles%NFN%NFN%NFN%NFN%NF",
@@ -31483,11 +31483,11 @@
 ]
 },
 "annke-camera-installation-prices-orange-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 393,
 "first": [
 "rendered word count 8,947 (required 12,000-25,000)",
-"title is 70 chars (max 60): ANNKE Camera Installation Prices Orange County | 4 Cameras from $1,738",
+"title is 70 chars (max 60): ANNKE Camera Installation Prices Orange County | 4 Cameras from $1,909",
 "meta description is 218 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
 ],
@@ -31554,11 +31554,11 @@
 ]
 },
 "annke-camera-installation-prices-putnam-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 393,
 "first": [
 "rendered word count 8,947 (required 12,000-25,000)",
-"title is 70 chars (max 60): ANNKE Camera Installation Prices Putnam County | 4 Cameras from $1,738",
+"title is 70 chars (max 60): ANNKE Camera Installation Prices Putnam County | 4 Cameras from $1,909",
 "meta description is 218 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
 ],
@@ -31625,11 +31625,11 @@
 ]
 },
 "annke-camera-installation-prices-queens": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 393,
 "first": [
 "rendered word count 8,902 (required 12,000-25,000)",
-"title is 63 chars (max 60): ANNKE Camera Installation Prices Queens | 4 Cameras from $1,488",
+"title is 63 chars (max 60): ANNKE Camera Installation Prices Queens | 4 Cameras from $1,659",
 "meta description is 211 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
 ],
@@ -31696,11 +31696,11 @@
 ]
 },
 "annke-camera-installation-prices-rockland-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 393,
 "first": [
 "rendered word count 8,947 (required 12,000-25,000)",
-"title is 72 chars (max 60): ANNKE Camera Installation Prices Rockland County | 4 Cameras from $1,643",
+"title is 72 chars (max 60): ANNKE Camera Installation Prices Rockland County | 4 Cameras from $1,814",
 "meta description is 220 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
 ],
@@ -31767,11 +31767,11 @@
 ]
 },
 "annke-camera-installation-prices-staten-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 388,
 "first": [
 "rendered word count 8,947 (required 12,000-25,000)",
-"title is 70 chars (max 60): ANNKE Camera Installation Prices Staten Island | 4 Cameras from $1,567",
+"title is 70 chars (max 60): ANNKE Camera Installation Prices Staten Island | 4 Cameras from $1,738",
 "meta description is 218 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
 ],
@@ -31835,11 +31835,11 @@
 ]
 },
 "annke-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 393,
 "first": [
 "rendered word count 8,947 (required 12,000-25,000)",
-"title is 71 chars (max 60): ANNKE Camera Installation Prices Suffolk County | 4 Cameras from $1,651",
+"title is 71 chars (max 60): ANNKE Camera Installation Prices Suffolk County | 4 Cameras from $1,822",
 "meta description is 219 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
 ],
@@ -31906,11 +31906,11 @@
 ]
 },
 "annke-camera-installation-prices-ulster-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 393,
 "first": [
 "rendered word count 8,947 (required 12,000-25,000)",
-"title is 70 chars (max 60): ANNKE Camera Installation Prices Ulster County | 4 Cameras from $1,847",
+"title is 70 chars (max 60): ANNKE Camera Installation Prices Ulster County | 4 Cameras from $2,018",
 "meta description is 218 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
 ],
@@ -31977,11 +31977,11 @@
 ]
 },
 "annke-camera-installation-prices-westchester-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 393,
 "first": [
 "rendered word count 8,947 (required 12,000-25,000)",
-"title is 75 chars (max 60): ANNKE Camera Installation Prices Westchester County | 4 Cameras from $1,643",
+"title is 75 chars (max 60): ANNKE Camera Installation Prices Westchester County | 4 Cameras from $1,814",
 "meta description is 223 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
 ],
@@ -32048,7 +32048,7 @@
 ]
 },
 "apartment-building-security-camera-installation-bronx": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 78,
 "first": [
 "rendered word count 7,379 (required 12,000-25,000)",
@@ -32091,7 +32091,7 @@
 ]
 },
 "apartment-building-security-camera-installation-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -32117,7 +32117,7 @@
 ]
 },
 "apartment-building-security-camera-installation-dutchess-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "live sibling apartment-building-security-camera-installation-bronx doesn't link back to /apartment-building-security-camera-installation-dutchess-county",
@@ -32142,7 +32142,7 @@
 ]
 },
 "apartment-building-security-camera-installation-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -32152,7 +32152,7 @@
 ],
 "kinds": [
 "Service schema: no offers (Offer with the area's starting price)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "answer-first: first sentence under the HN doesnXapartment building security camera installationXs Ea",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
@@ -32167,7 +32167,7 @@
 ]
 },
 "apartment-building-security-camera-installation-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -32178,7 +32178,7 @@
 "kinds": [
 "Service schema: areaServed must name the page's area (Long Island)",
 "Service schema: no offers (Offer with the area's starting price)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "answer-first: first sentence under the HN doesnXapartment building security camera installationXLong",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
@@ -32193,7 +32193,7 @@
 ]
 },
 "apartment-building-security-camera-installation-manhattan": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -32218,7 +32218,7 @@
 ]
 },
 "apartment-building-security-camera-installation-nassau-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 78,
 "first": [
 "rendered word count 7,305 (required 12,000-25,000)",
@@ -32261,7 +32261,7 @@
 ]
 },
 "apartment-building-security-camera-installation-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 71,
 "first": [
 "rendered word count 6,980 (required 12,000-25,000)",
@@ -32274,7 +32274,7 @@
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
 "Service schema: no offers (Offer with the area's starting price)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "answer-first: first sentence under the HN doesnXapartment building security camera installationXProf",
 "broken internal link: /security-camera-installation-hudson-valley",
 "broken internal link: /security-camera-installation-long-island",
@@ -32300,7 +32300,7 @@
 ]
 },
 "apartment-building-security-camera-installation-orange-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 77,
 "first": [
 "rendered word count 7,331 (required 12,000-25,000)",
@@ -32342,7 +32342,7 @@
 ]
 },
 "apartment-building-security-camera-installation-putnam-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 1,
 "first": [
 "no cross-link to live sibling /apartment-building-security-camera-installation-dutchess-county"
@@ -32352,13 +32352,13 @@
 ]
 },
 "apartment-building-security-camera-installation-queens": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "apartment-building-security-camera-installation-rockland-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 76,
 "first": [
 "rendered word count 7,342 (required 12,000-25,000)",
@@ -32399,7 +32399,7 @@
 ]
 },
 "apartment-building-security-camera-installation-staten-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -32424,19 +32424,19 @@
 ]
 },
 "apartment-building-security-camera-installation-suffolk-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "apartment-building-security-camera-installation-ulster-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "apartment-building-security-camera-installation-westchester-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -32461,21 +32461,13 @@
 ]
 },
 "apartment-building-security-systems-bronx": {
-"checked": "2026-12-22",
-"fails": 3,
-"first": [
-"no cross-link to live sibling /apartment-building-security-systems-dutchess-county",
-"no cross-link to live sibling /apartment-building-security-systems-putnam-county",
-"no cross-link to live sibling /apartment-building-security-systems-westchester-county"
-],
-"kinds": [
-"no cross-link to live sibling /apartment-building-security-systems-dutchess-county",
-"no cross-link to live sibling /apartment-building-security-systems-putnam-county",
-"no cross-link to live sibling /apartment-building-security-systems-westchester-county"
-]
+"checked": "2026-12-24",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "apartment-building-security-systems-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 3,
 "first": [
 "no cross-link to live sibling /apartment-building-security-systems-dutchess-county",
@@ -32489,16 +32481,15 @@
 ]
 },
 "apartment-building-security-systems-dutchess-county": {
-"checked": "2026-12-22",
-"fails": 11,
+"checked": "2026-12-24",
+"fails": 10,
 "first": [
-"live sibling apartment-building-security-systems-bronx doesn't link back to /apartment-building-security-systems-dutchess-county",
 "live sibling apartment-building-security-systems-brooklyn doesn't link back to /apartment-building-security-systems-dutchess-county",
 "live sibling apartment-building-security-systems-hudson-valley doesn't link back to /apartment-building-security-systems-dutchess-county",
-"live sibling apartment-building-security-systems-long-island doesn't link back to /apartment-building-security-systems-dutchess-county"
+"live sibling apartment-building-security-systems-long-island doesn't link back to /apartment-building-security-systems-dutchess-county",
+"live sibling apartment-building-security-systems-manhattan doesn't link back to /apartment-building-security-systems-dutchess-county"
 ],
 "kinds": [
-"live sibling apartment-building-security-systems-bronx doesn't link back to /apartment-building-secu",
 "live sibling apartment-building-security-systems-brooklyn doesn't link back to /apartment-building-s",
 "live sibling apartment-building-security-systems-hudson-valley doesn't link back to /apartment-build",
 "live sibling apartment-building-security-systems-long-island doesn't link back to /apartment-buildin",
@@ -32512,7 +32503,7 @@
 ]
 },
 "apartment-building-security-systems-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 3,
 "first": [
 "no cross-link to live sibling /apartment-building-security-systems-dutchess-county",
@@ -32526,7 +32517,7 @@
 ]
 },
 "apartment-building-security-systems-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 3,
 "first": [
 "no cross-link to live sibling /apartment-building-security-systems-dutchess-county",
@@ -32540,7 +32531,7 @@
 ]
 },
 "apartment-building-security-systems-manhattan": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 3,
 "first": [
 "no cross-link to live sibling /apartment-building-security-systems-dutchess-county",
@@ -32554,13 +32545,13 @@
 ]
 },
 "apartment-building-security-systems-nassau-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "apartment-building-security-systems-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 3,
 "first": [
 "no cross-link to live sibling /apartment-building-security-systems-dutchess-county",
@@ -32574,22 +32565,21 @@
 ]
 },
 "apartment-building-security-systems-orange-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "apartment-building-security-systems-putnam-county": {
-"checked": "2026-12-22",
-"fails": 10,
+"checked": "2026-12-24",
+"fails": 9,
 "first": [
-"live sibling apartment-building-security-systems-bronx doesn't link back to /apartment-building-security-systems-putnam-county",
 "live sibling apartment-building-security-systems-brooklyn doesn't link back to /apartment-building-security-systems-putnam-county",
 "live sibling apartment-building-security-systems-dutchess-county doesn't link back to /apartment-building-security-systems-putnam-county",
-"live sibling apartment-building-security-systems-hudson-valley doesn't link back to /apartment-building-security-systems-putnam-county"
+"live sibling apartment-building-security-systems-hudson-valley doesn't link back to /apartment-building-security-systems-putnam-county",
+"live sibling apartment-building-security-systems-long-island doesn't link back to /apartment-building-security-systems-putnam-county"
 ],
 "kinds": [
-"live sibling apartment-building-security-systems-bronx doesn't link back to /apartment-building-secu",
 "live sibling apartment-building-security-systems-brooklyn doesn't link back to /apartment-building-s",
 "live sibling apartment-building-security-systems-dutchess-county doesn't link back to /apartment-bui",
 "live sibling apartment-building-security-systems-hudson-valley doesn't link back to /apartment-build",
@@ -32602,7 +32592,7 @@
 ]
 },
 "apartment-building-security-systems-queens": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 3,
 "first": [
 "no cross-link to live sibling /apartment-building-security-systems-dutchess-county",
@@ -32616,13 +32606,13 @@
 ]
 },
 "apartment-building-security-systems-rockland-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "apartment-building-security-systems-staten-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 3,
 "first": [
 "no cross-link to live sibling /apartment-building-security-systems-dutchess-county",
@@ -32636,34 +32626,33 @@
 ]
 },
 "apartment-building-security-systems-suffolk-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "apartment-building-security-systems-sullivan-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "apartment-building-security-systems-ulster-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "apartment-building-security-systems-westchester-county": {
-"checked": "2026-12-22",
-"fails": 10,
+"checked": "2026-12-24",
+"fails": 9,
 "first": [
-"live sibling apartment-building-security-systems-bronx doesn't link back to /apartment-building-security-systems-westchester-county",
 "live sibling apartment-building-security-systems-brooklyn doesn't link back to /apartment-building-security-systems-westchester-county",
 "live sibling apartment-building-security-systems-dutchess-county doesn't link back to /apartment-building-security-systems-westchester-county",
-"live sibling apartment-building-security-systems-hudson-valley doesn't link back to /apartment-building-security-systems-westchester-county"
+"live sibling apartment-building-security-systems-hudson-valley doesn't link back to /apartment-building-security-systems-westchester-county",
+"live sibling apartment-building-security-systems-long-island doesn't link back to /apartment-building-security-systems-westchester-county"
 ],
 "kinds": [
-"live sibling apartment-building-security-systems-bronx doesn't link back to /apartment-building-secu",
 "live sibling apartment-building-security-systems-brooklyn doesn't link back to /apartment-building-s",
 "live sibling apartment-building-security-systems-dutchess-county doesn't link back to /apartment-bui",
 "live sibling apartment-building-security-systems-hudson-valley doesn't link back to /apartment-build",
@@ -32676,7 +32665,7 @@
 ]
 },
 "apartment-intercom-system-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 35,
 "first": [
 "rendered word count 1,254 (required 12,000-25,000)",
@@ -32721,7 +32710,7 @@
 ]
 },
 "arlo-camera-installation-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -32746,7 +32735,7 @@
 ]
 },
 "arlo-camera-installation-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -32758,7 +32747,7 @@
 "BreadcrumbList must be / > /arlo-camera-installation-hudson-valley (found / > / > /arlo-camera-insta",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "answer-first: first sentence under the HN doesnXarlo camera installationXThe Hudson Valley is six co",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
@@ -32772,19 +32761,19 @@
 ]
 },
 "arlo-camera-installation-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "schema AggregateRating is not ratingValue 4.7 / reviewCount 201",
-"answer-first: first sentence must give the starting price $270 from lowest of the long-island area price pages (arlo-camera-installation-prices-*): \"Arlo camera installation on Long Island is mostly a Wi-Fi job wearing a camera's clothes.\""
+"answer-first: first sentence must give the starting price $288 from highest of the long-island area price pages (arlo-camera-installation-prices-*): \"Arlo camera installation on Long Island is mostly a Wi-Fi job wearing a camera's clothes.\""
 ],
 "kinds": [
 "BreadcrumbList must be / > /arlo-camera-installation-long-island (found / > / > /arlo-camera-install",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
 "missing <meta> twitter:card",
@@ -32797,7 +32786,7 @@
 ]
 },
 "arlo-camera-installation-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -32809,7 +32798,7 @@
 "BreadcrumbList must be / > /arlo-camera-installation-nyc (found / > / > /arlo-camera-installation-ny",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "answer-first: first sentence under the HN doesnXarlo camera installationXNew York City is a city of ",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
@@ -32823,10 +32812,10 @@
 ]
 },
 "arlo-camera-installation-prices-bronx": {
-"checked": "2026-12-22",
-"fails": 142,
+"checked": "2026-12-24",
+"fails": 143,
 "first": [
-"rendered word count 1,359 (required 12,000-25,000)",
+"rendered word count 1,386 (required 12,000-25,000)",
 "title is 61 chars (max 60): Arlo Camera Installation Prices Bronx | 4 Cameras from $1,252",
 "meta description is 169 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -32869,6 +32858,7 @@
 "no dateModified in schema",
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
+"price $N is below the starting price $N on /arlo-camera-installation-prices-bronx - prices must matc",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
 "question duplicated on sibling arlo-camera-installation-prices-hudson-valley: X",
@@ -32891,10 +32881,10 @@
 ]
 },
 "arlo-camera-installation-prices-brooklyn": {
-"checked": "2026-12-22",
-"fails": 142,
+"checked": "2026-12-24",
+"fails": 143,
 "first": [
-"rendered word count 1,316 (required 12,000-25,000)",
+"rendered word count 1,343 (required 12,000-25,000)",
 "title is 64 chars (max 60): Arlo Camera Installation Prices Brooklyn | 4 Cameras from $1,110",
 "meta description is 168 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -32937,6 +32927,7 @@
 "no dateModified in schema",
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
+"price $N is below the starting price $N on /arlo-camera-installation-prices-brooklyn - prices must m",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
 "question duplicated on sibling arlo-camera-installation-prices-hudson-valley: X",
@@ -32959,10 +32950,10 @@
 ]
 },
 "arlo-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-22",
-"fails": 147,
+"checked": "2026-12-24",
+"fails": 149,
 "first": [
-"rendered word count 1,359 (required 12,000-25,000)",
+"rendered word count 1,386 (required 12,000-25,000)",
 "title is 71 chars (max 60): Arlo Camera Installation Prices Dutchess County | 4 Cameras from $1,580",
 "meta description is 175 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
@@ -33007,6 +32998,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for dutchess-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /arlo-camera-installation-prices-dutchess-county - prices",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-hudson-valley: X",
@@ -33030,11 +33022,11 @@
 ]
 },
 "arlo-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-22",
-"fails": 132,
+"checked": "2026-12-24",
+"fails": 133,
 "first": [
-"rendered word count 1,402 (required 12,000-25,000)",
-"title is 69 chars (max 60): Arlo Camera Installation Prices Hudson Valley | 4 Cameras from $1,376",
+"rendered word count 1,429 (required 12,000-25,000)",
+"title is 69 chars (max 60): Arlo Camera Installation Prices Hudson Valley | 4 Cameras from $1,580",
 "meta description is 177 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
 ],
@@ -33042,7 +33034,7 @@
 "LocalBusiness schema is not the Bronx GBP (N E / #bronx)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "answer-first: first sentence under the HN doesnXArlo makes crisp NK and NK cameras and doorbells wit",
 "answer-first: first sentence under the HN doesnXarlo camera installation pricesXArlo makes crisp NK ",
 "broken image path: /.netlify/images?url=https%NA%NF%NFcdn.shopify.com%NFs%NFfiles%NFN%NFN%NFN%NFN%NF",
@@ -33077,6 +33069,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for hudson-valley (allowed: (N) N-N)",
+"price $N is below the starting price $N on highest of the hudson-valley area price pages (arlo-camer",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
@@ -33100,11 +33093,11 @@
 ]
 },
 "arlo-camera-installation-prices-long-island": {
-"checked": "2026-12-22",
-"fails": 146,
+"checked": "2026-12-24",
+"fails": 147,
 "first": [
-"rendered word count 1,359 (required 12,000-25,000)",
-"title is 67 chars (max 60): Arlo Camera Installation Prices Long Island | 4 Cameras from $1,300",
+"rendered word count 1,386 (required 12,000-25,000)",
+"title is 67 chars (max 60): Arlo Camera Installation Prices Long Island | 4 Cameras from $1,384",
 "meta description is 171 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
 ],
@@ -33112,7 +33105,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "answer-first: first sentence under the HN doesnXArlo makes crisp NK and NK cameras and doorbells wit",
 "answer-first: first sentence under the HN doesnXarlo camera installation pricesXArlo makes crisp NK ",
 "broken image path: /.netlify/images?url=https%NA%NF%NFcdn.shopify.com%NFs%NFfiles%NFN%NFN%NFN%NFN%NF",
@@ -33147,6 +33140,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for long-island (allowed: (N) N-N)",
+"price $N is below the starting price $N on highest of the long-island area price pages (arlo-camera-",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
@@ -33170,10 +33164,10 @@
 ]
 },
 "arlo-camera-installation-prices-manhattan": {
-"checked": "2026-12-22",
-"fails": 147,
+"checked": "2026-12-24",
+"fails": 148,
 "first": [
-"rendered word count 1,322 (required 12,000-25,000)",
+"rendered word count 1,343 (required 12,000-25,000)",
 "title is 65 chars (max 60): Arlo Camera Installation Prices Manhattan | 4 Cameras from $1,602",
 "meta description is 169 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
@@ -33218,6 +33212,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for manhattan (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /arlo-camera-installation-prices-manhattan - prices must ",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
@@ -33241,10 +33236,10 @@
 ]
 },
 "arlo-camera-installation-prices-nassau-county": {
-"checked": "2026-12-22",
-"fails": 147,
+"checked": "2026-12-24",
+"fails": 148,
 "first": [
-"rendered word count 1,359 (required 12,000-25,000)",
+"rendered word count 1,386 (required 12,000-25,000)",
 "title is 69 chars (max 60): Arlo Camera Installation Prices Nassau County | 4 Cameras from $1,300",
 "meta description is 173 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
@@ -33289,6 +33284,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for nassau-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /arlo-camera-installation-prices-nassau-county - prices m",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
@@ -33312,10 +33308,10 @@
 ]
 },
 "arlo-camera-installation-prices-nyc": {
-"checked": "2026-12-22",
-"fails": 145,
+"checked": "2026-12-24",
+"fails": 146,
 "first": [
-"rendered word count 1,337 (required 12,000-25,000)",
+"rendered word count 1,364 (required 12,000-25,000)",
 "meta description is 163 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -33324,7 +33320,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "answer-first: first sentence under the HN doesnXArlo makes crisp NK and NK cameras and doorbells wit",
 "answer-first: first sentence under the HN doesnXarlo camera installation pricesXArlo makes crisp NK ",
 "broken image path: /.netlify/images?url=https%NA%NF%NFcdn.shopify.com%NFs%NFfiles%NFN%NFN%NFN%NFN%NF",
@@ -33359,6 +33355,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for nyc (allowed: (N) N-N)",
+"price $N is below the starting price $N on highest of the nyc area price pages (arlo-camera-installa",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
@@ -33381,10 +33378,10 @@
 ]
 },
 "arlo-camera-installation-prices-orange-county": {
-"checked": "2026-12-22",
-"fails": 147,
+"checked": "2026-12-24",
+"fails": 149,
 "first": [
-"rendered word count 1,359 (required 12,000-25,000)",
+"rendered word count 1,386 (required 12,000-25,000)",
 "title is 69 chars (max 60): Arlo Camera Installation Prices Orange County | 4 Cameras from $1,471",
 "meta description is 173 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
@@ -33429,6 +33426,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for orange-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /arlo-camera-installation-prices-orange-county - prices m",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
@@ -33452,10 +33450,10 @@
 ]
 },
 "arlo-camera-installation-prices-putnam-county": {
-"checked": "2026-12-22",
-"fails": 147,
+"checked": "2026-12-24",
+"fails": 149,
 "first": [
-"rendered word count 1,359 (required 12,000-25,000)",
+"rendered word count 1,386 (required 12,000-25,000)",
 "title is 69 chars (max 60): Arlo Camera Installation Prices Putnam County | 4 Cameras from $1,471",
 "meta description is 173 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
@@ -33500,6 +33498,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for putnam-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /arlo-camera-installation-prices-putnam-county - prices m",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
@@ -33523,10 +33522,10 @@
 ]
 },
 "arlo-camera-installation-prices-queens": {
-"checked": "2026-12-22",
-"fails": 147,
+"checked": "2026-12-24",
+"fails": 149,
 "first": [
-"rendered word count 1,316 (required 12,000-25,000)",
+"rendered word count 1,343 (required 12,000-25,000)",
 "title is 62 chars (max 60): Arlo Camera Installation Prices Queens | 4 Cameras from $1,221",
 "meta description is 166 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
@@ -33571,6 +33570,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for queens (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /arlo-camera-installation-prices-queens - prices must mat",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
@@ -33594,10 +33594,10 @@
 ]
 },
 "arlo-camera-installation-prices-rockland-county": {
-"checked": "2026-12-22",
-"fails": 147,
+"checked": "2026-12-24",
+"fails": 149,
 "first": [
-"rendered word count 1,359 (required 12,000-25,000)",
+"rendered word count 1,386 (required 12,000-25,000)",
 "title is 71 chars (max 60): Arlo Camera Installation Prices Rockland County | 4 Cameras from $1,376",
 "meta description is 175 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
@@ -33642,6 +33642,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for rockland-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /arlo-camera-installation-prices-rockland-county - prices",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
@@ -33665,10 +33666,10 @@
 ]
 },
 "arlo-camera-installation-prices-staten-island": {
-"checked": "2026-12-22",
-"fails": 142,
+"checked": "2026-12-24",
+"fails": 143,
 "first": [
-"rendered word count 1,359 (required 12,000-25,000)",
+"rendered word count 1,386 (required 12,000-25,000)",
 "title is 69 chars (max 60): Arlo Camera Installation Prices Staten Island | 4 Cameras from $1,300",
 "meta description is 173 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -33711,6 +33712,7 @@
 "no dateModified in schema",
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
+"price $N is below the starting price $N on /arlo-camera-installation-prices-staten-island - prices m",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
@@ -33733,10 +33735,10 @@
 ]
 },
 "arlo-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-22",
-"fails": 147,
+"checked": "2026-12-24",
+"fails": 148,
 "first": [
-"rendered word count 1,359 (required 12,000-25,000)",
+"rendered word count 1,386 (required 12,000-25,000)",
 "title is 70 chars (max 60): Arlo Camera Installation Prices Suffolk County | 4 Cameras from $1,384",
 "meta description is 174 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
@@ -33781,6 +33783,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for suffolk-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /arlo-camera-installation-prices-suffolk-county - prices ",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
@@ -33804,10 +33807,10 @@
 ]
 },
 "arlo-camera-installation-prices-ulster-county": {
-"checked": "2026-12-22",
-"fails": 147,
+"checked": "2026-12-24",
+"fails": 149,
 "first": [
-"rendered word count 1,359 (required 12,000-25,000)",
+"rendered word count 1,386 (required 12,000-25,000)",
 "title is 69 chars (max 60): Arlo Camera Installation Prices Ulster County | 4 Cameras from $1,580",
 "meta description is 173 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
@@ -33852,6 +33855,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for ulster-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /arlo-camera-installation-prices-ulster-county - prices m",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
@@ -33875,10 +33879,10 @@
 ]
 },
 "arlo-camera-installation-prices-westchester-county": {
-"checked": "2026-12-22",
-"fails": 147,
+"checked": "2026-12-24",
+"fails": 149,
 "first": [
-"rendered word count 1,359 (required 12,000-25,000)",
+"rendered word count 1,386 (required 12,000-25,000)",
 "title is 74 chars (max 60): Arlo Camera Installation Prices Westchester County | 4 Cameras from $1,376",
 "meta description is 178 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
@@ -33923,6 +33927,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for westchester-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /arlo-camera-installation-prices-westchester-county - pri",
 "question duplicated on sibling arlo-camera-installation-prices-bronx: X",
 "question duplicated on sibling arlo-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling arlo-camera-installation-prices-dutchess-county: X",
@@ -33945,11 +33950,95 @@
 "visible phone (N) N-N is not approved for westchester-county"
 ]
 },
+"arlo-camera-repair-bronx": {
+"checked": "2026-12-24",
+"fails": 1,
+"first": [
+"no cross-link to live sibling /arlo-camera-repair-queens"
+],
+"kinds": [
+"no cross-link to live sibling /arlo-camera-repair-queens"
+]
+},
+"arlo-camera-repair-brooklyn": {
+"checked": "2026-12-24",
+"fails": 1,
+"first": [
+"no cross-link to live sibling /arlo-camera-repair-queens"
+],
+"kinds": [
+"no cross-link to live sibling /arlo-camera-repair-queens"
+]
+},
+"arlo-camera-repair-hudson-valley": {
+"checked": "2026-12-24",
+"fails": 1,
+"first": [
+"no cross-link to live sibling /arlo-camera-repair-queens"
+],
+"kinds": [
+"no cross-link to live sibling /arlo-camera-repair-queens"
+]
+},
+"arlo-camera-repair-long-island": {
+"checked": "2026-12-24",
+"fails": 2,
+"first": [
+"live sibling arlo-camera-repair-nyc doesn't link back to /arlo-camera-repair-long-island",
+"no cross-link to live sibling /arlo-camera-repair-queens"
+],
+"kinds": [
+"live sibling arlo-camera-repair-nyc doesn't link back to /arlo-camera-repair-long-island",
+"no cross-link to live sibling /arlo-camera-repair-queens"
+]
+},
+"arlo-camera-repair-nyc": {
+"checked": "2026-12-24",
+"fails": 2,
+"first": [
+"no cross-link to live sibling /arlo-camera-repair-long-island",
+"no cross-link to live sibling /arlo-camera-repair-queens"
+],
+"kinds": [
+"no cross-link to live sibling /arlo-camera-repair-long-island",
+"no cross-link to live sibling /arlo-camera-repair-queens"
+]
+},
+"arlo-camera-repair-queens": {
+"checked": "2026-12-24",
+"fails": 6,
+"first": [
+"live sibling arlo-camera-repair-bronx doesn't link back to /arlo-camera-repair-queens",
+"live sibling arlo-camera-repair-brooklyn doesn't link back to /arlo-camera-repair-queens",
+"live sibling arlo-camera-repair-hudson-valley doesn't link back to /arlo-camera-repair-queens",
+"live sibling arlo-camera-repair-long-island doesn't link back to /arlo-camera-repair-queens"
+],
+"kinds": [
+"live sibling arlo-camera-repair-bronx doesn't link back to /arlo-camera-repair-queens",
+"live sibling arlo-camera-repair-brooklyn doesn't link back to /arlo-camera-repair-queens",
+"live sibling arlo-camera-repair-hudson-valley doesn't link back to /arlo-camera-repair-queens",
+"live sibling arlo-camera-repair-long-island doesn't link back to /arlo-camera-repair-queens",
+"live sibling arlo-camera-repair-nyc doesn't link back to /arlo-camera-repair-queens",
+"parent hub arlo-camera-repair-nyc doesn't link down to /arlo-camera-repair-queens"
+]
+},
+"arlo-camera-repair-suffolk-county": {
+"checked": "2026-12-24",
+"fails": 0,
+"first": [],
+"kinds": []
+},
+"arlo-camera-repair-westchester-county": {
+"checked": "2026-12-24",
+"fails": 0,
+"first": [],
+"kinds": []
+},
 "av-sound-installation-bronx": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 155,
 "first": [
-"rendered word count 7,969 (required 12,000-25,000)",
+"rendered word count 7,968 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -34011,10 +34100,10 @@
 ]
 },
 "av-sound-installation-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 155,
 "first": [
-"rendered word count 7,952 (required 12,000-25,000)",
+"rendered word count 7,951 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -34076,10 +34165,10 @@
 ]
 },
 "av-sound-installation-dutchess-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 179,
 "first": [
-"rendered word count 8,176 (required 12,000-25,000)",
+"rendered word count 8,175 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for dutchess-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for dutchess-county"
@@ -34148,10 +34237,10 @@
 ]
 },
 "av-sound-installation-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 164,
 "first": [
-"rendered word count 8,197 (required 12,000-25,000)",
+"rendered word count 8,196 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for hudson-valley",
 "visible phone (347) 934-8335 is not approved for hudson-valley"
@@ -34219,10 +34308,10 @@
 ]
 },
 "av-sound-installation-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 179,
 "first": [
-"rendered word count 8,236 (required 12,000-25,000)",
+"rendered word count 8,235 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for long-island",
 "visible phone (347) 934-8335 is not approved for long-island"
@@ -34292,10 +34381,10 @@
 ]
 },
 "av-sound-installation-manhattan": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 179,
 "first": [
-"rendered word count 7,963 (required 12,000-25,000)",
+"rendered word count 7,962 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)"
@@ -34365,10 +34454,10 @@
 ]
 },
 "av-sound-installation-nassau-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 179,
 "first": [
-"rendered word count 8,207 (required 12,000-25,000)",
+"rendered word count 8,206 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for nassau-county (allowed: (516) 346-5778, (800) 486-0943)"
@@ -34439,10 +34528,10 @@
 ]
 },
 "av-sound-installation-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 38,
 "first": [
-"rendered word count 8,825 (required 12,000-25,000)",
+"rendered word count 8,833 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -34479,10 +34568,10 @@
 ]
 },
 "av-sound-installation-orange-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 180,
 "first": [
-"rendered word count 8,201 (required 12,000-25,000)",
+"rendered word count 8,200 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for orange-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for orange-county"
@@ -34553,10 +34642,10 @@
 ]
 },
 "av-sound-installation-putnam-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 182,
 "first": [
-"rendered word count 8,171 (required 12,000-25,000)",
+"rendered word count 8,170 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for putnam-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for putnam-county"
@@ -34628,10 +34717,10 @@
 ]
 },
 "av-sound-installation-queens": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 173,
 "first": [
-"rendered word count 7,952 (required 12,000-25,000)",
+"rendered word count 7,951 (required 12,000-25,000)",
 "meta description is 145 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)"
@@ -34696,10 +34785,10 @@
 ]
 },
 "av-sound-installation-rockland-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 180,
 "first": [
-"rendered word count 8,112 (required 12,000-25,000)",
+"rendered word count 8,111 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for rockland-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for rockland-county"
@@ -34770,10 +34859,10 @@
 ]
 },
 "av-sound-installation-staten-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 163,
 "first": [
-"rendered word count 8,090 (required 12,000-25,000)",
+"rendered word count 8,089 (required 12,000-25,000)",
 "approved phone (347) 934-8335 for staten-island is not tel-linked",
 "phone (718) 957-1295 is tel-linked but not approved for staten-island (allowed: (347) 934-8335, (800) 486-0943)",
 "rating 4.7 / 201 not shown in visible text"
@@ -34842,10 +34931,10 @@
 ]
 },
 "av-sound-installation-suffolk-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 178,
 "first": [
-"rendered word count 8,268 (required 12,000-25,000)",
+"rendered word count 8,267 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for suffolk-county (allowed: (631) 407-2884, (800) 486-0943)"
@@ -34914,10 +35003,10 @@
 ]
 },
 "av-sound-installation-ulster-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 179,
 "first": [
-"rendered word count 8,204 (required 12,000-25,000)",
+"rendered word count 8,203 (required 12,000-25,000)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked",
 "phone (347) 934-8335 is tel-linked but not approved for ulster-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for ulster-county"
@@ -34986,10 +35075,10 @@
 ]
 },
 "av-sound-installation-westchester-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 160,
 "first": [
-"rendered word count 8,099 (required 12,000-25,000)",
+"rendered word count 8,098 (required 12,000-25,000)",
 "meta description is 144 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -35056,91 +35145,91 @@
 ]
 },
 "avigilon-intercom-bronx": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avigilon-intercom-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avigilon-intercom-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avigilon-intercom-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avigilon-intercom-manhattan": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avigilon-intercom-nassau-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avigilon-intercom-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avigilon-intercom-queens": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avigilon-intercom-rockland-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avigilon-intercom-staten-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avigilon-intercom-suffolk-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avigilon-intercom-sullivan-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avigilon-intercom-ulster-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avigilon-intercom-westchester-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "avycon-camera-installation-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 10,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('avycon camera installation'): 'Brooklyn is a borough of brick.'",
@@ -35162,19 +35251,19 @@
 ]
 },
 "avycon-camera-installation-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "schema AggregateRating is not ratingValue 4.7 / reviewCount 201",
-"answer-first: first sentence must give the starting price $402 from lowest of the hudson-valley area price pages (avycon-camera-installation-prices-*): 'AVYCON camera installation in the Hudson Valley means an AVYCON network video recorder in your house, barn, of'"
+"answer-first: first sentence must give the starting price $447 from highest of the hudson-valley area price pages (avycon-camera-installation-prices-*): 'AVYCON camera installation in the Hudson Valley means an AVYCON network video recorder in your house, barn, of'"
 ],
 "kinds": [
 "BreadcrumbList must be / > /avycon-camera-installation-hudson-valley (found / > / > /avycon-camera-i",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
 "missing <meta> twitter:card",
@@ -35187,19 +35276,19 @@
 ]
 },
 "avycon-camera-installation-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "schema AggregateRating is not ratingValue 4.7 / reviewCount 201",
-"answer-first: first sentence must give the starting price $385 from lowest of the long-island area price pages (avycon-camera-installation-prices-*): 'AVYCON camera installation on Long Island means fitting a wired, NDAA-compliant recorder and PoE cameras to a '"
+"answer-first: first sentence must give the starting price $403 from highest of the long-island area price pages (avycon-camera-installation-prices-*): 'AVYCON camera installation on Long Island means fitting a wired, NDAA-compliant recorder and PoE cameras to a '"
 ],
 "kinds": [
 "BreadcrumbList must be / > /avycon-camera-installation-long-island (found / > / > /avycon-camera-ins",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
 "missing <meta> twitter:card",
@@ -35212,7 +35301,7 @@
 ]
 },
 "avycon-camera-installation-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -35224,7 +35313,7 @@
 "BreadcrumbList must be / > /avycon-camera-installation-nyc (found / > / > /avycon-camera-installatio",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "answer-first: first sentence under the HN doesnXavycon camera installationXAVYCON is a California ca",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
@@ -35233,17 +35322,17 @@
 "missing <meta> twitter:image",
 "missing <meta> twitter:title",
 "no visible X date",
-"price $N is below the starting price $N on lowest of the nyc area price pages (avycon-camera-install",
+"price $N is below the starting price $N on highest of the nyc area price pages (avycon-camera-instal",
 "rating N / N not shown in visible text",
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
 },
 "avycon-camera-installation-prices-bronx": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 287,
 "first": [
 "rendered word count 4,119 (required 12,000-25,000)",
-"title is 63 chars (max 60): AVYCON Camera Installation Prices Bronx | 4 Cameras from $3,639",
+"title is 63 chars (max 60): AVYCON Camera Installation Prices Bronx | 4 Cameras from $3,810",
 "meta description is 217 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
 ],
@@ -35343,11 +35432,11 @@
 ]
 },
 "avycon-camera-installation-prices-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 287,
 "first": [
 "rendered word count 4,074 (required 12,000-25,000)",
-"title is 66 chars (max 60): AVYCON Camera Installation Prices Brooklyn | 4 Cameras from $3,497",
+"title is 66 chars (max 60): AVYCON Camera Installation Prices Brooklyn | 4 Cameras from $3,668",
 "meta description is 216 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
 ],
@@ -35447,11 +35536,11 @@
 ]
 },
 "avycon-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 4,119 (required 12,000-25,000)",
-"title is 73 chars (max 60): AVYCON Camera Installation Prices Dutchess County | 4 Cameras from $3,967",
+"title is 73 chars (max 60): AVYCON Camera Installation Prices Dutchess County | 4 Cameras from $4,138",
 "meta description is 223 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
 ],
@@ -35554,11 +35643,11 @@
 ]
 },
 "avycon-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 277,
 "first": [
 "rendered word count 4,164 (required 12,000-25,000)",
-"title is 71 chars (max 60): AVYCON Camera Installation Prices Hudson Valley | 4 Cameras from $3,763",
+"title is 71 chars (max 60): AVYCON Camera Installation Prices Hudson Valley | 4 Cameras from $4,138",
 "meta description is 225 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
 ],
@@ -35566,7 +35655,7 @@
 "LocalBusiness schema is not the Bronx GBP (N E / #bronx)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "answer-first: first sentence under the HN doesnXAVYCON makes NDAA-compliant professional cameras and",
 "answer-first: first sentence under the HN doesnXavycon camera installation pricesXAVYCON makes NDAA-",
 "broken image path: /.netlify/images?url=https%NA%NF%NFdwg.us%NFecommerce%NFpc%NFcatalog%NFAVC-NCBNFN",
@@ -35660,11 +35749,11 @@
 ]
 },
 "avycon-camera-installation-prices-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 291,
 "first": [
 "rendered word count 4,119 (required 12,000-25,000)",
-"title is 69 chars (max 60): AVYCON Camera Installation Prices Long Island | 4 Cameras from $3,687",
+"title is 69 chars (max 60): AVYCON Camera Installation Prices Long Island | 4 Cameras from $3,942",
 "meta description is 219 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
 ],
@@ -35672,7 +35761,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "answer-first: first sentence under the HN doesnXAVYCON makes NDAA-compliant professional cameras and",
 "answer-first: first sentence under the HN doesnXavycon camera installation pricesXAVYCON makes NDAA-",
 "broken image path: /.netlify/images?url=https%NA%NF%NFdwg.us%NFecommerce%NFpc%NFcatalog%NFAVC-NCBNFN",
@@ -35766,11 +35855,11 @@
 ]
 },
 "avycon-camera-installation-prices-manhattan": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
-"rendered word count 4,080 (required 12,000-25,000)",
-"title is 67 chars (max 60): AVYCON Camera Installation Prices Manhattan | 4 Cameras from $3,989",
+"rendered word count 4,074 (required 12,000-25,000)",
+"title is 67 chars (max 60): AVYCON Camera Installation Prices Manhattan | 4 Cameras from $4,160",
 "meta description is 217 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
 ],
@@ -35873,11 +35962,11 @@
 ]
 },
 "avycon-camera-installation-prices-nassau-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 4,119 (required 12,000-25,000)",
-"title is 71 chars (max 60): AVYCON Camera Installation Prices Nassau County | 4 Cameras from $3,687",
+"title is 71 chars (max 60): AVYCON Camera Installation Prices Nassau County | 4 Cameras from $3,858",
 "meta description is 221 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
 ],
@@ -35980,11 +36069,11 @@
 ]
 },
 "avycon-camera-installation-prices-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 291,
 "first": [
 "rendered word count 4,074 (required 12,000-25,000)",
-"title is 61 chars (max 60): AVYCON Camera Installation Prices NYC | 4 Cameras from $3,497",
+"title is 61 chars (max 60): AVYCON Camera Installation Prices NYC | 4 Cameras from $4,160",
 "meta description is 211 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)"
 ],
@@ -35992,7 +36081,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "answer-first: first sentence under the HN doesnXAVYCON makes NDAA-compliant professional cameras and",
 "answer-first: first sentence under the HN doesnXavycon camera installation pricesXAVYCON makes NDAA-",
 "broken image path: /.netlify/images?url=https%NA%NF%NFdwg.us%NFecommerce%NFpc%NFcatalog%NFAVC-NCBNFN",
@@ -36086,11 +36175,11 @@
 ]
 },
 "avycon-camera-installation-prices-orange-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 4,119 (required 12,000-25,000)",
-"title is 71 chars (max 60): AVYCON Camera Installation Prices Orange County | 4 Cameras from $3,858",
+"title is 71 chars (max 60): AVYCON Camera Installation Prices Orange County | 4 Cameras from $4,029",
 "meta description is 221 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
 ],
@@ -36193,11 +36282,11 @@
 ]
 },
 "avycon-camera-installation-prices-putnam-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 4,119 (required 12,000-25,000)",
-"title is 71 chars (max 60): AVYCON Camera Installation Prices Putnam County | 4 Cameras from $3,858",
+"title is 71 chars (max 60): AVYCON Camera Installation Prices Putnam County | 4 Cameras from $4,029",
 "meta description is 221 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
 ],
@@ -36300,11 +36389,11 @@
 ]
 },
 "avycon-camera-installation-prices-queens": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 4,074 (required 12,000-25,000)",
-"title is 64 chars (max 60): AVYCON Camera Installation Prices Queens | 4 Cameras from $3,608",
+"title is 64 chars (max 60): AVYCON Camera Installation Prices Queens | 4 Cameras from $3,779",
 "meta description is 214 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
 ],
@@ -36407,11 +36496,11 @@
 ]
 },
 "avycon-camera-installation-prices-rockland-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 4,119 (required 12,000-25,000)",
-"title is 73 chars (max 60): AVYCON Camera Installation Prices Rockland County | 4 Cameras from $3,763",
+"title is 73 chars (max 60): AVYCON Camera Installation Prices Rockland County | 4 Cameras from $3,934",
 "meta description is 223 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
 ],
@@ -36514,11 +36603,11 @@
 ]
 },
 "avycon-camera-installation-prices-staten-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 287,
 "first": [
 "rendered word count 4,119 (required 12,000-25,000)",
-"title is 71 chars (max 60): AVYCON Camera Installation Prices Staten Island | 4 Cameras from $3,687",
+"title is 71 chars (max 60): AVYCON Camera Installation Prices Staten Island | 4 Cameras from $3,858",
 "meta description is 221 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
 ],
@@ -36618,11 +36707,11 @@
 ]
 },
 "avycon-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 4,119 (required 12,000-25,000)",
-"title is 72 chars (max 60): AVYCON Camera Installation Prices Suffolk County | 4 Cameras from $3,771",
+"title is 72 chars (max 60): AVYCON Camera Installation Prices Suffolk County | 4 Cameras from $3,942",
 "meta description is 222 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
 ],
@@ -36725,11 +36814,11 @@
 ]
 },
 "avycon-camera-installation-prices-ulster-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 4,119 (required 12,000-25,000)",
-"title is 71 chars (max 60): AVYCON Camera Installation Prices Ulster County | 4 Cameras from $3,967",
+"title is 71 chars (max 60): AVYCON Camera Installation Prices Ulster County | 4 Cameras from $4,138",
 "meta description is 221 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
 ],
@@ -36832,11 +36921,11 @@
 ]
 },
 "avycon-camera-installation-prices-westchester-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 4,119 (required 12,000-25,000)",
-"title is 76 chars (max 60): AVYCON Camera Installation Prices Westchester County | 4 Cameras from $3,763",
+"title is 76 chars (max 60): AVYCON Camera Installation Prices Westchester County | 4 Cameras from $3,934",
 "meta description is 226 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
 ],
@@ -36939,10 +37028,10 @@
 ]
 },
 "axis-camera-installation-prices-bronx": {
-"checked": "2026-12-22",
-"fails": 134,
+"checked": "2026-12-24",
+"fails": 135,
 "first": [
-"rendered word count 3,557 (required 12,000-25,000)",
+"rendered word count 3,581 (required 12,000-25,000)",
 "title is 61 chars (max 60): Axis Camera Installation Prices Bronx | 4 Cameras from $3,603",
 "meta description is 211 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -36985,6 +37074,7 @@
 "no dateModified in schema",
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
+"price $N is below the starting price $N on /axis-camera-installation-prices-bronx - prices must matc",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
 "question duplicated on sibling axis-camera-installation-prices-hudson-valley: X",
@@ -37007,10 +37097,10 @@
 ]
 },
 "axis-camera-installation-prices-brooklyn": {
-"checked": "2026-12-22",
-"fails": 134,
+"checked": "2026-12-24",
+"fails": 135,
 "first": [
-"rendered word count 3,513 (required 12,000-25,000)",
+"rendered word count 3,537 (required 12,000-25,000)",
 "title is 64 chars (max 60): Axis Camera Installation Prices Brooklyn | 4 Cameras from $3,461",
 "meta description is 210 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -37053,6 +37143,7 @@
 "no dateModified in schema",
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
+"price $N is below the starting price $N on /axis-camera-installation-prices-brooklyn - prices must m",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
 "question duplicated on sibling axis-camera-installation-prices-hudson-valley: X",
@@ -37075,10 +37166,10 @@
 ]
 },
 "axis-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-22",
-"fails": 139,
+"checked": "2026-12-24",
+"fails": 140,
 "first": [
-"rendered word count 3,557 (required 12,000-25,000)",
+"rendered word count 3,581 (required 12,000-25,000)",
 "title is 71 chars (max 60): Axis Camera Installation Prices Dutchess County | 4 Cameras from $3,931",
 "meta description is 217 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
@@ -37123,6 +37214,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for dutchess-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /axis-camera-installation-prices-dutchess-county - prices",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-hudson-valley: X",
@@ -37146,11 +37238,11 @@
 ]
 },
 "axis-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-22",
-"fails": 124,
+"checked": "2026-12-24",
+"fails": 125,
 "first": [
-"rendered word count 3,601 (required 12,000-25,000)",
-"title is 69 chars (max 60): Axis Camera Installation Prices Hudson Valley | 4 Cameras from $3,727",
+"rendered word count 3,625 (required 12,000-25,000)",
+"title is 69 chars (max 60): Axis Camera Installation Prices Hudson Valley | 4 Cameras from $3,931",
 "meta description is 219 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
 ],
@@ -37158,7 +37250,7 @@
 "LocalBusiness schema is not the Bronx GBP (N E / #bronx)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "answer-first: first sentence under the HN doesnXAxis Communications is the top professional camera b",
 "answer-first: first sentence under the HN doesnXaxis camera installation pricesXAxis Communications ",
 "broken image path: /.netlify/images?url=https%NA%NF%NFcdn.shopify.com%NFs%NFfiles%NFN%NFN%NFN%NFN%NF",
@@ -37193,6 +37285,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for hudson-valley (allowed: (N) N-N)",
+"price $N is below the starting price $N on highest of the hudson-valley area price pages (axis-camer",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
@@ -37216,11 +37309,11 @@
 ]
 },
 "axis-camera-installation-prices-long-island": {
-"checked": "2026-12-22",
-"fails": 138,
+"checked": "2026-12-24",
+"fails": 139,
 "first": [
-"rendered word count 3,557 (required 12,000-25,000)",
-"title is 67 chars (max 60): Axis Camera Installation Prices Long Island | 4 Cameras from $3,651",
+"rendered word count 3,581 (required 12,000-25,000)",
+"title is 67 chars (max 60): Axis Camera Installation Prices Long Island | 4 Cameras from $3,735",
 "meta description is 213 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
 ],
@@ -37228,7 +37321,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "answer-first: first sentence under the HN doesnXAxis Communications is the top professional camera b",
 "answer-first: first sentence under the HN doesnXaxis camera installation pricesXAxis Communications ",
 "broken image path: /.netlify/images?url=https%NA%NF%NFcdn.shopify.com%NFs%NFfiles%NFN%NFN%NFN%NFN%NF",
@@ -37263,6 +37356,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for long-island (allowed: (N) N-N)",
+"price $N is below the starting price $N on highest of the long-island area price pages (axis-camera-",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
@@ -37286,10 +37380,10 @@
 ]
 },
 "axis-camera-installation-prices-manhattan": {
-"checked": "2026-12-22",
-"fails": 139,
+"checked": "2026-12-24",
+"fails": 140,
 "first": [
-"rendered word count 3,519 (required 12,000-25,000)",
+"rendered word count 3,537 (required 12,000-25,000)",
 "title is 65 chars (max 60): Axis Camera Installation Prices Manhattan | 4 Cameras from $3,953",
 "meta description is 211 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
@@ -37334,6 +37428,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for manhattan (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /axis-camera-installation-prices-manhattan - prices must ",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
@@ -37357,10 +37452,10 @@
 ]
 },
 "axis-camera-installation-prices-nassau-county": {
-"checked": "2026-12-22",
-"fails": 139,
+"checked": "2026-12-24",
+"fails": 140,
 "first": [
-"rendered word count 3,557 (required 12,000-25,000)",
+"rendered word count 3,581 (required 12,000-25,000)",
 "title is 69 chars (max 60): Axis Camera Installation Prices Nassau County | 4 Cameras from $3,651",
 "meta description is 215 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
@@ -37405,6 +37500,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for nassau-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /axis-camera-installation-prices-nassau-county - prices m",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
@@ -37428,10 +37524,10 @@
 ]
 },
 "axis-camera-installation-prices-nyc": {
-"checked": "2026-12-22",
-"fails": 137,
+"checked": "2026-12-24",
+"fails": 138,
 "first": [
-"rendered word count 3,513 (required 12,000-25,000)",
+"rendered word count 3,537 (required 12,000-25,000)",
 "meta description is 205 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -37440,7 +37536,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "answer-first: first sentence under the HN doesnXAxis Communications is the top professional camera b",
 "answer-first: first sentence under the HN doesnXaxis camera installation pricesXAxis Communications ",
 "broken image path: /.netlify/images?url=https%NA%NF%NFcdn.shopify.com%NFs%NFfiles%NFN%NFN%NFN%NFN%NF",
@@ -37475,6 +37571,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for nyc (allowed: (N) N-N)",
+"price $N is below the starting price $N on highest of the nyc area price pages (axis-camera-installa",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
@@ -37497,10 +37594,10 @@
 ]
 },
 "axis-camera-installation-prices-orange-county": {
-"checked": "2026-12-22",
-"fails": 139,
+"checked": "2026-12-24",
+"fails": 140,
 "first": [
-"rendered word count 3,557 (required 12,000-25,000)",
+"rendered word count 3,581 (required 12,000-25,000)",
 "title is 69 chars (max 60): Axis Camera Installation Prices Orange County | 4 Cameras from $3,822",
 "meta description is 215 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
@@ -37545,6 +37642,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for orange-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /axis-camera-installation-prices-orange-county - prices m",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
@@ -37568,10 +37666,10 @@
 ]
 },
 "axis-camera-installation-prices-putnam-county": {
-"checked": "2026-12-22",
-"fails": 139,
+"checked": "2026-12-24",
+"fails": 140,
 "first": [
-"rendered word count 3,557 (required 12,000-25,000)",
+"rendered word count 3,581 (required 12,000-25,000)",
 "title is 69 chars (max 60): Axis Camera Installation Prices Putnam County | 4 Cameras from $3,822",
 "meta description is 215 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
@@ -37616,6 +37714,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for putnam-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /axis-camera-installation-prices-putnam-county - prices m",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
@@ -37639,10 +37738,10 @@
 ]
 },
 "axis-camera-installation-prices-queens": {
-"checked": "2026-12-22",
-"fails": 139,
+"checked": "2026-12-24",
+"fails": 140,
 "first": [
-"rendered word count 3,513 (required 12,000-25,000)",
+"rendered word count 3,537 (required 12,000-25,000)",
 "title is 62 chars (max 60): Axis Camera Installation Prices Queens | 4 Cameras from $3,572",
 "meta description is 208 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
@@ -37687,6 +37786,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for queens (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /axis-camera-installation-prices-queens - prices must mat",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
@@ -37710,10 +37810,10 @@
 ]
 },
 "axis-camera-installation-prices-rockland-county": {
-"checked": "2026-12-22",
-"fails": 139,
+"checked": "2026-12-24",
+"fails": 140,
 "first": [
-"rendered word count 3,557 (required 12,000-25,000)",
+"rendered word count 3,581 (required 12,000-25,000)",
 "title is 71 chars (max 60): Axis Camera Installation Prices Rockland County | 4 Cameras from $3,727",
 "meta description is 217 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
@@ -37758,6 +37858,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for rockland-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /axis-camera-installation-prices-rockland-county - prices",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
@@ -37781,10 +37882,10 @@
 ]
 },
 "axis-camera-installation-prices-staten-island": {
-"checked": "2026-12-22",
-"fails": 134,
+"checked": "2026-12-24",
+"fails": 135,
 "first": [
-"rendered word count 3,557 (required 12,000-25,000)",
+"rendered word count 3,581 (required 12,000-25,000)",
 "title is 69 chars (max 60): Axis Camera Installation Prices Staten Island | 4 Cameras from $3,651",
 "meta description is 215 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -37827,6 +37928,7 @@
 "no dateModified in schema",
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
+"price $N is below the starting price $N on /axis-camera-installation-prices-staten-island - prices m",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
@@ -37849,10 +37951,10 @@
 ]
 },
 "axis-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-22",
-"fails": 139,
+"checked": "2026-12-24",
+"fails": 140,
 "first": [
-"rendered word count 3,557 (required 12,000-25,000)",
+"rendered word count 3,581 (required 12,000-25,000)",
 "title is 70 chars (max 60): Axis Camera Installation Prices Suffolk County | 4 Cameras from $3,735",
 "meta description is 216 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
@@ -37897,6 +37999,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for suffolk-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /axis-camera-installation-prices-suffolk-county - prices ",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
@@ -37920,10 +38023,10 @@
 ]
 },
 "axis-camera-installation-prices-ulster-county": {
-"checked": "2026-12-22",
-"fails": 139,
+"checked": "2026-12-24",
+"fails": 140,
 "first": [
-"rendered word count 3,557 (required 12,000-25,000)",
+"rendered word count 3,581 (required 12,000-25,000)",
 "title is 69 chars (max 60): Axis Camera Installation Prices Ulster County | 4 Cameras from $3,931",
 "meta description is 215 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
@@ -37968,6 +38071,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for ulster-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /axis-camera-installation-prices-ulster-county - prices m",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
@@ -37991,10 +38095,10 @@
 ]
 },
 "axis-camera-installation-prices-westchester-county": {
-"checked": "2026-12-22",
-"fails": 139,
+"checked": "2026-12-24",
+"fails": 140,
 "first": [
-"rendered word count 3,557 (required 12,000-25,000)",
+"rendered word count 3,581 (required 12,000-25,000)",
 "title is 74 chars (max 60): Axis Camera Installation Prices Westchester County | 4 Cameras from $3,727",
 "meta description is 220 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
@@ -38039,6 +38143,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for westchester-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /axis-camera-installation-prices-westchester-county - pri",
 "question duplicated on sibling axis-camera-installation-prices-bronx: X",
 "question duplicated on sibling axis-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling axis-camera-installation-prices-dutchess-county: X",
@@ -38062,7 +38167,7 @@
 ]
 },
 "blink-camera-installation-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -38087,19 +38192,19 @@
 ]
 },
 "blink-camera-installation-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "schema AggregateRating is not ratingValue 4.7 / reviewCount 201",
-"answer-first: first sentence must give the starting price $297 from lowest of the hudson-valley area price pages (blink-camera-installation-prices-*): 'Blink camera installation in the Hudson Valley is a different job from the same camera in a city apartment.'"
+"answer-first: first sentence must give the starting price $342 from highest of the hudson-valley area price pages (blink-camera-installation-prices-*): 'Blink camera installation in the Hudson Valley is a different job from the same camera in a city apartment.'"
 ],
 "kinds": [
 "BreadcrumbList must be / > /blink-camera-installation-hudson-valley (found / > / > /blink-camera-ins",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
 "missing <meta> twitter:card",
@@ -38112,7 +38217,7 @@
 ]
 },
 "blink-camera-installation-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -38124,7 +38229,7 @@
 "BreadcrumbList must be / > /blink-camera-installation-long-island (found / > / > /blink-camera-insta",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "answer-first: first sentence under the HN doesnXBlink is sold as a do-it-yourself camera, and Blink ",
 "answer-first: first sentence under the HN doesnXblink camera installationXBlink is sold as a do-it-y",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -38139,7 +38244,7 @@
 ]
 },
 "blink-camera-installation-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -38151,7 +38256,7 @@
 "BreadcrumbList must be / > /blink-camera-installation-nyc (found / > / > /blink-camera-installation-",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "answer-first: first sentence under the HN doesnXBlink sells its doorbells and cameras as do-it-yours",
 "answer-first: first sentence under the HN doesnXblink camera installationXBlink sells its doorbells ",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -38166,10 +38271,10 @@
 ]
 },
 "blink-camera-installation-prices-bronx": {
-"checked": "2026-12-22",
-"fails": 148,
+"checked": "2026-12-24",
+"fails": 149,
 "first": [
-"rendered word count 1,400 (required 12,000-25,000)",
+"rendered word count 1,427 (required 12,000-25,000)",
 "title is 62 chars (max 60): Blink Camera Installation Prices Bronx | 4 Cameras from $1,252",
 "meta description is 172 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -38218,6 +38323,7 @@
 "no dateModified in schema",
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
+"price $N is below the starting price $N on /blink-camera-installation-prices-bronx - prices must mat",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
 "question duplicated on sibling blink-camera-installation-prices-hudson-valley: X",
@@ -38240,10 +38346,10 @@
 ]
 },
 "blink-camera-installation-prices-brooklyn": {
-"checked": "2026-12-22",
-"fails": 148,
+"checked": "2026-12-24",
+"fails": 149,
 "first": [
-"rendered word count 1,357 (required 12,000-25,000)",
+"rendered word count 1,384 (required 12,000-25,000)",
 "title is 65 chars (max 60): Blink Camera Installation Prices Brooklyn | 4 Cameras from $1,110",
 "meta description is 171 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -38292,6 +38398,7 @@
 "no dateModified in schema",
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
+"price $N is below the starting price $N on /blink-camera-installation-prices-brooklyn - prices must ",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
 "question duplicated on sibling blink-camera-installation-prices-hudson-valley: X",
@@ -38314,10 +38421,10 @@
 ]
 },
 "blink-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-22",
-"fails": 153,
+"checked": "2026-12-24",
+"fails": 155,
 "first": [
-"rendered word count 1,400 (required 12,000-25,000)",
+"rendered word count 1,427 (required 12,000-25,000)",
 "title is 72 chars (max 60): Blink Camera Installation Prices Dutchess County | 4 Cameras from $1,580",
 "meta description is 178 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
@@ -38368,6 +38475,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for dutchess-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /blink-camera-installation-prices-dutchess-county - price",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-hudson-valley: X",
@@ -38391,11 +38499,11 @@
 ]
 },
 "blink-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-22",
-"fails": 138,
+"checked": "2026-12-24",
+"fails": 139,
 "first": [
-"rendered word count 1,443 (required 12,000-25,000)",
-"title is 70 chars (max 60): Blink Camera Installation Prices Hudson Valley | 4 Cameras from $1,376",
+"rendered word count 1,470 (required 12,000-25,000)",
+"title is 70 chars (max 60): Blink Camera Installation Prices Hudson Valley | 4 Cameras from $1,580",
 "meta description is 180 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
 ],
@@ -38403,7 +38511,7 @@
 "LocalBusiness schema is not the Bronx GBP (N E / #bronx)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "answer-first: first sentence under the HN doesnXBlink, an Amazon company, makes simple plug-in and w",
 "answer-first: first sentence under the HN doesnXblink camera installation pricesXBlink, an Amazon co",
 "broken image path: /.netlify/images?url=https%NA%NF%NFm.media-amazon.com%NFimages%NFI%NFN%NB%NBfw-Nx",
@@ -38444,6 +38552,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for hudson-valley (allowed: (N) N-N)",
+"price $N is below the starting price $N on highest of the hudson-valley area price pages (blink-came",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
@@ -38467,11 +38576,11 @@
 ]
 },
 "blink-camera-installation-prices-long-island": {
-"checked": "2026-12-22",
-"fails": 152,
+"checked": "2026-12-24",
+"fails": 153,
 "first": [
-"rendered word count 1,400 (required 12,000-25,000)",
-"title is 68 chars (max 60): Blink Camera Installation Prices Long Island | 4 Cameras from $1,300",
+"rendered word count 1,427 (required 12,000-25,000)",
+"title is 68 chars (max 60): Blink Camera Installation Prices Long Island | 4 Cameras from $1,384",
 "meta description is 174 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
 ],
@@ -38479,7 +38588,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "answer-first: first sentence under the HN doesnXBlink, an Amazon company, makes simple plug-in and w",
 "answer-first: first sentence under the HN doesnXblink camera installation pricesXBlink, an Amazon co",
 "broken image path: /.netlify/images?url=https%NA%NF%NFm.media-amazon.com%NFimages%NFI%NFN%NB%NBfw-Nx",
@@ -38520,6 +38629,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for long-island (allowed: (N) N-N)",
+"price $N is below the starting price $N on highest of the long-island area price pages (blink-camera",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
@@ -38543,10 +38653,10 @@
 ]
 },
 "blink-camera-installation-prices-manhattan": {
-"checked": "2026-12-22",
-"fails": 153,
+"checked": "2026-12-24",
+"fails": 154,
 "first": [
-"rendered word count 1,363 (required 12,000-25,000)",
+"rendered word count 1,384 (required 12,000-25,000)",
 "title is 66 chars (max 60): Blink Camera Installation Prices Manhattan | 4 Cameras from $1,602",
 "meta description is 172 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
@@ -38597,6 +38707,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for manhattan (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /blink-camera-installation-prices-manhattan - prices must",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
@@ -38620,10 +38731,10 @@
 ]
 },
 "blink-camera-installation-prices-nassau-county": {
-"checked": "2026-12-22",
-"fails": 153,
+"checked": "2026-12-24",
+"fails": 155,
 "first": [
-"rendered word count 1,400 (required 12,000-25,000)",
+"rendered word count 1,427 (required 12,000-25,000)",
 "title is 70 chars (max 60): Blink Camera Installation Prices Nassau County | 4 Cameras from $1,300",
 "meta description is 176 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
@@ -38674,6 +38785,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for nassau-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /blink-camera-installation-prices-nassau-county - prices ",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
@@ -38697,10 +38809,10 @@
 ]
 },
 "blink-camera-installation-prices-nyc": {
-"checked": "2026-12-22",
-"fails": 151,
+"checked": "2026-12-24",
+"fails": 152,
 "first": [
-"rendered word count 1,357 (required 12,000-25,000)",
+"rendered word count 1,384 (required 12,000-25,000)",
 "meta description is 166 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -38709,7 +38821,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "answer-first: first sentence under the HN doesnXBlink, an Amazon company, makes simple plug-in and w",
 "answer-first: first sentence under the HN doesnXblink camera installation pricesXBlink, an Amazon co",
 "broken image path: /.netlify/images?url=https%NA%NF%NFm.media-amazon.com%NFimages%NFI%NFN%NB%NBfw-Nx",
@@ -38750,6 +38862,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for nyc (allowed: (N) N-N)",
+"price $N is below the starting price $N on highest of the nyc area price pages (blink-camera-install",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
@@ -38772,10 +38885,10 @@
 ]
 },
 "blink-camera-installation-prices-orange-county": {
-"checked": "2026-12-22",
-"fails": 153,
+"checked": "2026-12-24",
+"fails": 155,
 "first": [
-"rendered word count 1,400 (required 12,000-25,000)",
+"rendered word count 1,427 (required 12,000-25,000)",
 "title is 70 chars (max 60): Blink Camera Installation Prices Orange County | 4 Cameras from $1,471",
 "meta description is 176 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
@@ -38826,6 +38939,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for orange-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /blink-camera-installation-prices-orange-county - prices ",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
@@ -38849,10 +38963,10 @@
 ]
 },
 "blink-camera-installation-prices-putnam-county": {
-"checked": "2026-12-22",
-"fails": 153,
+"checked": "2026-12-24",
+"fails": 155,
 "first": [
-"rendered word count 1,400 (required 12,000-25,000)",
+"rendered word count 1,427 (required 12,000-25,000)",
 "title is 70 chars (max 60): Blink Camera Installation Prices Putnam County | 4 Cameras from $1,471",
 "meta description is 176 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
@@ -38903,6 +39017,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for putnam-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /blink-camera-installation-prices-putnam-county - prices ",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
@@ -38926,10 +39041,10 @@
 ]
 },
 "blink-camera-installation-prices-queens": {
-"checked": "2026-12-22",
-"fails": 153,
+"checked": "2026-12-24",
+"fails": 155,
 "first": [
-"rendered word count 1,357 (required 12,000-25,000)",
+"rendered word count 1,384 (required 12,000-25,000)",
 "title is 63 chars (max 60): Blink Camera Installation Prices Queens | 4 Cameras from $1,221",
 "meta description is 169 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
@@ -38980,6 +39095,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for queens (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /blink-camera-installation-prices-queens - prices must ma",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
@@ -39003,10 +39119,10 @@
 ]
 },
 "blink-camera-installation-prices-rockland-county": {
-"checked": "2026-12-22",
-"fails": 153,
+"checked": "2026-12-24",
+"fails": 155,
 "first": [
-"rendered word count 1,400 (required 12,000-25,000)",
+"rendered word count 1,427 (required 12,000-25,000)",
 "title is 72 chars (max 60): Blink Camera Installation Prices Rockland County | 4 Cameras from $1,376",
 "meta description is 178 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
@@ -39057,6 +39173,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for rockland-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /blink-camera-installation-prices-rockland-county - price",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
@@ -39080,10 +39197,10 @@
 ]
 },
 "blink-camera-installation-prices-staten-island": {
-"checked": "2026-12-22",
-"fails": 148,
+"checked": "2026-12-24",
+"fails": 150,
 "first": [
-"rendered word count 1,400 (required 12,000-25,000)",
+"rendered word count 1,427 (required 12,000-25,000)",
 "title is 70 chars (max 60): Blink Camera Installation Prices Staten Island | 4 Cameras from $1,300",
 "meta description is 176 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -39132,6 +39249,7 @@
 "no dateModified in schema",
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
+"price $N is below the starting price $N on /blink-camera-installation-prices-staten-island - prices ",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
@@ -39154,10 +39272,10 @@
 ]
 },
 "blink-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-22",
-"fails": 153,
+"checked": "2026-12-24",
+"fails": 154,
 "first": [
-"rendered word count 1,400 (required 12,000-25,000)",
+"rendered word count 1,427 (required 12,000-25,000)",
 "title is 71 chars (max 60): Blink Camera Installation Prices Suffolk County | 4 Cameras from $1,384",
 "meta description is 177 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
@@ -39208,6 +39326,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for suffolk-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /blink-camera-installation-prices-suffolk-county - prices",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
@@ -39231,10 +39350,10 @@
 ]
 },
 "blink-camera-installation-prices-ulster-county": {
-"checked": "2026-12-22",
-"fails": 153,
+"checked": "2026-12-24",
+"fails": 155,
 "first": [
-"rendered word count 1,400 (required 12,000-25,000)",
+"rendered word count 1,427 (required 12,000-25,000)",
 "title is 70 chars (max 60): Blink Camera Installation Prices Ulster County | 4 Cameras from $1,580",
 "meta description is 176 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
@@ -39285,6 +39404,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for ulster-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /blink-camera-installation-prices-ulster-county - prices ",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
@@ -39308,10 +39428,10 @@
 ]
 },
 "blink-camera-installation-prices-westchester-county": {
-"checked": "2026-12-22",
-"fails": 153,
+"checked": "2026-12-24",
+"fails": 155,
 "first": [
-"rendered word count 1,400 (required 12,000-25,000)",
+"rendered word count 1,427 (required 12,000-25,000)",
 "title is 75 chars (max 60): Blink Camera Installation Prices Westchester County | 4 Cameras from $1,376",
 "meta description is 181 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
@@ -39362,6 +39482,7 @@
 "no visible FAQ (.faq-question / .faq-answer)",
 "no visible X date",
 "phone (N) N-N is tel-linked but not approved for westchester-county (allowed: (N) N-N (N) N-N)",
+"price $N is below the starting price $N on /blink-camera-installation-prices-westchester-county - pr",
 "question duplicated on sibling blink-camera-installation-prices-bronx: X",
 "question duplicated on sibling blink-camera-installation-prices-brooklyn: X",
 "question duplicated on sibling blink-camera-installation-prices-dutchess-county: X",
@@ -39385,67 +39506,73 @@
 ]
 },
 "blink-camera-repair-bronx": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "blink-camera-repair-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "blink-camera-repair-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "blink-camera-repair-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "blink-camera-repair-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
+"fails": 0,
+"first": [],
+"kinds": []
+},
+"blink-camera-repair-orange-county": {
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "blink-camera-repair-queens": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "blink-camera-repair-rockland-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "blink-camera-repair-staten-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "blink-camera-repair-suffolk-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "blink-camera-repair-westchester-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "burglar-alarm-installation-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 35,
 "first": [
 "rendered word count 1,230 (required 12,000-25,000)",
@@ -39490,7 +39617,7 @@
 ]
 },
 "butterflymx-installation-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 35,
 "first": [
 "rendered word count 1,189 (required 12,000-25,000)",
@@ -39535,7 +39662,7 @@
 ]
 },
 "capture-camera-installation-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 12,
 "first": [
 "meta description is 187 chars (required 150-160)",
@@ -39559,7 +39686,7 @@
 ]
 },
 "capture-camera-installation-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -39571,7 +39698,7 @@
 "BreadcrumbList must be / > /capture-camera-installation-hudson-valley (found / > / > /capture-camera",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "answer-first: first sentence under the HN doesnXA capture camera is a security camera set up for one",
 "answer-first: first sentence under the HN doesnXcapture camera installationXA capture camera is a se",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -39586,7 +39713,7 @@
 ]
 },
 "capture-camera-installation-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -39598,7 +39725,7 @@
 "BreadcrumbList must be / > /capture-camera-installation-long-island (found / > / > /capture-camera-i",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "answer-first: first sentence under the HN doesnXA normal security camera tells you that a car pulled",
 "answer-first: first sentence under the HN doesnXcapture camera installationXA normal security camera",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -39613,19 +39740,19 @@
 ]
 },
 "capture-camera-installation-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "schema AggregateRating is not ratingValue 4.7 / reviewCount 201",
-"answer-first: first sentence must give the starting price $241 from lowest of the nyc area price pages (capture-camera-installation-prices-*): 'Capture camera installation in New York City is mostly a building problem before it is a camera problem.'"
+"answer-first: first sentence must give the starting price $313 from highest of the nyc area price pages (capture-camera-installation-prices-*): 'Capture camera installation in New York City is mostly a building problem before it is a camera problem.'"
 ],
 "kinds": [
 "BreadcrumbList must be / > /capture-camera-installation-nyc (found / > / > /capture-camera-installat",
 "Service schema: no offers (Offer with the area's starting price)",
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "missing <meta> og:description",
 "missing <meta> twitter:card",
@@ -39638,11 +39765,11 @@
 ]
 },
 "capture-camera-installation-prices-bronx": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 220,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
-"title is 64 chars (max 60): Capture Camera Installation Prices Bronx | 4 Cameras from $2,144",
+"title is 64 chars (max 60): Capture Camera Installation Prices Bronx | 4 Cameras from $2,239",
 "meta description is 220 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
 ],
@@ -39706,11 +39833,11 @@
 ]
 },
 "capture-camera-installation-prices-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 220,
 "first": [
 "rendered word count 2,315 (required 12,000-25,000)",
-"title is 67 chars (max 60): Capture Camera Installation Prices Brooklyn | 4 Cameras from $2,002",
+"title is 67 chars (max 60): Capture Camera Installation Prices Brooklyn | 4 Cameras from $2,097",
 "meta description is 219 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
 ],
@@ -39774,11 +39901,11 @@
 ]
 },
 "capture-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
-"title is 74 chars (max 60): Capture Camera Installation Prices Dutchess County | 4 Cameras from $2,472",
+"title is 74 chars (max 60): Capture Camera Installation Prices Dutchess County | 4 Cameras from $2,567",
 "meta description is 226 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
 ],
@@ -39845,11 +39972,11 @@
 ]
 },
 "capture-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 210,
 "first": [
 "rendered word count 2,405 (required 12,000-25,000)",
-"title is 72 chars (max 60): Capture Camera Installation Prices Hudson Valley | 4 Cameras from $2,268",
+"title is 72 chars (max 60): Capture Camera Installation Prices Hudson Valley | 4 Cameras from $2,567",
 "meta description is 228 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
 ],
@@ -39857,7 +39984,7 @@
 "LocalBusiness schema is not the Bronx GBP (N E / #bronx)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the hudson-valley area p",
+"answer-first: first sentence must give the starting price $N from highest of the hudson-valley area ",
 "answer-first: first sentence under the HN doesnXcapture camera installation pricesXs professional ca",
 "answer-first: first sentence under the HN doesnXs professional camera line, with the Capture ADV app",
 "broken image path: /.netlify/images?url=https%NA%NF%NFres.cloudinary.com%NFdyxNyhvoq%NFimage%NFfetch",
@@ -39915,11 +40042,11 @@
 ]
 },
 "capture-camera-installation-prices-long-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 224,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
-"title is 70 chars (max 60): Capture Camera Installation Prices Long Island | 4 Cameras from $2,192",
+"title is 70 chars (max 60): Capture Camera Installation Prices Long Island | 4 Cameras from $2,371",
 "meta description is 222 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
 ],
@@ -39927,7 +40054,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the long-island area pri",
+"answer-first: first sentence must give the starting price $N from highest of the long-island area pr",
 "answer-first: first sentence under the HN doesnXcapture camera installation pricesXs professional ca",
 "answer-first: first sentence under the HN doesnXs professional camera line, with the Capture ADV app",
 "broken image path: /.netlify/images?url=https%NA%NF%NFres.cloudinary.com%NFdyxNyhvoq%NFimage%NFfetch",
@@ -39985,11 +40112,11 @@
 ]
 },
 "capture-camera-installation-prices-manhattan": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 225,
 "first": [
-"rendered word count 2,321 (required 12,000-25,000)",
-"title is 68 chars (max 60): Capture Camera Installation Prices Manhattan | 4 Cameras from $2,494",
+"rendered word count 2,315 (required 12,000-25,000)",
+"title is 68 chars (max 60): Capture Camera Installation Prices Manhattan | 4 Cameras from $2,589",
 "meta description is 220 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
 ],
@@ -40056,11 +40183,11 @@
 ]
 },
 "capture-camera-installation-prices-nassau-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
-"title is 72 chars (max 60): Capture Camera Installation Prices Nassau County | 4 Cameras from $2,192",
+"title is 72 chars (max 60): Capture Camera Installation Prices Nassau County | 4 Cameras from $2,287",
 "meta description is 224 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
 ],
@@ -40127,11 +40254,11 @@
 ]
 },
 "capture-camera-installation-prices-nyc": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 224,
 "first": [
 "rendered word count 2,315 (required 12,000-25,000)",
-"title is 62 chars (max 60): Capture Camera Installation Prices NYC | 4 Cameras from $2,002",
+"title is 62 chars (max 60): Capture Camera Installation Prices NYC | 4 Cameras from $2,589",
 "meta description is 214 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)"
 ],
@@ -40139,7 +40266,7 @@
 "LocalBusiness schema is not the Brooklyn GBP (N Troy / #brooklyn)",
 "N /api/contact forms (hero + detail required)",
 "N figure images (exactly N required)",
-"answer-first: first sentence must give the starting price $N from lowest of the nyc area price pages",
+"answer-first: first sentence must give the starting price $N from highest of the nyc area price page",
 "answer-first: first sentence under the HN doesnXcapture camera installation pricesXs professional ca",
 "answer-first: first sentence under the HN doesnXs professional camera line, with the Capture ADV app",
 "broken image path: /.netlify/images?url=https%NA%NF%NFres.cloudinary.com%NFdyxNyhvoq%NFimage%NFfetch",
@@ -40197,11 +40324,11 @@
 ]
 },
 "capture-camera-installation-prices-orange-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
-"title is 72 chars (max 60): Capture Camera Installation Prices Orange County | 4 Cameras from $2,363",
+"title is 72 chars (max 60): Capture Camera Installation Prices Orange County | 4 Cameras from $2,458",
 "meta description is 224 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
 ],
@@ -40268,11 +40395,11 @@
 ]
 },
 "capture-camera-installation-prices-putnam-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
-"title is 72 chars (max 60): Capture Camera Installation Prices Putnam County | 4 Cameras from $2,363",
+"title is 72 chars (max 60): Capture Camera Installation Prices Putnam County | 4 Cameras from $2,458",
 "meta description is 224 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
 ],
@@ -40339,11 +40466,11 @@
 ]
 },
 "capture-camera-installation-prices-queens": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 225,
 "first": [
 "rendered word count 2,315 (required 12,000-25,000)",
-"title is 65 chars (max 60): Capture Camera Installation Prices Queens | 4 Cameras from $2,113",
+"title is 65 chars (max 60): Capture Camera Installation Prices Queens | 4 Cameras from $2,208",
 "meta description is 217 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
 ],
@@ -40410,11 +40537,11 @@
 ]
 },
 "capture-camera-installation-prices-rockland-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
-"title is 74 chars (max 60): Capture Camera Installation Prices Rockland County | 4 Cameras from $2,268",
+"title is 74 chars (max 60): Capture Camera Installation Prices Rockland County | 4 Cameras from $2,363",
 "meta description is 226 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
 ],
@@ -40481,11 +40608,11 @@
 ]
 },
 "capture-camera-installation-prices-staten-island": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 220,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
-"title is 72 chars (max 60): Capture Camera Installation Prices Staten Island | 4 Cameras from $2,192",
+"title is 72 chars (max 60): Capture Camera Installation Prices Staten Island | 4 Cameras from $2,287",
 "meta description is 224 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
 ],
@@ -40549,11 +40676,11 @@
 ]
 },
 "capture-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
-"title is 73 chars (max 60): Capture Camera Installation Prices Suffolk County | 4 Cameras from $2,276",
+"title is 73 chars (max 60): Capture Camera Installation Prices Suffolk County | 4 Cameras from $2,371",
 "meta description is 225 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
 ],
@@ -40620,11 +40747,11 @@
 ]
 },
 "capture-camera-installation-prices-ulster-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
-"title is 72 chars (max 60): Capture Camera Installation Prices Ulster County | 4 Cameras from $2,472",
+"title is 72 chars (max 60): Capture Camera Installation Prices Ulster County | 4 Cameras from $2,567",
 "meta description is 224 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
 ],
@@ -40691,11 +40818,11 @@
 ]
 },
 "capture-camera-installation-prices-westchester-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 225,
 "first": [
 "rendered word count 2,360 (required 12,000-25,000)",
-"title is 77 chars (max 60): Capture Camera Installation Prices Westchester County | 4 Cameras from $2,268",
+"title is 77 chars (max 60): Capture Camera Installation Prices Westchester County | 4 Cameras from $2,363",
 "meta description is 229 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
 ],
@@ -40762,7 +40889,7 @@
 ]
 },
 "cat6-installation-bronx": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 103,
 "first": [
 "rendered word count 6,645 (required 12,000-25,000)",
@@ -40828,7 +40955,7 @@
 ]
 },
 "cat6-installation-brooklyn": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 97,
 "first": [
 "rendered word count 6,741 (required 12,000-25,000)",
@@ -40893,7 +41020,7 @@
 ]
 },
 "cat6-installation-dutchess-county": {
-"checked": "2026-12-22",
+"checked": "2026-12-24",
 "fails": 67,
 "first": [
 "rendered word count 5,822 (required 12,000-25,000)",
