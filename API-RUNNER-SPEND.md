@@ -507,3 +507,7 @@ UTC time | cost | summary
 2026-12-24T09:09Z | $0.74 | (factory) audit 300 pages (352/3391 pass so far), 6 queued for rebuild; Perplexity research: 4 passes ($0.07 so far); FAIL sentence repeated from poe-camera-installation-nyc: '#12000287431 Commercial Fire Alarm · NFPA 72 · FDNY Filing Coordination · Brooklyn, NY Cal'; arlo-camera-repair-brooklyn $0.03; FAIL s
 2026-12-24T10:41Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-24T11:35Z | $0.45 | (factory) audit 300 pages (354/3393 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); FAIL sentence repeated from poe-camera-installation-nyc: '#12000287431 Commercial Fire Alarm · NFPA 72 · FDNY Filing Coordination · Brooklyn, NY Cal'; FAIL file size 227,573 B is within 2 KB o
+2026-12-24T14:09Z | $0.09 | (factory) chooser pages: 3 built
+2026-12-24T14:16Z | $0.06 | (factory) gsc questions: 2 built
+2026-12-24T14:18Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-24T14:57Z | $0.56 | (factory) audit 300 pages (354/3393 pass so far), 1 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); FAIL sentence repeated from poe-camera-installation-nyc: '#12000287431 Commercial Fire Alarm · NFPA 72 · FDNY Filing Coordination · Brooklyn, NY Cal'; security-camera-repair-ridgewood-brooklyn
