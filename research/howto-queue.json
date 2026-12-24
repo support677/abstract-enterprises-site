@@ -742,8 +742,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-22"
+  "status": "built",
+  "added": "2026-12-22",
+  "built": "2026-12-24"
  },
  {
   "slug": "how-to-fix-dahua-camera-notifications-not-working-in-the-dmss-app",
@@ -751,8 +752,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-22"
+  "status": "built",
+  "added": "2026-12-22",
+  "built": "2026-12-24"
  },
  {
   "slug": "how-to-find-human-or-pet-detection-settings-in-the-dmss-app",
