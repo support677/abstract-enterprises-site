@@ -503,3 +503,5 @@ UTC time | cost | summary
 2026-12-24T02:52Z | $0.81 | (factory) audit 300 pages (348/3382 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 9 passes ($0.15 so far); poe-camera-installation-suffolk-county $0.03; elevator-access-control-installation-bronx $0.11; poe-camera-installation-nassau-county $0.04; security-camera-repair-midwood-br
 2026-12-24T05:16Z | $0.06 | (factory) how-to guides: 2 built
 2026-12-24T05:43Z | $0.66 | (factory) audit 300 pages (348/3382 pass so far), 0 queued for rebuild; Perplexity research: 7 passes ($0.12 so far); hikvision-camera-repair-suffolk-county $0.03; fire-alarm-installation-queens-new-york $0.04; poe-camera-installation-putnam-county $0.04; FAIL file size 234,245 B is within 2 KB of sibling sec
+2026-12-24T08:03Z | $0.11 | (factory) how-to guides: 2 built
+2026-12-24T09:09Z | $0.74 | (factory) audit 300 pages (352/3391 pass so far), 6 queued for rebuild; Perplexity research: 4 passes ($0.07 so far); FAIL sentence repeated from poe-camera-installation-nyc: '#12000287431 Commercial Fire Alarm · NFPA 72 · FDNY Filing Coordination · Brooklyn, NY Cal'; arlo-camera-repair-brooklyn $0.03; FAIL s
