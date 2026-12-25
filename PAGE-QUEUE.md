@@ -2282,7 +2282,7 @@ TODO | tp-link-tapo-camera-installation-putnam-county | Tapo Camera Installation
 TODO | tp-link-tapo-camera-installation-dutchess-county | Tapo Camera Installation | Dutchess | up /tp-link-tapo-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | tp-link-tapo-camera-installation-ulster-county | Tapo Camera Installation | Ulster | up /tp-link-tapo-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | amcrest-camera-installation-manhattan | Amcrest Camera Installation | Manhattan | up /amcrest-camera-installation-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-25T02:12Z factory | amcrest-camera-installation-brooklyn | Amcrest Camera Installation | Brooklyn | up /amcrest-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | amcrest-camera-installation-brooklyn | Amcrest Camera Installation | Brooklyn | up /amcrest-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | amcrest-camera-installation-queens | Amcrest Camera Installation | Queens | up /amcrest-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 TODO | amcrest-camera-installation-bronx | Amcrest Camera Installation | Bronx | up /amcrest-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | amcrest-camera-installation-staten-island | Amcrest Camera Installation | Staten Island | up /amcrest-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
