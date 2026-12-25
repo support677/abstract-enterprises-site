@@ -842,8 +842,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-24"
+  "status": "skip",
+  "added": "2026-12-24",
+  "reason": "writer skipped: The research does not mention the EasyViewer app; it only covers the DMSS app. The available sources do not establish on; fewer than 3 verified steps; no direct answer; verify fail: Dr"
  },
  {
   "slug": "how-to-find-an-alternative-to-dmss-for-dahua-systems",
@@ -851,8 +852,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-24"
+  "status": "built",
+  "added": "2026-12-24",
+  "built": "2026-12-25"
  },
  {
   "slug": "how-to-fix-app-controls-labeled-gate-that-don-t-work",
@@ -860,7 +862,8 @@
   "brand": "akuvox",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-25"
+  "status": "skip",
+  "added": "2026-12-25",
+  "reason": "writer skipped: Research is too thin: official Akuvox sources do not verify a control labeled 'Gate' in the SmartPlus App, nor do they i; fewer than 3 verified steps"
  }
 ]
