@@ -2321,7 +2321,7 @@ TODO | alarm-com-camera-installation-putnam-county | Alarm.com Camera Installati
 TODO | alarm-com-camera-installation-dutchess-county | Alarm.com Camera Installation | Dutchess | up /alarm-com-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | alarm-com-camera-installation-ulster-county | Alarm.com Camera Installation | Ulster | up /alarm-com-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | annke-camera-installation-manhattan | ANNKE Camera Installation | Manhattan | up /annke-camera-installation-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-25T05:02Z factory | annke-camera-installation-brooklyn | ANNKE Camera Installation | Brooklyn | up /annke-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | annke-camera-installation-brooklyn | ANNKE Camera Installation | Brooklyn | up /annke-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | annke-camera-installation-queens | ANNKE Camera Installation | Queens | up /annke-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 TODO | annke-camera-installation-bronx | ANNKE Camera Installation | Bronx | up /annke-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | annke-camera-installation-staten-island | ANNKE Camera Installation | Staten Island | up /annke-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
