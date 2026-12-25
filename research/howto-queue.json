@@ -50,7 +50,7 @@
   "title": "How to fix a DoorBird app that says it can't connect",
   "brand": "doorbird",
   "model": "",
-  "asked": 7,
+  "asked": 8,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -80,7 +80,7 @@
   "title": "How to turn on the white light at night on a Dahua XVR camera",
   "brand": "dahua",
   "model": "",
-  "asked": 5,
+  "asked": 6,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -90,7 +90,7 @@
   "title": "How to fix a DoorBird system that is not logging on and is not working",
   "brand": "doorbird",
   "model": "",
-  "asked": 6,
+  "asked": 7,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -111,7 +111,7 @@
   "title": "How to get power to the Akuvox A02 intercom",
   "brand": "akuvox",
   "model": "A02",
-  "asked": 8,
+  "asked": 9,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -321,7 +321,7 @@
   "title": "How to fix a DoorBird key fob that won't open the door",
   "brand": "doorbird",
   "model": "",
-  "asked": 6,
+  "asked": 7,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -361,7 +361,7 @@
   "title": "How to change DoorBird keypad settings as administrator",
   "brand": "doorbird",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research is too thin to write a reliable how-to. The available DoorBird manuals confirm only that administrators open th; fewer than 3 verified steps; no direct answer; verify fail: Re"
@@ -371,7 +371,7 @@
   "title": "How to set up the DoorBird app on my phone",
   "brand": "doorbird",
   "model": "",
-  "asked": 5,
+  "asked": 6,
   "status": "built",
   "added": "2026-12-18",
   "built": "2026-12-19"
@@ -561,7 +561,7 @@
   "title": "How to fix OSD name and time not displaying on Dahua cameras",
   "brand": "dahua",
   "model": "",
-  "asked": 4,
+  "asked": 5,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-20"
@@ -731,7 +731,7 @@
   "title": "How to manage user accounts and delete access to the gate in the DoorBird app",
   "brand": "doorbird",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-21",
   "built": "2026-12-24"
@@ -812,8 +812,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-23"
+  "status": "built",
+  "added": "2026-12-23",
+  "built": "2026-12-25"
  },
  {
   "slug": "how-to-fix-a-doorbird-doorbell-camera-issue",
@@ -821,8 +822,9 @@
   "brand": "doorbird",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-23"
+  "status": "skip",
+  "added": "2026-12-23",
+  "reason": "writer skipped: Research is too thin for a general DoorBird doorbell camera issue. The available official sources cover only specific ca; fewer than 3 verified steps; no direct answer"
  },
  {
   "slug": "how-to-set-up-the-doorbird-app-on-your-phone-when-you-didn-t-receive-a-scan-code",
@@ -830,8 +832,9 @@
   "brand": "doorbird",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-24"
+  "status": "built",
+  "added": "2026-12-24",
+  "built": "2026-12-25"
  },
  {
   "slug": "how-to-turn-on-the-white-light-at-night-on-dahua-xvr-cameras-using-the-easyviewe",
@@ -850,5 +853,14 @@
   "asked": 1,
   "status": "todo",
   "added": "2026-12-24"
+ },
+ {
+  "slug": "how-to-fix-app-controls-labeled-gate-that-don-t-work",
+  "title": "How to fix app controls labeled Gate that don't work",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-25"
  }
 ]
