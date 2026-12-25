@@ -4,11 +4,15 @@
 //   STORE_CHECKOUT=on, STRIPE_SECRET_KEY, STORE_SHIPPING_CENTS (flat delivery fee),
 //   STORE_TAX_READY=yes (only after the state tax registrations exist in Stripe Tax,
 //   otherwise Stripe silently charges $0 tax).
+// Fraud rules: cards only, 3-D Secure bank check requested on every order, card is authorized but
+// NOT charged until someone approves the order in Stripe (within 7 days), and orders over
+// MAX_ORDER_CENTS go to the phone.
 // STORE_REGION=NY (default: NYC, Long Island, Hudson Valley ZIPs) or US.
 import PRICES from "../../equipment/prices.json" with { type: "json" };
 
 const SITE = "https://www.abstractenterprisessecuritysystems.com";
 const NY_ZIP = /^(100|101|102|103|104|105|106|107|108|109|110|111|112|113|114|115|116|117|118|119|124|125|126|127)\d\d$/;
+const MAX_ORDER_CENTS = 500000;
 const json = (status, body) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 
 export function buildSession(body, env) {
@@ -34,6 +38,9 @@ export function buildSession(body, env) {
     mode: "payment",
     success_url: `${SITE}/equipment/?order=paid`,
     cancel_url: `${SITE}/equipment/?order=cancelled`,
+    "payment_method_types[0]": "card",
+    "payment_method_options[card][request_three_d_secure]": "any",
+    "payment_intent_data[capture_method]": "manual",
     "automatic_tax[enabled]": "true",
     billing_address_collection: "required",
     "shipping_address_collection[allowed_countries][0]": "US",
@@ -47,9 +54,10 @@ export function buildSession(body, env) {
     "metadata[zip]": zip,
     "payment_intent_data[metadata][source]": "equipment-store",
   });
-  let i = 0;
+  let i = 0, total = 0;
   for (const [sku, q] of qty) {
     if (q > 50) return { status: 400, error: `For more than 50 of ${sku}, text (347) 934-8335 for a volume price.` };
+    total += PRICES[sku].c * q;
     const k = `line_items[${i++}]`;
     p.set(`${k}[quantity]`, String(q));
     p.set(`${k}[price_data][currency]`, "usd");
@@ -58,6 +66,8 @@ export function buildSession(body, env) {
     p.set(`${k}[price_data][product_data][name]`, `${PRICES[sku].t} (Model ${sku})`);
     p.set(`${k}[price_data][product_data][metadata][sku]`, sku);
   }
+  if (total > MAX_ORDER_CENTS)
+    return { status: 400, error: "Orders over $5,000 are set up by phone. Call or text (347) 934-8335." };
   return { status: 200, params: p };
 }
 
@@ -80,4 +90,4 @@ export default async (req) => {
   }
 };
 
-export const config = { path: "/api/store-checkout", rateLimit: { windowLimit: 10, windowSize: 60, aggregateBy: ["ip", "domain"] } };
+export const config = { path: "/api/store-checkout", rateLimit: { windowLimit: 5, windowSize: 60, aggregateBy: ["ip", "domain"] } };
