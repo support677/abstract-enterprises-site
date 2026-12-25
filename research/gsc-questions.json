@@ -95,7 +95,7 @@
  {
   "query": "Can I install CCTV myself?",
   "slug": "can-i-install-cctv-myself",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-25",
   "source": "ai-search",
   "also": [
@@ -107,12 +107,13 @@
    "How to set up a camera for beginners?",
    "Can I install security cameras myself?"
   ],
-  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc",
+  "built": "2026-12-25"
  },
  {
   "query": "Which CCTV brand is best for home?",
   "slug": "which-cctv-brand-is-best-for-home",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-25",
   "source": "ai-search",
   "also": [
@@ -123,7 +124,8 @@
    "What are the 3 best camera brands?",
    "Which camera brand is most reliable?"
   ],
-  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc",
+  "built": "2026-12-25"
  },
  {
   "query": "What are 10 disadvantages of using CCTV?",
