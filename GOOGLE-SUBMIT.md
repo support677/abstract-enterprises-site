@@ -4409,3 +4409,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-25 | https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-brooklyn | QUEUED
 2026-12-25 | https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-nyc | QUEUED
 2026-12-25 | https://www.abstractenterprisessecuritysystems.com/amcrest-camera-installation-brooklyn | QUEUED
+2026-12-25 | https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-long-island | QUEUED
