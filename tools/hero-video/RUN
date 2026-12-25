@@ -1,5 +1,5 @@
-# guide pages built 2026-12-24 01:44
-shards=1
+# brand pages: videos show the real products 2026-12-25
+shards=4
 limit=0
-only=resources/license-plate-camera-installation-guide/index
+only=@redo-brand-products.txt
 force=0

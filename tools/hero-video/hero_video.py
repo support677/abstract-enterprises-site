@@ -378,14 +378,19 @@ def build_script(p):
     if p["badges"]:
         mid.append(dict(kind="badges", items=[b.upper() for b in p["badges"]],
                         vo=f"{_join(p['badges'][:3])}. We've wired them all."))
-    mid.append(dict(kind="proof", vo=_pick(["Real techs on real jobs.",
+    # Brand pages carry product photos and illustrations, not photos of our jobs, so the video doesn't call them that
+    prod = any("-product-" in x for x in p["images"][1:4])
+    mid.append(dict(kind="proof", products=prod, vo=_pick(["The real products, mounted, wired and set up the right way, then tested with you before we leave.",
+                                                           "These are the products we install, set up and test, and we'll help you pick the right one."], seed, 3)
+                    if prod else _pick(["Real techs on real jobs.",
                                             "Real techs. Real jobs. Done right.",
                                             "Real jobs, done by real Abstract Enterprises Security Systems techs."], seed, 3)))
     # shuffle the middle by the page's seed so pages don't share one order
     order = sorted(range(len(mid)), key=lambda k: (seed >> (k * 4)) % 97)
     keep = [k for k in order if mid[k]["kind"] == "local"][:1]          # the local scene always stays
+    keep += [k for k in order if mid[k].get("products") and k not in keep]   # product pages always show their products
     keep += [k for k in order if k not in keep][:3 - len(keep)]       # 3 middle scenes max keeps it ~35s
-    lines += [mid[k] for k in order if k in keep]
+    lines += [mid[k] for k in sorted((k for k in order if k in keep), key=lambda k: not mid[k].get("products"))]   # products first
     if p["price"]:
         lines.append(dict(kind="price", price=p["price"],
                           vo=f"Already have a system? Our service call is {p['price']} dollars."))
@@ -456,13 +461,24 @@ _ph = {}
 def photo(src):
     if src not in _ph:
         im = Image.open(os.path.join(SITE, src.lstrip("/"))).convert("RGB")
-        r = max(W * 1.15 / im.width, H * 1.15 / im.height)
-        im = im.resize((int(im.width * r), int(im.height * r)), Image.LANCZOS)
+        if "-product-" in src and "-tech-product-" not in src:   # maker's catalog photo: show the whole product, never crop it
+            bg = Image.new("RGB", (int(W * 1.15), int(H * 1.15)), (255, 255, 255))
+            r = min(bg.width * .72 / im.width, bg.height * .72 / im.height)
+            im = im.resize((int(im.width * r), int(im.height * r)), Image.LANCZOS)
+            bg.paste(im, ((bg.width - im.width) // 2, (bg.height - im.height) // 2 + 45))
+            im = bg
+        else:
+            r = max(W * 1.15 / im.width, H * 1.15 / im.height)
+            im = im.resize((int(im.width * r), int(im.height * r)), Image.LANCZOS)
         _ph[src] = im
     return _ph[src]
 
 
 def kenburns(src, t, dark=0.45):
+    if "-product-" in src and "-tech-product-" not in src:
+        if dark > .3:
+            return bgc(NAVY)     # words over a catalog photo hide the product: plain background instead
+        dark = 0
     im = photo(src)
     z = 1.0 + 0.12 * t
     cw, ch = int(W * 1.12 / z), int(H * 1.12 / z)
@@ -518,13 +534,13 @@ def scene(sc, lf, n, p, seed):
         cv = bgc([BLUE, BLACK, NAVY][seed % 3])
         stack(cv, sc["words"], lf, [WHITE, WHITE, SKY], size=150)
     elif k == "proof":
-        imgs = p["images"][1:4] or p["images"][:1]
+        imgs = p["images"][:5] if sc.get("products") else p["images"][1:4] or p["images"][:1]
         if imgs:
             seg = n / len(imgs); i = min(len(imgs) - 1, int(lf / seg))
             cv = kenburns(imgs[i], (lf - i * seg) / seg, 0.25)
         else:
             cv = bgc(NAVY)
-        place(cv, pill("REAL TECHS. REAL JOBS.", 44, WHITE, BLUE), W // 2, 90, *slam(lf, 2))
+        place(cv, pill("REAL PRODUCTS. INSTALLED RIGHT." if sc.get("products") else "REAL TECHS. REAL JOBS.", 44, WHITE, BLUE), W // 2, 90, *slam(lf, 2))
     elif k in ("list", "local", "badges"):
         cv = bgc([NAVY, BLUE, BLACK][(seed >> 7) % 3]) if k != "local" or not p["images"] else kenburns(p["images"][min(1, len(p["images"]) - 1)], lf / n, 0.72)
         title = sc.get("title") or "BUILT FOR"
