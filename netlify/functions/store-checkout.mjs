@@ -55,9 +55,13 @@ export function buildSession(body, env) {
     "payment_intent_data[metadata][source]": "equipment-store",
   });
   let i = 0, total = 0;
+  const pack = [""]; // Stripe caps a metadata value at 500 characters
   for (const [sku, q] of qty) {
     if (q > 50) return { status: 400, error: `For more than 50 of ${sku}, text (347) 934-8335 for a volume price.` };
     total += PRICES[sku].c * q;
+    const part = `${sku}*${q}*${PRICES[sku].c}`;
+    if (pack.at(-1).length + part.length > 480) pack.push("");
+    pack[pack.length - 1] += (pack.at(-1) ? ";" : "") + part;
     const k = `line_items[${i++}]`;
     p.set(`${k}[quantity]`, String(q));
     p.set(`${k}[price_data][currency]`, "usd");
@@ -66,6 +70,7 @@ export function buildSession(body, env) {
     p.set(`${k}[price_data][product_data][name]`, `${PRICES[sku].t} (Model ${sku})`);
     p.set(`${k}[price_data][product_data][metadata][sku]`, sku);
   }
+  pack.forEach((v, n) => p.set(`metadata[i${n}]`, v)); // read by the Store Desk
   if (total > MAX_ORDER_CENTS)
     return { status: 400, error: "Orders over $5,000 are set up by phone. Call or text (347) 934-8335." };
   return { status: 200, params: p };
