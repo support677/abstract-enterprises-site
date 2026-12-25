@@ -263,3 +263,44 @@ st.innerHTML=h;home.parentNode.insertBefore(st,home.nextSibling);
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
 })();
+
+/* Partner strip above the footer (Anwar, Dec 24 2026: "put that we are real partners with Lorex, Luminys, whatever brands we become partners with").
+   Only programs with a written approval on file go in PARTNERS. To add one: add a line with where:'camera' | 'intercom' | 'alarm' | 'network'.
+   logo: path to a logo file the brand itself supplied; leave '' to show the name as text (Reolink declined logo/badge use Nov 3 2026 - text only). */
+(function(){
+var PARTNERS=[
+{name:'Lorex',where:'camera',logo:''},
+{name:'Luminys',where:'camera',logo:''},
+{name:'Reolink',where:'camera',logo:''},
+{name:'DoorBird',where:'intercom',logo:''}
+];
+var RULES={
+camera:/camera|cctv|surveillance|(^|-)[nd]vr(-|$)|apartment-building-security|condo-security|property-management-security/,
+intercom:/intercom|buzzer|doorbell|doorbird/,
+alarm:/alarm/,
+network:/network|structured-cabling|cat6|ubiquiti|unifi/
+};
+function add(){
+if(document.getElementById('aessPartners'))return;
+var slug=location.pathname.replace(/^\/|\/$/g,'').replace(/\.html$/,'').toLowerCase();
+if(/^security-cameras(-|$)/.test(slug))return; /* store pages stay buy-only */
+var home=slug===''||slug==='index';
+var show=PARTNERS.filter(function(p){return home||RULES[p.where].test(slug)});
+if(!show.length)return;
+var s=document.createElement('section');s.id='aessPartners';s.setAttribute('aria-label','Brand partners');
+s.style.cssText='background:#fff;border-top:1px solid #e5e7eb;padding:26px 16px;text-align:center;font-family:inherit';
+var t=document.createElement('div');t.style.cssText='font-weight:700;font-size:1rem;color:#111827;margin-bottom:14px';
+t.textContent='Brands we partner with';s.appendChild(t);
+var ul=document.createElement('ul');ul.style.cssText='list-style:none;margin:0 auto;padding:0;max-width:900px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px';
+show.forEach(function(p){
+var li=document.createElement('li');
+li.style.cssText='display:flex;align-items:center;justify-content:center;min-width:130px;min-height:56px;box-sizing:border-box;padding:10px 20px;border:1px solid #d1d5db;border-radius:10px;background:#fff;color:#091638;font-weight:800;font-size:1.15rem;margin:0';
+if(p.logo){var i=document.createElement('img');i.src=p.logo;i.alt=p.name+' partner';i.loading='lazy';i.style.cssText='height:32px;width:auto;max-width:150px;object-fit:contain';li.appendChild(i)}
+else li.textContent=p.name;
+ul.appendChild(li)});
+s.appendChild(ul);
+var f=document.getElementById('aessPrefSrc')||document.querySelector('footer');
+if(f&&f.parentNode)f.parentNode.insertBefore(s,f);else document.body.appendChild(s);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
+})();
