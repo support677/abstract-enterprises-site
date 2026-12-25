@@ -1106,7 +1106,7 @@ REBUILD | security-cameras-ulster-county | Security Cameras | Ulster | up /secur
 # Educate per jurisdiction: step 1 engineer/architect drawings, step 2 vendor; NYC = FDNY TM-1 plan exam, FDNY Fire Alarm Company Certificate, S-97 (NICET II), FDNY inspection, ~20-24 wks;
 # Nassau = County Fire Marshal plan review + FM company number; Suffolk = town/village fire marshal; Hudson Valley = local code enforcement under NYS Uniform Code. Keep the photo gallery images.
 REBUILD | fire-alarm-installation-nyc | Fire Alarm Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-25T05:02Z factory REBUILD | fire-alarm-installation-new-york | Fire Alarm Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+LIVE | fire-alarm-installation-new-york | Fire Alarm Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | fire-alarm-installation-ny | Fire Alarm Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 REBUILD | fire-alarm-installation-manhattan-ny | Fire Alarm Installation | Manhattan | up /fire-alarm-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | fire-alarm-installation-brooklyn-ny | Fire Alarm Installation | Brooklyn | up /fire-alarm-installation-nyc | (347) 934-8335 | GBP Brooklyn
