@@ -488,3 +488,106 @@ Sources:
 - https://770doorswindows.com/access-control/security-camera-installation-massapequa-nassau-county/
 - https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-long-island
 - https://www.uasecurity.com/areas.htm
+
+## Orange, Orange County — /cctv-repair-orange-county (factory research, 2026-12-24)
+
+- A local provider advertises CCTV repair, DVR/NVR troubleshooting, camera replacement, wiring repair, and system maintenance across Orange County; the page does not establish that it has completed work in the Town of Orange specifically — https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley
+- A second provider advertises security-camera repair and upgrades across Orange County, including analog-to-digital upgrades and DVR/NVR troubleshooting; Orange-specific service details were not found — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-orange-county-ny
+- A regional integrator lists video surveillance, CCTV, intercom, and access-control services for commercial, residential, correctional, educational, healthcare, and government facilities, and says repairs are among its services — https://www.integratorsplusservices.com/
+- **Orange-specific building types, entry/wiring/AV situations, city data, local news, Reddit threads, relevant businesses or blocks, and local rules affecting CCTV repair:** EMPTY.
+- **Google PAA/PASF, AnswerThePublic-style questions, Bing and DuckDuckGo questions, Reddit, Quora, Yelp, and Google AI Overview findings:** EMPTY. The available search results did not provide verifiable results for these requested items.
+
+### Questions people ask — CCTV Repair in Orange
+
+EMPTY — no real questions from the requested sources were present in the available search results.
+
+### AI Overview — CCTV Repair in Orange
+
+EMPTY — no Google AI Overview claims or cited sources were present in the available search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-orange-county-ny
+- https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-orange-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-orange-county
+- https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-orange-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-orange-county
+- https://www.btigroup.com/physical-security-solutions/ip-camera-systems-orange-county/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-orange-county
+- https://abstractcameranewyork.net/cctv-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-orange
+- https://www.integratorsplusservices.com/
+- https://www.abstractenterprisessecuritysystems.com/affordable-security-cameras-new-york
+
+## Putnam, Putnam — /cctv-repair-putnam-county (factory research, 2026-12-24)
+
+- A local service provider advertises CCTV repair across Putnam County, including camera, recorder, wiring, power-supply, and remote-viewing troubleshooting. Its page quotes a repair range of $190–$1,950 and says it includes a travel markup; this is the provider’s own pricing claim, not an independently verified market average — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-putnam-county
+- A regional repair page lists DVR/NVR, hard-drive, connector, cable, power-supply, and network/remote-viewing repairs in Putnam and other Hudson Valley counties — https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley
+- A regional DVR/NVR page describes service for homes, estates with outbuildings, farms, kennels, village storefronts, offices, schools, and houses of worship. These are provider-described customer types, not independently verified local building data — https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley
+- A property-management page characterizes Putnam portfolios as smaller complexes and townhouse communities around Carmel, Mahopac, and Brewster, with gate and clubhouse access and camera views affected by deer and tree movement. This is the provider’s description — https://www.abstractenterprisessecuritysystems.com/property-management-security-hudson-valley
+- Red Eye CCTV says it serves Putnam County, Westchester, and Long Island with indoor and outdoor camera installation. The result does not establish that it offers repair service — https://redeyecctv.com/
+- A regional commercial-security page says permit requirements can change when work involves opening walls, exterior trenching, rated penetrations, or fire-alarm connections, and advises that requirements vary by local jurisdiction. Verify the applicable town or village building department before making a project-specific claim — https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-hudson-valley
+- The search results did not provide verifiable Putnam-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news, or Reddit discussions relevant to CCTV repair — EMPTY.
+- Google People Also Ask, People Also Search For, Google related searches, Bing, DuckDuckGo, AnswerThePublic, Quora, Yelp, X, YouTube, TikTok, Hacker News, and Polymarket question results were not available in the gathered results. I can’t report real questions from those sources — EMPTY.
+
+### Questions people ask — CCTV Repair in Putnam
+
+- EMPTY — where seen (PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket) — no question results were available in the gathered search results.
+
+### AI Overview — CCTV Repair in Putnam
+
+- EMPTY — no Google AI Overview result or its cited sources were available in the gathered search results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-putnam-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-putnam-county-ny
+- https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-putnam-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://abstractcameranewyork.net/cctv-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-orange-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-hudson-valley
+- https://redeyecctv.com/
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-hudson-valley
+
+## Dutchess, Dutchess — /cctv-repair-dutchess-county (factory research, 2026-12-24)
+
+- A Dutchess County security-camera page describes service for residential homes, commercial properties, retail centers, restaurants, and mixed-use buildings in Poughkeepsie, Beacon, Fishkill, Wappingers Falls, Rhinebeck, Hyde Park, and other county communities. This is a provider’s service-area description, not independent evidence of local building prevalence — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-dutchess-county-ny
+- A Hudson Valley provider says CCTV repair can involve cameras, recorders and hard drives, connectors and cabling, power supplies, networks, and remote viewing; it advertises a first-hour price of $275. This is a provider’s stated price, not an independently verified local market rate — https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley
+- A provider says existing analog coaxial cable may support an HD-analog upgrade without new wire, while full 4K IP may require Cat5e/Cat6; it says existing cable paths may be reusable. These are provider claims, not a Dutchess-specific survey — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- A Dutchess County DVR-upgrade page says its service replaces older or failing recorders while retaining existing coax cameras, and names Poughkeepsie, Beacon, Hyde Park, Rhinebeck, and Fishkill among its service locations — https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-dutchess
+- EMPTY — no verified Dutchess-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news reports, Reddit threads, or Yelp reviews were found in the search results available for this response.
+- EMPTY — no verified local business/block-specific CCTV repair findings beyond the provider service-area descriptions above.
+
+### Questions people ask — CCTV Repair in Dutchess
+
+- EMPTY — no Google People Also Ask, People Also Search For, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured in the available search results.
+
+### AI Overview — CCTV Repair in Dutchess
+
+- EMPTY — no Google AI Overview result or its cited sources were captured for “cctv repair Dutchess” or “cctv repair cost Dutchess.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-dutchess-county-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/hik-connect-app-support-repair-dutchess-county
+- https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-dutchess
+- https://pietstechsolutions.com/
+- https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-hudson-valley

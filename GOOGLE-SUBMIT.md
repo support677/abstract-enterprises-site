@@ -4396,3 +4396,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-nassau-county | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-columbia-street-waterfront-brooklyn-ny | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-crown-heights-brooklyn-ny | QUEUED
+2026-12-24 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-orange-county | QUEUED

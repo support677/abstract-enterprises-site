@@ -163,7 +163,7 @@ LIVE | cctv-repair-nassau-county | CCTV Repair | Nassau | up /cctv-repair-long-i
 LIVE | cctv-repair-suffolk-county | CCTV Repair | Suffolk | up /cctv-repair-long-island | (631) 407-2884 | GBP Brooklyn
 LIVE | cctv-repair-westchester-county | CCTV Repair | Westchester | up /cctv-repair-hudson-valley | (914) 877-2578 | GBP Bronx
 LIVE | cctv-repair-rockland-county | CCTV Repair | Rockland | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-24T20:00Z factory | cctv-repair-orange-county | CCTV Repair | Orange | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | cctv-repair-orange-county | CCTV Repair | Orange | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-24T20:00Z factory | cctv-repair-putnam-county | CCTV Repair | Putnam | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 BUILDING 2026-12-24T20:00Z factory | cctv-repair-dutchess-county | CCTV Repair | Dutchess | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | cctv-repair-ulster-county | CCTV Repair | Ulster | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
