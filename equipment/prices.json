@@ -1,0 +1,342 @@
+{
+"64923.197.WH1": {
+"t": "Ajax TurretCam 5MP 2.8mm Camera",
+"c": 33499,
+"u": "ajax-turretcam-5mp-2-8mm-camera"
+},
+"64925.197.WH1": {
+"t": "Ajax TurretCam 5MP 4mm Camera",
+"c": 33499,
+"u": "ajax-turretcam-5mp-4mm-camera"
+},
+"64927.197.WH1": {
+"t": "Ajax TurretCam 8MP 2.8mm Camera",
+"c": 39299,
+"u": "ajax-turretcam-8mp-2-8mm-camera"
+},
+"64929.197.WH1": {
+"t": "Ajax TurretCam 8MP 4mm Camera",
+"c": 39299,
+"u": "ajax-turretcam-8mp-4mm-camera"
+},
+"79028.217.WH1": {
+"t": "Ajax BulletCam 5MP 2.8mm Camera",
+"c": 33499,
+"u": "ajax-bulletcam-5mp-2-8mm-camera"
+},
+"79029.217.WH1": {
+"t": "Ajax BulletCam 5MP 4mm Camera",
+"c": 33499,
+"u": "ajax-bulletcam-5mp-4mm-camera"
+},
+"79030.217.WH1": {
+"t": "Ajax BulletCam 8MP 2.8mm Camera",
+"c": 39299,
+"u": "ajax-bulletcam-8mp-2-8mm-camera"
+},
+"79031.217.WH1": {
+"t": "Ajax BulletCam 8MP 4mm Camera",
+"c": 39299,
+"u": "ajax-bulletcam-8mp-4mm-camera"
+},
+"76018.214.WH1": {
+"t": "Ajax DomeCam Mini 5MP 2.8mm Camera",
+"c": 33499,
+"u": "ajax-domecam-mini-5mp-2-8mm-camera"
+},
+"76020.214.WH1": {
+"t": "Ajax DomeCam Mini 5MP 4mm Camera",
+"c": 33499,
+"u": "ajax-domecam-mini-5mp-4mm-camera"
+},
+"76022.214.WH1": {
+"t": "Ajax DomeCam Mini 8MP 2.8mm Camera",
+"c": 39299,
+"u": "ajax-domecam-mini-8mp-2-8mm-camera"
+},
+"76024.214.WH1": {
+"t": "Ajax DomeCam Mini 8MP 4mm Camera",
+"c": 39299,
+"u": "ajax-domecam-mini-8mp-4mm-camera"
+},
+"126261.197.WH1": {
+"t": "Ajax TurretCam HL 5MP 2.8mm Camera",
+"c": 36899,
+"u": "ajax-turretcam-hl-5mp-2-8mm-camera"
+},
+"126263.197.WH1": {
+"t": "Ajax TurretCam HL 5MP 4mm Camera",
+"c": 36899,
+"u": "ajax-turretcam-hl-5mp-4mm-camera"
+},
+"126265.197.WH1": {
+"t": "Ajax TurretCam HL 8MP 2.8mm Camera",
+"c": 43199,
+"u": "ajax-turretcam-hl-8mp-2-8mm-camera"
+},
+"126267.197.WH1": {
+"t": "Ajax TurretCam HL 8MP 4mm Camera",
+"c": 43199,
+"u": "ajax-turretcam-hl-8mp-4mm-camera"
+},
+"126253.217.WH1": {
+"t": "Ajax BulletCam HL 5MP 2.8mm Camera",
+"c": 36899,
+"u": "ajax-bulletcam-hl-5mp-2-8mm-camera"
+},
+"126255.217.WH1": {
+"t": "Ajax BulletCam HL 5MP 4mm Camera",
+"c": 36899,
+"u": "ajax-bulletcam-hl-5mp-4mm-camera"
+},
+"126257.217.WH1": {
+"t": "Ajax BulletCam HL 8MP 2.8mm Camera",
+"c": 43199,
+"u": "ajax-bulletcam-hl-8mp-2-8mm-camera"
+},
+"126259.217.WH1": {
+"t": "Ajax BulletCam HL 8MP 4mm Camera",
+"c": 43199,
+"u": "ajax-bulletcam-hl-8mp-4mm-camera"
+},
+"126269.214.WH1": {
+"t": "Ajax DomeCam Mini HL 5MP 2.8mm Camera",
+"c": 36899,
+"u": "ajax-domecam-mini-hl-5mp-2-8mm-camera"
+},
+"126271.214.WH1": {
+"t": "Ajax DomeCam Mini HL 5MP 4mm Camera",
+"c": 36899,
+"u": "ajax-domecam-mini-hl-5mp-4mm-camera"
+},
+"126273.214.WH1": {
+"t": "Ajax DomeCam Mini HL 8MP 2.8mm Camera",
+"c": 43199,
+"u": "ajax-domecam-mini-hl-8mp-2-8mm-camera"
+},
+"126275.214.WH1": {
+"t": "Ajax DomeCam Mini HL 8MP 4mm Camera",
+"c": 43199,
+"u": "ajax-domecam-mini-hl-8mp-4mm-camera"
+},
+"118861.303.WH3": {
+"t": "Ajax IndoorCam Wi-Fi Camera",
+"c": 29399,
+"u": "ajax-indoorcam-wi-fi-camera"
+},
+"116889.125.WH3": {
+"t": "Ajax DoorBell Wi-Fi Video Doorbell",
+"c": 37799,
+"u": "ajax-doorbell-wi-fi-video-doorbell"
+},
+"78272.122.WH": {
+"t": "Ajax NVR 8-Channel Video Recorder",
+"c": 53199,
+"u": "ajax-nvr-8-channel-video-recorder"
+},
+"78270.122.WH": {
+"t": "Ajax NVR 16-Channel Video Recorder",
+"c": 79999,
+"u": "ajax-nvr-16-channel-video-recorder"
+},
+"127052.122.WH": {
+"t": "Ajax NVR DC 8-Channel Video Recorder",
+"c": 53199,
+"u": "ajax-nvr-dc-8-channel-video-recorder"
+},
+"127058.122.WH": {
+"t": "Ajax NVR DC 16-Channel Video Recorder",
+"c": 79999,
+"u": "ajax-nvr-dc-16-channel-video-recorder"
+},
+"140350.122.WH1": {
+"t": "Ajax NVR HDC 8-Channel Video Recorder",
+"c": 61099,
+"u": "ajax-nvr-hdc-8-channel-video-recorder"
+},
+"140352.122.WH1": {
+"t": "Ajax NVR HDC 16-Channel Video Recorder",
+"c": 91999,
+"u": "ajax-nvr-hdc-16-channel-video-recorder"
+},
+"IP-5IRD4C44-28": {
+"t": "ENS Titanium 4MP Turret IP Camera IP-5IRD4C44-28",
+"c": 17999,
+"u": "ens-titanium-4mp-turret-ip-camera-ip-5ird4c44-28"
+},
+"IP-5IRD4C4A5-28": {
+"t": "ENS Titanium 4MP Turret IP Camera IP-5IRD4C4A5-28",
+"c": 24999,
+"u": "ens-titanium-4mp-turret-ip-camera-ip-5ird4c4a5-28"
+},
+"IP-5IRD4C4H5-28": {
+"t": "ENS Titanium 4MP Turret IP Camera IP-5IRD4C4H5-28",
+"c": 33799,
+"u": "ens-titanium-4mp-turret-ip-camera-ip-5ird4c4h5-28"
+},
+"IP-5IRD4S45-28-PA": {
+"t": "ENS Titanium 4MP Compact IP Camera IP-5IRD4S45-28-PA",
+"c": 24999,
+"u": "ens-titanium-4mp-compact-ip-camera-ip-5ird4s45-28-pa"
+},
+"IP-5IRD4C25-MZ-PA": {
+"t": "ENS Titanium 4MP Turret IP Camera IP-5IRD4C25-MZ-PA",
+"c": 37999,
+"u": "ens-titanium-4mp-turret-ip-camera-ip-5ird4c25-mz-pa"
+},
+"IP-5IRD6S4C4-28": {
+"t": "ENS Titanium 6MP Turret IP Camera IP-5IRD6S4C4-28",
+"c": 19799,
+"u": "ens-titanium-6mp-turret-ip-camera-ip-5ird6s4c4-28"
+},
+"IP-5IRD6S4C4-G28": {
+"t": "ENS Titanium 6MP Turret IP Camera IP-5IRD6S4C4-G28",
+"c": 19799,
+"u": "ens-titanium-6mp-turret-ip-camera-ip-5ird6s4c4-g28"
+},
+"IP-5IRD6S4C5-MZ": {
+"t": "ENS Titanium 6MP Turret IP Camera IP-5IRD6S4C5-MZ",
+"c": 28599,
+"u": "ens-titanium-6mp-turret-ip-camera-ip-5ird6s4c5-mz"
+},
+"IP-5IRD6S4C5-GMZ": {
+"t": "ENS Titanium 6MP Turret IP Camera IP-5IRD6S4C5-GMZ",
+"c": 28599,
+"u": "ens-titanium-6mp-turret-ip-camera-ip-5ird6s4c5-gmz"
+},
+"IP-5IRD8C4A5-28": {
+"t": "ENS Titanium 4K 8MP Turret IP Camera IP-5IRD8C4A5-28",
+"c": 37799,
+"u": "ens-titanium-4k-8mp-turret-ip-camera-ip-5ird8c4a5-28"
+},
+"IP-5IRD8S45-28-PA": {
+"t": "ENS Titanium 4K 8MP Compact IP Camera IP-5IRD8S45-28-PA",
+"c": 33999,
+"u": "ens-titanium-4k-8mp-compact-ip-camera-ip-5ird8s45-28-pa"
+},
+"IP-5DT8E3B-28": {
+"t": "ENS Titanium 4K 8MP Panoramic IP Camera IP-5DT8E3B-28",
+"c": 52799,
+"u": "ens-titanium-4k-8mp-panoramic-ip-camera-ip-5dt8e3b-28"
+},
+"IP-5PT4IE3N8-4X": {
+"t": "ENS Titanium 4MP Mini PTZ Camera with 4X Zoom IP-5PT4IE3N8-4X",
+"c": 50999,
+"u": "ens-titanium-4mp-mini-ptz-camera-with-4x-zoom-ip-5pt4ie3n8-4x"
+},
+"IP-5PT4ISN27-25X": {
+"t": "ENS Titanium 4MP PTZ Camera with 25X Zoom IP-5PT4ISN27-25X",
+"c": 101999,
+"u": "ens-titanium-4mp-ptz-camera-with-25x-zoom-ip-5pt4isn27-25x"
+},
+"IP-5PT8ISN27-25X-2": {
+"t": "ENS Titanium 4K 8MP PTZ Camera with 25X Zoom IP-5PT8ISN27-25X-2",
+"c": 123999,
+"u": "ens-titanium-4k-8mp-ptz-camera-with-25x-zoom-ip-5pt8isn27-25x-2"
+},
+"IP-5PT4IE3-40X-2": {
+"t": "ENS Titanium 4MP PTZ Camera with 40X Zoom IP-5PT4IE3-40X-2",
+"c": 150999,
+"u": "ens-titanium-4mp-ptz-camera-with-40x-zoom-ip-5pt4ie3-40x-2"
+},
+"IP-5FS6006N-A": {
+"t": "ENS Titanium 6MP Fisheye Camera IP-5FS6006N-A",
+"c": 52799,
+"u": "ens-titanium-6mp-fisheye-camera-ip-5fs6006n-a"
+},
+"IP-5FSA006N": {
+"t": "ENS Titanium 12MP Fisheye Camera IP-5FSA006N",
+"c": 99999,
+"u": "ens-titanium-12mp-fisheye-camera-ip-5fsa006n"
+},
+"IP-5IR4A3H4-MZ-LR": {
+"t": "ENS Titanium 4MP License Plate Reader Camera IP-5IR4A3H4-MZ-LR",
+"c": 106999,
+"u": "ens-titanium-4mp-license-plate-reader-camera-ip-5ir4a3h4-mz-lr"
+},
+"IP-5IRD5E15-3-VT2": {
+"t": "ENS Titanium Thermal Turret Camera with Fire Detection IP-5IRD5E15-3-VT2",
+"c": 114999,
+"u": "ens-titanium-thermal-turret-camera-with-fire-detection-ip-5ird5e15-3-vt2"
+},
+"IP-5MS4E3B4-28": {
+"t": "ENS Titanium 4MP Dual Lens Camera IP-5MS4E3B4-28",
+"c": 55199,
+"u": "ens-titanium-4mp-dual-lens-camera-ip-5ms4e3b4-28"
+},
+"IP-5IRPC4A30": {
+"t": "ENS Titanium 4MP People Counting Camera IP-5IRPC4A30",
+"c": 123999,
+"u": "ens-titanium-4mp-people-counting-camera-ip-5irpc4a30"
+},
+"ED-DB2-IC-W": {
+"t": "ENS Titanium 2MP Video Doorbell Pro (PoE / 12V) ED-DB2-IC-W",
+"c": 28599,
+"u": "ens-titanium-2mp-video-doorbell-pro-poe-12v-ed-db2-ic-w"
+},
+"ED-DB3-IC-W": {
+"t": "ENS Titanium 4MP Video Doorbell Pro (16-24V) ED-DB3-IC-W",
+"c": 28599,
+"u": "ens-titanium-4mp-video-doorbell-pro-16-24v-ed-db3-ic-w"
+},
+"ED-DB2-CHIME": {
+"t": "ENS Titanium Chime for Doorbell Pro ED-DB2-CHIME",
+"c": 5599,
+"u": "ens-titanium-chime-for-doorbell-pro-ed-db2-chime"
+},
+"IP-CM60CV-28": {
+"t": "ENS Titanium 6MP Corner Mount Camera IP-CM60CV-28",
+"c": 16599,
+"u": "ens-titanium-6mp-corner-mount-camera-ip-cm60cv-28"
+},
+"IP-5HI60HV-37": {
+"t": "ENS Titanium 6MP Covert Motion Sensor Housing Camera IP-5HI60HV-37",
+"c": 10799,
+"u": "ens-titanium-6mp-covert-motion-sensor-housing-camera-ip-5hi60hv-37"
+},
+"ED9516H5NV-16P-ANB": {
+"t": "ENS Titanium 16-Channel PoE NVR ED9516H5NV-16P-ANB",
+"c": 71199,
+"u": "ens-titanium-16-channel-poe-nvr-ed9516h5nv-16p-anb"
+},
+"ED9616H5NV-16P-AN": {
+"t": "ENS Titanium 16-Channel PoE NVR ED9616H5NV-16P-AN",
+"c": 85999,
+"u": "ens-titanium-16-channel-poe-nvr-ed9616h5nv-16p-an"
+},
+"ED9532H5NV-AN": {
+"t": "ENS Titanium 32-Channel NVR ED9532H5NV-AN",
+"c": 59999,
+"u": "ens-titanium-32-channel-nvr-ed9532h5nv-an"
+},
+"ED9732H5NV-AN": {
+"t": "ENS Titanium 32-Channel NVR ED9732H5NV-AN",
+"c": 100999,
+"u": "ens-titanium-32-channel-nvr-ed9732h5nv-an"
+},
+"ED9632H5NV-16P-AN": {
+"t": "ENS Titanium 32-Channel PoE NVR ED9632H5NV-16P-AN",
+"c": 100999,
+"u": "ens-titanium-32-channel-poe-nvr-ed9632h5nv-16p-an"
+},
+"ED9732H5NV-16P-AN": {
+"t": "ENS Titanium 32-Channel PoE NVR ED9732H5NV-16P-AN",
+"c": 125999,
+"u": "ens-titanium-32-channel-poe-nvr-ed9732h5nv-16p-an"
+},
+"ED9764H5NV-A3H": {
+"t": "ENS Titanium 64-Channel NVR ED9764H5NV-A3H",
+"c": 149999,
+"u": "ens-titanium-64-channel-nvr-ed9764h5nv-a3h"
+},
+"ED98128H5NV-A3H": {
+"t": "ENS Titanium 128-Channel NVR ED98128H5NV-A3H",
+"c": 419999,
+"u": "ens-titanium-128-channel-nvr-ed98128h5nv-a3h"
+},
+"ED98256H5NV-A3H": {
+"t": "ENS Titanium 256-Channel NVR ED98256H5NV-A3H",
+"c": 461999,
+"u": "ens-titanium-256-channel-nvr-ed98256h5nv-a3h"
+}
+}
