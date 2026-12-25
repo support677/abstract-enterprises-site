@@ -1,20 +1,20 @@
-# Blueprint audit (2026-12-25 02:02 UTC)
+# Blueprint audit (2026-12-25 04:55 UTC)
 
-Checked so far: 3,412 of 3,426 service pages (sweep position 2,420).
-Pass the full blueprint check: 355. Fail: 3,057.
-Sent back to the factory for a rebuild this run: 5 (poe-camera-installation-brooklyn, poe-camera-installation-hudson-valley, poe-camera-installation-long-island, poe-camera-installation-nyc, poe-camera-installation-queens)
+Checked so far: 3,412 of 3,429 service pages (sweep position 2,720).
+Pass the full blueprint check: 365. Fail: 3,047.
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
-- 2,880 pages: missing <meta> twitter:image
-- 2,878 pages: no visible X date
-- 2,812 pages: missing <meta> twitter:description
-- 2,812 pages: missing <meta> twitter:title
-- 2,796 pages: missing <meta> twitter:card
+- 2,873 pages: missing <meta> twitter:image
+- 2,871 pages: no visible X date
+- 2,805 pages: missing <meta> twitter:description
+- 2,805 pages: missing <meta> twitter:title
+- 2,789 pages: missing <meta> twitter:card
 - 2,508 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
 - 2,502 pages: schema AggregateRating is not ratingValue N / reviewCount N
 - 2,492 pages: rating N / N not shown in visible text
-- 1,931 pages: missing <meta> og:description
+- 1,924 pages: missing <meta> og:description
 - 1,821 pages: rendered word count N (required N-N)
 - 1,811 pages: N figure images (exactly N required)
 - 1,779 pages: no dateModified in schema
@@ -24,9 +24,9 @@ Sent back to the factory for a rebuild this run: 5 (poe-camera-installation-broo
 - 1,529 pages: no HowTo schema
 - 1,468 pages: N /api/contact forms (hero + detail required)
 - 1,464 pages: no BreadcrumbList schema
-- 1,416 pages: Service schema: no offers (Offer with the area's starting price)
+- 1,409 pages: Service schema: no offers (Offer with the area's starting price)
 - 1,347 pages: meta description is N chars (required N-N)
-- 1,323 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
+- 1,316 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
 - 979 pages: missing <meta> og:url
 - 973 pages: missing <meta> og:title
 - 734 pages: no LocalBusiness schema
