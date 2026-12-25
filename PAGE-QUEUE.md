@@ -20,7 +20,7 @@ LIVE | poe-camera-installation-dutchess-county | PoE Camera Installation | Dutch
 LIVE | poe-camera-installation-ulster-county | PoE Camera Installation | Ulster | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-BUILDING 2026-12-24T20:00Z factory | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+TODO | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | video-surveillance-installation-manhattan | Video Surveillance Installation | Manhattan | up /video-surveillance-installation-nyc | (929) 560-0737 | GBP Bronx
 TODO | video-surveillance-installation-brooklyn | Video Surveillance Installation | Brooklyn | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | video-surveillance-installation-queens | Video Surveillance Installation | Queens | up /video-surveillance-installation-nyc | (347) 434-6392 | GBP Bronx
@@ -726,7 +726,7 @@ LIVE | door-buzzer-repair-canarsie-brooklyn-ny | Door Buzzer Repair | Canarsie, 
 LIVE | door-buzzer-repair-city-line-brooklyn-ny | Door Buzzer Repair | City Line, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-clinton-hill-brooklyn-ny | Door Buzzer Repair | Clinton Hill, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-columbia-street-waterfront-brooklyn-ny | Door Buzzer Repair | Columbia Street Waterfront, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-24T20:00Z factory REBUILD | door-buzzer-repair-crown-heights-brooklyn-ny | Door Buzzer Repair | Crown Heights, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+LIVE | door-buzzer-repair-crown-heights-brooklyn-ny | Door Buzzer Repair | Crown Heights, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-24T20:00Z factory REBUILD | door-buzzer-repair-ditmas-park-brooklyn-ny | Door Buzzer Repair | Ditmas Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-24T20:00Z factory REBUILD | door-buzzer-repair-downtown-brooklyn-ny | Door Buzzer Repair | Downtown Brooklyn, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-24T20:00Z factory REBUILD | door-buzzer-repair-dumbo-brooklyn-ny | Door Buzzer Repair | DUMBO, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
