@@ -1,0 +1,9 @@
+{"slides":[
+ {"type":"cover","kicker":"MAG LOCK · UNIVERSITY HEIGHTS, BRONX","title":"1 door. Guess what a mag lock costs","photo":"social/video-scripts/2026-12-25-ml-stills/header.jpg"},
+ {"type":"photo","photo":"social/video-scripts/2026-12-25-ml-stills/vestibule.jpg","label":"Push to exit, always on the inside"},
+ {"type":"guess","title":"Guess the price","body":"Mag lock sized to the door, keypad outside, exit button inside, power supply, all wiring and mounting hardware, installed and tested.","photo":"social/video-scripts/2026-12-25-ml-stills/wiring.jpg"},
+ {"type":"reveal","title":"$1,440","body":"Our Bronx starting price for one single door, everything in that list included."},
+ {"type":"point","n":1,"title":"Why it costs that: the release side","body":"The exit button cuts power to the magnet directly. Lose power and the door opens. That wiring is where cheap installs cut corners."},
+ {"type":"point","n":2,"title":"What is not in it","body":"Anything the door itself needs, like a new closer. If your door needs work, the written quote says so before any work."},
+ {"type":"cta","title":"Save this for later","body":"Text a photo of your door for a free quote."}],
+ "show_phone":true}
