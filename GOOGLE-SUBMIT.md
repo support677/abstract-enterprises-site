@@ -4416,3 +4416,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-25 | https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-queens | QUEUED
 2026-12-25 | https://www.abstractenterprisessecuritysystems.com/annke-camera-installation-brooklyn | QUEUED
 2026-12-25 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-new-york | QUEUED
+2026-12-25 | https://www.abstractenterprisessecuritysystems.com/first-alert-camera-installation-brooklyn | QUEUED
