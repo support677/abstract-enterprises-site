@@ -2295,7 +2295,7 @@ TODO | amcrest-camera-installation-putnam-county | Amcrest Camera Installation |
 TODO | amcrest-camera-installation-dutchess-county | Amcrest Camera Installation | Dutchess | up /amcrest-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | amcrest-camera-installation-ulster-county | Amcrest Camera Installation | Ulster | up /amcrest-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | night-owl-camera-installation-manhattan | Night Owl Camera Installation | Manhattan | up /night-owl-camera-installation-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-25T02:12Z factory | night-owl-camera-installation-brooklyn | Night Owl Camera Installation | Brooklyn | up /night-owl-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | night-owl-camera-installation-brooklyn | Night Owl Camera Installation | Brooklyn | up /night-owl-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | night-owl-camera-installation-queens | Night Owl Camera Installation | Queens | up /night-owl-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 TODO | night-owl-camera-installation-bronx | Night Owl Camera Installation | Bronx | up /night-owl-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | night-owl-camera-installation-staten-island | Night Owl Camera Installation | Staten Island | up /night-owl-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
