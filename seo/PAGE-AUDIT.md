@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-24 22:28 UTC)
+# Blueprint audit (2026-12-25 02:02 UTC)
 
-Checked so far: 3,396 of 3,423 service pages (sweep position 2,120).
-Pass the full blueprint check: 344. Fail: 3,052.
-Sent back to the factory for a rebuild this run: 0
+Checked so far: 3,412 of 3,426 service pages (sweep position 2,420).
+Pass the full blueprint check: 355. Fail: 3,057.
+Sent back to the factory for a rebuild this run: 5 (poe-camera-installation-brooklyn, poe-camera-installation-hudson-valley, poe-camera-installation-long-island, poe-camera-installation-nyc, poe-camera-installation-queens)
 
 ## Most common failures
 
