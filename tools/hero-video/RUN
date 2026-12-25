@@ -1,5 +1,5 @@
-# brand pages: videos show the real products 2026-12-25
+# neighborhood camera pages: technicians installing cameras instead of wiring 2026-12-25
 shards=4
 limit=0
-only=@redo-brand-products.txt
+only=@redo-neighborhood-cameras.txt
 force=0

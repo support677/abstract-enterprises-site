@@ -535,6 +535,8 @@ def scene(sc, lf, n, p, seed):
         stack(cv, sc["words"], lf, [WHITE, WHITE, SKY], size=150)
     elif k == "proof":
         imgs = p["images"][:5] if sc.get("products") else p["images"][1:4] or p["images"][:1]
+        if any("-technician-" in x for x in p["images"]):    # "real jobs" is only said over photos of real jobs
+            imgs = [x for x in p["images"] if "-job-photo-" in x] or imgs
         if imgs:
             seg = n / len(imgs); i = min(len(imgs) - 1, int(lf / seg))
             cv = kenburns(imgs[i], (lf - i * seg) / seg, 0.25)
