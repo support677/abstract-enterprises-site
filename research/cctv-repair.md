@@ -591,3 +591,88 @@ Sources:
 - https://pietstechsolutions.com/
 - https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-hudson-valley
 - https://www.abstractenterprisessecuritysystems.com/ubiquiti-camera-installation-hudson-valley
+
+## Ulster, Ulster — /cctv-repair-ulster-county (factory research, 2026-12-24)
+
+- A local Ulster County provider advertises CCTV repair, including DVR/NVR troubleshooting, camera replacement, analog-to-digital upgrades, and wiring repair. The page describes service across the Hudson Valley; it does not establish a specific Ulster neighborhood or block served. — https://abstractcameranewyork.net/cctv-camera-installation-hudson-valley
+- A provider based in Ulster County says it repairs and installs surveillance systems for residential, commercial, and industrial settings, including analog and IP video. — https://arc-tech.biz/
+- A regional repair page lists homes, estates with outbuildings, farms and kennels, storefronts, offices, schools, and houses of worship as settings it serves. This is provider-described regional context, not verified building data specific to the Town of Ulster. — https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley
+- A regional service page describes repair tasks including recovering blurred or dropped cameras, replacing failed drives, restoring remote access, re-aiming cameras, and repairing wiring. — https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-ulster-county
+- **Local building types, entry/wiring/AV conditions, named businesses or blocks, HPD violations, 311 complaints, DOB permits, LPC rules, local news, and relevant Reddit threads:** EMPTY. The available search results did not verify these for Ulster.
+- **Google PAA/PASF, AnswerThePublic, Bing and DuckDuckGo question results, Quora, Yelp, and other social-platform questions:** EMPTY. The available search results did not provide verifiable results from those features or sources.
+- **Google AI Overview for “cctv repair Ulster” and “cctv repair cost Ulster”:** EMPTY. No AI Overview text or cited sources were available in the search results.
+
+### Questions people ask — CCTV Repair in Ulster
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — CCTV Repair in Ulster
+
+- EMPTY
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-hudson-valley
+- https://www.pagetvusa.com/index.html
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-ulster-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-prices-ulster-county
+- https://abstractcameranewyork.net/cctv-camera-installation-hudson-valley
+- https://arc-tech.biz/
+- https://www.pagetvcctv.com/dvr-nvr-service
+- https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-ulster
+- https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-long-island
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-hudson-valley
+
+## Sullivan, Sullivan County — /cctv-repair-sullivan-county (factory research, 2026-12-24)
+
+- A Sullivan County security provider advertises property-management security and service calls/repairs; its page lists crews dispatched from Brooklyn and the Bronx. This supports the existence of a provider claiming county coverage, but does not establish a Sullivan County office or independently verify response times — https://www.abstractenterprisessecuritysystems.com/property-management-security-sullivan-county
+- A regional security company says it serves Sullivan County, including Monticello, Liberty, and the western Catskills, and offers camera-system service for businesses — https://www.phantomsecurityandfire.com/commercial/service-area
+- A Hudson Valley security provider lists Sullivan County among its service areas and describes camera systems for offices, warehouses, retail, schools, medical suites, houses of worship, and multi-tenant buildings. These are provider-listed customer types, not verified local building counts — https://nassecurity.com/security/surveillance-camera-system/
+- Sullivan County states that electrical work, including installation, repair, and improvement of electrical wiring, must be performed by a licensed Sullivan County electrician. Confirm whether a particular CCTV repair involves regulated electrical work; the county page does not specifically classify every low-voltage camera task — https://www.sullivanny.gov/Departments/electricallicensingboard
+- Fallsburg’s code-enforcement page lists building and electrical permit applications. The search result does not establish whether a specific CCTV repair requires a permit — https://www.fallsburgny.gov/187/Code-Enforcement-Applications
+- A regional repair page describes common repair categories as outdoor camera damage, recorder failures, and wiring issues, but it does not provide Sullivan-specific incident data — https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- A Hudson Valley provider describes troubleshooting DVR/NVR equipment, camera replacement, analog-to-digital upgrades, wiring repair, and maintenance; its listed service counties do not include Sullivan — https://abstractcameranewyork.net/cctv-camera-installation-hudson-valley
+- A directory lists security-equipment providers serving “Sullivan,” but the result does not establish that they perform CCTV repairs locally — https://www.yellowpages.com/sullivan-ny/security-equipment-systems-consultants
+- EMPTY — Sullivan-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit threads, business/block-level CCTV repair evidence, and Yelp complaints or praise were not established by the available search results.
+- EMPTY — Google PAA/PASF, AnswerThePublic-style results, Bing and DuckDuckGo question results, Quora questions, and Google AI Overview claims were not captured in the available search results.
+
+### Questions people ask — CCTV Repair in Sullivan
+
+EMPTY — No actual PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured. I can’t supply real questions or source URLs without those results.
+
+### AI Overview — CCTV Repair in Sullivan
+
+EMPTY — No Google AI Overview result or cited source was captured for “cctv repair Sullivan” or “cctv repair cost Sullivan County.”
+
+Sources:
+- https://www.pagetvcctv.com/dvr-nvr-service
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-sullivan-county
+- https://www.pagetvusa.com/index.html
+- https://beaconprotection.com/county/sullivan-new-york/
+- https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-hudson-valley
+- https://www.callthecameraguy.com/
+- https://www.abstractenterprisessecuritysystems.com/property-management-security-hudson-valley
+- https://www.phantomsecurityandfire.com/commercial/service-area
+- https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-sullivan-county
+- https://nassecurity.com/security/surveillance-camera-system/
+- https://www.fallsburgny.gov/187/Code-Enforcement-Applications
+- https://www.abstractenterprisessecuritysystems.com/security-camera-repair-hudson-valley
+- https://www.yellowpages.com/sullivan-ny/security-equipment-systems-consultants
+- https://www.sullivanny.gov/Departments/electricallicensingboard
+- https://abstractcameranewyork.net/cctv-camera-installation-hudson-valley
