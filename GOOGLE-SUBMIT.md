@@ -4413,3 +4413,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-25 | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-installation-brooklyn | QUEUED
 2026-12-25 | https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-hudson-valley | QUEUED
 2026-12-25 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-westchester-county-new-york | QUEUED
+2026-12-25 | https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-queens | QUEUED

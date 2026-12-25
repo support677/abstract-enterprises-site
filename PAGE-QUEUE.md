@@ -7,7 +7,7 @@ LIVE | poe-camera-installation-long-island | PoE Camera Installation | Long Isla
 LIVE | poe-camera-installation-hudson-valley | PoE Camera Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | poe-camera-installation-manhattan | PoE Camera Installation | Manhattan | up /poe-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 LIVE | poe-camera-installation-brooklyn | PoE Camera Installation | Brooklyn | up /poe-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-25T05:02Z factory REBUILD | poe-camera-installation-queens | PoE Camera Installation | Queens | up /poe-camera-installation-nyc | (347) 434-6392 | GBP Bronx
+LIVE | poe-camera-installation-queens | PoE Camera Installation | Queens | up /poe-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 LIVE | poe-camera-installation-bronx | PoE Camera Installation | Bronx | up /poe-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 LIVE | poe-camera-installation-staten-island | PoE Camera Installation | Staten Island | up /poe-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | poe-camera-installation-nassau-county | PoE Camera Installation | Nassau | up /poe-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
@@ -18,7 +18,7 @@ LIVE | poe-camera-installation-orange-county | PoE Camera Installation | Orange 
 LIVE | poe-camera-installation-putnam-county | PoE Camera Installation | Putnam | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | poe-camera-installation-dutchess-county | PoE Camera Installation | Dutchess | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | poe-camera-installation-ulster-county | PoE Camera Installation | Ulster | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-25T05:02Z factory | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-25T05:02Z factory | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-25T05:02Z factory | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | video-surveillance-installation-manhattan | Video Surveillance Installation | Manhattan | up /video-surveillance-installation-nyc | (929) 560-0737 | GBP Bronx
