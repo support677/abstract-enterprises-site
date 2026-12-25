@@ -46,19 +46,21 @@
  {
   "query": "Can I use a regular Ethernet cable for PoE?",
   "slug": "can-i-use-a-regular-ethernet-cable-for-poe",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-24",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-nyc",
+  "built": "2026-12-24"
  },
  {
   "query": "Which brand of house alarm system is best for my home?",
   "slug": "which-brand-of-house-alarm-system-is-best-for-my-home",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-24",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc",
+  "built": "2026-12-24"
  }
 ]
