@@ -520,3 +520,6 @@ UTC time | cost | summary
 2026-12-24T20:43Z | $0.81 | (factory) audit 300 pages (344/3396 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); FAIL sentence repeated from poe-camera-installation-nyc: '#12000287431 Commercial Fire Alarm · NFPA 72 · FDNY Filing Coordination · Brooklyn, NY Cal'; FAIL file size 250,131 B is within 2 KB o
 2026-12-24T22:29Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-24T23:13Z | $0.53 | (factory) audit 300 pages (344/3396 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.09 so far); FAIL sentence repeated from poe-camera-installation-nyc: '#12000287431 Commercial Fire Alarm · NFPA 72 · FDNY Filing Coordination · Brooklyn, NY Cal'; FAIL file size 242,516 B is within 2 KB o
+2026-12-25T02:06Z | $0.09 | (factory) gsc questions: 2 built
+2026-12-25T02:12Z | $0.09 | (factory) how-to guides: 2 built
+2026-12-25T02:53Z | $0.63 | (factory) audit 300 pages (355/3412 pass so far), 5 queued for rebuild; bing sitemap 200; Perplexity research: 3 passes ($0.05 so far); tp-link-tapo-camera-installation-brooklyn $0.06; poe-camera-installation-brooklyn $0.05; FAIL sentence repeated from poe-camera-installation-nyc: '#12000287431 Commercial Fir

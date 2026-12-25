@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-24 23:13 UTC)
+# Waiting on Anwar (2026-12-25 02:53 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -21,38 +21,21 @@ zosi-camera-installation | keyword list + photos | 16
 wyze-camera-installation | keyword list + photos | 16
 turing-camera-installation | keyword list + photos | 16
 tp-link-vigi-camera-installation | keyword list + photos | 16
-tp-link-tapo-camera-installation | keyword list | 16
 swann-camera-installation | keyword list + photos | 16
 speco-camera-installation | keyword list + photos | 16
 security-cameras | photos | 16
-ring-camera-installation | keyword list | 16
-reolink-camera-installation | keyword list | 16
 q-see-camera-installation | keyword list + photos | 16
-night-owl-camera-installation | keyword list | 16
-luminys-camera-installation | keyword list | 16
 lilin-camera-installation | keyword list + photos | 16
 invid-tech-camera-installation | keyword list + photos | 16
 honeywell-camera-installation | keyword list + photos | 16
 home-security-system-installation | photos | 16
-hanwha-camera-installation | keyword list | 16
 gw-security-camera-installation | keyword list + photos | 16
-google-nest-camera-installation | keyword list | 16
-geovision-camera-installation | keyword list | 16
-first-alert-camera-installation | keyword list | 16
 eyemax-camera-installation | keyword list + photos | 16
-eufy-camera-installation | keyword list | 16
 ens-security-camera-installation | keyword list + photos | 16
 digital-watchdog-camera-installation | keyword list + photos | 16
 d-link-camera-installation | keyword list + photos | 16
-capture-camera-installation | keyword list | 16
 burglar-alarm-installation | photos | 16
-blink-camera-installation | keyword list | 16
 axis-camera-installation | keyword list + photos | 16
-avycon-camera-installation | keyword list | 16
-arlo-camera-installation | keyword list | 16
-annke-camera-installation | keyword list | 16
-amcrest-camera-installation | keyword list | 16
-alarm-com-camera-installation | keyword list | 16
 home-automation-installation | keyword list + photos | 5
 intercom-repair | keyword list | 2
 commercial-security-camera-installation | keyword list | 1
