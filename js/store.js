@@ -53,5 +53,20 @@ document.querySelectorAll('.st-install').forEach(function(bx){var svc=bx.dataset
 document.querySelectorAll('.st-chip').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.st-chip').forEach(function(o){o.classList.remove('on')});b.classList.add('on');var f=b.dataset.f;document.querySelectorAll('.st-grid .st-card').forEach(function(c){c.style.display=(f=='all'||c.dataset.brand==f)?'':'none'})})});
 document.querySelectorAll('.st-menubtn').forEach(function(b){var m=b.nextElementSibling;b.addEventListener('click',function(e){e.stopPropagation();var on=m.classList.toggle('on');b.setAttribute('aria-expanded',on)})});
 document.addEventListener('click',function(e){if(!e.target.closest('.st-menuwrap'))document.querySelectorAll('.st-menu.on').forEach(function(m){m.classList.remove('on')})});
+/* priced cart + checkout (only on pages that have #st-checkout) */
+var co=document.getElementById('st-checkout');
+if(co){var PR=null;
+ function money(c){return '$'+(c/100).toLocaleString('en-US',{minimumFractionDigits:2})}
+ function drawCo(){var l=getList();if(!PR||!l.length){co.innerHTML='';return}
+  var no=l.filter(function(x){return !PR[x.sku]}),sum=l.reduce(function(a,x){return a+(PR[x.sku]?PR[x.sku].c*x.qty:0)},0);
+  if(no.length){co.innerHTML='<p class="st-co-n">'+(sum?'Priced items: <b>'+money(sum)+'</b>. ':'')+no.map(function(x){return esc(x.sku)}).join(', ')+' still need a price. Send your list below, or remove them to check out now.</p>';return}
+  var z=(document.getElementById('st-co-zip')||{}).value||'';
+  co.innerHTML='<div class="st-co"><div class="st-co-t"><span>Subtotal</span><b>'+money(sum)+'</b></div><p class="st-co-n">Tax and delivery are added on the next page.</p><label for="st-co-zip">Delivery ZIP code</label><input id="st-co-zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" value="'+esc(z)+'"/><button class="st-btn r" id="st-co-go" type="button">Check out →</button><p id="st-co-e" role="alert" class="st-co-e"></p></div>'}
+ fetch('/equipment/prices.json').then(function(r){return r.json()}).then(function(j){PR=j;drawCo()}).catch(function(){});
+ var r0=render;render=function(){r0();drawCo()};
+ co.addEventListener('click',function(e){var b=e.target.closest('#st-co-go');if(!b)return;var er=document.getElementById('st-co-e');er.textContent='';b.disabled=true;b.textContent='Opening checkout...';
+  function bad(m){b.disabled=false;b.textContent='Check out →';er.textContent=m}
+  fetch('/api/store-checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({zip:document.getElementById('st-co-zip').value,items:getList().map(function(x){return{sku:x.sku,qty:x.qty}})})}).then(function(r){return r.json()}).then(function(j){if(j.url&&/^https:\/\/checkout\.stripe\.com\//.test(j.url))location.href=j.url;else bad(j.error||'Please call or text (347) 934-8335.')}).catch(function(){bad('Connection error. Please call or text (347) 934-8335.')})});
+}
 render();
 })();
