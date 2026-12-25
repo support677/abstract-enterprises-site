@@ -66,16 +66,17 @@
  {
   "query": "What is the best anti-theft alarm system for a home door?",
   "slug": "what-is-the-best-anti-theft-alarm-system-for-a-home-door",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-25",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc",
+  "built": "2026-12-25"
  },
  {
   "query": "Can I point my security camera at my neighbors?",
   "slug": "can-i-point-my-security-camera-at-my-neighbors",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-25",
   "source": "ai-search",
   "also": [
@@ -88,7 +89,8 @@
    "Are your neighbours allowed to use surveillance cameras?",
    "Can my neighbor put a doorbell camera facing my backyard?"
   ],
-  "page": "https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/doorbell-camera-installation-nyc",
+  "built": "2026-12-25"
  },
  {
   "query": "Can I install CCTV myself?",
