@@ -523,3 +523,6 @@ UTC time | cost | summary
 2026-12-25T02:06Z | $0.09 | (factory) gsc questions: 2 built
 2026-12-25T02:12Z | $0.09 | (factory) how-to guides: 2 built
 2026-12-25T02:53Z | $0.63 | (factory) audit 300 pages (355/3412 pass so far), 5 queued for rebuild; bing sitemap 200; Perplexity research: 3 passes ($0.05 so far); tp-link-tapo-camera-installation-brooklyn $0.06; poe-camera-installation-brooklyn $0.05; FAIL sentence repeated from poe-camera-installation-nyc: '#12000287431 Commercial Fir
+2026-12-25T04:59Z | $0.07 | (factory) gsc questions: 2 built
+2026-12-25T05:02Z | $0.07 | (factory) how-to guides: 1 built
+2026-12-25T05:30Z | $0.69 | (factory) audit 300 pages (365/3412 pass so far), 0 queued for rebuild; Perplexity research: 5 passes ($0.09 so far); FAIL answer-first: first sentence under the H1 doesn't name the service ('alarm com camera installation'): 'Alarm.com camera installation in Brooklyn starts at $294 and covers video doorbells,
