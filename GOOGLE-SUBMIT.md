@@ -4405,3 +4405,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-putnam-county | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-ulster-county | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-sullivan-county | QUEUED
+2026-12-25 | https://www.abstractenterprisessecuritysystems.com/tp-link-tapo-camera-installation-brooklyn | QUEUED
