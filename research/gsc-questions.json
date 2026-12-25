@@ -130,7 +130,7 @@
  {
   "query": "What are 10 disadvantages of using CCTV?",
   "slug": "what-are-10-disadvantages-of-using-cctv",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-25",
   "source": "ai-search",
   "also": [
@@ -140,18 +140,20 @@
    "What are the downsides of security cameras?",
    "What is the common problem of a CCTV camera?"
   ],
-  "page": "https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-nyc",
+  "built": "2026-12-25"
  },
  {
   "query": "What are the best home security systems in 2026?",
   "slug": "what-are-the-best-home-security-systems-in-2026",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-25",
   "source": "ai-search",
   "also": [
    "What are the best commercial security systems?",
    "What is the best home security system in 2026?"
   ],
-  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc",
+  "built": "2026-12-25"
  }
 ]

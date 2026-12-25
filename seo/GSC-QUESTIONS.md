@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-25: 2 built, $0.07
+Last run 2026-12-25: 2 built, $0.05
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -18,5 +18,5 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | Can I point my security camera at my neighbors? |  |  |  | built |
 | Can I install CCTV myself? |  |  |  | built |
 | Which CCTV brand is best for home? |  |  |  | built |
-| What are 10 disadvantages of using CCTV? |  |  |  | todo |
-| What are the best home security systems in 2026? |  |  |  | todo |
+| What are 10 disadvantages of using CCTV? |  |  |  | built |
+| What are the best home security systems in 2026? |  |  |  | built |
