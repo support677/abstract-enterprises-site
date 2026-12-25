@@ -78,7 +78,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 1820
+"cursor": 2120
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-24",
@@ -109070,7 +109070,7 @@
 ]
 },
 "intercom-installation-pelham-gardens-bronx-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -109096,11 +109096,11 @@
 ]
 },
 "intercom-installation-pelham-parkway-bronx-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 1035,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
-"meta description is 121 chars (required 150-160)",
+"meta description is 135 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
@@ -109312,13 +109312,13 @@
 ]
 },
 "intercom-installation-port-morris-bronx-ny": {
-"checked": "2026-12-23",
-"fails": 1035,
+"checked": "2026-12-24",
+"fails": 1034,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
-"meta description is 143 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
-"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
+"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
+"hf: landing_page is None (required 'intercom-installation-port-morris-bronx-ny', extensionless)"
 ],
 "kinds": [
 "JSON-LD block N contains an HTML entity (Unicode only)",
@@ -109400,7 +109400,6 @@
 "live sibling intercom-installation-suffolk-county-new-york doesn't link back to /intercom-installati",
 "live sibling intercom-installation-ulster-county-ny doesn't link back to /intercom-installation-port",
 "live sibling intercom-installation-westchester-county-ny doesn't link back to /intercom-installation",
-"meta description is N chars (required N-N)",
 "missing <meta> og:description",
 "missing <meta> og:image",
 "missing <meta> og:title",
@@ -109528,7 +109527,7 @@
 ]
 },
 "intercom-installation-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -109553,7 +109552,7 @@
 ]
 },
 "intercom-installation-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Prospect Lefferts Gardens, Brooklyn usually means one of two jobs: a new lobby system'",
@@ -109576,7 +109575,7 @@
 ]
 },
 "intercom-installation-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Prospect Park South, Brooklyn means two very different jobs that sit a few hundred fe'",
@@ -109598,7 +109597,7 @@
 ]
 },
 "intercom-installation-putnam-county-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 392,
 "first": [
 "rendered word count 3,460 (required 12,000-25,000)",
@@ -109758,10 +109757,10 @@
 ]
 },
 "intercom-installation-queens-new-york": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 1066,
 "first": [
-"rendered word count 3,848 (required 12,000-25,000)",
+"rendered word count 3,847 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for queens"
@@ -109918,10 +109917,10 @@
 ]
 },
 "intercom-installation-queens-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 1071,
 "first": [
-"rendered word count 4,392 (required 12,000-25,000)",
+"rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for queens"
@@ -110083,7 +110082,7 @@
 ]
 },
 "intercom-installation-remsen-village-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -110108,10 +110107,10 @@
 ]
 },
 "intercom-installation-ridgewood-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 246,
 "first": [
-"rendered word count 5,826 (required 12,000-25,000)",
+"rendered word count 6,121 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'intercom-installation-ridgewood-brooklyn-ny', extensionless)"
@@ -110293,13 +110292,13 @@
 ]
 },
 "intercom-installation-riverdale-bronx-ny": {
-"checked": "2026-12-23",
-"fails": 1034,
+"checked": "2026-12-24",
+"fails": 1035,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
+"meta description is 171 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
-"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
-"hf: landing_page is None (required 'intercom-installation-riverdale-bronx-ny', extensionless)"
+"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
 "kinds": [
 "JSON-LD block N contains an HTML entity (Unicode only)",
@@ -110381,6 +110380,7 @@
 "live sibling intercom-installation-suffolk-county-new-york doesn't link back to /intercom-installati",
 "live sibling intercom-installation-ulster-county-ny doesn't link back to /intercom-installation-rive",
 "live sibling intercom-installation-westchester-county-ny doesn't link back to /intercom-installation",
+"meta description is N chars (required N-N)",
 "missing <meta> og:description",
 "missing <meta> og:image",
 "missing <meta> og:title",
@@ -110508,7 +110508,7 @@
 ]
 },
 "intercom-installation-rockland-county-new-york": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 416,
 "first": [
 "rendered word count 3,172 (required 12,000-25,000)",
@@ -110671,7 +110671,7 @@
 ]
 },
 "intercom-installation-rockland-county-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 393,
 "first": [
 "rendered word count 3,463 (required 12,000-25,000)",
@@ -110832,11 +110832,11 @@
 ]
 },
 "intercom-installation-schuylerville-bronx-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 1035,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
-"meta description is 120 chars (required 150-160)",
+"meta description is 134 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
@@ -111048,7 +111048,7 @@
 ]
 },
 "intercom-installation-sea-gate-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Sea Gate, Brooklyn starts from a fact most installers miss: by the time a visitor rea'",
@@ -111070,10 +111070,10 @@
 ]
 },
 "intercom-installation-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 246,
 "first": [
-"rendered word count 5,960 (required 12,000-25,000)",
+"rendered word count 6,255 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'intercom-installation-sheepshead-bay-brooklyn-ny', extensionless)"
@@ -111255,13 +111255,13 @@
 ]
 },
 "intercom-installation-silver-beach-bronx-ny": {
-"checked": "2026-12-23",
-"fails": 1035,
+"checked": "2026-12-24",
+"fails": 1034,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
-"meta description is 138 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
-"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
+"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
+"hf: landing_page is None (required 'intercom-installation-silver-beach-bronx-ny', extensionless)"
 ],
 "kinds": [
 "JSON-LD block N contains an HTML entity (Unicode only)",
@@ -111343,7 +111343,6 @@
 "live sibling intercom-installation-suffolk-county-new-york doesn't link back to /intercom-installati",
 "live sibling intercom-installation-ulster-county-ny doesn't link back to /intercom-installation-silv",
 "live sibling intercom-installation-westchester-county-ny doesn't link back to /intercom-installation",
-"meta description is N chars (required N-N)",
 "missing <meta> og:description",
 "missing <meta> og:image",
 "missing <meta> og:title",
@@ -111471,7 +111470,7 @@
 ]
 },
 "intercom-installation-soundview-bronx-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -111496,7 +111495,7 @@
 ]
 },
 "intercom-installation-south-slope-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in South Slope, Brooklyn means putting a reliable panel at the street door and a station'",
@@ -111518,7 +111517,7 @@
 ]
 },
 "intercom-installation-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -111546,10 +111545,10 @@
 ]
 },
 "intercom-installation-spring-creek-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 246,
 "first": [
-"rendered word count 5,941 (required 12,000-25,000)",
+"rendered word count 6,236 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'intercom-installation-spring-creek-brooklyn-ny', extensionless)"
@@ -111731,11 +111730,11 @@
 ]
 },
 "intercom-installation-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 1035,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
-"meta description is 121 chars (required 150-160)",
+"meta description is 135 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
@@ -111947,7 +111946,7 @@
 ]
 },
 "intercom-installation-starrett-city-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -111972,10 +111971,10 @@
 ]
 },
 "intercom-installation-staten-island-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 1062,
 "first": [
-"rendered word count 4,450 (required 12,000-25,000)",
+"rendered word count 4,453 (required 12,000-25,000)",
 "approved phone (347) 934-8335 for staten-island is not tel-linked",
 "phone (718) 957-1295 is tel-linked but not approved for staten-island (allowed: (347) 934-8335, (800) 486-0943)",
 "rating 4.7 / 201 not shown in visible text"
@@ -112130,7 +112129,7 @@
 ]
 },
 "intercom-installation-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Stuyvesant Heights, Brooklyn means fitting a modern entry system to houses and buildi'",
@@ -112153,10 +112152,10 @@
 ]
 },
 "intercom-installation-suffolk-county-new-york": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 416,
 "first": [
-"rendered word count 3,736 (required 12,000-25,000)",
+"rendered word count 3,733 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for suffolk-county (allowed: (631) 407-2884, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for suffolk-county",
 "visible phone (347) 934-8335 is not approved for suffolk-county"
@@ -112312,7 +112311,7 @@
 ]
 },
 "intercom-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -112337,7 +112336,7 @@
 ]
 },
 "intercom-installation-the-hub-bronx-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -112362,13 +112361,13 @@
 ]
 },
 "intercom-installation-throggs-neck-bronx-ny": {
-"checked": "2026-12-23",
-"fails": 1035,
+"checked": "2026-12-24",
+"fails": 1034,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
-"meta description is 138 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
-"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
+"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
+"hf: landing_page is None (required 'intercom-installation-throggs-neck-bronx-ny', extensionless)"
 ],
 "kinds": [
 "JSON-LD block N contains an HTML entity (Unicode only)",
@@ -112450,7 +112449,6 @@
 "live sibling intercom-installation-suffolk-county-new-york doesn't link back to /intercom-installati",
 "live sibling intercom-installation-ulster-county-ny doesn't link back to /intercom-installation-thro",
 "live sibling intercom-installation-westchester-county-ny doesn't link back to /intercom-installation",
-"meta description is N chars (required N-N)",
 "missing <meta> og:description",
 "missing <meta> og:image",
 "missing <meta> og:title",
@@ -112578,13 +112576,13 @@
 ]
 },
 "intercom-installation-tremont-bronx-ny": {
-"checked": "2026-12-23",
-"fails": 1034,
+"checked": "2026-12-24",
+"fails": 1035,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
+"meta description is 169 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
-"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
-"hf: landing_page is None (required 'intercom-installation-tremont-bronx-ny', extensionless)"
+"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
 "kinds": [
 "JSON-LD block N contains an HTML entity (Unicode only)",
@@ -112666,6 +112664,7 @@
 "live sibling intercom-installation-suffolk-county-new-york doesn't link back to /intercom-installati",
 "live sibling intercom-installation-ulster-county-ny doesn't link back to /intercom-installation-trem",
 "live sibling intercom-installation-westchester-county-ny doesn't link back to /intercom-installation",
+"meta description is N chars (required N-N)",
 "missing <meta> og:description",
 "missing <meta> og:image",
 "missing <meta> og:title",
@@ -112793,7 +112792,7 @@
 ]
 },
 "intercom-installation-ulster-county-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 393,
 "first": [
 "rendered word count 3,455 (required 12,000-25,000)",
@@ -112954,13 +112953,13 @@
 ]
 },
 "intercom-installation-unionport-bronx-ny": {
-"checked": "2026-12-23",
-"fails": 1034,
+"checked": "2026-12-24",
+"fails": 1035,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
+"meta description is 171 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
-"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
-"hf: landing_page is None (required 'intercom-installation-unionport-bronx-ny', extensionless)"
+"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
 "kinds": [
 "JSON-LD block N contains an HTML entity (Unicode only)",
@@ -113042,6 +113041,7 @@
 "live sibling intercom-installation-suffolk-county-new-york doesn't link back to /intercom-installati",
 "live sibling intercom-installation-ulster-county-ny doesn't link back to /intercom-installation-unio",
 "live sibling intercom-installation-westchester-county-ny doesn't link back to /intercom-installation",
+"meta description is N chars (required N-N)",
 "missing <meta> og:description",
 "missing <meta> og:image",
 "missing <meta> og:title",
@@ -113169,11 +113169,11 @@
 ]
 },
 "intercom-installation-university-heights-bronx-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 1035,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
-"meta description is 125 chars (required 150-160)",
+"meta description is 139 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
@@ -113385,11 +113385,11 @@
 ]
 },
 "intercom-installation-van-cortlandt-village-bronx-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 1035,
 "first": [
 "rendered word count 4,475 (required 12,000-25,000)",
-"meta description is 128 chars (required 150-160)",
+"meta description is 142 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
@@ -113601,13 +113601,13 @@
 ]
 },
 "intercom-installation-van-nest-bronx-ny": {
-"checked": "2026-12-23",
-"fails": 1034,
+"checked": "2026-12-24",
+"fails": 1035,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
+"meta description is 170 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
-"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
-"hf: landing_page is None (required 'intercom-installation-van-nest-bronx-ny', extensionless)"
+"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
 "kinds": [
 "JSON-LD block N contains an HTML entity (Unicode only)",
@@ -113689,6 +113689,7 @@
 "live sibling intercom-installation-suffolk-county-new-york doesn't link back to /intercom-installati",
 "live sibling intercom-installation-ulster-county-ny doesn't link back to /intercom-installation-van-",
 "live sibling intercom-installation-westchester-county-ny doesn't link back to /intercom-installation",
+"meta description is N chars (required N-N)",
 "missing <meta> og:description",
 "missing <meta> og:image",
 "missing <meta> og:title",
@@ -113816,10 +113817,10 @@
 ]
 },
 "intercom-installation-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 246,
 "first": [
-"rendered word count 5,948 (required 12,000-25,000)",
+"rendered word count 6,243 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'intercom-installation-vinegar-hill-brooklyn-ny', extensionless)"
@@ -114001,13 +114002,13 @@
 ]
 },
 "intercom-installation-wakefield-bronx-ny": {
-"checked": "2026-12-23",
-"fails": 1034,
+"checked": "2026-12-24",
+"fails": 1035,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
+"meta description is 171 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
-"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
-"hf: landing_page is None (required 'intercom-installation-wakefield-bronx-ny', extensionless)"
+"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
 "kinds": [
 "JSON-LD block N contains an HTML entity (Unicode only)",
@@ -114089,6 +114090,7 @@
 "live sibling intercom-installation-suffolk-county-new-york doesn't link back to /intercom-installati",
 "live sibling intercom-installation-ulster-county-ny doesn't link back to /intercom-installation-wake",
 "live sibling intercom-installation-westchester-county-ny doesn't link back to /intercom-installation",
+"meta description is N chars (required N-N)",
 "missing <meta> og:description",
 "missing <meta> og:image",
 "missing <meta> og:title",
@@ -114216,11 +114218,11 @@
 ]
 },
 "intercom-installation-washingtonville-bronx-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 1035,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
-"meta description is 122 chars (required 150-160)",
+"meta description is 136 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
@@ -114432,7 +114434,7 @@
 ]
 },
 "intercom-installation-weeksville-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -114457,13 +114459,13 @@
 ]
 },
 "intercom-installation-west-farms-bronx-ny": {
-"checked": "2026-12-23",
-"fails": 1035,
+"checked": "2026-12-24",
+"fails": 1034,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
-"meta description is 142 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
-"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
+"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
+"hf: landing_page is None (required 'intercom-installation-west-farms-bronx-ny', extensionless)"
 ],
 "kinds": [
 "JSON-LD block N contains an HTML entity (Unicode only)",
@@ -114545,7 +114547,6 @@
 "live sibling intercom-installation-suffolk-county-new-york doesn't link back to /intercom-installati",
 "live sibling intercom-installation-ulster-county-ny doesn't link back to /intercom-installation-west",
 "live sibling intercom-installation-westchester-county-ny doesn't link back to /intercom-installation",
-"meta description is N chars (required N-N)",
 "missing <meta> og:description",
 "missing <meta> og:image",
 "missing <meta> og:title",
@@ -114673,7 +114674,7 @@
 ]
 },
 "intercom-installation-westchester-county-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 393,
 "first": [
 "rendered word count 3,460 (required 12,000-25,000)",
@@ -114834,11 +114835,11 @@
 ]
 },
 "intercom-installation-westchester-heights-bronx-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 1038,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
-"meta description is 126 chars (required 150-160)",
+"meta description is 140 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
@@ -115050,11 +115051,11 @@
 ]
 },
 "intercom-installation-westchester-square-bronx-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 1035,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
-"meta description is 125 chars (required 150-160)",
+"meta description is 139 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
@@ -115266,11 +115267,11 @@
 ]
 },
 "intercom-installation-williamsbridge-bronx-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 1035,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
-"meta description is 121 chars (required 150-160)",
+"meta description is 135 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
@@ -115482,7 +115483,7 @@
 ]
 },
 "intercom-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Williamsburg, Brooklyn is rarely a simple swap of one panel for another, because so m'",
@@ -115504,7 +115505,7 @@
 ]
 },
 "intercom-installation-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Windsor Terrace, Brooklyn is, more often than not, a replacement job: the building al'",
@@ -115526,10 +115527,10 @@
 ]
 },
 "intercom-installation-wingate-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 246,
 "first": [
-"rendered word count 5,826 (required 12,000-25,000)",
+"rendered word count 6,121 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
 "hf: landing_page is None (required 'intercom-installation-wingate-brooklyn-ny', extensionless)"
@@ -115711,11 +115712,11 @@
 ]
 },
 "intercom-installation-woodlawn-heights-bronx-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 1035,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
-"meta description is 123 chars (required 150-160)",
+"meta description is 137 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
@@ -115927,13 +115928,13 @@
 ]
 },
 "intercom-installation-woodstock-bronx-ny": {
-"checked": "2026-12-23",
-"fails": 1034,
+"checked": "2026-12-24",
+"fails": 1035,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
+"meta description is 171 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
-"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
-"hf: landing_page is None (required 'intercom-installation-woodstock-bronx-ny', extensionless)"
+"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
 "kinds": [
 "JSON-LD block N contains an HTML entity (Unicode only)",
@@ -116015,6 +116016,7 @@
 "live sibling intercom-installation-suffolk-county-new-york doesn't link back to /intercom-installati",
 "live sibling intercom-installation-ulster-county-ny doesn't link back to /intercom-installation-wood",
 "live sibling intercom-installation-westchester-county-ny doesn't link back to /intercom-installation",
+"meta description is N chars (required N-N)",
 "missing <meta> og:description",
 "missing <meta> og:image",
 "missing <meta> og:title",
@@ -116142,7 +116144,7 @@
 ]
 },
 "intercom-installation-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -116167,7 +116169,7 @@
 ]
 },
 "intercom-repair-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 109,
 "first": [
 "rendered word count 6,016 (required 12,000-25,000)",
@@ -116219,7 +116221,7 @@
 ]
 },
 "intercom-repair-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 109,
 "first": [
 "rendered word count 5,858 (required 12,000-25,000)",
@@ -116270,10 +116272,10 @@
 ]
 },
 "intercom-repair-dutchess-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 97,
 "first": [
-"rendered word count 7,231 (required 12,000-25,000)",
+"rendered word count 7,220 (required 12,000-25,000)",
 "meta description is 227 chars (required 150-160)",
 "unbalanced <div>: 144 open vs 143 close",
 "rating 4.7 / 201 not shown in visible text"
@@ -116320,11 +116322,11 @@
 ]
 },
 "intercom-repair-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 56,
 "first": [
-"rendered word count 6,212 (required 12,000-25,000)",
-"meta description is 163 chars (required 150-160)",
+"rendered word count 6,221 (required 12,000-25,000)",
+"meta description is 168 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
@@ -116371,11 +116373,11 @@
 ]
 },
 "intercom-repair-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 55,
 "first": [
-"rendered word count 5,990 (required 12,000-25,000)",
-"meta description is 165 chars (required 150-160)",
+"rendered word count 5,987 (required 12,000-25,000)",
+"meta description is 161 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
@@ -116422,11 +116424,11 @@
 ]
 },
 "intercom-repair-manhattan": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 98,
 "first": [
-"rendered word count 6,081 (required 12,000-25,000)",
-"meta description is 169 chars (required 150-160)",
+"rendered word count 6,086 (required 12,000-25,000)",
+"meta description is 174 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
@@ -116472,7 +116474,7 @@
 ]
 },
 "intercom-repair-nassau-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 107,
 "first": [
 "rendered word count 6,530 (required 12,000-25,000)",
@@ -116521,13 +116523,13 @@
 ]
 },
 "intercom-repair-nyc": {
-"checked": "2026-12-23",
-"fails": 38,
+"checked": "2026-12-24",
+"fails": 39,
 "first": [
-"rendered word count 6,325 (required 12,000-25,000)",
+"rendered word count 6,337 (required 12,000-25,000)",
+"meta description is 146 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
-"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
-"form 1: landing_page is None (required 'intercom-repair-nyc', extensionless)"
+"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
 ],
 "kinds": [
 "BreadcrumbList must be / > /intercom-repair-nyc (found / > /intercom-services.html > /intercom-repai",
@@ -116542,6 +116544,7 @@
 "form N: no X field",
 "form N: no botcheck honeypot",
 "form N: no consent checkbox",
+"meta description is N chars (required N-N)",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -116568,10 +116571,10 @@
 ]
 },
 "intercom-repair-orange": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 107,
 "first": [
-"rendered word count 7,313 (required 12,000-25,000)",
+"rendered word count 7,304 (required 12,000-25,000)",
 "meta description is 236 chars (required 150-160)",
 "unbalanced <div>: 144 open vs 143 close",
 "rating 4.7 / 201 not shown in visible text"
@@ -116618,7 +116621,7 @@
 ]
 },
 "intercom-repair-putnam-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -116643,7 +116646,7 @@
 ]
 },
 "intercom-repair-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 110,
 "first": [
 "rendered word count 5,770 (required 12,000-25,000)",
@@ -116695,7 +116698,7 @@
 ]
 },
 "intercom-repair-rockland": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 108,
 "first": [
 "rendered word count 7,067 (required 12,000-25,000)",
@@ -116746,7 +116749,7 @@
 ]
 },
 "intercom-repair-staten-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -116771,7 +116774,7 @@
 ]
 },
 "intercom-repair-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 109,
 "first": [
 "rendered word count 7,195 (required 12,000-25,000)",
@@ -116822,7 +116825,7 @@
 ]
 },
 "intercom-repair-westchester": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 105,
 "first": [
 "rendered word count 6,875 (required 12,000-25,000)",
@@ -116873,7 +116876,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 284,
 "first": [
 "rendered word count 3,222 (required 12,000-25,000)",
@@ -116946,7 +116949,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 284,
 "first": [
 "rendered word count 3,178 (required 12,000-25,000)",
@@ -117019,7 +117022,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 289,
 "first": [
 "rendered word count 3,222 (required 12,000-25,000)",
@@ -117095,7 +117098,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 274,
 "first": [
 "rendered word count 3,266 (required 12,000-25,000)",
@@ -117170,7 +117173,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 288,
 "first": [
 "rendered word count 3,222 (required 12,000-25,000)",
@@ -117245,7 +117248,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-manhattan": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 289,
 "first": [
 "rendered word count 3,178 (required 12,000-25,000)",
@@ -117321,7 +117324,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-nassau-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 289,
 "first": [
 "rendered word count 3,222 (required 12,000-25,000)",
@@ -117397,7 +117400,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 288,
 "first": [
 "rendered word count 3,178 (required 12,000-25,000)",
@@ -117472,7 +117475,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-orange-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 289,
 "first": [
 "rendered word count 3,222 (required 12,000-25,000)",
@@ -117548,7 +117551,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-putnam-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 289,
 "first": [
 "rendered word count 3,222 (required 12,000-25,000)",
@@ -117624,7 +117627,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 289,
 "first": [
 "rendered word count 3,178 (required 12,000-25,000)",
@@ -117700,7 +117703,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-rockland-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 289,
 "first": [
 "rendered word count 3,222 (required 12,000-25,000)",
@@ -117776,7 +117779,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-staten-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 284,
 "first": [
 "rendered word count 3,222 (required 12,000-25,000)",
@@ -117849,7 +117852,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 289,
 "first": [
 "rendered word count 3,222 (required 12,000-25,000)",
@@ -117925,7 +117928,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-ulster-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 289,
 "first": [
 "rendered word count 3,222 (required 12,000-25,000)",
@@ -118001,7 +118004,7 @@
 ]
 },
 "invid-tech-camera-installation-prices-westchester-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 289,
 "first": [
 "rendered word count 3,222 (required 12,000-25,000)",
@@ -118077,7 +118080,7 @@
 ]
 },
 "lilin-camera-installation-prices-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 287,
 "first": [
 "rendered word count 3,756 (required 12,000-25,000)",
@@ -118147,7 +118150,7 @@
 ]
 },
 "lilin-camera-installation-prices-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 287,
 "first": [
 "rendered word count 3,712 (required 12,000-25,000)",
@@ -118217,7 +118220,7 @@
 ]
 },
 "lilin-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 3,756 (required 12,000-25,000)",
@@ -118290,7 +118293,7 @@
 ]
 },
 "lilin-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 277,
 "first": [
 "rendered word count 3,800 (required 12,000-25,000)",
@@ -118362,7 +118365,7 @@
 ]
 },
 "lilin-camera-installation-prices-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 291,
 "first": [
 "rendered word count 3,756 (required 12,000-25,000)",
@@ -118434,7 +118437,7 @@
 ]
 },
 "lilin-camera-installation-prices-manhattan": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 3,712 (required 12,000-25,000)",
@@ -118507,7 +118510,7 @@
 ]
 },
 "lilin-camera-installation-prices-nassau-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 3,756 (required 12,000-25,000)",
@@ -118580,7 +118583,7 @@
 ]
 },
 "lilin-camera-installation-prices-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 290,
 "first": [
 "rendered word count 3,712 (required 12,000-25,000)",
@@ -118651,7 +118654,7 @@
 ]
 },
 "lilin-camera-installation-prices-orange-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 3,756 (required 12,000-25,000)",
@@ -118724,7 +118727,7 @@
 ]
 },
 "lilin-camera-installation-prices-putnam-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 3,756 (required 12,000-25,000)",
@@ -118797,7 +118800,7 @@
 ]
 },
 "lilin-camera-installation-prices-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 3,712 (required 12,000-25,000)",
@@ -118870,7 +118873,7 @@
 ]
 },
 "lilin-camera-installation-prices-rockland-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 3,756 (required 12,000-25,000)",
@@ -118943,7 +118946,7 @@
 ]
 },
 "lilin-camera-installation-prices-staten-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 287,
 "first": [
 "rendered word count 3,756 (required 12,000-25,000)",
@@ -119013,7 +119016,7 @@
 ]
 },
 "lilin-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 3,756 (required 12,000-25,000)",
@@ -119086,7 +119089,7 @@
 ]
 },
 "lilin-camera-installation-prices-ulster-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 3,756 (required 12,000-25,000)",
@@ -119159,7 +119162,7 @@
 ]
 },
 "lilin-camera-installation-prices-westchester-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 292,
 "first": [
 "rendered word count 3,756 (required 12,000-25,000)",
@@ -119232,10 +119235,10 @@
 ]
 },
 "lorex-camera-installation-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 336,
 "first": [
-"rendered word count 7,338 (required 12,000-25,000)",
+"rendered word count 7,336 (required 12,000-25,000)",
 "unbalanced <div>: 473 open vs 472 close",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -119293,7 +119296,7 @@
 ]
 },
 "lorex-camera-installation-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -119318,10 +119321,10 @@
 ]
 },
 "lorex-camera-installation-dutchess-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 338,
 "first": [
-"rendered word count 7,355 (required 12,000-25,000)",
+"rendered word count 7,353 (required 12,000-25,000)",
 "meta description is 177 chars (required 150-160)",
 "unbalanced <div>: 473 open vs 472 close",
 "rating 4.7 / 201 not shown in visible text"
@@ -119381,7 +119384,7 @@
 ]
 },
 "lorex-camera-installation-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -119406,7 +119409,7 @@
 ]
 },
 "lorex-camera-installation-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -119430,7 +119433,7 @@
 ]
 },
 "lorex-camera-installation-manhattan": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -119456,10 +119459,10 @@
 ]
 },
 "lorex-camera-installation-nassau-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 339,
 "first": [
-"rendered word count 7,290 (required 12,000-25,000)",
+"rendered word count 7,288 (required 12,000-25,000)",
 "meta description is 180 chars (required 150-160)",
 "unbalanced <div>: 473 open vs 472 close",
 "rating 4.7 / 201 not shown in visible text"
@@ -119520,10 +119523,10 @@
 ]
 },
 "lorex-camera-installation-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 334,
 "first": [
-"rendered word count 7,104 (required 12,000-25,000)",
+"rendered word count 7,102 (required 12,000-25,000)",
 "meta description is 148 chars (required 150-160)",
 "unbalanced <div>: 472 open vs 471 close",
 "rating 4.7 / 201 not shown in visible text"
@@ -119588,7 +119591,7 @@
 ]
 },
 "lorex-camera-installation-orange-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -119613,10 +119616,10 @@
 ]
 },
 "lorex-camera-installation-prices-bronx": {
-"checked": "2026-12-23",
-"fails": 307,
+"checked": "2026-12-24",
+"fails": 299,
 "first": [
-"rendered word count 5,357 (required 12,000-25,000)",
+"rendered word count 5,153 (required 12,000-25,000)",
 "title is 62 chars (max 60): Lorex Camera Installation Prices Bronx | 4 Cameras from $1,583",
 "meta description is 214 chars (required 150-160)",
 "approved phone (646) 490-0629 for bronx is not tel-linked"
@@ -119684,10 +119687,10 @@
 ]
 },
 "lorex-camera-installation-prices-brooklyn": {
-"checked": "2026-12-23",
-"fails": 302,
+"checked": "2026-12-24",
+"fails": 294,
 "first": [
-"rendered word count 5,310 (required 12,000-25,000)",
+"rendered word count 5,106 (required 12,000-25,000)",
 "title is 65 chars (max 60): Lorex Camera Installation Prices Brooklyn | 4 Cameras from $1,441",
 "meta description is 213 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -119752,10 +119755,10 @@
 ]
 },
 "lorex-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-23",
-"fails": 307,
+"checked": "2026-12-24",
+"fails": 299,
 "first": [
-"rendered word count 5,357 (required 12,000-25,000)",
+"rendered word count 5,153 (required 12,000-25,000)",
 "title is 72 chars (max 60): Lorex Camera Installation Prices Dutchess County | 4 Cameras from $1,911",
 "meta description is 220 chars (required 150-160)",
 "approved phone (845) 640-3835 for dutchess-county is not tel-linked"
@@ -119823,10 +119826,10 @@
 ]
 },
 "lorex-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-23",
-"fails": 292,
+"checked": "2026-12-24",
+"fails": 284,
 "first": [
-"rendered word count 5,404 (required 12,000-25,000)",
+"rendered word count 5,200 (required 12,000-25,000)",
 "title is 70 chars (max 60): Lorex Camera Installation Prices Hudson Valley | 4 Cameras from $1,911",
 "meta description is 222 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
@@ -119893,10 +119896,10 @@
 ]
 },
 "lorex-camera-installation-prices-long-island": {
-"checked": "2026-12-23",
-"fails": 306,
+"checked": "2026-12-24",
+"fails": 298,
 "first": [
-"rendered word count 5,357 (required 12,000-25,000)",
+"rendered word count 5,153 (required 12,000-25,000)",
 "title is 68 chars (max 60): Lorex Camera Installation Prices Long Island | 4 Cameras from $1,715",
 "meta description is 216 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)"
@@ -119963,10 +119966,10 @@
 ]
 },
 "lorex-camera-installation-prices-manhattan": {
-"checked": "2026-12-23",
-"fails": 307,
+"checked": "2026-12-24",
+"fails": 299,
 "first": [
-"rendered word count 5,310 (required 12,000-25,000)",
+"rendered word count 5,106 (required 12,000-25,000)",
 "title is 66 chars (max 60): Lorex Camera Installation Prices Manhattan | 4 Cameras from $1,933",
 "meta description is 214 chars (required 150-160)",
 "approved phone (929) 560-0737 for manhattan is not tel-linked"
@@ -120034,10 +120037,10 @@
 ]
 },
 "lorex-camera-installation-prices-nassau-county": {
-"checked": "2026-12-23",
-"fails": 307,
+"checked": "2026-12-24",
+"fails": 299,
 "first": [
-"rendered word count 5,357 (required 12,000-25,000)",
+"rendered word count 5,153 (required 12,000-25,000)",
 "title is 70 chars (max 60): Lorex Camera Installation Prices Nassau County | 4 Cameras from $1,631",
 "meta description is 218 chars (required 150-160)",
 "approved phone (516) 346-5778 for nassau-county is not tel-linked"
@@ -120105,10 +120108,10 @@
 ]
 },
 "lorex-camera-installation-prices-nyc": {
-"checked": "2026-12-23",
-"fails": 305,
+"checked": "2026-12-24",
+"fails": 297,
 "first": [
-"rendered word count 5,332 (required 12,000-25,000)",
+"rendered word count 5,128 (required 12,000-25,000)",
 "meta description is 208 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -120174,10 +120177,10 @@
 ]
 },
 "lorex-camera-installation-prices-orange-county": {
-"checked": "2026-12-23",
-"fails": 307,
+"checked": "2026-12-24",
+"fails": 299,
 "first": [
-"rendered word count 5,357 (required 12,000-25,000)",
+"rendered word count 5,153 (required 12,000-25,000)",
 "title is 70 chars (max 60): Lorex Camera Installation Prices Orange County | 4 Cameras from $1,802",
 "meta description is 218 chars (required 150-160)",
 "approved phone (845) 640-3835 for orange-county is not tel-linked"
@@ -120245,10 +120248,10 @@
 ]
 },
 "lorex-camera-installation-prices-putnam-county": {
-"checked": "2026-12-23",
-"fails": 307,
+"checked": "2026-12-24",
+"fails": 299,
 "first": [
-"rendered word count 5,357 (required 12,000-25,000)",
+"rendered word count 5,153 (required 12,000-25,000)",
 "title is 70 chars (max 60): Lorex Camera Installation Prices Putnam County | 4 Cameras from $1,802",
 "meta description is 218 chars (required 150-160)",
 "approved phone (845) 640-3835 for putnam-county is not tel-linked"
@@ -120316,10 +120319,10 @@
 ]
 },
 "lorex-camera-installation-prices-queens": {
-"checked": "2026-12-23",
-"fails": 307,
+"checked": "2026-12-24",
+"fails": 299,
 "first": [
-"rendered word count 5,310 (required 12,000-25,000)",
+"rendered word count 5,106 (required 12,000-25,000)",
 "title is 63 chars (max 60): Lorex Camera Installation Prices Queens | 4 Cameras from $1,552",
 "meta description is 211 chars (required 150-160)",
 "approved phone (347) 434-6392 for queens is not tel-linked"
@@ -120387,10 +120390,10 @@
 ]
 },
 "lorex-camera-installation-prices-rockland-county": {
-"checked": "2026-12-23",
-"fails": 307,
+"checked": "2026-12-24",
+"fails": 299,
 "first": [
-"rendered word count 5,357 (required 12,000-25,000)",
+"rendered word count 5,153 (required 12,000-25,000)",
 "title is 72 chars (max 60): Lorex Camera Installation Prices Rockland County | 4 Cameras from $1,707",
 "meta description is 220 chars (required 150-160)",
 "approved phone (845) 640-3835 for rockland-county is not tel-linked"
@@ -120458,10 +120461,10 @@
 ]
 },
 "lorex-camera-installation-prices-staten-island": {
-"checked": "2026-12-23",
-"fails": 302,
+"checked": "2026-12-24",
+"fails": 294,
 "first": [
-"rendered word count 5,357 (required 12,000-25,000)",
+"rendered word count 5,153 (required 12,000-25,000)",
 "title is 70 chars (max 60): Lorex Camera Installation Prices Staten Island | 4 Cameras from $1,631",
 "meta description is 218 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text"
@@ -120526,10 +120529,10 @@
 ]
 },
 "lorex-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-23",
-"fails": 307,
+"checked": "2026-12-24",
+"fails": 299,
 "first": [
-"rendered word count 5,357 (required 12,000-25,000)",
+"rendered word count 5,153 (required 12,000-25,000)",
 "title is 71 chars (max 60): Lorex Camera Installation Prices Suffolk County | 4 Cameras from $1,715",
 "meta description is 219 chars (required 150-160)",
 "approved phone (631) 407-2884 for suffolk-county is not tel-linked"
@@ -120597,10 +120600,10 @@
 ]
 },
 "lorex-camera-installation-prices-ulster-county": {
-"checked": "2026-12-23",
-"fails": 307,
+"checked": "2026-12-24",
+"fails": 299,
 "first": [
-"rendered word count 5,357 (required 12,000-25,000)",
+"rendered word count 5,153 (required 12,000-25,000)",
 "title is 70 chars (max 60): Lorex Camera Installation Prices Ulster County | 4 Cameras from $1,911",
 "meta description is 218 chars (required 150-160)",
 "approved phone (845) 640-3835 for ulster-county is not tel-linked"
@@ -120668,10 +120671,10 @@
 ]
 },
 "lorex-camera-installation-prices-westchester-county": {
-"checked": "2026-12-23",
-"fails": 307,
+"checked": "2026-12-24",
+"fails": 299,
 "first": [
-"rendered word count 5,357 (required 12,000-25,000)",
+"rendered word count 5,153 (required 12,000-25,000)",
 "title is 75 chars (max 60): Lorex Camera Installation Prices Westchester County | 4 Cameras from $1,707",
 "meta description is 223 chars (required 150-160)",
 "approved phone (914) 877-2578 for westchester-county is not tel-linked"
@@ -120739,7 +120742,7 @@
 ]
 },
 "lorex-camera-installation-putnam-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 339,
 "first": [
 "rendered word count 7,323 (required 12,000-25,000)",
@@ -120803,7 +120806,7 @@
 ]
 },
 "lorex-camera-installation-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 337,
 "first": [
 "rendered word count 7,249 (required 12,000-25,000)",
@@ -120865,7 +120868,7 @@
 ]
 },
 "lorex-camera-installation-rockland-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 339,
 "first": [
 "rendered word count 7,226 (required 12,000-25,000)",
@@ -120929,7 +120932,7 @@
 ]
 },
 "lorex-camera-installation-staten-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 319,
 "first": [
 "rendered word count 7,325 (required 12,000-25,000)",
@@ -120991,7 +120994,7 @@
 ]
 },
 "lorex-camera-installation-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 339,
 "first": [
 "rendered word count 7,300 (required 12,000-25,000)",
@@ -121055,7 +121058,7 @@
 ]
 },
 "lorex-camera-installation-ulster-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 339,
 "first": [
 "rendered word count 7,335 (required 12,000-25,000)",
@@ -121119,7 +121122,7 @@
 ]
 },
 "lorex-camera-installation-westchester-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 339,
 "first": [
 "rendered word count 7,234 (required 12,000-25,000)",
@@ -121183,55 +121186,55 @@
 ]
 },
 "lorex-camera-repair-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "lorex-camera-repair-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "lorex-camera-repair-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "lorex-camera-repair-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "lorex-camera-repair-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "lorex-camera-repair-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "lorex-camera-repair-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "lorex-camera-repair-westchester-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "low-voltage-installation-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 73,
 "first": [
 "rendered word count 9,201 (required 12,000-25,000)",
@@ -121277,7 +121280,7 @@
 ]
 },
 "low-voltage-installation-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 89,
 "first": [
 "rendered word count 9,726 (required 12,000-25,000)",
@@ -121326,7 +121329,7 @@
 ]
 },
 "low-voltage-installation-dutchess-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 102,
 "first": [
 "rendered word count 8,022 (required 12,000-25,000)",
@@ -121374,7 +121377,7 @@
 ]
 },
 "low-voltage-installation-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 33,
 "first": [
 "rendered word count 10,430 (required 12,000-25,000)",
@@ -121415,7 +121418,7 @@
 ]
 },
 "low-voltage-installation-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 45,
 "first": [
 "rendered word count 10,086 (required 12,000-25,000)",
@@ -121467,7 +121470,7 @@
 ]
 },
 "low-voltage-installation-manhattan": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 75,
 "first": [
 "rendered word count 9,836 (required 12,000-25,000)",
@@ -121514,7 +121517,7 @@
 ]
 },
 "low-voltage-installation-nassau-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 102,
 "first": [
 "rendered word count 8,930 (required 12,000-25,000)",
@@ -121563,7 +121566,7 @@
 ]
 },
 "low-voltage-installation-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 66,
 "first": [
 "rendered word count 10,510 (required 12,000-25,000)",
@@ -121609,7 +121612,7 @@
 ]
 },
 "low-voltage-installation-orange-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 99,
 "first": [
 "rendered word count 9,347 (required 12,000-25,000)",
@@ -121657,7 +121660,7 @@
 ]
 },
 "low-voltage-installation-putnam-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 107,
 "first": [
 "rendered word count 9,209 (required 12,000-25,000)",
@@ -121706,7 +121709,7 @@
 ]
 },
 "low-voltage-installation-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 87,
 "first": [
 "rendered word count 9,526 (required 12,000-25,000)",
@@ -121754,7 +121757,7 @@
 ]
 },
 "low-voltage-installation-rockland-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 109,
 "first": [
 "rendered word count 9,264 (required 12,000-25,000)",
@@ -121805,7 +121808,7 @@
 ]
 },
 "low-voltage-installation-staten-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 48,
 "first": [
 "rendered word count 9,393 (required 12,000-25,000)",
@@ -121854,7 +121857,7 @@
 ]
 },
 "low-voltage-installation-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 96,
 "first": [
 "rendered word count 8,847 (required 12,000-25,000)",
@@ -121903,7 +121906,7 @@
 ]
 },
 "low-voltage-installation-ulster-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 95,
 "first": [
 "rendered word count 8,436 (required 12,000-25,000)",
@@ -121951,7 +121954,7 @@
 ]
 },
 "low-voltage-installation-westchester-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 100,
 "first": [
 "rendered word count 8,958 (required 12,000-25,000)",
@@ -122003,7 +122006,7 @@
 ]
 },
 "low-voltage-technician-jobs-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 47,
 "first": [
 "rendered word count 1,301 (required 12,000-25,000)",
@@ -122062,7 +122065,7 @@
 ]
 },
 "low-voltage-technician-jobs-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 45,
 "first": [
 "rendered word count 1,307 (required 12,000-25,000)",
@@ -122119,7 +122122,7 @@
 ]
 },
 "low-voltage-technician-jobs-dutchess-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 39,
 "first": [
 "rendered word count 1,325 (required 12,000-25,000)",
@@ -122170,7 +122173,7 @@
 ]
 },
 "low-voltage-technician-jobs-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 33,
 "first": [
 "rendered word count 1,383 (required 12,000-25,000)",
@@ -122215,7 +122218,7 @@
 ]
 },
 "low-voltage-technician-jobs-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 27,
 "first": [
 "rendered word count 1,381 (required 12,000-25,000)",
@@ -122254,7 +122257,7 @@
 ]
 },
 "low-voltage-technician-jobs-manhattan": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 47,
 "first": [
 "rendered word count 1,287 (required 12,000-25,000)",
@@ -122313,7 +122316,7 @@
 ]
 },
 "low-voltage-technician-jobs-nassau-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 40,
 "first": [
 "rendered word count 1,371 (required 12,000-25,000)",
@@ -122365,7 +122368,7 @@
 ]
 },
 "low-voltage-technician-jobs-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 31,
 "first": [
 "rendered word count 2,012 (required 12,000-25,000)",
@@ -122400,7 +122403,7 @@
 ]
 },
 "low-voltage-technician-jobs-orange-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 39,
 "first": [
 "rendered word count 1,331 (required 12,000-25,000)",
@@ -122451,7 +122454,7 @@
 ]
 },
 "low-voltage-technician-jobs-putnam-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 40,
 "first": [
 "rendered word count 1,334 (required 12,000-25,000)",
@@ -122503,7 +122506,7 @@
 ]
 },
 "low-voltage-technician-jobs-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 47,
 "first": [
 "rendered word count 1,282 (required 12,000-25,000)",
@@ -122562,7 +122565,7 @@
 ]
 },
 "low-voltage-technician-jobs-rockland-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 39,
 "first": [
 "rendered word count 1,334 (required 12,000-25,000)",
@@ -122613,7 +122616,7 @@
 ]
 },
 "low-voltage-technician-jobs-staten-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 45,
 "first": [
 "rendered word count 1,280 (required 12,000-25,000)",
@@ -122670,7 +122673,7 @@
 ]
 },
 "low-voltage-technician-jobs-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 39,
 "first": [
 "rendered word count 1,361 (required 12,000-25,000)",
@@ -122721,7 +122724,7 @@
 ]
 },
 "low-voltage-technician-jobs-ulster-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 40,
 "first": [
 "rendered word count 1,327 (required 12,000-25,000)",
@@ -122773,7 +122776,7 @@
 ]
 },
 "low-voltage-technician-jobs-westchester-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 40,
 "first": [
 "rendered word count 1,349 (required 12,000-25,000)",
@@ -122825,7 +122828,7 @@
 ]
 },
 "luminys-camera-installation-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -122850,7 +122853,7 @@
 ]
 },
 "luminys-camera-installation-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -122877,7 +122880,7 @@
 ]
 },
 "luminys-camera-installation-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -122903,7 +122906,7 @@
 ]
 },
 "luminys-camera-installation-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -122928,7 +122931,7 @@
 ]
 },
 "luminys-camera-installation-prices-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 274,
 "first": [
 "rendered word count 3,072 (required 12,000-25,000)",
@@ -122997,7 +123000,7 @@
 ]
 },
 "luminys-camera-installation-prices-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 274,
 "first": [
 "rendered word count 3,028 (required 12,000-25,000)",
@@ -123066,7 +123069,7 @@
 ]
 },
 "luminys-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 279,
 "first": [
 "rendered word count 3,072 (required 12,000-25,000)",
@@ -123138,7 +123141,7 @@
 ]
 },
 "luminys-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 264,
 "first": [
 "rendered word count 3,116 (required 12,000-25,000)",
@@ -123209,7 +123212,7 @@
 ]
 },
 "luminys-camera-installation-prices-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 278,
 "first": [
 "rendered word count 3,072 (required 12,000-25,000)",
@@ -123280,7 +123283,7 @@
 ]
 },
 "luminys-camera-installation-prices-manhattan": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 279,
 "first": [
 "rendered word count 3,028 (required 12,000-25,000)",
@@ -123352,7 +123355,7 @@
 ]
 },
 "luminys-camera-installation-prices-nassau-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 279,
 "first": [
 "rendered word count 3,072 (required 12,000-25,000)",
@@ -123424,7 +123427,7 @@
 ]
 },
 "luminys-camera-installation-prices-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 278,
 "first": [
 "rendered word count 3,028 (required 12,000-25,000)",
@@ -123495,7 +123498,7 @@
 ]
 },
 "luminys-camera-installation-prices-orange-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 279,
 "first": [
 "rendered word count 3,072 (required 12,000-25,000)",
@@ -123567,7 +123570,7 @@
 ]
 },
 "luminys-camera-installation-prices-putnam-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 279,
 "first": [
 "rendered word count 3,072 (required 12,000-25,000)",
@@ -123639,7 +123642,7 @@
 ]
 },
 "luminys-camera-installation-prices-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 279,
 "first": [
 "rendered word count 3,028 (required 12,000-25,000)",
@@ -123711,7 +123714,7 @@
 ]
 },
 "luminys-camera-installation-prices-rockland-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 279,
 "first": [
 "rendered word count 3,072 (required 12,000-25,000)",
@@ -123783,7 +123786,7 @@
 ]
 },
 "luminys-camera-installation-prices-staten-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 274,
 "first": [
 "rendered word count 3,072 (required 12,000-25,000)",
@@ -123852,7 +123855,7 @@
 ]
 },
 "luminys-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 279,
 "first": [
 "rendered word count 3,072 (required 12,000-25,000)",
@@ -123924,7 +123927,7 @@
 ]
 },
 "luminys-camera-installation-prices-ulster-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 279,
 "first": [
 "rendered word count 3,072 (required 12,000-25,000)",
@@ -123996,7 +123999,7 @@
 ]
 },
 "luminys-camera-installation-prices-westchester-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 279,
 "first": [
 "rendered word count 3,072 (required 12,000-25,000)",
@@ -124068,109 +124071,109 @@
 ]
 },
 "mag-lock-installation-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-dutchess-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-manhattan": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-nassau-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-orange-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-putnam-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-rockland-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-staten-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-sullivan-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-ulster-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "mag-lock-installation-westchester-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "network-cable-repair-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 87,
 "first": [
 "rendered word count 7,725 (required 12,000-25,000)",
@@ -124217,7 +124220,7 @@
 ]
 },
 "network-cable-repair-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 83,
 "first": [
 "rendered word count 7,727 (required 12,000-25,000)",
@@ -124264,7 +124267,7 @@
 ]
 },
 "network-cable-repair-bushwick-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $195 from START_PRICES (set by Anwar): 'Network cable repair in Bushwick means working inside buildings that were finished generations before anyone s'",
@@ -124286,7 +124289,7 @@
 ]
 },
 "network-cable-repair-dutchess-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 71,
 "first": [
 "rendered word count 4,565 (required 12,000-25,000)",
@@ -124358,7 +124361,7 @@
 ]
 },
 "network-cable-repair-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 31,
 "first": [
 "rendered word count 8,135 (required 12,000-25,000)",
@@ -124399,7 +124402,7 @@
 ]
 },
 "network-cable-repair-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 52,
 "first": [
 "rendered word count 8,267 (required 12,000-25,000)",
@@ -124447,7 +124450,7 @@
 ]
 },
 "network-cable-repair-manhattan": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 86,
 "first": [
 "rendered word count 8,006 (required 12,000-25,000)",
@@ -124494,7 +124497,7 @@
 ]
 },
 "network-cable-repair-midwood-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -124519,7 +124522,7 @@
 ]
 },
 "network-cable-repair-nassau-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 86,
 "first": [
 "rendered word count 7,361 (required 12,000-25,000)",
@@ -124566,7 +124569,7 @@
 ]
 },
 "network-cable-repair-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 53,
 "first": [
 "rendered word count 7,778 (required 12,000-25,000)",
@@ -124615,7 +124618,7 @@
 ]
 },
 "network-cable-repair-orange-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 76,
 "first": [
 "rendered word count 7,493 (required 12,000-25,000)",
@@ -124661,7 +124664,7 @@
 ]
 },
 "network-cable-repair-putnam-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 84,
 "first": [
 "rendered word count 7,307 (required 12,000-25,000)",
@@ -124708,7 +124711,7 @@
 ]
 },
 "network-cable-repair-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 85,
 "first": [
 "rendered word count 7,665 (required 12,000-25,000)",
@@ -124755,7 +124758,7 @@
 ]
 },
 "network-cable-repair-rockland-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 86,
 "first": [
 "rendered word count 7,383 (required 12,000-25,000)",
@@ -124802,7 +124805,7 @@
 ]
 },
 "network-cable-repair-staten-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 60,
 "first": [
 "rendered word count 7,702 (required 12,000-25,000)",
@@ -124849,7 +124852,7 @@
 ]
 },
 "network-cable-repair-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 85,
 "first": [
 "rendered word count 7,516 (required 12,000-25,000)",
@@ -124896,7 +124899,7 @@
 ]
 },
 "network-cable-repair-ulster-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 72,
 "first": [
 "rendered word count 4,862 (required 12,000-25,000)",
@@ -124969,7 +124972,7 @@
 ]
 },
 "network-cable-repair-westchester-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 85,
 "first": [
 "rendered word count 7,307 (required 12,000-25,000)",
@@ -125016,7 +125019,7 @@
 ]
 },
 "network-cable-repair-williamsburg-brooklyn-ny": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 14,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('network cable repair'): 'Williamsburg packs more kinds of network cabling into a few square miles than almost anywhere in Brooklyn.'",
@@ -125039,7 +125042,7 @@
 ]
 },
 "network-installation-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 120,
 "first": [
 "rendered word count 10,722 (required 12,000-25,000)",
@@ -125104,7 +125107,7 @@
 ]
 },
 "network-installation-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 118,
 "first": [
 "rendered word count 9,764 (required 12,000-25,000)",
@@ -125158,7 +125161,7 @@
 ]
 },
 "network-installation-dutchess-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 117,
 "first": [
 "rendered word count 10,029 (required 12,000-25,000)",
@@ -125219,7 +125222,7 @@
 ]
 },
 "network-installation-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 56,
 "first": [
 "rendered word count 11,853 (required 12,000-25,000)",
@@ -125275,7 +125278,7 @@
 ]
 },
 "network-installation-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 59,
 "first": [
 "rendered word count 10,969 (required 12,000-25,000)",
@@ -125331,7 +125334,7 @@
 ]
 },
 "network-installation-manhattan": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 87,
 "first": [
 "rendered word count 9,883 (required 12,000-25,000)",
@@ -125385,7 +125388,7 @@
 ]
 },
 "network-installation-nassau-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 125,
 "first": [
 "rendered word count 9,970 (required 12,000-25,000)",
@@ -125451,7 +125454,7 @@
 ]
 },
 "network-installation-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 68,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -125508,7 +125511,7 @@
 ]
 },
 "network-installation-orange-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 112,
 "first": [
 "rendered word count 10,928 (required 12,000-25,000)",
@@ -125571,7 +125574,7 @@
 ]
 },
 "network-installation-putnam-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 117,
 "first": [
 "rendered word count 9,971 (required 12,000-25,000)",
@@ -125634,7 +125637,7 @@
 ]
 },
 "network-installation-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 118,
 "first": [
 "rendered word count 9,588 (required 12,000-25,000)",
@@ -125688,7 +125691,7 @@
 ]
 },
 "network-installation-rockland-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 126,
 "first": [
 "rendered word count 9,865 (required 12,000-25,000)",
@@ -125750,7 +125753,7 @@
 ]
 },
 "network-installation-staten-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 106,
 "first": [
 "rendered word count 11,029 (required 12,000-25,000)",
@@ -125816,7 +125819,7 @@
 ]
 },
 "network-installation-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -125841,7 +125844,7 @@
 ]
 },
 "network-installation-ulster-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 102,
 "first": [
 "rendered word count 10,647 (required 12,000-25,000)",
@@ -125903,7 +125906,7 @@
 ]
 },
 "network-installation-westchester-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 124,
 "first": [
 "rendered word count 9,846 (required 12,000-25,000)",
@@ -125965,7 +125968,7 @@
 ]
 },
 "night-owl-camera-installation-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -125992,7 +125995,7 @@
 ]
 },
 "night-owl-camera-installation-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -126017,7 +126020,7 @@
 ]
 },
 "night-owl-camera-installation-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -126044,7 +126047,7 @@
 ]
 },
 "night-owl-camera-installation-prices-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 246,
 "first": [
 "rendered word count 3,740 (required 12,000-25,000)",
@@ -126113,7 +126116,7 @@
 ]
 },
 "night-owl-camera-installation-prices-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 246,
 "first": [
 "rendered word count 3,695 (required 12,000-25,000)",
@@ -126182,7 +126185,7 @@
 ]
 },
 "night-owl-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 251,
 "first": [
 "rendered word count 3,740 (required 12,000-25,000)",
@@ -126254,7 +126257,7 @@
 ]
 },
 "night-owl-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 236,
 "first": [
 "rendered word count 3,785 (required 12,000-25,000)",
@@ -126325,7 +126328,7 @@
 ]
 },
 "night-owl-camera-installation-prices-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 250,
 "first": [
 "rendered word count 3,740 (required 12,000-25,000)",
@@ -126396,7 +126399,7 @@
 ]
 },
 "night-owl-camera-installation-prices-manhattan": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 251,
 "first": [
 "rendered word count 3,695 (required 12,000-25,000)",
@@ -126468,7 +126471,7 @@
 ]
 },
 "night-owl-camera-installation-prices-nassau-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 251,
 "first": [
 "rendered word count 3,740 (required 12,000-25,000)",
@@ -126540,7 +126543,7 @@
 ]
 },
 "night-owl-camera-installation-prices-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 250,
 "first": [
 "rendered word count 3,695 (required 12,000-25,000)",
@@ -126611,7 +126614,7 @@
 ]
 },
 "night-owl-camera-installation-prices-orange-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 251,
 "first": [
 "rendered word count 3,740 (required 12,000-25,000)",
@@ -126683,7 +126686,7 @@
 ]
 },
 "night-owl-camera-installation-prices-putnam-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 251,
 "first": [
 "rendered word count 3,740 (required 12,000-25,000)",
@@ -126755,7 +126758,7 @@
 ]
 },
 "night-owl-camera-installation-prices-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 251,
 "first": [
 "rendered word count 3,695 (required 12,000-25,000)",
@@ -126827,7 +126830,7 @@
 ]
 },
 "night-owl-camera-installation-prices-rockland-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 251,
 "first": [
 "rendered word count 3,740 (required 12,000-25,000)",
@@ -126899,7 +126902,7 @@
 ]
 },
 "night-owl-camera-installation-prices-staten-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 246,
 "first": [
 "rendered word count 3,740 (required 12,000-25,000)",
@@ -126968,7 +126971,7 @@
 ]
 },
 "night-owl-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 251,
 "first": [
 "rendered word count 3,740 (required 12,000-25,000)",
@@ -127040,7 +127043,7 @@
 ]
 },
 "night-owl-camera-installation-prices-ulster-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 251,
 "first": [
 "rendered word count 3,740 (required 12,000-25,000)",
@@ -127112,7 +127115,7 @@
 ]
 },
 "night-owl-camera-installation-prices-westchester-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 251,
 "first": [
 "rendered word count 3,740 (required 12,000-25,000)",
@@ -127184,55 +127187,55 @@
 ]
 },
 "night-owl-camera-repair-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "night-owl-camera-repair-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "night-owl-camera-repair-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "night-owl-camera-repair-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "night-owl-camera-repair-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "night-owl-camera-repair-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "night-owl-camera-repair-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "night-owl-camera-repair-westchester-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "nvr-installation-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127258,7 +127261,7 @@
 ]
 },
 "nvr-installation-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 142,
 "first": [
 "rendered word count 6,851 (required 12,000-25,000)",
@@ -127324,7 +127327,7 @@
 ]
 },
 "nvr-installation-dutchess-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 143,
 "first": [
 "rendered word count 7,019 (required 12,000-25,000)",
@@ -127391,7 +127394,7 @@
 ]
 },
 "nvr-installation-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127418,7 +127421,7 @@
 ]
 },
 "nvr-installation-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127442,7 +127445,7 @@
 ]
 },
 "nvr-installation-manhattan": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 143,
 "first": [
 "rendered word count 7,072 (required 12,000-25,000)",
@@ -127509,7 +127512,7 @@
 ]
 },
 "nvr-installation-nassau-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 143,
 "first": [
 "rendered word count 6,976 (required 12,000-25,000)",
@@ -127576,7 +127579,7 @@
 ]
 },
 "nvr-installation-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 133,
 "first": [
 "rendered word count 6,622 (required 12,000-25,000)",
@@ -127633,7 +127636,7 @@
 ]
 },
 "nvr-installation-orange-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 144,
 "first": [
 "rendered word count 7,010 (required 12,000-25,000)",
@@ -127701,7 +127704,7 @@
 ]
 },
 "nvr-installation-putnam-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127727,7 +127730,7 @@
 ]
 },
 "nvr-installation-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 143,
 "first": [
 "rendered word count 6,840 (required 12,000-25,000)",
@@ -127794,7 +127797,7 @@
 ]
 },
 "nvr-installation-rockland-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 144,
 "first": [
 "rendered word count 6,983 (required 12,000-25,000)",
@@ -127862,7 +127865,7 @@
 ]
 },
 "nvr-installation-staten-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127886,7 +127889,7 @@
 ]
 },
 "nvr-installation-suffolk-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 143,
 "first": [
 "rendered word count 7,041 (required 12,000-25,000)",
@@ -127953,7 +127956,7 @@
 ]
 },
 "nvr-installation-ulster-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -127977,7 +127980,7 @@
 ]
 },
 "nvr-installation-westchester-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -128003,7 +128006,7 @@
 ]
 },
 "parking-lot-camera-installation-bronx": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 20,
 "first": [
 "rendered word count 11,556 (required 12,000-25,000)",
@@ -128035,7 +128038,7 @@
 ]
 },
 "parking-lot-camera-installation-brooklyn": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 18,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -128065,7 +128068,7 @@
 ]
 },
 "parking-lot-camera-installation-dutchess-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 153,
 "first": [
 "meta description is 243 chars (required 150-160)",
@@ -128107,7 +128110,7 @@
 ]
 },
 "parking-lot-camera-installation-hudson-valley": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -128143,7 +128146,7 @@
 ]
 },
 "parking-lot-camera-installation-long-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 18,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -128173,7 +128176,7 @@
 ]
 },
 "parking-lot-camera-installation-manhattan": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 18,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -128203,7 +128206,7 @@
 ]
 },
 "parking-lot-camera-installation-nassau-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 43,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -128237,7 +128240,7 @@
 ]
 },
 "parking-lot-camera-installation-nyc": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 19,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -128268,7 +128271,7 @@
 ]
 },
 "parking-lot-camera-installation-orange-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 144,
 "first": [
 "meta description is 233 chars (required 150-160)",
@@ -128310,7 +128313,7 @@
 ]
 },
 "parking-lot-camera-installation-putnam-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 146,
 "first": [
 "meta description is 241 chars (required 150-160)",
@@ -128352,7 +128355,7 @@
 ]
 },
 "parking-lot-camera-installation-queens": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -128378,7 +128381,7 @@
 ]
 },
 "parking-lot-camera-installation-rockland-county": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 156,
 "first": [
 "meta description is 219 chars (required 150-160)",
@@ -128420,7 +128423,7 @@
 ]
 },
 "parking-lot-camera-installation-staten-island": {
-"checked": "2026-12-23",
+"checked": "2026-12-24",
 "fails": 40,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
