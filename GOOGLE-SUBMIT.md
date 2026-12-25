@@ -4394,3 +4394,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-manhattan | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-clinton-hill-brooklyn-ny | QUEUED
 2026-12-24 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-nassau-county | QUEUED
+2026-12-24 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-columbia-street-waterfront-brooklyn-ny | QUEUED
