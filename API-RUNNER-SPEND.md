@@ -515,3 +515,6 @@ UTC time | cost | summary
 2026-12-24T16:48Z | $0.06 | (factory) gsc questions: 2 built
 2026-12-24T16:50Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-24T17:18Z | $0.55 | (factory) audit 300 pages (341/3393 pass so far), 14 queued for rebuild; Perplexity research: 5 passes ($0.08 so far); FAIL sentence repeated from poe-camera-installation-nyc: '#12000287431 Commercial Fire Alarm · NFPA 72 · FDNY Filing Coordination · Brooklyn, NY Cal'; FAIL file size 228,851 B is within 2 KB 
+2026-12-24T19:59Z | $0.06 | (factory) gsc questions: 2 built
+2026-12-24T20:00Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-24T20:43Z | $0.81 | (factory) audit 300 pages (344/3396 pass so far), 0 queued for rebuild; Perplexity research: 6 passes ($0.10 so far); FAIL sentence repeated from poe-camera-installation-nyc: '#12000287431 Commercial Fire Alarm · NFPA 72 · FDNY Filing Coordination · Brooklyn, NY Cal'; FAIL file size 250,131 B is within 2 KB o
