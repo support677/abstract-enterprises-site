@@ -167,7 +167,7 @@ LIVE | cctv-repair-orange-county | CCTV Repair | Orange | up /cctv-repair-hudson
 LIVE | cctv-repair-putnam-county | CCTV Repair | Putnam | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | cctv-repair-dutchess-county | CCTV Repair | Dutchess | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | cctv-repair-ulster-county | CCTV Repair | Ulster | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
-BUILDING 2026-12-24T22:29Z factory | cctv-repair-sullivan-county | CCTV Repair | Sullivan | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+LIVE | cctv-repair-sullivan-county | CCTV Repair | Sullivan | up /cctv-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | adt-camera-replacement-manhattan | ADT Camera Replacement | Manhattan | up /adt-camera-replacement-nyc | (929) 560-0737 | GBP Bronx
 LIVE | adt-camera-replacement-brooklyn | ADT Camera Replacement | Brooklyn | up /adt-camera-replacement-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | adt-camera-replacement-queens | ADT Camera Replacement | Queens | up /adt-camera-replacement-nyc | (347) 434-6392 | GBP Bronx
@@ -731,7 +731,7 @@ LIVE | door-buzzer-repair-ditmas-park-brooklyn-ny | Door Buzzer Repair | Ditmas 
 LIVE | door-buzzer-repair-downtown-brooklyn-ny | Door Buzzer Repair | Downtown Brooklyn, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-dumbo-brooklyn-ny | Door Buzzer Repair | DUMBO, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-east-williamsburg-brooklyn-ny | Door Buzzer Repair | East Williamsburg, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-24T22:29Z factory REBUILD | door-buzzer-repair-fulton-ferry-brooklyn-ny | Door Buzzer Repair | Fulton Ferry, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-fulton-ferry-brooklyn-ny | Door Buzzer Repair | Fulton Ferry, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-24T22:29Z factory REBUILD | door-buzzer-repair-gravesend-brooklyn-ny | Door Buzzer Repair | Gravesend, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-greenwood-heights-brooklyn-ny | Door Buzzer Repair | Greenwood Heights, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-highland-park-brooklyn-ny | Door Buzzer Repair | Highland Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
