@@ -1117,7 +1117,7 @@ REBUILD | fire-alarm-installation-long-island-ny | Fire Alarm Installation | Lon
 REBUILD | fire-alarm-installation-hudson-valley-ny | Fire Alarm Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 REBUILD | fire-alarm-installation-nassau-county-ny | Fire Alarm Installation | Nassau | up /fire-alarm-installation-long-island-ny | (516) 346-5778 | GBP Brooklyn
 REBUILD | fire-alarm-installation-suffolk-county-ny | Fire Alarm Installation | Suffolk | up /fire-alarm-installation-long-island-ny | (631) 407-2884 | GBP Brooklyn
-BUILDING 2026-12-25T05:02Z factory REBUILD | fire-alarm-installation-westchester-county-new-york | Fire Alarm Installation | Westchester | up /fire-alarm-installation-hudson-valley-ny | (914) 877-2578 | GBP Bronx
+LIVE | fire-alarm-installation-westchester-county-new-york | Fire Alarm Installation | Westchester | up /fire-alarm-installation-hudson-valley-ny | (914) 877-2578 | GBP Bronx
 REBUILD | fire-alarm-installation-rockland-county-ny | Fire Alarm Installation | Rockland | up /fire-alarm-installation-hudson-valley-ny | (845) 640-3835 | GBP Bronx
 REBUILD | fire-alarm-installation-orange-county-ny | Fire Alarm Installation | Orange County | up /fire-alarm-installation-hudson-valley-ny | (845) 640-3835 | GBP Bronx
 REBUILD | fire-alarm-installation-putnam-county-ny | Fire Alarm Installation | Putnam | up /fire-alarm-installation-hudson-valley-ny | (845) 640-3835 | GBP Bronx
@@ -2308,7 +2308,7 @@ TODO | night-owl-camera-installation-putnam-county | Night Owl Camera Installati
 TODO | night-owl-camera-installation-dutchess-county | Night Owl Camera Installation | Dutchess | up /night-owl-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | night-owl-camera-installation-ulster-county | Night Owl Camera Installation | Ulster | up /night-owl-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | alarm-com-camera-installation-manhattan | Alarm.com Camera Installation | Manhattan | up /alarm-com-camera-installation-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-25T05:02Z factory | alarm-com-camera-installation-brooklyn | Alarm.com Camera Installation | Brooklyn | up /alarm-com-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | alarm-com-camera-installation-brooklyn | Alarm.com Camera Installation | Brooklyn | up /alarm-com-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | alarm-com-camera-installation-queens | Alarm.com Camera Installation | Queens | up /alarm-com-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 TODO | alarm-com-camera-installation-bronx | Alarm.com Camera Installation | Bronx | up /alarm-com-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | alarm-com-camera-installation-staten-island | Alarm.com Camera Installation | Staten Island | up /alarm-com-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn

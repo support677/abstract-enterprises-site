@@ -1,0 +1,34 @@
+### Last 30 days - what people are saying about Alarm.com Camera Installation (Brooklyn), ranked by engagement
+(pulse v2, pulled 2026-12-25; use for angles, pain points and FAQ questions; never copy wording; cite a thread only by its link)
+
+#### Reddit
+- [25 upvotes · 388 comments] [Scapegoat] OpenAI installed cameras in all American public toilets - r/CriticalState (2026-12-22) - "This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/CriticalState/comments/1yqqguv)" - https://www.reddit.com/r/CriticalState/comments/1yqqguv/scapegoat_openai_installed_cameras_in_all/
+- [379 upvotes · 91 comments] Father in Law installed a camera inside the flat - r/PataHaiAajKyaHua (2026-12-02) - "Pata hai aaj kya hua, My FIL came home from his office and told my husband that I (26F) should not wear shorts and to wear pajamas INSIDE THE HOUSE. (aise pair uppar karke shorts me baith ti hai, bade bhaiyya hai and mere saamne accha nahi lagta hai). Before marriage i have alway" - https://www.reddit.com/r/PataHaiAajKyaHua/comments/1yaypr2/father_in_law_installed_a_camera_inside_the_flat/
+- [0 upvotes · 214 comments] my neighbor installed a security camera that points directly at my front door. do i have the right to ask them to move it? - r/allthequestions (2026-12-07) - "they said it's because of "package thieves" in the area but the angle is literally just my front porch and walkway. i feel like i'm being watched every time i come home or have guests. i know they have a right to secure their property but this feels like a massive invasion of pri" - https://www.reddit.com/r/allthequestions/comments/1yezonr/my_neighbor_installed_a_security_camera_that/
+- [178 upvotes · 50 comments] New Flock camera just got installed - r/irvine (2026-12-09) - "New ALPR camera just got installed on Culver and Bryan… " - https://www.reddit.com/r/irvine/comments/1ygxa9e/new_flock_camera_just_got_installed/
+- [45 upvotes · 98 comments] My neighbor installed cameras that point at my backyard and bedroom window, and now he won't talk to me - r/problems (2026-11-26) - "I'm not sure how to handle this one, so I'm hoping for some perspective from people who've dealt with something similar. I (34F) have lived in my house for about five years. The man next door, Dale, is in his fifties and lives alone. We've always been on decent terms. We wave, we" - https://www.reddit.com/r/problems/comments/1y641ep/my_neighbor_installed_cameras_that_point_at_my/
+- [162 upvotes · 28 comments] Our representatives need to install fencing, lighting, and cameras by Newtown Creek. Help make them aware and hold them accountable - r/avesNYC (2026-12-23) - "It’s time we do something Help and RT this https://x.com/peteyburn/status/2135789801668218899 “Another tragic death. @NYCMayor how many people need to die in Newtown Creek after leaving Brooklyn Mirage / Pacha before the city does anything? All we need is fencing along the waterf" - https://www.reddit.com/r/avesNYC/comments/1yrz3s5/our_representatives_need_to_install_fencing/
+- [0 upvotes · 81 comments] $380 for 4-camera setup... very pricey... can you help me justify it? - r/SecurityCamera (2026-12-20) - "I want 4 cameras around my house. Conditions are it's: * Outside * Battery powered (easy setup, no wires) * Preferably solar panels (so I don't have to recharge the batteries, ever) I ordered: 1. Ring Spotlight Cam 2K + Solar Panel = $130 2. Ring Outdoor 2K + Solar Panel = $70 3." - https://www.reddit.com/r/SecurityCamera/comments/1yp9r8t/380_for_4camera_setup_very_pricey_can_you_help_me/
+- [5 upvotes · 65 comments] Is alarm.com really that bad? - r/homesecurity (2026-12-16) - "Does anyone on here use them? I’m trying to figure out the best way of connecting a hardwired system, and I don’t want to do ADT" - https://www.reddit.com/r/homesecurity/comments/1ymmr2s/is_alarmcom_really_that_bad/
+
+#### YouTube
+- [stats unavailable] Alarm.com Floodlight Camera (ADC-V729) | Overview &amp; Key Features - Alarm.com (2026-12-08) - "Discover the Alarm.com Floodlight Camera (ADC-V729), designed to deliver advanced outdoor protection with powerful ..." - https://www.youtube.com/watch?v=W0fmT61VEPk
+- [stats unavailable] Introducing the Alarm.com Pro Series Video Door Station (755P) - Alarm.com (2026-12-22) - "Discover the features of the Alarm.com Pro Series Video Door Station (ADC-VDB755P). This professional-grade video doorbell is ..." - https://www.youtube.com/watch?v=6m0uMDthHY4
+- [stats unavailable] HDB CCTV Installation During Renovation | Hikvision Turret Cameras | Singapore 🇸🇬 - 8M Alarm System (2026-12-08) - "CCTV install in a Singapore HDB flat during renovation. Hikvision turret cameras are mounted on individual junction boxes for a ..." - https://www.youtube.com/watch?v=1OpaPZMhUrU
+- [stats unavailable] Home security alarm system installation in Caledon - RSG CANADA (2026-11-29) - "Home Security Alarm Installation in Caledon! Protect your home with advanced IQ Panel Security Technology! Enjoy smart ..." - https://www.youtube.com/watch?v=VvzBTCFNM3Q
+- [stats unavailable] Building CCTV Installation: Industrial Car Park and New Building Lift Cameras | Singapore 🇸🇬 - 8M Alarm System (2026-12-20) - "CCTV for buildings: Car park and lift coverage. Different buildings have different CCTV requirements. ✓ Car park cameras ..." - https://www.youtube.com/watch?v=9EZFXJdg0jo
+- [stats unavailable] How to Arm &amp; Disarm Your Security System | Alarm.com Tutorial - True Protection (2026-12-18) - "Learn how to arm and disarm your security system remotely using Alarm.com. This quick tutorial covers Stay Mode, Away Mode ..." - https://www.youtube.com/watch?v=iRDcsvw8RRo
+- [stats unavailable] Home Security Cameras &amp; Smart Devices in Southeast Iowa | KCTC + Alarm.com - KCTC - Kalona Cooperative Technology Company (2026-12-22) - "Need reliable video security where running power wires isn't an option? Meet the Alarm.com ADC-V731B 4MP Indoor/Outdoor ..." - https://www.youtube.com/watch?v=RqKQ98pLoLs
+- [stats unavailable] Local Home Security &amp; Camera Installation in Southeast Iowa | KCTC - KCTC - Kalona Cooperative Technology Company (2026-12-22) - "Enjoy peace of mind at home or on the go with smart residential security and connected devices from KCTC, powered by ..." - https://www.youtube.com/watch?v=TTJwNX4zROo
+
+#### TikTok
+- EMPTY (nothing on-topic in the last 30 days, or source not connected)
+
+#### X
+- EMPTY (nothing on-topic in the last 30 days, or source not connected)
+
+#### Hacker News
+- EMPTY (nothing on-topic in the last 30 days, or source not connected)
+
+#### Polymarket
+- [$608 traded] Will another state ban or pause police use of Flock cameras by December 31? - polymarket.com (2026-10-14) - https://polymarket.com/event/will-another-state-ban-or-pause-police-use-of-flock-cameras-by-december-31

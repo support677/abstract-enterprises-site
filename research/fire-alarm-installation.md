@@ -10824,3 +10824,92 @@ Sources:
 - https://www.nyc.gov/html/dob/downloads/bldgs_code/bcrs17.pdf
 - https://rules.cityofnewyork.us/wp-content/uploads/2022/08/fire-alarm-rule-amendments-104-02-104-04-105-01-3-16-23-revised-promulgation-final.pdf
 - https://www.nyc.gov/assets/fdny/downloads/pdf/business/doc-app-requirements-by-type.pdf
+
+## Westchester, Westchester — /fire-alarm-installation-westchester-county-new-york (factory research, 2026-12-25)
+
+- Westchester County is not the permitting authority for every fire-alarm project: approvals are handled by the municipality where the building is located. A local contractor’s page should distinguish the county from its cities, towns, and villages. — https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-westchester-county-new-york
+- New York’s 2024 Fire Code covers fire-alarm systems in new and existing buildings and requires installation and monitoring under its provisions and NFPA 72. — https://dos.ny.gov/system/files/documents/2025/03/2024-fcnys.pdf
+- New York State says fire-alarm installers must meet state licensing requirements, including at least 81 hours of qualifying education and passing an installer examination. — https://dos.ny.gov/fire-alarm-installer
+- Greenburgh’s application calls for signed and sealed device-location drawings, a separate electrical/low-voltage permit application for wiring, and a NYEIS application. It also says fire-alarm devices must be installed by a New York State-licensed alarm installer. — https://www.greenburghny.com/DocumentCenter/View/224/Fire-Alarm-Permit-PDF
+- Greenburgh’s low-voltage permit application says a separate fire-alarm application is required to install a fire-alarm device. — https://www.greenburghny.com/DocumentCenter/View/220/Electrical---Low-Voltage-Permit-Application-PDF
+- New Rochelle requires an application, stamped plans, and device information sheets for commercial or multifamily fire-alarm installations; installation may begin after plan review is complete. — https://www.newrochelleny.gov/674/Installation-or-Removal
+- Yonkers’ plan-review requirements call for stamped plans and calculations, equipment specifications and data sheets, and a copy of the contractor’s valid New York State alarm-installer business license. — https://www.yonkersny.gov/DocumentCenter/View/5756/Fire-Alarm-Plan-Review-Requirements-PDF?bidId=
+- The New York State Building Code says fire-alarm shop drawings must be prepared in accordance with NFPA 72 and submitted for review and approval before installation. — https://codes.iccsafe.org/content/NYSBC2025P1/chapter-9-fire-protection-and-life-safety-systems
+- Westchester-specific building types, entry or wiring constraints, AV situations, HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit threads, relevant businesses and blocks, and Yelp reviews: EMPTY.
+- Google, Bing, DuckDuckGo, AnswerThePublic, Quora, and AI Overview results were not captured in the available search results; their findings are EMPTY.
+
+### Questions people ask — Fire Alarm Installation in Westchester
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — Fire Alarm Installation in Westchester
+
+- EMPTY — no AI Overview claims or cited sources were captured.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-westchester-county-new-york
+- https://www.lowvoltagenation.com/posts/westchester-county-new-york-fire-alarm-permit-requirements
+- https://dgaconsulting.net/westchester-long-island-fire-protection-approvals/
+- https://www.greenburghny.com/DocumentCenter/View/220/Electrical---Low-Voltage-Permit-Application-PDF
+- https://dos.ny.gov/system/files/documents/2025/01/dos-1587-f-a-security-or-fire-alarm-installer-application_12.2024_0.pdf
+- https://dos.ny.gov/fire-alarm-installer
+- https://www.villageofbronxville.gov/DocumentCenter/View/148/Fire-Alarm-Permit-PDF
+- https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-hudson-valley-ny
+- https://codes.iccsafe.org/content/NYSBC2025P1/chapter-9-fire-protection-and-life-safety-systems
+- https://dos.ny.gov/frequently-asked-questions-security-or-fire-alarm-installer
+- https://www.villageofmamaroneckny.gov/DocumentCenter/View/876/Building-Department-Faq-PDF?bidId=
+- https://www.yonkersny.gov/DocumentCenter/View/5756/Fire-Alarm-Plan-Review-Requirements-PDF?bidId=
+- https://www.greenburghny.com/DocumentCenter/View/224/Fire-Alarm-Permit-PDF
+- https://www.newrochelleny.gov/674/Installation-or-Removal
+- https://dos.ny.gov/system/files/documents/2025/03/2024-fcnys.pdf
+
+## NYC hub, NYC — /fire-alarm-installation-new-york (factory research, 2026-12-25)
+
+- NYC’s fire-alarm application guidance says plans must match the building’s occupancy and include floor plans, a riser diagram, and an operating-sequence matrix; it also calls for proof of occupancy and, where applicable, landmark or flood-hazard compliance documents — https://es.nyc-business.nyc.gov/nycbusiness/description/fire-alarm-application/apply
+- NYC’s business portal says a New York State registered design professional must approve fire-alarm plans, and the system must be complete and pre-tested before an FDNY inspection is requested — https://nyc-business.nyc.gov/nycbusiness/description/fire-alarm-application
+- FDNY’s fire-code chapter says required design and installation documents must be submitted for review and approval before installation; permits are required as specified by the code — https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf
+- FDNY’s installation tips say to confirm whether a fire-alarm system is required, submit the required application materials, and use a NYC-licensed electrician/fire-alarm vendor holding an FDNY Fire Alarm Company Certificate after plan approval — https://www.nyc.gov/assets/fdny/downloads/pdf/business/tips-fire-alarm-systems.pdf
+- NYC’s reference standard says only a person holding a license or special license under the NYC Electrical Code may install, alter, or repair fire-alarm wiring or apparatus — https://www.nyc.gov/html/dob/downloads/bldgs_code/bcrs17.pdf
+- FDNY’s FA-28 guide describes professional certification for completed, tested installations and lists supporting documents including Project Authorization, the system approval letter, and an electrician’s sign-off — https://www.nyc.gov/assets/fdny/downloads/pdf/codes/FA-28%20Instructions.pdf
+- FDNY’s restaurant guide says certain restaurant fire-alarm systems must be installed by NYC DOB-licensed electrical contractors and programmed by an S-97/S-98 Certificate of Fitness holder employed by an approved company — https://www.nyc.gov/assets/fdny/downloads/pdf/business/restaurant-fire-safety-guide.pdf
+- NYC’s fire-alarm variance page identifies the NYC Building Code, Electrical Code, and NFPA 72 as applicable requirements for those variance cases — https://nyc-business.nyc.gov/nycbusiness/description/fire-alarm-variance
+- NYC-specific building types, neighborhood businesses or blocks, HPD violations, 311 complaints, DOB permit examples, LPC rules beyond the application’s landmark-document reference, local news, Reddit threads, Yelp reviews, and service-specific wiring/AV conditions: EMPTY
+- Google PAA/PASF, AnswerThePublic-style questions, Bing and DuckDuckGo question results, Quora, and other platform questions: EMPTY
+- Google AI Overview claims and cited sources for the requested searches: EMPTY
+
+### Questions people ask — Fire Alarm Installation in NYC hub
+
+EMPTY
+
+### AI Overview — Fire Alarm Installation in NYC hub
+
+EMPTY
+
+Sources:
+- https://nyc-business.nyc.gov/nycbusiness/description/fire-alarm-application
+- https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf
+- https://es.nyc-business.nyc.gov/nycbusiness/description/fire-alarm-application/apply
+- https://es.nyc-business.nyc.gov/nycbusiness/description/engineering-application
+- https://www.nyc.gov/html/dob/downloads/bldgs_code/bc27s17.pdf
+- https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf
+- https://www.nyc.gov/html/dob/downloads/bldgs_code/bcrs17.pdf
+- https://a856-cityrecord.nyc.gov/Search/GetFile?sectionId=4&requestId=20250918014&requestStatus=Archived&documentId=42709
+- https://nyc-business.nyc.gov/nycbusiness/description/fire-alarm-variance
+- https://www.nyc.gov/assets/fdny/downloads/pdf/business/tips-fire-alarm-systems.pdf
+- https://www.nyc.gov/assets/buildings/pdf/req_items_ref_guide.pdf
+- https://www.nyc.gov/assets/fdny/downloads/pdf/codes/FA-28%20Instructions.pdf
+- https://www.nyc.gov/assets/fdny/downloads/pdf/business/restaurant-fire-safety-guide.pdf
+- https://pl.nyc-business.nyc.gov/nycbusiness/description/engineering-application/after_apply
+- https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf
