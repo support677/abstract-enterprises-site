@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-25: 0 built, $0.00
+Last run 2026-12-26: 2 built, $0.06; 0 long questions in Search Console -> 0 new
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -20,3 +20,9 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | Which CCTV brand is best for home? |  |  |  | built |
 | What are 10 disadvantages of using CCTV? |  |  |  | built |
 | What are the best home security systems in 2026? |  |  |  | built |
+| Do you tip a TV mount guy? |  |  |  | built |
+| How to find a good spot to mount a TV? |  |  |  | built |
+| What are the best brands of TV mounts? |  |  |  | todo |
+| Which TV mount is better, onn or sanus? |  |  |  | todo |
+| Which ethernet cable companies are reputable? |  |  |  | todo |
+| What are the best brands of structured cabling? |  |  |  | todo |

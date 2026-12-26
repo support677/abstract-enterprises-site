@@ -159,20 +159,22 @@
  {
   "query": "Do you tip a TV mount guy?",
   "slug": "do-you-tip-a-tv-mount-guy",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-26",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc",
+  "built": "2026-12-26"
  },
  {
   "query": "How to find a good spot to mount a TV?",
   "slug": "how-to-find-a-good-spot-to-mount-a-tv",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-26",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc",
+  "built": "2026-12-26"
  },
  {
   "query": "What are the best brands of TV mounts?",
