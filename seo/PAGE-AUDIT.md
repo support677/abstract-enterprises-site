@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-26 01:54 UTC)
+# Blueprint audit (2026-12-26 04:50 UTC)
 
-Checked so far: 3,430 of 3,431 service pages (sweep position 1,689).
+Checked so far: 3,430 of 3,431 service pages (sweep position 1,989).
 Pass the full blueprint check: 388. Fail: 3,042.
-Sent back to the factory for a rebuild this run: 4 (fire-alarm-installation-prospect-lefferts-gardens-brooklyn-ny, fire-alarm-installation-silver-beach-bronx-ny, fire-alarm-installation-soundview-bronx-ny, fire-alarm-installation-spuyten-duyvil-bronx-ny)
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
