@@ -78,7 +78,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 1389
+"cursor": 1689
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2026-12-25",
@@ -73419,8 +73419,8 @@
 ]
 },
 "fire-alarm-installation-edenwald-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Edenwald is the far northeast corner of the Bronx, just below the Mount Vernon line, and its biggest building '",
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-edenwald-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-edenwald-bronx-ny)",
@@ -73431,6 +73431,7 @@
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "answer-first: first sentence under the HN doesnXfire alarm installationXEdenwald is the far northeas",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-e",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -73439,7 +73440,7 @@
 ]
 },
 "fire-alarm-installation-edgewater-park-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 987,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -73526,7 +73527,7 @@
 ]
 },
 "fire-alarm-installation-fairmount-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,469 (required 12,000-25,000)",
@@ -73662,8 +73663,8 @@
 ]
 },
 "fire-alarm-installation-fieldston-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Fieldston is known for landmarked houses on private streets, but the buildings the fire code reaches here are '",
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-fieldston-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-fieldston-bronx-ny)",
@@ -73674,6 +73675,7 @@
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "answer-first: first sentence under the HN doesnXfire alarm installationXFieldston is known for landm",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-f",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -73682,7 +73684,7 @@
 ]
 },
 "fire-alarm-installation-fiske-terrace-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 987,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -73769,8 +73771,8 @@
 ]
 },
 "fire-alarm-installation-flatbush-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-flatbush-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-flatbush-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -73780,6 +73782,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-f",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -73788,8 +73791,8 @@
 ]
 },
 "fire-alarm-installation-flatlands-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-flatlands-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-flatlands-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -73799,6 +73802,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-f",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> og:description",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
@@ -73808,7 +73812,7 @@
 ]
 },
 "fire-alarm-installation-fordham-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,472 (required 12,000-25,000)",
@@ -73944,8 +73948,8 @@
 ]
 },
 "fire-alarm-installation-fort-greene-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-fort-greene-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-fort-greene-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -73955,6 +73959,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-f",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> og:description",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
@@ -73964,8 +73969,8 @@
 ]
 },
 "fire-alarm-installation-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Fort Hamilton is the small corner of Brooklyn south of 86th Street that grew up outside the gate of an Army po'",
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-fort-hamilton-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-fort-hamilton-brooklyn-ny)",
@@ -73976,6 +73981,7 @@
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "answer-first: first sentence under the HN doesnXfire alarm installationXFort Hamilton is the small c",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-f",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -73984,8 +73990,8 @@
 ]
 },
 "fire-alarm-installation-foxhurst-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Foxhurst is where the South Bronx\\'s most famous firehouse, the Engine 82 and Ladder 31 \"Big House\" on Interval'",
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-foxhurst-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-foxhurst-bronx-ny)",
@@ -73996,6 +74002,7 @@
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "answer-first: first sentence under the HN doesnXfire alarm installationXFoxhurst is where the South ",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-f",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -74004,8 +74011,8 @@
 ]
 },
 "fire-alarm-installation-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-fulton-ferry-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-fulton-ferry-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -74015,6 +74022,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-f",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -74023,8 +74031,8 @@
 ]
 },
 "fire-alarm-installation-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Gerritsen Beach is a peninsula of bungalows at the end of one avenue, so its commercial fire alarm work comes '",
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-gerritsen-beach-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-gerritsen-beach-brooklyn-ny)",
@@ -74035,6 +74043,7 @@
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "answer-first: first sentence under the HN doesnXfire alarm installationXGerritsen Beach is a peninsu",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-g",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -74043,8 +74052,8 @@
 ]
 },
 "fire-alarm-installation-gowanus-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-gowanus-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-gowanus-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -74054,6 +74063,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-g",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> og:description",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
@@ -74063,8 +74073,8 @@
 ]
 },
 "fire-alarm-installation-gravesend-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-gravesend-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-gravesend-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -74074,6 +74084,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-g",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> og:description",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
@@ -74083,8 +74094,8 @@
 ]
 },
 "fire-alarm-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-greenpoint-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-greenpoint-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -74094,6 +74105,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-g",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> og:description",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
@@ -74103,8 +74115,8 @@
 ]
 },
 "fire-alarm-installation-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-greenwood-heights-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-greenwood-heights-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -74114,6 +74126,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-g",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -74122,7 +74135,7 @@
 ]
 },
 "fire-alarm-installation-harding-park-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 987,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -74209,8 +74222,8 @@
 ]
 },
 "fire-alarm-installation-highbridge-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Highbridge is built on a ridge.'",
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-highbridge-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-highbridge-bronx-ny)",
@@ -74221,6 +74234,7 @@
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "answer-first: first sentence under the HN doesnXfire alarm installationXHighbridge is built on a rid",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-h",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -74229,7 +74243,7 @@
 ]
 },
 "fire-alarm-installation-highland-park-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 983,
 "first": [
 "Service schema: provider must be the page's LocalBusiness (its @id or a LocalBusiness node)",
@@ -74312,7 +74326,7 @@
 ]
 },
 "fire-alarm-installation-homecrest-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1023,
 "first": [
 "rendered word count 8,319 (required 12,000-25,000)",
@@ -74435,7 +74449,7 @@
 ]
 },
 "fire-alarm-installation-hudson-hill-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,513 (required 12,000-25,000)",
@@ -74571,7 +74585,7 @@
 ]
 },
 "fire-alarm-installation-hudson-valley-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 7,
 "first": [
 "Service schema: areaServed must name the page's area (Hudson Valley)",
@@ -74590,8 +74604,8 @@
 ]
 },
 "fire-alarm-installation-hunts-point-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-hunts-point-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-hunts-point-bronx-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -74601,6 +74615,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-h",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -74609,7 +74624,7 @@
 ]
 },
 "fire-alarm-installation-indian-village-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,506 (required 12,000-25,000)",
@@ -74745,8 +74760,8 @@
 ]
 },
 "fire-alarm-installation-jerome-park-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Jerome Park is a neighborhood built around a 94-acre reservoir and lined with schools.'",
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-jerome-park-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-jerome-park-bronx-ny)",
@@ -74757,6 +74772,7 @@
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "answer-first: first sentence under the HN doesnXfire alarm installationXJerome Park is a neighborhoo",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-j",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -74765,8 +74781,8 @@
 ]
 },
 "fire-alarm-installation-kensington-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-kensington-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-kensington-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -74776,6 +74792,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-k",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -74784,8 +74801,8 @@
 ]
 },
 "fire-alarm-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Kingsbridge shops under steel.'",
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-kingsbridge-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-kingsbridge-bronx-ny)",
@@ -74796,6 +74813,7 @@
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "answer-first: first sentence under the HN doesnXfire alarm installationXKingsbridge shops under stee",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-k",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -74804,8 +74822,8 @@
 ]
 },
 "fire-alarm-installation-kingsbridge-heights-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-kingsbridge-heights-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-kingsbridge-heights-bronx-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -74815,6 +74833,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-k",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -74823,8 +74842,8 @@
 ]
 },
 "fire-alarm-installation-laconia-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 8,
+"checked": "2026-12-26",
+"fails": 9,
 "first": [
 "answer-first: first sentence under the H1 doesn't name the service ('fire alarm installation'): 'Laconia is mostly brick houses, which is exactly why its few code-required buildings matter so much.'",
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-laconia-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-laconia-bronx-ny)",
@@ -74835,6 +74854,7 @@
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "answer-first: first sentence under the HN doesnXfire alarm installationXLaconia is mostly brick hous",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-l",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -74843,7 +74863,7 @@
 ]
 },
 "fire-alarm-installation-locust-point-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,507 (required 12,000-25,000)",
@@ -74979,7 +74999,7 @@
 ]
 },
 "fire-alarm-installation-long-island-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 7,
 "first": [
 "Service schema: areaServed must name the page's area (Long Island)",
@@ -74998,8 +75018,8 @@
 ]
 },
 "fire-alarm-installation-longwood-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-longwood-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-longwood-bronx-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -75009,6 +75029,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-l",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -75017,7 +75038,7 @@
 ]
 },
 "fire-alarm-installation-madison-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1023,
 "first": [
 "rendered word count 8,321 (required 12,000-25,000)",
@@ -75140,7 +75161,7 @@
 ]
 },
 "fire-alarm-installation-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1022,
 "first": [
 "rendered word count 8,370 (required 12,000-25,000)",
@@ -75262,7 +75283,7 @@
 ]
 },
 "fire-alarm-installation-manhattan-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 7,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-manhattan-ny > /fire-alarm-installation-manhattan-ny (found / > /fire-alarm-installation-nyc > /fire-alarm-installation-manhattan-ny)",
@@ -75281,8 +75302,8 @@
 ]
 },
 "fire-alarm-installation-mapleton-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-mapleton-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-mapleton-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -75292,6 +75313,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-m",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -75300,7 +75322,7 @@
 ]
 },
 "fire-alarm-installation-marine-park-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1023,
 "first": [
 "rendered word count 8,364 (required 12,000-25,000)",
@@ -75423,7 +75445,7 @@
 ]
 },
 "fire-alarm-installation-melrose-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,483 (required 12,000-25,000)",
@@ -75559,8 +75581,8 @@
 ]
 },
 "fire-alarm-installation-midwood-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-midwood-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-midwood-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -75570,6 +75592,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-m",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -75578,7 +75601,7 @@
 ]
 },
 "fire-alarm-installation-mill-basin-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1024,
 "first": [
 "rendered word count 8,366 (required 12,000-25,000)",
@@ -75702,8 +75725,8 @@
 ]
 },
 "fire-alarm-installation-morris-heights-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-morris-heights-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-morris-heights-bronx-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -75713,6 +75736,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-m",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -75721,8 +75745,8 @@
 ]
 },
 "fire-alarm-installation-morris-park-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-morris-park-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-morris-park-bronx-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -75732,6 +75756,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-m",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -75740,8 +75765,8 @@
 ]
 },
 "fire-alarm-installation-morrisania-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-morrisania-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-morrisania-bronx-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -75751,6 +75776,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-m",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -75759,7 +75785,7 @@
 ]
 },
 "fire-alarm-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,506 (required 12,000-25,000)",
@@ -75895,8 +75921,8 @@
 ]
 },
 "fire-alarm-installation-mount-eden-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-mount-eden-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-mount-eden-bronx-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -75906,6 +75932,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-m",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -75914,8 +75941,8 @@
 ]
 },
 "fire-alarm-installation-mount-hope-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-mount-hope-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-mount-hope-bronx-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -75925,6 +75952,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-m",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -75933,7 +75961,7 @@
 ]
 },
 "fire-alarm-installation-nassau-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 6,
 "first": [
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -75951,8 +75979,8 @@
 ]
 },
 "fire-alarm-installation-new-lots-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-new-lots-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-new-lots-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -75962,6 +75990,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-n",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -75970,8 +75999,8 @@
 ]
 },
 "fire-alarm-installation-new-utrecht-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-new-utrecht-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-new-utrecht-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -75981,6 +76010,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-n",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -75989,27 +76019,14 @@
 ]
 },
 "fire-alarm-installation-new-york": {
-"checked": "2026-12-24",
-"fails": 7,
-"first": [
-"BreadcrumbList must be / > /fire-alarm-installation-new-york (found / > /fire-alarm-installation-nyc > /fire-alarm-installation-new-york)",
-"no visible \"Last updated <Month D, YYYY>\" date",
-"missing <meta> og:description",
-"missing <meta> twitter:card"
-],
-"kinds": [
-"BreadcrumbList must be / > /fire-alarm-installation-new-york (found / > /fire-alarm-installation-nyc",
-"missing <meta> og:description",
-"missing <meta> twitter:card",
-"missing <meta> twitter:description",
-"missing <meta> twitter:image",
-"missing <meta> twitter:title",
-"no visible X date"
-]
+"checked": "2026-12-26",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "fire-alarm-installation-norwood-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-norwood-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-norwood-bronx-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -76019,6 +76036,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-n",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -76027,7 +76045,7 @@
 ]
 },
 "fire-alarm-installation-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 7,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-ny (found / > /fire-alarm-installation-nyc > /fire-alarm-installation-ny)",
@@ -76046,7 +76064,7 @@
 ]
 },
 "fire-alarm-installation-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 6,
 "first": [
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -76064,8 +76082,8 @@
 ]
 },
 "fire-alarm-installation-ocean-hill-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-ocean-hill-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-ocean-hill-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -76075,6 +76093,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-o",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -76083,7 +76102,7 @@
 ]
 },
 "fire-alarm-installation-ocean-parkway-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1022,
 "first": [
 "rendered word count 8,361 (required 12,000-25,000)",
@@ -76205,8 +76224,8 @@
 ]
 },
 "fire-alarm-installation-olinville-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-olinville-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-olinville-bronx-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -76216,6 +76235,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-o",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -76224,7 +76244,7 @@
 ]
 },
 "fire-alarm-installation-orange-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 6,
 "first": [
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -76242,8 +76262,8 @@
 ]
 },
 "fire-alarm-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-park-slope-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-park-slope-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -76253,6 +76273,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-p",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -76261,7 +76282,7 @@
 ]
 },
 "fire-alarm-installation-park-versailles-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1035,
 "first": [
 "rendered word count 9,503 (required 12,000-25,000)",
@@ -76396,8 +76417,8 @@
 ]
 },
 "fire-alarm-installation-parkchester-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-parkchester-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-parkchester-bronx-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -76407,6 +76428,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-p",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -76415,7 +76437,7 @@
 ]
 },
 "fire-alarm-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,504 (required 12,000-25,000)",
@@ -76551,7 +76573,7 @@
 ]
 },
 "fire-alarm-installation-pelham-gardens-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,504 (required 12,000-25,000)",
@@ -76687,8 +76709,8 @@
 ]
 },
 "fire-alarm-installation-pelham-parkway-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-pelham-parkway-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-pelham-parkway-bronx-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -76698,6 +76720,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-p",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -76706,8 +76729,8 @@
 ]
 },
 "fire-alarm-installation-port-morris-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-port-morris-bronx-ny (found / > /fire-alarm-installation-bronx-ny > /fire-alarm-installation-port-morris-bronx-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -76717,6 +76740,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-bronx-ny > /fire-",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-p",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -76725,8 +76749,8 @@
 ]
 },
 "fire-alarm-installation-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 7,
+"checked": "2026-12-26",
+"fails": 8,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-prospect-heights-brooklyn-ny (found / > /fire-alarm-installation-brooklyn-ny > /fire-alarm-installation-prospect-heights-brooklyn-ny)",
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -76736,6 +76760,7 @@
 "kinds": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-brooklyn-ny > /fi",
 "live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-p",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in",
 "missing <meta> twitter:card",
 "missing <meta> twitter:description",
 "missing <meta> twitter:image",
@@ -76744,27 +76769,31 @@
 ]
 },
 "fire-alarm-installation-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-prospect-lefferts-gardens-brooklyn-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-prospect-lefferts-gardens-brooklyn-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-prospect-lefferts-gardens-brooklyn-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-p"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-p",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-prospect-park-south-brooklyn-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-prospect-park-south-brooklyn-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-prospect-park-south-brooklyn-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-p"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-p",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-putnam-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 6,
 "first": [
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -76782,13 +76811,13 @@
 ]
 },
 "fire-alarm-installation-queens-new-york": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "fire-alarm-installation-remsen-village-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1022,
 "first": [
 "rendered word count 8,365 (required 12,000-25,000)",
@@ -76910,17 +76939,19 @@
 ]
 },
 "fire-alarm-installation-ridgewood-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-ridgewood-brooklyn-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-ridgewood-brooklyn-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-ridgewood-brooklyn-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-r"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-r",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-riverdale-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,481 (required 12,000-25,000)",
@@ -77056,7 +77087,7 @@
 ]
 },
 "fire-alarm-installation-rockland-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 6,
 "first": [
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -77074,27 +77105,31 @@
 ]
 },
 "fire-alarm-installation-schuylerville-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-schuylerville-bronx-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-schuylerville-bronx-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-schuylerville-bronx-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-sea-gate-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-sea-gate-brooklyn-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-sea-gate-brooklyn-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-sea-gate-brooklyn-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1022,
 "first": [
 "rendered word count 8,364 (required 12,000-25,000)",
@@ -77216,47 +77251,55 @@
 ]
 },
 "fire-alarm-installation-silver-beach-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-silver-beach-bronx-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-silver-beach-bronx-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-silver-beach-bronx-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-soundview-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-soundview-bronx-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-soundview-bronx-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-soundview-bronx-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-south-slope-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-south-slope-brooklyn-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-south-slope-brooklyn-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-south-slope-brooklyn-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-south-williamsburg-brooklyn-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-south-williamsburg-brooklyn-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-south-williamsburg-brooklyn-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-spring-creek-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1022,
 "first": [
 "rendered word count 8,364 (required 12,000-25,000)",
@@ -77378,27 +77421,31 @@
 ]
 },
 "fire-alarm-installation-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-spuyten-duyvil-bronx-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-spuyten-duyvil-bronx-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-spuyten-duyvil-bronx-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-starrett-city-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-starrett-city-brooklyn-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-starrett-city-brooklyn-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-starrett-city-brooklyn-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-staten-island-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 7,
 "first": [
 "BreadcrumbList must be / > /fire-alarm-installation-nyc > /fire-alarm-installation-staten-island-ny > /fire-alarm-installation-staten-island-ny (found / > /fire-alarm-installation-nyc > /fire-alarm-installation-staten-island-ny)",
@@ -77417,17 +77464,19 @@
 ]
 },
 "fire-alarm-installation-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-stuyvesant-heights-brooklyn-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-stuyvesant-heights-brooklyn-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-stuyvesant-heights-brooklyn-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-s",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-suffolk-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 6,
 "first": [
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -77445,7 +77494,7 @@
 ]
 },
 "fire-alarm-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1023,
 "first": [
 "rendered word count 8,364 (required 12,000-25,000)",
@@ -77568,27 +77617,31 @@
 ]
 },
 "fire-alarm-installation-the-hub-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-the-hub-bronx-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-the-hub-bronx-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-the-hub-bronx-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-t"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-t",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-throggs-neck-bronx-ny": {
-"checked": "2026-12-24",
-"fails": 1,
+"checked": "2026-12-26",
+"fails": 2,
 "first": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-throggs-neck-bronx-ny"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-throggs-neck-bronx-ny",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-installation-throggs-neck-bronx-ny"
 ],
 "kinds": [
-"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-t"
+"live sibling fire-alarm-installation-queens-new-york doesn't link back to /fire-alarm-installation-t",
+"live sibling fire-alarm-installation-westchester-county-new-york doesn't link back to /fire-alarm-in"
 ]
 },
 "fire-alarm-installation-tremont-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,485 (required 12,000-25,000)",
@@ -77724,7 +77777,7 @@
 ]
 },
 "fire-alarm-installation-ulster-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 6,
 "first": [
 "no visible \"Last updated <Month D, YYYY>\" date",
@@ -77742,7 +77795,7 @@
 ]
 },
 "fire-alarm-installation-unionport-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,480 (required 12,000-25,000)",
@@ -77878,7 +77931,7 @@
 ]
 },
 "fire-alarm-installation-university-heights-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1035,
 "first": [
 "rendered word count 9,508 (required 12,000-25,000)",
@@ -78013,7 +78066,7 @@
 ]
 },
 "fire-alarm-installation-van-cortlandt-village-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1035,
 "first": [
 "rendered word count 9,528 (required 12,000-25,000)",
@@ -78148,7 +78201,7 @@
 ]
 },
 "fire-alarm-installation-van-nest-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,500 (required 12,000-25,000)",
@@ -78284,7 +78337,7 @@
 ]
 },
 "fire-alarm-installation-vinegar-hill-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1022,
 "first": [
 "rendered word count 8,362 (required 12,000-25,000)",
@@ -78406,7 +78459,7 @@
 ]
 },
 "fire-alarm-installation-wakefield-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,484 (required 12,000-25,000)",
@@ -78542,7 +78595,7 @@
 ]
 },
 "fire-alarm-installation-washingtonville-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1035,
 "first": [
 "rendered word count 9,482 (required 12,000-25,000)",
@@ -78677,7 +78730,7 @@
 ]
 },
 "fire-alarm-installation-weeksville-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1023,
 "first": [
 "rendered word count 8,318 (required 12,000-25,000)",
@@ -78800,7 +78853,7 @@
 ]
 },
 "fire-alarm-installation-west-farms-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,499 (required 12,000-25,000)",
@@ -78936,25 +78989,13 @@
 ]
 },
 "fire-alarm-installation-westchester-county-new-york": {
-"checked": "2026-12-24",
-"fails": 6,
-"first": [
-"no visible \"Last updated <Month D, YYYY>\" date",
-"missing <meta> og:description",
-"missing <meta> twitter:card",
-"missing <meta> twitter:title"
-],
-"kinds": [
-"missing <meta> og:description",
-"missing <meta> twitter:card",
-"missing <meta> twitter:description",
-"missing <meta> twitter:image",
-"missing <meta> twitter:title",
-"no visible X date"
-]
+"checked": "2026-12-26",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "fire-alarm-installation-westchester-heights-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1035,
 "first": [
 "rendered word count 9,512 (required 12,000-25,000)",
@@ -79089,7 +79130,7 @@
 ]
 },
 "fire-alarm-installation-westchester-square-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1035,
 "first": [
 "rendered word count 9,518 (required 12,000-25,000)",
@@ -79224,7 +79265,7 @@
 ]
 },
 "fire-alarm-installation-williamsbridge-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,480 (required 12,000-25,000)",
@@ -79360,7 +79401,7 @@
 ]
 },
 "fire-alarm-installation-williamsburg-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1022,
 "first": [
 "rendered word count 8,318 (required 12,000-25,000)",
@@ -79482,7 +79523,7 @@
 ]
 },
 "fire-alarm-installation-windsor-terrace-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1022,
 "first": [
 "rendered word count 8,363 (required 12,000-25,000)",
@@ -79604,7 +79645,7 @@
 ]
 },
 "fire-alarm-installation-wingate-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1023,
 "first": [
 "rendered word count 8,316 (required 12,000-25,000)",
@@ -79727,7 +79768,7 @@
 ]
 },
 "fire-alarm-installation-woodlawn-heights-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 987,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -79814,7 +79855,7 @@
 ]
 },
 "fire-alarm-installation-woodstock-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1036,
 "first": [
 "rendered word count 9,486 (required 12,000-25,000)",
@@ -79950,7 +79991,7 @@
 ]
 },
 "fire-alarm-installation-wyckoff-heights-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 1022,
 "first": [
 "rendered word count 8,367 (required 12,000-25,000)",
@@ -80072,7 +80113,7 @@
 ]
 },
 "fire-alarm-technician-jobs-bronx": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 47,
 "first": [
 "rendered word count 1,232 (required 12,000-25,000)",
@@ -80131,7 +80172,7 @@
 ]
 },
 "fire-alarm-technician-jobs-brooklyn": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 45,
 "first": [
 "rendered word count 1,245 (required 12,000-25,000)",
@@ -80188,7 +80229,7 @@
 ]
 },
 "fire-alarm-technician-jobs-dutchess-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 40,
 "first": [
 "rendered word count 1,271 (required 12,000-25,000)",
@@ -80240,7 +80281,7 @@
 ]
 },
 "fire-alarm-technician-jobs-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 33,
 "first": [
 "rendered word count 1,349 (required 12,000-25,000)",
@@ -80285,7 +80326,7 @@
 ]
 },
 "fire-alarm-technician-jobs-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 30,
 "first": [
 "rendered word count 1,325 (required 12,000-25,000)",
@@ -80327,7 +80368,7 @@
 ]
 },
 "fire-alarm-technician-jobs-manhattan": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 47,
 "first": [
 "rendered word count 1,213 (required 12,000-25,000)",
@@ -80386,7 +80427,7 @@
 ]
 },
 "fire-alarm-technician-jobs-nassau-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 39,
 "first": [
 "rendered word count 1,299 (required 12,000-25,000)",
@@ -80437,7 +80478,7 @@
 ]
 },
 "fire-alarm-technician-jobs-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 30,
 "first": [
 "rendered word count 1,731 (required 12,000-25,000)",
@@ -80472,7 +80513,7 @@
 ]
 },
 "fire-alarm-technician-jobs-orange-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 40,
 "first": [
 "rendered word count 1,273 (required 12,000-25,000)",
@@ -80524,7 +80565,7 @@
 ]
 },
 "fire-alarm-technician-jobs-putnam-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 40,
 "first": [
 "rendered word count 1,263 (required 12,000-25,000)",
@@ -80576,7 +80617,7 @@
 ]
 },
 "fire-alarm-technician-jobs-queens": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 48,
 "first": [
 "rendered word count 1,224 (required 12,000-25,000)",
@@ -80636,7 +80677,7 @@
 ]
 },
 "fire-alarm-technician-jobs-rockland-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 41,
 "first": [
 "rendered word count 1,271 (required 12,000-25,000)",
@@ -80689,7 +80730,7 @@
 ]
 },
 "fire-alarm-technician-jobs-staten-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 45,
 "first": [
 "rendered word count 1,233 (required 12,000-25,000)",
@@ -80746,7 +80787,7 @@
 ]
 },
 "fire-alarm-technician-jobs-suffolk-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 39,
 "first": [
 "rendered word count 1,323 (required 12,000-25,000)",
@@ -80797,7 +80838,7 @@
 ]
 },
 "fire-alarm-technician-jobs-ulster-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 40,
 "first": [
 "rendered word count 1,279 (required 12,000-25,000)",
@@ -80849,7 +80890,7 @@
 ]
 },
 "fire-alarm-technician-jobs-westchester-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 39,
 "first": [
 "rendered word count 1,297 (required 12,000-25,000)",
@@ -80899,8 +80940,14 @@
 "schema AggregateRating is not ratingValue N / reviewCount N"
 ]
 },
+"first-alert-camera-installation-brooklyn": {
+"checked": "2026-12-26",
+"fails": 0,
+"first": [],
+"kinds": []
+},
 "first-alert-camera-installation-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -80925,7 +80972,7 @@
 ]
 },
 "first-alert-camera-installation-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -80951,7 +80998,7 @@
 ]
 },
 "first-alert-camera-installation-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 12,
 "first": [
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -80975,7 +81022,7 @@
 ]
 },
 "first-alert-camera-installation-prices-bronx": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 152,
 "first": [
 "rendered word count 1,519 (required 12,000-25,000)",
@@ -81045,7 +81092,7 @@
 ]
 },
 "first-alert-camera-installation-prices-brooklyn": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 152,
 "first": [
 "rendered word count 1,476 (required 12,000-25,000)",
@@ -81115,7 +81162,7 @@
 ]
 },
 "first-alert-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 157,
 "first": [
 "rendered word count 1,519 (required 12,000-25,000)",
@@ -81188,7 +81235,7 @@
 ]
 },
 "first-alert-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 142,
 "first": [
 "rendered word count 1,562 (required 12,000-25,000)",
@@ -81260,7 +81307,7 @@
 ]
 },
 "first-alert-camera-installation-prices-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 156,
 "first": [
 "rendered word count 1,519 (required 12,000-25,000)",
@@ -81332,7 +81379,7 @@
 ]
 },
 "first-alert-camera-installation-prices-manhattan": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 157,
 "first": [
 "rendered word count 1,476 (required 12,000-25,000)",
@@ -81405,7 +81452,7 @@
 ]
 },
 "first-alert-camera-installation-prices-nassau-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 157,
 "first": [
 "rendered word count 1,519 (required 12,000-25,000)",
@@ -81478,7 +81525,7 @@
 ]
 },
 "first-alert-camera-installation-prices-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 156,
 "first": [
 "rendered word count 1,476 (required 12,000-25,000)",
@@ -81550,7 +81597,7 @@
 ]
 },
 "first-alert-camera-installation-prices-orange-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 157,
 "first": [
 "rendered word count 1,519 (required 12,000-25,000)",
@@ -81623,7 +81670,7 @@
 ]
 },
 "first-alert-camera-installation-prices-putnam-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 157,
 "first": [
 "rendered word count 1,519 (required 12,000-25,000)",
@@ -81696,7 +81743,7 @@
 ]
 },
 "first-alert-camera-installation-prices-queens": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 157,
 "first": [
 "rendered word count 1,476 (required 12,000-25,000)",
@@ -81769,7 +81816,7 @@
 ]
 },
 "first-alert-camera-installation-prices-rockland-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 157,
 "first": [
 "rendered word count 1,519 (required 12,000-25,000)",
@@ -81842,7 +81889,7 @@
 ]
 },
 "first-alert-camera-installation-prices-staten-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 152,
 "first": [
 "rendered word count 1,519 (required 12,000-25,000)",
@@ -81912,7 +81959,7 @@
 ]
 },
 "first-alert-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 157,
 "first": [
 "rendered word count 1,519 (required 12,000-25,000)",
@@ -81985,7 +82032,7 @@
 ]
 },
 "first-alert-camera-installation-prices-ulster-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 157,
 "first": [
 "rendered word count 1,519 (required 12,000-25,000)",
@@ -82058,7 +82105,7 @@
 ]
 },
 "first-alert-camera-installation-prices-westchester-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 157,
 "first": [
 "rendered word count 1,519 (required 12,000-25,000)",
@@ -82131,7 +82178,7 @@
 ]
 },
 "floodlight-camera-installation-bronx": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 111,
 "first": [
 "rendered word count 6,653 (required 12,000-25,000)",
@@ -82201,7 +82248,7 @@
 ]
 },
 "floodlight-camera-installation-brooklyn": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -82225,7 +82272,7 @@
 ]
 },
 "floodlight-camera-installation-dutchess-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 101,
 "first": [
 "rendered word count 7,394 (required 12,000-25,000)",
@@ -82293,7 +82340,7 @@
 ]
 },
 "floodlight-camera-installation-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 12,
 "first": [
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -82317,7 +82364,7 @@
 ]
 },
 "floodlight-camera-installation-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 94,
 "first": [
 "rendered word count 6,607 (required 12,000-25,000)",
@@ -82382,7 +82429,7 @@
 ]
 },
 "floodlight-camera-installation-manhattan": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 100,
 "first": [
 "rendered word count 6,338 (required 12,000-25,000)",
@@ -82450,7 +82497,7 @@
 ]
 },
 "floodlight-camera-installation-nassau-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 102,
 "first": [
 "rendered word count 6,910 (required 12,000-25,000)",
@@ -82516,7 +82563,7 @@
 ]
 },
 "floodlight-camera-installation-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 98,
 "first": [
 "rendered word count 6,040 (required 12,000-25,000)",
@@ -82580,7 +82627,7 @@
 ]
 },
 "floodlight-camera-installation-orange-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -82605,7 +82652,7 @@
 ]
 },
 "floodlight-camera-installation-putnam-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 11,
 "first": [
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
@@ -82628,7 +82675,7 @@
 ]
 },
 "floodlight-camera-installation-queens": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 111,
 "first": [
 "rendered word count 6,405 (required 12,000-25,000)",
@@ -82698,7 +82745,7 @@
 ]
 },
 "floodlight-camera-installation-rockland-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 101,
 "first": [
 "rendered word count 6,868 (required 12,000-25,000)",
@@ -82767,7 +82814,7 @@
 ]
 },
 "floodlight-camera-installation-staten-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -82791,7 +82838,7 @@
 ]
 },
 "floodlight-camera-installation-suffolk-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 102,
 "first": [
 "rendered word count 7,067 (required 12,000-25,000)",
@@ -82857,7 +82904,7 @@
 ]
 },
 "floodlight-camera-installation-ulster-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 99,
 "first": [
 "rendered word count 7,567 (required 12,000-25,000)",
@@ -82925,7 +82972,7 @@
 ]
 },
 "floodlight-camera-installation-westchester-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 100,
 "first": [
 "rendered word count 7,042 (required 12,000-25,000)",
@@ -82994,7 +83041,7 @@
 ]
 },
 "geovision-camera-installation-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -83019,7 +83066,7 @@
 ]
 },
 "geovision-camera-installation-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -83044,7 +83091,7 @@
 ]
 },
 "geovision-camera-installation-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -83070,7 +83117,7 @@
 ]
 },
 "geovision-camera-installation-prices-bronx": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 279,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -83178,7 +83225,7 @@
 ]
 },
 "geovision-camera-installation-prices-brooklyn": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 279,
 "first": [
 "rendered word count 3,953 (required 12,000-25,000)",
@@ -83286,7 +83333,7 @@
 ]
 },
 "geovision-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -83397,7 +83444,7 @@
 ]
 },
 "geovision-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 269,
 "first": [
 "rendered word count 4,043 (required 12,000-25,000)",
@@ -83507,7 +83554,7 @@
 ]
 },
 "geovision-camera-installation-prices-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 283,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -83617,7 +83664,7 @@
 ]
 },
 "geovision-camera-installation-prices-manhattan": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 284,
 "first": [
 "rendered word count 3,953 (required 12,000-25,000)",
@@ -83728,7 +83775,7 @@
 ]
 },
 "geovision-camera-installation-prices-nassau-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -83839,7 +83886,7 @@
 ]
 },
 "geovision-camera-installation-prices-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 283,
 "first": [
 "rendered word count 3,953 (required 12,000-25,000)",
@@ -83949,7 +83996,7 @@
 ]
 },
 "geovision-camera-installation-prices-orange-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -84060,7 +84107,7 @@
 ]
 },
 "geovision-camera-installation-prices-putnam-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -84171,7 +84218,7 @@
 ]
 },
 "geovision-camera-installation-prices-queens": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 284,
 "first": [
 "rendered word count 3,953 (required 12,000-25,000)",
@@ -84282,7 +84329,7 @@
 ]
 },
 "geovision-camera-installation-prices-rockland-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -84393,7 +84440,7 @@
 ]
 },
 "geovision-camera-installation-prices-staten-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 279,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -84501,7 +84548,7 @@
 ]
 },
 "geovision-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -84612,7 +84659,7 @@
 ]
 },
 "geovision-camera-installation-prices-ulster-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -84723,7 +84770,7 @@
 ]
 },
 "geovision-camera-installation-prices-westchester-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -84834,7 +84881,7 @@
 ]
 },
 "google-nest-camera-installation-brooklyn": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -84858,7 +84905,7 @@
 ]
 },
 "google-nest-camera-installation-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -84883,7 +84930,7 @@
 ]
 },
 "google-nest-camera-installation-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -84908,7 +84955,7 @@
 ]
 },
 "google-nest-camera-installation-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -84933,7 +84980,7 @@
 ]
 },
 "google-nest-camera-installation-prices-bronx": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 139,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85006,7 +85053,7 @@
 ]
 },
 "google-nest-camera-installation-prices-brooklyn": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 139,
 "first": [
 "rendered word count 1,314 (required 12,000-25,000)",
@@ -85079,7 +85126,7 @@
 ]
 },
 "google-nest-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85155,7 +85202,7 @@
 ]
 },
 "google-nest-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 129,
 "first": [
 "rendered word count 1,400 (required 12,000-25,000)",
@@ -85230,7 +85277,7 @@
 ]
 },
 "google-nest-camera-installation-prices-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 143,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85305,7 +85352,7 @@
 ]
 },
 "google-nest-camera-installation-prices-manhattan": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 144,
 "first": [
 "rendered word count 1,314 (required 12,000-25,000)",
@@ -85381,7 +85428,7 @@
 ]
 },
 "google-nest-camera-installation-prices-nassau-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85457,7 +85504,7 @@
 ]
 },
 "google-nest-camera-installation-prices-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 143,
 "first": [
 "rendered word count 1,324 (required 12,000-25,000)",
@@ -85532,7 +85579,7 @@
 ]
 },
 "google-nest-camera-installation-prices-orange-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85608,7 +85655,7 @@
 ]
 },
 "google-nest-camera-installation-prices-putnam-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85684,7 +85731,7 @@
 ]
 },
 "google-nest-camera-installation-prices-queens": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 144,
 "first": [
 "rendered word count 1,314 (required 12,000-25,000)",
@@ -85760,7 +85807,7 @@
 ]
 },
 "google-nest-camera-installation-prices-rockland-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85836,7 +85883,7 @@
 ]
 },
 "google-nest-camera-installation-prices-staten-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 139,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85909,7 +85956,7 @@
 ]
 },
 "google-nest-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85985,7 +86032,7 @@
 ]
 },
 "google-nest-camera-installation-prices-ulster-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -86061,7 +86108,7 @@
 ]
 },
 "google-nest-camera-installation-prices-westchester-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -86137,7 +86184,7 @@
 ]
 },
 "guarding-vision-app-support-repair-bronx": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 226,
 "first": [
 "rendered word count 3,759 (required 12,000-25,000)",
@@ -86240,7 +86287,7 @@
 ]
 },
 "guarding-vision-app-support-repair-brooklyn": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 226,
 "first": [
 "rendered word count 3,760 (required 12,000-25,000)",
@@ -86343,7 +86390,7 @@
 ]
 },
 "guarding-vision-app-support-repair-dutchess-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 227,
 "first": [
 "rendered word count 3,765 (required 12,000-25,000)",
@@ -86447,7 +86494,7 @@
 ]
 },
 "guarding-vision-app-support-repair-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 218,
 "first": [
 "rendered word count 3,773 (required 12,000-25,000)",
@@ -86542,7 +86589,7 @@
 ]
 },
 "guarding-vision-app-support-repair-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 212,
 "first": [
 "rendered word count 3,770 (required 12,000-25,000)",
@@ -86631,7 +86678,7 @@
 ]
 },
 "guarding-vision-app-support-repair-manhattan": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 226,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -86734,7 +86781,7 @@
 ]
 },
 "guarding-vision-app-support-repair-nassau-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 228,
 "first": [
 "rendered word count 3,775 (required 12,000-25,000)",
@@ -86839,7 +86886,7 @@
 ]
 },
 "guarding-vision-app-support-repair-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 226,
 "first": [
 "rendered word count 3,766 (required 12,000-25,000)",
@@ -86942,7 +86989,7 @@
 ]
 },
 "guarding-vision-app-support-repair-orange-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 227,
 "first": [
 "rendered word count 3,769 (required 12,000-25,000)",
@@ -87046,7 +87093,7 @@
 ]
 },
 "guarding-vision-app-support-repair-putnam-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 227,
 "first": [
 "rendered word count 3,764 (required 12,000-25,000)",
@@ -87150,7 +87197,7 @@
 ]
 },
 "guarding-vision-app-support-repair-queens": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 226,
 "first": [
 "rendered word count 3,756 (required 12,000-25,000)",
@@ -87253,7 +87300,7 @@
 ]
 },
 "guarding-vision-app-support-repair-rockland-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 227,
 "first": [
 "rendered word count 3,773 (required 12,000-25,000)",
@@ -87357,7 +87404,7 @@
 ]
 },
 "guarding-vision-app-support-repair-staten-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 226,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -87460,7 +87507,7 @@
 ]
 },
 "guarding-vision-app-support-repair-suffolk-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 228,
 "first": [
 "rendered word count 3,779 (required 12,000-25,000)",
@@ -87565,7 +87612,7 @@
 ]
 },
 "guarding-vision-app-support-repair-ulster-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 227,
 "first": [
 "rendered word count 3,771 (required 12,000-25,000)",
@@ -87669,7 +87716,7 @@
 ]
 },
 "guarding-vision-app-support-repair-westchester-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 227,
 "first": [
 "rendered word count 3,775 (required 12,000-25,000)",
@@ -87773,7 +87820,7 @@
 ]
 },
 "gw-security-camera-installation-prices-bronx": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 397,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -87841,7 +87888,7 @@
 ]
 },
 "gw-security-camera-installation-prices-brooklyn": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 397,
 "first": [
 "rendered word count 8,337 (required 12,000-25,000)",
@@ -87909,7 +87956,7 @@
 ]
 },
 "gw-security-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -87980,7 +88027,7 @@
 ]
 },
 "gw-security-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 387,
 "first": [
 "rendered word count 8,427 (required 12,000-25,000)",
@@ -88050,7 +88097,7 @@
 ]
 },
 "gw-security-camera-installation-prices-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 401,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88120,7 +88167,7 @@
 ]
 },
 "gw-security-camera-installation-prices-manhattan": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 402,
 "first": [
 "rendered word count 8,337 (required 12,000-25,000)",
@@ -88191,7 +88238,7 @@
 ]
 },
 "gw-security-camera-installation-prices-nassau-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88262,7 +88309,7 @@
 ]
 },
 "gw-security-camera-installation-prices-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 401,
 "first": [
 "rendered word count 8,337 (required 12,000-25,000)",
@@ -88332,7 +88379,7 @@
 ]
 },
 "gw-security-camera-installation-prices-orange-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88403,7 +88450,7 @@
 ]
 },
 "gw-security-camera-installation-prices-putnam-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88474,7 +88521,7 @@
 ]
 },
 "gw-security-camera-installation-prices-queens": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 402,
 "first": [
 "rendered word count 8,337 (required 12,000-25,000)",
@@ -88545,7 +88592,7 @@
 ]
 },
 "gw-security-camera-installation-prices-rockland-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88616,7 +88663,7 @@
 ]
 },
 "gw-security-camera-installation-prices-staten-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 397,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88684,7 +88731,7 @@
 ]
 },
 "gw-security-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88755,7 +88802,7 @@
 ]
 },
 "gw-security-camera-installation-prices-ulster-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88826,7 +88873,7 @@
 ]
 },
 "gw-security-camera-installation-prices-westchester-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88897,7 +88944,7 @@
 ]
 },
 "hanwha-camera-installation-brooklyn": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 9,
 "first": [
 "answer-first: first sentence must give the starting price $270 from /hanwha-camera-installation-prices-brooklyn: 'Hanwha camera installation in Brooklyn is mostly a wiring job in old masonry with a camera at the end of each '",
@@ -88918,7 +88965,7 @@
 ]
 },
 "hanwha-camera-installation-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -88945,7 +88992,7 @@
 ]
 },
 "hanwha-camera-installation-prices-bronx": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 346,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89013,7 +89060,7 @@
 ]
 },
 "hanwha-camera-installation-prices-brooklyn": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 346,
 "first": [
 "rendered word count 4,123 (required 12,000-25,000)",
@@ -89081,7 +89128,7 @@
 ]
 },
 "hanwha-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89152,7 +89199,7 @@
 ]
 },
 "hanwha-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 336,
 "first": [
 "rendered word count 4,211 (required 12,000-25,000)",
@@ -89222,7 +89269,7 @@
 ]
 },
 "hanwha-camera-installation-prices-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 350,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89292,7 +89339,7 @@
 ]
 },
 "hanwha-camera-installation-prices-manhattan": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 351,
 "first": [
 "rendered word count 4,123 (required 12,000-25,000)",
@@ -89363,7 +89410,7 @@
 ]
 },
 "hanwha-camera-installation-prices-nassau-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89434,7 +89481,7 @@
 ]
 },
 "hanwha-camera-installation-prices-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 350,
 "first": [
 "rendered word count 4,123 (required 12,000-25,000)",
@@ -89504,7 +89551,7 @@
 ]
 },
 "hanwha-camera-installation-prices-orange-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89575,7 +89622,7 @@
 ]
 },
 "hanwha-camera-installation-prices-putnam-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89646,7 +89693,7 @@
 ]
 },
 "hanwha-camera-installation-prices-queens": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 351,
 "first": [
 "rendered word count 4,123 (required 12,000-25,000)",
@@ -89717,7 +89764,7 @@
 ]
 },
 "hanwha-camera-installation-prices-rockland-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89788,7 +89835,7 @@
 ]
 },
 "hanwha-camera-installation-prices-staten-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 346,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89856,7 +89903,7 @@
 ]
 },
 "hanwha-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89927,7 +89974,7 @@
 ]
 },
 "hanwha-camera-installation-prices-ulster-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89998,7 +90045,7 @@
 ]
 },
 "hanwha-camera-installation-prices-westchester-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -90069,7 +90116,7 @@
 ]
 },
 "hik-connect-app-support-repair-bronx": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 215,
 "first": [
 "rendered word count 3,845 (required 12,000-25,000)",
@@ -90170,7 +90217,7 @@
 ]
 },
 "hik-connect-app-support-repair-brooklyn": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 215,
 "first": [
 "rendered word count 3,831 (required 12,000-25,000)",
@@ -90271,7 +90318,7 @@
 ]
 },
 "hik-connect-app-support-repair-dutchess-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 215,
 "first": [
 "rendered word count 3,839 (required 12,000-25,000)",
@@ -90372,7 +90419,7 @@
 ]
 },
 "hik-connect-app-support-repair-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 212,
 "first": [
 "rendered word count 3,855 (required 12,000-25,000)",
@@ -90470,7 +90517,7 @@
 ]
 },
 "hik-connect-app-support-repair-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 212,
 "first": [
 "rendered word count 3,826 (required 12,000-25,000)",
@@ -90568,7 +90615,7 @@
 ]
 },
 "hik-connect-app-support-repair-manhattan": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -90592,7 +90639,7 @@
 ]
 },
 "hik-connect-app-support-repair-nassau-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 215,
 "first": [
 "rendered word count 3,844 (required 12,000-25,000)",
@@ -90693,7 +90740,7 @@
 ]
 },
 "hik-connect-app-support-repair-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 215,
 "first": [
 "rendered word count 3,805 (required 12,000-25,000)",
@@ -90794,7 +90841,7 @@
 ]
 },
 "hik-connect-app-support-repair-orange-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 215,
 "first": [
 "rendered word count 3,842 (required 12,000-25,000)",
@@ -90895,7 +90942,7 @@
 ]
 },
 "hik-connect-app-support-repair-putnam-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 215,
 "first": [
 "rendered word count 3,837 (required 12,000-25,000)",
@@ -90996,7 +91043,7 @@
 ]
 },
 "hik-connect-app-support-repair-queens": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 215,
 "first": [
 "rendered word count 3,836 (required 12,000-25,000)",
@@ -91097,7 +91144,7 @@
 ]
 },
 "hik-connect-app-support-repair-rockland-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 215,
 "first": [
 "rendered word count 3,841 (required 12,000-25,000)",
@@ -91198,7 +91245,7 @@
 ]
 },
 "hik-connect-app-support-repair-staten-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 215,
 "first": [
 "rendered word count 3,846 (required 12,000-25,000)",
@@ -91299,7 +91346,7 @@
 ]
 },
 "hik-connect-app-support-repair-suffolk-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 215,
 "first": [
 "rendered word count 3,842 (required 12,000-25,000)",
@@ -91400,7 +91447,7 @@
 ]
 },
 "hik-connect-app-support-repair-ulster-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 215,
 "first": [
 "rendered word count 3,836 (required 12,000-25,000)",
@@ -91501,7 +91548,7 @@
 ]
 },
 "hik-connect-app-support-repair-westchester-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 215,
 "first": [
 "rendered word count 3,844 (required 12,000-25,000)",
@@ -91602,55 +91649,55 @@
 ]
 },
 "hikvision-camera-repair-bronx": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-brooklyn": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-queens": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-suffolk-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-westchester-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-security-camera-installation-bronx-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 177,
 "first": [
 "rendered word count 4,660 (required 12,000-25,000)",
@@ -91721,7 +91768,7 @@
 ]
 },
 "hikvision-security-camera-installation-brooklyn-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 166,
 "first": [
 "rendered word count 4,637 (required 12,000-25,000)",
@@ -91791,7 +91838,7 @@
 ]
 },
 "hikvision-security-camera-installation-dutchess-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 221,
 "first": [
 "rendered word count 4,797 (required 12,000-25,000)",
@@ -91866,7 +91913,7 @@
 ]
 },
 "hikvision-security-camera-installation-hudson-valley-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 189,
 "first": [
 "rendered word count 4,908 (required 12,000-25,000)",
@@ -91932,7 +91979,7 @@
 ]
 },
 "hikvision-security-camera-installation-long-island-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -91956,7 +92003,7 @@
 ]
 },
 "hikvision-security-camera-installation-manhattan-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 151,
 "first": [
 "rendered word count 4,505 (required 12,000-25,000)",
@@ -92021,7 +92068,7 @@
 ]
 },
 "hikvision-security-camera-installation-nassau-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 210,
 "first": [
 "rendered word count 4,622 (required 12,000-25,000)",
@@ -92101,7 +92148,7 @@
 ]
 },
 "hikvision-security-camera-installation-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 134,
 "first": [
 "rendered word count 5,098 (required 12,000-25,000)",
@@ -92160,7 +92207,7 @@
 ]
 },
 "hikvision-security-camera-installation-orange-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 202,
 "first": [
 "rendered word count 4,800 (required 12,000-25,000)",
@@ -92236,7 +92283,7 @@
 ]
 },
 "hikvision-security-camera-installation-putnam-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 210,
 "first": [
 "rendered word count 4,774 (required 12,000-25,000)",
@@ -92313,7 +92360,7 @@
 ]
 },
 "hikvision-security-camera-installation-queens-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 188,
 "first": [
 "rendered word count 4,746 (required 12,000-25,000)",
@@ -92387,7 +92434,7 @@
 ]
 },
 "hikvision-security-camera-installation-rockland-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 208,
 "first": [
 "rendered word count 4,631 (required 12,000-25,000)",
@@ -92465,7 +92512,7 @@
 ]
 },
 "hikvision-security-camera-installation-staten-island-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 165,
 "first": [
 "rendered word count 4,795 (required 12,000-25,000)",
@@ -92540,7 +92587,7 @@
 ]
 },
 "hikvision-security-camera-installation-suffolk-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 183,
 "first": [
 "rendered word count 4,870 (required 12,000-25,000)",
@@ -92618,7 +92665,7 @@
 ]
 },
 "hikvision-security-camera-installation-ulster-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -92642,7 +92689,7 @@
 ]
 },
 "hikvision-security-camera-installation-westchester-county-ny": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -92666,7 +92713,7 @@
 ]
 },
 "home-automation-dutchess-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 70,
 "first": [
 "rendered word count 7,589 (required 12,000-25,000)",
@@ -92723,7 +92770,7 @@
 ]
 },
 "home-automation-installation-bronx": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 78,
 "first": [
 "rendered word count 7,284 (required 12,000-25,000)",
@@ -92786,7 +92833,7 @@
 ]
 },
 "home-automation-installation-brooklyn": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 77,
 "first": [
 "rendered word count 8,013 (required 12,000-25,000)",
@@ -92848,7 +92895,7 @@
 ]
 },
 "home-automation-installation-hudson-valley": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 99,
 "first": [
 "rendered word count 7,817 (required 12,000-25,000)",
@@ -92914,7 +92961,7 @@
 ]
 },
 "home-automation-installation-long-island": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 98,
 "first": [
 "rendered word count 7,919 (required 12,000-25,000)",
@@ -92979,7 +93026,7 @@
 ]
 },
 "home-automation-installation-manhattan": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 100,
 "first": [
 "rendered word count 7,562 (required 12,000-25,000)",
@@ -93048,7 +93095,7 @@
 ]
 },
 "home-automation-installation-nassau-county": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 97,
 "first": [
 "rendered word count 7,569 (required 12,000-25,000)",
@@ -93116,7 +93163,7 @@
 ]
 },
 "home-automation-installation-nyc": {
-"checked": "2026-12-24",
+"checked": "2026-12-26",
 "fails": 86,
 "first": [
 "rendered word count 8,428 (required 12,000-25,000)",

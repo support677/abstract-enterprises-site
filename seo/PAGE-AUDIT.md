@@ -1,20 +1,20 @@
-# Blueprint audit (2026-12-25 22:50 UTC)
+# Blueprint audit (2026-12-26 01:54 UTC)
 
-Checked so far: 3,429 of 3,431 service pages (sweep position 1,389).
-Pass the full blueprint check: 385. Fail: 3,044.
-Sent back to the factory for a rebuild this run: 0
+Checked so far: 3,430 of 3,431 service pages (sweep position 1,689).
+Pass the full blueprint check: 388. Fail: 3,042.
+Sent back to the factory for a rebuild this run: 4 (fire-alarm-installation-prospect-lefferts-gardens-brooklyn-ny, fire-alarm-installation-silver-beach-bronx-ny, fire-alarm-installation-soundview-bronx-ny, fire-alarm-installation-spuyten-duyvil-bronx-ny)
 
 ## Most common failures
 
-- 2,863 pages: missing <meta> twitter:image
-- 2,861 pages: no visible X date
-- 2,795 pages: missing <meta> twitter:description
-- 2,795 pages: missing <meta> twitter:title
-- 2,779 pages: missing <meta> twitter:card
+- 2,861 pages: missing <meta> twitter:image
+- 2,859 pages: no visible X date
+- 2,793 pages: missing <meta> twitter:description
+- 2,793 pages: missing <meta> twitter:title
+- 2,777 pages: missing <meta> twitter:card
 - 2,508 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
 - 2,502 pages: schema AggregateRating is not ratingValue N / reviewCount N
 - 2,492 pages: rating N / N not shown in visible text
-- 1,914 pages: missing <meta> og:description
+- 1,912 pages: missing <meta> og:description
 - 1,821 pages: rendered word count N (required N-N)
 - 1,811 pages: N figure images (exactly N required)
 - 1,779 pages: no dateModified in schema
