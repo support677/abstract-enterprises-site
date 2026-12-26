@@ -179,20 +179,22 @@
  {
   "query": "What are the best brands of TV mounts?",
   "slug": "what-are-the-best-brands-of-tv-mounts",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-26",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc",
+  "built": "2026-12-26"
  },
  {
   "query": "Which TV mount is better, onn or sanus?",
   "slug": "which-tv-mount-is-better-onn-or-sanus",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-26",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc",
+  "built": "2026-12-26"
  },
  {
   "query": "Which ethernet cable companies are reputable?",

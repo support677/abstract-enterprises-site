@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-26: 2 built, $0.06; 0 long questions in Search Console -> 0 new
+Last run 2026-12-26: 2 built, $0.07
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -22,7 +22,7 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | What are the best home security systems in 2026? |  |  |  | built |
 | Do you tip a TV mount guy? |  |  |  | built |
 | How to find a good spot to mount a TV? |  |  |  | built |
-| What are the best brands of TV mounts? |  |  |  | todo |
-| Which TV mount is better, onn or sanus? |  |  |  | todo |
+| What are the best brands of TV mounts? |  |  |  | built |
+| Which TV mount is better, onn or sanus? |  |  |  | built |
 | Which ethernet cable companies are reputable? |  |  |  | todo |
 | What are the best brands of structured cabling? |  |  |  | todo |
