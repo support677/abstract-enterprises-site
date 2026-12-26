@@ -2,7 +2,7 @@
  "area": {
   "bayside": 1.0,
   "bronx": 10134.49,
-  "brooklyn": 11869.86,
+  "brooklyn": 12150.220000000001,
   "flushing": 154.5,
   "freeport": 195.79,
   "glendale": 1.0,
@@ -19,7 +19,7 @@
   "white-plains": 279.07,
   "woodside": 790.43
  },
- "generated": "2026-12-25T08:15:00.000089+00:00",
+ "generated": "2026-12-26T08:15:00.000571+00:00",
  "service": {
   "security-camera-installation": 1.0
  },
