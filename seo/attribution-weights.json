@@ -1,9 +1,8 @@
 {
  "area": {
-  "bay-shore": 309.0,
   "bayside": 1.0,
   "bronx": 10134.49,
-  "brooklyn": 12151.220000000001,
+  "brooklyn": 11869.86,
   "flushing": 154.5,
   "freeport": 195.79,
   "glendale": 1.0,
@@ -22,7 +21,6 @@
  },
  "generated": "2026-12-25T08:15:00.000089+00:00",
  "service": {
-  "intercom-repair": 280.36,
   "security-camera-installation": 1.0
  },
  "window_days": 30
