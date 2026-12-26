@@ -199,19 +199,21 @@
  {
   "query": "Which ethernet cable companies are reputable?",
   "slug": "which-ethernet-cable-companies-are-reputable",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-26",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-nyc",
+  "built": "2026-12-26"
  },
  {
   "query": "What are the best brands of structured cabling?",
   "slug": "what-are-the-best-brands-of-structured-cabling",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-26",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-nyc",
+  "built": "2026-12-26"
  }
 ]

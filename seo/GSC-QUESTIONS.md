@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-26: 2 built, $0.07
+Last run 2026-12-26: 2 built, $0.06
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -24,5 +24,5 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | How to find a good spot to mount a TV? |  |  |  | built |
 | What are the best brands of TV mounts? |  |  |  | built |
 | Which TV mount is better, onn or sanus? |  |  |  | built |
-| Which ethernet cable companies are reputable? |  |  |  | todo |
-| What are the best brands of structured cabling? |  |  |  | todo |
+| Which ethernet cable companies are reputable? |  |  |  | built |
+| What are the best brands of structured cabling? |  |  |  | built |
