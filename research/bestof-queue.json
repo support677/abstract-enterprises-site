@@ -7,11 +7,43 @@
   "img": "camera|dome|bullet|turret",
   "area": "NYC",
   "year": 2027,
-  "status": "video-todo",
+  "status": "built",
   "added": "2026-12-15",
   "tries": 1,
   "scripted": "2026-12-16",
-  "title": "Best Security Camera Systems for NYC Homes in 2027"
+  "title": "Best Security Camera Systems for NYC Homes in 2027",
+  "chapters": [
+   [
+    "00:00",
+    "Intro"
+   ],
+   [
+    "00:37",
+    "Eufy (Anker) local-storage cameras"
+   ],
+   [
+    "01:28",
+    "Ring (Amazon)"
+   ],
+   [
+    "02:18",
+    "Arlo"
+   ],
+   [
+    "03:06",
+    "Google Nest"
+   ],
+   [
+    "03:51",
+    "Wired PoE cameras with a local NVR"
+   ],
+   [
+    "04:34",
+    "How to choose + get it installed"
+   ]
+  ],
+  "built": "2026-12-26",
+  "with_video": false
  },
  {
   "topic": "Top 7 Video Intercoms for NYC Apartment Buildings (2027)",
@@ -74,7 +106,8 @@
   "area": "NYC",
   "year": 2027,
   "status": "todo",
-  "added": "2026-12-15"
+  "added": "2026-12-15",
+  "tries": 1
  },
  {
   "topic": "Best Alarm Systems for Long Island Homes in 2027",
