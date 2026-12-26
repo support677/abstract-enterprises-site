@@ -548,3 +548,6 @@ UTC time | cost | summary
 2026-12-26T02:04Z | $0.09 | (factory) how-to guides: 1 built
 2026-12-26T02:14Z | $4.69 | (factory) technician pictures: 71 made, 258 to go, $4.69; AVYCON AVC-TE21F36 3.6mm 30FPS @ 2MP Out: The camera label in image 3 reads as garbled 'AV/YCO' rather than the clean 'AVYCON' in image 1, and the small
 2026-12-26T02:14Z | $0.00 | (factory) audit 300 pages (388/3430 pass so far), 4 queued for rebuild; bing sitemap 200; new pages on hold (daily limit reached or before the start date); Google is catching up
+2026-12-26T04:54Z | $0.07 | (factory) gsc questions: 2 built
+2026-12-26T04:56Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-26T04:56Z | $0.00 | (factory) audit 300 pages (388/3430 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
