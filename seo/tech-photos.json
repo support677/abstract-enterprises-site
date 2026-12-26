@@ -1,6 +1,25 @@
 {
- "missed": {},
- "day": "2026-12-25",
- "spent": 4.876,
+ "missed": {
+  "/images/avycon-camera-installation/avycon-camera-installation-product-avycon-avc-te21f36-3-6mm-30fps-2mp-outdoor-ir-day-night-dwdr-turret.webp": 1,
+  "/images/amcrest-camera-installation/amcrest-camera-installation-product-amcrest-amlink-2x-2mp-dual-lens-wifi-camera-outdoor-al4m-p402w.webp": 1,
+  "/images/tp-link-tapo-camera-installation/tp-link-tapo-camera-installation-product-2k-qhd-outdoor-camera-tapo-c320ws.webp": 1,
+  "/images/luminys-camera-installation/luminys-camera-installation-product-luminys-4mp-network-lumiluxsmart-dome-camera-2-8mm-n3d-4la2.webp": 1,
+  "/images/hanwha-camera-installation/hanwha-camera-installation-product-hanwha-anv-l7012r-4mp-ir-vandal-dome-wisenet-a-series-3mm-fixed-focal.webp": 1,
+  "/images/blink-camera-installation/blink-camera-installation-product-blink-mini-pan-tilt-camera.webp": 1,
+  "/images/amcrest-camera-installation/amcrest-camera-installation-product-amcrest-helix-5mp-poe-security-camera-hlx-ip5m-b102ew-ai.webp": 1,
+  "/images/arlo-camera-installation/arlo-camera-installation-product-arlo-essential-indoor-camera-3rd-gen-2025-release-vmc3070-100nas.webp": 1,
+  "/images/alarm-com-camera-installation/alarm-com-camera-installation-product-alarm-com-full-hd-wired-wi-fi-video-doorbell-camera-adc-vdb750.webp": 1,
+  "/images/tp-link-tapo-camera-installation/tp-link-tapo-camera-installation-product-2k-ip65-smart-doorbell-tapo-d130.webp": 1,
+  "/images/first-alert-camera-installation/first-alert-camera-installation-product-first-alert-vx5-hd-indoor-camera-camw-wi.webp": 1,
+  "/images/eufy-camera-installation/eufy-camera-installation-product-eufy-video-doorbell-c30-t8224111.webp": 1,
+  "/images/capture-camera-installation/capture-camera-installation-product-capture-advance-4-channel-hd-dvr-2tb-r2-hddvr4c2t.webp": 1,
+  "/images/amcrest-camera-installation/amcrest-camera-installation-product-amcrest-helix-4k-8ch-ai-nvr-8-port-poe-hlx-nv3808e.webp": 1,
+  "/images/ring-camera-installation/ring-camera-installation-product-ring-floodlight-cam-plus-plug-in.webp": 1,
+  "/images/hanwha-camera-installation/hanwha-camera-installation-product-hanwha-ane-l7012l-4mp-white-light-turret-camera.webp": 1,
+  "/images/blink-camera-installation/blink-camera-installation-product-blink-wired-floodlight-camera.webp": 1,
+  "/images/annke-camera-installation/annke-camera-installation-product-annke-adlk500-3k-8-channel-wired-security-system-with-1-bullet-1-turre.webp": 1
+ },
+ "day": "2026-12-26",
+ "spent": 4.688,
  "checker": 2
 }
