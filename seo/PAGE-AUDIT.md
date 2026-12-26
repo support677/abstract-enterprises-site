@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-26 07:23 UTC)
+# Blueprint audit (2026-12-26 10:59 UTC)
 
-Checked so far: 3,431 of 3,431 service pages (sweep position 2,289).
+Checked so far: 3,431 of 3,431 service pages (sweep position 2,589).
 Pass the full blueprint check: 393. Fail: 3,038.
-Sent back to the factory for a rebuild this run: 1 (poe-camera-installation-westchester-county)
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
@@ -15,7 +15,7 @@ Sent back to the factory for a rebuild this run: 1 (poe-camera-installation-west
 - 2,502 pages: schema AggregateRating is not ratingValue N / reviewCount N
 - 2,492 pages: rating N / N not shown in visible text
 - 1,912 pages: missing <meta> og:description
-- 1,821 pages: rendered word count N (required N-N)
+- 1,824 pages: rendered word count N (required N-N)
 - 1,811 pages: N figure images (exactly N required)
 - 1,779 pages: no dateModified in schema
 - 1,566 pages: missing <meta> og:image
