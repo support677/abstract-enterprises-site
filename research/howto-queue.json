@@ -50,7 +50,7 @@
   "title": "How to fix a DoorBird app that says it can't connect",
   "brand": "doorbird",
   "model": "",
-  "asked": 8,
+  "asked": 9,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -90,7 +90,7 @@
   "title": "How to fix a DoorBird system that is not logging on and is not working",
   "brand": "doorbird",
   "model": "",
-  "asked": 7,
+  "asked": 8,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -111,7 +111,7 @@
   "title": "How to get power to the Akuvox A02 intercom",
   "brand": "akuvox",
   "model": "A02",
-  "asked": 9,
+  "asked": 10,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -151,7 +151,7 @@
   "title": "How to make Dahua cameras record when the WiFi is off",
   "brand": "dahua",
   "model": "",
-  "asked": 3,
+  "asked": 4,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-18"
@@ -171,7 +171,7 @@
   "title": "How to display the name, date, and time on a Dahua camera live view",
   "brand": "dahua",
   "model": "",
-  "asked": 3,
+  "asked": 4,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-18"
@@ -211,7 +211,7 @@
   "title": "How to fix Dahua cameras not saving recordings in the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 7,
+  "asked": 8,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research too thin: official sources do not provide a complete, current troubleshooting procedure for recordings not savi; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -361,7 +361,7 @@
   "title": "How to change DoorBird keypad settings as administrator",
   "brand": "doorbird",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research is too thin to write a reliable how-to. The available DoorBird manuals confirm only that administrators open th; fewer than 3 verified steps; no direct answer; verify fail: Re"
@@ -371,7 +371,7 @@
   "title": "How to set up the DoorBird app on my phone",
   "brand": "doorbird",
   "model": "",
-  "asked": 6,
+  "asked": 7,
   "status": "built",
   "added": "2026-12-18",
   "built": "2026-12-19"
@@ -451,7 +451,7 @@
   "title": "How to select a different HDMI input on a Dahua recorder",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "skip",
   "added": "2026-12-18",
   "reason": "writer skipped: Research does not support the premise: Dahua recorders have HDMI as a video output, not an input. No manufacturer docume; fewer than 3 verified steps; no direct answer; verify fail: Re"
@@ -571,7 +571,7 @@
   "title": "How to fix a black screen with no mouse arrow in SmartPSS",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "skip",
   "added": "2026-12-19",
   "reason": "writer skipped: Research too thin. No official Dahua SmartPSS article, manual section, or forum post was found that addresses a black sc; fewer than 3 verified steps; no direct answer; verify fail: No"
@@ -841,7 +841,7 @@
   "title": "How to turn on the white light at night on Dahua XVR cameras using the EasyViewer app",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "skip",
   "added": "2026-12-24",
   "reason": "writer skipped: The research does not mention the EasyViewer app; it only covers the DMSS app. The available sources do not establish on; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -865,5 +865,35 @@
   "status": "skip",
   "added": "2026-12-25",
   "reason": "writer skipped: Research is too thin: official Akuvox sources do not verify a control labeled 'Gate' in the SmartPlus App, nor do they i; fewer than 3 verified steps"
+ },
+ {
+  "slug": "how-to-download-footage-from-a-dahua-recorder-without-internet",
+  "title": "How to download footage from a Dahua recorder without internet",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "skip",
+  "added": "2026-12-26",
+  "reason": "writer skipped: Research does not provide verified current menu labels, model coverage, or failure fixes. Official manuals cover specifi; fewer than 3 verified steps; no direct answer; verify fail: Dr"
+ },
+ {
+  "slug": "how-to-fix-missing-morning-hours-on-dahua-cameras",
+  "title": "How to fix missing morning hours on Dahua cameras",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "built",
+  "added": "2026-12-26",
+  "built": "2026-12-26"
+ },
+ {
+  "slug": "how-to-fix-the-dmss-app-when-it-shows-an-error-and-won-t-open",
+  "title": "How to fix the DMSS app when it shows an error and won't open",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "skip",
+  "added": "2026-12-26",
+  "reason": "writer skipped: Research too thin. The only Dahua material available is the DMSS App User's Manual V1.1.0 (2020) and V1.3.0 (2021), and ; fewer than 3 verified steps; no direct answer; verify fail: Re"
  }
 ]

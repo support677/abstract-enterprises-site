@@ -197,3 +197,7 @@ Local best-of lists with video walkthroughs, every fact sourced.
 Direct answers to long questions people search.
 - [Do you tip a TV mount guy?](https://www.abstractenterprisessecuritysystems.com/answers/do-you-tip-a-tv-mount-guy/): Tipping a TV-mounting installer in New York is optional, not required. If you are pleased with the work, a flat thank-you per installer is a common gesture, but the amount is personal and no New York-
 - [How to find a good spot to mount a TV?](https://www.abstractenterprisessecuritysystems.com/answers/how-to-find-a-good-spot-to-mount-a-tv/): To find a good spot to mount a TV, sit in your main viewing seat and measure from the floor to your eyes, then position the screen's center near that height while ensuring the top edge is no more than
+
+## How-to guides
+Step-by-step guides written from real customer questions.
+- [How to fix missing morning hours on Dahua cameras](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-fix-missing-morning-hours-on-dahua-cameras/): Missing morning hours on Dahua cameras usually means either recordings were not made or playback is looking at the wrong time. Check the device time zone and DST settings, confirm the recording schedu
