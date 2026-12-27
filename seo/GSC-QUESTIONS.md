@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-27: 2 built, $0.06; 0 long questions in Search Console -> 0 new
+Last run 2026-12-27: 2 built, $0.05
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -28,7 +28,7 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | What are the best brands of structured cabling? |  |  |  | built |
 | Can pets set off alarm motion sensors? |  |  |  | built |
 | Do I still need a landline for alarm monitoring? |  |  |  | built |
-| Will Home Depot mount a TV? |  |  |  | todo |
-| What are the top 10 alarm companies? |  |  |  | todo |
+| Will Home Depot mount a TV? |  |  |  | built |
+| What are the top 10 alarm companies? |  |  |  | built |
 | What is the least expensive alarm company? |  |  |  | todo |
 | Where can I find a TV mounting service in Brooklyn? |  |  |  | todo |

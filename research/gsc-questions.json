@@ -239,20 +239,22 @@
  {
   "query": "Will Home Depot mount a TV?",
   "slug": "will-home-depot-mount-a-tv",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-27",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-nyc",
+  "built": "2026-12-27"
  },
  {
   "query": "What are the top 10 alarm companies?",
   "slug": "what-are-the-top-10-alarm-companies",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-27",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc",
+  "built": "2026-12-27"
  },
  {
   "query": "What is the least expensive alarm company?",
