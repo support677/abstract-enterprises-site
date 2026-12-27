@@ -572,3 +572,6 @@ UTC time | cost | summary
 2026-12-27T02:03Z | $0.01 | (factory) page 1 gaps: geovision-camera-installation brooklyn
 2026-12-27T02:03Z | $0.01 | (factory) page 1 gaps: video-surveillance-installation long-island
 2026-12-27T03:21Z | $0.23 | (factory) audit 300 pages (393/3431 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 3 passes ($0.05 so far); alarm-com-camera-installation-brooklyn $0.00; cctv-repair-brooklyn $0.03; FAIL sentence repeated from poe-camera-installation-nyc: '#12000287431 Commercial Fire Alarm · NFPA 
+2026-12-27T04:38Z | $0.05 | (factory) gsc questions: 2 built
+2026-12-27T04:38Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-27T04:39Z | $0.00 | (factory) audit 300 pages (395/3431 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
