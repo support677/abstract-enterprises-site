@@ -32,3 +32,4 @@ Date | Service site | Page | Page URL | Site page
 # 2026-12-24: NOT BUILT - Claude in Chrome not reachable from the scheduled cloud run.
 # 2026-12-25: NOT BUILT - Claude in Chrome not reachable from the scheduled cloud run.
 # 2026-12-26: NOT BUILT - no Chrome tools in the scheduled cloud run (support@ browser not reachable).
+# 2026-12-27: NOT BUILT - no Chrome / support@ browser in the scheduled cloud run.
