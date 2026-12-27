@@ -203,6 +203,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 
 2026-12-26 evening (scheduled, 01:53-01:56 UTC Dec 27, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2602 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-27T01:53:56Z, 3617 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1834 unique QUEUED URLs in 4 batches of up to 500: all 200. Inspected access-control-installation-fort-hamilton-brooklyn-ny (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. Queue unchanged; next run starts at access-control-installation-fort-hamilton-brooklyn-ny.
 
+2026-12-27 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 1 indexed (access-control-installation-homecrest-brooklyn-ny; "URL is on Google, but has issues": Review snippets invalid), 0 failed, 2588 queued. Requested access-control-installation fort-hamilton/gerritsen-beach/gravesend/greenpoint/greenwood-heights/highland-park/kensington/madison/manhattan-beach/mapleton/midwood (all Crawled - currently not indexed). All 11 confirmed "Indexing requested". A first try at about 14:53 UTC returned "Quota Exceeded" (rolling 24-hour window); requests went through from about 14:57 UTC. "Quota Exceeded" on the 12th request (access-control-installation-mill-basin-brooklyn-ny, Crawled - currently not indexed), which stays QUEUED; next run starts there.
+
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-12-09 (Anwar: "Yes" to requesting the new repair hubs first): REPAIR-INTENT HUBS GO FIRST - above every other line in this file, CCTV block included. These 42 hub pages are queued in PAGE-QUEUE.md (built by the Render factory). Lines start as WAITING: the Request-indexing run skips a WAITING line until its URL returns 200 (page is LIVE), then treats it as QUEUED and requests it before anything else. Only request a URL that returns 200. Borough/county pages of these silos go to the normal main queue. -->
@@ -1731,18 +1733,18 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-flatbush-brooklyn-ny | REQUESTED 2026-12-26
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-flatlands-brooklyn-ny | INDEXED 2026-12-26
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-fort-greene-brooklyn-ny | REQUESTED 2026-12-26
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-fort-hamilton-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-gerritsen-beach-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-gravesend-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-greenpoint-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-greenwood-heights-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-highland-park-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-homecrest-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-kensington-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-madison-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-manhattan-beach-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-mapleton-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-midwood-brooklyn-ny | QUEUED
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-fort-hamilton-brooklyn-ny | REQUESTED 2026-12-27
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-gerritsen-beach-brooklyn-ny | REQUESTED 2026-12-27
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-gravesend-brooklyn-ny | REQUESTED 2026-12-27
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-greenpoint-brooklyn-ny | REQUESTED 2026-12-27
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-greenwood-heights-brooklyn-ny | REQUESTED 2026-12-27
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-highland-park-brooklyn-ny | REQUESTED 2026-12-27
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-homecrest-brooklyn-ny | INDEXED 2026-12-27
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-kensington-brooklyn-ny | REQUESTED 2026-12-27
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-madison-brooklyn-ny | REQUESTED 2026-12-27
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-manhattan-beach-brooklyn-ny | REQUESTED 2026-12-27
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-mapleton-brooklyn-ny | REQUESTED 2026-12-27
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-midwood-brooklyn-ny | REQUESTED 2026-12-27
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-mill-basin-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-new-lots-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-ocean-hill-brooklyn-ny | QUEUED
@@ -3612,16 +3614,16 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-flatbush-brooklyn-ny | REQUESTED 2026-12-26
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-east-williamsburg-brooklyn-ny | REQUESTED 2026-12-26
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-fort-greene-brooklyn-ny | REQUESTED 2026-12-26
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-gravesend-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-greenpoint-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-greenwood-heights-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-gerritsen-beach-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-homecrest-brooklyn-ny | QUEUED
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-gravesend-brooklyn-ny | REQUESTED 2026-12-27
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-greenpoint-brooklyn-ny | REQUESTED 2026-12-27
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-greenwood-heights-brooklyn-ny | REQUESTED 2026-12-27
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-gerritsen-beach-brooklyn-ny | REQUESTED 2026-12-27
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-homecrest-brooklyn-ny | INDEXED 2026-12-27
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-mill-basin-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-madison-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-kensington-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-manhattan-beach-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-midwood-brooklyn-ny | QUEUED
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-madison-brooklyn-ny | REQUESTED 2026-12-27
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-kensington-brooklyn-ny | REQUESTED 2026-12-27
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-manhattan-beach-brooklyn-ny | REQUESTED 2026-12-27
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-midwood-brooklyn-ny | REQUESTED 2026-12-27
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-south-slope-brooklyn-ny | QUEUED
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-sheepshead-bay-brooklyn-ny | QUEUED
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-prospect-lefferts-gardens-brooklyn-ny | QUEUED
