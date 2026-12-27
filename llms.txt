@@ -193,3 +193,7 @@ A longer version with every borough and county page is at https://www.abstracten
 Direct answers to long questions people search.
 - [Can pets set off alarm motion sensors?](https://www.abstractenterprisessecuritysystems.com/answers/can-pets-set-off-alarm-motion-sensors/): Yes, a standard motion detector can be triggered by a pet, but a properly selected and installed pet-immune detector can reduce that risk. It is not a guarantee, because performance depends on the spe
 - [Do I still need a landline for alarm monitoring?](https://www.abstractenterprisessecuritysystems.com/answers/do-i-still-need-a-landline-for-alarm-monitoring/): No, a traditional landline is usually not required for ordinary burglar-alarm monitoring because many systems can report alarms over cellular, internet, or both. However, the right answer depends on y
+
+## How-to guides
+Step-by-step guides written from real customer questions.
+- [How to check if a new Dahua DVR works with old cameras](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-check-if-a-new-dahua-dvr-works-with-old-cameras/): To check if a new Dahua DVR works with old cameras, compare the DVR's supported video input formats (like HDCVI, AHD, TVI, CVBS, or IP) against your camera's output format. DMSS cannot make an incompa

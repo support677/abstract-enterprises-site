@@ -50,7 +50,7 @@
   "title": "How to fix a DoorBird app that says it can't connect",
   "brand": "doorbird",
   "model": "",
-  "asked": 9,
+  "asked": 10,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -111,7 +111,7 @@
   "title": "How to get power to the Akuvox A02 intercom",
   "brand": "akuvox",
   "model": "A02",
-  "asked": 10,
+  "asked": 11,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -151,7 +151,7 @@
   "title": "How to make Dahua cameras record when the WiFi is off",
   "brand": "dahua",
   "model": "",
-  "asked": 4,
+  "asked": 5,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-18"
@@ -211,7 +211,7 @@
   "title": "How to fix Dahua cameras not saving recordings in the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 8,
+  "asked": 9,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research too thin: official sources do not provide a complete, current troubleshooting procedure for recordings not savi; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -361,7 +361,7 @@
   "title": "How to change DoorBird keypad settings as administrator",
   "brand": "doorbird",
   "model": "",
-  "asked": 3,
+  "asked": 4,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research is too thin to write a reliable how-to. The available DoorBird manuals confirm only that administrators open th; fewer than 3 verified steps; no direct answer; verify fail: Re"
@@ -371,7 +371,7 @@
   "title": "How to set up the DoorBird app on my phone",
   "brand": "doorbird",
   "model": "",
-  "asked": 7,
+  "asked": 9,
   "status": "built",
   "added": "2026-12-18",
   "built": "2026-12-19"
@@ -431,7 +431,7 @@
   "title": "How to fix missing recording hours on a Dahua recorder",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-18",
   "built": "2026-12-19"
@@ -501,7 +501,7 @@
   "title": "How to turn on the white light on Dahua XVR cameras when it gets dark",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-22"
@@ -561,7 +561,7 @@
   "title": "How to fix OSD name and time not displaying on Dahua cameras",
   "brand": "dahua",
   "model": "",
-  "asked": 5,
+  "asked": 6,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-20"
@@ -571,7 +571,7 @@
   "title": "How to fix a black screen with no mouse arrow in SmartPSS",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "skip",
   "added": "2026-12-19",
   "reason": "writer skipped: Research too thin. No official Dahua SmartPSS article, manual section, or forum post was found that addresses a black sc; fewer than 3 verified steps; no direct answer; verify fail: No"
@@ -731,7 +731,7 @@
   "title": "How to manage user accounts and delete access to the gate in the DoorBird app",
   "brand": "doorbird",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-21",
   "built": "2026-12-24"
@@ -895,5 +895,15 @@
   "status": "skip",
   "added": "2026-12-26",
   "reason": "writer skipped: Research too thin. The only Dahua material available is the DMSS App User's Manual V1.1.0 (2020) and V1.3.0 (2021), and ; fewer than 3 verified steps; no direct answer; verify fail: Re"
+ },
+ {
+  "slug": "how-to-check-if-a-new-dahua-dvr-works-with-old-cameras",
+  "title": "How to check if a new Dahua DVR works with old cameras",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "built",
+  "added": "2026-12-27",
+  "built": "2026-12-27"
  }
 ]
