@@ -564,3 +564,11 @@ UTC time | cost | summary
 2026-12-26T19:41Z | $0.00 | (factory) audit 300 pages (393/3431 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
 2026-12-26T22:58Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-26T22:58Z | $0.00 | (factory) audit 300 pages (393/3431 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
+2026-12-27T01:45Z | $0.06 | (factory) gsc questions: 2 built
+2026-12-27T01:50Z | $0.06 | (factory) how-to guides: 1 built
+2026-12-27T02:00Z | $4.54 | (factory) technician pictures: 69 made, 185 to go, $4.54; Reolink E1 Pro: The camera matches image 1 and the shirt's ABSTRACT lettering is clear, but the small shirt text and the shelf packaging text in the bac
+2026-12-27T02:01Z | $0.01 | (factory) page 1 gaps: alarm-com-camera-installation brooklyn
+2026-12-27T02:02Z | $0.01 | (factory) page 1 gaps: video-surveillance-installation nyc
+2026-12-27T02:03Z | $0.01 | (factory) page 1 gaps: geovision-camera-installation brooklyn
+2026-12-27T02:03Z | $0.01 | (factory) page 1 gaps: video-surveillance-installation long-island
+2026-12-27T03:21Z | $0.23 | (factory) audit 300 pages (393/3431 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 3 passes ($0.05 so far); alarm-com-camera-installation-brooklyn $0.00; cctv-repair-brooklyn $0.03; FAIL sentence repeated from poe-camera-installation-nyc: '#12000287431 Commercial Fire Alarm · NFPA 
