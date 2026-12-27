@@ -4428,3 +4428,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-27 | https://www.abstractenterprisessecuritysystems.com/geovision-camera-installation-brooklyn | QUEUED
 2026-12-27 | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-wyckoff-heights-brooklyn-ny | QUEUED
 2026-12-27 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-nyc | QUEUED
+2026-12-27 | https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-queens | QUEUED

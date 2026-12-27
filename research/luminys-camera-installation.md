@@ -432,3 +432,37 @@ My search tool couldn't reach Google People Also Ask, People Also Search For, An
 - Do I need a licensed electrician for data cabling? — vendor FAQ (Bronx version) — https://lowvoltagenewyork.com/resources/low-voltage-contractor-bronx-ny/
 - What is a passive or "non-detecting" security device? (Does a camera need an alarm-installer license?) — Mike Holt forum — https://forums.mikeholt.com/threads/nys-smoke-detector-law.93948/post-93948
 - Reddit (r/StatenIsland, r/AskNYC, r/homesecurity, r/longisland): EMPTY
+
+## Queens, Queens — /luminys-camera-installation-queens (factory research, 2026-12-27)
+
+- A Queens CCTV service page lists Luminys among the brands its contractor installs, integrates, and services; it does not provide Queens-specific Luminys installation details. — https://www.abstractenterprisessecuritysystems.com/cctv-installation-queens
+- A Luminys NYC page describes borough pricing factors and says Queens has a 1.05× labor factor attributed to travel across the borough. This is the contractor’s own pricing statement, not independent market data. — https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-nyc
+- A Queens condo-camera page describes a four-camera system with recorder as a starting point for condo installations; it does not establish a Luminys-specific price. — https://www.abstractenterprisessecuritysystems.com/condo-security-camera-installation-queens
+- Queens-specific building types, entry/wiring/AV situations, HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit threads, and relevant businesses or blocks: EMPTY.
+- Google People Also Ask, People Also Search For, AnswerThePublic-style questions, Bing, DuckDuckGo, Quora, Yelp, and other platform findings: EMPTY. The available search results do not establish that these features or results were checked.
+- Google AI Overview for the requested queries, including its claims and cited sources: EMPTY.
+
+### Questions people ask — Luminys Camera Installation in Queens
+
+EMPTY — no real questions from the requested search features or platforms were present in the available results.
+
+### AI Overview — Luminys Camera Installation in Queens
+
+EMPTY
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/smart-home-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-prices-nyc
+- https://www.abstractenterprisessecuritysystems.com/condo-security-camera-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-queens
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-long-island
+- https://support677.github.io/nyc-security-guides/luminys-camera-installation-nyc/
+- https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/condo-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-queens
