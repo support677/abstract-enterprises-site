@@ -578,3 +578,5 @@ UTC time | cost | summary
 2026-12-27T07:56Z | $0.06 | (factory) gsc questions: 1 built
 2026-12-27T07:56Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-27T07:56Z | $0.00 | (factory) audit 300 pages (395/3431 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
+2026-12-27T10:46Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-27T10:46Z | $0.00 | (factory) audit 300 pages (396/3432 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
