@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-27: 1 built, $0.06; where-can-i-find-a-tv-mounting-service-in-brooklyn: held (verify fail: Direct answer and section 5 include unsupported Abstract Enterprise)
+Last run 2026-12-27: 0 built, $0.00
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
