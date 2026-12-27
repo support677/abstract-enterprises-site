@@ -34,6 +34,11 @@ TODO | video-surveillance-installation-orange-county | Video Surveillance Instal
 TODO | video-surveillance-installation-putnam-county | Video Surveillance Installation | Putnam | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | video-surveillance-installation-dutchess-county | Video Surveillance Installation | Dutchess | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | video-surveillance-installation-ulster-county | Video Surveillance Installation | Ulster | up /video-surveillance-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+# Anwar Dec 27 2026: "yes" - four Home Theater Installation pages only (keyword list on file; they wait for his home theater photos)
+TODO | home-theater-installation-nyc | Home Theater Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | home-theater-installation-long-island | Home Theater Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | home-theater-installation-manhattan | Home Theater Installation | Manhattan | up /home-theater-installation-nyc | (929) 560-0737 | GBP Bronx
+TODO | home-theater-installation-brooklyn | Home Theater Installation | Brooklyn | up /home-theater-installation-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | mag-lock-installation-nyc | Mag Lock Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | mag-lock-installation-long-island | Mag Lock Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | mag-lock-installation-hudson-valley | Mag Lock Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx

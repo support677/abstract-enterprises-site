@@ -46,7 +46,9 @@ CLONE_TEXT_SHARE = 0.30
 # "I don't want them repeating nothing." Same-area pages across these silos are compared on every check.
 CROSS_UNIQUE_SILOS = ("security-camera-installation", "cctv-installation", "video-surveillance-installation",
                        "poe-camera-installation")   # Dec 23 2026 (Anwar: "yes"): PoE pages differ from camera, CCTV and NVR pages
-CROSS_ALSO = {"poe-camera-installation": ("nvr-installation",)}   # checked when the PoE page is built
+CROSS_ALSO = {"poe-camera-installation": ("nvr-installation",),   # checked when the PoE page is built
+              # Dec 27 2026 (Anwar: "yes"): the theater-room pages must not repeat the AV & Home Theater pages
+              "home-theater-installation": ("av-sound-installation",)}
 CROSS_TEXT_SHARE = 0.05          # max share of 8-word phrases a page may share with its same-area cousin
 CROSS_SENTENCE_WORDS = 12        # any identical sentence this long (geo words masked) fails
 REQUIRED_SCHEMA = ("LocalBusiness", "Service", "FAQPage", "BreadcrumbList", "ImageObject", "HowTo")
@@ -533,7 +535,9 @@ for _s in ("security-camera-maintenance", "dvr-upgrade", "doorbell-camera-instal
            "home-automation-installation", "smart-lock-installation", "pa-system-installation",
            # Dec 13 2026: smart home silos had no starting price, so every smart home page failed. Same Dec 2 rule
            # as home automation: start with an assessment visit at one hour of the area rate, credited to the job.
-           "smart-home-installation", "smart-home-device-installation"):
+           "smart-home-installation", "smart-home-device-installation",
+           # Dec 27 2026: same Dec 2 rule and price as the AV & Sound pages
+           "home-theater-installation"):
     START_PRICES.setdefault(_s, dict(AREA_HOURLY))
 for _s in ("alarm-installation", "burglar-alarm-installation", "home-security-system-installation",
            "commercial-security-systems", "intercom-installation", "intercom-repair", "apartment-intercom-system",
@@ -1124,7 +1128,8 @@ def check(root, slug, registration=True, stats=False, ai_search=True):
                 fail(f"live sibling {sslug} doesn't link back to /{slug}")
 
     # --- cross-service uniqueness (Dec 15 2026): camera / CCTV / surveillance pages for the same area
-    if silo in CROSS_UNIQUE_SILOS and area in AREAS:
+    cross = (CROSS_UNIQUE_SILOS if silo in CROSS_UNIQUE_SILOS else ()) + CROSS_ALSO.get(silo, ())
+    if cross and area in AREAS:
         # site chrome (nav, footer, sticky bar, forms) = text also found on an unrelated service's page for the area
         chrome_sh, chrome_sent = set(), set()
         for ctl in ("tv-installation", "structured-cabling-installation", "intercom-installation", "fire-alarm-installation"):
@@ -1136,7 +1141,7 @@ def check(root, slug, registration=True, stats=False, ai_search=True):
         mine_sh = shingle_set(mask(visible_text(page))) - chrome_sh
         my_sent = {mask(x) for x in re.split(r"(?<=[.!?])\s+", visible_text(page))
                    if len(mask(x).split()) >= CROSS_SENTENCE_WORDS} - chrome_sent
-        for other in CROSS_UNIQUE_SILOS + CROSS_ALSO.get(silo, ()):
+        for other in cross:
             if other == silo:
                 continue
             oslug = area_slug(other, area, root)
