@@ -1155,7 +1155,8 @@ def check(root, slug, registration=True, stats=False, ai_search=True):
                 fail(f"shares {share:.0%} of its wording with {oslug} (max {CROSS_TEXT_SHARE:.0%}) - "
                      f"camera, CCTV and surveillance pages must be unique (Anwar, Dec 15 2026)")
             for x in re.split(r"(?<=[.!?])\s+", otext):
-                if mask(x) in my_sent:
+                # the license line is site footer, not copy (Dec 27 2026: it alone failed video surveillance pages 10 times)
+                if mask(x) in my_sent and "#12000287431" not in x:
                     fail(f"sentence repeated from {oslug}: {x[:90]!r}")
             for q in op.faq_q + [h for h in op.headings if h.endswith("?")]:
                 if mask(q) in my_q:
