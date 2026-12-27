@@ -219,20 +219,22 @@
  {
   "query": "Can pets set off alarm motion sensors?",
   "slug": "can-pets-set-off-alarm-motion-sensors",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-27",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc",
+  "built": "2026-12-27"
  },
  {
   "query": "Do I still need a landline for alarm monitoring?",
   "slug": "do-i-still-need-a-landline-for-alarm-monitoring",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-27",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc",
+  "built": "2026-12-27"
  },
  {
   "query": "Will Home Depot mount a TV?",
