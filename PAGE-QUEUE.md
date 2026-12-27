@@ -2308,7 +2308,7 @@ TODO | night-owl-camera-installation-putnam-county | Night Owl Camera Installati
 TODO | night-owl-camera-installation-dutchess-county | Night Owl Camera Installation | Dutchess | up /night-owl-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | night-owl-camera-installation-ulster-county | Night Owl Camera Installation | Ulster | up /night-owl-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | alarm-com-camera-installation-manhattan | Alarm.com Camera Installation | Manhattan | up /alarm-com-camera-installation-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-27T02:00Z factory | alarm-com-camera-installation-brooklyn | Alarm.com Camera Installation | Brooklyn | up /alarm-com-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | alarm-com-camera-installation-brooklyn | Alarm.com Camera Installation | Brooklyn | up /alarm-com-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | alarm-com-camera-installation-queens | Alarm.com Camera Installation | Queens | up /alarm-com-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 TODO | alarm-com-camera-installation-bronx | Alarm.com Camera Installation | Bronx | up /alarm-com-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | alarm-com-camera-installation-staten-island | Alarm.com Camera Installation | Staten Island | up /alarm-com-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
