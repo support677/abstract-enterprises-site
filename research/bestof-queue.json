@@ -105,9 +105,11 @@
   "img": "keypad|panel|sensor",
   "area": "NYC",
   "year": 2027,
-  "status": "todo",
+  "status": "video-todo",
   "added": "2026-12-15",
-  "tries": 1
+  "tries": 1,
+  "scripted": "2026-12-27",
+  "title": "Best Alarm Systems for NYC Homes in 2027"
  },
  {
   "topic": "Best Alarm Systems for Long Island Homes in 2027",
