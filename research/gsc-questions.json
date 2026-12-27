@@ -259,19 +259,21 @@
  {
   "query": "What is the least expensive alarm company?",
   "slug": "what-is-the-least-expensive-alarm-company",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-27",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc",
+  "built": "2026-12-27"
  },
  {
   "query": "Where can I find a TV mounting service in Brooklyn?",
   "slug": "where-can-i-find-a-tv-mounting-service-in-brooklyn",
-  "status": "todo",
+  "status": "held",
   "added": "2026-12-27",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-brooklyn"
+  "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-brooklyn",
+  "reason": "verify fail: Direct answer and section 5 include unsupported Abstract Enterprises licensing/credential claims, an"
  }
 ]

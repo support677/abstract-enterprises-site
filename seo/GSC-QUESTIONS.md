@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-27: 2 built, $0.05
+Last run 2026-12-27: 1 built, $0.06; where-can-i-find-a-tv-mounting-service-in-brooklyn: held (verify fail: Direct answer and section 5 include unsupported Abstract Enterprise)
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -30,5 +30,5 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | Do I still need a landline for alarm monitoring? |  |  |  | built |
 | Will Home Depot mount a TV? |  |  |  | built |
 | What are the top 10 alarm companies? |  |  |  | built |
-| What is the least expensive alarm company? |  |  |  | todo |
-| Where can I find a TV mounting service in Brooklyn? |  |  |  | todo |
+| What is the least expensive alarm company? |  |  |  | built |
+| Where can I find a TV mounting service in Brooklyn? |  |  |  | held - verify fail: Direct answer and section 5 include unsupported Abstract Enterprises licensing/credential claims, an |

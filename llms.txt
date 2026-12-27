@@ -196,6 +196,7 @@ Direct answers to long questions people search.
 
 - [Will Home Depot mount a TV?](https://www.abstractenterprisessecuritysystems.com/answers/will-home-depot-mount-a-tv/): Home Depot offers TV mounting through its Pro Referral service, but availability and scope depend on the local provider and the job. Confirm directly with the matched pro what is included, such as whe
 - [What are the top 10 alarm companies?](https://www.abstractenterprisessecuritysystems.com/answers/what-are-the-top-10-alarm-companies/): There is no authoritative, independently verified top 10 alarm company ranking for New York City, Long Island, and the Hudson Valley in the sources available. Treat any numbered list you find as a sho
+- [What is the least expensive alarm company?](https://www.abstractenterprisessecuritysystems.com/answers/what-is-the-least-expensive-alarm-company/): There is no single least expensive alarm company for New York City, Long Island, or the Hudson Valley because the answer depends on whether you mean the lowest monthly monitoring fee, the lowest insta
 ## How-to guides
 Step-by-step guides written from real customer questions.
 - [How to check if a new Dahua DVR works with old cameras](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-check-if-a-new-dahua-dvr-works-with-old-cameras/): To check if a new Dahua DVR works with old cameras, compare the DVR's supported video input formats (like HDCVI, AHD, TVI, CVBS, or IP) against your camera's output format. DMSS cannot make an incompa
