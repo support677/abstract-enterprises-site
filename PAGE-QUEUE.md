@@ -2425,7 +2425,7 @@ TODO | first-alert-camera-installation-putnam-county | First Alert Camera Instal
 TODO | first-alert-camera-installation-dutchess-county | First Alert Camera Installation | Dutchess | up /first-alert-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | first-alert-camera-installation-ulster-county | First Alert Camera Installation | Ulster | up /first-alert-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | geovision-camera-installation-manhattan | GeoVision Camera Installation | Manhattan | up /geovision-camera-installation-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-27T02:00Z factory | geovision-camera-installation-brooklyn | GeoVision Camera Installation | Brooklyn | up /geovision-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | geovision-camera-installation-brooklyn | GeoVision Camera Installation | Brooklyn | up /geovision-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | geovision-camera-installation-queens | GeoVision Camera Installation | Queens | up /geovision-camera-installation-nyc | (347) 434-6392 | GBP Bronx
 TODO | geovision-camera-installation-bronx | GeoVision Camera Installation | Bronx | up /geovision-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | geovision-camera-installation-staten-island | GeoVision Camera Installation | Staten Island | up /geovision-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
