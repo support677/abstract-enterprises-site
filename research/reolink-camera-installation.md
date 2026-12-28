@@ -449,3 +449,39 @@ The questions below come from competitor and vendor FAQ pages. They're real ques
 - Yelp review themes (not questions): one reviewer was not too happy with the quality of the cameras and the fact that I had to set up the mobility view (https://www.thumbtack.com/ny/staten-island/security-camera-install). Another praised a firm because it "is the only one that took us seriously (We are talking about 12 security cameras installation)." (https://www.yelp.com/search?find_desc=Security+Camera&find_loc=Staten+Island,+NY)
 
 **What's still missing:** Real search-engine question data (Google, Bing, DuckDuckGo, AnswerThePublic) needs a SERP tool or a manual check. Reddit threads need a direct look at reddit.com. HPD, 311 and DOB data need NYC Open Data. Note that Abstract Enterprises already has several Staten Island pages naming Reolink, so it's the main competitor to beat on this keyword.
+
+## Bronx, Bronx — /reolink-camera-installation-bronx (factory research, 2026-12-28)
+
+- A Bronx-specific installer page advertises a four-camera Reolink system starting at **$1,721**, including recorder, hard drive, mounting, wiring up to 100 feet per camera, and phone setup. This is a vendor’s advertised starting price, not an independently verified market rate — https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-prices-bronx
+- The same page lists individual Reolink cameras at **$296–$610 installed**; the page does not establish that this range applies to every model or installation — https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-prices-bronx
+- A Bronx wireless-camera service page describes battery-powered Wi-Fi cameras as an option for apartment doors, porches, and locations where drilling or cable runs are not possible. This is a provider’s description, not independent documentation of local building conditions — https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
+- A Bronx PoE installation page says it does not perform mains electrical work or pull electrical permits. Its permit discussion is provider-authored; confirm requirements for the specific scope and property rather than treating it as a definitive DOB determination — https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-bronx
+- NYC Landmarks Preservation Commission guidance says staff can issue permits for security cameras when installation meets its criteria; for large residential, commercial, and institutional buildings, it specifies no more than three cameras per 25 feet of street frontage. Check the property’s designation and the guidebook before planning visible exterior cameras or wiring — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- A local service page says it searched for Bronx-specific Reddit threads, local news, and Yelp complaints about Reolink installation and found nothing specific enough to cite. This is a search claim by that provider, not proof that no such material exists — https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-nyc
+- EMPTY — no independently verified Bronx HPD violation, 311 complaint, DOB permit, local news report, Reddit thread, Yelp review, or block/business-specific finding about Reolink camera installation was available in the gathered results.
+- EMPTY — Google PAA/PASF, Bing, DuckDuckGo, AnswerThePublic-style results, Quora, and other platform questions could not be verified from the gathered results.
+
+### Questions people ask — Reolink Camera Installation in Bronx
+
+- EMPTY — no actual PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket question was verified in the gathered results.
+
+### AI Overview — Reolink Camera Installation in Bronx
+
+- EMPTY — no Google AI Overview result or its cited sources were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-prices-bronx
+- https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/services
+- https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-bronx
+- https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-long-island
+- https://gradeatech.us/home-security-cameras
+- https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-bronx
+- https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-bronx
+- https://www.roloelectronics.com/service-areas
+- https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-bronx
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny

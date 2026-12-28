@@ -1092,7 +1092,7 @@ TODO | luminys-camera-installation-dutchess-county | Luminys Camera Installation
 TODO | luminys-camera-installation-ulster-county | Luminys Camera Installation | Ulster | up /luminys-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | reolink-camera-installation-manhattan | Reolink Camera Installation | Manhattan | up /reolink-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 TODO | reolink-camera-installation-queens | Reolink Camera Installation | Queens | up /reolink-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-28T02:24Z factory | reolink-camera-installation-bronx | Reolink Camera Installation | Bronx | up /reolink-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+LIVE | reolink-camera-installation-bronx | Reolink Camera Installation | Bronx | up /reolink-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | reolink-camera-installation-staten-island | Reolink Camera Installation | Staten Island | up /reolink-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | reolink-camera-installation-nassau-county | Reolink Camera Installation | Nassau | up /reolink-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | reolink-camera-installation-suffolk-county | Reolink Camera Installation | Suffolk | up /reolink-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
