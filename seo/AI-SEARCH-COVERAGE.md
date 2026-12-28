@@ -1,33 +1,33 @@
 # Hidden-search coverage - does our site answer what the AI engines and Google really search?
 
-Checked 2026-12-27: 688 searches grouped into 451 topics. 149 have their own page, 36 are answered on a page, 266 are missing. 6 new answer pages queued today.
+Checked 2026-12-28: 688 searches grouped into 451 topics. 153 have their own page, 37 are answered on a page, 261 are missing. 6 new answer pages queued today.
 
 - ChatGPT: 11 of 82 answers cite our site
 - Google Gemini: 3 of 7 answers cite our site
 
-## Being built (one page per topic) (10)
+## Being built (one page per topic) (12)
 
 | topic | same meaning | found on | our page |
 |---|---|---|---|
-| Can pets set off alarm motion sensors? | - | Competitor | - |
-| Do I still need a landline for alarm monitoring? | - | Competitor | - |
+| How does a panic button work with a home alarm system? | - | Competitor | - |
+| How does a water leak sensor work with an alarm system? | - | Competitor | - |
 | Can I point my security camera at my neighbors? | Can my neighbor record me on my property?; Can neighbours complain about ring doorbells?; Can your neighbor record you in your backyard?; Can a neighbor point a camera at your house in NYS?; Can my ne | PAA | - |
+| What is the most reliable home security camera system? | What are the most reliable home security cameras? | PAA | - |
+| What is the door buzzer called? | What is an apartment door buzzer called? | PAA | - |
+| Which brand of intercom is best? | - | PAA | - |
+| Which is the best intercom system? | What is the best residential intercom system? | PAA | - |
+| What are the top five security systems? | What are the top five security companies? | PAA | - |
 | What are the best security cameras in 2026? | Which security camera system is best for commercial use? | PAA | - |
 | What are the three best home security systems? | - | PAA | - |
 | What are the best home security systems according to reviews? | - | PAA | - |
-| Will Home Depot mount a TV? | - | PAA | - |
-| What are the top 10 alarm companies? | - | PAA | - |
-| What is the least expensive alarm company? | - | PAA | - |
 | Where can I find a TV mounting service in Brooklyn? | - | PAA | - |
 
-## Next in line (88)
+## Next in line (81)
 
 | topic | same meaning | found on | our page |
 |---|---|---|---|
 | Why is my intercom audio not working? | - | Competitor | - |
 | Can key fobs and access control key cards be copied? | - | Competitor | - |
-| How does a panic button work with a home alarm system? | - | Competitor | - |
-| How does a water leak sensor work with an alarm system? | - | Competitor | - |
 | How do you stop tailgating at a door with access control? | - | Competitor | - |
 | What security cameras and access control does a hotel need? | - | Competitor | - |
 | What security camera and alarm setup does a restaurant need? | - | Competitor | - |
@@ -44,7 +44,6 @@ Checked 2026-12-27: 688 searches grouped into 451 topics. 149 have their own pag
 | What is considered illegal surveillance in New York? | - | PAA | - |
 | Which company offers the best home security cameras? | - | PAA | - |
 | Do you have to tell people you have a security camera? | - | PAA | - |
-| What is the most reliable home security camera system? | What are the most reliable home security cameras? | PAA | - |
 | What's the difference between CCTV and security cameras? | - | PAA | - |
 | What are the legal restrictions on video surveillance in New York City? | - | PAA | - |
 | Is there a difference between a security camera and a surveillance camera? | - | PAA | - |
@@ -52,12 +51,9 @@ Checked 2026-12-27: 688 searches grouped into 451 topics. 149 have their own pag
 | Are intercoms required in NYC? | - | PAA | - |
 | Do I need all 8 wires for PoE? | - | PAA | - |
 | Do CCTV cameras need servicing? | - | PAA | - |
-| What is the door buzzer called? | What is an apartment door buzzer called? | PAA | - |
 | Which company is best for CCTV? | - | PAA | - |
-| Which brand of intercom is best? | - | PAA | - |
 | Are home intercoms still a thing? | - | PAA | - |
 | Where not to put security cameras? | - | PAA | - |
-| Which is the best intercom system? | What is the best residential intercom system? | PAA | - |
 | Do PoE cameras need a junction box? | - | PAA | - |
 | What are the drawbacks of using PoE? | - | PAA | - |
 | What are the top intercom companies? | - | PAA | - |
@@ -67,7 +63,6 @@ Checked 2026-12-27: 688 searches grouped into 451 topics. 149 have their own pag
 | How long does an intercom system last? | - | PAA | - |
 | What is the lifespan of a CCTV camera? | - | PAA | - |
 | What security system do burglars hate? | - | PAA | - |
-| What are the top five security systems? | What are the top five security companies? | PAA | - |
 | Who are the top access control vendors? | - | PAA | - |
 | Do people still put intercoms in houses? | - | PAA | - |
 | What are the four types of CCTV cameras? | - | PAA | - |
@@ -301,7 +296,7 @@ Checked 2026-12-27: 688 searches grouped into 451 topics. 149 have their own pag
 | Is there a cheaper alternative to ADT? | - | PAA | - |
 | How long does it take Geek Squad to mount a TV? | - | PAA | - |
 
-## Already covered (185)
+## Already covered (190)
 
 | topic | same meaning | found on | our page |
 |---|---|---|---|
@@ -393,7 +388,9 @@ Checked 2026-12-27: 688 searches grouped into 451 topics. 149 have their own pag
 | top rated CCTV repair service New York City | - | Gemini | /cctv-repair-nyc |
 | top rated home security alarm installation companies NYC | - | Gemini | / |
 | best TV mounting companies Manhattan NYC reviews pricing insured 2026 | - | ChatGPT | /tv-mounting-prices-manhattan |
+| Can pets set off alarm motion sensors? | - | Competitor | /answers/can-pets-set-off-alarm-motion-sensors/ |
 | What happens when a monitored alarm goes off? | - | Competitor | /alarm-installation-flatlands-brooklyn-ny |
+| Do I still need a landline for alarm monitoring? | - | Competitor | /answers/do-i-still-need-a-landline-for-alarm-monitoring/ |
 | What is the difference between an NVR and a DVR? | - | Competitor | /dvr-upgrade-nyc |
 | Can I upgrade my building intercom without rewiring? | - | Competitor | /intercom-repair-manhattan |
 | Can I install CCTV myself? | Can I install CCTV by myself?; Do I need an electrician to install CCTV?; Do I hire a handyman to install my security cameras?; How do you install the camera?; What is needed to install a camera?; How | PAA | /answers/can-i-install-cctv-myself/ |
@@ -445,7 +442,7 @@ Checked 2026-12-27: 688 searches grouped into 451 topics. 149 have their own pag
 | How to find a good spot to mount a TV? | - | PAA | /answers/how-to-find-a-good-spot-to-mount-a-tv/ |
 | What are the best brands of TV mounts? | - | PAA | /answers/what-are-the-best-brands-of-tv-mounts/ |
 | Can you replace an old intercom system? | - | PAA | /intercom-installation-bronx-ny |
-| Is it possible to repair a CCTV camera? | - | PAA | /cctv-repair-brooklyn |
+| Is it possible to repair a CCTV camera? | - | PAA | /security-camera-repair-nyc |
 | What is the best TV wall mount in 2026? | What are the best TV wall mounts according to reviews? | PAA | /answers/what-is-the-best-tv-wall-mount-in-2026/ |
 | What is the best cable for PoE cameras? | - | PAA | /resources/how-to-install-a-wired-poe-security-camera-system/ |
 | Which TV mount is better, onn or sanus? | - | PAA | /answers/which-tv-mount-is-better-onn-or-sanus/ |
@@ -485,8 +482,11 @@ Checked 2026-12-27: 688 searches grouped into 451 topics. 149 have their own pag
 | TV mounting service Bronx | - | PASF | /tv-installation-bronx |
 | TV mounting service Queens | - | PASF | /tv-installation-queens |
 | Samsung tv mounting service | - | PASF | /tv-installation-brooklyn |
+| Will Home Depot mount a TV? | - | PAA | /answers/will-home-depot-mount-a-tv/ |
 | Best long island alarm companies | - | PASF | /alarm-installation-long-island |
 | Tv mounting service brooklyn cost | - | PASF | /tv-mounting-prices-brooklyn |
 | Will Geek Squad install TV mount? | - | PAA | /tv-installation-nyc |
+| What are the top 10 alarm companies? | - | PAA | /answers/what-are-the-top-10-alarm-companies/ |
 | Tv mounting service staten island cost | - | PASF | /tv-mounting-prices-staten-island |
+| What is the least expensive alarm company? | - | PAA | /answers/what-is-the-least-expensive-alarm-company/ |
 | What is the best home alarm system in 2026? | - | PAA | /alarm-installation-nyc |

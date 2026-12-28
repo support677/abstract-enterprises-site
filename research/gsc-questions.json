@@ -275,5 +275,67 @@
   "also": [],
   "page": "https://www.abstractenterprisessecuritysystems.com/tv-installation-brooklyn",
   "reason": "verify fail: Direct answer and section 5 include unsupported Abstract Enterprises licensing/credential claims, an"
+ },
+ {
+  "query": "How does a panic button work with a home alarm system?",
+  "slug": "how-does-a-panic-button-work-with-a-home-alarm-system",
+  "status": "todo",
+  "added": "2026-12-28",
+  "source": "ai-search",
+  "also": [],
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+ },
+ {
+  "query": "How does a water leak sensor work with an alarm system?",
+  "slug": "how-does-a-water-leak-sensor-work-with-an-alarm-system",
+  "status": "todo",
+  "added": "2026-12-28",
+  "source": "ai-search",
+  "also": [],
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+ },
+ {
+  "query": "What is the most reliable home security camera system?",
+  "slug": "what-is-the-most-reliable-home-security-camera-system",
+  "status": "todo",
+  "added": "2026-12-28",
+  "source": "ai-search",
+  "also": [
+   "What are the most reliable home security cameras?"
+  ],
+  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc"
+ },
+ {
+  "query": "What is the door buzzer called?",
+  "slug": "what-is-the-door-buzzer-called",
+  "status": "todo",
+  "added": "2026-12-28",
+  "source": "ai-search",
+  "also": [
+   "What is an apartment door buzzer called?"
+  ],
+  "page": "https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-nyc"
+ },
+ {
+  "query": "Which is the best intercom system?",
+  "slug": "which-is-the-best-intercom-system",
+  "status": "todo",
+  "added": "2026-12-28",
+  "source": "ai-search",
+  "also": [
+   "What is the best residential intercom system?"
+  ],
+  "page": "https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc"
+ },
+ {
+  "query": "What are the top five security systems?",
+  "slug": "what-are-the-top-five-security-systems",
+  "status": "todo",
+  "added": "2026-12-28",
+  "source": "ai-search",
+  "also": [
+   "What are the top five security companies?"
+  ],
+  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc"
  }
 ]
