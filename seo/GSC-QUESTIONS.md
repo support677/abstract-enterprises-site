@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-28: 2 built, $0.09; what-is-the-door-buzzer-called: error Command '['git', 'cat-file', 'blob', 'HEAD:images/buzzer-repair/brick-entry-pane
+Last run 2026-12-28: 1 built, $0.06; what-is-the-door-buzzer-called: held (verify fail: Direct answer is supported, but section 2 and FAQ 4 contain unsuppo)
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -35,6 +35,6 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | How does a panic button work with a home alarm system? |  |  |  | built |
 | How does a water leak sensor work with an alarm system? |  |  |  | built |
 | What is the most reliable home security camera system? |  |  |  | built |
-| What is the door buzzer called? |  |  |  | todo |
+| What is the door buzzer called? |  |  |  | held - verify fail: Direct answer is supported, but section 2 and FAQ 4 contain unsupported claims. |
 | Which is the best intercom system? |  |  |  | built |
-| What are the top five security systems? |  |  |  | todo |
+| What are the top five security systems? |  |  |  | built |

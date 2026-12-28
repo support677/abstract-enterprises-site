@@ -311,14 +311,15 @@
  {
   "query": "What is the door buzzer called?",
   "slug": "what-is-the-door-buzzer-called",
-  "status": "todo",
+  "status": "held",
   "added": "2026-12-28",
   "source": "ai-search",
   "also": [
    "What is an apartment door buzzer called?"
   ],
   "page": "https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-nyc",
-  "tries": 1
+  "tries": 1,
+  "reason": "verify fail: Direct answer is supported, but section 2 and FAQ 4 contain unsupported claims."
  },
  {
   "query": "Which is the best intercom system?",
@@ -335,12 +336,13 @@
  {
   "query": "What are the top five security systems?",
   "slug": "what-are-the-top-five-security-systems",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-28",
   "source": "ai-search",
   "also": [
    "What are the top five security companies?"
   ],
-  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc",
+  "built": "2026-12-28"
  }
 ]
