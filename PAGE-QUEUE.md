@@ -1080,7 +1080,7 @@ REBUILD | security-cameras-putnam-county | Security Cameras | Putnam | up /secur
 REBUILD | security-cameras-dutchess-county | Security Cameras | Dutchess | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | luminys-camera-installation-manhattan | Luminys Camera Installation | Manhattan | up /luminys-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 LIVE | luminys-camera-installation-queens | Luminys Camera Installation | Queens | up /luminys-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-28T02:24Z factory | luminys-camera-installation-bronx | Luminys Camera Installation | Bronx | up /luminys-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+LIVE | luminys-camera-installation-bronx | Luminys Camera Installation | Bronx | up /luminys-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | luminys-camera-installation-staten-island | Luminys Camera Installation | Staten Island | up /luminys-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | luminys-camera-installation-nassau-county | Luminys Camera Installation | Nassau | up /luminys-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | luminys-camera-installation-suffolk-county | Luminys Camera Installation | Suffolk | up /luminys-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn

@@ -466,3 +466,39 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/condo-security-camera-installation-nyc
 - https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-nyc
 - https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-queens
+
+## Bronx, Bronx — /luminys-camera-installation-bronx (factory research, 2026-12-28)
+
+- A NYC installer’s Luminys page says its equipment pricing is the same across the city and lists the Bronx labor factor as 1.00× its base rate. This is the installer’s own pricing policy, not an independent market survey. — https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-nyc
+- The installer lists a four-camera Luminys system installed in NYC from $2,591, including a recorder, hard drive with at least two weeks of recording, mounting, wiring up to 100 feet per camera, and phone setup; sales tax is extra. The page does not provide a Bronx-specific Luminys quote. — https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-prices-nyc
+- A Bronx PoE camera page says its research found no verified HPD violation, 311 complaint, DOB permit, or Landmarks rule specific to PoE camera installation in the Bronx. That is not evidence that no such records exist for other camera work or a particular property. — https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-bronx
+- An installer’s Bronx apartment-building page says low-voltage signaling and data wiring under 50 volts may be exempt from an electrical permit, while life-safety systems are treated separately; it also notes that visible work on landmarked facades may require Landmarks review. Verify requirements for the specific scope and property. — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+- NYC Landmarks Preservation Commission guidance says staff can issue permits for security cameras when installation meets its criteria. The search result did not provide the full criteria, so the applicable rules for a specific building remain unverified here. — https://www.nyc.gov/assets/lpc/downloads/pdf/LPC-Permit-Guidebook.pdf
+- A Bronx co-op camera page says boards may request named brands including Luminys and that additional cameras are quoted after a building survey. This is an installer’s service description, not independent evidence of demand at particular Bronx buildings or blocks. — https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-bronx
+- **Building types, entry/wiring/AV situations, local businesses and blocks, local news, Reddit, Yelp, and property-specific HPD/311/DOB records:** EMPTY — no verified Luminys-specific findings surfaced in the available search results.
+- **Google PAA/PASF, AnswerThePublic-style fan-out, Bing, DuckDuckGo, Quora, and other platform question research:** EMPTY — the available results do not document those search features or platform results.
+
+### Questions people ask — Luminys Camera Installation in Bronx
+
+- EMPTY — no verifiable Google People Also Ask, People Also Search For, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured in the available results.
+
+### AI Overview — Luminys Camera Installation in Bronx
+
+- EMPTY — no Google AI Overview text or cited sources for “luminys camera installation Bronx” or “luminys camera installation cost Bronx” were captured in the available results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-prices-nyc
+- https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-hudson-valley
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPC-Permit-Guidebook.pdf
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/smart-home-installation-nyc
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-bronx
+- https://www.abstractenterprisessecuritysystems.com/best-security-camera-brands
+- https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-hudson-valley
