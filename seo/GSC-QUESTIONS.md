@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-28: 1 built, $0.06; what-is-the-door-buzzer-called: held (verify fail: Direct answer is supported, but section 2 and FAQ 4 contain unsuppo)
+Last run 2026-12-28: 0 built, $0.00
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
