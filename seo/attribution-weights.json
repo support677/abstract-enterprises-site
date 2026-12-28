@@ -2,14 +2,14 @@
  "area": {
   "bayside": 1.0,
   "bronx": 10134.49,
-  "brooklyn": 12734.530000000002,
+  "brooklyn": 11760.530000000002,
   "freeport": 195.79,
   "glendale": 1.0,
   "long-island-city": 1217.66,
   "mastic-beach": 1543.54,
   "mount-kisco": 576.09,
   "mount-tremper": 2792.07,
-  "new-york": 13784.230000000001,
+  "new-york": 14394.680000000002,
   "queens": 5445.14,
   "rhinebeck": 567.97,
   "suffolk-county": 1.0,
@@ -18,7 +18,7 @@
   "white-plains": 279.07,
   "woodside": 790.43
  },
- "generated": "2026-12-27T08:14:59.999881+00:00",
+ "generated": "2026-12-28T08:15:00.000256+00:00",
  "service": {
   "security-camera-installation": 1.0
  },
