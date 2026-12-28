@@ -589,3 +589,8 @@ UTC time | cost | summary
 2026-12-27T20:01Z | $0.00 | (factory) audit 300 pages (398/3433 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
 2026-12-27T22:51Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-27T22:51Z | $0.00 | (factory) audit 300 pages (399/3433 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
+2026-12-28T02:07Z | $0.05 | (factory) gsc questions: 2 built
+2026-12-28T02:13Z | $0.07 | (factory) how-to guides: 0 built
+2026-12-28T02:23Z | $4.50 | (factory) technician pictures: 60 made, 121 to go, $4.50; Ring Indoor Cam (2nd Gen), Plug-In: The background snack packages show garbled, illegible pseudo-text, and the camera's Ring marking from image 1 isn't 
+2026-12-28T02:26Z | $0.01 | (factory) page 1 gaps: video-surveillance-installation long-island
+2026-12-28T03:30Z | $0.44 | (factory) audit 300 pages (399/3433 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 5 passes ($0.09 so far); luminys-camera-installation-bronx $0.00; door-buzzer-repair-borough-park-brooklyn-ny $0.16; video-surveillance-installation-nyc $0.03; cctv-repair-long-island $0.00; reolink-

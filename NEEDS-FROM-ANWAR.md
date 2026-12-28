@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-27 03:21 UTC)
+# Waiting on Anwar (2026-12-28 03:30 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
@@ -39,5 +39,6 @@ burglar-alarm-installation | photos | 16
 axis-camera-installation | keyword list + photos | 16
 first-alert-camera-installation | photos | 15
 home-automation-installation | keyword list + photos | 5
+home-theater-installation | photos | 4
 intercom-repair | keyword list | 2
 commercial-security-camera-installation | keyword list | 1
