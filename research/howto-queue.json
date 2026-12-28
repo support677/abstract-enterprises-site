@@ -50,7 +50,7 @@
   "title": "How to fix a DoorBird app that says it can't connect",
   "brand": "doorbird",
   "model": "",
-  "asked": 10,
+  "asked": 11,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -90,7 +90,7 @@
   "title": "How to fix a DoorBird system that is not logging on and is not working",
   "brand": "doorbird",
   "model": "",
-  "asked": 8,
+  "asked": 9,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -111,7 +111,7 @@
   "title": "How to get power to the Akuvox A02 intercom",
   "brand": "akuvox",
   "model": "A02",
-  "asked": 11,
+  "asked": 12,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -211,7 +211,7 @@
   "title": "How to fix Dahua cameras not saving recordings in the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 9,
+  "asked": 10,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research too thin: official sources do not provide a complete, current troubleshooting procedure for recordings not savi; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -281,7 +281,7 @@
   "title": "How to fix gate controls not working in the Akuvox SmartPlus app",
   "brand": "akuvox",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research does not establish that a gate is controlled by the same Unlock function as a door, and provides no gate-contro; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -371,7 +371,7 @@
   "title": "How to set up the DoorBird app on my phone",
   "brand": "doorbird",
   "model": "",
-  "asked": 9,
+  "asked": 10,
   "status": "built",
   "added": "2026-12-18",
   "built": "2026-12-19"
@@ -731,7 +731,7 @@
   "title": "How to manage user accounts and delete access to the gate in the DoorBird app",
   "brand": "doorbird",
   "model": "",
-  "asked": 3,
+  "asked": 4,
   "status": "built",
   "added": "2026-12-21",
   "built": "2026-12-24"
@@ -841,7 +841,7 @@
   "title": "How to turn on the white light at night on Dahua XVR cameras using the EasyViewer app",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "skip",
   "added": "2026-12-24",
   "reason": "writer skipped: The research does not mention the EasyViewer app; it only covers the DMSS app. The available sources do not establish on; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -905,5 +905,25 @@
   "status": "built",
   "added": "2026-12-27",
   "built": "2026-12-27"
+ },
+ {
+  "slug": "how-to-fix-osd-time-and-name-not-showing-on-dahua-cameras-after-applying-setting",
+  "title": "How to fix OSD time and name not showing on Dahua cameras after applying settings",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "skip",
+  "added": "2026-12-28",
+  "reason": "writer skipped: Research does not establish a verified fix for OSD time and name not showing after applying settings, nor does it provid; fewer than 3 verified steps; no direct answer; verify fail: Re"
+ },
+ {
+  "slug": "how-to-access-doorbird-keypad-settings-and-change-administrator-settings-after-i",
+  "title": "How to access DoorBird keypad settings and change administrator settings after installation",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "skip",
+  "added": "2026-12-28",
+  "reason": "writer skipped: Research does not verify how to change administrator settings or keypad codes; only the app path to keypad settings is c; fewer than 3 verified steps; no direct answer; verify fail: Re"
  }
 ]
