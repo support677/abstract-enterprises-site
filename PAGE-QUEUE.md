@@ -2159,7 +2159,7 @@ REBUILD | reolink-camera-installation-brooklyn | Reolink Camera Installation | B
 TODO | ring-camera-installation-manhattan | Ring Camera Installation | Manhattan | up /ring-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | ring-camera-installation-brooklyn | Ring Camera Installation | Brooklyn | up /ring-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | ring-camera-installation-queens | Ring Camera Installation | Queens | up /ring-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-28T02:24Z factory | ring-camera-installation-bronx | Ring Camera Installation | Bronx | up /ring-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+LIVE | ring-camera-installation-bronx | Ring Camera Installation | Bronx | up /ring-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | ring-camera-installation-staten-island | Ring Camera Installation | Staten Island | up /ring-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | ring-camera-installation-nassau-county | Ring Camera Installation | Nassau | up /ring-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | ring-camera-installation-suffolk-county | Ring Camera Installation | Suffolk | up /ring-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
