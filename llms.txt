@@ -188,3 +188,8 @@ A longer version with every borough and county page is at https://www.abstracten
 - [Privacy policy](https://www.abstractenterprisessecuritysystems.com/privacy-policy)
 
 ---
+
+## Answers
+Direct answers to long questions people search.
+- [How does a panic button work with a home alarm system?](https://www.abstractenterprisessecuritysystems.com/answers/how-does-a-panic-button-work-with-a-home-alarm-system/): A panic button is a manually activated input that sends a signal to your alarm control panel over a wired circuit or wireless radio link, and the panel then follows its programmed response—such as sou
+- [How does a water leak sensor work with an alarm system?](https://www.abstractenterprisessecuritysystems.com/answers/how-does-a-water-leak-sensor-work-with-an-alarm-system/): A water-leak sensor detects water at a chosen location and reports an alarm to a compatible security panel, hub, or monitoring device. Depending on the equipment, that system can sound a local alarm, 

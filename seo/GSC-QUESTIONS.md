@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-27: 0 built, $0.00
+Last run 2026-12-28: 2 built, $0.05; 0 long questions in Search Console -> 0 new
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -32,3 +32,9 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | What are the top 10 alarm companies? |  |  |  | built |
 | What is the least expensive alarm company? |  |  |  | built |
 | Where can I find a TV mounting service in Brooklyn? |  |  |  | held - verify fail: Direct answer and section 5 include unsupported Abstract Enterprises licensing/credential claims, an |
+| How does a panic button work with a home alarm system? |  |  |  | built |
+| How does a water leak sensor work with an alarm system? |  |  |  | built |
+| What is the most reliable home security camera system? |  |  |  | todo |
+| What is the door buzzer called? |  |  |  | todo |
+| Which is the best intercom system? |  |  |  | todo |
+| What are the top five security systems? |  |  |  | todo |
