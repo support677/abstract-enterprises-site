@@ -18,8 +18,8 @@ LIVE | poe-camera-installation-orange-county | PoE Camera Installation | Orange 
 LIVE | poe-camera-installation-putnam-county | PoE Camera Installation | Putnam | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | poe-camera-installation-dutchess-county | PoE Camera Installation | Dutchess | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | poe-camera-installation-ulster-county | PoE Camera Installation | Ulster | up /poe-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
-TODO | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-TODO | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+BUILDING 2026-12-28T02:24Z factory | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+BUILDING 2026-12-28T02:24Z factory | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 TODO | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | video-surveillance-installation-manhattan | Video Surveillance Installation | Manhattan | up /video-surveillance-installation-nyc | (929) 560-0737 | GBP Bronx
 TODO | video-surveillance-installation-brooklyn | Video Surveillance Installation | Brooklyn | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
@@ -118,7 +118,7 @@ LIVE | simplisafe-camera-replacement-nyc | SimpliSafe Camera Replacement | NYC h
 LIVE | hikvision-camera-repair-nyc | Hikvision Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | dahua-camera-repair-nyc | Dahua Camera Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | blink-camera-repair-long-island | Blink Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
-REBUILD | cctv-repair-long-island | CCTV Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+BUILDING 2026-12-28T02:24Z factory REBUILD | cctv-repair-long-island | CCTV Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | adt-camera-replacement-long-island | ADT Camera Replacement | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | vivint-camera-replacement-long-island | Vivint Camera Replacement | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | lorex-camera-repair-long-island | Lorex Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -132,7 +132,7 @@ LIVE | simplisafe-camera-replacement-long-island | SimpliSafe Camera Replacement
 LIVE | hikvision-camera-repair-long-island | Hikvision Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | dahua-camera-repair-long-island | Dahua Camera Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | blink-camera-repair-hudson-valley | Blink Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-REBUILD | cctv-repair-hudson-valley | CCTV Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+BUILDING 2026-12-28T02:24Z factory REBUILD | cctv-repair-hudson-valley | CCTV Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | adt-camera-replacement-hudson-valley | ADT Camera Replacement | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | vivint-camera-replacement-hudson-valley | Vivint Camera Replacement | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | lorex-camera-repair-hudson-valley | Lorex Camera Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
@@ -725,7 +725,7 @@ LIVE | security-camera-repair-wingate-brooklyn-ny | Security Camera Repair | Win
 LIVE | security-camera-repair-wyckoff-heights-brooklyn-ny | Security Camera Repair | Wyckoff Heights, Brooklyn | up /security-camera-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 # Anwar Nov 11 2026: rebuild every Brooklyn door buzzer repair neighborhood page with keywords/door-buzzer-repair.md (list + neighborhood as geo modifier).
 LIVE | door-buzzer-repair-bath-beach-brooklyn-ny | Door Buzzer Repair | Bath Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-REBUILD | door-buzzer-repair-borough-park-brooklyn-ny | Door Buzzer Repair | Borough Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-28T02:24Z factory REBUILD | door-buzzer-repair-borough-park-brooklyn-ny | Door Buzzer Repair | Borough Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-cadman-plaza-brooklyn-ny | Door Buzzer Repair | Cadman Plaza, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-canarsie-brooklyn-ny | Door Buzzer Repair | Canarsie, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-city-line-brooklyn-ny | Door Buzzer Repair | City Line, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -735,8 +735,8 @@ LIVE | door-buzzer-repair-crown-heights-brooklyn-ny | Door Buzzer Repair | Crown
 LIVE | door-buzzer-repair-ditmas-park-brooklyn-ny | Door Buzzer Repair | Ditmas Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-downtown-brooklyn-ny | Door Buzzer Repair | Downtown Brooklyn, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-dumbo-brooklyn-ny | Door Buzzer Repair | DUMBO, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-REBUILD | door-buzzer-repair-east-williamsburg-brooklyn-ny | Door Buzzer Repair | East Williamsburg, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-REBUILD | door-buzzer-repair-fulton-ferry-brooklyn-ny | Door Buzzer Repair | Fulton Ferry, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-28T02:24Z factory REBUILD | door-buzzer-repair-east-williamsburg-brooklyn-ny | Door Buzzer Repair | East Williamsburg, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-28T02:24Z factory REBUILD | door-buzzer-repair-fulton-ferry-brooklyn-ny | Door Buzzer Repair | Fulton Ferry, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-gravesend-brooklyn-ny | Door Buzzer Repair | Gravesend, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-greenwood-heights-brooklyn-ny | Door Buzzer Repair | Greenwood Heights, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-highland-park-brooklyn-ny | Door Buzzer Repair | Highland Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -1080,7 +1080,7 @@ REBUILD | security-cameras-putnam-county | Security Cameras | Putnam | up /secur
 REBUILD | security-cameras-dutchess-county | Security Cameras | Dutchess | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | luminys-camera-installation-manhattan | Luminys Camera Installation | Manhattan | up /luminys-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 LIVE | luminys-camera-installation-queens | Luminys Camera Installation | Queens | up /luminys-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-TODO | luminys-camera-installation-bronx | Luminys Camera Installation | Bronx | up /luminys-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+BUILDING 2026-12-28T02:24Z factory | luminys-camera-installation-bronx | Luminys Camera Installation | Bronx | up /luminys-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | luminys-camera-installation-staten-island | Luminys Camera Installation | Staten Island | up /luminys-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | luminys-camera-installation-nassau-county | Luminys Camera Installation | Nassau | up /luminys-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | luminys-camera-installation-suffolk-county | Luminys Camera Installation | Suffolk | up /luminys-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
@@ -1092,7 +1092,7 @@ TODO | luminys-camera-installation-dutchess-county | Luminys Camera Installation
 TODO | luminys-camera-installation-ulster-county | Luminys Camera Installation | Ulster | up /luminys-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | reolink-camera-installation-manhattan | Reolink Camera Installation | Manhattan | up /reolink-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 TODO | reolink-camera-installation-queens | Reolink Camera Installation | Queens | up /reolink-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-TODO | reolink-camera-installation-bronx | Reolink Camera Installation | Bronx | up /reolink-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+BUILDING 2026-12-28T02:24Z factory | reolink-camera-installation-bronx | Reolink Camera Installation | Bronx | up /reolink-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | reolink-camera-installation-staten-island | Reolink Camera Installation | Staten Island | up /reolink-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | reolink-camera-installation-nassau-county | Reolink Camera Installation | Nassau | up /reolink-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | reolink-camera-installation-suffolk-county | Reolink Camera Installation | Suffolk | up /reolink-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
@@ -2159,7 +2159,7 @@ REBUILD | reolink-camera-installation-brooklyn | Reolink Camera Installation | B
 TODO | ring-camera-installation-manhattan | Ring Camera Installation | Manhattan | up /ring-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | ring-camera-installation-brooklyn | Ring Camera Installation | Brooklyn | up /ring-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | ring-camera-installation-queens | Ring Camera Installation | Queens | up /ring-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-TODO | ring-camera-installation-bronx | Ring Camera Installation | Bronx | up /ring-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+BUILDING 2026-12-28T02:24Z factory | ring-camera-installation-bronx | Ring Camera Installation | Bronx | up /ring-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | ring-camera-installation-staten-island | Ring Camera Installation | Staten Island | up /ring-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | ring-camera-installation-nassau-county | Ring Camera Installation | Nassau | up /ring-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | ring-camera-installation-suffolk-county | Ring Camera Installation | Suffolk | up /ring-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
