@@ -207,6 +207,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 
 2026-12-27 evening (scheduled, 01:50-01:53 UTC Dec 28, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2588 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-28T01:50:46Z, 3626 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1825 unique QUEUED URLs in 4 batches of up to 500: all 200. Inspected access-control-installation-mill-basin-brooklyn-ny (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. Queue unchanged; next run starts at access-control-installation-mill-basin-brooklyn-ny.
 
+2026-12-28 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 2 indexed (access-control-installation spring-creek/sunset-park; URL is on Google), 0 failed, 2575 queued. Requested access-control-installation mill-basin/new-lots/ocean-hill/ocean-parkway/prospect-heights/prospect-lefferts-gardens/remsen-village/sea-gate/sheepshead-bay/south-slope/stuyvesant-heights (all Crawled - currently not indexed). All 11 confirmed "Indexing requested". A first try at about 14:53 UTC returned "Quota Exceeded" (rolling 24-hour window); requests went through from about 14:59 UTC. "Quota Exceeded" on the 12th request (access-control-installation-vinegar-hill-brooklyn-ny, Crawled - currently not indexed), which stays QUEUED; next run starts there, then weeksville (pre-inspected: Discovered - currently not indexed).
+
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-12-09 (Anwar: "Yes" to requesting the new repair hubs first): REPAIR-INTENT HUBS GO FIRST - above every other line in this file, CCTV block included. These 42 hub pages are queued in PAGE-QUEUE.md (built by the Render factory). Lines start as WAITING: the Request-indexing run skips a WAITING line until its URL returns 200 (page is LIVE), then treats it as QUEUED and requests it before anything else. Only request a URL that returns 200. Borough/county pages of these silos go to the normal main queue. -->
@@ -1747,19 +1749,19 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-manhattan-beach-brooklyn-ny | REQUESTED 2026-12-27
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-mapleton-brooklyn-ny | REQUESTED 2026-12-27
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-midwood-brooklyn-ny | REQUESTED 2026-12-27
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-mill-basin-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-new-lots-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-ocean-hill-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-ocean-parkway-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-prospect-heights-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-prospect-lefferts-gardens-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-remsen-village-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-sea-gate-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-sheepshead-bay-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-south-slope-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-spring-creek-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-stuyvesant-heights-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-sunset-park-brooklyn-ny | QUEUED
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-mill-basin-brooklyn-ny | REQUESTED 2026-12-28
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-new-lots-brooklyn-ny | REQUESTED 2026-12-28
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-ocean-hill-brooklyn-ny | REQUESTED 2026-12-28
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-ocean-parkway-brooklyn-ny | REQUESTED 2026-12-28
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-prospect-heights-brooklyn-ny | REQUESTED 2026-12-28
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-prospect-lefferts-gardens-brooklyn-ny | REQUESTED 2026-12-28
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-remsen-village-brooklyn-ny | REQUESTED 2026-12-28
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-sea-gate-brooklyn-ny | REQUESTED 2026-12-28
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-sheepshead-bay-brooklyn-ny | REQUESTED 2026-12-28
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-south-slope-brooklyn-ny | REQUESTED 2026-12-28
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-spring-creek-brooklyn-ny | INDEXED 2026-12-28
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-stuyvesant-heights-brooklyn-ny | REQUESTED 2026-12-28
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-sunset-park-brooklyn-ny | INDEXED 2026-12-28
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-vinegar-hill-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-weeksville-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-wingate-brooklyn-ny | QUEUED
@@ -3621,18 +3623,18 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-greenwood-heights-brooklyn-ny | REQUESTED 2026-12-27
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-gerritsen-beach-brooklyn-ny | REQUESTED 2026-12-27
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-homecrest-brooklyn-ny | INDEXED 2026-12-27
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-mill-basin-brooklyn-ny | QUEUED
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-mill-basin-brooklyn-ny | REQUESTED 2026-12-28
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-madison-brooklyn-ny | REQUESTED 2026-12-27
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-kensington-brooklyn-ny | REQUESTED 2026-12-27
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-manhattan-beach-brooklyn-ny | REQUESTED 2026-12-27
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-midwood-brooklyn-ny | REQUESTED 2026-12-27
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-south-slope-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-sheepshead-bay-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-prospect-lefferts-gardens-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-ocean-hill-brooklyn-ny | QUEUED
-2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-ocean-parkway-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-ocean-hill-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-stuyvesant-heights-brooklyn-ny | QUEUED
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-south-slope-brooklyn-ny | REQUESTED 2026-12-28
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-sheepshead-bay-brooklyn-ny | REQUESTED 2026-12-28
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-prospect-lefferts-gardens-brooklyn-ny | REQUESTED 2026-12-28
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-ocean-hill-brooklyn-ny | REQUESTED 2026-12-28
+2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-ocean-parkway-brooklyn-ny | REQUESTED 2026-12-28
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-ocean-hill-brooklyn-ny | REQUESTED 2026-12-28
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-stuyvesant-heights-brooklyn-ny | REQUESTED 2026-12-28
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-weeksville-brooklyn-ny | QUEUED
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bergen-beach-brooklyn-ny | QUEUED
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bedford-stuyvesant-brooklyn-ny | QUEUED
