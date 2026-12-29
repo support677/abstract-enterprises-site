@@ -662,6 +662,19 @@ def _is_new(root, path):
 COMPANY = "Abstract Enterprises Security Systems"
 
 
+def check_google_maps(raw, fail):
+    """§8 (Anwar, Dec 29 2026): maps and office links go to our own Google Business Profiles only."""
+    real = ("0x389fa261c93195e3", "0xc3bafdfa2933deaf")          # Brooklyn, Bronx
+    for src in re.findall(r"https://www\.google\.com/maps/embed[^\"']*", raw):
+        if not any(r in src for r in real):
+            fail("§8 Google map is not our own profile embed - remove it, js/mega-nav.js adds the right one")
+    for href, inner in re.findall(r'<a\b[^>]*?href="([^"]*)"[^>]*>(.*?)</a>', raw, re.S):
+        if "460 E Fordham" in inner and ("3yH8sb9fXFQZgUB29" in href or "4080158328291956195" in href):
+            fail("§8 Bronx address links to the Brooklyn Google profile - use maps?cid=14103864433939046063")
+    if "4Yh8sb9fXFQZgUB99" in raw:
+        fail("§8 dead Google Maps link (goo.gl/maps/4Yh8...) - use maps?cid=14103864433939046063")
+
+
 def check_new_page_ai_items(root, path, page, nodes, text, fail):
     """BLUEPRINT §15.7-15.9 (Anwar, Dec 10 2026): question H2s, company byline + datePublished,
     alt text on every image. NEW pages only - existing pages are never edited (Nov 28 rule)."""
@@ -911,6 +924,8 @@ def check(root, slug, registration=True, stats=False, ai_search=True):
     leftover = sorted(set(re.findall(r"\{(?:area|nbhd|neighborhood|borough|service|city|county|slug|phone)\}", raw)))
     if leftover:
         fail(f"unfilled template placeholder(s) {', '.join(leftover)} - write the real name")
+
+    check_google_maps(raw, fail)
 
     # --- length, title, meta, headings, structure
     if not WORDS_MIN <= words <= WORDS_MAX:

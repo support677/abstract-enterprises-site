@@ -304,3 +304,41 @@ if(f&&f.parentNode)f.parentNode.insertBefore(s,f);else document.body.appendChild
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
 })();
+
+
+/* Google Business Profile map above the footer (Anwar, Dec 29 2026: embed "your own profile", "not a random map").
+   Office follows BLUEPRINT section 8 GBP routing. Pages that already carry a map in the body are skipped.
+   The map only loads when a visitor scrolls near it. */
+(function(){
+var BK={fid:'0x89c25d42c1bb608f%3A0x389fa261c93195e3',cid:'4080158328291956195',lat:'40.641148',lng:'-73.935335',gbp:'Abstract%20Enterprises%20Security%20Systems',addr:'1282 Troy Ave, Brooklyn, NY 11203',office:'Brooklyn'};
+var BX={fid:'0x89c2f399759f331b%3A0xc3bafdfa2933deaf',cid:'14103864433939046063',lat:'40.8604739',lng:'-73.8896393',gbp:'Abstract%20Enterprises%20Security%20Systems%2C%20Security%20Camera%20Installation%2C%20CCTV%20Camera',addr:'460 E Fordham Rd, Bronx, NY 10458',office:'Bronx'};
+function route(slug){
+if(/brooklyn|staten-island|nassau|suffolk/.test(slug))return BK;
+if(/bronx|queens|manhattan|hudson-valley|westchester|rockland|orange-county|putnam|dutchess|ulster|sullivan/.test(slug))return BX;
+return BK;
+}
+function add(){
+if(document.getElementById('aessGbpMap')||document.querySelector('iframe[src*="google.com/maps"]'))return;
+var f=document.querySelector('footer');if(!f||!f.parentNode)return;
+var g=route(location.pathname.toLowerCase());
+var s=document.createElement('section');s.id='aessGbpMap';s.setAttribute('aria-label','Our '+g.office+' office on Google Maps');
+s.style.cssText='background:#fff;border-top:1px solid #e5e7eb;padding:26px 16px;text-align:center;font-family:inherit';
+s.innerHTML='<div style="font-weight:700;font-size:1rem;color:#111827;margin-bottom:4px">Find us on Google</div>'+
+'<div style="font-size:.88rem;color:#4b5563;margin:0 auto 14px;max-width:560px">Abstract Enterprises Security Systems<br>'+g.addr+'</div>'+
+'<div data-map style="max-width:900px;height:300px;margin:0 auto;border:1px solid #d1d5db;border-radius:12px;overflow:hidden;background:#f1f5f9"></div>'+
+'<a href="https://www.google.com/maps?cid='+g.cid+'" target="_blank" rel="noopener" style="display:inline-block;margin-top:14px;padding:12px 18px;color:#1d4ed8;font-weight:600;font-size:.95rem;text-decoration:underline">See our Google reviews and directions</a>';
+f.parentNode.insertBefore(s,f);
+var box=s.querySelector('[data-map]');
+function load(){
+if(box.firstChild)return;
+var i=document.createElement('iframe');
+i.title='Google map of Abstract Enterprises Security Systems, '+g.addr;
+i.width='100%';i.height='300';i.style.border='0';i.allowFullscreen=true;i.referrerPolicy='no-referrer-when-downgrade';
+i.src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3026.5!2d'+g.lng+'!3d'+g.lat+'!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s'+g.fid+'!2s'+g.gbp+'!5e0!3m2!1sen!2sus!4v1798500000000';
+box.appendChild(i);
+}
+if('IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){o.disconnect();load()}},{rootMargin:'400px'});o.observe(box)}
+else load();
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
+})();
