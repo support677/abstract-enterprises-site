@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-29 01:50 UTC)
+# Blueprint audit (2026-12-29 04:53 UTC)
 
-Checked so far: 3,436 of 3,438 service pages (sweep position 2,020).
-Pass the full blueprint check: 406. Fail: 3,030.
-Sent back to the factory for a rebuild this run: 0
+Checked so far: 3,438 of 3,443 service pages (sweep position 2,320).
+Pass the full blueprint check: 407. Fail: 3,031.
+Sent back to the factory for a rebuild this run: 1 (ring-camera-installation-bronx)
 
 ## Most common failures
 
@@ -15,7 +15,7 @@ Sent back to the factory for a rebuild this run: 0
 - 2,502 pages: schema AggregateRating is not ratingValue N / reviewCount N
 - 2,492 pages: rating N / N not shown in visible text
 - 1,909 pages: missing <meta> og:description
-- 1,824 pages: rendered word count N (required N-N)
+- 1,825 pages: rendered word count N (required N-N)
 - 1,811 pages: N figure images (exactly N required)
 - 1,779 pages: no dateModified in schema
 - 1,566 pages: missing <meta> og:image
