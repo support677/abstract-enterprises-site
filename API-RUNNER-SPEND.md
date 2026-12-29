@@ -610,3 +610,8 @@ UTC time | cost | summary
 2026-12-28T19:53Z | $0.00 | (factory) audit 300 pages (405/3435 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
 2026-12-28T22:27Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-28T22:27Z | $0.00 | (factory) audit 300 pages (405/3435 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
+2026-12-29T01:53Z | $0.36 | (factory) best-of: 1 scripts, 0 pages
+2026-12-29T01:54Z | $0.06 | (factory) gsc questions: 2 built
+2026-12-29T01:59Z | $0.08 | (factory) how-to guides: 2 built
+2026-12-29T02:12Z | $4.65 | (factory) technician pictures: 68 made, 42 to go, $4.65; 2K QHD Indoor/Outdoor Security Camera, T: The camera is an indoor-type model mounted on an exterior siding wall, which the rules prohibit. The product an
+2026-12-29T03:22Z | $0.27 | (factory) audit 300 pages (406/3436 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 4 passes ($0.07 so far); video-surveillance-installation-brooklyn $0.04; door-buzzer-repair-williamsburg-brooklyn-ny $0.00; video-surveillance-installation-long-island $0.00; FAIL file size 218,418 B

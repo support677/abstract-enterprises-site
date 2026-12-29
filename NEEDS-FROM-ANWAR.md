@@ -1,4 +1,4 @@
-# Waiting on Anwar (2026-12-28 03:30 UTC)
+# Waiting on Anwar (2026-12-29 03:22 UTC)
 
 The page factory skips these services until Anwar sends what's missing.
 
