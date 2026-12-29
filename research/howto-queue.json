@@ -50,7 +50,7 @@
   "title": "How to fix a DoorBird app that says it can't connect",
   "brand": "doorbird",
   "model": "",
-  "asked": 11,
+  "asked": 12,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -90,7 +90,7 @@
   "title": "How to fix a DoorBird system that is not logging on and is not working",
   "brand": "doorbird",
   "model": "",
-  "asked": 9,
+  "asked": 10,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -721,7 +721,7 @@
   "title": "How to access DoorBird keypad settings",
   "brand": "doorbird",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "skip",
   "added": "2026-12-21",
   "reason": "writer skipped: The available official DoorBird material is not sufficient to verify a complete, current procedure for accessing keypad ; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -731,7 +731,7 @@
   "title": "How to manage user accounts and delete access to the gate in the DoorBird app",
   "brand": "doorbird",
   "model": "",
-  "asked": 4,
+  "asked": 5,
   "status": "built",
   "added": "2026-12-21",
   "built": "2026-12-24"
@@ -831,7 +831,7 @@
   "title": "How to set up the DoorBird app on your phone when you didn't receive a scan code, username, or passcode",
   "brand": "doorbird",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-24",
   "built": "2026-12-25"
@@ -925,5 +925,34 @@
   "status": "skip",
   "added": "2026-12-28",
   "reason": "writer skipped: Research does not verify how to change administrator settings or keypad codes; only the app path to keypad settings is c; fewer than 3 verified steps; no direct answer; verify fail: Re"
+ },
+ {
+  "slug": "how-to-fix-a-doorbird-intercom-that-has-no-ringtone",
+  "title": "How to fix a DoorBird intercom that has no ringtone",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "built",
+  "added": "2026-12-29",
+  "built": "2026-12-29"
+ },
+ {
+  "slug": "how-to-use-an-alternative-app-to-dmss-with-a-dahua-camera-system",
+  "title": "How to use an alternative app to DMSS with a Dahua camera system",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "built",
+  "added": "2026-12-29",
+  "built": "2026-12-29"
+ },
+ {
+  "slug": "how-to-make-osd-time-and-name-appear-on-dahua-cameras-after-pressing-apply",
+  "title": "How to make OSD time and name appear on Dahua cameras after pressing apply",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-29"
  }
 ]
