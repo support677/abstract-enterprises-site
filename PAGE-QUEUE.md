@@ -572,6 +572,11 @@ LIVE | ring-vs-arlo | Comparison: Ring vs Arlo | NYC hub | up / | (800) 486-0943
 LIVE | ring-vs-nest | Comparison: Ring vs Nest | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | eufy-vs-ring | Comparison: Eufy vs Ring | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | hikvision-vs-dahua | Comparison: Hikvision vs Dahua | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+# Anwar Dec 29 2026: sent his intercom repair keyword list (keywords/intercom-repair.md) - Local Falcon weak areas. The Render factory skips these four until its neighborhood pause lets them through.
+TODO | intercom-repair-williamsburg-brooklyn-ny | Intercom Repair | Williamsburg, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+TODO | intercom-repair-greenpoint-brooklyn-ny | Intercom Repair | Greenpoint, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+TODO | intercom-repair-clinton-hill-brooklyn-ny | Intercom Repair | Clinton Hill, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+TODO | intercom-repair-bedford-stuyvesant-brooklyn-ny | Intercom Repair | Bedford-Stuyvesant, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 # PRIORITY (Anwar, Nov 11 2026): the 150 Brooklyn neighborhood pages below go before every other TODO line. The Brooklyn neighborhood ads stay paused until all 150 are LIVE.
 REBUILD | door-buzzer-installation-bath-beach-brooklyn-ny | Door Buzzer Installation | Bath Beach, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-installation-bay-ridge-brooklyn-ny | Door Buzzer Installation | Bay Ridge, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn

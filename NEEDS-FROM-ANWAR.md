@@ -40,5 +40,4 @@ axis-camera-installation | keyword list + photos | 16
 first-alert-camera-installation | photos | 15
 home-automation-installation | keyword list + photos | 5
 home-theater-installation | photos | 4
-intercom-repair | keyword list | 2
 commercial-security-camera-installation | keyword list | 1

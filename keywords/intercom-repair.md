@@ -1,0 +1,566 @@
+# Intercom Repair - Anwar's keyword list (Dec 29 2026)
+
+Applies to EVERY intercom-repair-* page: the NYC / Long Island / Hudson Valley hubs, every borough and county page (Sullivan included), and every neighborhood page.
+
+Source: Anwar's own list, sent in chat Dec 29 2026, unedited.
+
+Structure (Anwar, Nov 11 2026, same as every list): this list + the page's own area. Weave every phrase that fits naturally (title, H2/H3s, body, FAQ, alt text) with the page's hub, borough, county or neighborhood as the geo modifier. A phrase naming another area belongs only on that area's page. Local facts, building types and streets make each page unique; the keywords are shared. Never paste the list, never stuff, never repeat sentences across pages.
+
+Existing rules that apply here (same as door-buzzer-repair.md and security-camera-repair.md):
+- "Same-day" / "emergency" phrases are answered truthfully (booked visits, 2-hour arrival window), never promised.
+- Brand phrases say we repair and troubleshoot the brand, never that we are certified by or a dealer for it.
+- Prices come only from tools/check_page.py START_PRICES for the page's area.
+- Door buzzer wording has its own silo (door-buzzer-repair-*): link once in context to the area's page.
+
+## Keywords (550)
+
+- Intercom repair
+- intercom repair near me
+- intercom service
+- intercom maintenance
+- intercom troubleshooting
+- intercom technician
+- intercom specialist
+- intercom repair company
+- intercom repair contractor
+- licensed intercom repair technician
+- professional intercom repair
+- emergency intercom repair
+- same-day intercom repair
+- local intercom repair
+- intercom diagnostic service
+- intercom system repair
+- intercom system replacement
+- intercom system upgrade
+- intercom restoration
+- old intercom repair
+- vintage intercom repair
+- obsolete intercom repair
+- apartment intercom repair
+- commercial intercom repair
+- residential intercom repair
+- industrial intercom repair
+- building intercom repair
+- audio intercom repair
+- video intercom repair
+- digital intercom repair
+- analog intercom repair
+- wired intercom repair
+- wireless intercom repair
+- IP intercom repair
+- SIP intercom repair
+- VoIP intercom repair
+- Wi-Fi intercom repair
+- PoE intercom repair
+- two-wire intercom repair
+- four-wire intercom repair
+- multi-tenant intercom repair
+- single-family intercom repair
+- telephone entry system repair
+- smart intercom repair
+- touchscreen intercom repair
+- cloud-based intercom repair
+- smartphone intercom repair
+- Bluetooth intercom repair
+- cellular intercom repair
+- outdoor intercom repair
+- indoor intercom repair
+- virtual doorman repair
+- video door station repair
+- door entry system repair
+- apartment entry system repair
+- visitor management system repair
+- apartment buzzer repair
+- door buzzer repair
+- front door buzzer repair
+- building buzzer repair
+- lobby intercom repair
+- entrance intercom repair
+- gate intercom repair
+- driveway intercom repair
+- pedestrian gate intercom repair
+- elevator intercom repair
+- parking garage intercom repair
+- emergency communication system repair
+- nurse call intercom repair
+- Aiphone intercom repair
+- Aiphone intercom troubleshooting
+- Aiphone GT series repair
+- Aiphone IX series repair
+- Aiphone IXG series repair
+- Aiphone JO series repair
+- Aiphone JP series repair
+- Aiphone LEF series repair
+- Akuvox intercom repair
+- Akuvox intercom troubleshooting
+- Akuvox video intercom repair
+- Akuvox R20A repair
+- Akuvox R29 repair
+- Akuvox X915 repair
+- Akuvox X916 repair
+- Akuvox R27 repair
+- Akuvox SmartPlus troubleshooting
+- Comelit intercom repair
+- Comelit intercom troubleshooting
+- Comelit Simplebus repair
+- Comelit door buzzer repair
+- ButterflyMX intercom repair
+- ButterflyMX troubleshooting
+- ButterflyMX touchscreen repair
+- ButterflyMX video intercom repair
+- DoorBird intercom repair
+- DoorBird troubleshooting
+- DoorBird video door station repair
+- 2N intercom repair
+- 2N IP intercom repair
+- 2N IP Verso repair
+- 2N IP Solo repair
+- 2N intercom troubleshooting
+- Siedle intercom repair
+- Siedle intercom troubleshooting
+- Siedle handset replacement
+- Lee Dan intercom repair
+- Lee Dan door buzzer repair
+- Lee Dan apartment intercom repair
+- TekTone intercom repair
+- TekTone intercom troubleshooting
+- TekTone apartment buzzer repair
+- Mircom intercom repair
+- Mircom telephone entry repair
+- Mircom TX3 repair
+- Linear intercom repair
+- Linear telephone entry repair
+- DoorKing intercom repair
+- DoorKing telephone entry repair
+- DoorKing 1830 series repair
+- Swiftlane intercom repair
+- Swiftlane troubleshooting
+- UniFi intercom repair
+- UniFi Access intercom repair
+- Ubiquiti intercom repair
+- Fermax intercom repair
+- Fermax door entry repair
+- Bticino intercom repair
+- Bticino video intercom repair
+- Urmet intercom repair
+- Urmet door buzzer repair
+- Viking intercom repair
+- Viking entry phone repair
+- Alpha Communications intercom repair
+- Alpha Communications door buzzer repair
+- M&S intercom repair
+- M&S Systems intercom repair
+- NuTone intercom repair
+- Broan NuTone intercom repair
+- Nutone home intercom repair
+- Intrasonic intercom repair
+- Golmar intercom repair
+- Videx intercom repair
+- Kocom intercom repair
+- Commax intercom repair
+- Hikvision intercom repair
+- Dahua intercom repair
+- Axis intercom repair
+- Axis network intercom troubleshooting
+- Fanvil intercom repair
+- Grandstream intercom repair
+- Grandstream door station repair
+- Algo intercom repair
+- TOA intercom repair
+- Bosch intercom repair
+- Commend intercom repair
+- Zenitel intercom repair
+- Jacques intercom repair
+- Valcom intercom repair
+- Bogen intercom repair
+- Avigilon intercom repair
+- LiftMaster intercom repair
+- LiftMaster telephone entry repair
+- LiftMaster CAPXL troubleshooting
+- Chamberlain intercom repair
+- Sentex intercom repair
+- Sentex telephone entry repair
+- CellGate intercom repair
+- CellGate troubleshooting
+- Kantech telephone entry repair
+- Elvox intercom repair
+- Vimar intercom repair
+- ABB intercom repair
+- Schneider Electric intercom repair
+- Panasonic intercom repair
+- Honeywell intercom repair
+- Ring intercom troubleshooting
+- Ring video doorbell repair
+- Nest doorbell troubleshooting
+- Reolink video doorbell troubleshooting
+- Eufy video doorbell troubleshooting
+- TMEZON intercom repair
+- apartment building intercom repair
+- multifamily intercom repair
+- co-op intercom repair
+- cooperative building intercom repair
+- condo intercom repair
+- condominium intercom repair
+- co-op board intercom repair
+- condo association intercom repair
+- brownstone intercom repair
+- townhouse intercom repair
+- private house intercom repair
+- single-family home intercom repair
+- two-family house intercom repair
+- three-family house intercom repair
+- luxury apartment intercom repair
+- high-rise building intercom repair
+- low-rise building intercom repair
+- mid-rise building intercom repair
+- walk-up apartment intercom repair
+- prewar building intercom repair
+- historic building intercom repair
+- rent-stabilized building intercom repair
+- affordable housing intercom repair
+- public housing intercom repair
+- mixed-use building intercom repair
+- residential complex intercom repair
+- gated community intercom repair
+- HOA intercom repair
+- office building intercom repair
+- corporate office intercom repair
+- commercial building intercom repair
+- warehouse intercom repair
+- distribution center intercom repair
+- industrial facility intercom repair
+- manufacturing facility intercom repair
+- factory intercom repair
+- retail store intercom repair
+- shopping mall intercom repair
+- shopping center intercom repair
+- supermarket intercom repair
+- restaurant intercom repair
+- hotel intercom repair
+- motel intercom repair
+- hospitality intercom repair
+- school intercom repair
+- private school intercom repair
+- public school intercom repair
+- college intercom repair
+- university intercom repair
+- dormitory intercom repair
+- daycare intercom repair
+- childcare center intercom repair
+- hospital intercom repair
+- medical office intercom repair
+- dental office intercom repair
+- nursing home intercom repair
+- assisted living intercom repair
+- senior housing intercom repair
+- rehabilitation center intercom repair
+- pharmacy intercom repair
+- government building intercom repair
+- municipal building intercom repair
+- courthouse intercom repair
+- library intercom repair
+- church intercom repair
+- synagogue intercom repair
+- mosque intercom repair
+- house of worship intercom repair
+- community center intercom repair
+- nonprofit facility intercom repair
+- gym intercom repair
+- fitness center intercom repair
+- data center intercom repair
+- construction site intercom repair
+- parking lot intercom repair
+- self-storage facility intercom repair
+- property management intercom repair
+- intercom repair for landlords
+- intercom repair for property managers
+- intercom repair for building owners
+- intercom repair for building superintendents
+- intercom repair for facility managers
+- intercom repair for real estate developers
+- intercom repair for management companies
+- intercom repair for co-op boards
+- intercom repair for condo associations
+- intercom repair for homeowners
+- intercom not working
+- intercom stopped working
+- intercom no power
+- intercom not powering on
+- intercom completely dead
+- intercom not ringing
+- apartment buzzer not ringing
+- intercom not unlocking door
+- intercom door release not working
+- intercom buzzing constantly
+- intercom making buzzing noise
+- intercom making humming noise
+- intercom static noise
+- intercom feedback noise
+- intercom microphone not working
+- intercom speaker not working
+- intercom handset not working
+- intercom screen not working
+- intercom touchscreen not responding
+- intercom black screen
+- intercom blank screen
+- intercom camera not working
+- intercom camera blurry
+- intercom camera has no picture
+- intercom night vision not working
+- intercom button not responding
+- intercom call button stuck
+- intercom keypad not working
+- intercom access code not working
+- intercom key fob not working
+- intercom card reader not working
+- intercom facial recognition not working
+- intercom door station offline
+- intercom network connection failure
+- intercom internet connection problems
+- intercom Wi-Fi connection failure
+- intercom Ethernet connection failure
+- intercom SIP registration failure
+- intercom VoIP connection problems
+- intercom PoE power failure
+- intercom IP address conflict
+- intercom app not working
+- intercom smartphone notifications not working
+- intercom push notifications not working
+- intercom remote unlocking not working
+- intercom Bluetooth connection failure
+- intercom cellular connection failure
+- intercom cloud connectivity problems
+- intercom firmware problems
+- intercom software update failure
+- intercom programming problems
+- intercom tenant directory not working
+- intercom directory update
+- intercom calling wrong apartment
+- intercom not calling apartment
+- intercom not calling phone
+- intercom one-way audio
+- intercom two-way audio problems
+- intercom low volume
+- intercom distorted sound
+- intercom no incoming audio
+- intercom no outgoing audio
+- intercom intermittent audio
+- intercom intermittent connection
+- intercom keeps disconnecting
+- intercom keeps rebooting
+- intercom randomly shutting down
+- intercom ghost ringing
+- intercom false calls
+- intercom stuck on call
+- intercom call drops
+- intercom wiring problems
+- intercom loose wiring
+- intercom damaged wiring
+- intercom faulty wiring
+- intercom short circuit
+- intercom electrical problems
+- intercom voltage problems
+- intercom transformer failure
+- intercom power supply failure
+- intercom battery failure
+- intercom relay failure
+- intercom circuit board failure
+- intercom water damage
+- intercom moisture damage
+- intercom corrosion
+- intercom weather damage
+- intercom lightning damage
+- intercom surge damage
+- intercom vandalism repair
+- broken intercom repair
+- damaged intercom panel repair
+- intercom door release failure
+- intercom electric strike failure
+- intercom magnetic lock failure
+- intercom request-to-exit failure
+- intercom door unlocking delay
+- intercom door not locking
+- intercom door not closing
+- intercom access control integration problems
+- intercom phone integration troubleshooting
+- intercom network troubleshooting
+- intercom wiring troubleshooting
+- intercom electrical diagnostics
+- intercom voltage testing
+- intercom continuity testing
+- intercom system inspection
+- intercom preventive maintenance
+- intercom power supply replacement
+- intercom transformer replacement
+- intercom handset replacement
+- intercom speaker replacement
+- intercom microphone replacement
+- intercom button replacement
+- intercom keypad replacement
+- intercom screen replacement
+- intercom camera replacement
+- intercom circuit board replacement
+- intercom relay replacement
+- intercom faceplate replacement
+- intercom touch panel replacement
+- intercom directory panel replacement
+- intercom master station repair
+- intercom substation repair
+- intercom entrance panel repair
+- intercom lobby panel replacement
+- intercom apartment station repair
+- intercom indoor monitor repair
+- intercom outdoor station repair
+- intercom cable replacement
+- intercom Cat5e wiring repair
+- intercom Cat6 wiring repair
+- intercom low-voltage wiring repair
+- intercom system rewiring
+- intercom system reprogramming
+- intercom system configuration
+- intercom firmware update
+- intercom software configuration
+- intercom tenant programming
+- intercom apartment programming
+- intercom access code programming
+- intercom directory programming
+- intercom remote technical support
+- intercom maintenance contract
+- intercom service agreement
+- intercom annual maintenance
+- intercom preventive maintenance services
+- intercom emergency service
+- intercom system modernization
+- analog to digital intercom conversion
+- analog to IP intercom upgrade
+- old apartment intercom replacement
+- legacy intercom system upgrade
+- intercom retrofit
+- intercom repair versus replacement
+- intercom repair or replace
+- intercom repair cost
+- intercom service call cost
+- intercom diagnostic fee
+- apartment intercom repair cost
+- apartment buzzer repair cost
+- door buzzer repair cost
+- video intercom repair cost
+- commercial intercom repair cost
+- residential intercom repair cost
+- intercom wiring repair cost
+- intercom replacement cost
+- intercom handset replacement cost
+- intercom maintenance cost
+- intercom repair estimate
+- affordable intercom repair
+- intercom repair quote
+- intercom repair pricing
+- intercom repair rates
+- how much does intercom repair cost
+- how much does apartment buzzer repair cost
+- how to fix an apartment intercom
+- how to troubleshoot a building intercom
+- why is my intercom not working
+- why is my apartment buzzer not working
+- why is my intercom not unlocking the door
+- why does my intercom keep buzzing
+- why is my intercom making static noise
+- why can't I hear visitors on my intercom
+- why can't visitors hear me on my intercom
+- why is my video intercom offline
+- how long do intercom systems last
+- can an old intercom be repaired
+- can a broken intercom be fixed
+- who repairs apartment intercom systems
+- who fixes apartment buzzers
+- who repairs building intercom systems
+- who is responsible for apartment intercom repair
+- is the landlord responsible for intercom repair
+- intercom repair landlord responsibility
+- intercom repair tenant responsibility
+- best intercom repair company
+- best intercom repair technician
+- top-rated intercom repair company
+- reliable intercom repair company
+- professional intercom repair services
+- trusted intercom repair contractor
+- licensed low-voltage intercom contractor
+- insured intercom repair contractor
+- hire an intercom technician
+- book intercom repair
+- schedule intercom repair
+- request intercom service
+- intercom repair consultation
+- winter intercom repair
+- cold weather intercom problems
+- frozen intercom repair
+- outdoor intercom weather damage
+- summer intercom maintenance
+- spring intercom maintenance
+- building security intercom repair
+- door access control repair
+- electric strike repair
+- magnetic lock repair
+- door release button repair
+- telephone entry repair
+- visitor access system repair
+- low-voltage system repair
+- intercom and access control integration
+- intercom and security camera integration
+- intercom repair NYC
+- intercom repair New York City
+- New York intercom repair
+- intercom repair Manhattan
+- intercom repair Brooklyn
+- intercom repair Bronx
+- intercom repair Queens
+- intercom repair Staten Island
+- intercom repair Long Island
+- intercom repair Nassau County
+- intercom repair Suffolk County
+- intercom repair Westchester County
+- intercom repair Rockland County
+- intercom repair Orange County NY
+- intercom repair Putnam County
+- intercom repair Dutchess County
+- intercom repair Ulster County
+- intercom repair Hudson Valley
+- apartment intercom repair NYC
+- commercial intercom repair NYC
+- residential intercom repair NYC
+- door buzzer repair NYC
+- apartment buzzer repair NYC
+- video intercom repair NYC
+- co-op intercom repair NYC
+- condo intercom repair NYC
+- building intercom repair NYC
+- brownstone intercom repair NYC
+- emergency intercom repair NYC
+- same-day intercom repair NYC
+- intercom repair cost NYC
+- Aiphone intercom repair NYC
+- Akuvox intercom repair NYC
+- Comelit intercom repair NYC
+- ButterflyMX intercom repair NYC
+- DoorBird intercom repair NYC
+- 2N intercom repair NYC
+- Lee Dan intercom repair NYC
+- TekTone intercom repair NYC
+- Siedle intercom repair NYC
+- Mircom intercom repair NYC
+- DoorKing intercom repair NYC
+- apartment intercom repair Brooklyn
+- apartment intercom repair Queens
+- apartment intercom repair Bronx
+- apartment intercom repair Manhattan
+- apartment intercom repair Staten Island
+- door buzzer repair Brooklyn
+- door buzzer repair Queens
+- door buzzer repair Bronx
+- door buzzer repair Manhattan
+- door buzzer repair Staten Island
+- commercial intercom repair Long Island
+- apartment intercom repair Westchester
+- intercom repair Rockland NY
+- Abstract Enterprises intercom repair
+- Abstract Enterprises Security Systems intercom repair
