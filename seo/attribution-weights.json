@@ -1,8 +1,9 @@
 {
  "area": {
+  "2nd-floor-suite-1": 1.0,
   "bayside": 1.0,
   "bronx": 10134.49,
-  "brooklyn": 11760.530000000002,
+  "brooklyn": 13502.530000000002,
   "freeport": 195.79,
   "glendale": 1.0,
   "long-island-city": 1217.66,
@@ -18,7 +19,7 @@
   "white-plains": 279.07,
   "woodside": 790.43
  },
- "generated": "2026-12-28T08:15:00.000256+00:00",
+ "generated": "2026-12-29T08:14:59.999221+00:00",
  "service": {
   "security-camera-installation": 1.0
  },
