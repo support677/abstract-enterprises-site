@@ -68,3 +68,4 @@
 - String should have at most 50 characters on parameter `na / pin Alarm Installation Bronx: PINTEREST_CREATE_BOARD failed: Invalid request data provided
 - String should have at most 50 characters on parameter `na / pin Alarm Installation Brooklyn NY: PINTEREST_CREATE_BOARD failed: Invalid request data provided
 - String should have at most 50 characters on parameter `na
+2026-12-29 (off-site task) | Google Sites 0, HubSpot 0; NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)
