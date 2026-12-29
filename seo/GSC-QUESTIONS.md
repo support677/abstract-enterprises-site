@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-29: 2 built, $0.06
+Last run 2026-12-29: 2 built, $0.07
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -42,5 +42,5 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | Can I switch alarm companies and keep my existing alarm equipment? |  |  |  | built |
 | Which company has the best CCTV cameras? |  |  |  | built |
 | Do I need a license to install CCTV? |  |  |  | built |
-| Do thieves avoid homes with cameras? |  |  |  | todo |
-| Which CCTV is better, wired or wireless? |  |  |  | todo |
+| Do thieves avoid homes with cameras? |  |  |  | built |
+| Which CCTV is better, wired or wireless? |  |  |  | built |
