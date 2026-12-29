@@ -1,0 +1,9 @@
+{"slides": [
+ {"type": "cover", "kicker": "VIDEO INTERCOM · BELMONT, BRONX", "title": "BUZZED IN SOMEONE YOU NEVER SAW?", "photo": "images/aiphone-intercom/aiphone-intercom-brooklyn-surface-door-station-beside-entry-door.webp"},
+ {"type": "point", "n": 1, "title": "A camera at the door", "body": "The entry panel has a lens at face height, so the person pressing your button shows up on a screen before anything opens."},
+ {"type": "point", "n": 2, "title": "A screen upstairs", "body": "An indoor video station by the apartment door. You see who is downstairs, talk to them, then decide."},
+ {"type": "point", "n": 3, "title": "Answer from your phone", "body": "The app rings your phone too, so a delivery or a guest gets a face check even when nobody is home."},
+ {"type": "point", "n": 4, "title": "Every release tested", "body": "The strike in the door frame opens on DOOR and locks again after. Each station and release is tested before we leave."},
+ {"type": "photo", "photo": "images/aiphone-intercom/ (crop of) electric-strike-prewar-door-frame.webp", "label": "One press opens this. See first."},
+ {"type": "cta", "title": "SAVE THIS FOR LATER", "body": "Free on-site look first. Belmont, Bronx"}],
+ "show_phone": true}
