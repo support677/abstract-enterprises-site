@@ -64,3 +64,7 @@
 - String should have at most 50 characters on parameter `na / pin Door Buzzer Installation NYC: PINTEREST_CREATE_BOARD failed: Invalid request data provided
 - String should have at most 50 characters on parameter `na
 2026-12-28 | Docs 6, Pinterest 0, writer $0.05; NOT done: elevator-access-control-installation-nyc: writer returned no JSON / apartment-building-security-systems-hudson-valley: writer returned no JSON / apartment-building-security-systems-long-island: writer returned no JSON / co-op-security-camera-installation-hudson-valley: writer returned no JSON
+2026-12-29 | Docs 6, Pinterest 0, writer $0.05; NOT done: warehouse-security-camera-installation-nyc: writer returned no JSON / pin Door Buzzer Installation NYC: PINTEREST_CREATE_BOARD failed: Invalid request data provided
+- String should have at most 50 characters on parameter `na / pin Alarm Installation Bronx: PINTEREST_CREATE_BOARD failed: Invalid request data provided
+- String should have at most 50 characters on parameter `na / pin Alarm Installation Brooklyn NY: PINTEREST_CREATE_BOARD failed: Invalid request data provided
+- String should have at most 50 characters on parameter `na
