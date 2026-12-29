@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-29: 2 built, $0.06; 0 long questions in Search Console -> 0 new
+Last run 2026-12-29: 2 built, $0.06
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -40,7 +40,7 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | What are the top five security systems? |  |  |  | built |
 | What security camera and alarm setup does a restaurant need? |  |  |  | built |
 | Can I switch alarm companies and keep my existing alarm equipment? |  |  |  | built |
-| Which company has the best CCTV cameras? |  |  |  | todo |
-| Do I need a license to install CCTV? |  |  |  | todo |
+| Which company has the best CCTV cameras? |  |  |  | built |
+| Do I need a license to install CCTV? |  |  |  | built |
 | Do thieves avoid homes with cameras? |  |  |  | todo |
 | Which CCTV is better, wired or wireless? |  |  |  | todo |

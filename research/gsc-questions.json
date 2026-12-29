@@ -368,22 +368,24 @@
  {
   "query": "Which company has the best CCTV cameras?",
   "slug": "which-company-has-the-best-cctv-cameras",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-29",
   "source": "ai-search",
   "also": [
    "Which company is the best for CCTV cameras?"
   ],
-  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc",
+  "built": "2026-12-29"
  },
  {
   "query": "Do I need a license to install CCTV?",
   "slug": "do-i-need-a-license-to-install-cctv",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-29",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc",
+  "built": "2026-12-29"
  },
  {
   "query": "Do thieves avoid homes with cameras?",
