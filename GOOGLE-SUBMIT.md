@@ -211,6 +211,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 
 2026-12-28 evening (scheduled, 01:51-01:54 UTC Dec 29, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2575 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-29T01:51:36Z, 3635 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1816 unique QUEUED URLs in 4 batches of up to 500: all 200. Inspected access-control-installation-vinegar-hill-brooklyn-ny (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. Queue unchanged; next run starts at access-control-installation-vinegar-hill-brooklyn-ny.
 
+2026-12-29 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 1 indexed (alarm-installation-city-line-brooklyn-ny; "URL is on Google, but has issues": Review snippets invalid), 0 failed, 2563 queued. Requested access-control-installation vinegar-hill/weeksville/wingate/wyckoff-heights and alarm-installation bay-ridge/bedford-stuyvesant/bensonhurst/bergen-beach/beverley-square/brooklyn-chinatown/clinton-hill (weeksville Discovered - currently not indexed, the rest Crawled - currently not indexed). All 11 confirmed "Indexing requested". A first try at about 14:53 UTC returned "Quota Exceeded" (rolling 24-hour window); requests went through from about 15:01 UTC. "Quota Exceeded" on the 12th request (alarm-installation-columbia-street-waterfront-brooklyn-ny, Discovered - currently not indexed), which stays QUEUED; next run starts there.
+
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-12-09 (Anwar: "Yes" to requesting the new repair hubs first): REPAIR-INTENT HUBS GO FIRST - above every other line in this file, CCTV block included. These 42 hub pages are queued in PAGE-QUEUE.md (built by the Render factory). Lines start as WAITING: the Request-indexing run skips a WAITING line until its URL returns 200 (page is LIVE), then treats it as QUEUED and requests it before anything else. Only request a URL that returns 200. Borough/county pages of these silos go to the normal main queue. -->
@@ -1764,18 +1766,18 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-spring-creek-brooklyn-ny | INDEXED 2026-12-28
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-stuyvesant-heights-brooklyn-ny | REQUESTED 2026-12-28
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-sunset-park-brooklyn-ny | INDEXED 2026-12-28
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-vinegar-hill-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-weeksville-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-wingate-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-wyckoff-heights-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bay-ridge-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bedford-stuyvesant-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bensonhurst-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bergen-beach-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-beverley-square-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-brooklyn-chinatown-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-city-line-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-clinton-hill-brooklyn-ny | QUEUED
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-vinegar-hill-brooklyn-ny | REQUESTED 2026-12-29
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-weeksville-brooklyn-ny | REQUESTED 2026-12-29
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-wingate-brooklyn-ny | REQUESTED 2026-12-29
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-wyckoff-heights-brooklyn-ny | REQUESTED 2026-12-29
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bay-ridge-brooklyn-ny | REQUESTED 2026-12-29
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bedford-stuyvesant-brooklyn-ny | REQUESTED 2026-12-29
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bensonhurst-brooklyn-ny | REQUESTED 2026-12-29
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bergen-beach-brooklyn-ny | REQUESTED 2026-12-29
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-beverley-square-brooklyn-ny | REQUESTED 2026-12-29
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-brooklyn-chinatown-brooklyn-ny | REQUESTED 2026-12-29
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-city-line-brooklyn-ny | INDEXED 2026-12-29
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-clinton-hill-brooklyn-ny | REQUESTED 2026-12-29
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-columbia-street-waterfront-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-ditmas-park-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-dumbo-brooklyn-ny | QUEUED
@@ -3637,14 +3639,14 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-12 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-ocean-parkway-brooklyn-ny | REQUESTED 2026-12-28
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-ocean-hill-brooklyn-ny | REQUESTED 2026-12-28
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-stuyvesant-heights-brooklyn-ny | REQUESTED 2026-12-28
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-weeksville-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bergen-beach-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bedford-stuyvesant-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bay-ridge-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-beverley-square-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-brooklyn-chinatown-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-clinton-hill-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-city-line-brooklyn-ny | QUEUED
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/access-control-installation-weeksville-brooklyn-ny | REQUESTED 2026-12-29
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bergen-beach-brooklyn-ny | REQUESTED 2026-12-29
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bedford-stuyvesant-brooklyn-ny | REQUESTED 2026-12-29
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bay-ridge-brooklyn-ny | REQUESTED 2026-12-29
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-beverley-square-brooklyn-ny | REQUESTED 2026-12-29
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-brooklyn-chinatown-brooklyn-ny | REQUESTED 2026-12-29
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-clinton-hill-brooklyn-ny | REQUESTED 2026-12-29
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-city-line-brooklyn-ny | INDEXED 2026-12-29
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-east-williamsburg-brooklyn-ny | QUEUED
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-east-flatbush-brooklyn-ny | QUEUED
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-columbia-street-waterfront-brooklyn-ny | QUEUED
