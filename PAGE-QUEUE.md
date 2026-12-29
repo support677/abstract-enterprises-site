@@ -1120,6 +1120,22 @@ TODO | reolink-camera-installation-orange-county | Reolink Camera Installation |
 TODO | reolink-camera-installation-putnam-county | Reolink Camera Installation | Putnam | up /reolink-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | reolink-camera-installation-dutchess-county | Reolink Camera Installation | Dutchess | up /reolink-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
 TODO | reolink-camera-installation-ulster-county | Reolink Camera Installation | Ulster | up /reolink-camera-installation-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | access-control-repair-nyc | Access Control Repair | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | access-control-repair-long-island | Access Control Repair | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
+TODO | access-control-repair-hudson-valley | Access Control Repair | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
+TODO | access-control-repair-manhattan | Access Control Repair | Manhattan | up /access-control-repair-nyc | (929) 560-0737 | GBP Bronx
+TODO | access-control-repair-brooklyn | Access Control Repair | Brooklyn | up /access-control-repair-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | access-control-repair-queens | Access Control Repair | Queens | up /access-control-repair-nyc | (347) 434-6392 | GBP Bronx
+TODO | access-control-repair-bronx | Access Control Repair | Bronx | up /access-control-repair-nyc | (646) 490-0629 | GBP Bronx
+TODO | access-control-repair-staten-island | Access Control Repair | Staten Island | up /access-control-repair-nyc | (347) 934-8335 | GBP Brooklyn
+TODO | access-control-repair-nassau-county | Access Control Repair | Nassau | up /access-control-repair-long-island | (516) 346-5778 | GBP Brooklyn
+TODO | access-control-repair-suffolk-county | Access Control Repair | Suffolk | up /access-control-repair-long-island | (631) 407-2884 | GBP Brooklyn
+TODO | access-control-repair-westchester-county | Access Control Repair | Westchester | up /access-control-repair-hudson-valley | (914) 877-2578 | GBP Bronx
+TODO | access-control-repair-rockland-county | Access Control Repair | Rockland | up /access-control-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | access-control-repair-orange-county | Access Control Repair | Orange | up /access-control-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | access-control-repair-putnam-county | Access Control Repair | Putnam | up /access-control-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | access-control-repair-dutchess-county | Access Control Repair | Dutchess | up /access-control-repair-hudson-valley | (845) 640-3835 | GBP Bronx
+TODO | access-control-repair-ulster-county | Access Control Repair | Ulster | up /access-control-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 REBUILD | security-cameras-ulster-county | Security Cameras | Ulster | up /security-cameras-hudson-valley | (845) 640-3835 | GBP Bronx
 
 ## REBUILD (Anwar 2026-10-17: existing pages Google reported 'Crawled - currently not indexed' on 2026-10-17 because they are near-duplicate templates. Rebuild each IN PLACE to the full blueprint, same URL. Taken BEFORE TODO lines - see DAILY-RUN.md 'Rebuild lines'.)
