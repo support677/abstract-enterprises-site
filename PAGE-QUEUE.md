@@ -1,5 +1,16 @@
 # PAGE-QUEUE - STATUS | slug | silo | area | up-link | phone | GBP  (daily run takes the first TODO; format notes at the bottom)
 # QUEUE ORDER (Module 3, Nov 5 2026): before claiming, read seo/ATTRIBUTION.md. The API factory alternates the line that best matches services/areas with booked/paid revenue in seo/attribution-weights.json with the next line in file order, so earners go first but every line still ships. Max-plan page tasks do the same by hand: lean toward what made money, never skip a service entirely.
+# Anwar Dec 29 2026: "Yes" - these 10 Local Falcon weak-area pages go first and are let through the neighborhood pause by name (NB_ALLOW on Render). Every other neighborhood stays paused; 10-a-day limit stays.
+TODO | intercom-repair-williamsburg-brooklyn-ny | Intercom Repair | Williamsburg, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+TODO | intercom-repair-greenpoint-brooklyn-ny | Intercom Repair | Greenpoint, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+TODO | intercom-repair-clinton-hill-brooklyn-ny | Intercom Repair | Clinton Hill, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+TODO | intercom-repair-bedford-stuyvesant-brooklyn-ny | Intercom Repair | Bedford-Stuyvesant, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-williamsburg-brooklyn-ny | Door Buzzer Repair | Williamsburg, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-greenpoint-brooklyn-ny | Door Buzzer Repair | Greenpoint, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-bedford-stuyvesant-brooklyn-ny | Door Buzzer Repair | Bedford Stuyvesant, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-williamsburg-brooklyn-ny | Intercom Installation | Williamsburg, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | intercom-installation-clinton-hill-brooklyn-ny | Intercom Installation | Clinton Hill, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | security-camera-installation-clinton-hill-brooklyn-ny | Security Camera Installation | Clinton Hill, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 # Anwar Dec 14 2026: "of course we need that mag lock installation page" - build the mag lock installation hubs, boroughs and counties next (keyword list + approved photos on file since Dec 7)
 # Anwar Dec 23 2026: "yes" - 16 PoE Camera Installation pages, hubs first (his keyword list on file)
 LIVE | poe-camera-installation-nyc | PoE Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -572,11 +583,6 @@ LIVE | ring-vs-arlo | Comparison: Ring vs Arlo | NYC hub | up / | (800) 486-0943
 LIVE | ring-vs-nest | Comparison: Ring vs Nest | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | eufy-vs-ring | Comparison: Eufy vs Ring | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | hikvision-vs-dahua | Comparison: Hikvision vs Dahua | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
-# Anwar Dec 29 2026: sent his intercom repair keyword list (keywords/intercom-repair.md) - Local Falcon weak areas. The Render factory skips these four until its neighborhood pause lets them through.
-TODO | intercom-repair-williamsburg-brooklyn-ny | Intercom Repair | Williamsburg, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-TODO | intercom-repair-greenpoint-brooklyn-ny | Intercom Repair | Greenpoint, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-TODO | intercom-repair-clinton-hill-brooklyn-ny | Intercom Repair | Clinton Hill, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-TODO | intercom-repair-bedford-stuyvesant-brooklyn-ny | Intercom Repair | Bedford-Stuyvesant, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 # PRIORITY (Anwar, Nov 11 2026): the 150 Brooklyn neighborhood pages below go before every other TODO line. The Brooklyn neighborhood ads stay paused until all 150 are LIVE.
 REBUILD | door-buzzer-installation-bath-beach-brooklyn-ny | Door Buzzer Installation | Bath Beach, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-installation-bay-ridge-brooklyn-ny | Door Buzzer Installation | Bay Ridge, Brooklyn | up /door-buzzer-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
@@ -754,7 +760,6 @@ REBUILD | door-buzzer-repair-spring-creek-brooklyn-ny | Door Buzzer Repair | Spr
 REBUILD | door-buzzer-repair-starrett-city-brooklyn-ny | Door Buzzer Repair | Starrett City, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-sunset-park-brooklyn-ny | Door Buzzer Repair | Sunset Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-vinegar-hill-brooklyn-ny | Door Buzzer Repair | Vinegar Hill, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-REBUILD | door-buzzer-repair-williamsburg-brooklyn-ny | Door Buzzer Repair | Williamsburg, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | unifi-protect-vs-hikvision | Comparison: UniFi Protect vs Hikvision | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | adt-vs-simplisafe-vs-local-installer | Comparison: ADT vs SimpliSafe vs Local Licensed Installer | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | 2gig-vs-qolsys | Comparison: 2GIG vs Qolsys | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -1443,7 +1448,6 @@ LIVE REBUILD | alarm-installation-wyckoff-heights-brooklyn-ny | Alarm Installati
 LIVE REBUILD | door-buzzer-repair-allerton-bronx-ny | Door Buzzer Repair | Allerton, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
 REBUILD | door-buzzer-repair-bay-ridge-brooklyn-ny | Door Buzzer Repair | Bay Ridge, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | door-buzzer-repair-bedford-park-bronx-ny | Door Buzzer Repair | Bedford Park, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
-REBUILD | door-buzzer-repair-bedford-stuyvesant-brooklyn-ny | Door Buzzer Repair | Bedford Stuyvesant, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | door-buzzer-repair-belmont-bronx-ny | Door Buzzer Repair | Belmont, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
 REBUILD | door-buzzer-repair-beverley-square-brooklyn-ny | Door Buzzer Repair | Beverley Square, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE REBUILD | door-buzzer-repair-bronx-river-bronx-ny | Door Buzzer Repair | Bronx River, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
@@ -1554,7 +1558,6 @@ REBUILD | intercom-installation-brighton-beach-brooklyn-ny | Intercom Installati
 REBUILD | intercom-installation-brooklyn-chinatown-brooklyn-ny | Intercom Installation | Brooklyn Chinatown, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-canarsie-brooklyn-ny | Intercom Installation | Canarsie, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-city-line-brooklyn-ny | Intercom Installation | City Line, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-REBUILD | intercom-installation-clinton-hill-brooklyn-ny | Intercom Installation | Clinton Hill, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-co-op-city-bronx-ny | Intercom Installation | Co Op City, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-coney-island-brooklyn-ny | Intercom Installation | Coney Island, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-country-club-bronx-ny | Intercom Installation | Country Club, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
@@ -1815,7 +1818,6 @@ LIVE | door-buzzer-repair-east-new-york-brooklyn-ny | Door Buzzer Repair | East 
 REBUILD | door-buzzer-repair-flatbush-brooklyn-ny | Door Buzzer Repair | Flatbush, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-flatlands-brooklyn-ny | Door Buzzer Repair | Flatlands, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-fort-hamilton-brooklyn-ny | Door Buzzer Repair | Fort Hamilton, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-REBUILD | door-buzzer-repair-greenpoint-brooklyn-ny | Door Buzzer Repair | Greenpoint, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-jerome-park-bronx-ny | Door Buzzer Repair | Jerome Park, Bronx | up /door-buzzer-repair-bronx-new-york | (646) 490-0629 | GBP Bronx
 REBUILD | door-buzzer-repair-mill-basin-brooklyn-ny | Door Buzzer Repair | Mill Basin, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-ocean-parkway-brooklyn-ny | Door Buzzer Repair | Ocean Parkway, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -1913,7 +1915,6 @@ REBUILD | intercom-installation-stuyvesant-heights-brooklyn-ny | Intercom Instal
 REBUILD | intercom-installation-unionport-bronx-ny | Intercom Installation | Unionport, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-van-cortlandt-village-bronx-ny | Intercom Installation | Van Cortlandt Village, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-westchester-square-bronx-ny | Intercom Installation | Westchester Square, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-REBUILD | intercom-installation-williamsburg-brooklyn-ny | Intercom Installation | Williamsburg, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-windsor-terrace-brooklyn-ny | Intercom Installation | Windsor Terrace, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-woodlawn-heights-bronx-ny | Intercom Installation | Woodlawn Heights, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-woodstock-bronx-ny | Intercom Installation | Woodstock, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
@@ -1928,7 +1929,6 @@ REBUILD | security-camera-installation-bruckner-bronx-ny | Security Camera Insta
 REBUILD | security-camera-installation-bushwick-brooklyn-ny | Security Camera Installation | Bushwick, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-canarsie-brooklyn-ny | Security Camera Installation | Canarsie, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-carroll-gardens-brooklyn-ny | Security Camera Installation | Carroll Gardens, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
-REBUILD | security-camera-installation-clinton-hill-brooklyn-ny | Security Camera Installation | Clinton Hill, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-cobble-hill-brooklyn-ny | Security Camera Installation | Cobble Hill, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-country-club-bronx-ny | Security Camera Installation | Country Club, Bronx | up /security-camera-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | security-camera-installation-downtown-brooklyn-ny | Security Camera Installation | Downtown, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
