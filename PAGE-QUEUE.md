@@ -747,7 +747,7 @@ LIVE | door-buzzer-repair-ditmas-park-brooklyn-ny | Door Buzzer Repair | Ditmas 
 LIVE | door-buzzer-repair-downtown-brooklyn-ny | Door Buzzer Repair | Downtown Brooklyn, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-dumbo-brooklyn-ny | Door Buzzer Repair | DUMBO, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-east-williamsburg-brooklyn-ny | Door Buzzer Repair | East Williamsburg, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-29T02:12Z factory REBUILD | door-buzzer-repair-fulton-ferry-brooklyn-ny | Door Buzzer Repair | Fulton Ferry, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-fulton-ferry-brooklyn-ny | Door Buzzer Repair | Fulton Ferry, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-gravesend-brooklyn-ny | Door Buzzer Repair | Gravesend, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-greenwood-heights-brooklyn-ny | Door Buzzer Repair | Greenwood Heights, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-highland-park-brooklyn-ny | Door Buzzer Repair | Highland Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -2190,7 +2190,7 @@ TODO | google-nest-camera-installation-ulster-county | Google Nest Camera Instal
 TODO | arlo-camera-installation-manhattan | Arlo Camera Installation | Manhattan | up /arlo-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | arlo-camera-installation-brooklyn | Arlo Camera Installation | Brooklyn | up /arlo-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | arlo-camera-installation-queens | Arlo Camera Installation | Queens | up /arlo-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-29T02:12Z factory | arlo-camera-installation-bronx | Arlo Camera Installation | Bronx | up /arlo-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+LIVE | arlo-camera-installation-bronx | Arlo Camera Installation | Bronx | up /arlo-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | arlo-camera-installation-staten-island | Arlo Camera Installation | Staten Island | up /arlo-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | arlo-camera-installation-nassau-county | Arlo Camera Installation | Nassau | up /arlo-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | arlo-camera-installation-suffolk-county | Arlo Camera Installation | Suffolk | up /arlo-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
