@@ -6,7 +6,7 @@ TODO | intercom-repair-greenpoint-brooklyn-ny | Intercom Repair | Greenpoint, Br
 TODO | intercom-repair-clinton-hill-brooklyn-ny | Intercom Repair | Clinton Hill, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 TODO | intercom-repair-bedford-stuyvesant-brooklyn-ny | Intercom Repair | Bedford-Stuyvesant, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-williamsburg-brooklyn-ny | Door Buzzer Repair | Williamsburg, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-BUILDING 2026-12-29T02:12Z factory REBUILD | door-buzzer-repair-greenpoint-brooklyn-ny | Door Buzzer Repair | Greenpoint, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+REBUILD | door-buzzer-repair-greenpoint-brooklyn-ny | Door Buzzer Repair | Greenpoint, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 BUILDING 2026-12-29T02:12Z factory REBUILD | door-buzzer-repair-bedford-stuyvesant-brooklyn-ny | Door Buzzer Repair | Bedford Stuyvesant, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-williamsburg-brooklyn-ny | Intercom Installation | Williamsburg, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-clinton-hill-brooklyn-ny | Intercom Installation | Clinton Hill, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -35,7 +35,7 @@ BUILDING 2026-12-29T02:12Z factory | video-surveillance-installation-hudson-vall
 TODO | video-surveillance-installation-manhattan | Video Surveillance Installation | Manhattan | up /video-surveillance-installation-nyc | (929) 560-0737 | GBP Bronx
 LIVE | video-surveillance-installation-brooklyn | Video Surveillance Installation | Brooklyn | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | video-surveillance-installation-queens | Video Surveillance Installation | Queens | up /video-surveillance-installation-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2026-12-29T02:12Z factory | video-surveillance-installation-bronx | Video Surveillance Installation | Bronx | up /video-surveillance-installation-nyc | (646) 490-0629 | GBP Bronx
+LIVE | video-surveillance-installation-bronx | Video Surveillance Installation | Bronx | up /video-surveillance-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | video-surveillance-installation-staten-island | Video Surveillance Installation | Staten Island | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | video-surveillance-installation-nassau-county | Video Surveillance Installation | Nassau | up /video-surveillance-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | video-surveillance-installation-suffolk-county | Video Surveillance Installation | Suffolk | up /video-surveillance-installation-long-island | (631) 407-2884 | GBP Brooklyn
