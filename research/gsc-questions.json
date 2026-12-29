@@ -348,20 +348,22 @@
  {
   "query": "What security camera and alarm setup does a restaurant need?",
   "slug": "what-security-camera-and-alarm-setup-does-a-restaurant-need",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-29",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc",
+  "built": "2026-12-29"
  },
  {
   "query": "Can I switch alarm companies and keep my existing alarm equipment?",
   "slug": "can-i-switch-alarm-companies-and-keep-my-existing-alarm-equipment",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-29",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc",
+  "built": "2026-12-29"
  },
  {
   "query": "Which company has the best CCTV cameras?",

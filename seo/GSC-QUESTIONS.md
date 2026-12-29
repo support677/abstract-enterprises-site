@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-28: 0 built, $0.00
+Last run 2026-12-29: 2 built, $0.06; 0 long questions in Search Console -> 0 new
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -38,3 +38,9 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | What is the door buzzer called? |  |  |  | held - verify fail: Direct answer is supported, but section 2 and FAQ 4 contain unsupported claims. |
 | Which is the best intercom system? |  |  |  | built |
 | What are the top five security systems? |  |  |  | built |
+| What security camera and alarm setup does a restaurant need? |  |  |  | built |
+| Can I switch alarm companies and keep my existing alarm equipment? |  |  |  | built |
+| Which company has the best CCTV cameras? |  |  |  | todo |
+| Do I need a license to install CCTV? |  |  |  | todo |
+| Do thieves avoid homes with cameras? |  |  |  | todo |
+| Which CCTV is better, wired or wireless? |  |  |  | todo |
