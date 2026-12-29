@@ -1,8 +1,8 @@
-# Blueprint audit (2026-12-29 04:53 UTC)
+# Blueprint audit (2026-12-29 07:54 UTC)
 
-Checked so far: 3,438 of 3,443 service pages (sweep position 2,320).
+Checked so far: 3,438 of 3,443 service pages (sweep position 2,620).
 Pass the full blueprint check: 407. Fail: 3,031.
-Sent back to the factory for a rebuild this run: 1 (ring-camera-installation-bronx)
+Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
