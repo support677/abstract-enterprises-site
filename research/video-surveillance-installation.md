@@ -88,3 +88,115 @@ Sources:
 - https://cwcsny.com/cctv-camera-systems/
 - https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-long-island
 - https://www.abstractenterprisessecuritysystems.com/hikvision-security-camera-installation-long-island-ny
+
+## Hudson Valley hub, Hudson Valley — /video-surveillance-installation-hudson-valley (factory research, 2026-12-29)
+
+- A Hudson Valley installer advertises camera installation for homes and businesses across Westchester, Putnam, Dutchess, Orange, and Rockland counties, including planning camera views, recording, and remote access — https://linkedupsecurity.com/services/security-camera-installation/
+- A Cornwall-area security company advertises surveillance installation for homes and businesses, including live and recorded video — https://www.safeandsoundny.com/
+- A regional installer describes systems for residential homes, commercial properties, estates, farms, and multi-unit buildings, with IP cameras, NVR recording, night vision, and remote monitoring — https://abstractcameranewyork.net/cctv-camera-installation-hudson-valley
+- A commercial installer describes IP cameras, NVR or cloud recording, and access-control integration for businesses across six Hudson Valley counties — https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-hudson-valley
+- A regional service page describes camera work alongside Wi-Fi, structured cabling, smart-home automation, and small-business IT — https://pietstechsolutions.com/locations/hudson-valley
+- A regional installer says locally designated historic districts may require approval for exterior-mounted hardware; this is an installer’s statement, not confirmation of a specific municipality’s rule — https://abstractcameranewyork.net/cctv-camera-installation-hudson-valley
+- A regional apartment-building page says New York’s security-installer licensing regulation covers CCTV/video surveillance used to detect intrusion or theft, and notes that Putnam County may have an additional low-voltage technician licensing requirement — https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-hudson-valley
+- **HPD violations, 311 complaints, DOB permits, LPC rules, local news, Reddit threads, and specific businesses or blocks:** EMPTY — no verified local findings in the available search results.
+- **Google PAA/PASF, AnswerThePublic-style questions, Bing, DuckDuckGo, Quora, Yelp, and other platform results:** EMPTY — these were not verified in the available search results.
+
+### Questions people ask — Video Surveillance Installation in Hudson Valley hub
+
+- EMPTY — no verified questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were available.
+
+### AI Overview — Video Surveillance Installation in Hudson Valley hub
+
+- EMPTY — no Google AI Overview claims or cited sources were available.
+
+Sources:
+- https://linkedupsecurity.com/services/security-camera-installation/
+- https://www.safeandsoundny.com/
+- https://abstractcameranewyork.net/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-hudson-valley-ny
+- https://linkedupsecurity.com/services/security-camera-installation/avigilon-camera-installation/
+- https://gabrielsecurity.org/
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-hudson-valley
+- https://pietstechsolutions.com/locations/hudson-valley
+- https://abstractcameranewyork.net/cctv-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/capture-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/amcrest-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/avycon-camera-installation-hudson-valley
+
+## Bronx, Bronx — /video-surveillance-installation-bronx (factory research, 2026-12-29)
+
+- Bronx service pages describe surveillance work for apartment and multifamily buildings, co-ops, condos, mixed-use properties, garages, bodegas, retail stores, restaurants, offices, schools, houses of worship, warehouses, and homes. These are service-provider descriptions, not independent data about how common each building type is: https://nycsecuritysystemspro.com/security-camera-installation-bronx/ ; https://www.paxsecurity.com/security-installation-bronx ; https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- Local service pages identify common installation situations such as lobby, hallway, package-room, storefront, and garage coverage; video intercoms and door buzzers; access-control integration; and upgrades to existing systems: https://nycsecuritysystemspro.com/security-camera-installation-bronx/
+- A Bronx PoE installation page describes Cat6 runs from cameras to a switch and recorder, and notes that buildings may lack spare pathways. This is a contractor’s description, not independently verified building-stock research: https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-bronx
+- A Bronx Co-op City page describes testing wireless signal at the intended camera location before relying on it. This is a provider’s stated practice, not independent evidence about wireless conditions across Co-op City: https://www.abstractenterprisessecuritysystems.com/security-camera-installation-co-op-city-bronx-ny
+- One provider advertises a four-camera wired recorder system starting at $950, with two weeks of local footage storage. This is a vendor’s advertised starting price, not a verified market average or quote for a particular property: https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx
+- Search results did not provide independently verified Bronx-specific HPD violations, 311 complaints, DOB permits, or LPC rules bearing on camera installation. A local installer page likewise says its research found no verified item specific to PoE camera installation; that statement is not an official agency determination: https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-bronx
+- EMPTY — no verifiable Bronx-specific local news or Reddit thread about video surveillance installation was found in the gathered results.
+- EMPTY — no verifiable Yelp review or complaint about a nearby surveillance-installation provider was found in the gathered results.
+- EMPTY — no Google, Bing, or DuckDuckGo People Also Ask / related-search results, AnswerThePublic results, Quora questions, or AI Overview content were captured in the gathered results.
+
+### Questions people ask — Video Surveillance Installation in Bronx
+
+- EMPTY — no real question from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket was captured in the gathered results.
+
+### AI Overview — Video Surveillance Installation in Bronx
+
+- EMPTY — no AI Overview appeared in the gathered results for “video surveillance installation Bronx” or “video surveillance installation cost Bronx.”
+
+Sources:
+- https://nycsecuritysystemspro.com/security-camera-installation-bronx/
+- https://www.paxsecurity.com/security-installation-bronx
+- https://affordablehomeelectronics.com/security-cameras-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-co-op-city-bronx-ny
+- https://www.nycittech.com/cctv-camera-installation-bronx-ny/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://compusettings.com/security-cameras-installation-services-bronx-ny/
+- https://www.abstractenterprisessecuritysystems.com/services
+- https://www.pse-av.com/services/security-camera-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-bronx
+- https://www.365securitysolution.com/security-camera-installation-bronx.html
+
+## Brooklyn, Brooklyn — /video-surveillance-installation-brooklyn (factory research, 2026-12-29)
+
+- Local installer pages describe Brooklyn surveillance work across brownstones, townhouses, apartment and multifamily buildings, storefronts, restaurants, offices, warehouses, and mixed-use properties. These are vendor descriptions, not independent measurements of local demand — https://nycsecuritysystemspro.com/security-camera-installation-brooklyn/
+- A Brooklyn installer describes wired PoE cameras, structured cabling, intercoms, and access control for homes, multifamily buildings, retail, and offices — https://www.paxsecurity.com/security-installation-brooklyn
+- A local service page says installation planning includes mapping entry points and blind spots; it lists a 4–8-camera residential system at $850–$2,500. This is one vendor’s advertised range, not a market-wide price — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-brooklyn-ny
+- A Brooklyn-based installer advertises camera installation and related low-voltage services, including networking/cabling and video intercoms — https://secure360inc.com/services/security-cameras
+- A Brooklyn service page describes hardwired cameras, on-site recording, phone viewing, and DVR/NVR systems for homes and businesses — https://security-systems.nyc/service/security-camera-installation-brooklyn/
+- A local installer’s page says visible exterior mounts or conduit in a historic district may require Landmarks Preservation Commission review. Verify the property’s district and proposed work directly with LPC; the page is not an official determination — https://www.abstractenterprisessecuritysystems.com/night-owl-camera-installation-brooklyn
+- A Brooklyn installer page says camera locations can be registered with NYPD’s Community Camera Sharing Program through NYC311 and characterizes registration as voluntary. Confirm current program details with the city — https://www.abstractenterprisessecuritysystems.com/night-owl-camera-installation-brooklyn
+- A local vendor page reports a Crown Heights package-theft example involving surveillance video near Montgomery Street and New York Avenue; this is a vendor’s account, not independently verified here — https://www.abstractenterprisessecuritysystems.com/annke-camera-installation-brooklyn
+- EMPTY — no verified HPD violation dataset, 311 complaint record, DOB permit record, local Reddit thread, Quora question, Yelp review, or independent local news report was found in the available search results.
+- EMPTY — Google/Bing/DuckDuckGo People Also Ask, related searches, AnswerThePublic-style results, and Google AI Overview claims were not available in the gathered results.
+
+### Questions people ask — Video Surveillance Installation in Brooklyn
+
+- EMPTY — no verifiable PAA, PASF/related-search, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were present in the gathered results.
+
+### AI Overview — Video Surveillance Installation in Brooklyn
+
+- EMPTY — no Google AI Overview was shown in the gathered results.
+
+Sources:
+- https://nycsecuritysystemspro.com/security-camera-installation-brooklyn/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-brooklyn-ny
+- https://secure360inc.com/services/security-cameras
+- https://www.paxsecurity.com/security-installation-brooklyn
+- https://security-systems.nyc/service/security-camera-installation-brooklyn/
+- https://cctvinstallationnyc.com/
+- https://zefsecurity.com/security-camera-cctv-installation-brooklyn-ny/
+- https://www.securitycamerainstallationbrooklynny.com/
+- https://www.abstractenterprisessecuritysystems.com/night-owl-camera-installation-brooklyn
+- https://brooklynsecuritysystempros.com/
+- https://brooklynsecuritysystempros.com/cctv-security-cameras
+- https://www.abstractenterprisessecuritysystems.com/first-alert-camera-installation-brooklyn
+- https://secureitglobal.com/cctv-security-camera-installation-brooklyn-ny/
+- https://www.abstractenterprisessecuritysystems.com/annke-camera-installation-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc

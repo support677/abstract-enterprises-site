@@ -4445,3 +4445,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-28 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-east-williamsburg-brooklyn-ny | QUEUED
 2026-12-28 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-hudson-valley | QUEUED
 2026-12-28 | https://www.abstractenterprisessecuritysystems.com/ring-camera-installation-bronx | QUEUED
+2026-12-29 | https://www.abstractenterprisessecuritysystems.com/video-surveillance-installation-brooklyn | QUEUED

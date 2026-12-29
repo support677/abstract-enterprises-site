@@ -33,7 +33,7 @@ LIVE | video-surveillance-installation-nyc | Video Surveillance Installation | N
 BUILDING 2026-12-29T02:12Z factory | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 BUILDING 2026-12-29T02:12Z factory | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 TODO | video-surveillance-installation-manhattan | Video Surveillance Installation | Manhattan | up /video-surveillance-installation-nyc | (929) 560-0737 | GBP Bronx
-BUILDING 2026-12-29T02:12Z factory | video-surveillance-installation-brooklyn | Video Surveillance Installation | Brooklyn | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
+LIVE | video-surveillance-installation-brooklyn | Video Surveillance Installation | Brooklyn | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | video-surveillance-installation-queens | Video Surveillance Installation | Queens | up /video-surveillance-installation-nyc | (347) 434-6392 | GBP Bronx
 BUILDING 2026-12-29T02:12Z factory | video-surveillance-installation-bronx | Video Surveillance Installation | Bronx | up /video-surveillance-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | video-surveillance-installation-staten-island | Video Surveillance Installation | Staten Island | up /video-surveillance-installation-nyc | (347) 934-8335 | GBP Brooklyn
