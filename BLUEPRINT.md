@@ -208,6 +208,11 @@ Bronx GBP (460 E Fordham Rd) handles:
 
 Wrong GBP on a page = rejected.
 
+**Real profile maps only (Anwar, Dec 29 2026).** Any Google map on the site is an embed of our own Google Business Profile, never a street-address pin or an invented place ID.
+- New pages do NOT add their own map: `js/mega-nav.js` puts the right office's profile map above the footer on every page, using the routing above, and loads it only when scrolled to.
+- Links to an office use its profile (CID) link. Brooklyn: `https://www.google.com/maps?cid=4080158328291956195`. Bronx: `https://www.google.com/maps?cid=14103864433939046063`. A link that shows the Bronx address must never open the Brooklyn profile.
+- `tools/check_page.py` fails a page with a fake map or the wrong profile link.
+
 ---
 
 ## 9. Area Pricing Multipliers (relative to Brooklyn base = 1.00×)
