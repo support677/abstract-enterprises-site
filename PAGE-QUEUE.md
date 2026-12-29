@@ -11,6 +11,14 @@ LIVE | door-buzzer-repair-bedford-stuyvesant-brooklyn-ny | Door Buzzer Repair | 
 REBUILD | intercom-installation-williamsburg-brooklyn-ny | Intercom Installation | Williamsburg, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-clinton-hill-brooklyn-ny | Intercom Installation | Clinton Hill, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | security-camera-installation-clinton-hill-brooklyn-ny | Security Camera Installation | Clinton Hill, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+# Anwar Dec 29 2026: "yes" - these 7 Local Falcon weak-area Bronx pages go right after the 10 Brooklyn ones, let through the neighborhood pause by name (NB_ALLOW on Render). Every other neighborhood stays paused; 10-a-day limit stays. Buzzer repair Hunts Point left alone: it already ranks.
+TODO | intercom-repair-mott-haven-bronx-ny | Intercom Repair | Mott Haven, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
+TODO | intercom-repair-hunts-point-bronx-ny | Intercom Repair | Hunts Point, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
+TODO | intercom-repair-soundview-bronx-ny | Intercom Repair | Soundview, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
+TODO | intercom-repair-concourse-bronx-ny | Intercom Repair | Concourse, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
+TODO | intercom-repair-highbridge-bronx-ny | Intercom Repair | Highbridge, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
+REBUILD | intercom-installation-mott-haven-bronx-ny | Intercom Installation | Mott Haven, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+REBUILD | intercom-installation-hunts-point-bronx-ny | Intercom Installation | Hunts Point, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 # Anwar Dec 14 2026: "of course we need that mag lock installation page" - build the mag lock installation hubs, boroughs and counties next (keyword list + approved photos on file since Dec 7)
 # Anwar Dec 23 2026: "yes" - 16 PoE Camera Installation pages, hubs first (his keyword list on file)
 LIVE | poe-camera-installation-nyc | PoE Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -1582,7 +1590,6 @@ REBUILD | intercom-installation-marine-park-brooklyn-ny | Intercom Installation 
 REBUILD | intercom-installation-mill-basin-brooklyn-ny | Intercom Installation | Mill Basin, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-morris-park-bronx-ny | Intercom Installation | Morris Park, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-morrisania-bronx-ny | Intercom Installation | Morrisania, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-REBUILD | intercom-installation-mott-haven-bronx-ny | Intercom Installation | Mott Haven, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-ocean-hill-brooklyn-ny | Intercom Installation | Ocean Hill, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | intercom-installation-park-versailles-bronx-ny | Intercom Installation | Park Versailles, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-pelham-bay-bronx-ny | Intercom Installation | Pelham Bay, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
@@ -1898,7 +1905,6 @@ REBUILD | intercom-installation-gravesend-brooklyn-ny | Intercom Installation | 
 REBUILD | intercom-installation-harding-park-bronx-ny | Intercom Installation | Harding Park, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-highbridge-bronx-ny | Intercom Installation | Highbridge, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-hudson-hill-bronx-ny | Intercom Installation | Hudson Hill, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-REBUILD | intercom-installation-hunts-point-bronx-ny | Intercom Installation | Hunts Point, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-indian-village-bronx-ny | Intercom Installation | Indian Village, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-kingsbridge-bronx-ny | Intercom Installation | Kingsbridge, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-laconia-bronx-ny | Intercom Installation | Laconia, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
