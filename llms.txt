@@ -193,3 +193,8 @@ A longer version with every borough and county page is at https://www.abstracten
 ## Best-of guides
 Local best-of lists with video walkthroughs, every fact sourced.
 - [Top 7 Video Intercoms for NYC Apartment Buildings (2027)](https://www.abstractenterprisessecuritysystems.com/best/top-7-video-intercoms-for-nyc-apartment-buildings-2027/): The seven video intercoms worth bidding for an NYC apartment building are ButterflyMX, 2N IP Verso, Aiphone IXG, Akuvox, DoorBird, Comelit and Swiftlane. This is a sourced shortlist, not a ranked test
+
+## Answers
+Direct answers to long questions people search.
+- [How do I use and program my home alarm keypad?](https://www.abstractenterprisessecuritysystems.com/answers/how-do-i-use-and-program-my-home-alarm-keypad/): To use your home alarm keypad, enter your access code followed by the arming or disarming key, but the exact sequence depends on your specific panel and keypad model. For programming, use the model-sp
+- [Are glass break sensors better than door and window alarm contacts?](https://www.abstractenterprisessecuritysystems.com/answers/are-glass-break-sensors-better-than-door-and-window-alarm-contacts/): Neither glass-break sensors nor door and window contacts are universally better because they detect different events. For many homes, the strongest design uses contacts on accessible openings and adds

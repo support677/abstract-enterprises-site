@@ -410,20 +410,22 @@
  {
   "query": "How do I use and program my home alarm keypad?",
   "slug": "how-do-i-use-and-program-my-home-alarm-keypad",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-30",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc",
+  "built": "2026-12-30"
  },
  {
   "query": "Are glass break sensors better than door and window alarm contacts?",
   "slug": "are-glass-break-sensors-better-than-door-and-window-alarm-contacts",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-30",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc",
+  "built": "2026-12-30"
  },
  {
   "query": "Is it illegal to put CCTV outside your house?",

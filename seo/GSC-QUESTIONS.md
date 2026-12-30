@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-29: 0 built, $0.00
+Last run 2026-12-30: 2 built, $0.06; 0 long questions in Search Console -> 0 new
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -44,3 +44,9 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | Do I need a license to install CCTV? |  |  |  | built |
 | Do thieves avoid homes with cameras? |  |  |  | built |
 | Which CCTV is better, wired or wireless? |  |  |  | built |
+| How do I use and program my home alarm keypad? |  |  |  | built |
+| Are glass break sensors better than door and window alarm contacts? |  |  |  | built |
+| Is it illegal to put CCTV outside your house? |  |  |  | todo |
+| Should I get a 2K or 4K outdoor security camera? |  |  |  | todo |
+| What is considered illegal surveillance in New York? |  |  |  | todo |
+| Which company offers the best home security cameras? |  |  |  | todo |
