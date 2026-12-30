@@ -1,18 +1,18 @@
 # PAGE-QUEUE - STATUS | slug | silo | area | up-link | phone | GBP  (daily run takes the first TODO; format notes at the bottom)
 # QUEUE ORDER (Module 3, Nov 5 2026): before claiming, read seo/ATTRIBUTION.md. The API factory alternates the line that best matches services/areas with booked/paid revenue in seo/attribution-weights.json with the next line in file order, so earners go first but every line still ships. Max-plan page tasks do the same by hand: lean toward what made money, never skip a service entirely.
 # Anwar Dec 29 2026: "Yes" - these 10 Local Falcon weak-area pages go first and are let through the neighborhood pause by name (NB_ALLOW on Render). Every other neighborhood stays paused; 10-a-day limit stays.
-TODO | intercom-repair-williamsburg-brooklyn-ny | Intercom Repair | Williamsburg, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-TODO | intercom-repair-greenpoint-brooklyn-ny | Intercom Repair | Greenpoint, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-TODO | intercom-repair-clinton-hill-brooklyn-ny | Intercom Repair | Clinton Hill, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-TODO | intercom-repair-bedford-stuyvesant-brooklyn-ny | Intercom Repair | Bedford-Stuyvesant, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-30T01:52Z factory | intercom-repair-williamsburg-brooklyn-ny | Intercom Repair | Williamsburg, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-30T01:52Z factory | intercom-repair-greenpoint-brooklyn-ny | Intercom Repair | Greenpoint, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-30T01:52Z factory | intercom-repair-clinton-hill-brooklyn-ny | Intercom Repair | Clinton Hill, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-30T01:52Z factory | intercom-repair-bedford-stuyvesant-brooklyn-ny | Intercom Repair | Bedford-Stuyvesant, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-williamsburg-brooklyn-ny | Door Buzzer Repair | Williamsburg, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-REBUILD | door-buzzer-repair-greenpoint-brooklyn-ny | Door Buzzer Repair | Greenpoint, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-30T01:52Z factory REBUILD | door-buzzer-repair-greenpoint-brooklyn-ny | Door Buzzer Repair | Greenpoint, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-bedford-stuyvesant-brooklyn-ny | Door Buzzer Repair | Bedford Stuyvesant, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-REBUILD | intercom-installation-williamsburg-brooklyn-ny | Intercom Installation | Williamsburg, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-REBUILD | intercom-installation-clinton-hill-brooklyn-ny | Intercom Installation | Clinton Hill, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-REBUILD | security-camera-installation-clinton-hill-brooklyn-ny | Security Camera Installation | Clinton Hill, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-30T01:52Z factory REBUILD | intercom-installation-williamsburg-brooklyn-ny | Intercom Installation | Williamsburg, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-30T01:52Z factory REBUILD | intercom-installation-clinton-hill-brooklyn-ny | Intercom Installation | Clinton Hill, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-30T01:52Z factory REBUILD | security-camera-installation-clinton-hill-brooklyn-ny | Security Camera Installation | Clinton Hill, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 # Anwar Dec 29 2026: "yes" - these 7 Local Falcon weak-area Bronx pages go right after the 10 Brooklyn ones, let through the neighborhood pause by name (NB_ALLOW on Render). Every other neighborhood stays paused; 10-a-day limit stays. Buzzer repair Hunts Point left alone: it already ranks.
-TODO | intercom-repair-mott-haven-bronx-ny | Intercom Repair | Mott Haven, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
+BUILDING 2026-12-30T01:52Z factory | intercom-repair-mott-haven-bronx-ny | Intercom Repair | Mott Haven, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
 TODO | intercom-repair-hunts-point-bronx-ny | Intercom Repair | Hunts Point, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
 TODO | intercom-repair-soundview-bronx-ny | Intercom Repair | Soundview, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
 TODO | intercom-repair-concourse-bronx-ny | Intercom Repair | Concourse, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
@@ -755,7 +755,7 @@ LIVE | door-buzzer-repair-ditmas-park-brooklyn-ny | Door Buzzer Repair | Ditmas 
 LIVE | door-buzzer-repair-downtown-brooklyn-ny | Door Buzzer Repair | Downtown Brooklyn, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-dumbo-brooklyn-ny | Door Buzzer Repair | DUMBO, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-east-williamsburg-brooklyn-ny | Door Buzzer Repair | East Williamsburg, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-REBUILD | door-buzzer-repair-fulton-ferry-brooklyn-ny | Door Buzzer Repair | Fulton Ferry, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+BUILDING 2026-12-30T01:52Z factory REBUILD | door-buzzer-repair-fulton-ferry-brooklyn-ny | Door Buzzer Repair | Fulton Ferry, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-gravesend-brooklyn-ny | Door Buzzer Repair | Gravesend, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-greenwood-heights-brooklyn-ny | Door Buzzer Repair | Greenwood Heights, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-highland-park-brooklyn-ny | Door Buzzer Repair | Highland Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
