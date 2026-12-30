@@ -992,8 +992,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-30"
+  "status": "built",
+  "added": "2026-12-30",
+  "built": "2026-12-30"
  },
  {
   "slug": "how-to-fix-dmss-playback-that-keeps-reverting-to-the-same-view",
@@ -1001,8 +1002,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-30"
+  "status": "skip",
+  "added": "2026-12-30",
+  "reason": "writer skipped: Research is too thin: official DMSS manual does not document this symptom or a fix, and the recorder manual's time-sync ; fewer than 3 verified steps"
  },
  {
   "slug": "how-to-delete-and-re-add-a-camera-in-dmss",
@@ -1010,8 +1012,9 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-30"
+  "status": "built",
+  "added": "2026-12-30",
+  "built": "2026-12-30"
  },
  {
   "slug": "how-to-set-up-the-dvr-app-on-my-phone",
