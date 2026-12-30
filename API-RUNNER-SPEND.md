@@ -637,3 +637,7 @@ UTC time | cost | summary
 2026-12-30T01:52Z | $2.40 | (factory) technician pictures: 22 made, 12 to go, $2.40; TP-Link Tapo 2K Pan/Tilt Indoor/Outdoor : The camera appears to be mounted on an exterior stucco wall with no visible bracket, and nothing in image 1 sho
 2026-12-30T01:54Z | $0.00 | (factory) page 1 gaps: intercom-repair brooklyn
 2026-12-30T03:02Z | $0.30 | (factory) audit 300 pages (413/3443 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 6 passes ($0.11 so far); intercom-repair-williamsburg-brooklyn-ny $0.03; security-camera-installation-clinton-hill-brooklyn-ny $0.04; intercom-repair-greenpoint-brooklyn-ny $0.00; FAIL file size 232,
+2026-12-30T04:56Z | $0.07 | (factory) gsc questions: 2 built
+2026-12-30T04:58Z | $0.07 | (factory) how-to guides: 2 built
+2026-12-30T04:59Z | $0.75 | (factory) technician pictures: 5 made, 2 to go, $0.75; Hanwha ANE-L7012R 4MP Turret Camera Wise: The camera matches image 1, but it appears mounted under an exterior canopy beside a stone exterior wall and view
+2026-12-30T04:59Z | $0.00 | (factory) audit 300 pages (416/3443 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
