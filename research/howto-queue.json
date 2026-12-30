@@ -1018,11 +1018,12 @@
  },
  {
   "slug": "how-to-set-up-the-dvr-app-on-my-phone",
-  "title": "How to set up the DVR app on my phone",
+  "title": "How to set up the DVR app on my phone (Dahua DMSS)",
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-30"
+  "status": "built",
+  "added": "2026-12-30",
+  "built": "2026-12-30"
  }
 ]
