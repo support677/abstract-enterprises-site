@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-30: 2 built, $0.07
+Last run 2026-12-30: 2 built, $0.06
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -48,5 +48,5 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | Are glass break sensors better than door and window alarm contacts? |  |  |  | built |
 | Is it illegal to put CCTV outside your house? |  |  |  | built |
 | Should I get a 2K or 4K outdoor security camera? |  |  |  | built |
-| What is considered illegal surveillance in New York? |  |  |  | todo |
-| Which company offers the best home security cameras? |  |  |  | todo |
+| What is considered illegal surveillance in New York? |  |  |  | built |
+| Which company offers the best home security cameras? |  |  |  | built |

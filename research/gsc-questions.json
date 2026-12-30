@@ -450,19 +450,21 @@
  {
   "query": "What is considered illegal surveillance in New York?",
   "slug": "what-is-considered-illegal-surveillance-in-new-york",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-30",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc",
+  "built": "2026-12-30"
  },
  {
   "query": "Which company offers the best home security cameras?",
   "slug": "which-company-offers-the-best-home-security-cameras",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-30",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc",
+  "built": "2026-12-30"
  }
 ]
