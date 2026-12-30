@@ -50,7 +50,7 @@
   "title": "How to fix a DoorBird app that says it can't connect",
   "brand": "doorbird",
   "model": "",
-  "asked": 12,
+  "asked": 13,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -90,7 +90,7 @@
   "title": "How to fix a DoorBird system that is not logging on and is not working",
   "brand": "doorbird",
   "model": "",
-  "asked": 10,
+  "asked": 11,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -211,7 +211,7 @@
   "title": "How to fix Dahua cameras not saving recordings in the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 10,
+  "asked": 11,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research too thin: official sources do not provide a complete, current troubleshooting procedure for recordings not savi; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -301,7 +301,7 @@
   "title": "How to stop a Dahua DVR from beeping",
   "brand": "dahua",
   "model": "",
-  "asked": 4,
+  "asked": 5,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-19"
@@ -321,7 +321,7 @@
   "title": "How to fix a DoorBird key fob that won't open the door",
   "brand": "doorbird",
   "model": "",
-  "asked": 7,
+  "asked": 9,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -361,7 +361,7 @@
   "title": "How to change DoorBird keypad settings as administrator",
   "brand": "doorbird",
   "model": "",
-  "asked": 4,
+  "asked": 5,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research is too thin to write a reliable how-to. The available DoorBird manuals confirm only that administrators open th; fewer than 3 verified steps; no direct answer; verify fail: Re"
@@ -521,7 +521,7 @@
   "title": "How to fix a Dahua camera that is not working",
   "brand": "dahua",
   "model": "",
-  "asked": 4,
+  "asked": 6,
   "status": "skip",
   "added": "2026-12-19",
   "reason": "writer skipped: Research is too thin and contradicts itself. The available Dahua sources cover different product families and different ; fewer than 3 verified steps; no direct answer"
@@ -531,7 +531,7 @@
   "title": "How to reset the password on a Dahua security camera system",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-22"
@@ -541,7 +541,7 @@
   "title": "How to fix the infrared light on a Dahua camera",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-22"
@@ -551,7 +551,7 @@
   "title": "How to retrieve footage from a Dahua camera for an accident",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-22"
@@ -561,7 +561,7 @@
   "title": "How to fix OSD name and time not displaying on Dahua cameras",
   "brand": "dahua",
   "model": "",
-  "asked": 6,
+  "asked": 7,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-20"
@@ -751,7 +751,7 @@
   "title": "How to fix Dahua camera notifications not working in the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-22",
   "built": "2026-12-24"
@@ -955,5 +955,71 @@
   "status": "built",
   "added": "2026-12-29",
   "built": "2026-12-29"
+ },
+ {
+  "slug": "how-to-fix-an-akuvox-intercom-that-is-crackling-or-buzzing-and-cannot-be-heard-i",
+  "title": "How to fix an Akuvox intercom that is crackling or buzzing and cannot be heard in apartments or on the street",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "skip",
+  "added": "2026-12-30",
+  "reason": "writer skipped: Research too thin and contradicts itself: official Akuvox pages show different menu names (Device > Audio vs Device Sett; fewer than 3 verified steps; verify fail: Research lacks a ver"
+ },
+ {
+  "slug": "how-to-restore-access-after-a-temporary-access-code-is-disabled-on-an-akuvox-int",
+  "title": "How to restore access after a temporary access code is disabled on an Akuvox intercom",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "built",
+  "added": "2026-12-30",
+  "built": "2026-12-30"
+ },
+ {
+  "slug": "how-to-add-a-code-to-an-akuvox-intercom",
+  "title": "How to add a code to an Akuvox intercom",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "built",
+  "added": "2026-12-30",
+  "built": "2026-12-30"
+ },
+ {
+  "slug": "how-to-reset-a-dahua-nvr-to-factory-settings",
+  "title": "How to reset a Dahua NVR to factory settings",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-30"
+ },
+ {
+  "slug": "how-to-fix-dmss-playback-that-keeps-reverting-to-the-same-view",
+  "title": "How to fix DMSS playback that keeps reverting to the same view",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-30"
+ },
+ {
+  "slug": "how-to-delete-and-re-add-a-camera-in-dmss",
+  "title": "How to delete and re-add a camera in DMSS",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-30"
+ },
+ {
+  "slug": "how-to-set-up-the-dvr-app-on-my-phone",
+  "title": "How to set up the DVR app on my phone",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2026-12-30"
  }
 ]
