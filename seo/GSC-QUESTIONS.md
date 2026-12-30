@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-30: 2 built, $0.06; 0 long questions in Search Console -> 0 new
+Last run 2026-12-30: 2 built, $0.07
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -46,7 +46,7 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | Which CCTV is better, wired or wireless? |  |  |  | built |
 | How do I use and program my home alarm keypad? |  |  |  | built |
 | Are glass break sensors better than door and window alarm contacts? |  |  |  | built |
-| Is it illegal to put CCTV outside your house? |  |  |  | todo |
-| Should I get a 2K or 4K outdoor security camera? |  |  |  | todo |
+| Is it illegal to put CCTV outside your house? |  |  |  | built |
+| Should I get a 2K or 4K outdoor security camera? |  |  |  | built |
 | What is considered illegal surveillance in New York? |  |  |  | todo |
 | Which company offers the best home security cameras? |  |  |  | todo |

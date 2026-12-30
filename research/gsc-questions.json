@@ -430,20 +430,22 @@
  {
   "query": "Is it illegal to put CCTV outside your house?",
   "slug": "is-it-illegal-to-put-cctv-outside-your-house",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-30",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc",
+  "built": "2026-12-30"
  },
  {
   "query": "Should I get a 2K or 4K outdoor security camera?",
   "slug": "should-i-get-a-2k-or-4k-outdoor-security-camera",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-30",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc",
+  "built": "2026-12-30"
  },
  {
   "query": "What is considered illegal surveillance in New York?",
