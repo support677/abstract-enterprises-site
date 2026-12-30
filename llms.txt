@@ -189,3 +189,7 @@ A longer version with every borough and county page is at https://www.abstracten
 - [Privacy policy](https://www.abstractenterprisessecuritysystems.com/privacy-policy)
 
 ---
+
+## Best-of guides
+Local best-of lists with video walkthroughs, every fact sourced.
+- [Top 7 Video Intercoms for NYC Apartment Buildings (2027)](https://www.abstractenterprisessecuritysystems.com/best/top-7-video-intercoms-for-nyc-apartment-buildings-2027/): The seven video intercoms worth bidding for an NYC apartment building are ButterflyMX, 2N IP Verso, Aiphone IXG, Akuvox, DoorBird, Comelit and Swiftlane. This is a sourced shortlist, not a ranked test

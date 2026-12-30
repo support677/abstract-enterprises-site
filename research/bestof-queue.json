@@ -53,10 +53,50 @@
   "img": "intercom|buzzer",
   "area": "NYC",
   "year": 2027,
-  "status": "video-todo",
+  "status": "built",
   "added": "2026-12-15",
   "scripted": "2026-12-20",
-  "title": "Top 7 Video Intercoms for NYC Apartment Buildings (2027)"
+  "title": "Top 7 Video Intercoms for NYC Apartment Buildings (2027)",
+  "chapters": [
+   [
+    "00:00",
+    "Intro"
+   ],
+   [
+    "00:38",
+    "ButterflyMX"
+   ],
+   [
+    "01:28",
+    "2N IP Verso 2.0"
+   ],
+   [
+    "02:12",
+    "Aiphone IXG"
+   ],
+   [
+    "02:50",
+    "Akuvox SmartPlus"
+   ],
+   [
+    "03:27",
+    "DoorBird D21DKH"
+   ],
+   [
+    "04:06",
+    "Comelit"
+   ],
+   [
+    "04:35",
+    "Swiftlane"
+   ],
+   [
+    "05:11",
+    "How to choose + get it installed"
+   ]
+  ],
+  "built": "2026-12-30",
+  "with_video": false
  },
  {
   "topic": "Best Mag Lock and Buzzer Setups for NYC Bodegas and Stores (2027)",
@@ -133,7 +173,8 @@
   "area": "Hudson Valley",
   "year": 2027,
   "status": "todo",
-  "added": "2026-12-15"
+  "added": "2026-12-15",
+  "tries": 1
  },
  {
   "topic": "Best Commercial CCTV Systems for NYC Businesses (2027)",
