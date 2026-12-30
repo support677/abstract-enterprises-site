@@ -1,6 +1,6 @@
 # Hidden-search coverage - does our site answer what the AI engines and Google really search?
 
-Checked 2026-12-29: 688 searches grouped into 451 topics. 158 have their own page, 37 are answered on a page, 256 are missing. 6 new answer pages queued today.
+Checked 2026-12-30: 695 searches grouped into 458 topics. 164 have their own page, 37 are answered on a page, 257 are missing. 6 new answer pages queued today.
 
 - ChatGPT: 11 of 82 answers cite our site
 - Google Gemini: 3 of 7 answers cite our site
@@ -9,15 +9,15 @@ Checked 2026-12-29: 688 searches grouped into 451 topics. 158 have their own pag
 
 | topic | same meaning | found on | our page |
 |---|---|---|---|
-| What security camera and alarm setup does a restaurant need? | - | Competitor | - |
-| Can I switch alarm companies and keep my existing alarm equipment? | - | Competitor | - |
-| Do I need a license to install CCTV? | - | PAA | - |
-| Do thieves avoid homes with cameras? | - | PAA | - |
-| Which CCTV is better, wired or wireless? | - | PAA | - |
+| How do I use and program my home alarm keypad? | - | Competitor | - |
+| Are glass break sensors better than door and window alarm contacts? | - | Competitor | - |
 | Can I point my security camera at my neighbors? | Can my neighbor record me on my property?; Can neighbours complain about ring doorbells?; Can your neighbor record you in your backyard?; Can a neighbor point a camera at your house in NYS?; Can my ne | PAA | - |
+| Is it illegal to put CCTV outside your house? | - | PAA | - |
+| Should I get a 2K or 4K outdoor security camera? | - | PAA | - |
+| What is considered illegal surveillance in New York? | - | PAA | - |
+| Which company offers the best home security cameras? | - | PAA | - |
 | What is the door buzzer called? | What is an apartment door buzzer called? | PAA | - |
 | Which brand of intercom is best? | - | PAA | - |
-| Which company has the best CCTV cameras? | Which company is the best for CCTV cameras? | PAA | - |
 | What are the best security cameras in 2026? | Which security camera system is best for commercial use? | PAA | - |
 | What are the three best home security systems? | - | PAA | - |
 | What are the best home security systems according to reviews? | - | PAA | - |
@@ -33,12 +33,12 @@ Checked 2026-12-29: 688 searches grouped into 451 topics. 158 have their own pag
 | What security cameras and access control does a hotel need? | - | Competitor | - |
 | Is phone access control better than key cards for a building? | - | Competitor | - |
 | What is the difference between Wiegand and OSDP card readers? | - | Competitor | - |
-| Are glass break sensors better than door and window alarm contacts? | - | Competitor | - |
+| How do I choose an access control system for a commercial building? | - | Competitor | - |
+| How do I upgrade an old Unitone intercom to a ButterflyMX intercom? | - | Competitor | - |
 | How can cameras and intercoms stop package theft in apartment buildings? | - | Competitor | - |
-| Is it illegal to put CCTV outside your house? | - | PAA | - |
-| Should I get a 2K or 4K outdoor security camera? | - | PAA | - |
-| What is considered illegal surveillance in New York? | - | PAA | - |
-| Which company offers the best home security cameras? | - | PAA | - |
+| How does carbon monoxide detector monitoring work with a home alarm system? | - | Competitor | - |
+| How does video analytics work in security cameras for commercial buildings? | - | Competitor | - |
+| What is video management software for security cameras and how do I choose it? | - | Competitor | - |
 | Do you have to tell people you have a security camera? | - | PAA | - |
 | What's the difference between CCTV and security cameras? | - | PAA | - |
 | What are the legal restrictions on video surveillance in New York City? | - | PAA | - |
@@ -196,12 +196,13 @@ Checked 2026-12-29: 688 searches grouped into 451 topics. 158 have their own pag
 | Best tv mounting service brooklyn | - | PASF | - |
 | Samsung tv mounting service staten island | - | PASF | - |
 
-## Off-topic or another company's name, skipped (90)
+## Off-topic or another company's name, skipped (91)
 
 | topic | same meaning | found on | our page |
 |---|---|---|---|
 | NYC TV mounting cost 2026 average price standard installation drywall brick fireplace wire concealment | - | ChatGPT | - |
 | NYC intercom installation cost residential apartment building 2026 pricing electrician intercom installer | - | ChatGPT | - |
+| What security upgrades should NYC landlords make to their apartment buildings? | - | Competitor | - |
 | SimpliSafe | - | PASF | - |
 | Scarsdale Security | - | PASF | - |
 | Is Blink or ring better? | - | PAA | - |
@@ -291,7 +292,7 @@ Checked 2026-12-29: 688 searches grouped into 451 topics. 158 have their own pag
 | Is there a cheaper alternative to ADT? | - | PAA | - |
 | How long does it take Geek Squad to mount a TV? | - | PAA | - |
 
-## Already covered (195)
+## Already covered (201)
 
 | topic | same meaning | found on | our page |
 |---|---|---|---|
@@ -390,12 +391,17 @@ Checked 2026-12-29: 688 searches grouped into 451 topics. 158 have their own pag
 | Can I upgrade my building intercom without rewiring? | - | Competitor | /intercom-repair-manhattan |
 | How does a panic button work with a home alarm system? | - | Competitor | /answers/how-does-a-panic-button-work-with-a-home-alarm-system/ |
 | How does a water leak sensor work with an alarm system? | - | Competitor | /answers/how-does-a-water-leak-sensor-work-with-an-alarm-system/ |
+| What security camera and alarm setup does a restaurant need? | - | Competitor | /answers/what-security-camera-and-alarm-setup-does-a-restaurant-need/ |
+| Can I switch alarm companies and keep my existing alarm equipment? | - | Competitor | /answers/can-i-switch-alarm-companies-and-keep-my-existing-alarm-equipment/ |
 | Can I install CCTV myself? | Can I install CCTV by myself?; Do I need an electrician to install CCTV?; Do I hire a handyman to install my security cameras?; How do you install the camera?; What is needed to install a camera?; How | PAA | /answers/can-i-install-cctv-myself/ |
 | Do burglars avoid houses with alarms? | What houses do burglars avoid? | PAA | /answers/do-burglars-avoid-houses-with-alarms/ |
 | Which CCTV brand is best for home? | Which brand of home security camera is considered the best?; Which camera brand is No. 1?; What brand of CCTV is the best?; What are the top 3 camera brands?; What are the 3 best camera brands?; Which | PAA | /answers/which-cctv-brand-is-best-for-home/ |
+| Do I need a license to install CCTV? | - | PAA | /answers/do-i-need-a-license-to-install-cctv/ |
+| Do thieves avoid homes with cameras? | - | PAA | /answers/do-thieves-avoid-homes-with-cameras/ |
 | Security camera installation Brooklyn | Wireless security camera installation brooklyn; Residential security camera installation brooklyn | PASF | /security-camera-installation-brooklyn-ny |
 | Do you need a permit to install cameras? | - | PAA | /amcrest-camera-installation-nyc |
 | What are 10 disadvantages of using CCTV? | What are the downsides of wireless security cameras?; What is a common problem for CCTV?; What is the disadvantage of a PoE camera?; What are the downsides of security cameras?; What is the common pro | PAA | /answers/what-are-10-disadvantages-of-using-cctv/ |
+| Which CCTV is better, wired or wireless? | - | PAA | /answers/which-cctv-is-better-wired-or-wireless/ |
 | How much does it cost to have CCTV installed? | How much does it cost to get CCTV installed on your house?; How much does CCTV installation cost? | PAA | /luminys-camera-installation-nyc |
 | Wireless surveillance camera installation nyc | - | PASF | /wireless-camera-installation-nyc |
 | How much does a CCTV camera installation cost? | How much will it cost to install a CCTV camera?; How much does it cost to get CCTV cameras installed?; How much does it cost to get a CCTV camera installed?; How much does it cost to install CCTV came | PAA | /cctv-installation-nyc |
@@ -448,6 +454,7 @@ Checked 2026-12-29: 688 searches grouped into 451 topics. 158 have their own pag
 | Which TV mount is better, onn or sanus? | - | PAA | /answers/which-tv-mount-is-better-onn-or-sanus/ |
 | Is it worth installing security cameras? | - | PAA | /resources/diy-vs-professional-security-camera-installation-cost-in-new-york/ |
 | What is the typical cost of a Cat6 drop? | - | PAA | /structured-cabling-pricing |
+| Which company has the best CCTV cameras? | Which company is the best for CCTV cameras? | PAA | /answers/which-company-has-the-best-cctv-cameras/ |
 | Who is the best security camera company? | - | PAA | /camera-calculator |
 | How much does an apartment intercom cost? | - | PAA | /resources/how-much-does-intercom-installation-cost-in-nyc/ |
 | How many years does a digital camera last? | - | PAA | /commercial-security-systems-long-island |
@@ -473,7 +480,7 @@ Checked 2026-12-29: 688 searches grouped into 451 topics. 158 have their own pag
 | What is the best camera security system for businesses? | - | PAA | /security-cameras-manhattan |
 | What is the average cost to mount a TV above a fireplace? | - | PAA | /tv-mounting-prices-nyc |
 | What is the best anti-theft alarm system for a home door? | - | PAA | /answers/what-is-the-best-anti-theft-alarm-system-for-a-home-door/ |
-| What is the best intercom system for apartment buildings? | - | PAA | /resources/building-intercom-installation-in-nyc-costs-systems-and-rules-for-2027/ |
+| What is the best intercom system for apartment buildings? | - | PAA | /best/top-7-video-intercoms-for-nyc-apartment-buildings-2027/ |
 | Best residential security camera installation hudson valley | - | PASF | /security-cameras-hudson-valley |
 | What is the average cost of a home security system installation? | - | PAA | /resources/nyc-security-installation-prices/ |
 | How much does it cost to install an access control system per door? | - | PAA | /commercial-security-systems-westchester |
