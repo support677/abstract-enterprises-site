@@ -641,3 +641,7 @@ UTC time | cost | summary
 2026-12-30T04:58Z | $0.07 | (factory) how-to guides: 2 built
 2026-12-30T04:59Z | $0.75 | (factory) technician pictures: 5 made, 2 to go, $0.75; Hanwha ANE-L7012R 4MP Turret Camera Wise: The camera matches image 1, but it appears mounted under an exterior canopy beside a stone exterior wall and view
 2026-12-30T04:59Z | $0.00 | (factory) audit 300 pages (416/3443 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
+2026-12-30T08:02Z | $0.06 | (factory) gsc questions: 2 built
+2026-12-30T08:02Z | $0.02 | (factory) how-to guides: 1 built
+2026-12-30T08:03Z | $0.15 | (factory) technician pictures: 0 made, 0 to go, $0.15; eufy Security NVR System E50-4-Cam Kit (: The cameras and NVR match the product, but the hard drive appears to show exposed internal platters, the cameras 
+2026-12-30T08:03Z | $0.00 | (factory) audit 300 pages (416/3443 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
