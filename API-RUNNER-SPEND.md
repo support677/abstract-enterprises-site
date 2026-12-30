@@ -645,3 +645,6 @@ UTC time | cost | summary
 2026-12-30T08:02Z | $0.02 | (factory) how-to guides: 1 built
 2026-12-30T08:03Z | $0.15 | (factory) technician pictures: 0 made, 0 to go, $0.15; eufy Security NVR System E50-4-Cam Kit (: The cameras and NVR match the product, but the hard drive appears to show exposed internal platters, the cameras 
 2026-12-30T08:03Z | $0.00 | (factory) audit 300 pages (416/3443 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
+2026-12-30T10:52Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-30T10:56Z | $1.31 | (factory) technician pictures: 19 made, 5 to go, $1.31; Reolink NVR+Duo 3 PoE Bundle (RLN8-410 +: The shirt logo's 'ABSTRACT' is clipped and distorted at the final letters in the enlargement, so it does not rea
+2026-12-30T10:56Z | $0.00 | (factory) audit 300 pages (417/3443 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
