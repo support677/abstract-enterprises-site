@@ -1635,3 +1635,205 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/intercom-repair-brooklyn
 - https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bedford-stuyvesant-brooklyn-ny
 - https://jacobintercom.com/intercom-repair/entry-panel/
+
+## Hunts Point, Bronx — /intercom-repair-hunts-point-bronx-ny (max-burn research, 2026-12-30)
+
+Tools: WebSearch (standard), WebFetch, Firecrawl search (`mcp__Fire_Crawl__firecrawl_search`, instant lane) and Firecrawl scrape (`mcp__Fire_Crawl__firecrawl_scrape`, incl. PDF parser). Format: exact query · platform · URL · finding · page section used.
+
+### Neighborhood, housing stock and streets
+- `Hunts Point Bronx neighborhood housing Barretto Point Lafayette Avenue Garrison Avenue residential blocks` · WebSearch → Firecrawl scrape · https://en.wikipedia.org/wiki/Hunts_Point,_Bronx · Peninsula in the South Bronx; bounded by the Bruckner Expressway (west and north), Bronx River (east), East River (south); Hunts Point Avenue is the primary street; Community District 2; ZIP 10474; 41st Precinct (1035 Longwood Ave); 2020 Census 15,131 residents, 4,988 households, 91.7% of non-vacant units renter-occupied; land dominated by industry with "a small but dense residential pocket that occupies the high ground in the northern half of the peninsula along Hunts Point Avenue", mostly pre-war apartment buildings plus semi-detached multi-unit row houses; Special Hunts Point District zoning (2004) to grow the food distribution center while protecting the residential neighborhood; tenement buildings along Garrison Avenue; one NYCHA development (Hunts Point Avenue Rehab, thirteen rehabilitated tenements, 4–5 stories); 6 train at Longwood Avenue and Hunts Point Avenue stations; Bx5, Bx6/Bx6 SBS, Bx46 buses; Barretto Point Park (5 acres, East River), Hunts Point Riverside Park (Bronx River at Lafayette Ave); Food Distribution Center 329 acres; Produce market 1967, Meat market 1974, New Fulton Fish Market 2005; 800+ industrial businesses, 25,000+ workers; Terminal Market four buildings each one-third mile long; Cooperative Market 38 acres, 700,000 sq ft refrigerated; Spofford detention center torn down 2019 for 700+ housing units; FDNY Engine 94/Ladder 48 at 1226 Seneca Ave; Hunts Point Station post office 800 Manida St; "Asthma Alley" truck-traffic air pollution · §Hero badge, §1 Neighborhood (facts table), §4 Buildings, §5 Commercial, §12 Coverage.
+- `Hunts Point NYCHA Bryant Avenue Hunts Point Avenue houses intercom broken tenants` · WebSearch → Firecrawl scrape (PDF) · https://www.nyc.gov/assets/nycha/downloads/pdf/maps-guides/bronx/hunts-point-avenue-rehab.pdf · NYCHA Hunts Point Avenue Rehab, TDS #367, managed by West Farms Road Rehab Consolidated; residential buildings at 823–855 Hunts Point Avenue (buildings 1–9 on page 1; the map continues to 859–875); map streets Bruckner Blvd, Irvine St, Seneca Ave, Garrison Ave, Manida St, Barretto St, Lafayette Ave, Gilbert Pl · §4 NYCHA H3; §14 renter section.
+- `"The Peninsula" Spofford Hunts Point affordable housing apartments completed 2025` · WebSearch → WebFetch · https://newyorkyimby.com/2026/11/the-peninsulas-second-phase-opens-at-1221-1225-spofford-avenue-in-hunts-point-the-bronx.html · Nov 16, 2026: Phase two at 1221 and 1225 Spofford Avenue, two 14-story buildings, 359 rental units (studios to four-bedrooms); amenities incl. fitness rooms, laundry, lounges, common-area Wi-Fi, bike storage; whole project three phases, four mixed-use residential buildings plus a light-industrial building, 740 affordable homes; full buildout anticipated by 2029 · §4 large-complex H3; §12 coverage card.
+- `Manida Street Hunts Point row houses semi-detached history Barretto Street` · WebSearch → WebFetch · https://www.nyc.gov/site/lpc/about/pr2020/lpc-designates-manida-street-historic-district-in-hunts-point-bronx.page · LPC designated the Manida Street Historic District June 23, 2020 (NYC's 150th historic district); 42 semi-detached row houses built 1908–09 between Lafayette and Garrison Avenues; architects James F. Meehan and Daube & Kreymborg; rounded projecting bays, mirror-image facades · §4 row-house H3 (short; the camera page already used this block, so not a centerpiece).
+- `Hunts Point Bronx tenants rally landlord` · WebSearch → WebFetch · https://bronx.news12.com/2023/05/26/hunts-point-tenants-rally-against-landlord-due-to-fear-of-safety/vdcWo19taUXuclhCazlVn · May 2023: tenants of 710 and 720 Hunts Point Avenue rallied over hallway conditions, a weekly elevator outage and an entryway covered in "cigarettes and needles"; 55 DOB violations; no intercom mention · §1 background only (entrance conditions); not quoted about intercoms.
+- `Hunts Point Express apartment building ... tenants repairs 2025` · WebSearch → WebFetch · https://www.bxtimes.com/hunts-point-tenants-rally-david-tennenbaum/ · Jan 2026 rally at 643 Southern Blvd (143 open violations, 41 Class C); no intercom/door complaint at that address · Not used on page (no intercom content; address on the neighborhood edge).
+
+### Trucks, streets and the exposed street front
+- `Hunts Point Food Distribution Center truck traffic residents Bronx` · WebSearch → WebFetch · https://www.governor.ny.gov/news/governor-hochul-announces-completion-landmark-17-billion-hunts-point-access-improvement · Nov 17, 2025: $1.7B Hunts Point Access Improvement completed (NYSDOT, six years, three phases): new ramps to Edgewater Road, 1.25 miles of Bruckner Expressway and 1.75 miles of Bruckner Boulevard (15 intersections) rebuilt, new Leggett Avenue ramps, rebuilt Bruckner/Sheridan interchange; aim: keep heavy commercial vehicles off neighborhood streets ("tens of thousands" of vehicles removed); no daily truck count given · §1 Neighborhood; §2 street-front wear.
+- same query · WebFetch · https://www.nyc.gov/html/dot/downloads/pdf/hunts-point-ave-randall-ave-halleck-st-mar2024.pdf · NYC DOT, March 2024: at the five-legged Hunts Point Ave / Randall Ave / Halleck St intersection over 1,500 vehicles in the 5:30–6:30 AM peak, about 40% trucks; about 35% trucks in the 1:30–2:30 PM peak; Hunts Point Ave is a Truck Priority Safety Corridor and Vision Zero corridor; local truck route only from Randall Ave to Halleck St; trucks observed north of Randall Ave · §1 facts table; §2.
+
+### Outdoor equipment durability (silo-usable)
+- `outdoor intercom panel vandalism resistant IK rating stainless steel vandal proof door station causes failure` · WebSearch → WebFetch · https://www.2n.com/en-AU/blog/ensuring-durability-in-outdoor-intercom-systems/ · IP ratings per IEC 60529 (IP65 dust-tight + water jets from a nozzle; IP66 strong jets; IP67 immersion up to 30 min at 1 m); IK ratings per IEC 62262 (IK08 = 5 J "strong vandal resistance"; IK10 = 20 J "maximum rating"); outdoor threats: "rain, snow, sand, salt water, debris from roads", devices "bumped into by trolleys or cars, scratched by forklifts, or even deliberately vandalized"; surges can cause dead audio, frozen video or firmware corruption; "Running PoE cables alongside power cables" named as a risk · §2; §7 Q&A; §8 power; §15 checklist.
+
+### Rules and responsibility
+- `NYC Housing Maintenance Code intercom self-closing door self-locking 27-2043 ...` · WebSearch / Firecrawl search · https://j-bss.com/resources/blog/articles/us-apartment-intercom-code-requirements.html (excerpt) · MDL §50-a(2): Class A multiple dwellings erected/converted after Jan 1, 1968 with 8+ apartments need two-way voice intercom + remote release; §50-a(3) extends to pre-1968 buildings when tenants of a majority of apartments request it in writing (installation to begin within 90 days); in NYC, DOB rule 1 RCNY §42-01 sets minimum standards for these doors and intercom devices; HMC §27-2043 covers apartment door locks and chain guards (not the lobby intercom) · §14 renter section.
+- same · Firecrawl search · https://legalclarity.org/new-york-city-apartment-door-lock-requirements (excerpt) · secondary summary of MDL 50-a / HMC 27-2043 · background only.
+- `reddit Bronx apartment buzzer intercom not working landlord won't fix 311 HPD` · WebSearch → WebFetch · https://habitatmag.com/Publication-Content/Building-Operations/2024/February-2024/A-Working-Intercom-Isn-t-an-Amenity.-It-s-Required-by-Law · Habitat, Feb 2024: courts have treated intercoms as an essential service; failing to maintain one can breach the warranty of habitability; remedies listed: write to the board/landlord, 311, HP proceeding · §14.
+- same · WebFetch · https://www.brickunderground.com/blog/2014/12/broken_buzzers.md · Advice: notify the landlord in writing first, rent-stabilized tenants can file a DHCR reduction-of-services complaint, enlist other tenants, call 311 for an inspection · §14.
+- Silo-wide G1–G4 (MDL §3, §50-a, RPL §235-b, AG tenants' rights guide) reused from research/intercom-repair.md Part 1 · §14.
+
+### Repair practice (NYC, silo-usable)
+- `reddit NYCapartments intercom buzzer doesn't work delivery drivers can't get in what to do` · WebSearch → WebFetch · https://www.brickunderground.com/improve/nyc-intercom-repair-guide-how-to-fix.md · Daniel Vasquez (Paragon Security and Locksmith): "It's all in the wire connections" — problems usually at the lobby base, the apartment panel, the door strike or the power supply; older Lee Dan systems: "the core wiring is typically fine"; Pete Carmello (Lock and Tech): "A lot of times it's user error"; the building must authorize repairs · §10 assumptions; §8 brands (Lee Dan).
+- Silo-wide F1–F5 (ButterflyMX troubleshooting and cold weather, Aiphone PS-1820UL, Trine strikes, Aiphone wire reuse) reused · §2, §8, §9.
+
+### EMPTY / not reachable
+- Google People Also Ask, PASF, Answer the Public, AI Overview, Bing/DuckDuckGo: EMPTY (not accessible in build env).
+- Reddit: no Hunts Point–specific intercom thread found (searches above returned only general NYC buzzer articles) → EMPTY for Hunts Point.
+- Yelp 1–3★ intercom reviews for Hunts Point: not searched successfully → EMPTY.
+- HPD/311 intercom complaint counts for ZIP 10474: no readable dataset page found in this run → EMPTY; the page gives no complaint figures.
+- Wikipedia via WebFetch: permission prompt timed out (https://en.wikipedia.org/wiki/Hunts_Point,_Bronx); read instead with Firecrawl scrape.
+
+### Questions people ask — Intercom Repair in Hunts Point
+(PAA/PASF sources EMPTY; these are written from the research above and the silo keyword list, checked against the QUESTION REGISTER.)
+- Why does a street-facing intercom panel on Hunts Point Avenue wear out faster than the stations upstairs?
+- What do truck traffic, road grit and wet weather do to an outdoor entrance panel?
+- Can heavy truck vibration make an intercom crackle?
+- How does one bad connection silence part of a pre-war walk-up?
+- Who handles intercom repairs in the NYCHA Hunts Point Avenue Rehab buildings?
+- Can a gate call station at a market warehouse be repaired while trucks keep moving?
+- How do you identify the brand behind a worn or pried faceplate?
+- Why does only the outdoor station go dark after a power dip?
+- What should a renter do when the lobby intercom stays broken?
+- What does a repair quote list besides the price?
+- Is a vandal-rated panel worth it on an exposed corner?
+- Can a damaged faceplate be replaced without changing the apartment stations?
+
+Sources:
+- https://en.wikipedia.org/wiki/Hunts_Point,_Bronx
+- https://www.nyc.gov/assets/nycha/downloads/pdf/maps-guides/bronx/hunts-point-avenue-rehab.pdf
+- https://newyorkyimby.com/2026/11/the-peninsulas-second-phase-opens-at-1221-1225-spofford-avenue-in-hunts-point-the-bronx.html
+- https://www.nyc.gov/site/lpc/about/pr2020/lpc-designates-manida-street-historic-district-in-hunts-point-bronx.page
+- https://bronx.news12.com/2023/05/26/hunts-point-tenants-rally-against-landlord-due-to-fear-of-safety/vdcWo19taUXuclhCazlVn
+- https://www.bxtimes.com/hunts-point-tenants-rally-david-tennenbaum/
+- https://www.governor.ny.gov/news/governor-hochul-announces-completion-landmark-17-billion-hunts-point-access-improvement
+- https://www.nyc.gov/html/dot/downloads/pdf/hunts-point-ave-randall-ave-halleck-st-mar2024.pdf
+- https://www.2n.com/en-AU/blog/ensuring-durability-in-outdoor-intercom-systems/
+- https://j-bss.com/resources/blog/articles/us-apartment-intercom-code-requirements.html
+- https://legalclarity.org/new-york-city-apartment-door-lock-requirements
+- https://habitatmag.com/Publication-Content/Building-Operations/2024/February-2024/A-Working-Intercom-Isn-t-an-Amenity.-It-s-Required-by-Law
+- https://www.brickunderground.com/blog/2014/12/broken_buzzers.md
+- https://www.brickunderground.com/improve/nyc-intercom-repair-guide-how-to-fix.md
+
+## Soundview, Bronx — /intercom-repair-soundview-bronx-ny (max-burn research, 2026-12-30)
+
+Tools: WebSearch (standard), WebFetch. Format: exact query · platform · URL · finding · page section used.
+
+- `Soundview Bronx neighborhood boundaries Bruckner Expressway Bronx River Westchester Avenue Soundview Park housing` · WebSearch → WebFetch · https://en.wikipedia.org/wiki/Soundview,_Bronx · Boundaries Cross Bronx Expressway (N), White Plains Road (E), Lacombe Avenue (S), Bronx River (W); Bruckner Expressway bisects it; 6 train on Westchester Avenue with Elder Avenue, Morrison Avenue–Soundview and St. Lawrence Avenue stations; Community District 9; ZIPs 10472 (north of the Bruckner) and 10473 (south); building stock prewar, mid-century and modern: row houses, semi-detached and detached homes, mostly multi-unit apartment buildings; nine NYCHA developments incl. Sotomayor Houses (28 seven-story buildings), Bronx River Houses (nine 14-story), Bronx River Addition (one 6-story, one 14-story), Clason Point Gardens (45 two-story buildings, 1941, first NYCHA development in the Bronx), Monroe Houses (12 buildings of 8, 14 or 15 stories), Sack Wern Houses (seven 6-story, PACT 2024), Soundview Houses (13 seven-story); Soundview Park 205 acres on land filled from 1939; NYC Ferry Soundview route began Aug 15, 2018 · Hero badge, "Soundview at the entrance", campus section, row-house section, landmarks, sources.
+- same · WebFetch · https://theneighborhoods.substack.com/p/soundview-the-bronx · Bruckner and Bronx River expressways cut the neighborhood into thirds; streets named: Soundview, Lafayette, Morrison, Wheeler, Manor, Westchester Avenues; Lafayette Boynton Apartments and Soundfield Apartments named; Westchester Avenue Sunday-morning vendor market; Soundview Park on filled former salt marsh · Corridors section, landmarks.
+- `Bronx River Houses 1951 nine buildings 14 stories ...` · WebSearch → WebFetch · https://parks.ny.gov/sites/default/files/2026-11/Bronx%20River%20Houses%20and%20Addition%2C%20Bronx%2C%20Bronx%20Co..pdf · DRAFT National Register nomination (prepared Dec 2026): Bronx River Houses built 1948–1951, nine 14-story towers on an elongated X-shaped plan with a central shaft, ten units per floor, 1,246 families; Addition (completed Feb 1966) Building 11 14 stories/156 apts, Building 12 six stories/70 apts; "Non-historic single-leaf metal doors provide access from the primary and rear entrances"; lobbies with glazed brick and historic wall-mounted metal mailboxes; c.1990s replacement windows and entrances; site bounded roughly by Bronx River Ave, Harrod Ave, E 174th St, Manor Ave. No intercom text · Campus/riser section, rear-door section.
+- `Soundview Houses NYCHA intercom door broken lobby Bronx` · WebSearch → WebFetch · https://bronx.news12.com/broken-buzzer-unlocked-doors-raise-safety-concern-for-soundview-public-housing-residents-34809867 · News 12, Nov 19, 2015: residents said the buzzer inside a Sotomayor Houses building was broken; headline cites unlocked doors. Body text not readable · NYCHA note.
+- same · WebFetch · https://comptroller.nyc.gov/newsroom/comptrollers-auditors-find-40-1-of-nycha-entrance-doors-have-broken-locks-as-part-of-new-resident-powered-audit-initiative · Aug 30–Sep 8, 2022 audit of 262 NYCHA developments: 40.1% of entrance door locks broken, 28.5% of rear/side doors; residents said intercoms, locks, keys and door release buttons often don't work (one: broken 10 years). No Soundview development named · NYCHA note, rear-door section.
+- same · WebFetch · https://www.nyc.gov/assets/nycha/downloads/pdf/Sotomayor%20Houses.pdf · NYCHA address list (Aug 2021), 31 building numbers; map streets Bruckner Blvd, Soundview, Watson, Rosedale, Beach, St. Lawrence, Gleason Avenues · Campus section (context only).
+- `311 HPD complaints "intercom" Bronx 10472 OR 10473` · WebSearch → WebFetch · https://www.nyc.gov/assets/nycha/downloads/pdf/Soundview.pdf · Soundview Houses address list (Aug 2021), 15 building numbers; Seward, Rosedale, Randall, Metcalf, Lacombe Avenues · Campus section (context). 311/HPD intercom complaint counts for 10472/10473: EMPTY (no source found).
+- `Sotomayor Houses Bronx River Houses Soundview PACT renovation ...` · WebSearch → WebFetch · https://nychajournal.nyc/275-million-pact-renovation-coming-to-sack-wern-houses/ · July 1, 2024: $275M PACT at Sack Wern Houses, seven buildings, 400+ apartments; scope incl. cameras, lighting, renovated entrances and lobbies; ~3 years construction; intercom not mentioned · Renovation section.
+- same · WebFetch · https://bronx.news12.com/93-million-in-upgrades-coming-to-bronx-river-addition-in-soundview · Sept 26, 2025: Bronx River Addition upgrades under the Trust; new piping, boiler, lead/mold removal with temporary relocation; full contracting in 2026; no intercom mention · Renovation section.
+- `Stevenson Commons ... 948 apartments` · WebSearch → WebFetch · https://www.connectcre.com/stories/rents-to-stay-low-at-948-apartments/ · July 17, 2017: Stevenson Commons, 948 apartments in nine buildings, Mitchell-Lama; $127M repair/recapitalization by LIHC, Belveron, Camber; elevators replaced · Campus section (context).
+- same · WebFetch · https://newyorkyimby.com/2025/09/stevenson-square-phase-one-nears-completion-in-soundview-the-bronx.html · Sept 23, 2025: Stevenson Square, six buildings planned around Stevenson Commons (~1,000 units); phase one 1841/1843/1847 Seward Ave · Renovation/new-building context (one sentence; access-control page already centers it).
+- `Lafayette Boynton Apartments Soundview Bronx co-op` · WebSearch → WebFetch · https://streeteasy.com/complex/lafayette-boynton-apartments · Four 19-story rent-stabilized rental buildings; doorman/24-hour concierge, live-in super, elevator · Tower/front-desk section.
+- same · WebFetch · https://www.apartments.com/building/lafayette-estates-bronx-ny/b7242sb/ · Lafayette Estates, 875 Morrison Ave: 19 stories, 900 units, built 1962 (listed as condo) · Tower section.
+- same · WebFetch · https://bronx.news12.com/lafayette-estates-residents-speak-out-against-new-development-in-the-area · July 18, 2025: shareholders and renters at Lafayette Estates object to planned new buildings on the site · Renovation/construction section (context).
+- `Soundview residents elevators 19-story` · WebSearch → WebFetch · https://bronx.news12.com/2026/02/03/soundview-residents-fed-up-after-elevators-down-for-days-in-19-story-building/T2SblQCQaGSAt93EzAX3R · Feb 2, 2026: 19-story private building on Evergreen Avenue, both elevators out two days after a roof pipe leak; front desk sign · Elevator-outage section.
+- `Soundview ferry landing Clason Point Park ...` · WebSearch → WebFetch · https://ferry.nyc/routes-and-schedules/route/soundview/ · Landing "Soundview (Clason Point)" at Clason Point Park, 10473; stops Wall Street/Pier 11, Stuyvesant Cove, E 34th St, E 90th St, Soundview, Throgs Neck/Ferry Point Park · Waterfront/weather section, landmarks.
+- `Shorehaven Bronx gated community ...` · WebSearch → WebFetch · https://cityneighborhoods.nyc/shorehaven · Shorehaven treated as its own waterfront area between Soundview and Clason Point (Harbor Pointe at Shorehaven) · Not used as a Soundview fact (out of boundary).
+- `NYC Housing Maintenance Code 27-2043 intercommunication ...` · WebSearch → WebFetch · https://habitatmag.com/Publication-Content/Building-Operations/2024/February-2024/A-Working-Intercom-Isn-t-an-Amenity.-It-s-Required-by-Law · Feb 2024: MDL post-1968 8+ units two-way intercom; courts treat intercom as essential service (warranty of habitability); co-op proprietary lease usually puts repair on co-op; 311 or HP proceeding; neighbor's renovation damage may be the neighbor's responsibility under alteration agreement (Andrew Freedland, Herrick Feinstein) · Rules section, FAQ.
+- same · WebFetch · https://www.nyc.gov/assets/hpd/downloads/pdfs/services/abcs-of-housing-owners.pdf · Owners must "Provide and maintain security measures ... and good lighting"; self-closing doors in common areas inspected from July 2023. No intercom text · Rules section.
+- `reddit Soundview Bronx apartment intercom buzzer not working` · WebSearch → WebFetch · https://www.brickunderground.com/improve/nyc-intercom-repair-guide-how-to-fix · Causes usually wiring/connections at lobby base, apartment panel, strike or power supply; repairs need building authorization; quotes: Daniel Vasquez (Paragon) "It's all in the wire connections." · Causes section. Reddit: no Soundview intercom thread found → EMPTY.
+- same · WebFetch · https://butterflymx.com/blog/intercom-repair-nyc · NYC311 takes complaints on broken doorbells/buzzers/intercoms; HPD inspects; several apartments failing together → shared wiring, amplifier, controller or power · Rules, campus section.
+- `apartment intercom repair questions ...` · WebSearch → WebFetch · https://butterflymx.com/blog/troubleshooting-common-issues-with-apartment-intercom-systems/ · Several stations dead together suggests power; single dead station suggests local fault; hum → grounding/interference; echo → speaker into mic · Causes section.
+- Google PAA / PASF / Answer the Public / Bing / DuckDuckGo / Yelp 1–3★: EMPTY (not accessible in build env).
+
+### Questions people ask — Intercom Repair in Soundview
+- Why does one tower on a Soundview campus lose its intercom while the building next door still works?
+- How is a fault found along a 14- or 19-story riser?
+- Why do rear and side doors on Soundview's towers need their own intercom test?
+- When the elevators are out in a Soundview high-rise, why does the intercom matter more?
+- How does a front desk or concierge change an intercom repair in a Soundview tower?
+- Can one failed power supply take out the intercom in more than one Soundview building?
+- What does a two-family Soundview row house need from a door station repair?
+- Which Soundview entrances take the most weather, and what does it do to a door station?
+- How should a Soundview building protect its intercom while contractors are working?
+- Which parts of an aging Soundview intercom usually fail first?
+- How should a complex with several buildings split one intercom repair budget?
+- Who pays when a renovation crew damages the intercom? (Habitat)
+- Can a repair go ahead while the building's front desk stays open?
+- Do residents' apartments need to be entered for a riser repair?
+- What should residents do while the lobby intercom is down?
+- Does a technician need the building's permission to work on a lobby panel? (Brick Underground)
+
+Sources:
+- https://en.wikipedia.org/wiki/Soundview,_Bronx
+- https://theneighborhoods.substack.com/p/soundview-the-bronx
+- https://parks.ny.gov/sites/default/files/2026-11/Bronx%20River%20Houses%20and%20Addition%2C%20Bronx%2C%20Bronx%20Co..pdf
+- https://bronx.news12.com/broken-buzzer-unlocked-doors-raise-safety-concern-for-soundview-public-housing-residents-34809867
+- https://comptroller.nyc.gov/newsroom/comptrollers-auditors-find-40-1-of-nycha-entrance-doors-have-broken-locks-as-part-of-new-resident-powered-audit-initiative
+- https://www.nyc.gov/assets/nycha/downloads/pdf/Sotomayor%20Houses.pdf
+- https://www.nyc.gov/assets/nycha/downloads/pdf/Soundview.pdf
+- https://nychajournal.nyc/275-million-pact-renovation-coming-to-sack-wern-houses/
+- https://bronx.news12.com/93-million-in-upgrades-coming-to-bronx-river-addition-in-soundview
+- https://www.connectcre.com/stories/rents-to-stay-low-at-948-apartments/
+- https://newyorkyimby.com/2025/09/stevenson-square-phase-one-nears-completion-in-soundview-the-bronx.html
+- https://streeteasy.com/complex/lafayette-boynton-apartments
+- https://www.apartments.com/building/lafayette-estates-bronx-ny/b7242sb/
+- https://bronx.news12.com/lafayette-estates-residents-speak-out-against-new-development-in-the-area
+- https://bronx.news12.com/2026/02/03/soundview-residents-fed-up-after-elevators-down-for-days-in-19-story-building/T2SblQCQaGSAt93EzAX3R
+- https://ferry.nyc/routes-and-schedules/route/soundview/
+- https://habitatmag.com/Publication-Content/Building-Operations/2024/February-2024/A-Working-Intercom-Isn-t-an-Amenity.-It-s-Required-by-Law
+- https://www.nyc.gov/assets/hpd/downloads/pdfs/services/abcs-of-housing-owners.pdf
+- https://www.brickunderground.com/improve/nyc-intercom-repair-guide-how-to-fix
+- https://butterflymx.com/blog/intercom-repair-nyc
+- https://butterflymx.com/blog/troubleshooting-common-issues-with-apartment-intercom-systems/
+
+## Concourse, Bronx — /intercom-repair-concourse-bronx-ny (max-burn research, 2026-12-30)
+
+Format: exact query · platform · URL · finding · page section used. "Excerpt" = search-result snippet only. Tools: WebSearch (standard), WebFetch.
+
+### Neighborhood, landmark district and building stock
+- `Grand Concourse Historic District LPC designation 2011 Art Deco apartment buildings` · WebSearch → WebFetch · https://www.citylandnyc.org/new-grand-concourse-historic-district-approved/ · LPC voted unanimously Oct 25, 2011 (LP-2403) to create the district: 78 buildings along or near the Grand Concourse between 153rd and 167th Streets. Boulevard designed by Louis Risse, completed 1909. Interwar building boom (cheap land, tax exemptions, IND Concourse line). Early buildings Gothic/Tudor/Renaissance Revival; 1930s Art Deco and Modern with rounded or jagged bays, asymmetrical facades, corner windows; polychrome brick, glass brick, mosaic tile; block-sized "garden apartments" around landscaped courtyards. At the June 22, 2010 hearing the owner of four buildings in the district opposed designation over costs. · Hero, §Historic district panels, §Courtyards, Sources
+- same query · WebFetch · https://hdc.org/buildings/grand-concourse-historic-district/ · HDC: designated Oct 25, 2011; most structures built 1916–1941; Neo-Renaissance, Art Deco, Art Moderne apartment buildings closely related in materials, scale and ornament. · §Construction date / law section, Sources
+- same query · WebFetch · https://www.nyc.gov/assets/lpc/downloads/pdf/walking-tours/LPC_WalkingTour_Grand_Concourse.pdf · LPC walking tour: 840 Grand Concourse (Thomas Garden Apartments, 1926–27, Andrew J. Thomas, U-shaped, courtyard, entrance on 158th St); 888 Grand Concourse (Emery Roth, Art Deco, corner entrance, projecting circular canopy, curved walls with mosaics); 900 Grand Concourse (former Concourse Hotel, 1923, 11 stories, converted to senior housing 1982); 940 + 960 Grand Concourse (Concourse Gardens, 1927, Springsteen & Goldhammer, six stories, courtyards); 1020 Grand Concourse (Executive Towers, 1963, Philip Birnbaum, over twenty stories, entrance pavilion with semicircular driveway); 1040 Grand Concourse (Bronx Museum of the Arts); 1150 Grand Concourse (1937, six stories, Horace Ginsbern and Marvin Fine, mosaic murals of fish and marine life flanking entrance under ribbed aluminum awning); 1166 + 1188 Grand Concourse (Jacob M. Felson); Bronx County Building (dedicated 1934, landmarked 1973); Joyce Kilmer Park; Franz Sigel Park; Andrew Freedman Home (1125 Grand Concourse, landmarked 1992). · §Courtyards, §Lobby details, §Tower vs walk-up, §Senior residents, §Coverage. NOTE: our door-buzzer Concourse page calls 800 Grand Concourse "The Executive Towers"; LPC gives 1020 Grand Concourse — flag for Anwar.
+- `Concourse Bronx neighborhood profile ...` · WebSearch → WebFetch · https://en.wikipedia.org/wiki/Concourse,_Bronx · Boundaries E 169th St (N), Webster Ave (E), E 149th St (S), Jerome Ave and Harlem River (W); Bronx CB4; ZIPs 10451, 10452 (10456 east of the Concourse north of 161st); 44th Precinct; B/D on the Concourse and 4 on River Ave, stations at 161st and 167th; 5- and 6-story multifamily buildings in Tudor, Renaissance, Colonial Revival, Art Deco, Art Moderne styles. · §Coverage, §Tower vs walk-up
+- same · WebFetch · https://www.nyc.gov/assets/bronxcb4/downloads/pdf/bx04-profile.pdf · CD4 = Concourse, Concourse Village, East Concourse, Highbridge, Mount Eden, West Concourse; population 146,441 (2010). Land-use table garbled; multifamily walk-up appears as largest lot category (1,101) and multifamily elevator 304 — column uncertain, NOT used as figures on page. · Sources only
+- `Yankee Stadium 161st Street game day crowds ...` · WebSearch → WebFetch · https://www.nyc.gov/assets/sbs/downloads/pdf/neighborhoods/avenyc-cdna-161street-concourse.pdf · SBS 161st St/Concourse Commercial District Needs Assessment: corridors 161st (River–Elton), 165th and 167th (River–College), Morris Ave, River Ave, Sheridan Ave; 394 storefronts, 12.4% vacancy (inventory Oct–Dec 2023); 161st St pedestrian counts 2,822 weekday morning, 5,050 weekday afternoon, 1,287 weekend (2023); 16,043 average weekday riders at 161 St–Yankee Stadium (2023); some businesses operate only in baseball season. · §Mixed-use buildings
+- `Grand Concourse apartment building intercom broken tenants Bronx news` · WebSearch → WebFetch · https://bronx.news12.com/residents-raise-concerns-about-deteriorating-grand-concourse-apartment-building · News 12 (Apr 3, 2026): 790 Concourse Village residents report collapsed garage, open ceilings, heat; no intercom mention. Not used as an intercom fact. · not used
+- same · excerpt · https://bronx.news12.com/concourse-village-residents-say-their-apartments-elevator-has-been-broken-for-months · Concourse Village elevator outage (2023). Not intercom. · not used
+- HPD/311 intercom complaints for a specific Concourse address: EMPTY (no open-data query tool reachable; no article found naming a Concourse intercom complaint).
+- Reddit: `reddit Concourse Bronx apartment buzzer intercom not working landlord` and `site:reddit.com Bronx buzzer intercom apartment "Grand Concourse"` · WebSearch · EMPTY — no Concourse-specific Reddit thread surfaced (results were Brick Underground, Brownstoner, openigloo listings).
+
+### Landmark rules for exterior intercom panels
+- `Landmarks Preservation Commission intercom panel entrance historic district permit guidelines` · WebSearch → WebFetch · https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf · LPC Permit Guidebook ch. 11: intercom panels and doorbells "must be installed within or adjacent to a door opening"; an intercom "can also be installed on a fence or wall in front of the entranceway"; maximum one intercom panel per door opening (two light fixtures); design, size and finish compatible, neutral, discreet; equipment attached at mortar joints, plain masonry, wood or metalwork, not through cast iron or decorative surfaces; conduit concealed, staff may approve about ten inches of visible conduit painted to match; no permit for ordinary maintenance and repair; applications need cut sheets, photos and drawings. · §Historic district panels, FAQ 0/1/4
+- `LPC permit not required ordinary repair ...` · WebSearch → WebFetch · https://home4.nyc.gov/site/lpc/about/permits-and-making-alterations.page · Most exterior changes to front and rear facades in historic districts need LPC review; ordinary repairs don't. Interior work generally needs no LPC permit except where it needs a DOB permit, affects the exterior, or is a designated interior landmark. (LPC staff phone on page NOT reproduced — phone rule.) · §Historic district panels, §Lobby details, FAQ 2
+
+### Law and responsibility (no legal advice; cited only)
+- `"Multiple Dwelling Law" "50-a" ...` · WebSearch → WebFetch · https://www.nysenate.gov/legislation/laws/MDW/50-A · §50-a(1)-(2): class A multiple dwellings erected or converted after Jan 1, 1968 need self-closing, self-locking entrance doors and, with eight or more apartments, a voice intercom to the entrance with release from each apartment. (3): older class A buildings install them when a majority of tenants request or consent in writing; cost recovery terms. (4) equipment installed and maintained as the department prescribes. (5) failing to install or maintain, or willfully damaging or tampering, is a misdemeanor under §304. · §Construction date section, FAQ 6
+- `reddit Concourse ...` result · WebFetch · https://www.brickunderground.com/blog/2014/12/broken_buzzers · Brick Underground (Dec 2014): 8+ unit rule; pre-1968 buildings if majority request; tenant attorney Sam Himmelstein: written requests get faster responses and serve as documentation; 311 inspections can be slow; rent-stabilized tenants can file a reduction-of-services complaint with DHCR. · §Construction date section, FAQ 9
+- same · WebFetch · https://habitatmag.com/Publication-Content/Building-Operations/2024/February-2024/A-Working-Intercom-Isn-t-an-Amenity.-It-s-Required-by-Law · Habitat (Feb 2024): NYC housing maintenance code also requires a functioning intercom; courts treat intercoms as an essential service under the warranty of habitability; Nancy Kourland (Lasser Law Group): "the co-op has a legal obligation to repair or replace the intercom." · §Construction date section, §Boards
+- `HPD intercom inoperative violation ...` · WebSearch → WebFetch · https://www.nyc.gov/site/hpd/services-and-information/self-closing-doors.page · HPD: entrance and hallway doors must self-close and latch (HMC §27-2041.1); defect is class C, correct within 14 days; Local Law 71 of 2022 proactive inspections of 300 buildings a year. No intercom violation class stated → intercom class EMPTY. · §Door that won't latch (body)
+
+### Intercom repair practice
+- `large apartment building intercom multiple entrances ...` · WebSearch → WebFetch · https://www.brickunderground.com/improve/nyc-intercom-repair-guide-how-to-fix · Brick Underground (Nov 7, 2019): repairs usually at wire connections at the lobby base, apartment station, door strike or power supply (Daniel Vasquez, Paragon: "It's all in the wire connections."); older Lee Dan core wiring typically fine; building must authorize repairs; tenant can handle communication (Pete Carmello, Lock and Tech). · §Tower vs walk-up, §Equipment
+- `site:reddit.com Bronx buzzer ...` result · WebFetch · https://cooperatornews.com/article/updating-buzzer-intercom-systems · Cooperator (Oct 28, 2021): a 56-unit prewar co-op (Washington Heights, not Concourse) with a 1938 intercom: heavy rain turned audio to static; a replacement that reused old wiring misrouted calls ("If someone rang 5A, they might get 2G") and the building later rewired at higher cost; Liebel (Buzr Labs) says some retrofits replace only the front-door panel and use a phone app. · §Equipment, FAQ 7/8
+- Silo research reused: ButterflyMX troubleshooting and cold-weather posts; Aiphone Question of the Week (reuse cable; discontinued product); Aiphone PS-1820UL; Trine strike troubleshooting; NY AG tenants' rights guide; RPL §235-b.
+
+### Questions people ask — Intercom Repair in Concourse
+(Google PAA / PASF / Answer the Public / Bing / DuckDuckGo: EMPTY — not accessible in build env. Questions below are drawn from the sources above and the silo list, reworded.)
+- Can a broken intercom panel on a landmark-district building be repaired without an LPC permit?
+- Can a new intercom panel go on a curved or corner entrance?
+- Does LPC regulate interior lobby work when intercom cable is run?
+- Is the courtyard gate intercom a separate system from the lobby door?
+- Can an intercom be mounted on a fence or gate in front of the entrance?
+- Does a building built before 1968 have to have an intercom?
+- Is a video doorbell an acceptable substitute for the building intercom?
+- Can a building drop apartment handsets and answer by phone?
+- Why does an old intercom turn to static after heavy rain?
+- Who should a tenant contact first about a broken lobby intercom?
+- Does a building-wide repair need access to every apartment?
+- What should we send before an intercom repair visit?
+- Why does one wing of a U-shaped building lose the intercom?
+- Can a long directory be repaired without replacing the panel?
+
+Sources:
+- https://www.citylandnyc.org/new-grand-concourse-historic-district-approved/
+- https://hdc.org/buildings/grand-concourse-historic-district/
+- https://www.nyc.gov/assets/lpc/downloads/pdf/walking-tours/LPC_WalkingTour_Grand_Concourse.pdf
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- https://home4.nyc.gov/site/lpc/about/permits-and-making-alterations.page
+- https://en.wikipedia.org/wiki/Concourse,_Bronx
+- https://www.nyc.gov/assets/bronxcb4/downloads/pdf/bx04-profile.pdf
+- https://www.nyc.gov/assets/sbs/downloads/pdf/neighborhoods/avenyc-cdna-161street-concourse.pdf
+- https://www.nysenate.gov/legislation/laws/MDW/50-A
+- https://www.brickunderground.com/blog/2014/12/broken_buzzers
+- https://www.brickunderground.com/improve/nyc-intercom-repair-guide-how-to-fix
+- https://habitatmag.com/Publication-Content/Building-Operations/2024/February-2024/A-Working-Intercom-Isn-t-an-Amenity.-It-s-Required-by-Law
+- https://www.nyc.gov/site/hpd/services-and-information/self-closing-doors.page
+- https://cooperatornews.com/article/updating-buzzer-intercom-systems
+- https://bronx.news12.com/residents-raise-concerns-about-deteriorating-grand-concourse-apartment-building (not used on page)

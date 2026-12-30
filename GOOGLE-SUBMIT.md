@@ -4465,3 +4465,6 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-30 | https://www.abstractenterprisessecuritysystems.com/intercom-installation-clinton-hill-brooklyn-ny | QUEUED
 2026-12-30 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-mott-haven-bronx-ny | QUEUED
 2026-12-30 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-fulton-ferry-brooklyn-ny | QUEUED
+2026-12-30 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-hunts-point-bronx-ny | QUEUED
+2026-12-30 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-soundview-bronx-ny | QUEUED
+2026-12-30 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-concourse-bronx-ny | QUEUED
