@@ -1,20 +1,20 @@
-# Blueprint audit (2026-12-30 13:48 UTC)
+# Blueprint audit (2026-12-30 16:59 UTC)
 
-Checked so far: 3,451 of 3,451 service pages (sweep position 2,177).
-Pass the full blueprint check: 425. Fail: 3,026.
+Checked so far: 3,451 of 3,451 service pages (sweep position 2,477).
+Pass the full blueprint check: 426. Fail: 3,025.
 Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
-- 2,854 pages: missing <meta> twitter:image
-- 2,852 pages: no visible X date
-- 2,786 pages: missing <meta> twitter:description
-- 2,786 pages: missing <meta> twitter:title
-- 2,770 pages: missing <meta> twitter:card
-- 2,508 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
-- 2,502 pages: schema AggregateRating is not ratingValue N / reviewCount N
-- 2,492 pages: rating N / N not shown in visible text
-- 1,905 pages: missing <meta> og:description
+- 2,853 pages: missing <meta> twitter:image
+- 2,851 pages: no visible X date
+- 2,785 pages: missing <meta> twitter:description
+- 2,785 pages: missing <meta> twitter:title
+- 2,769 pages: missing <meta> twitter:card
+- 2,507 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
+- 2,501 pages: schema AggregateRating is not ratingValue N / reviewCount N
+- 2,491 pages: rating N / N not shown in visible text
+- 1,904 pages: missing <meta> og:description
 - 1,825 pages: rendered word count N (required N-N)
 - 1,811 pages: N figure images (exactly N required)
 - 1,779 pages: no dateModified in schema
@@ -24,7 +24,7 @@ Sent back to the factory for a rebuild this run: 0
 - 1,529 pages: no HowTo schema
 - 1,468 pages: N /api/contact forms (hero + detail required)
 - 1,464 pages: no BreadcrumbList schema
-- 1,392 pages: Service schema: no offers (Offer with the area's starting price)
+- 1,391 pages: Service schema: no offers (Offer with the area's starting price)
 - 1,347 pages: meta description is N chars (required N-N)
 - 1,299 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
 - 979 pages: missing <meta> og:url
