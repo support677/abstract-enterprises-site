@@ -631,3 +631,9 @@ UTC time | cost | summary
 2026-12-29T20:05Z | $0.00 | (factory) audit 300 pages (411/3442 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
 2026-12-29T22:42Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-29T22:42Z | $0.00 | (factory) audit 300 pages (412/3443 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
+2026-12-30T01:39Z | $0.34 | (factory) best-of: 0 scripts, 1 pages
+2026-12-30T01:40Z | $0.06 | (factory) gsc questions: 2 built
+2026-12-30T01:46Z | $0.10 | (factory) how-to guides: 2 built
+2026-12-30T01:52Z | $2.40 | (factory) technician pictures: 22 made, 12 to go, $2.40; TP-Link Tapo 2K Pan/Tilt Indoor/Outdoor : The camera appears to be mounted on an exterior stucco wall with no visible bracket, and nothing in image 1 sho
+2026-12-30T01:54Z | $0.00 | (factory) page 1 gaps: intercom-repair brooklyn
+2026-12-30T03:02Z | $0.30 | (factory) audit 300 pages (413/3443 pass so far), 0 queued for rebuild; bing sitemap 200; Perplexity research: 6 passes ($0.11 so far); intercom-repair-williamsburg-brooklyn-ny $0.03; security-camera-installation-clinton-hill-brooklyn-ny $0.04; intercom-repair-greenpoint-brooklyn-ny $0.00; FAIL file size 232,
