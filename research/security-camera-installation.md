@@ -6278,3 +6278,40 @@ Method: 17 web searches and fetches on 2026-11-13. The search tool returns ordin
 - Can my neighbor point a camera at my backyard? — CBS New York — https://www.cbsnews.com/amp/newyork/news/backyard-camera-law
 - How many cameras do you want installed? / What surveillance features do you want? / What kind of location is this? — HomeAdvisor form prompts — https://homeadvisor.com/tloc/Brooklyn-NY/Surveillance-Cameras-Install-or-Repair/
 - How much does security camera installation cost in Brooklyn? — HomeAdvisor — https://homeadvisor.com/tloc/Brooklyn-NY/Surveillance-Cameras-Install-or-Repair/
+
+## Clinton Hill, Brooklyn — /security-camera-installation-clinton-hill-brooklyn-ny (factory research, 2026-12-30)
+
+- A Brooklyn installer describes serving Clinton Hill and installing wired PoE cameras for stoops, yards, driveways, storefronts, and docks, with recording and phone viewing; this is a provider’s service description, not independent verification of local installations — https://brooklynlockandtech.com/
+- A Brooklyn security installer’s page identifies Clinton Hill’s Victorian brownstones and Myrtle Avenue corridor as relevant settings; it also describes routing cable through interior walls, basements, and existing conduit, and using masonry-specific anchors. These are the installer’s claims about its approach, not verified neighborhood-wide conditions — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-brooklyn-ny
+- A Brooklyn systems installer lists brownstones, walk-ups, co-ops, condos, storefronts, offices, and warehouses among the building types it serves, and includes Clinton Hill in its service area — https://www.imperasecurity.com/security-system-installation-brooklyn
+- A local provider advertises camera installation and repair alongside intercom and access-control work for Brooklyn apartment buildings and shops; its page says board or landlord sign-off is arranged first — https://brooklynlockandtech.com/
+- Yelp search results include a Brooklyn installer review describing hidden, clean wiring and camera setup with FiOS internet. This is one reviewer’s account, not a general guarantee — https://www.yelp.com/biz/true-defense-solutions-brooklyn
+- Yelp lists a Brooklyn security-camera business but reports no user questions on its page; the result shown did not establish Clinton Hill-specific customer feedback — https://www.yelp.com/biz/security-camera-installation-brooklyn-brooklyn
+- **HPD violations, 311 complaints, DOB permits, and LPC rules specifically tied to security-camera installation in Clinton Hill:** EMPTY — no relevant records were found in the available search results.
+- **Local news, Reddit, Quora, and block- or business-specific camera concerns in Clinton Hill:** EMPTY — no relevant results were found in the available search results.
+- **Google PAA/PASF, AnswerThePublic-style results, Bing, DuckDuckGo, and Google AI Overview:** EMPTY — the available search results did not expose those features or their contents.
+
+### Questions people ask — Security Camera Installation in Clinton Hill
+
+- EMPTY — no real questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were present in the available search results.
+
+### AI Overview — Security Camera Installation in Clinton Hill
+
+- EMPTY — no Google AI Overview or cited AI Overview sources were present in the available search results.
+
+Sources:
+- https://brooklynlockandtech.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-williamsburg-brooklyn-ny
+- https://www.imperasecurity.com/security-system-installation-brooklyn
+- https://www.yelp.com/biz/security-camera-installation-brooklyn-brooklyn
+- https://www.yelp.com/biz/true-defense-solutions-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-east-new-york-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-staten-island-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-city-line-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-manhattan-ny
+- https://www.yelp.com/biz/abstract-enterprise-security-systems-brooklyn-4
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bedford-stuyvesant-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-clinton-hill-brooklyn-ny
