@@ -1416,3 +1416,222 @@ FLAG: old SI page did not follow §9; "no separate toll line" wording carried fr
 | …-blue-and-white-cable-bundles-along-ceiling-pipe.webp (710×215) | images/apartment-building-security-camera-installation/…brooklyn-blue-network-cable-bundles-along-ceiling-pipe.webp (real AESS job) | blue + white cable bundles on a ceiling rod/pipe | §12 process |
 | …-akuvox-touchscreen-directory-panel-product-photo.webp (456×456) | images/intercom-touchscreen.png | Akuvox touchscreen entry panel, keypad on screen showing "1008" | §14 pricing |
 DAILY-LOG note suggestion: `images: 11 = 3 real AESS job photos from other jobs + 1 real exterior job photo (Brooklyn) + 7 manufacturer intercom product shots (no real intercom photos yet)`.
+
+## Williamsburg, Brooklyn — /intercom-repair-williamsburg-brooklyn-ny (factory research, 2026-12-30)
+
+- Local service listings describe intercom work for Williamsburg apartment buildings and businesses, including intercom and buzzer entry, access control, electric strikes, and security cameras. https://downtowndoorsandsecurity.com/service-areas/brooklyn/williamsburg
+- A Brooklyn repair provider says it works on brownstones, walk-ups, apartment buildings, co-ops, and condos, and lists single-unit ringing failures, building-wide audio problems, and door-release failures as repair scenarios. This is a provider’s description, not independently verified local building data. https://www.imperasecurity.com/intercom-repair-brooklyn
+- A NYC repair provider describes troubleshooting across lobby panels, risers, apartment stations, and door strikes, including older systems whose original installer is no longer operating. https://senecasecurity.com/repair/intercoms/
+- A Williamsburg installation page mentions lofts, video intercoms, lobby apps, and panels that users cannot log into; these are service-page examples, not evidence of how common those issues are locally. https://www.abstractenterprisessecuritysystems.com/intercom-installation-williamsburg-brooklyn-ny
+- A Brooklyn installer lists brownstones, apartment buildings, shops, and warehouses among its customer property types and says it serves Williamsburg and East Williamsburg. https://brooklynlockandtech.com/
+- One provider advertises a $250 diagnostic service call for Brooklyn intercom repair. This is that provider’s stated price, not a market-wide estimate. https://www.imperasecurity.com/intercom-repair-brooklyn
+- Another provider advertises $150–$250 for qualifying common buzzer repairs, with parts, extensive rewiring, lobby-panel replacement, and larger installations quoted separately. This is a provider’s stated offer, not an independently verified typical cost. https://www.uasecurity.com/blog1/2026/12/18/apartment-buzzer-not-working-brooklyn/
+- **HPD violations, 311 complaints, DOB permits, and LPC rules relevant to Williamsburg intercom repair:** EMPTY — no supporting city-record or agency source was found in the available search results.
+- **Local news, Reddit threads, Yelp reviews, and block- or business-specific reports about Williamsburg intercom repair:** EMPTY — no supporting results were found in the available search results.
+- **Google, Bing, DuckDuckGo, AnswerThePublic, Quora, and other platform question results:** EMPTY — the available search results do not establish those platforms’ question panels or results.
+
+### Questions people ask — Intercom Repair in Williamsburg
+
+- EMPTY — no actual PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket question results were available to verify.
+
+### AI Overview — Intercom Repair in Williamsburg
+
+- EMPTY — no Google AI Overview text or cited sources were available to verify.
+
+Sources:
+- https://metropolitansecurity.us/intercom-repair-brooklyn/
+- https://downtowndoorsandsecurity.com/service-areas/brooklyn/williamsburg
+- https://www.imperasecurity.com/intercom-repair-brooklyn
+- https://senecasecurity.com/repair/intercoms/
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-williamsburg-brooklyn-ny
+- https://www.uasecurity.com/areas.htm
+- https://www.imperasecurity.com/intercom-repair
+- https://www.365securitysolution.com/intercom-repair-nyc.html
+- https://www.uasecurity.com/contact-us.htm
+- https://brooklynlockandtech.com/
+- https://www.uasecurity.com/blog1/2026/12/18/apartment-buzzer-not-working-brooklyn/
+- https://security-systems.nyc/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-ny
+- https://primewindowcleaning.com/intercoms/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-williamsburg-brooklyn-ny
+
+## Clinton Hill, Brooklyn — /intercom-repair-clinton-hill-brooklyn-ny (factory research, 2026-12-30)
+
+- Intercom service providers describe Clinton Hill’s relevant building mix as brownstones and townhouses, including buildings divided into apartments, alongside mid-sized elevator buildings. This is a provider’s description, not an independently verified building inventory. — https://www.imperasecurity.com/intercom-repair-brooklyn
+- A local locksmith/intercom provider also describes large houses and brownstones converted to apartments, plus mid-sized elevator buildings and rental turnover near Pratt; its page does not provide independent data on wiring or system types. — https://www.bedfordlocksmithbedstuy.com/areas/clinton-hill
+- Brooklyn service listings identify common repair situations including dead apartment stations, door-release failures, static or one-way audio, panel faults, and wiring or riser faults. These are general Brooklyn service descriptions, not Clinton Hill-specific incident data. — https://brooklynlockandtech.com/
+- A Brooklyn repair provider says faults may involve apartment stations, riser wiring, amplifiers, electric strikes, release relays, transformers, panel speakers or microphones, and video-system components. — https://jacobintercom.com/intercom-repair/
+- Brooklyn providers advertise repairs and upgrades for audio and video intercoms, handsets, entry panels, and wiring; the pages do not establish which brands or configurations are prevalent in Clinton Hill. — https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-ny
+- One provider lists a $250 diagnostic service call, with parts and further repair work quoted separately; another lists common single-fault repairs at $200–$400. These are individual providers’ published prices, not a verified neighborhood-wide rate. — https://www.imperasecurity.com/intercom-repair-brooklyn — https://jacobintercom.com/pricing/
+- EMPTY — Clinton Hill-specific HPD violations, 311 complaints, DOB permits, or other city records tied to intercom repair were not found in the available search results.
+- EMPTY — Clinton Hill-specific LPC rules or guidance affecting intercom repair were not found in the available search results.
+- EMPTY — Local news or Reddit threads specifically discussing intercom repair in Clinton Hill were not found in the available search results.
+- EMPTY — Clinton Hill-specific businesses or blocks where intercom repair demand is documented were not found in the available search results.
+
+### Questions people ask — Intercom Repair in Clinton Hill
+
+- What does Brooklyn intercom repair typically cost? — where seen (provider FAQ; not PAA) — https://www.abstractenterprisessecuritysystems.com/intercom-repair-brooklyn
+- How much does apartment intercom repair cost in Brooklyn? — where seen (provider FAQ; not PAA) — https://www.uasecurity.com/blog1/2026/12/18/apartment-buzzer-not-working-brooklyn/
+- How much does intercom repair cost in Brooklyn? — where seen (provider FAQ; not PAA) — https://www.imperasecurity.com/intercom-repair-brooklyn
+- How much does intercom repair or installation cost in Brooklyn? — where seen (provider FAQ; not PAA) — https://douglassecuritysystem.com/intercom-repair-brooklyn-ny/
+- How much does an intercom repair cost? — where seen (provider FAQ; not PAA) — https://security-systems.nyc/service/intercom-repair-brooklyn/
+- EMPTY — Google People Also Ask questions and People Also Search For / related searches were not available in the search results.
+- EMPTY — AnswerThePublic-style question fan-out was not available in the search results.
+- EMPTY — Bing and DuckDuckGo results, including questions not shown by Google, were not available in the search results.
+- EMPTY — Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, and Polymarket questions or discussions were not available in the search results.
+
+### AI Overview — Intercom Repair in Clinton Hill
+
+- EMPTY — No Google AI Overview text or cited sources were available in the search results for “intercom repair Clinton Hill” or “intercom repair cost Brooklyn.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-brooklyn
+- https://www.uasecurity.com/blog1/2026/12/18/apartment-buzzer-not-working-brooklyn/
+- https://www.imperasecurity.com/intercom-repair-brooklyn
+- https://jacobintercom.com/pricing/
+- https://douglassecuritysystem.com/intercom-repair-brooklyn-ny/
+- https://brooklynlockandtech.com/
+- https://jacobintercom.com/intercom-repair/
+- https://security-systems.nyc/service/intercom-repair-brooklyn/
+- https://www.bedfordlocksmithbedstuy.com/
+- https://jacobintercom.com/intercom-repair/no-audio/
+- https://jacobintercom.com/guides/intercom-repair-cost-nyc/
+- https://metropolitansecurity.us/intercom-repair-brooklyn/
+- https://www.bedfordlocksmithbedstuy.com/areas/clinton-hill
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-ny
+- https://www.paragonsecurityny.com/security-systems/intercom/
+
+## Greenpoint, Brooklyn — /intercom-repair-greenpoint-brooklyn-ny (factory research, 2026-12-30)
+
+- A Brooklyn contractor lists Greenpoint among its service neighborhoods and describes common repair symptoms as dead stations, doors that will not buzz open, static, broken riser wiring, worn door strikes, failed power supplies, and dead apartment stations. These are contractor descriptions, not independently verified Greenpoint-specific failure data — https://brooklynlockandtech.com/
+- A Brooklyn service company explicitly lists Greenpoint in its coverage area; the search result does not provide Greenpoint-specific building or repair details — https://metropolitansecurity.us/intercom-repair-brooklyn/
+- A contractor describes Brooklyn repair work across brownstones, walk-ups, apartment buildings, co-ops, and condos, and identifies newer condos, lofts, and mixed-use buildings in North Brooklyn, including Greenpoint. This is a service-provider description, not a building inventory — https://www.imperasecurity.com/intercom-repair-brooklyn
+- A contractor’s Brooklyn page lists Greenpoint and advertises a $195 one-hour labor rate, with diagnostic charges credited against repair. This is the company’s posted price, not a market-wide estimate — https://security-systems.nyc/service/intercom-repair-brooklyn/
+- A contractor’s search result says its office is on West Street in Greenpoint and includes a testimonial claiming an intercom repair there was fairly priced. The testimonial is hosted by the business and is not independent review verification — https://security-systems.nyc/
+- A Greenpoint locksmith advertises repair of intercoms, strikes, closers, and panic bars for landlords and building managers; the page does not establish how often those services are needed locally — https://www.locksmith4nyc.com/brooklyn/locksmith-greenpoint/
+- Search results did not surface verifiable Greenpoint-specific HPD violations, 311 complaints, DOB permits, LPC rules, local news reports, or Reddit threads about intercom repair. **EMPTY** for those findings.
+- Search results did not surface verified Greenpoint-specific wiring or AV inventories, named business corridors or blocks where intercom repair demand is documented, or LPC guidance specifically affecting intercom repair. **EMPTY** for those findings.
+- Google People Also Ask, People Also Search For, AnswerThePublic-style question fan-out, Bing, DuckDuckGo, Quora, Yelp, X, YouTube, TikTok, Hacker News, and Polymarket results were not included in the available search results. **EMPTY** for questions from those sources.
+- Search results did not include a Google AI Overview for either requested query. **EMPTY** for AI Overview claims and cited sources.
+
+### Questions people ask — Intercom Repair in Greenpoint
+
+- **EMPTY** — no actual questions from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket were present in the available search results.
+
+### AI Overview — Intercom Repair in Greenpoint
+
+- **EMPTY** — no AI Overview appeared in the available search results for “intercom repair Greenpoint” or “intercom repair cost Brooklyn.”
+
+Sources:
+- https://brooklynlockandtech.com/
+- https://metropolitansecurity.us/intercom-repair-brooklyn/
+- https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-brooklyn
+- https://www.imperasecurity.com/intercom-repair-brooklyn
+- https://security-systems.nyc/service/intercom-repair-brooklyn/
+- https://security-systems.nyc/locations-category/brooklyn/
+- https://security-systems.nyc/
+- https://security-systems.nyc/locations/jamaica/
+- https://www.locksmith4nyc.com/brooklyn/locksmith-greenpoint/
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-ny
+- https://www.365securitysolution.com/intercom-repair-nyc.html
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-greenpoint-brooklyn-ny
+
+## Mott Haven, Bronx — /intercom-repair-mott-haven-bronx-ny (factory research, 2026-12-30)
+
+- Bronx service listings explicitly include Mott Haven and describe repairs to apartment intercoms, lobby panels, apartment stations, riser wiring, power supplies, door releases, and telephone-entry systems. These are service-provider claims, not independent verification of local demand — https://metropolitansecurity.us/intercom-repair-bronx/
+- A Bronx installer says larger buildings may have long riser runs and multiple entrances, and that some older audio systems can be upgraded using existing wiring. This is a contractor’s general Bronx description, not Mott Haven building-level documentation — https://jacobintercom.com/intercom-installation-bronx/
+- A contractor describes servicing Mott Haven walk-ups and Bronx buildings with handset, wiring, and panel issues; its stated repair price range is a vendor quote, not an independently verified local average — https://www.abstractenterprisessecuritysystems.com/intercom-installation-bronx-ny
+- A Bronx service page lists Mott Haven among its coverage areas and describes diagnosing dead handsets, silent panels, and buzzers that ring but do not release the door — https://gothamaccesscontrolny.com/locations/bronx/
+- A Bronx intercom provider lists Mott Haven and describes testing existing risers before deciding whether retrofit wiring is viable or new cable is needed — https://www.intercomrepairny.com/intercom-system-installation-bronx.html
+- A provider serving the Bronx describes troubleshooting at the lobby panel, risers, apartment station, and door strike, including checking voltage at the strike — https://senecasecurity.com/repair/intercoms/
+- **HPD violations, 311 complaints, DOB permits, and LPC rules specifically tied to Mott Haven intercom repair:** EMPTY. No city-record or LPC source was returned in the available search results.
+- **Local news, Reddit threads, Quora questions, Yelp reviews, and business/block-specific evidence about Mott Haven intercom repair:** EMPTY. No such source was returned in the available search results.
+- **Google People Also Ask, People Also Search For, AnswerThePublic-style results, Bing, DuckDuckGo, and Google AI Overview:** EMPTY. The available results do not show those search features or their contents.
+
+### Questions people ask — Intercom Repair in Mott Haven
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — Intercom Repair in Mott Haven
+
+- EMPTY — no Google AI Overview text or cited source was available in the search results.
+
+Sources:
+- https://metropolitansecurity.us/intercom-repair-bronx/
+- https://jacobintercom.com/intercom-installation-bronx/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.intercomrepairny.com/intercom-system-installation-bronx.html
+- https://senecasecurity.com/repair/intercoms/
+- https://gothamaccesscontrolny.com/locations/bronx/
+- https://770doorswindows.com/intercom-repair/
+- https://downtowndoorsandsecurity.com/service-areas/the-bronx
+- https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-bronx
+- https://nycsecuritysystemspro.com/intercom-installation-bronx/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/2n-intercom-bronx
+- https://www.uasecurity.com/Intercom-Systems-Bronx-New-York.htm
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-nyc
+
+## Bedford-Stuyvesant, Brooklyn — /intercom-repair-bedford-stuyvesant-brooklyn-ny (factory research, 2026-12-30)
+
+- Local service listings describe intercom work in Bed-Stuy apartment buildings and businesses, including lobby panels, apartment stations, buzzer entry, access control, electric strikes, and video systems — https://downtowndoorsandsecurity.com/service-areas/brooklyn/bedford-stuyvesant
+- A Bed-Stuy locksmith advertises troubleshooting from street panel to apartment station, plus repair, replacement, and video upgrades — https://www.bedfordlocksmithbedstuy.com/
+- A Brooklyn intercom contractor says it services audio and video intercoms, telephone-entry panels, and door releases in apartment buildings, co-ops, houses, and businesses; its diagnostic process includes checking power, panel, wiring, and apartment stations — https://metropolitansecurity.us/intercom-repair-brooklyn/
+- A Brooklyn access-control company says some existing two-wire systems can support compatible IP video equipment, potentially avoiding opening public-hall walls; this is a contractor claim, not independent verification for any particular Bed-Stuy building — https://gothamaccesscontrolny.com/locations/brooklyn/
+- A Brooklyn installer lists brownstones, apartment buildings, shops, and warehouses among its service settings and says it tests existing wiring before reusing it — https://brooklynlockandtech.com/
+- A Bed-Stuy buzzer-installation page describes possible single-point faults such as a handset, wire pair, transformer, or door strike. It also mentions tenant 311 calls and HPD notices, but provides no linked city record or independently verified Bed-Stuy case — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-bedford-stuyvesant-brooklyn-ny
+- A Brooklyn repair page claims buildings with eight or more units must have a functioning intercom and that a nonfunctioning intercom is an active HPD violation. The search result did not establish the applicable rule or provide an official city citation; verify against current NYC code and HPD guidance before using this claim — https://www.abstractenterprisessecuritysystems.com/intercom-repair-brooklyn
+- Search results did not provide verified, address-specific HPD violations, 311 complaints, DOB permits, or LPC rules relevant to intercom repair in Bedford-Stuyvesant — EMPTY
+- Search results did not surface local news or Reddit threads documenting intercom repair problems in Bedford-Stuyvesant — EMPTY
+- A Brooklyn pricing page lists common single-fault repairs at $200–$400, while noting that discontinued parts, long wiring runs, and new panels can cost more; this is one contractor’s published pricing, not a neighborhood-wide rate — https://jacobintercom.com/intercom-repair/
+- A Brooklyn installer says its service call starts at $250 and covers diagnosis, with the final work quoted after a site visit — https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-brooklyn
+- Search results did not provide verified Yelp complaints or praise about intercom repair businesses serving Bed-Stuy — EMPTY
+
+### Questions people ask — Intercom Repair in Bedford-Stuyvesant
+
+- “Do you repair existing intercoms in Brooklyn or only install new ones?” — where seen (search result; not a verified Google PAA, Bing, or DuckDuckGo result) — https://nycsecuritysystemspro.com/intercom-installation-brooklyn/
+- “How much does intercom repair cost in NYC?” — where seen (contractor FAQ; not a verified Google PAA, Bing, or DuckDuckGo result) — https://jacobintercom.com/intercom-repair/
+- Google People Also Ask questions — EMPTY
+- Google People Also Search For / related searches — EMPTY
+- AnswerThePublic-style question fan-out — EMPTY
+- Bing questions — EMPTY
+- DuckDuckGo questions — EMPTY
+- Reddit questions or threads — EMPTY
+- Quora questions — EMPTY
+- Yelp questions, complaints, or praise — EMPTY
+- X, YouTube, TikTok, Hacker News, or Polymarket questions — EMPTY
+
+### AI Overview — Intercom Repair in Bedford-Stuyvesant
+
+- Google AI Overview for “intercom repair Bedford-Stuyvesant” — EMPTY
+- Google AI Overview for “intercom repair cost Brooklyn” — EMPTY
+
+Sources:
+- https://downtowndoorsandsecurity.com/service-areas/brooklyn/bedford-stuyvesant
+- https://www.bedfordlocksmithbedstuy.com/
+- https://metropolitansecurity.us/intercom-repair-brooklyn/
+- https://nycsecuritysystemspro.com/intercom-installation-brooklyn/
+- https://nostrandlocksmith.com/
+- https://gothamaccesscontrolny.com/locations/brooklyn/
+- https://jacobintercom.com/pricing/
+- https://jacobintercom.com/intercom-repair/
+- https://brooklynlockandtech.com/
+- https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-bedford-stuyvesant-brooklyn-ny
+- https://jacobintercom.com/intercom-repair/no-audio/
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bedford-stuyvesant-brooklyn-ny
+- https://jacobintercom.com/intercom-repair/entry-panel/
