@@ -12,7 +12,7 @@ REBUILD | intercom-installation-williamsburg-brooklyn-ny | Intercom Installation
 LIVE | intercom-installation-clinton-hill-brooklyn-ny | Intercom Installation | Clinton Hill, Brooklyn | up /intercom-installation-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | security-camera-installation-clinton-hill-brooklyn-ny | Security Camera Installation | Clinton Hill, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 # Anwar Dec 29 2026: "yes" - these 7 Local Falcon weak-area Bronx pages go right after the 10 Brooklyn ones, let through the neighborhood pause by name (NB_ALLOW on Render). Every other neighborhood stays paused; 10-a-day limit stays. Buzzer repair Hunts Point left alone: it already ranks.
-BUILDING 2026-12-30T01:52Z factory | intercom-repair-mott-haven-bronx-ny | Intercom Repair | Mott Haven, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
+LIVE | intercom-repair-mott-haven-bronx-ny | Intercom Repair | Mott Haven, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
 TODO | intercom-repair-hunts-point-bronx-ny | Intercom Repair | Hunts Point, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
 TODO | intercom-repair-soundview-bronx-ny | Intercom Repair | Soundview, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
 TODO | intercom-repair-concourse-bronx-ny | Intercom Repair | Concourse, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
