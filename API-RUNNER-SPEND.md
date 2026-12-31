@@ -655,3 +655,6 @@ UTC time | cost | summary
 2026-12-30T20:04Z | $0.62 | (factory) resource pages: 3 built
 2026-12-30T20:06Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-30T20:06Z | $0.00 | (factory) audit 300 pages (426/3451 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
+2026-12-30T23:00Z | $0.44 | (factory) resource pages: 2 built
+2026-12-30T23:02Z | $0.00 | (factory) how-to guides: 0 built
+2026-12-30T23:02Z | $0.00 | (factory) audit 300 pages (426/3451 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
