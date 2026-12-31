@@ -490,20 +490,22 @@
  {
   "query": "Do you have to tell people you have a security camera?",
   "slug": "do-you-have-to-tell-people-you-have-a-security-camera",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-31",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc",
+  "built": "2026-12-31"
  },
  {
   "query": "What's the difference between CCTV and security cameras?",
   "slug": "what-s-the-difference-between-cctv-and-security-cameras",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-31",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc",
+  "built": "2026-12-31"
  },
  {
   "query": "What are the legal restrictions on video surveillance in New York City?",

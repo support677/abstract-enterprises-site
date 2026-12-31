@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-31: 2 built, $0.08; 0 long questions in Search Console -> 0 new
+Last run 2026-12-31: 2 built, $0.05
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -52,7 +52,7 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | Which company offers the best home security cameras? |  |  |  | built |
 | How does carbon monoxide detector monitoring work with a home alarm system? |  |  |  | built |
 | Why is my intercom audio not working? |  |  |  | built |
-| Do you have to tell people you have a security camera? |  |  |  | todo |
-| What's the difference between CCTV and security cameras? |  |  |  | todo |
+| Do you have to tell people you have a security camera? |  |  |  | built |
+| What's the difference between CCTV and security cameras? |  |  |  | built |
 | What are the legal restrictions on video surveillance in New York City? |  |  |  | todo |
 | Is there a difference between a security camera and a surveillance camera? |  |  |  | todo |
