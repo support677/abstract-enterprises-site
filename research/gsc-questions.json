@@ -510,19 +510,21 @@
  {
   "query": "What are the legal restrictions on video surveillance in New York City?",
   "slug": "what-are-the-legal-restrictions-on-video-surveillance-in-new-york-city",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-31",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc",
+  "built": "2026-12-31"
  },
  {
   "query": "Is there a difference between a security camera and a surveillance camera?",
   "slug": "is-there-a-difference-between-a-security-camera-and-a-surveillance-camera",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-31",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc",
+  "built": "2026-12-31"
  }
 ]

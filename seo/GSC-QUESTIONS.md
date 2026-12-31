@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-31: 2 built, $0.05
+Last run 2026-12-31: 2 built, $0.07
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -54,5 +54,5 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | Why is my intercom audio not working? |  |  |  | built |
 | Do you have to tell people you have a security camera? |  |  |  | built |
 | What's the difference between CCTV and security cameras? |  |  |  | built |
-| What are the legal restrictions on video surveillance in New York City? |  |  |  | todo |
-| Is there a difference between a security camera and a surveillance camera? |  |  |  | todo |
+| What are the legal restrictions on video surveillance in New York City? |  |  |  | built |
+| Is there a difference between a security camera and a surveillance camera? |  |  |  | built |
