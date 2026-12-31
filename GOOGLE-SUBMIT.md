@@ -4472,3 +4472,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-30 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-soundview-bronx-ny | QUEUED
 2026-12-30 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-concourse-bronx-ny | QUEUED
 2026-12-31 | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-parkville-brooklyn-ny | QUEUED
+2026-12-31 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-greenpoint-brooklyn-ny | QUEUED
