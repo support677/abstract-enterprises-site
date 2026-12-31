@@ -1082,7 +1082,8 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-31"
+  "status": "skip",
+  "added": "2026-12-31",
+  "reason": "writer skipped: Research does not include verified DMSS app steps; only Dahua web interface steps are available, making the page incompl"
  }
 ]
