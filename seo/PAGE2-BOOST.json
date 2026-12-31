@@ -1,120 +1,153 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-31",
  "pages": [
   {
    "slug": "fire-alarm-installation-suffolk-county-ny",
-   "pos": 17.6,
-   "impr": 3937,
+   "pos": 18.8,
+   "impr": 3798,
    "clicks": 0,
    "queries": [
     {
      "q": "fire alarm system installation long island ny",
-     "impr": 79,
-     "pos": 79.6
+     "impr": 81,
+     "pos": 83.2
+    },
+    {
+     "q": "fire alarm installation pine neck",
+     "impr": 74,
+     "pos": 3.1
     },
     {
      "q": "fire alarm installation lloyd harbor",
-     "impr": 64,
-     "pos": 9.2
+     "impr": 54,
+     "pos": 10.5
     },
     {
-     "q": "fire alarm installation wincoma",
-     "impr": 62,
-     "pos": 4.3
+     "q": "fire alarm installation strongs neck",
+     "impr": 53,
+     "pos": 10.3
     },
     {
-     "q": "fire detector installation smithtown",
-     "impr": 48,
-     "pos": 17.0
-    },
-    {
-     "q": "fire alarm installation nesconset",
-     "impr": 48,
-     "pos": 23.3
+     "q": "fire alarm installation greenlawn",
+     "impr": 52,
+     "pos": 13.2
     }
    ]
   },
   {
    "slug": "alarm-installation-nyc",
-   "pos": 13.2,
-   "impr": 2531,
+   "pos": 15.8,
+   "impr": 2616,
    "clicks": 0,
    "queries": [
     {
      "q": "alarm companies near me",
-     "impr": 346,
-     "pos": 5.0
+     "impr": 375,
+     "pos": 5.5
     },
     {
      "q": "alarm systems near me",
-     "impr": 183,
-     "pos": 6.2
+     "impr": 158,
+     "pos": 7.9
     },
     {
-     "q": "alarm providers",
-     "impr": 115,
-     "pos": 7.7
+     "q": "burglar alarm companies",
+     "impr": 114,
+     "pos": 6.0
     },
     {
      "q": "alarm system companies near me",
-     "impr": 111,
-     "pos": 7.0
+     "impr": 114,
+     "pos": 9.6
     },
     {
-     "q": "alarm installers",
-     "impr": 99,
-     "pos": 3.6
+     "q": "alarm providers",
+     "impr": 105,
+     "pos": 9.0
     }
    ]
   },
   {
    "slug": "alarm-installation-brooklyn",
-   "pos": 14.2,
-   "impr": 1866,
+   "pos": 15.8,
+   "impr": 1947,
    "clicks": 1,
    "queries": [
     {
      "q": "burglar alarm installation",
-     "impr": 438,
-     "pos": 16.4
+     "impr": 387,
+     "pos": 17.9
     },
     {
      "q": "alarm installation",
-     "impr": 201,
-     "pos": 13.9
+     "impr": 283,
+     "pos": 16.3
     },
     {
      "q": "alarm systems installation - brooklyn ny",
-     "impr": 117,
-     "pos": 2.6
+     "impr": 116,
+     "pos": 5.2
+    },
+    {
+     "q": "burglar alarm system installation",
+     "impr": 72,
+     "pos": 11.7
     },
     {
      "q": "home alarm installation",
-     "impr": 98,
-     "pos": 3.4
+     "impr": 67,
+     "pos": 3.9
+    }
+   ]
+  },
+  {
+   "slug": "best-security-camera-brands",
+   "pos": 16.1,
+   "impr": 1303,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "best security camera",
+     "impr": 88,
+     "pos": 9.3
     },
     {
-     "q": "home alarm system installation brooklyn",
-     "impr": 58,
-     "pos": 8.0
+     "q": "security camera companies",
+     "impr": 82,
+     "pos": 42.0
+    },
+    {
+     "q": "best security cameras",
+     "impr": 78,
+     "pos": 7.4
+    },
+    {
+     "q": "best security camera company",
+     "impr": 65,
+     "pos": 13.1
+    },
+    {
+     "q": "best professional security camera system",
+     "impr": 53,
+     "pos": 20.0
     }
    ]
   },
   {
    "slug": "structured-cabling-installation-nassau-county",
-   "pos": 14.6,
-   "impr": 1350,
+   "pos": 15.9,
+   "impr": 1151,
    "clicks": 0,
    "queries": [
     {
      "q": "structured cabling near me",
-     "impr": 120,
-     "pos": 30.0
+     "impr": 84,
+     "pos": 32.4
     },
     {
      "q": "mineola network installer",
-     "impr": 96,
-     "pos": 16.2
+     "impr": 84,
+     "pos": 15.8
     },
     {
      "q": "data cabling companies near me",
@@ -122,570 +155,768 @@
      "pos": 1.8
     },
     {
-     "q": "network cabling long island",
-     "impr": 67,
-     "pos": 31.8
-    },
-    {
      "q": "cabling service near me",
      "impr": 65,
      "pos": 1.7
+    },
+    {
+     "q": "ethernet wiring service near me",
+     "impr": 63,
+     "pos": 3.4
     }
    ]
   },
   {
    "slug": "structured-cabling-installation-long-island",
-   "pos": 11.2,
-   "impr": 1000,
+   "pos": 11.7,
+   "impr": 1107,
    "clicks": 0,
    "queries": [
     {
      "q": "network cabling long island",
-     "impr": 209,
-     "pos": 10.2
+     "impr": 231,
+     "pos": 10.8
     },
     {
      "q": "network installation service long island",
-     "impr": 126,
-     "pos": 12.0
+     "impr": 134,
+     "pos": 12.8
     },
     {
      "q": "structured cabling long island",
-     "impr": 62,
-     "pos": 6.2
+     "impr": 57,
+     "pos": 6.1
     },
     {
-     "q": "cat6 cabling installation long island",
-     "impr": 43,
-     "pos": 3.0
+     "q": "ethernet cable installation long island",
+     "impr": 46,
+     "pos": 12.2
     },
     {
-     "q": "low voltage cabling long island",
+     "q": "network wiring long island",
      "impr": 42,
-     "pos": 5.1
+     "pos": 7.6
     }
    ]
   },
   {
-   "slug": "best-security-camera-brands",
-   "pos": 18.2,
-   "impr": 979,
-   "clicks": 0,
+   "slug": "intercom-installation-brooklyn-new-york",
+   "pos": 18.1,
+   "impr": 1022,
+   "clicks": 1,
    "queries": [
     {
-     "q": "security camera companies",
-     "impr": 106,
-     "pos": 40.6
+     "q": "intercom repair brooklyn",
+     "impr": 168,
+     "pos": 5.9
     },
     {
-     "q": "best security camera company",
-     "impr": 61,
-     "pos": 13.8
+     "q": "intercom system installation nyc",
+     "impr": 82,
+     "pos": 25.4
     },
     {
-     "q": "best security camera brands",
-     "impr": 42,
-     "pos": 9.1
+     "q": "intercom system installation brooklyn",
+     "impr": 77,
+     "pos": 10.8
     },
     {
-     "q": "best security cameras company",
-     "impr": 34,
-     "pos": 15.2
+     "q": "video intercom installation brooklyn",
+     "impr": 71,
+     "pos": 23.6
     },
     {
-     "q": "best security camera brand",
-     "impr": 34,
-     "pos": 8.1
-    }
-   ]
-  },
-  {
-   "slug": "intercom-installation-long-island-ny",
-   "pos": 12.3,
-   "impr": 682,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "home intercom systems long island ny",
-     "impr": 124,
-     "pos": 11.5
-    },
-    {
-     "q": "intercom systems long island",
-     "impr": 118,
-     "pos": 10.2
-    },
-    {
-     "q": "intercom installation long island",
-     "impr": 112,
-     "pos": 10.7
-    },
-    {
-     "q": "home intercom systems installer - long island, ny",
-     "impr": 111,
-     "pos": 4.3
-    },
-    {
-     "q": "intercom system installation long island",
-     "impr": 27,
-     "pos": 2.6
+     "q": "intercom repair brooklyn ny",
+     "impr": 69,
+     "pos": 5.9
     }
    ]
   },
   {
    "slug": "structured-cabling-installation-queens",
-   "pos": 17.9,
-   "impr": 647,
+   "pos": 19.7,
+   "impr": 737,
    "clicks": 0,
    "queries": [
     {
-     "q": "network cabling queens",
-     "impr": 54,
-     "pos": 3.0
-    },
-    {
-     "q": "structured cabling installer",
-     "impr": 40,
-     "pos": 25.4
-    },
-    {
      "q": "south richmond hill network installer",
-     "impr": 36,
-     "pos": 7.5
+     "impr": 68,
+     "pos": 8.7
     },
     {
      "q": "structured wiring repair services",
-     "impr": 33,
-     "pos": 24.3
+     "impr": 63,
+     "pos": 26.2
+    },
+    {
+     "q": "structured cabling installer",
+     "impr": 60,
+     "pos": 27.6
     },
     {
      "q": "structure wiring installation services",
-     "impr": 33,
-     "pos": 42.5
-    }
-   ]
-  },
-  {
-   "slug": "commercial-security-camera-installation-bronx",
-   "pos": 19.5,
-   "impr": 515,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "\"commercial camera installation\"",
      "impr": 57,
-     "pos": 7.4
+     "pos": 37.5
     },
     {
-     "q": "\"commercial security camera installation\"",
-     "impr": 53,
-     "pos": 16.3
-    },
-    {
-     "q": "security cameras bronx",
-     "impr": 43,
-     "pos": 40.9
-    },
-    {
-     "q": "commercial security cameras nyc",
-     "impr": 38,
-     "pos": 16.5
-    },
-    {
-     "q": "warehouse security cameras nyc",
-     "impr": 35,
-     "pos": 8.7
-    }
-   ]
-  },
-  {
-   "slug": "av-sound-installation-rockland-county",
-   "pos": 10.7,
-   "impr": 508,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "office sound system installation rockland",
-     "impr": 34,
-     "pos": 7.4
-    },
-    {
-     "q": "commercial audio systems rockland",
-     "impr": 30,
-     "pos": 16.0
-    },
-    {
-     "q": "hifi audio rockland",
-     "impr": 29,
-     "pos": 11.2
-    },
-    {
-     "q": "bar sound system rockland",
-     "impr": 29,
-     "pos": 6.0
-    },
-    {
-     "q": "retail sound systems rockland",
-     "impr": 28,
-     "pos": 4.9
-    }
-   ]
-  },
-  {
-   "slug": "alarm-installation-manhattan",
-   "pos": 12.1,
-   "impr": 507,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "security system installation manhattan ny",
-     "impr": 148,
-     "pos": 9.0
-    },
-    {
-     "q": "burglar alarm installation manhattan ny",
-     "impr": 119,
-     "pos": 6.8
-    },
-    {
-     "q": "security system installation manhattan",
-     "impr": 63,
-     "pos": 8.6
-    },
-    {
-     "q": "alarm systems manhattan",
+     "q": "network cabling queens",
      "impr": 49,
-     "pos": 25.6
-    },
-    {
-     "q": "alarm installers",
-     "impr": 34,
-     "pos": 7.1
+     "pos": 2.4
     }
    ]
   },
   {
-   "slug": "structured-cabling-installation-dutchess-county",
-   "pos": 13.8,
-   "impr": 454,
-   "clicks": 1,
-   "queries": [
-    {
-     "q": "residential cabling solutions new york",
-     "impr": 77,
-     "pos": 15.6
-    },
-    {
-     "q": "dutchess county structured cabling",
-     "impr": 27,
-     "pos": 4.3
-    },
-    {
-     "q": "cabling contractors near me",
-     "impr": 24,
-     "pos": 12.3
-    },
-    {
-     "q": "structured cabling near me",
-     "impr": 23,
-     "pos": 34.7
-    },
-    {
-     "q": "dutchess county structured wiring",
-     "impr": 23,
-     "pos": 6.2
-    }
-   ]
-  },
-  {
-   "slug": "structured-cabling-installation-rockland-county",
-   "pos": 14.0,
-   "impr": 443,
+   "slug": "intercom-installation-long-island-ny",
+   "pos": 14.4,
+   "impr": 643,
    "clicks": 0,
    "queries": [
     {
-     "q": "network lan setup rockland",
-     "impr": 57,
-     "pos": 22.6
+     "q": "intercom systems long island",
+     "impr": 120,
+     "pos": 10.3
     },
     {
-     "q": "structured cabling contractor rockland county ny",
-     "impr": 52,
-     "pos": 5.9
+     "q": "home intercom systems long island ny",
+     "impr": 119,
+     "pos": 15.2
     },
     {
-     "q": "rockland wired network setup",
-     "impr": 48,
-     "pos": 10.2
+     "q": "intercom installation long island",
+     "impr": 113,
+     "pos": 14.2
     },
     {
-     "q": "network installation rockville centre",
-     "impr": 42,
-     "pos": 8.0
-    },
-    {
-     "q": "cabling contractor rockland",
-     "impr": 33,
+     "q": "home intercom systems installer - long island, ny",
+     "impr": 109,
      "pos": 4.4
+    },
+    {
+     "q": "gate intercom installation western suburbs",
+     "impr": 21,
+     "pos": 74.2
     }
    ]
   },
   {
    "slug": "ring-vs-nest",
-   "pos": 11.4,
-   "impr": 441,
+   "pos": 13.0,
+   "impr": 622,
    "clicks": 0,
    "queries": [
     {
      "q": "ring vs nest",
-     "impr": 48,
-     "pos": 16.4
+     "impr": 63,
+     "pos": 17.1
     },
     {
      "q": "nest vs ring",
-     "impr": 31,
-     "pos": 17.0
-    },
-    {
-     "q": "nest vs ram",
-     "impr": 24,
-     "pos": 3.1
+     "impr": 45,
+     "pos": 17.3
     },
     {
      "q": "ram vs nest",
-     "impr": 22,
-     "pos": 1.7
+     "impr": 43,
+     "pos": 2.4
     },
     {
-     "q": "best internet plan for a smart home with ring cameras, a nest thermostat, and alexa",
-     "impr": 18,
-     "pos": 4.3
+     "q": "nest vs ram",
+     "impr": 37,
+     "pos": 2.9
+    },
+    {
+     "q": "ring vs nest cam",
+     "impr": 21,
+     "pos": 18.1
+    }
+   ]
+  },
+  {
+   "slug": "structured-cabling-installation-dutchess-county",
+   "pos": 14.8,
+   "impr": 618,
+   "clicks": 1,
+   "queries": [
+    {
+     "q": "residential cabling solutions new york",
+     "impr": 116,
+     "pos": 21.4
+    },
+    {
+     "q": "data cabling installation new york",
+     "impr": 42,
+     "pos": 8.3
+    },
+    {
+     "q": "structured cabling near me",
+     "impr": 28,
+     "pos": 35.4
+    },
+    {
+     "q": "dutchess county structured wiring",
+     "impr": 25,
+     "pos": 5.8
+    },
+    {
+     "q": "dutchess county structured cabling",
+     "impr": 25,
+     "pos": 4.4
+    }
+   ]
+  },
+  {
+   "slug": "av-sound-installation-rockland-county",
+   "pos": 12.2,
+   "impr": 546,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "office sound system installation rockland",
+     "impr": 32,
+     "pos": 7.8
+    },
+    {
+     "q": "hifi audio rockland",
+     "impr": 31,
+     "pos": 13.0
+    },
+    {
+     "q": "tv installation rockland",
+     "impr": 30,
+     "pos": 14.1
+    },
+    {
+     "q": "outdoor home theaters rockland",
+     "impr": 28,
+     "pos": 3.1
+    },
+    {
+     "q": "commercial audio systems rockland",
+     "impr": 28,
+     "pos": 16.8
     }
    ]
   },
   {
    "slug": "tv-installation-manhattan",
-   "pos": 14.2,
-   "impr": 430,
+   "pos": 12.5,
+   "impr": 494,
    "clicks": 0,
    "queries": [
-    {
-     "q": "tv installation manhattan ny",
-     "impr": 54,
-     "pos": 30.4
-    },
-    {
-     "q": "cable television apartments in manhattan",
-     "impr": 54,
-     "pos": 8.1
-    },
     {
      "q": "samsung tv installation nyc",
      "impr": 50,
      "pos": 16.3
     },
     {
-     "q": "tv installation nyc",
-     "impr": 32,
-     "pos": 17.8
+     "q": "cable television apartments in manhattan",
+     "impr": 47,
+     "pos": 7.9
     },
     {
-     "q": "tv installation new york",
+     "q": "tv installation manhattan ny",
+     "impr": 38,
+     "pos": 29.8
+    },
+    {
+     "q": "tv installation nyc",
+     "impr": 31,
+     "pos": 15.7
+    },
+    {
+     "q": "who installs tv antennas near me",
      "impr": 9,
-     "pos": 44.9
+     "pos": 8.2
     }
    ]
   },
   {
-   "slug": "security-camera-repair-nyc",
-   "pos": 18.5,
-   "impr": 397,
-   "clicks": 1,
+   "slug": "structured-cabling-installation-olinville-bronx-ny",
+   "pos": 13.7,
+   "impr": 482,
+   "clicks": 0,
    "queries": [
     {
-     "q": "security camera repair",
+     "q": "nyc structured cabling services",
+     "impr": 126,
+     "pos": 13.1
+    },
+    {
+     "q": "structured cabling nyc",
+     "impr": 79,
+     "pos": 10.7
+    },
+    {
+     "q": "structured cabling new york",
+     "impr": 39,
+     "pos": 18.7
+    },
+    {
+     "q": "what are the best structured cabling solutions for mixed-use buildings with residential and commercial tenants?",
+     "impr": 27,
+     "pos": 6.7
+    },
+    {
+     "q": "structured data cabling manhattan",
+     "impr": 22,
+     "pos": 8.5
+    }
+   ]
+  },
+  {
+   "slug": "alarm-installation-manhattan",
+   "pos": 12.5,
+   "impr": 447,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "security system installation manhattan ny",
+     "impr": 126,
+     "pos": 10.8
+    },
+    {
+     "q": "burglar alarm installation manhattan ny",
      "impr": 123,
-     "pos": 22.8
+     "pos": 7.1
     },
     {
-     "q": "dvr repair near me",
-     "impr": 74,
-     "pos": 7.5
+     "q": "security system installation manhattan",
+     "impr": 45,
+     "pos": 11.0
     },
     {
-     "q": "surveillance camera repair near me",
+     "q": "alarm installers",
+     "impr": 36,
+     "pos": 6.8
+    },
+    {
+     "q": "alarm systems manhattan",
+     "impr": 24,
+     "pos": 26.5
+    }
+   ]
+  },
+  {
+   "slug": "commercial-security-camera-installation-bronx",
+   "pos": 18.4,
+   "impr": 438,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "\"commercial camera installation\"",
+     "impr": 60,
+     "pos": 7.8
+    },
+    {
+     "q": "\"commercial security camera installation\"",
+     "impr": 53,
+     "pos": 18.7
+    },
+    {
+     "q": "commercial security cameras nyc",
      "impr": 35,
-     "pos": 15.7
+     "pos": 18.9
     },
     {
-     "q": "surveillance camera repair price",
-     "impr": 12,
-     "pos": 22.3
+     "q": "security cameras bronx",
+     "impr": 32,
+     "pos": 49.4
     },
     {
-     "q": "cctv repair",
-     "impr": 10,
-     "pos": 47.5
+     "q": "commercial security camera installation nyc",
+     "impr": 22,
+     "pos": 16.4
     }
    ]
   },
   {
    "slug": "ring-vs-arlo",
-   "pos": 11.2,
-   "impr": 375,
+   "pos": 11.9,
+   "impr": 431,
    "clicks": 0,
    "queries": [
     {
      "q": "arlo vs ring",
-     "impr": 54,
+     "impr": 71,
      "pos": 18.6
     },
     {
      "q": "arlo vs ram",
-     "impr": 29,
-     "pos": 7.7
+     "impr": 33,
+     "pos": 7.0
+    },
+    {
+     "q": "arlo ring light review",
+     "impr": 28,
+     "pos": 6.6
+    },
+    {
+     "q": "ram vs arlo",
+     "impr": 27,
+     "pos": 6.4
     },
     {
      "q": "arlo ultra vs ring",
+     "impr": 27,
+     "pos": 17.6
+    }
+   ]
+  },
+  {
+   "slug": "structured-cabling-installation-rockland-county",
+   "pos": 15.0,
+   "impr": 426,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "structured cabling contractor rockland county ny",
+     "impr": 57,
+     "pos": 6.9
+    },
+    {
+     "q": "network lan setup rockland",
+     "impr": 53,
+     "pos": 24.1
+    },
+    {
+     "q": "network installation rockville centre",
+     "impr": 45,
+     "pos": 8.6
+    },
+    {
+     "q": "cabling contractor rockland",
+     "impr": 40,
+     "pos": 3.9
+    },
+    {
+     "q": "rockland wired network setup",
+     "impr": 32,
+     "pos": 11.4
+    }
+   ]
+  },
+  {
+   "slug": "access-control-installation-bronx",
+   "pos": 18.4,
+   "impr": 402,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "access control installation bronx",
+     "impr": 108,
+     "pos": 12.0
+    },
+    {
+     "q": "pharmacy door access control installer",
      "impr": 24,
-     "pos": 17.0
+     "pos": 10.8
     },
     {
-     "q": "arlo ring light review 2026",
-     "impr": 22,
-     "pos": 2.9
+     "q": "access control installation bronx ny",
+     "impr": 23,
+     "pos": 6.3
     },
     {
-     "q": "arlo ethernet cable review 2026",
+     "q": "keypad access control westchester, ny",
+     "impr": 21,
+     "pos": 28.8
+    },
+    {
+     "q": "access control systems the bronx",
      "impr": 19,
-     "pos": 5.8
+     "pos": 5.4
+    }
+   ]
+  },
+  {
+   "slug": "security-camera-repair-nyc",
+   "pos": 20.4,
+   "impr": 382,
+   "clicks": 1,
+   "queries": [
+    {
+     "q": "security camera repair",
+     "impr": 144,
+     "pos": 22.2
+    },
+    {
+     "q": "dvr repair near me",
+     "impr": 64,
+     "pos": 7.1
+    },
+    {
+     "q": "surveillance camera repair near me",
+     "impr": 18,
+     "pos": 18.8
+    },
+    {
+     "q": "surveillance camera repair price",
+     "impr": 8,
+     "pos": 25.6
+    },
+    {
+     "q": "cctv repair service near me",
+     "impr": 8,
+     "pos": 15.2
     }
    ]
   },
   {
    "slug": "intercom-installation-bronx-ny",
-   "pos": 12.1,
-   "impr": 356,
+   "pos": 12.5,
+   "impr": 369,
    "clicks": 0,
    "queries": [
     {
      "q": "intercom repair bronx",
-     "impr": 93,
-     "pos": 18.1
+     "impr": 94,
+     "pos": 14.6
     },
     {
      "q": "intercom installation bronx ny",
-     "impr": 79,
-     "pos": 3.6
+     "impr": 77,
+     "pos": 3.7
     },
     {
      "q": "intercom repair bronx ny",
-     "impr": 57,
-     "pos": 3.6
+     "impr": 63,
+     "pos": 3.7
     },
     {
      "q": "intercom bronx",
-     "impr": 54,
-     "pos": 5.6
+     "impr": 39,
+     "pos": 8.4
     },
     {
      "q": "parkchester intercom",
-     "impr": 13,
-     "pos": 47.5
+     "impr": 29,
+     "pos": 42.5
     }
    ]
   },
   {
    "slug": "smart-lock-installation-nyc",
-   "pos": 17.2,
-   "impr": 335,
+   "pos": 14.9,
+   "impr": 340,
    "clicks": 1,
    "queries": [
     {
      "q": "apartment smart locks nyc",
-     "impr": 64,
-     "pos": 26.3
+     "impr": 50,
+     "pos": 20.2
     },
     {
      "q": "smart lock installation nyc",
-     "impr": 42,
-     "pos": 9.0
+     "impr": 35,
+     "pos": 13.3
     },
     {
      "q": "smart lock installation manhattan",
-     "impr": 39,
-     "pos": 9.4
-    },
-    {
-     "q": "lock installation nyc",
-     "impr": 19,
-     "pos": 7.2
+     "impr": 34,
+     "pos": 9.3
     },
     {
      "q": "keyless entry installation services \u2013 keyless entry solutions in nyc.",
-     "impr": 15,
-     "pos": 7.8
+     "impr": 23,
+     "pos": 8.9
+    },
+    {
+     "q": "lock installation nyc",
+     "impr": 22,
+     "pos": 7.3
     }
    ]
   },
   {
    "slug": "warehouse-security-camera-installation-nyc",
-   "pos": 14.4,
-   "impr": 329,
+   "pos": 16.1,
+   "impr": 321,
    "clicks": 0,
    "queries": [
     {
      "q": "warehouse security camera installation",
-     "impr": 95,
-     "pos": 11.0
+     "impr": 99,
+     "pos": 9.6
     },
     {
      "q": "security systems for warehouses nyc",
-     "impr": 63,
-     "pos": 8.4
+     "impr": 52,
+     "pos": 14.8
     },
     {
      "q": "warehouse security cameras nyc",
-     "impr": 51,
-     "pos": 1.6
-    },
-    {
-     "q": "\"cctv installation companies\"",
-     "impr": 33,
-     "pos": 55.7
+     "impr": 44,
+     "pos": 4.7
     },
     {
      "q": "self storage security camera systems nyc",
+     "impr": 36,
+     "pos": 8.2
+    },
+    {
+     "q": "\"cctv installation companies\"",
+     "impr": 36,
+     "pos": 55.9
+    }
+   ]
+  },
+  {
+   "slug": "construction-site-security-camera-installation-queens",
+   "pos": 13.5,
+   "impr": 299,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "construction site cctv camera nyc",
+     "impr": 57,
+     "pos": 11.7
+    },
+    {
+     "q": "commercial security system installation queens ny",
+     "impr": 22,
+     "pos": 16.0
+    },
+    {
+     "q": "cctv installer astoria",
+     "impr": 18,
+     "pos": 4.3
+    },
+    {
+     "q": "business security camera installation queens ny",
+     "impr": 17,
+     "pos": 13.2
+    },
+    {
+     "q": "video surveillance systems astoria,new york",
+     "impr": 14,
+     "pos": 8.6
+    }
+   ]
+  },
+  {
+   "slug": "security-camera-repair-manhattan",
+   "pos": 17.6,
+   "impr": 297,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "security camera repair",
+     "impr": 77,
+     "pos": 12.3
+    },
+    {
+     "q": "commercial security camera maintenance",
+     "impr": 31,
+     "pos": 28.2
+    },
+    {
+     "q": "surveillance camera repair cost",
+     "impr": 28,
+     "pos": 14.7
+    },
+    {
+     "q": "surveillance camera repair price",
+     "impr": 23,
+     "pos": 4.8
+    },
+    {
+     "q": "business security camera maintenance",
+     "impr": 23,
+     "pos": 38.9
+    }
+   ]
+  },
+  {
+   "slug": "construction-site-security-camera-installation-westchester-county",
+   "pos": 17.4,
+   "impr": 276,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "security camera westchester",
+     "impr": 57,
+     "pos": 7.6
+    },
+    {
+     "q": "surveillance system in westchester, ny",
+     "impr": 46,
+     "pos": 17.7
+    },
+    {
+     "q": "video surveillance systems westchester, ny",
      "impr": 32,
-     "pos": 7.8
+     "pos": 27.1
+    },
+    {
+     "q": "video surveillance westchester ny",
+     "impr": 27,
+     "pos": 12.6
+    },
+    {
+     "q": "construction site cctv camera nyc",
+     "impr": 23,
+     "pos": 30.3
+    }
+   ]
+  },
+  {
+   "slug": "ubiquiti-camera-installation-nassau-county",
+   "pos": 19.5,
+   "impr": 268,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "mineola unifi installer",
+     "impr": 73,
+     "pos": 21.5
+    },
+    {
+     "q": "manhasset unifi installer",
+     "impr": 22,
+     "pos": 29.9
+    },
+    {
+     "q": "long island ubiquiti installer",
+     "impr": 20,
+     "pos": 11.2
+    },
+    {
+     "q": "nassau county unifi installer",
+     "impr": 18,
+     "pos": 9.6
+    },
+    {
+     "q": "nassau county ubiquiti installer",
+     "impr": 17,
+     "pos": 16.7
     }
    ]
   },
   {
    "slug": "tv-installation-westchester-county",
-   "pos": 10.6,
-   "impr": 306,
+   "pos": 13.2,
+   "impr": 258,
    "clicks": 0,
    "queries": [
     {
      "q": "westchester tv mounting",
-     "impr": 55,
-     "pos": 6.4
+     "impr": 41,
+     "pos": 15.5
     },
     {
      "q": "tv wall mount installation near me",
-     "impr": 34,
+     "impr": 35,
      "pos": 11.3
+    },
+    {
+     "q": "tv mounting service schoharie county",
+     "impr": 17,
+     "pos": 10.0
     },
     {
      "q": "tv mounting services old westbury ny",
      "impr": 14,
      "pos": 6.9
-    },
-    {
-     "q": "tv mounting service schoharie county",
-     "impr": 13,
-     "pos": 9.4
     },
     {
      "q": "professional tv mounting services old westbury ny",
@@ -695,471 +926,306 @@
    ]
   },
   {
-   "slug": "structured-cabling-installation-olinville-bronx-ny",
-   "pos": 14.2,
-   "impr": 290,
+   "slug": "network-installation-orange-county",
+   "pos": 18.8,
+   "impr": 236,
    "clicks": 0,
    "queries": [
     {
-     "q": "nyc structured cabling services",
-     "impr": 75,
-     "pos": 12.8
+     "q": "palo alto installer orange county",
+     "impr": 48,
+     "pos": 15.1
     },
     {
-     "q": "structured cabling nyc",
-     "impr": 47,
-     "pos": 8.9
+     "q": "aruba installer orange county",
+     "impr": 38,
+     "pos": 6.2
     },
     {
-     "q": "residential cabling solutions new york",
-     "impr": 22,
-     "pos": 21.0
-    },
-    {
-     "q": "structured cabling new york",
-     "impr": 21,
-     "pos": 20.2
-    },
-    {
-     "q": "network installation services upper west side",
-     "impr": 16,
-     "pos": 7.1
-    }
-   ]
-  },
-  {
-   "slug": "security-camera-repair-manhattan",
-   "pos": 16.3,
-   "impr": 271,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "security camera repair",
-     "impr": 68,
-     "pos": 11.3
-    },
-    {
-     "q": "surveillance camera repair cost",
-     "impr": 31,
-     "pos": 12.7
-    },
-    {
-     "q": "surveillance camera repair price",
-     "impr": 27,
-     "pos": 5.6
-    },
-    {
-     "q": "commercial security camera maintenance",
-     "impr": 24,
-     "pos": 26.5
-    },
-    {
-     "q": "security camera repair commercial",
-     "impr": 20,
-     "pos": 22.2
-    }
-   ]
-  },
-  {
-   "slug": "construction-site-security-camera-installation-queens",
-   "pos": 12.8,
-   "impr": 257,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "construction site cctv camera nyc",
-     "impr": 66,
-     "pos": 8.5
-    },
-    {
-     "q": "cctv installer astoria",
-     "impr": 19,
-     "pos": 4.2
-    },
-    {
-     "q": "commercial security camera installation queens ny",
-     "impr": 17,
-     "pos": 14.5
-    },
-    {
-     "q": "commercial security system installation queens ny",
-     "impr": 15,
-     "pos": 17.0
-    },
-    {
-     "q": "business security camera installation queens ny",
-     "impr": 15,
-     "pos": 13.7
-    }
-   ]
-  },
-  {
-   "slug": "construction-site-security-camera-installation-westchester-county",
-   "pos": 17.5,
-   "impr": 217,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "surveillance system in westchester, ny",
-     "impr": 40,
-     "pos": 18.8
-    },
-    {
-     "q": "security camera westchester",
-     "impr": 31,
-     "pos": 6.8
-    },
-    {
-     "q": "video surveillance systems westchester, ny",
-     "impr": 26,
-     "pos": 25.7
-    },
-    {
-     "q": "video surveillance westchester ny",
+     "q": "structured cabling orange county",
      "impr": 18,
-     "pos": 12.2
+     "pos": 32.2
     },
     {
-     "q": "construction site cctv camera nyc",
-     "impr": 17,
-     "pos": 24.4
+     "q": "commercial network setup services orange county",
+     "impr": 13,
+     "pos": 7.5
+    },
+    {
+     "q": "ruckus installer orange county",
+     "impr": 11,
+     "pos": 16.5
     }
    ]
   },
   {
    "slug": "access-control-installation-long-island",
-   "pos": 19.9,
-   "impr": 204,
-   "clicks": 0,
+   "pos": 18.4,
+   "impr": 219,
+   "clicks": 1,
    "queries": [
     {
      "q": "access control long island",
-     "impr": 42,
-     "pos": 16.9
-    },
-    {
-     "q": "access control system installation long island",
-     "impr": 29,
-     "pos": 12.8
-    },
-    {
-     "q": "access control installation long island",
-     "impr": 19,
-     "pos": 12.3
-    },
-    {
-     "q": "access control system long island",
-     "impr": 16,
-     "pos": 15.1
+     "impr": 50,
+     "pos": 17.2
     },
     {
      "q": "access control systems long island",
-     "impr": 15,
-     "pos": 17.5
-    }
-   ]
-  },
-  {
-   "slug": "network-installation-orange-county",
-   "pos": 19.5,
-   "impr": 191,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "palo alto installer orange county",
-     "impr": 47,
-     "pos": 15.4
+     "impr": 25,
+     "pos": 17.7
     },
     {
-     "q": "aruba installer orange county",
-     "impr": 26,
-     "pos": 6.6
+     "q": "access control system installation long island",
+     "impr": 24,
+     "pos": 12.9
     },
     {
-     "q": "commercial network setup services orange county",
+     "q": "access control installation long island",
+     "impr": 17,
+     "pos": 13.4
+    },
+    {
+     "q": "access control installation nassau county",
      "impr": 13,
-     "pos": 8.3
-    },
-    {
-     "q": "structured cabling orange county",
-     "impr": 11,
-     "pos": 36.1
-    },
-    {
-     "q": "fortinet installer orange county",
-     "impr": 10,
-     "pos": 15.6
+     "pos": 13.5
     }
    ]
   },
   {
    "slug": "structured-cabling-installation-bronx",
-   "pos": 12.1,
-   "impr": 182,
+   "pos": 12.9,
+   "impr": 198,
    "clicks": 0,
    "queries": [
     {
      "q": "structured cabling contractor bronx ny",
-     "impr": 24,
-     "pos": 4.8
-    },
-    {
-     "q": "structured cabling nyc",
-     "impr": 19,
-     "pos": 11.9
+     "impr": 33,
+     "pos": 3.9
     },
     {
      "q": "residential cabling solutions new york",
-     "impr": 19,
-     "pos": 14.3
+     "impr": 18,
+     "pos": 13.8
+    },
+    {
+     "q": "network cabling bronx",
+     "impr": 14,
+     "pos": 5.5
+    },
+    {
+     "q": "commercial network cabling new york",
+     "impr": 10,
+     "pos": 40.2
     },
     {
      "q": "structured cabling installation new york city",
-     "impr": 18,
-     "pos": 8.5
-    },
-    {
-     "q": "nyc structured cabling services",
-     "impr": 13,
-     "pos": 18.3
-    }
-   ]
-  },
-  {
-   "slug": "tv-installation-dutchess-county",
-   "pos": 17.8,
-   "impr": 167,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "tv mounting service castleton-on-hudson",
-     "impr": 38,
-     "pos": 13.2
-    },
-    {
-     "q": "tv mounting service wynantskill",
-     "impr": 15,
-     "pos": 13.4
-    },
-    {
-     "q": "tv mounting service vischer ferry",
-     "impr": 12,
-     "pos": 17.1
-    },
-    {
-     "q": "tv mounting service rensselaer county",
-     "impr": 12,
-     "pos": 8.2
-    },
-    {
-     "q": "tv mounting service schoharie county",
      "impr": 9,
-     "pos": 15.7
-    }
-   ]
-  },
-  {
-   "slug": "home-automation-installation-rockland-county",
-   "pos": 11.4,
-   "impr": 159,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "smart home rockland",
-     "impr": 26,
-     "pos": 3.4
-    },
-    {
-     "q": "lutron lighting rockland",
-     "impr": 22,
-     "pos": 4.6
-    },
-    {
-     "q": "home automation rockland",
-     "impr": 21,
-     "pos": 6.9
-    },
-    {
-     "q": "smart lighting rockland",
-     "impr": 20,
-     "pos": 8.3
-    },
-    {
-     "q": "smart shades rockland",
-     "impr": 19,
-     "pos": 6.7
+     "pos": 8.9
     }
    ]
   },
   {
    "slug": "intercom-installation-prospect-lefferts-gardens-brooklyn-ny",
-   "pos": 11.6,
-   "impr": 156,
+   "pos": 11.0,
+   "impr": 193,
    "clicks": 0,
    "queries": [
     {
      "q": "chimney company prospect leffert gardens",
-     "impr": 71,
+     "impr": 81,
+     "pos": 9.1
+    },
+    {
+     "q": "chimney repair prospect leffert gardens",
+     "impr": 42,
      "pos": 9.1
     },
     {
      "q": "chimney services prospect leffert gardens",
-     "impr": 27,
-     "pos": 15.1
-    },
-    {
-     "q": "chimney repair prospect leffert gardens",
-     "impr": 20,
-     "pos": 10.6
+     "impr": 32,
+     "pos": 12.2
     },
     {
      "q": "chimney sweep prospect leffert gardens",
-     "impr": 11,
-     "pos": 14.6
+     "impr": 15,
+     "pos": 14.1
     },
     {
-     "q": "flooring intercom installation",
+     "q": "fireplace cleaning prospect leffert gardens",
+     "impr": 12,
+     "pos": 12.2
+    }
+   ]
+  },
+  {
+   "slug": "home-automation-installation-rockland-county",
+   "pos": 15.1,
+   "impr": 173,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "smart home rockland",
+     "impr": 25,
+     "pos": 3.2
+    },
+    {
+     "q": "home automation rockland",
+     "impr": 24,
+     "pos": 6.3
+    },
+    {
+     "q": "lutron lighting rockland",
+     "impr": 22,
+     "pos": 5.7
+    },
+    {
+     "q": "smart lighting rockland",
+     "impr": 21,
+     "pos": 9.2
+    },
+    {
+     "q": "lutron shades rockland",
+     "impr": 19,
+     "pos": 2.6
+    }
+   ]
+  },
+  {
+   "slug": "tv-installation-dutchess-county",
+   "pos": 18.1,
+   "impr": 161,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "tv mounting service castleton-on-hudson",
+     "impr": 37,
+     "pos": 13.3
+    },
+    {
+     "q": "tv mounting service wynantskill",
+     "impr": 15,
+     "pos": 14.8
+    },
+    {
+     "q": "tv mounting service vischer ferry",
+     "impr": 13,
+     "pos": 16.8
+    },
+    {
+     "q": "tv mounting service rensselaer county",
+     "impr": 13,
+     "pos": 8.5
+    },
+    {
+     "q": "outdoor entertainment areas company in dutchess county, ny",
      "impr": 9,
-     "pos": 7.2
+     "pos": 34.8
+    }
+   ]
+  },
+  {
+   "slug": "intercom-repair-orange",
+   "pos": 15.4,
+   "impr": 158,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "butterflymx repair orange county",
+     "impr": 19,
+     "pos": 3.0
+    },
+    {
+     "q": "aiphone installer orange county",
+     "impr": 19,
+     "pos": 29.8
+    },
+    {
+     "q": "orange county ca intercom repair",
+     "impr": 8,
+     "pos": 6.2
+    },
+    {
+     "q": "intercom installation orange",
+     "impr": 6,
+     "pos": 7.7
+    },
+    {
+     "q": "orange county ca intercom installers",
+     "impr": 5,
+     "pos": 10.2
     }
    ]
   },
   {
    "slug": "tv-installation-rockland-county",
-   "pos": 12.1,
-   "impr": 148,
-   "clicks": 0,
+   "pos": 12.5,
+   "impr": 143,
+   "clicks": 1,
    "queries": [
     {
      "q": "outdoor tv rockland",
-     "impr": 19,
-     "pos": 5.1
-    },
-    {
-     "q": "tv installation rockland",
-     "impr": 16,
-     "pos": 5.5
-    },
-    {
-     "q": "tv mounting rockland",
-     "impr": 15,
-     "pos": 2.9
+     "impr": 22,
+     "pos": 4.6
     },
     {
      "q": "cable companies in rockland county ny",
-     "impr": 15,
-     "pos": 9.9
+     "impr": 14,
+     "pos": 9.7
+    },
+    {
+     "q": "tv installation rockland",
+     "impr": 13,
+     "pos": 6.5
     },
     {
      "q": "tv mounting service coeymans",
      "impr": 11,
      "pos": 9.5
-    }
-   ]
-  },
-  {
-   "slug": "structured-cabling-installation-staten-island",
-   "pos": 16.4,
-   "impr": 144,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "roslyn heights network installer",
-     "impr": 60,
-     "pos": 8.8
     },
     {
-     "q": "structured cabling new york",
-     "impr": 27,
-     "pos": 18.6
-    },
-    {
-     "q": "structured cabling nyc",
+     "q": "tv mounting rockland",
      "impr": 9,
-     "pos": 8.7
-    },
-    {
-     "q": "structured cabling new york ny",
-     "impr": 4,
-     "pos": 21.5
-    },
-    {
-     "q": "structured cabling near me",
-     "impr": 4,
-     "pos": 5.5
+     "pos": 2.6
     }
    ]
   },
   {
-   "slug": "structured-cabling-installation-parkchester-bronx-ny",
-   "pos": 19.6,
-   "impr": 141,
+   "slug": "ring-camera-installation-prices-queens",
+   "pos": 15.6,
+   "impr": 143,
    "clicks": 0,
    "queries": [
     {
-     "q": "structured cabling contractor bronx ny",
-     "impr": 30,
-     "pos": 7.5
+     "q": "ring doorbells in queens",
+     "impr": 120,
+     "pos": 12.4
     },
     {
-     "q": "nyc structured cabling services",
-     "impr": 29,
-     "pos": 23.8
-    },
-    {
-     "q": "structured cabling nyc",
-     "impr": 15,
-     "pos": 8.9
-    },
-    {
-     "q": "structured cabling new york",
-     "impr": 15,
-     "pos": 30.9
-    },
-    {
-     "q": "structured cabling contractors new york",
-     "impr": 10,
-     "pos": 55.1
-    }
-   ]
-  },
-  {
-   "slug": "cctv-installation-westchester-county",
-   "pos": 18.8,
-   "impr": 136,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "cctv westchester",
-     "impr": 106,
-     "pos": 10.7
-    },
-    {
-     "q": "video surveillance systems westchester, ny",
-     "impr": 22,
-     "pos": 52.0
-    },
-    {
-     "q": "business video surveillance westchester county",
+     "q": "ring installation cost",
      "impr": 4,
-     "pos": 8.5
+     "pos": 48.8
     },
     {
-     "q": "security camera system installation croton falls",
-     "impr": 2,
-     "pos": 59.0
+     "q": "ring floodlight camera installation cost",
+     "impr": 3,
+     "pos": 23.7
     },
     {
-     "q": "security camera installation pleasantville",
+     "q": "ring doorbell installation cost",
      "impr": 2,
-     "pos": 65.0
+     "pos": 9.0
+    },
+    {
+     "q": "ring camera installation cost",
+     "impr": 2,
+     "pos": 34.0
     }
    ]
   },
   {
    "slug": "structured-cabling-installation-norwood-bronx-ny",
-   "pos": 17.2,
-   "impr": 135,
+   "pos": 18.1,
+   "impr": 142,
    "clicks": 0,
    "queries": [
     {
@@ -1174,8 +1240,8 @@
     },
     {
      "q": "nyc structured cabling services",
-     "impr": 14,
-     "pos": 39.7
+     "impr": 15,
+     "pos": 42.2
     },
     {
      "q": "nyc approved cabling",
@@ -1190,42 +1256,108 @@
    ]
   },
   {
-   "slug": "ring-camera-installation-prices-queens",
-   "pos": 12.6,
+   "slug": "fire-alarm-installation-wingate-brooklyn-ny",
+   "pos": 14.8,
+   "impr": 136,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "fire alarm installation sunken meadow",
+     "impr": 59,
+     "pos": 3.4
+    },
+    {
+     "q": "fire alarm installation wincoma",
+     "impr": 38,
+     "pos": 5.2
+    },
+    {
+     "q": "fire alarm installation hither plains",
+     "impr": 15,
+     "pos": 6.5
+    },
+    {
+     "q": "windowless basement fire alarm systems",
+     "impr": 3,
+     "pos": 41.3
+    },
+    {
+     "q": "fire detector installation mount sinai",
+     "impr": 3,
+     "pos": 82.0
+    }
+   ]
+  },
+  {
+   "slug": "security-camera-installation-mill-basin-brooklyn-ny",
+   "pos": 12.0,
+   "impr": 130,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "surveillance camera installs hamilton mill",
+     "impr": 43,
+     "pos": 10.7
+    },
+    {
+     "q": "security camera setup hamilton mill",
+     "impr": 43,
+     "pos": 12.2
+    },
+    {
+     "q": "cctv installation mill basin",
+     "impr": 39,
+     "pos": 8.6
+    },
+    {
+     "q": "security camera installation brooklyn",
+     "impr": 2,
+     "pos": 57.5
+    },
+    {
+     "q": "cctv installation marine park",
+     "impr": 2,
+     "pos": 32.0
+    }
+   ]
+  },
+  {
+   "slug": "structured-cabling-installation-staten-island",
+   "pos": 17.3,
    "impr": 129,
    "clicks": 0,
    "queries": [
     {
-     "q": "ring doorbells in queens",
-     "impr": 114,
-     "pos": 11.3
+     "q": "roslyn heights network installer",
+     "impr": 60,
+     "pos": 8.8
     },
     {
-     "q": "ring floodlight camera installation cost",
-     "impr": 2,
-     "pos": 9.5
+     "q": "structured cabling new york",
+     "impr": 25,
+     "pos": 19.3
     },
     {
-     "q": "ring doorbell installation cost",
-     "impr": 2,
-     "pos": 9.0
+     "q": "network cabling installation south shore",
+     "impr": 5,
+     "pos": 9.8
     },
     {
-     "q": "how much does it cost to have a ring camera",
-     "impr": 2,
-     "pos": 29.5
+     "q": "structured cable installation delco",
+     "impr": 4,
+     "pos": 28.8
     },
     {
-     "q": "how much does a ring camera cost",
-     "impr": 2,
-     "pos": 72.0
+     "q": "residential cabling solutions new york",
+     "impr": 4,
+     "pos": 23.0
     }
    ]
   },
   {
    "slug": "resources/home-alarm-systems-how-they-work-types-and-what-they-cost-to-run",
-   "pos": 17.8,
-   "impr": 125,
+   "pos": 17.7,
+   "impr": 126,
    "clicks": 0,
    "queries": [
     {
@@ -1256,58 +1388,58 @@
    ]
   },
   {
-   "slug": "security-camera-installation-mill-basin-brooklyn-ny",
-   "pos": 10.8,
-   "impr": 116,
+   "slug": "ring-camera-installation-prices-brooklyn",
+   "pos": 15.9,
+   "impr": 117,
    "clicks": 0,
    "queries": [
     {
-     "q": "surveillance camera installs hamilton mill",
-     "impr": 43,
-     "pos": 10.7
+     "q": "ring doorbells brooklyn",
+     "impr": 98,
+     "pos": 12.3
     },
     {
-     "q": "cctv installation mill basin",
-     "impr": 36,
-     "pos": 6.6
+     "q": "ring installation cost",
+     "impr": 3,
+     "pos": 60.7
     },
     {
-     "q": "security camera setup hamilton mill",
-     "impr": 26,
-     "pos": 10.5
-    },
-    {
-     "q": "security camera installation brooklyn",
-     "impr": 5,
-     "pos": 25.8
-    },
-    {
-     "q": "home security system installation brooklyn ny",
+     "q": "ring floodlight camera installation cost",
      "impr": 2,
-     "pos": 6.0
+     "pos": 31.0
+    },
+    {
+     "q": "how much is the ring camera",
+     "impr": 2,
+     "pos": 54.0
+    },
+    {
+     "q": "who installs ring doorbells near me cost",
+     "impr": 1,
+     "pos": 2.0
     }
    ]
   },
   {
    "slug": "structured-cabling-installation-putnam-county",
-   "pos": 15.2,
-   "impr": 102,
+   "pos": 15.0,
+   "impr": 107,
    "clicks": 0,
    "queries": [
     {
      "q": "putnam county structured wiring",
-     "impr": 28,
-     "pos": 7.2
+     "impr": 33,
+     "pos": 7.1
     },
     {
      "q": "putnam county structured cabling",
      "impr": 20,
-     "pos": 18.1
+     "pos": 19.1
     },
     {
      "q": "putnam county voip",
-     "impr": 18,
-     "pos": 10.2
+     "impr": 19,
+     "pos": 10.8
     },
     {
      "q": "rockland county structured cabling",
@@ -1322,81 +1454,124 @@
    ]
   },
   {
-   "slug": "door-buzzer-installation-nyc",
-   "pos": 13.4,
-   "impr": 101,
+   "slug": "fire-alarm-installation-windsor-terrace-brooklyn-ny",
+   "pos": 14.3,
+   "impr": 99,
    "clicks": 0,
    "queries": [
     {
-     "q": "buzzer systems nyc",
-     "impr": 57,
-     "pos": 14.2
+     "q": "fire alarm installation the terrace",
+     "impr": 54,
+     "pos": 6.3
     },
     {
-     "q": "nyc door buzzer",
-     "impr": 36,
-     "pos": 13.6
+     "q": "fire extinguisher service windsor terrace",
+     "impr": 13,
+     "pos": 3.8
     },
     {
-     "q": "doorbell buzzer installation nyc",
-     "impr": 8,
-     "pos": 7.5
+     "q": "fire alarm inspection the terrace",
+     "impr": 6,
+     "pos": 3.7
+    },
+    {
+     "q": "windsor terrace hvac",
+     "impr": 5,
+     "pos": 26.4
+    },
+    {
+     "q": "fire alarm installation new york",
+     "impr": 5,
+     "pos": 78.6
     }
    ]
   },
   {
-   "slug": "ring-camera-installation-prices-brooklyn",
-   "pos": 12.2,
-   "impr": 101,
+   "slug": "security-camera-repair-staten-island",
+   "pos": 17.8,
+   "impr": 98,
+   "clicks": 1,
+   "queries": [
+    {
+     "q": "security camera repair staten island ny",
+     "impr": 39,
+     "pos": 4.4
+    },
+    {
+     "q": "business security cameras south shore",
+     "impr": 20,
+     "pos": 16.2
+    },
+    {
+     "q": "security camera repair near me",
+     "impr": 8,
+     "pos": 23.1
+    },
+    {
+     "q": "surveillance repair near me",
+     "impr": 7,
+     "pos": 32.6
+    },
+    {
+     "q": "cctv repairs near me",
+     "impr": 6,
+     "pos": 19.3
+    }
+   ]
+  },
+  {
+   "slug": "access-control-installation-staten-island",
+   "pos": 18.4,
+   "impr": 98,
    "clicks": 0,
    "queries": [
     {
-     "q": "ring doorbells brooklyn",
-     "impr": 89,
-     "pos": 9.7
+     "q": "commercial access control systems staten island",
+     "impr": 11,
+     "pos": 8.2
     },
     {
-     "q": "how much is the ring camera",
-     "impr": 2,
-     "pos": 54.0
+     "q": "arm barrier operator staten island",
+     "impr": 11,
+     "pos": 13.6
     },
     {
-     "q": "who installs ring doorbells near me cost",
-     "impr": 1,
-     "pos": 2.0
+     "q": "access control installation staten island",
+     "impr": 9,
+     "pos": 3.0
     },
     {
-     "q": "ring installation near me",
-     "impr": 1,
-     "pos": 11.0
+     "q": "electric gate operators staten island",
+     "impr": 6,
+     "pos": 10.8
     },
     {
-     "q": "ring floodlight camera installation cost",
-     "impr": 1,
-     "pos": 2.0
+     "q": "access control panel installation 30721",
+     "impr": 6,
+     "pos": 30.7
     }
    ]
   },
   {
    "slug": "alarm-installation-bronx",
-   "pos": 20.4,
-   "impr": 98,
+   "pos": 16.7,
+   "impr": 96,
    "clicks": 0,
    "queries": [
     {
      "q": "alarm systems bronx",
-     "impr": 41,
-     "pos": 22.0
+     "impr": 36,
+     "pos": 14.0
     },
     {
      "q": "burglar alarm systems the bronx",
-     "impr": 15,
+     "impr": 18,
      "pos": 8.3
     },
     {
      "q": "home security system installation bronx ny",
-     "impr": 10,
-     "pos": 22.5
+     "impr": 9,
+     "pos": 20.3
     },
     {
      "q": "electronic security systems the bronx",
@@ -1406,7 +1581,30 @@
     {
      "q": "commercial security systems bruckner",
      "impr": 4,
-     "pos": 11.8
+     "pos": 7.8
+    }
+   ]
+  },
+  {
+   "slug": "door-buzzer-installation-nyc",
+   "pos": 13.0,
+   "impr": 96,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "buzzer systems nyc",
+     "impr": 58,
+     "pos": 14.0
+    },
+    {
+     "q": "nyc door buzzer",
+     "impr": 29,
+     "pos": 13.3
+    },
+    {
+     "q": "doorbell buzzer installation nyc",
+     "impr": 9,
+     "pos": 5.8
     }
    ]
   },
@@ -1444,42 +1642,174 @@
    ]
   },
   {
-   "slug": "security-camera-repair-staten-island",
-   "pos": 16.9,
-   "impr": 91,
-   "clicks": 1,
+   "slug": "structured-cabling-installation-co-op-city-bronx-ny",
+   "pos": 13.5,
+   "impr": 96,
+   "clicks": 0,
    "queries": [
     {
-     "q": "security camera repair staten island ny",
-     "impr": 37,
+     "q": "what are the best structured cabling solutions for mixed-use buildings with residential and commercial tenants?",
+     "impr": 33,
+     "pos": 5.0
+    },
+    {
+     "q": "structured cabling contractor bronx ny",
+     "impr": 30,
      "pos": 4.4
     },
     {
-     "q": "business security cameras south shore",
-     "impr": 13,
-     "pos": 14.5
+     "q": "what are the best structured cabling solutions for high-speed internet in multi-tenant buildings?",
+     "impr": 9,
+     "pos": 4.1
     },
     {
-     "q": "security camera repair near me",
-     "impr": 8,
-     "pos": 22.8
-    },
-    {
-     "q": "surveillance repair near me",
-     "impr": 7,
-     "pos": 29.6
-    },
-    {
-     "q": "cctv repairs near me",
+     "q": "structured cabling contractor westchester county ny",
      "impr": 6,
-     "pos": 19.3
+     "pos": 11.2
+    },
+    {
+     "q": "structured cabling contractor near me",
+     "impr": 5,
+     "pos": 10.2
+    }
+   ]
+  },
+  {
+   "slug": "blink-camera-repair-nyc",
+   "pos": 17.6,
+   "impr": 93,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "blink camera \"call now\" \"support\"",
+     "impr": 16,
+     "pos": 11.4
+    },
+    {
+     "q": "blink camera \"call now\"",
+     "impr": 13,
+     "pos": 11.6
+    },
+    {
+     "q": "blink (\"remote access\" or \"remote desktop\") (\"technician\" or \"representative\")",
+     "impr": 13,
+     "pos": 23.8
+    },
+    {
+     "q": "\"blink camera\" (\"not connecting to wifi\" or \"not working\" or \"offline\") (\"customer service number\" or \"toll free\" or \"call now\") -site:blinkforhome.com -site:support.blinkforhome.com -site:reddit.com",
+     "impr": 10,
+     "pos": 5.1
+    },
+    {
+     "q": "blink camera \"troubleshooting\" \"phone\"",
+     "impr": 9,
+     "pos": 26.6
+    }
+   ]
+  },
+  {
+   "slug": "security-camera-installation-staten-island-ny",
+   "pos": 12.5,
+   "impr": 91,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "security camera installation staten island ny",
+     "impr": 48,
+     "pos": 9.5
+    },
+    {
+     "q": "security camera installation staten island",
+     "impr": 10,
+     "pos": 12.0
+    },
+    {
+     "q": "cctv installation near me",
+     "impr": 8,
+     "pos": 5.1
+    },
+    {
+     "q": "security camera installation near me",
+     "impr": 6,
+     "pos": 5.7
+    },
+    {
+     "q": "security cameras near me",
+     "impr": 2,
+     "pos": 13.5
+    }
+   ]
+  },
+  {
+   "slug": "super-live-plus-app-support-repair-rockland-county",
+   "pos": 11.9,
+   "impr": 86,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "superlive plus app not showing cameras",
+     "impr": 18,
+     "pos": 8.6
+    },
+    {
+     "q": "superlive plus customer service telephone number",
+     "impr": 10,
+     "pos": 6.7
+    },
+    {
+     "q": "superlive plus customer service",
+     "impr": 5,
+     "pos": 2.8
+    },
+    {
+     "q": "supercam plus device offline",
+     "impr": 5,
+     "pos": 9.0
+    },
+    {
+     "q": "superlive plus device offline",
+     "impr": 4,
+     "pos": 10.2
+    }
+   ]
+  },
+  {
+   "slug": "door-buzzer-installation-brooklyn-ny",
+   "pos": 18.6,
+   "impr": 85,
+   "clicks": 0,
+   "queries": [
+    {
+     "q": "buzzer systems nyc",
+     "impr": 49,
+     "pos": 4.4
+    },
+    {
+     "q": "apartment intercom nyc",
+     "impr": 15,
+     "pos": 70.3
+    },
+    {
+     "q": "nyc door buzzer",
+     "impr": 6,
+     "pos": 14.2
+    },
+    {
+     "q": "buzzer building",
+     "impr": 2,
+     "pos": 9.5
+    },
+    {
+     "q": "apartment intercom buzzer",
+     "impr": 2,
+     "pos": 31.0
     }
    ]
   },
   {
    "slug": "access-control-installation-fulton-ferry-brooklyn-ny",
-   "pos": 11.6,
-   "impr": 86,
+   "pos": 11.8,
+   "impr": 84,
    "clicks": 0,
    "queries": [
     {
@@ -1489,8 +1819,8 @@
     },
     {
      "q": "ferries access control",
-     "impr": 27,
-     "pos": 11.9
+     "impr": 25,
+     "pos": 12.7
     },
     {
      "q": "ferry access solutions",
@@ -1510,434 +1840,129 @@
    ]
   },
   {
-   "slug": "door-buzzer-installation-brooklyn-ny",
-   "pos": 13.6,
-   "impr": 83,
+   "slug": "av-sound-installation-dutchess-county",
+   "pos": 12.1,
+   "impr": 81,
    "clicks": 0,
    "queries": [
     {
-     "q": "buzzer systems nyc",
-     "impr": 51,
-     "pos": 3.7
+     "q": "home theater installation millbrook ny",
+     "impr": 25,
+     "pos": 6.2
     },
     {
-     "q": "nyc door buzzer",
-     "impr": 10,
-     "pos": 10.0
+     "q": "home theater installation garrison ny",
+     "impr": 21,
+     "pos": 8.0
     },
     {
-     "q": "apartment intercom nyc",
-     "impr": 8,
-     "pos": 67.5
-    },
-    {
-     "q": "doorbell buzzer installation nyc",
-     "impr": 3,
-     "pos": 13.3
-    },
-    {
-     "q": "apartment intercom buzzer",
-     "impr": 2,
-     "pos": 31.0
-    }
-   ]
-  },
-  {
-   "slug": "doorbell-camera-installation-brooklyn",
-   "pos": 19.2,
-   "impr": 80,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "ring doorbells brooklyn",
-     "impr": 18,
-     "pos": 18.6
-    },
-    {
-     "q": "video doorbell installation new york",
-     "impr": 17,
+     "q": "home theater installation rhinebeck ny",
+     "impr": 16,
      "pos": 6.9
     },
     {
-     "q": "smart doorbell installation manhattan",
-     "impr": 17,
-     "pos": 37.4
+     "q": "home theater installation western springs",
+     "impr": 3,
+     "pos": 72.0
     },
     {
-     "q": "doorbell camera brooklyn park",
-     "impr": 12,
-     "pos": 12.5
-    },
-    {
-     "q": "video doorbell installation near me",
-     "impr": 4,
-     "pos": 6.8
-    }
-   ]
-  },
-  {
-   "slug": "security-camera-installation-staten-island-ny",
-   "pos": 13.1,
-   "impr": 78,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "security camera installation staten island ny",
-     "impr": 41,
-     "pos": 9.4
-    },
-    {
-     "q": "security camera installation staten island",
-     "impr": 10,
-     "pos": 11.7
-    },
-    {
-     "q": "cctv installation near me",
-     "impr": 7,
-     "pos": 5.0
-    },
-    {
-     "q": "security camera installation near me",
-     "impr": 5,
-     "pos": 3.8
-    },
-    {
-     "q": "camera installation near me",
-     "impr": 4,
-     "pos": 5.0
-    }
-   ]
-  },
-  {
-   "slug": "fire-alarm-installation-windsor-terrace-brooklyn-ny",
-   "pos": 16.7,
-   "impr": 75,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "fire alarm installation the terrace",
-     "impr": 36,
-     "pos": 7.8
-    },
-    {
-     "q": "fire extinguisher service windsor terrace",
-     "impr": 11,
-     "pos": 3.7
-    },
-    {
-     "q": "windsor terrace hvac",
-     "impr": 5,
-     "pos": 26.4
-    },
-    {
-     "q": "fire alarm installation new york",
-     "impr": 4,
-     "pos": 78.5
-    },
-    {
-     "q": "fire alarm inspection the terrace",
-     "impr": 4,
-     "pos": 3.5
+     "q": "saratoga home av installation",
+     "impr": 2,
+     "pos": 47.5
     }
    ]
   },
   {
    "slug": "commercial-security-camera-installation-long-island",
-   "pos": 12.0,
-   "impr": 73,
+   "pos": 11.1,
+   "impr": 80,
    "clicks": 0,
    "queries": [
     {
      "q": "commercial security cameras long island",
-     "impr": 38,
-     "pos": 11.1
+     "impr": 42,
+     "pos": 9.7
     },
     {
      "q": "long island business security cameras",
      "impr": 20,
-     "pos": 12.6
+     "pos": 11.8
     },
     {
      "q": "commercial security camera installation long island",
-     "impr": 10,
-     "pos": 10.5
+     "impr": 13,
+     "pos": 10.8
     },
     {
      "q": "business security cameras long island",
      "impr": 5,
-     "pos": 19.0
+     "pos": 20.6
     }
    ]
   },
   {
-   "slug": "super-live-plus-app-support-repair-rockland-county",
-   "pos": 12.2,
-   "impr": 73,
+   "slug": "google-nest-camera-installation-prices-nyc",
+   "pos": 13.2,
+   "impr": 77,
    "clicks": 0,
    "queries": [
     {
-     "q": "superlive plus customer service telephone number",
-     "impr": 11,
-     "pos": 6.7
+     "q": "nest doorbells in queens",
+     "impr": 61,
+     "pos": 12.7
     },
     {
-     "q": "superlive plus app not showing cameras",
-     "impr": 8,
-     "pos": 10.1
+     "q": "nest camera cost",
+     "impr": 3,
+     "pos": 7.3
     },
     {
-     "q": "superlive plus customer service",
-     "impr": 6,
-     "pos": 3.8
-    },
-    {
-     "q": "superlive plus",
-     "impr": 4,
-     "pos": 45.2
-    },
-    {
-     "q": "superlive customer service phone number 24 7",
-     "impr": 4,
-     "pos": 6.2
-    }
-   ]
-  },
-  {
-   "slug": "structured-cabling-installation-ulster-county",
-   "pos": 13.3,
-   "impr": 65,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "ulster county structured wiring",
-     "impr": 38,
-     "pos": 10.0
-    },
-    {
-     "q": "ulster county voip",
-     "impr": 11,
-     "pos": 10.4
-    },
-    {
-     "q": "roslyn heights network installer",
-     "impr": 7,
-     "pos": 36.0
-    },
-    {
-     "q": "data contractors near me",
+     "q": "nest subscription cost",
      "impr": 2,
-     "pos": 4.0
+     "pos": 8.5
     },
     {
-     "q": "ulster county managed it",
+     "q": "cost of nest camera",
+     "impr": 2,
+     "pos": 11.5
+    },
+    {
+     "q": "nest doorbell installation cost",
      "impr": 1,
-     "pos": 19.0
-    }
-   ]
-  },
-  {
-   "slug": "camera-calculator",
-   "pos": 18.2,
-   "impr": 62,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "security camera system cost calculator",
-     "impr": 28,
-     "pos": 16.8
-    },
-    {
-     "q": "enterprise camera system roi calculator",
-     "impr": 16,
-     "pos": 26.4
-    },
-    {
-     "q": "how many security cameras do i need",
-     "impr": 13,
-     "pos": 13.9
-    },
-    {
-     "q": "security camera system quote",
-     "impr": 2,
-     "pos": 13.0
-    },
-    {
-     "q": "search for professional tools that help security designers map out camera placement and calculate total installation costs.",
-     "impr": 1,
-     "pos": 5.0
-    }
-   ]
-  },
-  {
-   "slug": "low-voltage-installation-westchester-county",
-   "pos": 12.8,
-   "impr": 61,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "low voltage wiring westchester county ny",
-     "impr": 48,
-     "pos": 14.1
-    },
-    {
-     "q": "low voltage contractor westchester county ny",
-     "impr": 13,
-     "pos": 8.0
-    }
-   ]
-  },
-  {
-   "slug": "alarm-installation-bruckner-bronx-ny",
-   "pos": 11.6,
-   "impr": 60,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "intercom systems bruckner",
-     "impr": 32,
-     "pos": 10.0
-    },
-    {
-     "q": "commercial security systems bruckner",
-     "impr": 14,
-     "pos": 3.5
-    },
-    {
-     "q": "fire suppression system soundview bruckner",
-     "impr": 8,
-     "pos": 29.1
-    },
-    {
-     "q": "web designer soundview bruckner",
-     "impr": 3,
-     "pos": 29.3
-    },
-    {
-     "q": "access control installation bruckner",
-     "impr": 3,
-     "pos": 2.3
-    }
-   ]
-  },
-  {
-   "slug": "intercom-repair-orange",
-   "pos": 18.1,
-   "impr": 59,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "butterflymx repair orange county",
-     "impr": 12,
-     "pos": 3.0
-    },
-    {
-     "q": "aiphone installer orange county",
-     "impr": 12,
-     "pos": 45.7
-    },
-    {
-     "q": "intercom repair orange county ca",
-     "impr": 3,
-     "pos": 3.7
-    },
-    {
-     "q": "orange county ca intercom repair",
-     "impr": 2,
-     "pos": 4.5
-    },
-    {
-     "q": "mission viejo ca intercom repair",
-     "impr": 2,
-     "pos": 19.5
-    }
-   ]
-  },
-  {
-   "slug": "structured-cabling-installation-co-op-city-bronx-ny",
-   "pos": 12.6,
-   "impr": 55,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "structured cabling contractor bronx ny",
-     "impr": 24,
-     "pos": 5.1
-    },
-    {
-     "q": "what are the best structured cabling solutions for mixed-use buildings with residential and commercial tenants?",
-     "impr": 18,
-     "pos": 5.3
-    },
-    {
-     "q": "structured cabling contractor westchester county ny",
-     "impr": 4,
-     "pos": 10.5
-    },
-    {
-     "q": "what are the best structured cabling solutions for high-speed internet in multi-tenant buildings?",
-     "impr": 3,
-     "pos": 1.0
-    },
-    {
-     "q": "nyc structured cabling services",
-     "impr": 3,
-     "pos": 84.3
+     "pos": 7.0
     }
    ]
   },
   {
    "slug": "commercial-security-systems-nyc",
-   "pos": 18.9,
-   "impr": 52,
+   "pos": 15.7,
+   "impr": 75,
    "clicks": 0,
    "queries": [
     {
      "q": "commercial security systems nyc",
-     "impr": 18,
-     "pos": 13.2
+     "impr": 41,
+     "pos": 12.1
+    },
+    {
+     "q": "which commercial security integrators support corporate offices in new york",
+     "impr": 9,
+     "pos": 6.4
     },
     {
      "q": "commercial security integrators nyc",
-     "impr": 10,
-     "pos": 14.7
+     "impr": 9,
+     "pos": 13.0
     },
     {
      "q": "commercial security system nyc",
-     "impr": 9,
-     "pos": 11.9
+     "impr": 8,
+     "pos": 9.8
     },
     {
      "q": "commercial ip security systems new york",
      "impr": 7,
      "pos": 53.0
-    },
-    {
-     "q": "which commercial security integrators support corporate offices in new york",
-     "impr": 6,
-     "pos": 6.5
-    }
-   ]
-  },
-  {
-   "slug": "door-buzzer-repair-beverley-square-brooklyn-ny",
-   "pos": 11.6,
-   "impr": 48,
-   "clicks": 0,
-   "queries": [
-    {
-     "q": "beverly square east hvac",
-     "impr": 40,
-     "pos": 11.8
-    },
-    {
-     "q": "beverly square west hvac",
-     "impr": 7,
-     "pos": 5.0
-    },
-    {
-     "q": "sensor house beverley",
-     "impr": 1,
-     "pos": 49.0
     }
    ]
   }
