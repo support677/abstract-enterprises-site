@@ -1062,17 +1062,19 @@
   "brand": "akuvox",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-31"
+  "status": "built",
+  "added": "2026-12-31",
+  "built": "2026-12-31"
  },
  {
   "slug": "how-to-fix-a-temporary-code-that-stops-working-after-being-disabled-on-an-akuvox",
-  "title": "How to fix a temporary code that stops working after being disabled on an Akuvox intercom",
+  "title": "How to Fix a Temporary Code That Stops Working After Being Disabled on an Akuvox Intercom",
   "brand": "akuvox",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2026-12-31"
+  "status": "built",
+  "added": "2026-12-31",
+  "built": "2026-12-31"
  },
  {
   "slug": "how-to-display-osd-time-and-name-on-cameras",
