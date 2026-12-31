@@ -221,8 +221,10 @@
   "img": "camera|dome|bullet|turret|cctv",
   "area": "NYC",
   "year": 2027,
-  "status": "todo",
-  "added": "2026-12-15"
+  "status": "video-todo",
+  "added": "2026-12-15",
+  "scripted": "2026-12-31",
+  "title": "Best Commercial CCTV Systems for NYC Businesses (2027)"
  },
  {
   "topic": "Best Commercial CCTV Systems for Long Island Businesses (2027)",
