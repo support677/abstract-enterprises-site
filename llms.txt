@@ -205,4 +205,9 @@ Local best-of lists with video walkthroughs, every fact sourced.
 ## Answers
 Direct answers to long questions people search.
 - [How does carbon monoxide detector monitoring work with a home alarm system?](https://www.abstractenterprisessecuritysystems.com/answers/how-does-carbon-monoxide-detector-monitoring-work-with-a-home-alarm-system/): A home alarm system can report a carbon monoxide alarm to a monitoring center only when the CO device, alarm panel, wiring or wireless link, and monitoring service are designed and configured to work
-- [Why is my intercom audio not working?](https://www.abstractenterprisessecuritysystems.com/answers/why-is-my-intercom-audio-not-working/): Intercom audio usually fails because of a local handset or device, a shared system fault, or—on newer systems—a power, network, app, or permission issue. The quickest way to narrow it down is to note 
+- [Why is my intercom audio not working?](https://www.abstractenterprisessecuritysystems.com/answers/why-is-my-intercom-audio-not-working/): Intercom audio usually fails because of a local handset or device, a shared system fault, or—on newer systems—a power, network, app, or permission issue. The quickest way to narrow it down is to note
+
+## How-to guides
+Step-by-step guides written from real customer questions.
+- [How to view Dahua cameras without using DMSS](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-view-dahua-cameras-without-using-dmss/): You can view Dahua cameras without DMSS by opening the camera's web interface in a browser and selecting Live, or by using Dahua's SmartPSS Lite desktop client for live view and playback. The exact st
+- [How to fix an Akuvox key fob that won't open any doors](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-fix-an-akuvox-key-fob-that-won-t-open-any-doors/): To fix an Akuvox key fob that won't open any doors, first enroll it in the SmartPlus app under Me > Authorization > RF Card. If it still fails, ask your property manager to verify the card is assigned
