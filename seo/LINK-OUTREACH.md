@@ -245,3 +245,21 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - First email (tip only, no link ask): Hi - quick heads-up: your page links to thisoldhouse.com's page on smart homes smart thermostats (https://www.thisoldhouse.com/smart-homes/22170012/best-smart-thermostats), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
 - Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/smart-homes-smart-thermostats/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
+## Does Renters Insurance Cover Theft? New York Guide (2026)
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/does-renters-insurance-cover-theft/
+- Replaces dead page: https://www.familyhandyman.com/article/does-renters-insurance-cover-theft/
+- Sites to write (3): https://pg-contentful-preview.netlify.app/about/press/, https://www.policygenius.com/about/press/, https://pengtaoblog.com/about/press/index.html
+- Status: waiting on Anwar OK
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to familyhandyman.com's page on does renters insurance cover theft (https://www.familyhandyman.com/article/does-renters-insurance-cover-theft/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/does-renters-insurance-cover-theft/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
+
+## FCC Foreign-Made Router Ban 2026: What Home Users Must Know
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/home-internet-fcc-bans-foreign-made-routers-as-national-security-risk/
+- Replaces dead page: https://www.cnet.com/home/internet/fcc-bans-foreign-made-routers-as-national-security-risk/
+- Sites to write (3): https://www.spreaker.com/episode/stop-ai-training-on-your-data-samsung-gets-airdrop-live-captions-for-your-phone-episode-167-march-28-2026--70962954, https://pocketcasts.com/podcast/rich-on-tech/46731120-1392-0134-a447-13e6b3913b15/stop-ai-training-on-your-data-samsung-gets-airdrop-live-captions-for-your-phone-episode-167-march-28-2026/f67b91d3-c32a-4634-b654-dd48493add8b, https://www.spiceworks.com/it-networking/fcc-bans-all-new-foreign-made-wireless-routers-over-security-fears/
+- Status: waiting on Anwar OK
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to cnet.com's page on home internet fcc bans foreign made routers as national security risk (https://www.cnet.com/home/internet/fcc-bans-foreign-made-routers-as-national-security-risk/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/home-internet-fcc-bans-foreign-made-routers-as-national-security-risk/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
+

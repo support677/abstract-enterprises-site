@@ -1353,10 +1353,12 @@
    "https://www.policygenius.com/about/press/",
    "https://pengtaoblog.com/about/press/index.html"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-30",
   "v": 4,
-  "tries": 0
+  "tries": 0,
+  "built": "2026-12-30",
+  "title": "Does Renters Insurance Cover Theft? New York Guide (2026)"
  },
  {
   "topic": "Home internet fcc bans foreign made routers as national security risk",
@@ -1369,9 +1371,11 @@
    "https://pocketcasts.com/podcast/rich-on-tech/46731120-1392-0134-a447-13e6b3913b15/stop-ai-training-on-your-data-samsung-gets-airdrop-live-captions-for-your-phone-episode-167-march-28-2026/f67b91d3-c32a-4634-b654-dd48493add8b",
    "https://www.spiceworks.com/it-networking/fcc-bans-all-new-foreign-made-wireless-routers-over-security-fears/"
   ],
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-30",
   "v": 4,
-  "tries": 0
+  "tries": 0,
+  "built": "2026-12-30",
+  "title": "FCC Foreign-Made Router Ban 2026: What Home Users Must Know"
  }
 ]
