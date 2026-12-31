@@ -4479,3 +4479,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-31 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-gravesend-brooklyn-ny | QUEUED
 2026-12-31 | https://www.abstractenterprisessecuritysystems.com/intercom-repair-bay-ridge-brooklyn-ny | QUEUED
 2026-12-31 | https://www.abstractenterprisessecuritysystems.com/intercom-installation-mott-haven-bronx-ny | QUEUED
+2026-12-31 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-greenwood-heights-brooklyn-ny | QUEUED
