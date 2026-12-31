@@ -106,10 +106,46 @@
   "img": "access|reader|keypad|lock",
   "area": "NYC",
   "year": 2027,
-  "status": "video-todo",
+  "status": "built",
   "added": "2026-12-15",
   "scripted": "2026-12-21",
-  "title": "Best Mag Lock and Buzzer Setups for NYC Bodegas and Stores (2027)"
+  "title": "Best Mag Lock and Buzzer Setups for NYC Bodegas and Stores (2027)",
+  "chapters": [
+   [
+    "00:00",
+    "Intro"
+   ],
+   [
+    "00:35",
+    "Audio intercom buzzer with remote release"
+   ],
+   [
+    "01:25",
+    "Video intercom buzzer"
+   ],
+   [
+    "02:13",
+    "Maglock with a switch-in-hardware release"
+   ],
+   [
+    "02:56",
+    "Sensor-released locked egress door"
+   ],
+   [
+    "03:43",
+    "Keypad or card access control with the buzzer"
+   ],
+   [
+    "04:29",
+    "Electric strike or electrified latch"
+   ],
+   [
+    "05:12",
+    "How to choose + get it installed"
+   ]
+  ],
+  "built": "2026-12-31",
+  "with_video": false
  },
  {
   "topic": "Best Mag Lock and Buzzer Setups for Long Island Stores and Offices (2027)",
@@ -172,9 +208,10 @@
   "img": "keypad|panel|sensor",
   "area": "Hudson Valley",
   "year": 2027,
-  "status": "todo",
+  "status": "skip",
   "added": "2026-12-15",
-  "tries": 1
+  "tries": 2,
+  "reason": "video script too short (626 words); verify fail: The research doesn't say DIY suits a small home or apartment. It also doesn't say false-alarm fees a"
  },
  {
   "topic": "Best Commercial CCTV Systems for NYC Businesses (2027)",
