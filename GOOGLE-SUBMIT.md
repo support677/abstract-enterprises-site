@@ -218,6 +218,8 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-12-30 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 1 indexed (alarm-installation-dumbo-brooklyn-ny; URL is on Google), 0 failed, 2554 queued. Requested alarm-installation columbia-street-waterfront/ditmas-park/east-flatbush/east-new-york/east-williamsburg/flatlands/greenpoint/midwood/mill-basin/new-utrecht/prospect-lefferts-gardens (columbia-street-waterfront and new-utrecht Discovered - currently not indexed, the rest Crawled - currently not indexed). All 11 confirmed "Indexing requested". A first try at about 14:53 UTC returned "Quota Exceeded" (rolling 24-hour window); requests went through from about 15:03 UTC. "Quota Exceeded" on the 12th request (alarm-installation-sheepshead-bay-brooklyn-ny, Crawled - currently not indexed), which stays QUEUED; next run starts there.
 2026-12-30 evening (scheduled, 01:51-01:53 UTC Dec 31, Claude in Chrome, account /u/1): 0 requested, 0 indexed, 0 failed, 2554 queued. Sitemap resubmitted via API (lastSubmitted 2026-12-31T01:51:36Z, 3672 submitted, 14 indexed, 0 errors, 0 warnings). IndexNow POST of all 1805 unique QUEUED URLs in 4 batches of up to 500: all 200. Inspected alarm-installation-sheepshead-bay-brooklyn-ny (URL is not on Google; Crawled - currently not indexed); Request indexing returned "Quota Exceeded" on the first try, because the 11 requests this morning used the daily allowance. Queue unchanged; next run starts at alarm-installation-sheepshead-bay-brooklyn-ny.
 
+2026-12-31 morning (scheduled, Claude in Chrome on Anwar's computer, account /u/1): 11 requested, 5 indexed (alarm-installation south-williamsburg, "URL is on Google, but has issues"; fire-alarm-installation bedford-stuyvesant/boerum-hill/borough-park/brighton-beach, URL is on Google), 0 failed, 2524 queued. Requested alarm-installation sheepshead-bay/stuyvesant-heights/windsor-terrace and fire-alarm-installation bath-beach/bay-ridge/bensonhurst/bergen-beach/beverley-square/brooklyn-chinatown/brooklyn-heights/brooklyn-navy-yard (bergen-beach, brooklyn-chinatown and brooklyn-heights Discovered - currently not indexed, the rest Crawled - currently not indexed). All 11 confirmed "Indexing requested". A first try at about 14:53 UTC returned "Quota Exceeded" (rolling 24-hour window); requests went through from about 15:03 UTC. "Quota Exceeded" on the 12th request (fire-alarm-installation-brownsville-brooklyn-ny, Discovered - currently not indexed), which stays QUEUED; next run starts there, then bushwick and cadman-plaza (pre-inspected: Crawled - currently not indexed).
+
 ## PRIORITY — brand / product pages not yet indexed (request these first)
 
 <!-- 2026-12-09 (Anwar: "Yes" to requesting the new repair hubs first): REPAIR-INTENT HUBS GO FIRST - above every other line in this file, CCTV block included. These 42 hub pages are queued in PAGE-QUEUE.md (built by the Render factory). Lines start as WAITING: the Request-indexing run skips a WAITING line until its URL returns 200 (page is LIVE), then treats it as QUEUED and requests it before anything else. Only request a URL that returns 200. Borough/county pages of these silos go to the normal main queue. -->
@@ -1795,22 +1797,22 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-mill-basin-brooklyn-ny | REQUESTED 2026-12-30
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-new-utrecht-brooklyn-ny | REQUESTED 2026-12-30
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-prospect-lefferts-gardens-brooklyn-ny | REQUESTED 2026-12-30
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-sheepshead-bay-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-south-williamsburg-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-stuyvesant-heights-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-windsor-terrace-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bath-beach-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bay-ridge-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bedford-stuyvesant-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bensonhurst-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bergen-beach-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-beverley-square-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-boerum-hill-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-borough-park-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brighton-beach-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-chinatown-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-heights-brooklyn-ny | QUEUED
-2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-navy-yard-brooklyn-ny | QUEUED
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-sheepshead-bay-brooklyn-ny | REQUESTED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-south-williamsburg-brooklyn-ny | INDEXED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-stuyvesant-heights-brooklyn-ny | REQUESTED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-windsor-terrace-brooklyn-ny | REQUESTED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bath-beach-brooklyn-ny | REQUESTED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bay-ridge-brooklyn-ny | REQUESTED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bedford-stuyvesant-brooklyn-ny | INDEXED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bensonhurst-brooklyn-ny | REQUESTED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bergen-beach-brooklyn-ny | REQUESTED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-beverley-square-brooklyn-ny | REQUESTED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-boerum-hill-brooklyn-ny | INDEXED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-borough-park-brooklyn-ny | INDEXED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brighton-beach-brooklyn-ny | INDEXED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-chinatown-brooklyn-ny | REQUESTED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-heights-brooklyn-ny | REQUESTED 2026-12-31
+2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-navy-yard-brooklyn-ny | REQUESTED 2026-12-31
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brownsville-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bushwick-brooklyn-ny | QUEUED
 2026-05-03 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-cadman-plaza-brooklyn-ny | QUEUED
@@ -2986,12 +2988,12 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-10-27 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-throggs-neck-bronx-ny | QUEUED
 2026-10-27 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-van-cortlandt-village-bronx-ny | QUEUED
 2026-10-27 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-williamsbridge-bronx-ny | QUEUED
-2026-10-27 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bergen-beach-brooklyn-ny | QUEUED
-2026-10-27 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-chinatown-brooklyn-ny | QUEUED
+2026-10-27 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bergen-beach-brooklyn-ny | REQUESTED 2026-12-31
+2026-10-27 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-chinatown-brooklyn-ny | REQUESTED 2026-12-31
 2026-10-27 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-wyckoff-heights-brooklyn-ny | QUEUED
 2026-10-27 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-woodstock-bronx-ny | QUEUED
 2026-10-28 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-flatbush-brooklyn-ny | QUEUED
-2026-10-28 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-navy-yard-brooklyn-ny | QUEUED
+2026-10-28 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-navy-yard-brooklyn-ny | REQUESTED 2026-12-31
 2026-10-28 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-fiske-terrace-brooklyn-ny | QUEUED
 2026-10-28 | https://www.abstractenterprisessecuritysystems.com/tv-installation-woodlawn-heights-bronx-ny | QUEUED
 2026-10-28 | https://www.abstractenterprisessecuritysystems.com/tv-installation-wingate-brooklyn-ny | REQUESTED 2026-12-24
@@ -3659,15 +3661,15 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-midwood-brooklyn-ny | REQUESTED 2026-12-30
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-new-utrecht-brooklyn-ny | REQUESTED 2026-12-30
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-prospect-lefferts-gardens-brooklyn-ny | REQUESTED 2026-12-30
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-south-williamsburg-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-stuyvesant-heights-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-sheepshead-bay-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bath-beach-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-borough-park-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-heights-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bedford-stuyvesant-brooklyn-ny | QUEUED
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-south-williamsburg-brooklyn-ny | INDEXED 2026-12-31
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-stuyvesant-heights-brooklyn-ny | REQUESTED 2026-12-31
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/alarm-installation-sheepshead-bay-brooklyn-ny | REQUESTED 2026-12-31
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bath-beach-brooklyn-ny | REQUESTED 2026-12-31
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-borough-park-brooklyn-ny | INDEXED 2026-12-31
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-heights-brooklyn-ny | REQUESTED 2026-12-31
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bedford-stuyvesant-brooklyn-ny | INDEXED 2026-12-31
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brownsville-brooklyn-ny | QUEUED
-2026-11-13 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brighton-beach-brooklyn-ny | QUEUED
+2026-11-13 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brighton-beach-brooklyn-ny | INDEXED 2026-12-31
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-canarsie-brooklyn-ny | QUEUED
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bushwick-brooklyn-ny | QUEUED
 2026-11-13 | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-bushwick-brooklyn-ny | INDEXED 2026-11-30
@@ -3757,25 +3759,25 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-dutchess-county-ny | QUEUED
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-ulster-county-ny | QUEUED
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-allerton-bronx-ny | QUEUED
-2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bath-beach-brooklyn-ny | QUEUED
+2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bath-beach-brooklyn-ny | REQUESTED 2026-12-31
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bathgate-bronx-ny | QUEUED
-2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bay-ridge-brooklyn-ny | QUEUED
+2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bay-ridge-brooklyn-ny | REQUESTED 2026-12-31
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bedford-park-bronx-ny | QUEUED
-2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bedford-stuyvesant-brooklyn-ny | QUEUED
-2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bensonhurst-brooklyn-ny | QUEUED
-2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bergen-beach-brooklyn-ny | QUEUED
-2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-beverley-square-brooklyn-ny | QUEUED
-2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-boerum-hill-brooklyn-ny | QUEUED
-2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-borough-park-brooklyn-ny | QUEUED
-2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brighton-beach-brooklyn-ny | QUEUED
+2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bedford-stuyvesant-brooklyn-ny | INDEXED 2026-12-31
+2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bensonhurst-brooklyn-ny | REQUESTED 2026-12-31
+2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bergen-beach-brooklyn-ny | REQUESTED 2026-12-31
+2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-beverley-square-brooklyn-ny | REQUESTED 2026-12-31
+2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-boerum-hill-brooklyn-ny | INDEXED 2026-12-31
+2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-borough-park-brooklyn-ny | INDEXED 2026-12-31
+2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brighton-beach-brooklyn-ny | INDEXED 2026-12-31
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bronx-river-bronx-ny | QUEUED
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bronxwood-bronx-ny | QUEUED
-2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-chinatown-brooklyn-ny | QUEUED
+2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-chinatown-brooklyn-ny | REQUESTED 2026-12-31
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-bushwick-brooklyn-ny | QUEUED
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-cadman-plaza-brooklyn-ny | QUEUED
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-canarsie-brooklyn-ny | QUEUED
-2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-heights-brooklyn-ny | QUEUED
-2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-navy-yard-brooklyn-ny | QUEUED
+2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-heights-brooklyn-ny | REQUESTED 2026-12-31
+2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brooklyn-navy-yard-brooklyn-ny | REQUESTED 2026-12-31
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-brownsville-brooklyn-ny | QUEUED
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-carroll-gardens-brooklyn-ny | QUEUED
 2026-11-15 | https://www.abstractenterprisessecuritysystems.com/fire-alarm-installation-castle-hill-bronx-ny | QUEUED
