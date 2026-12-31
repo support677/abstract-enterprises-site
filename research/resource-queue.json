@@ -1280,5 +1280,98 @@
   "tries": 0,
   "built": "2026-12-24",
   "title": "How to Fix a Doorbell: Wired, Wireless and Video (2026 Guide)"
+ },
+ {
+  "topic": "Shop smart home tech how to choose a smart doorbell",
+  "slug": "shop-smart-home-tech-how-to-choose-a-smart-doorbell",
+  "dead": "https://www.thisoldhouse.com/shop-smart-home-tech/22750960/how-to-choose-a-smart-doorbell",
+  "service": "doorbell-camera-installation",
+  "img": "doorbell",
+  "linkers": [
+   "https://www.bbb.org/article/news-releases/26369-bbb-tip-your-guide-to-purchasing-a-smart-doorbell",
+   "https://cs.brown.edu/media/filer_public/9e/13/9e13a63e-cdec-46f7-80fe-23c7477da2d4/shankardasssimran.pdf",
+   "https://thedailyeconomy.org/article/this-old-house-testifies-to-the-marvels-of-the-market-economy/",
+   "https://cafehayek.com/2022/06/economic-lessons-from-this-old-house.html",
+   "https://salonprive.shop/the-top-10-must-have-gadgets-for-your-first-smart-home/",
+   "https://mobilehomerepairtips.com/doorbell-mobile-home/"
+  ],
+  "status": "built",
+  "added": "2026-12-30",
+  "v": 4,
+  "tries": 0,
+  "built": "2026-12-30",
+  "title": "How to Choose a Smart Doorbell in New York (2026 Guide)"
+ },
+ {
+  "topic": "Election security officials find no evidence of coordinated fraud with mail in ballots",
+  "slug": "election-security-officials-find-no-evidence-of-coordinated-fraud-with-mail-in-b",
+  "dead": "https://www.cnet.com/news/election-security-officials-find-no-evidence-of-coordinated-fraud-with-mail-in-ballots",
+  "service": "alarm-installation",
+  "img": "keypad|panel",
+  "linkers": [
+   "https://oag.ca.gov/system/files/attachments/press-docs/League-of-Women-Voters-As-Filed-Amicus-Brief-.pdf",
+   "https://ag.ny.gov/sites/default/files/naacp-as-filed-amicus-brief-.pdf",
+   "https://www.ag.state.mn.us/Office/Communications/2020/docs/Texas_v_Pennsylvania_Amicus.pdf",
+   "https://ag.hawaii.gov/wp-content/uploads/2020/12/Texas-v.-Pennsylvania-Motion-and-Br.-of-Amici-DC-et-al.pdf",
+   "https://www.doj.state.or.us/wp-content/uploads/2020/12/Texas_v_Pennsylvania_Amicus_2020-12.pdf"
+  ],
+  "status": "built",
+  "added": "2026-12-30",
+  "v": 4,
+  "tries": 0,
+  "built": "2026-12-30",
+  "title": "Mail-In Ballot Fraud: No Evidence of Coordination (2026 Data)"
+ },
+ {
+  "topic": "Smart homes smart thermostats",
+  "slug": "smart-homes-smart-thermostats",
+  "dead": "https://www.thisoldhouse.com/smart-homes/22170012/best-smart-thermostats",
+  "service": "alarm-installation",
+  "img": "keypad|panel",
+  "linkers": [
+   "https://news-usa.today/why-43-of-us-households-prefer-time-of-use-tou-energy-rate-plans/",
+   "https://lahvaclc.com/blog/unlock-5-ways-a-smart-thermostat-can-slash-your-electric-bill-and-enhance-comfort",
+   "http://consciousfreedominstitute.com/Lzlvh/best-thermostat-without-wifi",
+   "https://ouroldhouse.com/9-best-upgrades-for-modern-comfort-in-an-old-house/",
+   "https://seniortechadvice.com/guide-to-smart-thermostats-easy-tips-for-seniors/"
+  ],
+  "status": "built",
+  "added": "2026-12-30",
+  "v": 4,
+  "tries": 0,
+  "built": "2026-12-30",
+  "title": "Smart Thermostats in New York (2026): Rules, Stats, Buying Guide"
+ },
+ {
+  "topic": "Does renters insurance cover theft",
+  "slug": "does-renters-insurance-cover-theft",
+  "dead": "https://www.familyhandyman.com/article/does-renters-insurance-cover-theft/",
+  "service": "alarm-installation",
+  "img": "keypad|panel",
+  "linkers": [
+   "https://pg-contentful-preview.netlify.app/about/press/",
+   "https://www.policygenius.com/about/press/",
+   "https://pengtaoblog.com/about/press/index.html"
+  ],
+  "status": "todo",
+  "added": "2026-12-30",
+  "v": 4,
+  "tries": 0
+ },
+ {
+  "topic": "Home internet fcc bans foreign made routers as national security risk",
+  "slug": "home-internet-fcc-bans-foreign-made-routers-as-national-security-risk",
+  "dead": "https://www.cnet.com/home/internet/fcc-bans-foreign-made-routers-as-national-security-risk/",
+  "service": "alarm-installation",
+  "img": "keypad|panel",
+  "linkers": [
+   "https://www.spreaker.com/episode/stop-ai-training-on-your-data-samsung-gets-airdrop-live-captions-for-your-phone-episode-167-march-28-2026--70962954",
+   "https://pocketcasts.com/podcast/rich-on-tech/46731120-1392-0134-a447-13e6b3913b15/stop-ai-training-on-your-data-samsung-gets-airdrop-live-captions-for-your-phone-episode-167-march-28-2026/f67b91d3-c32a-4634-b654-dd48493add8b",
+   "https://www.spiceworks.com/it-networking/fcc-bans-all-new-foreign-made-wireless-routers-over-security-fears/"
+  ],
+  "status": "todo",
+  "added": "2026-12-30",
+  "v": 4,
+  "tries": 0
  }
 ]

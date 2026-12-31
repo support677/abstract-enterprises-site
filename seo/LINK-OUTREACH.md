@@ -218,3 +218,30 @@ _Built by page-runner/resources.py. Nothing here is sent until Anwar says send; 
 - First email (tip only, no link ask): Hi - quick heads-up: your page links to familyhandyman.com's page on how to fix a doorbell (https://www.familyhandyman.com/project/how-to-fix-a-doorbell/), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
 - Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/how-to-fix-a-doorbell/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
 
+## How to Choose a Smart Doorbell in New York (2026 Guide)
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/shop-smart-home-tech-how-to-choose-a-smart-doorbell/
+- Replaces dead page: https://www.thisoldhouse.com/shop-smart-home-tech/22750960/how-to-choose-a-smart-doorbell
+- Sites to write (6): https://www.bbb.org/article/news-releases/26369-bbb-tip-your-guide-to-purchasing-a-smart-doorbell, https://cs.brown.edu/media/filer_public/9e/13/9e13a63e-cdec-46f7-80fe-23c7477da2d4/shankardasssimran.pdf, https://thedailyeconomy.org/article/this-old-house-testifies-to-the-marvels-of-the-market-economy/, https://cafehayek.com/2022/06/economic-lessons-from-this-old-house.html, https://salonprive.shop/the-top-10-must-have-gadgets-for-your-first-smart-home/, https://mobilehomerepairtips.com/doorbell-mobile-home/
+- Status: waiting on Anwar OK
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to thisoldhouse.com's page on shop smart home tech how to choose a smart doorbell (https://www.thisoldhouse.com/shop-smart-home-tech/22750960/how-to-choose-a-smart-doorbell), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/shop-smart-home-tech-how-to-choose-a-smart-doorbell/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
+
+## Mail-In Ballot Fraud: No Evidence of Coordination (2026 Data)
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/election-security-officials-find-no-evidence-of-coordinated-fraud-with-mail-in-b/
+- Replaces dead page: https://www.cnet.com/news/election-security-officials-find-no-evidence-of-coordinated-fraud-with-mail-in-ballots
+- Sites to write (5): https://oag.ca.gov/system/files/attachments/press-docs/League-of-Women-Voters-As-Filed-Amicus-Brief-.pdf, https://ag.ny.gov/sites/default/files/naacp-as-filed-amicus-brief-.pdf, https://www.ag.state.mn.us/Office/Communications/2020/docs/Texas_v_Pennsylvania_Amicus.pdf, https://ag.hawaii.gov/wp-content/uploads/2020/12/Texas-v.-Pennsylvania-Motion-and-Br.-of-Amici-DC-et-al.pdf, https://www.doj.state.or.us/wp-content/uploads/2020/12/Texas_v_Pennsylvania_Amicus_2020-12.pdf
+- Status: waiting on Anwar OK
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to cnet.com's page on election security officials find no evidence of coordinated fraud with mail in ballots (https://www.cnet.com/news/election-security-officials-find-no-evidence-of-coordinated-fraud-with-mail-in-ballots), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/election-security-officials-find-no-evidence-of-coordinated-fraud-with-mail-in-b/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
+
+## Smart Thermostats in New York (2026): Rules, Stats, Buying Guide
+
+- Our new page: https://www.abstractenterprisessecuritysystems.com/resources/smart-homes-smart-thermostats/
+- Replaces dead page: https://www.thisoldhouse.com/smart-homes/22170012/best-smart-thermostats
+- Sites to write (5): https://news-usa.today/why-43-of-us-households-prefer-time-of-use-tou-energy-rate-plans/, https://lahvaclc.com/blog/unlock-5-ways-a-smart-thermostat-can-slash-your-electric-bill-and-enhance-comfort, http://consciousfreedominstitute.com/Lzlvh/best-thermostat-without-wifi, https://ouroldhouse.com/9-best-upgrades-for-modern-comfort-in-an-old-house/, https://seniortechadvice.com/guide-to-smart-thermostats-easy-tips-for-seniors/
+- Status: waiting on Anwar OK
+- First email (tip only, no link ask): Hi - quick heads-up: your page links to thisoldhouse.com's page on smart homes smart thermostats (https://www.thisoldhouse.com/smart-homes/22170012/best-smart-thermostats), and that page now returns a 404, so readers who click it hit a dead end. Thought you'd want to know. - Anwar Timothy, Abstract Enterprises Security Systems
+- Only after they reply: Glad it helped. If you want a replacement for that link, we published an up-to-date 2026 version with every number linked to its source: https://www.abstractenterprisessecuritysystems.com/resources/smart-homes-smart-thermostats/ - happy either way. - Anwar Timothy, Abstract Enterprises Security Systems
+
