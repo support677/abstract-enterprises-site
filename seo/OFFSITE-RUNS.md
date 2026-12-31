@@ -72,3 +72,4 @@
 2026-12-30 | Docs 6, Pinterest 0, writer $0.05; NOT done: comelit-intercom-nyc: writer returned no JSON / condo-security-camera-installation-hudson-valley: writer returned no JSON / condo-security-camera-installation-nyc: writer returned no JSON / condo-security-systems-long-island: writer returned no JSON
 2026-12-30 (off-site task) | Google Sites 0, HubSpot 0; NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)
 2026-12-31 | Docs 6, Pinterest 0, writer $0.05; NOT done: access-control-installation-bronx: writer returned no JSON / access-control-installation-staten-island: writer returned no JSON / fire-alarm-installation-wingate-brooklyn-ny: writer returned no JSON / comelit-intercom-nyc: writer returned no JSON
+2026-12-31 (off-site task) | Google Sites 0, HubSpot 0; NOT done: HubSpot (blog scopes), Google Sites (no Chrome), Blogger/WordPress.com/Tumblr/Medium/Substack (no connection)
