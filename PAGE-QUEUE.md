@@ -16,7 +16,7 @@ LIVE | intercom-repair-mott-haven-bronx-ny | Intercom Repair | Mott Haven, Bronx
 LIVE | intercom-repair-hunts-point-bronx-ny | Intercom Repair | Hunts Point, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
 LIVE | intercom-repair-soundview-bronx-ny | Intercom Repair | Soundview, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
 LIVE | intercom-repair-concourse-bronx-ny | Intercom Repair | Concourse, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
-BUILDING 2026-12-31T02:02Z factory | intercom-repair-highbridge-bronx-ny | Intercom Repair | Highbridge, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
+LIVE | intercom-repair-highbridge-bronx-ny | Intercom Repair | Highbridge, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
 BUILDING 2026-12-31T02:02Z factory REBUILD | intercom-installation-mott-haven-bronx-ny | Intercom Installation | Mott Haven, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 REBUILD | intercom-installation-hunts-point-bronx-ny | Intercom Installation | Hunts Point, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 # Anwar Dec 14 2026: "of course we need that mag lock installation page" - build the mag lock installation hubs, boroughs and counties next (keyword list + approved photos on file since Dec 7)

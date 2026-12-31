@@ -1837,3 +1837,119 @@ Sources:
 - https://www.nyc.gov/site/hpd/services-and-information/self-closing-doors.page
 - https://cooperatornews.com/article/updating-buzzer-intercom-systems
 - https://bronx.news12.com/residents-raise-concerns-about-deteriorating-grand-concourse-apartment-building (not used on page)
+
+## Bath Beach, Brooklyn — /intercom-repair-bath-beach-brooklyn-ny (factory research, 2026-12-31)
+
+- Brooklyn service provider Lock and Tech USA says it repairs intercoms, including dead stations, doors that will not buzz open, static, broken riser wires, worn door strikes, and failed power supplies; it lists Bath Beach among its service neighborhoods. — https://brooklynlockandtech.com/
+- A Brooklyn intercom-repair provider lists diagnostic and repair price ranges, including $150–$300 for diagnostics and $250–$600 for a single apartment handset repair. These are that provider’s advertised estimates, not independently verified Bath Beach prices. — https://www.abstractenterprisessecuritysystems.com/intercom-repair-brooklyn
+- A Brooklyn door-buzzer service page lists Bath Beach among the neighborhoods it serves and describes wiring repair and panel replacement. — https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-brooklyn-new-york
+- A local service page describes audio, video, and phone-app intercoms for walk-ups, brownstones, and apartment buildings, and mentions dead stations, static, and failed door release as repair situations. — https://tnsdoors.com/
+- Bath Beach-specific intercom repair details beyond these service-provider claims: EMPTY.
+- HPD violations, 311 complaints, DOB permits, and LPC rules specifically bearing on intercom repair in Bath Beach: EMPTY.
+- Local news, Reddit threads, and Bath Beach-specific businesses or blocks documented as affected by intercom problems: EMPTY.
+- Google, Bing, and DuckDuckGo People Also Ask / related-search results; AnswerThePublic-style question fan-out; Quora; Yelp; and other platform findings: EMPTY.
+- Google AI Overview results for “intercom repair Bath Beach” and “intercom repair cost Brooklyn”: EMPTY.
+
+### Questions people ask — Intercom Repair in Bath Beach
+
+- EMPTY — source URL: EMPTY
+
+### AI Overview — Intercom Repair in Bath Beach
+
+- EMPTY
+
+Sources:
+- https://brooklynlockandtech.com/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-park-slope-brooklyn-ny
+- https://gothamaccesscontrolny.com/locations/brooklyn/
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-east-new-york-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-long-island-ny
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-staten-island-new-york
+- https://770doorswindows.com/door-repair/
+- https://tnsdoors.com/
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-brighton-beach-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-ulster-county-new-york
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-brooklyn-new-york
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-nyc
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-bath-beach-brooklyn-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-manhattan-beach-brooklyn-ny
+
+## Highbridge, Bronx — /intercom-repair-highbridge-bronx-ny (factory research, 2026-12-31)
+
+- A Highbridge-specific building record reports a 49-unit residential building on Jesup Avenue and an HPD violation requiring repair or replacement of a defective bell buzzer and restoration of the voice intercom from the entrance door to the apartment panel. The record identifies the affected apartment as 7B. — https://www.311tracker.com/building/bronx/highbridge/jesup-avenue-bronx
+- The same Jesup Avenue record reports a separate violation for a missing or defective door self-closing mechanism. It does not establish that the door issue was caused by, or related to, the intercom. — https://www.311tracker.com/building/bronx/highbridge/jesup-avenue-bronx
+- A Bronx service provider says it repairs intercoms in apartment buildings, co-ops, homes, storefronts, and mixed-use properties, and explicitly lists Highbridge among its service neighborhoods. — https://www.uasecurity.com/Intercom-Systems-Bronx-New-York.htm
+- Another Bronx provider lists Highbridge among its service areas and describes repairs involving dead buzzers, doors that will not unlock, static or silence, and blank video. — https://jacobintercom.com/intercom-installation-bronx/
+- A Bronx provider describes work on older audio and three-button intercoms as well as video intercoms in apartment buildings, co-ops, houses, and commercial properties; it lists Highbridge as a service area. — https://metropolitansecurity.us/video-intercom-apartment-buildings-bronx/
+- Published Bronx repair prices vary by provider and scope: one advertises $150–$250 for qualifying common repairs, another says $200–$400 for most single-fault repairs, and another estimates $250–$600 for most single repairs. These are provider claims, not independently verified Highbridge quotes. — https://www.uasecurity.com/Intercom-Systems-Bronx-New-York.htm — https://jacobintercom.com/intercom-installation-bronx/ — https://douglassecuritysystem.com/intercom-systems-bronx-ny/
+- A Bronx provider says final pricing can depend on building size, number of apartments and entrances, wiring condition, door hardware, parts, and access to equipment. — https://www.uasecurity.com/Intercom-Systems-Bronx-New-York.htm
+- EMPTY — Highbridge-specific DOB permits, LPC rules, local news coverage, Reddit threads, Yelp reviews, and business or block-level findings beyond the Jesup Avenue record were not established by the available search results.
+- EMPTY — Google People Also Ask, People Also Search For, Bing and DuckDuckGo question results, AnswerThePublic-style results, Quora questions, and other platform-specific questions were not established by the available search results.
+
+### Questions people ask — Intercom Repair in Highbridge
+
+- “Which Bronx neighborhoods do you serve?” — where seen (provider FAQ; not one of the requested search-question sources) — https://www.uasecurity.com/Intercom-Systems-Bronx-New-York.htm
+- “What does Bronx intercom repair typically cost?” — where seen (provider FAQ; not one of the requested search-question sources) — https://www.abstractenterprisessecuritysystems.com/intercom-repair-bronx
+- “How much does a repair cost?” — where seen (provider FAQ; not one of the requested search-question sources) — https://metropolitansecurity.us/intercom-repair-bronx/
+- “Do you repair old Bronx intercom systems?” — where seen (provider FAQ; not one of the requested search-question sources) — https://metropolitansecurity.us/video-intercom-apartment-buildings-bronx/
+- EMPTY — Google PAA/PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, and Polymarket questions were not established by the available search results.
+
+### AI Overview — Intercom Repair in Highbridge
+
+EMPTY — No Google AI Overview result or cited source was available in the gathered search results for “intercom repair Highbridge” or “intercom repair cost Bronx.”
+
+Sources:
+- https://www.uasecurity.com/Intercom-Systems-Bronx-New-York.htm
+- https://douglassecuritysystem.com/intercom-systems-bronx-ny/
+- https://jacobintercom.com/intercom-installation-bronx/
+- https://www.abstractenterprisessecuritysystems.com/intercom-pricing
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-bronx
+- https://metropolitansecurity.us/intercom-repair-bronx/
+- https://www.311tracker.com/building/bronx/highbridge/jesup-avenue-bronx
+- https://metropolitansecurity.us/lee-dan-intercom-repair-bronx/
+- https://gothamaccesscontrolny.com/locations/bronx/
+- https://www.abstractenterprisessecuritysystems.com/2n-intercom-bronx
+- https://www.uasecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-bronx
+- https://metropolitansecurity.us/video-intercom-apartment-buildings-bronx/
+
+## Bay Ridge, Brooklyn — /intercom-repair-bay-ridge-brooklyn-ny (factory research, 2026-12-31)
+
+- Local service providers advertise intercom repair in Bay Ridge for apartment buildings, co-ops, brownstones, townhouses, walk-ups, and commercial properties; these are provider descriptions, not an independently verified inventory of neighborhood building types — https://www.imperasecurity.com/intercom-repair-brooklyn
+- A Brooklyn provider says it services audio, video, two-wire, IP, and smartphone-connected intercom systems; the page does not establish which systems are installed in Bay Ridge buildings — https://www.imperasecurity.com/about
+- A provider describes Brooklyn repair work involving apartment buzzers, entrance panels, audio/video systems, and door-release equipment — https://www.imperasecurity.com/intercom-repair
+- A Bay Ridge-specific service page describes lobby buzzer and electric-strike repair. It also reports an HPD intercom violation on Bay Ridge Parkway dated October 29, 2026; the underlying city record was not independently verified in the search results — https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-bay-ridge-brooklyn-ny
+- A Fort Hamilton service page claims 11 HPD intercom violations at nine addresses in ZIP code 11209 since January 2023. This is a vendor’s analysis, not a verified city-data extract — https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-fort-hamilton-brooklyn-ny
+- A Brooklyn provider lists a $250 standard diagnostic service call, with parts and additional work quoted separately; this is that provider’s stated price, not a neighborhood-wide rate — https://www.imperasecurity.com/intercom-repair-brooklyn
+- Another provider advertises common intercom/buzzer repairs at $150–$250, with parts, concealed wiring, installations, and larger upgrades priced separately — https://www.uasecurity.com/
+- EMPTY — No independently verified Bay Ridge-specific 311 complaint data, DOB permit records, or LPC rules affecting intercom repair were found in the gathered results.
+- EMPTY — No relevant local news or Reddit threads were found in the gathered results.
+- EMPTY — No verified business-by-business or block-by-block evidence beyond the provider pages and the reported Bay Ridge Parkway example was found.
+
+### Questions people ask — Intercom Repair in Bay Ridge
+
+- EMPTY — No Google People Also Ask, People Also Search For/related searches, AnswerThePublic, Bing, or DuckDuckGo question results were captured.
+- EMPTY — No Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions or reviews were captured.
+
+### AI Overview — Intercom Repair in Bay Ridge
+
+- EMPTY — No Google AI Overview was captured for “intercom repair Bay Ridge” or “intercom repair cost Brooklyn.”
+
+Sources:
+- https://metropolitansecurity.us/video-intercom-apartment-buildings-brooklyn/
+- https://www.imperasecurity.com/intercom-repair-brooklyn
+- https://metropolitansecurity.us/intercom-repair-brooklyn/
+- https://www.uasecurity.com/areas.htm
+- https://www.imperasecurity.com/about
+- https://www.uasecurity.com/blog1/2026/12/18/apartment-buzzer-not-working-brooklyn/
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-bay-ridge-brooklyn-ny
+- https://www.imperasecurity.com/intercom-repair
+- https://brooklynlockandtech.com/
+- https://www.imperasecurity.com/security-systems/intercom-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-brooklyn
+- https://www.uasecurity.com/
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-brooklyn
+- https://www.365securitysolution.com/intercom-repair-nyc.html
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-fort-hamilton-brooklyn-ny
