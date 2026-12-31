@@ -200,4 +200,9 @@ Current statistics and buyer's guides, every number sourced.
 
 ## Best-of guides
 Local best-of lists with video walkthroughs, every fact sourced.
-- [Best Mag Lock and Buzzer Setups for NYC Bodegas and Stores (2027)](https://www.abstractenterprisessecuritysystems.com/best/best-mag-lock-and-buzzer-setups-for-nyc-bodegas-and-stores-2027/): The best setup for an NYC bodega or store is a buzzer or intercom for entry, plus a code-compliant exit. If you use a mag lock, it needs a one-hand release that cuts power, release on power loss, and 
+- [Best Mag Lock and Buzzer Setups for NYC Bodegas and Stores (2027)](https://www.abstractenterprisessecuritysystems.com/best/best-mag-lock-and-buzzer-setups-for-nyc-bodegas-and-stores-2027/): The best setup for an NYC bodega or store is a buzzer or intercom for entry, plus a code-compliant exit. If you use a mag lock, it needs a one-hand release that cuts power, release on power loss, and
+
+## Answers
+Direct answers to long questions people search.
+- [How does carbon monoxide detector monitoring work with a home alarm system?](https://www.abstractenterprisessecuritysystems.com/answers/how-does-carbon-monoxide-detector-monitoring-work-with-a-home-alarm-system/): A home alarm system can report a carbon monoxide alarm to a monitoring center only when the CO device, alarm panel, wiring or wireless link, and monitoring service are designed and configured to work
+- [Why is my intercom audio not working?](https://www.abstractenterprisessecuritysystems.com/answers/why-is-my-intercom-audio-not-working/): Intercom audio usually fails because of a local handset or device, a shared system fault, or—on newer systems—a power, network, app, or permission issue. The quickest way to narrow it down is to note 

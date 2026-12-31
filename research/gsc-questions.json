@@ -470,20 +470,22 @@
  {
   "query": "How does carbon monoxide detector monitoring work with a home alarm system?",
   "slug": "how-does-carbon-monoxide-detector-monitoring-work-with-a-home-alarm-system",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-31",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-nyc",
+  "built": "2026-12-31"
  },
  {
   "query": "Why is my intercom audio not working?",
   "slug": "why-is-my-intercom-audio-not-working",
-  "status": "todo",
+  "status": "built",
   "added": "2026-12-31",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc",
+  "built": "2026-12-31"
  },
  {
   "query": "Do you have to tell people you have a security camera?",

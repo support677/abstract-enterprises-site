@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-30: 0 built, $0.00
+Last run 2026-12-31: 2 built, $0.08; 0 long questions in Search Console -> 0 new
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -50,3 +50,9 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | Should I get a 2K or 4K outdoor security camera? |  |  |  | built |
 | What is considered illegal surveillance in New York? |  |  |  | built |
 | Which company offers the best home security cameras? |  |  |  | built |
+| How does carbon monoxide detector monitoring work with a home alarm system? |  |  |  | built |
+| Why is my intercom audio not working? |  |  |  | built |
+| Do you have to tell people you have a security camera? |  |  |  | todo |
+| What's the difference between CCTV and security cameras? |  |  |  | todo |
+| What are the legal restrictions on video surveillance in New York City? |  |  |  | todo |
+| Is there a difference between a security camera and a surveillance camera? |  |  |  | todo |
