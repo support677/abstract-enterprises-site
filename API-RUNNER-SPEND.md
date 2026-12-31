@@ -658,3 +658,9 @@ UTC time | cost | summary
 2026-12-30T23:00Z | $0.44 | (factory) resource pages: 2 built
 2026-12-30T23:02Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-30T23:02Z | $0.00 | (factory) audit 300 pages (426/3451 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
+2026-12-31T01:53Z | $0.36 | (factory) best-of: 0 scripts, 1 pages
+2026-12-31T01:55Z | $0.08 | (factory) gsc questions: 2 built
+2026-12-31T02:01Z | $0.10 | (factory) how-to guides: 2 built
+2026-12-31T02:01Z | $0.30 | (factory) technician pictures: 3 made, 0 to go, $0.30; Geovision UA-CR200F2 (700-CR200F2-000) 2: The camera in image 3 is labeled GeoVision, while image 1 is marked USAVision, so the markings don't match. The s
+2026-12-31T02:04Z | $0.00 | (factory) page 1 gaps: security-camera-installation queens
+2026-12-31T03:26Z | $0.31 | (factory) audit 300 pages (426/3451 pass so far), 0 queued for rebuild; bing sitemap 200; queued 5 pages for the social posts; Perplexity research: 7 passes ($0.12 so far); security-camera-installation-parkville-brooklyn-ny $0.04; door-buzzer-repair-greenpoint-brooklyn-ny $0.00; intercom-repair-highbridge-bro
