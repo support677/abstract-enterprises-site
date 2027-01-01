@@ -1,0 +1,9 @@
+{"slides": [
+ {"type": "cover", "kicker": "DITMAS PARK, BROOKLYN", "title": "GUESS WHAT A HOME ALARM COSTS, INSTALLED", "photo": "/home/claude/aess-housecall-connector/social/video-scripts/2027-01-01-alarm-stills/panel.jpg"},
+ {"type": "photo", "photo": "/home/claude/aess-housecall-connector/social/video-scripts/2027-01-01-alarm-stills/sensor.jpg", "label": "A sensor for every way in"},
+ {"type": "guess", "title": "GUESS THE PRICE", "body": "Alarm panel + keypad, 4-6 door/window sensors, 1 motion sensor, cellular communicator, app setup, full testing", "photo": "/home/claude/aess-housecall-connector/social/video-scripts/2027-01-01-alarm-stills/panel.jpg"},
+ {"type": "reveal", "title": "$600", "body": "Starting price, installed. Our live Brooklyn alarm price. No long-term contract."},
+ {"type": "point", "n": 1, "title": "Why bigger houses cost more", "body": "Every door and window you want covered gets its own sensor. More openings, more sensors. That count moves the price."},
+ {"type": "point", "n": 2, "title": "Wireless or hardwired?", "body": "The starting price is a wireless setup. Hardwired full-house coverage runs $2,000 to $6,000, depending on sensor count and panel."},
+ {"type": "cta", "title": "SAVE THIS FOR LATER", "body": "Call or text for a written quote before any work starts"}],
+ "show_phone": true}
