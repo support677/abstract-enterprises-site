@@ -50,7 +50,7 @@
   "title": "How to fix a DoorBird app that says it can't connect",
   "brand": "doorbird",
   "model": "",
-  "asked": 14,
+  "asked": 15,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -80,7 +80,7 @@
   "title": "How to turn on the white light at night on a Dahua XVR camera",
   "brand": "dahua",
   "model": "",
-  "asked": 7,
+  "asked": 8,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -90,7 +90,7 @@
   "title": "How to fix a DoorBird system that is not logging on and is not working",
   "brand": "doorbird",
   "model": "",
-  "asked": 12,
+  "asked": 13,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -151,7 +151,7 @@
   "title": "How to make Dahua cameras record when the WiFi is off",
   "brand": "dahua",
   "model": "",
-  "asked": 6,
+  "asked": 7,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-18"
@@ -211,7 +211,7 @@
   "title": "How to fix Dahua cameras not saving recordings in the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 12,
+  "asked": 13,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research too thin: official sources do not provide a complete, current troubleshooting procedure for recordings not savi; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -301,7 +301,7 @@
   "title": "How to stop a Dahua DVR from beeping",
   "brand": "dahua",
   "model": "",
-  "asked": 5,
+  "asked": 6,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-19"
@@ -321,7 +321,7 @@
   "title": "How to fix a DoorBird key fob that won't open the door",
   "brand": "doorbird",
   "model": "",
-  "asked": 9,
+  "asked": 10,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -361,7 +361,7 @@
   "title": "How to change DoorBird keypad settings as administrator",
   "brand": "doorbird",
   "model": "",
-  "asked": 6,
+  "asked": 7,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research is too thin to write a reliable how-to. The available DoorBird manuals confirm only that administrators open th; fewer than 3 verified steps; no direct answer; verify fail: Re"
@@ -441,7 +441,7 @@
   "title": "How to check if a new Dahua DVR is compatible with existing cameras",
   "brand": "dahua",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-18",
   "built": "2026-12-22"
@@ -531,7 +531,7 @@
   "title": "How to reset the password on a Dahua security camera system",
   "brand": "dahua",
   "model": "",
-  "asked": 3,
+  "asked": 4,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-22"
@@ -551,7 +551,7 @@
   "title": "How to retrieve footage from a Dahua camera for an accident",
   "brand": "dahua",
   "model": "",
-  "asked": 3,
+  "asked": 4,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-22"
@@ -561,7 +561,7 @@
   "title": "How to fix OSD name and time not displaying on Dahua cameras",
   "brand": "dahua",
   "model": "",
-  "asked": 7,
+  "asked": 8,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-20"
@@ -751,7 +751,7 @@
   "title": "How to fix Dahua camera notifications not working in the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 3,
+  "asked": 4,
   "status": "built",
   "added": "2026-12-22",
   "built": "2026-12-24"
@@ -891,7 +891,7 @@
   "title": "How to fix the DMSS app when it shows an error and won't open",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "skip",
   "added": "2026-12-26",
   "reason": "writer skipped: Research too thin. The only Dahua material available is the DMSS App User's Manual V1.1.0 (2020) and V1.3.0 (2021), and ; fewer than 3 verified steps; no direct answer; verify fail: Re"
@@ -931,7 +931,7 @@
   "title": "How to fix a DoorBird intercom that has no ringtone",
   "brand": "doorbird",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-29",
   "built": "2026-12-29"
@@ -991,7 +991,7 @@
   "title": "How to reset a Dahua NVR to factory settings",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "built",
   "added": "2026-12-30",
   "built": "2026-12-30"
@@ -1085,5 +1085,44 @@
   "status": "skip",
   "added": "2026-12-31",
   "reason": "writer skipped: Research does not include verified DMSS app steps; only Dahua web interface steps are available, making the page incompl"
+ },
+ {
+  "slug": "how-to-find-a-deleted-camera-again-in-dmss",
+  "title": "How to find a deleted camera again in DMSS",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "built",
+  "added": "2027-01-01",
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "how-to-fix-a-camera-channel-not-working-on-a-dahua-dvr",
+  "title": "How to fix a camera channel not working on a Dahua DVR",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "skip",
+  "added": "2027-01-01",
+  "reason": "writer skipped: Research is too thin to write a universal, model-independent procedure. Official sources describe different fixes for an; fewer than 3 verified steps; verify fail: Draft contains no st"
+ },
+ {
+  "slug": "how-to-regain-access-to-a-dahua-camera-system-when-locked-out",
+  "title": "How to regain access to a Dahua camera system when locked out",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "built",
+  "added": "2027-01-01",
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "how-to-fix-dmss-and-a-recorder-that-keep-failing-or-not-recording",
+  "title": "How to fix DMSS and a recorder that keep failing or not recording",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "todo",
+  "added": "2027-01-01"
  }
 ]
