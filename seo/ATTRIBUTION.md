@@ -1,13 +1,13 @@
 # AESS Attribution — what produces calls and paid jobs
 
-_Generated 2026-12-31 03:15 AM ET by the nightly match on aess-hcp-webhooks. Source of truth: Airtable → Attribution. Money = Housecall Pro job totals and payments, never estimated. Leads with weak evidence are **unattributed**, not guessed._
+_Generated 2027-01-01 03:14 AM ET by the nightly match on aess-hcp-webhooks. Source of truth: Airtable → Attribution. Money = Housecall Pro job totals and payments, never estimated. Leads with weak evidence are **unattributed**, not guessed._
 
 ## How to use this (for posting / page tasks)
 
 1. Lean toward the channels, services, areas and pages at the top of the **Paid** columns below.
 2. Keep variety: never drop a service or area entirely — keep at least ~1 in 5 posts/pages on things not yet proven.
 3. Unattributed leads don't count for or against anything; they mean tracking is missing (no UTM, untracked number).
-4. Unattributed share, last 30 days: **23 of 438** leads.
+4. Unattributed share, last 30 days: **25 of 436** leads.
 
 ## Last 7 days
 
@@ -15,11 +15,10 @@ _Generated 2026-12-31 03:15 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| other | 1 | 1 | $3,660 | $3,660 |
-| repeat customer | 3 | 1 | $3,638 | $1,742 |
-| unattributed | 6 | 2 | $765 | $610 |
-| website | 2 | 1 | $1,951 | $0 |
-| direct / unknown | 40 | 1 | $0 | $0 |
+| repeat customer | 2 | 1 | $3,638 | $1,742 |
+| unattributed | 7 | 3 | $1,158 | $823 |
+| website | 3 | 1 | $1,951 | $0 |
+| direct / unknown | 39 | 1 | $0 | $0 |
 | google | 5 | 0 | $0 | $0 |
 | chatgpt.com | 1 | 0 | $0 | $0 |
 
@@ -27,7 +26,7 @@ _Generated 2026-12-31 03:15 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| (not set) | 49 | 6 | $10,015 | $6,013 |
+| (not set) | 48 | 6 | $6,748 | $2,565 |
 | Security Camera Installation | 2 | 0 | $0 | $0 |
 | Camera Calculator | 2 | 0 | $0 | $0 |
 | Cameras | 1 | 0 | $0 | $0 |
@@ -40,12 +39,13 @@ _Generated 2026-12-31 03:15 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| New York | 3 | 2 | $4,271 | $4,271 |
-| Brooklyn | 6 | 2 | $5,590 | $1,742 |
+| Brooklyn | 5 | 2 | $5,590 | $1,742 |
+| New York | 1 | 1 | $610 | $610 |
+| Coram | 1 | 1 | $213 | $213 |
+| Bronx | 4 | 1 | $180 | $0 |
 | 2nd floor Suite 1 | 1 | 1 | $154 | $0 |
-| Bronx | 3 | 1 | $0 | $0 |
 | (not set) | 41 | 0 | $0 | $0 |
-| Staten Island | 1 | 0 | $0 | $0 |
+| Rockland | 1 | 0 | $0 | $0 |
 | Long Island | 1 | 0 | $0 | $0 |
 | Nassau | 1 | 0 | $0 | $0 |
 | Suffolk | 1 | 0 | $0 | $0 |
@@ -54,7 +54,7 @@ _Generated 2026-12-31 03:15 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| (not set) | 50 | 6 | $10,015 | $6,013 |
+| (not set) | 49 | 6 | $6,748 | $2,565 |
 | camera-calculator | 2 | 0 | $0 | $0 |
 | av-sound-installation-brooklyn | 1 | 0 | $0 | $0 |
 | security-camera-installation-long-island-ny | 1 | 0 | $0 | $0 |
@@ -67,8 +67,9 @@ _Generated 2026-12-31 03:15 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| (not set) | 56 | 5 | $8,064 | $6,013 |
+| (not set) | 54 | 5 | $4,797 | $2,565 |
 | Abstract Brooklyn | 2 | 1 | $1,951 | $0 |
+| Abstract Rockland | 1 | 0 | $0 | $0 |
 
 ## Last 30 days
 
@@ -76,12 +77,12 @@ _Generated 2026-12-31 03:15 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| repeat customer | 37 | 18 | $51,094 | $27,798 |
-| unattributed | 23 | 8 | $15,258 | $10,324 |
+| repeat customer | 36 | 17 | $42,909 | $26,219 |
+| unattributed | 25 | 9 | $15,651 | $10,537 |
 | other | 2 | 2 | $4,858 | $4,858 |
-| website | 22 | 9 | $6,481 | $2,741 |
+| website | 23 | 9 | $6,481 | $2,741 |
 | gbp | 6 | 3 | $2,690 | $2,272 |
-| direct / unknown | 318 | 3 | $3,551 | $1,544 |
+| direct / unknown | 314 | 3 | $3,551 | $1,544 |
 | hcp: website | 2 | 2 | $1,144 | $1,144 |
 | google | 24 | 1 | $500 | $0 |
 | chatgpt.com | 2 | 0 | $0 | $0 |
@@ -92,7 +93,7 @@ _Generated 2026-12-31 03:15 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| (not set) | 347 | 45 | $83,069 | $50,680 |
+| (not set) | 345 | 45 | $75,276 | $49,314 |
 | Security Camera Pricing | 3 | 0 | $1,417 | $0 |
 | Door Buzzer Repair | 3 | 0 | $590 | $0 |
 | Intercom Installation | 5 | 0 | $250 | $0 |
@@ -113,8 +114,8 @@ _Generated 2026-12-31 03:15 AM ET by the nightly match on aess-hcp-webhooks. Sou
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
 | New York | 7 | 5 | $14,395 | $14,395 |
-| Brooklyn | 55 | 17 | $31,030 | $12,727 |
-| Bronx | 18 | 4 | $13,201 | $9,377 |
+| Brooklyn | 54 | 16 | $22,845 | $11,149 |
+| Bronx | 19 | 4 | $13,381 | $9,377 |
 | Queens | 11 | 4 | $5,689 | $5,445 |
 | Mount Tremper | 1 | 1 | $2,792 | $2,792 |
 | Mastic Beach | 1 | 1 | $1,544 | $1,544 |
@@ -125,22 +126,22 @@ _Generated 2026-12-31 03:15 AM ET by the nightly match on aess-hcp-webhooks. Sou
 | Brooklyn  | 3 | 2 | $659 | $336 |
 | White Plains | 1 | 1 | $549 | $279 |
 | The Bronx | 3 | 1 | $533 | $252 |
+| Coram | 1 | 1 | $213 | $213 |
 | Freeport | 1 | 1 | $196 | $196 |
-| Westchester | 2 | 1 | $185 | $185 |
 
 ### By page / post
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| (not set) | 339 | 45 | $83,069 | $50,680 |
+| (not set) | 338 | 45 | $75,276 | $49,314 |
 | security-camera-pricing-bronx | 3 | 0 | $1,417 | $0 |
 | door-buzzer-repair-brooklyn-new-york | 1 | 0 | $340 | $0 |
 | intercom-installation-south-slope-brooklyn-ny | 5 | 0 | $250 | $0 |
 | door-buzzer-repair-park-slope-brooklyn-ny | 2 | 0 | $250 | $0 |
 | security-camera-repair-suffolk-county | 1 | 0 | $250 | $0 |
 | security-camera-installation-brooklyn-ny | 6 | 1 | $0 | $0 |
-| home | 9 | 0 | $0 | $0 |
 | contact-us | 9 | 0 | $0 | $0 |
+| home | 8 | 0 | $0 | $0 |
 | security-camera-installation-bronx-ny | 5 | 0 | $0 | $0 |
 | sonos-installation-upper-west-side-manhattan-ny | 4 | 0 | $0 | $0 |
 | sonos-installation-manhattan | 4 | 0 | $0 | $0 |
@@ -152,7 +153,7 @@ _Generated 2026-12-31 03:15 AM ET by the nightly match on aess-hcp-webhooks. Sou
 
 | | Leads | Booked | Invoiced | Paid |
 |---|---:|---:|---:|---:|
-| (not set) | 407 | 34 | $76,155 | $45,668 |
+| (not set) | 404 | 34 | $68,362 | $44,302 |
 | Google Business Brooklyn | 6 | 3 | $2,690 | $2,272 |
 | Abstract Brooklyn | 14 | 6 | $4,404 | $1,462 |
 | Abstract Queens | 2 | 1 | $1,093 | $1,093 |
@@ -160,13 +161,14 @@ _Generated 2026-12-31 03:15 AM ET by the nightly match on aess-hcp-webhooks. Sou
 | Suffolk County | 1 | 1 | $500 | $0 |
 | CCTV Bronx | 2 | 0 | $299 | $0 |
 | door-buzzer-repair-park-slope | 2 | 0 | $250 | $0 |
+| Abstract Rockland | 1 | 0 | $0 | $0 |
 | Abstract Manhattan | 1 | 0 | $0 | $0 |
 | Nassau County | 1 | 0 | $0 | $0 |
 | security-camera-installation-brooklyn | 1 | 0 | $0 | $0 |
 
 ## Website call/text taps, last 7 days
 
-15 taps. Top pages: security-camera-installation-long-island-ny (2), about-us (2), free-quote (2), security-camera-installation-bronx-ny (2), tv-installation-fort-hamilton-brooklyn-ny (1), ring-camera-installation-nyc (1), door-buzzer-repair-nyc (1), security-camera-installation-westchester-county-ny (1), alarm-installation-queens (1), security-camera-installation-greenpoint-brooklyn-ny (1)
+17 taps. Top pages: about-us (3), security-camera-installation-long-island-ny (2), free-quote (2), contact-us (2), security-camera-installation-bronx-ny (2), tv-installation-fort-hamilton-brooklyn-ny (1), ring-camera-installation-nyc (1), door-buzzer-repair-nyc (1), security-camera-installation-westchester-county-ny (1), alarm-installation-queens (1)
 
 ## PostHog traffic
 
