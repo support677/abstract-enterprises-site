@@ -530,20 +530,22 @@
  {
   "query": "Can key fobs and access control key cards be copied?",
   "slug": "can-key-fobs-and-access-control-key-cards-be-copied",
-  "status": "todo",
+  "status": "built",
   "added": "2027-01-01",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc",
+  "built": "2027-01-01"
  },
  {
   "query": "How do you stop tailgating at a door with access control?",
   "slug": "how-do-you-stop-tailgating-at-a-door-with-access-control",
-  "status": "todo",
+  "status": "built",
   "added": "2027-01-01",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc",
+  "built": "2027-01-01"
  },
  {
   "query": "How can I fix my intercom?",

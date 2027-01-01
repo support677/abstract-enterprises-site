@@ -189,3 +189,8 @@ A longer version with every borough and county page is at https://www.abstracten
 - [Privacy policy](https://www.abstractenterprisessecuritysystems.com/privacy-policy)
 
 ---
+
+## Answers
+Direct answers to long questions people search.
+- [Can key fobs and access control key cards be copied?](https://www.abstractenterprisessecuritysystems.com/answers/can-key-fobs-and-access-control-key-cards-be-copied/): Some key fobs and access cards can be copied, but it depends on the credential technology and the access-control system. Basic older credentials may be duplicable, while modern encrypted credentials g
+- [How do you stop tailgating at a door with access control?](https://www.abstractenterprisessecuritysystems.com/answers/how-do-you-stop-tailgating-at-a-door-with-access-control/): You stop tailgating by matching the control to the doorway and the risk: turnstiles or a staffed checkpoint physically meter entry, a security vestibule can contain one entrant at a time, and sensors 

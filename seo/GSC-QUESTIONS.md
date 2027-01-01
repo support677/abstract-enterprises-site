@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2026-12-31: 0 built, $0.00
+Last run 2027-01-01: 2 built, $0.06; 0 long questions in Search Console -> 0 new
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -56,3 +56,9 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | What's the difference between CCTV and security cameras? |  |  |  | built |
 | What are the legal restrictions on video surveillance in New York City? |  |  |  | built |
 | Is there a difference between a security camera and a surveillance camera? |  |  |  | built |
+| Can key fobs and access control key cards be copied? |  |  |  | built |
+| How do you stop tailgating at a door with access control? |  |  |  | built |
+| How can I fix my intercom? |  |  |  | todo |
+| Are intercoms required in NYC? |  |  |  | todo |
+| Do I need all 8 wires for PoE? |  |  |  | todo |
+| Do CCTV cameras need servicing? |  |  |  | todo |
