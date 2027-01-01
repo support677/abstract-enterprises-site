@@ -2233,7 +2233,7 @@ TODO | arlo-camera-installation-ulster-county | Arlo Camera Installation | Ulste
 TODO | eufy-camera-installation-manhattan | eufy Camera Installation | Manhattan | up /eufy-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | eufy-camera-installation-brooklyn | eufy Camera Installation | Brooklyn | up /eufy-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | eufy-camera-installation-queens | eufy Camera Installation | Queens | up /eufy-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2027-01-01T01:59Z factory | eufy-camera-installation-bronx | eufy Camera Installation | Bronx | up /eufy-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+LIVE | eufy-camera-installation-bronx | eufy Camera Installation | Bronx | up /eufy-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | eufy-camera-installation-staten-island | eufy Camera Installation | Staten Island | up /eufy-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | eufy-camera-installation-nassau-county | eufy Camera Installation | Nassau | up /eufy-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | eufy-camera-installation-suffolk-county | eufy Camera Installation | Suffolk | up /eufy-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
