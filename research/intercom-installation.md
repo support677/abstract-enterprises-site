@@ -4269,3 +4269,43 @@ Method: web search plus page fetches. Google PAA/PASF, AnswerThePublic, Bing, Du
 - Answer the Public: EMPTY
 - Bing / DuckDuckGo: EMPTY
 - Yelp: EMPTY
+
+## Hunts Point, Bronx — /intercom-installation-hunts-point-bronx-ny (factory research, 2027-01-01)
+
+- A Bronx installer advertises intercom service for apartment buildings, multifamily homes, co-ops, and commercial properties, and lists Hunts Point among its service areas. This is a provider’s description of its market, not independent evidence of Hunts Point building stock: https://www.abstractenterprisessecuritysystems.com/intercom-installation-bronx-ny
+- A Bronx security company describes video intercom and access-control work for commercial and industrial properties, including gate intercoms and rolling-gate access control for warehouses and businesses in Hunts Point and along the Bruckner corridor: https://metropolitansecurity.us/video-intercom-apartment-buildings-bronx/
+- A Bronx commercial-security contractor advertises intercom and door-entry work for commercial and multi-tenant buildings in Hunts Point: https://www.parkercustomsecurity.com/the-bronx
+- A Bronx installer describes intercom work for prewar walk-ups, including Hunts Point, and says its DoorBird site visit checks the entry station, network equipment, door hardware, cellar, and wiring. This is a provider’s description, not a verified survey of local buildings: https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-bronx
+- A Bronx installer lists audio intercom installation from $1,440, video intercom for homes from $2,090, and multi-unit building systems at $1,200–$4,500+, while noting that final pricing depends on building size and system type. These are that provider’s advertised prices, not an independent local price survey: https://www.abstractenterprisessecuritysystems.com/intercom-installation-bronx-ny
+- Another Bronx provider says a video intercom for a small building with one entrance typically costs about $4,000–$5,000 or more, and that single repairs often cost $250–$600. These are provider estimates and differ from the other provider’s published ranges: https://douglassecuritysystem.com/intercom-systems-bronx-ny/
+- EMPTY — No verified Hunts Point-specific HPD violations, 311 complaints, DOB permits, or LPC rules bearing on intercom installation were found in the gathered results.
+- EMPTY — No Hunts Point-specific local news or Reddit discussions about intercom installation were found in the gathered results.
+- EMPTY — No verified list of specific Hunts Point businesses or blocks where intercom installation is needed was found in the gathered results.
+
+### Questions people ask — Intercom Installation in Hunts Point
+
+- EMPTY — No Google People Also Ask questions, People Also Search For items, or related searches were captured in the gathered results.
+- EMPTY — No AnswerThePublic-style question fan-out was captured in the gathered results.
+- EMPTY — No Bing or DuckDuckGo question results were captured in the gathered results.
+- EMPTY — No Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions or discussions were captured in the gathered results.
+
+### AI Overview — Intercom Installation in Hunts Point
+
+- EMPTY — No Google AI Overview was captured for “intercom installation Hunts Point” or “intercom installation cost Bronx.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-bronx-ny
+- https://metropolitansecurity.us/video-intercom-apartment-buildings-bronx/
+- https://nycsecuritysystemspro.com/intercom-installation-bronx/
+- https://www.abstractenterprisessecuritysystems.com/2n-intercom-bronx
+- https://www.abstractenterprisessecuritysystems.com/alarm-installation-hunts-point-bronx-ny
+- https://douglassecuritysystem.com/intercom-systems-bronx-ny/
+- https://www.parkercustomsecurity.com/the-bronx
+- https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-bronx
+- https://senecasecurity.com/unifi/bronx/
+- https://senecasecurity.com/intercoms-bronx/
+- https://nio-tech.net/bronx/
+- https://senecasecurity.com/security-installation-bronx/
+- https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-bronx
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny

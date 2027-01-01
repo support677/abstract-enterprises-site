@@ -18,7 +18,7 @@ LIVE | intercom-repair-soundview-bronx-ny | Intercom Repair | Soundview, Bronx |
 LIVE | intercom-repair-concourse-bronx-ny | Intercom Repair | Concourse, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
 LIVE | intercom-repair-highbridge-bronx-ny | Intercom Repair | Highbridge, Bronx | up /intercom-repair-bronx | (646) 490-0629 | GBP Bronx
 LIVE | intercom-installation-mott-haven-bronx-ny | Intercom Installation | Mott Haven, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
-BUILDING 2027-01-01T01:59Z factory REBUILD | intercom-installation-hunts-point-bronx-ny | Intercom Installation | Hunts Point, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
+LIVE | intercom-installation-hunts-point-bronx-ny | Intercom Installation | Hunts Point, Bronx | up /intercom-installation-bronx-ny | (646) 490-0629 | GBP Bronx
 # Anwar Dec 14 2026: "of course we need that mag lock installation page" - build the mag lock installation hubs, boroughs and counties next (keyword list + approved photos on file since Dec 7)
 # Anwar Dec 23 2026: "yes" - 16 PoE Camera Installation pages, hubs first (his keyword list on file)
 LIVE | poe-camera-installation-nyc | PoE Camera Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
@@ -42,7 +42,7 @@ LIVE | video-surveillance-installation-long-island | Video Surveillance Installa
 LIVE | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
 LIVE | security-camera-installation-parkville-brooklyn-ny | Security Camera Installation | Parkville, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 LIVE | intercom-repair-bath-beach-brooklyn-ny | Intercom Repair | Bath Beach, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2027-01-01T01:59Z factory | security-camera-installation-auburndale-queens-ny | Security Camera Installation | Auburndale, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
+TODO | security-camera-installation-auburndale-queens-ny | Security Camera Installation | Auburndale, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
 LIVE | intercom-repair-bensonhurst-brooklyn-ny | Intercom Repair | Bensonhurst, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 BUILDING 2027-01-01T01:59Z factory | security-camera-installation-baisley-park-queens-ny | Security Camera Installation | Baisley Park, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
 TODO | security-camera-installation-arverne-queens-ny | Security Camera Installation | Arverne, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
