@@ -683,3 +683,6 @@ UTC time | cost | summary
 2026-12-31T22:36Z | $0.00 | (factory) audit 300 pages (434/3454 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
 2027-01-01T01:52Z | $0.06 | (factory) gsc questions: 2 built
 2027-01-01T01:53Z | $0.07 | (factory) best-of lists: 3 new
+2027-01-01T01:59Z | $0.10 | (factory) how-to guides: 2 built
+2027-01-01T02:01Z | $0.01 | (factory) page 1 gaps: hanwha-camera-installation bronx
+2027-01-01T03:08Z | $0.37 | (factory) audit 300 pages (434/3454 pass so far), 0 queued for rebuild; bing sitemap 200; queued 3 pages for the social posts; Perplexity research: 8 passes ($0.14 so far); intercom-repair-bensonhurst-brooklyn-ny $0.00; door-buzzer-repair-highland-park-brooklyn-ny $0.00; FAIL sentence repeated from cctv-insta
