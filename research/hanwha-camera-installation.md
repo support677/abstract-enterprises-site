@@ -349,3 +349,41 @@ To fill in the EMPTY rows, someone needs to check the live search pages for Goog
 - What are people saying about security systems services near Brooklyn, NY? — Yelp — https://www.yelp.com/search?find_desc=Security+Camera+Installation&find_loc=Brooklyn,+NY+11204
 
 **Still to do:** Someone needs to run "hanwha camera installation brooklyn" in Google, Bing and DuckDuckGo in a normal browser and copy down the PAA and related searches. Someone also needs to pull HPD, DOB and 311 records from NYC Open Data. I couldn't do either with my tool.
+
+## Bronx, Bronx — /hanwha-camera-installation-bronx (factory research, 2027-01-01)
+
+- A local installer advertises Hanwha/Wisenet installation across the Bronx and describes walk-ups, elevator buildings, and commercial strips as local job settings. This is a provider’s service description, not independent evidence of demand: https://www.abstractenterprisessecuritysystems.com/hanwha-camera-installation-nyc
+- Another NYC installer lists apartment buildings, commercial properties, parking garages, offices, lobbies, package rooms, and exterior areas among the settings it serves, including the Bronx: https://nycsecuritysystemspro.com/hanwha-camera-installation-nyc/
+- A Bronx PoE installation page describes wired Cat6/PoE as an option for camera work and says its research found no verified Bronx-specific HPD violation, 311 complaint, DOB permit, or Landmarks rule for PoE camera installation. This is the installer’s account of its research, not a city-record search result: https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-bronx
+- A Bronx apartment-building security page discusses LPC guidance for intercom panels and facade cameras, and distinguishes low-voltage signaling/data wiring from high-voltage work. Verify the applicable rules for the specific property and scope before relying on this summary: https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+- A Bronx NVR page lists Hanwha Wisenet among recorder brands offered for replacement or new installations: https://www.abstractenterprisessecuritysystems.com/nvr-installation-bronx
+- A Bronx CCTV page lists Hanwha among brands the provider says it installs, integrates, and services: https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx
+- **HPD violations, 311 complaints, DOB permits, and LPC records specifically tied to Hanwha camera installation in the Bronx:** EMPTY.
+- **Local news, Reddit threads, Quora questions, and Yelp reviews specifically about Hanwha camera installation in the Bronx:** EMPTY.
+- **Google PAA/PASF, AnswerThePublic, Bing, DuckDuckGo, and other live search-question results:** EMPTY. Search results available for this response did not expose those features, so no questions are inferred or fabricated.
+- **Businesses or blocks with independently verified Hanwha-specific installation needs:** EMPTY.
+
+### Questions people ask — Hanwha Camera Installation in Bronx
+
+- EMPTY — PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket — EMPTY
+
+### AI Overview — Hanwha Camera Installation in Bronx
+
+- EMPTY — no Google AI Overview text or cited sources were available in the gathered results.
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/hanwha-camera-installation-nyc
+- https://nycsecuritysystemspro.com/hanwha-camera-installation-nyc/
+- https://www.abstractenterprisessecuritysystems.com/hanwha-camera-installation-prices-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/nvr-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/hanwha-camera-installation-prices-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/security-camera-maintenance-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-bronx
+- https://nycsecuritysystemspro.com/
+- https://nycsecuritysystemspro.com/camera-brands-nyc/
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx

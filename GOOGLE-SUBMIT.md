@@ -4489,3 +4489,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2027-01-01 | https://www.abstractenterprisessecuritysystems.com/intercom-installation-hunts-point-bronx-ny | QUEUED
 2027-01-01 | https://www.abstractenterprisessecuritysystems.com/eufy-camera-installation-bronx | QUEUED
 2027-01-01 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-manhattan-beach-brooklyn-ny | QUEUED
+2027-01-01 | https://www.abstractenterprisessecuritysystems.com/hanwha-camera-installation-bronx | QUEUED

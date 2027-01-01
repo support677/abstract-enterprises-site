@@ -2246,7 +2246,7 @@ TODO | eufy-camera-installation-ulster-county | eufy Camera Installation | Ulste
 TODO | hanwha-camera-installation-manhattan | Hanwha Camera Installation | Manhattan | up /hanwha-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | hanwha-camera-installation-brooklyn | Hanwha Camera Installation | Brooklyn | up /hanwha-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | hanwha-camera-installation-queens | Hanwha Camera Installation | Queens | up /hanwha-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2027-01-01T01:59Z factory | hanwha-camera-installation-bronx | Hanwha Camera Installation | Bronx | up /hanwha-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+LIVE | hanwha-camera-installation-bronx | Hanwha Camera Installation | Bronx | up /hanwha-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | hanwha-camera-installation-staten-island | Hanwha Camera Installation | Staten Island | up /hanwha-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | hanwha-camera-installation-nassau-county | Hanwha Camera Installation | Nassau | up /hanwha-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | hanwha-camera-installation-suffolk-county | Hanwha Camera Installation | Suffolk | up /hanwha-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
