@@ -1122,7 +1122,8 @@
   "brand": "dahua",
   "model": "",
   "asked": 1,
-  "status": "todo",
-  "added": "2027-01-01"
+  "status": "skip",
+  "added": "2027-01-01",
+  "reason": "writer skipped: Research does not establish a complete, current troubleshooting procedure for DMSS connection failures or recorder recor; fewer than 3 verified steps; no direct answer"
  }
 ]
