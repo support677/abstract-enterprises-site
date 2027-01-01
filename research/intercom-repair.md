@@ -1953,3 +1953,53 @@ Sources:
 - https://www.abstractenterprisessecuritysystems.com/intercom-repair-brooklyn
 - https://www.365securitysolution.com/intercom-repair-nyc.html
 - https://www.abstractenterprisessecuritysystems.com/door-buzzer-installation-fort-hamilton-brooklyn-ny
+
+## Bensonhurst, Brooklyn — /intercom-repair-bensonhurst-brooklyn-ny (factory research, 2027-01-01)
+
+- A Brooklyn intercom contractor lists Bensonhurst among its service areas and says it repairs intercoms, video intercoms, key-fob entry systems, and security cameras for apartment buildings, businesses, and homes. The page is a contractor’s service description, not independent evidence of local building conditions — https://metropolitansecurity.us/security-intercom-installation-brooklyn/
+- A Brooklyn apartment-building video-intercom provider says it tests existing wiring before recommending work and lists Bensonhurst in its South Brooklyn service area — https://metropolitansecurity.us/video-intercom-apartment-buildings-brooklyn/
+- A Brooklyn installer describes troubleshooting dead stations, door-release failures, broken handsets, and wiring faults, and says it serves Bensonhurst. This is a provider’s description of its services, not a verified inventory of local faults — https://nycsecuritysystemspro.com/intercom-installation-brooklyn/
+- A contractor’s page lists an intercom-repair service entry for Bensonhurst, Brooklyn 11214 — https://770doorswindows.com/intercom-repair/
+- A Brooklyn intercom provider lists Bensonhurst among neighborhoods where it evaluates audio/video systems and gives a typical diagnostic service-call price of $250. This is that provider’s stated price, not a market-wide estimate — https://www.imperasecurity.com/security-systems/intercom-brooklyn
+- A Brooklyn repair page lists Bensonhurst among its service areas and describes work on apartment handsets, entrance panels, wiring, power supplies, controllers, and compatible door-release hardware — https://www.imperasecurity.com/intercom-repair-brooklyn
+- A Brooklyn contractor lists Bensonhurst among its service areas and describes intercom repair for apartment buildings, homes, and commercial properties — https://douglassecuritysystem.com/service-areas/
+- **HPD violations, 311 complaints, DOB permits, and LPC rules specifically tied to Bensonhurst intercom repair:** EMPTY. The search results did not provide verifiable municipal records or applicable LPC guidance.
+- **Local news, Reddit threads, Quora questions, Yelp reviews, and block- or business-specific intercom issues in Bensonhurst:** EMPTY. The search results did not surface verifiable examples.
+- **Google People Also Ask, People Also Search For, AnswerThePublic-style questions, Bing and DuckDuckGo question results, and Google AI Overview claims:** EMPTY. The available search results did not expose those search features or AI Overview text.
+
+### Questions people ask — Intercom Repair in Bensonhurst
+
+- EMPTY — PAA — EMPTY
+- EMPTY — PASF — EMPTY
+- EMPTY — AnswerThePublic — EMPTY
+- EMPTY — Bing — EMPTY
+- EMPTY — DuckDuckGo — EMPTY
+- EMPTY — Reddit — EMPTY
+- EMPTY — Quora — EMPTY
+- EMPTY — Yelp — EMPTY
+- EMPTY — X — EMPTY
+- EMPTY — YouTube — EMPTY
+- EMPTY — TikTok — EMPTY
+- EMPTY — Hacker News — EMPTY
+- EMPTY — Polymarket — EMPTY
+
+### AI Overview — Intercom Repair in Bensonhurst
+
+- EMPTY — No Google AI Overview text or cited sources were available in the gathered results.
+
+Sources:
+- https://metropolitansecurity.us/security-intercom-installation-brooklyn/
+- https://metropolitansecurity.us/video-intercom-apartment-buildings-brooklyn/
+- https://nycsecuritysystemspro.com/intercom-installation-brooklyn/
+- https://770doorswindows.com/intercom-repair/
+- https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-brooklyn
+- https://www.imperasecurity.com/security-systems/intercom-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/comelit-intercom-brooklyn
+- https://www.imperasecurity.com/intercom-repair-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/intercom-installation-brooklyn-new-york
+- https://brooklynlockandtech.com/
+- https://douglassecuritysystem.com/service-areas/
+- https://www.abstractenterprisessecuritysystems.com/intercom-repair-brooklyn
+- https://gothamaccesscontrolny.com/locations/brooklyn/
+- https://www.imperasecurity.com/security-system-installation-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-nyc
