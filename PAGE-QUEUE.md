@@ -44,7 +44,7 @@ LIVE | security-camera-installation-parkville-brooklyn-ny | Security Camera Inst
 LIVE | intercom-repair-bath-beach-brooklyn-ny | Intercom Repair | Bath Beach, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 TODO | security-camera-installation-auburndale-queens-ny | Security Camera Installation | Auburndale, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
 LIVE | intercom-repair-bensonhurst-brooklyn-ny | Intercom Repair | Bensonhurst, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-BUILDING 2027-01-01T01:59Z factory | security-camera-installation-baisley-park-queens-ny | Security Camera Installation | Baisley Park, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
+TODO | security-camera-installation-baisley-park-queens-ny | Security Camera Installation | Baisley Park, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
 TODO | security-camera-installation-arverne-queens-ny | Security Camera Installation | Arverne, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
 LIVE | intercom-repair-bay-ridge-brooklyn-ny | Intercom Repair | Bay Ridge, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 TODO | security-camera-installation-astoria-queens-ny | Security Camera Installation | Astoria, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
@@ -768,7 +768,7 @@ LIVE | door-buzzer-repair-gravesend-brooklyn-ny | Door Buzzer Repair | Gravesend
 LIVE | door-buzzer-repair-greenwood-heights-brooklyn-ny | Door Buzzer Repair | Greenwood Heights, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-highland-park-brooklyn-ny | Door Buzzer Repair | Highland Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-manhattan-beach-brooklyn-ny | Door Buzzer Repair | Manhattan Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-BUILDING 2027-01-01T01:59Z factory REBUILD | door-buzzer-repair-mapleton-brooklyn-ny | Door Buzzer Repair | Mapleton, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+LIVE | door-buzzer-repair-mapleton-brooklyn-ny | Door Buzzer Repair | Mapleton, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-midwood-brooklyn-ny | Door Buzzer Repair | Midwood, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-remsen-village-brooklyn-ny | Door Buzzer Repair | Remsen Village, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-south-slope-brooklyn-ny | Door Buzzer Repair | South Slope, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
