@@ -189,17 +189,3 @@ A longer version with every borough and county page is at https://www.abstracten
 - [Privacy policy](https://www.abstractenterprisessecuritysystems.com/privacy-policy)
 
 ---
-
-## Answers
-Direct answers to long questions people search.
-- [Can key fobs and access control key cards be copied?](https://www.abstractenterprisessecuritysystems.com/answers/can-key-fobs-and-access-control-key-cards-be-copied/): Some key fobs and access cards can be copied, but it depends on the credential technology and the access-control system. Basic older credentials may be duplicable, while modern encrypted credentials g
-- [How do you stop tailgating at a door with access control?](https://www.abstractenterprisessecuritysystems.com/answers/how-do-you-stop-tailgating-at-a-door-with-access-control/): You stop tailgating by matching the control to the doorway and the risk: turnstiles or a staffed checkpoint physically meter entry, a security vestibule can contain one entrant at a time, and sensors
-
-- [How can I fix my intercom?](https://www.abstractenterprisessecuritysystems.com/answers/how-can-i-fix-my-intercom/): To fix your intercom, first identify the specific symptom—such as no call, no audio, no video, or door not releasing—and whether it affects only your unit or the whole building; then check accessible 
-- [Are intercoms required in NYC?](https://www.abstractenterprisessecuritysystems.com/answers/are-intercoms-required-in-nyc/): NYC generally requires an intercommunication system at the main entrance in residential buildings with eight or more dwelling units, with voice communication and a way for residents to release the ent
-- [Do I need all 8 wires for PoE?](https://www.abstractenterprisessecuritysystems.com/answers/do-i-need-all-8-wires-for-poe/): No, you do not always need all 8 wires for PoE; standard PoE can work over two pairs (four conductors), but four-pair PoE like IEEE 802.3bt requires all eight conductors. The right answer depends on y
-- [Do CCTV cameras need servicing?](https://www.abstractenterprisessecuritysystems.com/answers/do-cctv-cameras-need-servicing/): Yes—CCTV cameras and the rest of the recording system should be checked and maintained, because a camera can appear to work while its view is blocked, recording has stopped, or footage is unusable. Th
-## How-to guides
-Step-by-step guides written from real customer questions.
-- [How to find a deleted camera again in DMSS](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-find-a-deleted-camera-again-in-dmss/): DMSS does not have a recycle bin or restore function for deleted cameras. To find a deleted camera again, re-add it: on the DMSS Home screen, tap the add icon, select SN/Scan, then scan the camera’s Q
-- [How to regain access to a Dahua camera system when locked out](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-regain-access-to-a-dahua-camera-system-when-locked-out/): Use the recorder’s local monitor and mouse. Open Main Menu > ACCOUNT > Password Reset, then choose the reset method your recorder displays—Email, security questions, or QR Code for Binding Device—and 
