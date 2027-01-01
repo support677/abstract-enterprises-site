@@ -188,7 +188,7 @@ LIVE | blink-camera-repair-ulster-county | Blink Camera Repair | Ulster | up /bl
 LIVE | blink-camera-repair-sullivan-county | Blink Camera Repair | Sullivan | up /blink-camera-repair-hudson-valley | (845) 640-3835 | GBP Bronx
 LIVE | cctv-repair-manhattan | CCTV Repair | Manhattan | up /cctv-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | cctv-repair-brooklyn | CCTV Repair | Brooklyn | up /cctv-repair-nyc | (347) 934-8335 | GBP Brooklyn
-BUILDING 2027-01-01T01:59Z factory REBUILD | cctv-repair-queens | CCTV Repair | Queens | up /cctv-repair-nyc | (347) 434-6392 | GBP Bronx
+LIVE | cctv-repair-queens | CCTV Repair | Queens | up /cctv-repair-nyc | (347) 434-6392 | GBP Bronx
 REBUILD | cctv-repair-bronx | CCTV Repair | Bronx | up /cctv-repair-nyc | (646) 490-0629 | GBP Bronx
 REBUILD | cctv-repair-staten-island | CCTV Repair | Staten Island | up /cctv-repair-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | cctv-repair-nassau-county | CCTV Repair | Nassau | up /cctv-repair-long-island | (516) 346-5778 | GBP Brooklyn
