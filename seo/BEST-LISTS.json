@@ -1,6 +1,6 @@
 {
- "next": 12,
- "ran": "2026-12-25",
+ "next": 24,
+ "ran": "2027-01-01",
  "lists": {
   "https://www.bestinhood.com/new-york/home-safety-and-security/best-security-systems-in-new-york/": {
    "title": "5 Best Security Systems in New York, NY (2026)",
@@ -213,6 +213,67 @@
    "contact": "https://www.bestitmsps.com/contact-us/",
    "paid": false,
    "source": "Perplexity web search, not Google's order"
+  },
+  "https://www.expertise.com/home-improvement/home-security-systems/new-york/queens": {
+   "title": "Best Home Security Companies in Queens, NY",
+   "site": "expertise.com",
+   "search": "best security camera installation companies in Queens",
+   "area": "Queens",
+   "say": "security cameras",
+   "ours": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens",
+   "found": "2027-01-01",
+   "source": "Perplexity web search, not Google's order",
+   "status": "waiting on Anwar OK",
+   "email": "info@expertise.com",
+   "contact": ""
+  },
+  "https://www.safehome.org/security-systems/new-york/queens/": {
+   "title": "The Best Home Security Systems in Queens, NY",
+   "site": "safehome.org",
+   "search": "best security camera installation companies in Queens",
+   "area": "Queens",
+   "say": "security cameras",
+   "ours": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens",
+   "found": "2027-01-01",
+   "source": "Perplexity web search, not Google's order",
+   "status": "listed"
+  },
+  "https://bestof.qns.com/best-air-conditioning-company-in-queens-2/": {
+   "title": "Best Alarm Company in Queens",
+   "site": "bestof.qns.com",
+   "search": "best alarm companies in Queens",
+   "area": "Queens",
+   "say": "alarm systems",
+   "ours": "https://www.abstractenterprisessecuritysystems.com/alarm-installation-queens",
+   "found": "2027-01-01",
+   "source": "Perplexity web search, not Google's order",
+   "status": "waiting on Anwar OK",
+   "email": "",
+   "contact": "https://bestof.qns.com/wp-content/plugins/contact-form-7/includes/css/styles.css?m=a4d5a06ba285g"
+  },
+  "https://www.safehome.org/security-systems/new-york/bronx/": {
+   "title": "The Best Home Security Systems in Bronx, NY",
+   "site": "safehome.org",
+   "search": "best security camera installation companies in the Bronx",
+   "area": "the Bronx",
+   "say": "security cameras",
+   "ours": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc",
+   "found": "2027-01-01",
+   "source": "Perplexity web search, not Google's order",
+   "status": "listed"
+  },
+  "https://swiftlane.com/blog/security-companies-new-york/": {
+   "title": "Top Security Companies & Installers in New York",
+   "site": "swiftlane.com",
+   "search": "best security camera installation companies in the Bronx",
+   "area": "the Bronx",
+   "say": "security cameras",
+   "ours": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc",
+   "found": "2027-01-01",
+   "source": "Perplexity web search, not Google's order",
+   "status": "waiting on Anwar OK",
+   "email": "support@swiftlane.com",
+   "contact": ""
   }
  }
 }

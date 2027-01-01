@@ -681,3 +681,5 @@ UTC time | cost | summary
 2026-12-31T19:39Z | $0.00 | (factory) audit 300 pages (429/3451 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
 2026-12-31T22:35Z | $0.00 | (factory) how-to guides: 0 built
 2026-12-31T22:36Z | $0.00 | (factory) audit 300 pages (434/3454 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
+2027-01-01T01:52Z | $0.06 | (factory) gsc questions: 2 built
+2027-01-01T01:53Z | $0.07 | (factory) best-of lists: 3 new
