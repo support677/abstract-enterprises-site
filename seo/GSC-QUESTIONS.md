@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2027-01-01: 2 built, $0.07
+Last run 2027-01-01: 2 built, $0.05
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -60,5 +60,5 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | How do you stop tailgating at a door with access control? |  |  |  | built |
 | How can I fix my intercom? |  |  |  | built |
 | Are intercoms required in NYC? |  |  |  | built |
-| Do I need all 8 wires for PoE? |  |  |  | todo |
-| Do CCTV cameras need servicing? |  |  |  | todo |
+| Do I need all 8 wires for PoE? |  |  |  | built |
+| Do CCTV cameras need servicing? |  |  |  | built |

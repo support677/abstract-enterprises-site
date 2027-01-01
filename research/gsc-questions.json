@@ -570,19 +570,21 @@
  {
   "query": "Do I need all 8 wires for PoE?",
   "slug": "do-i-need-all-8-wires-for-poe",
-  "status": "todo",
+  "status": "built",
   "added": "2027-01-01",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-nyc",
+  "built": "2027-01-01"
  },
  {
   "query": "Do CCTV cameras need servicing?",
   "slug": "do-cctv-cameras-need-servicing",
-  "status": "todo",
+  "status": "built",
   "added": "2027-01-01",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc",
+  "built": "2027-01-01"
  }
 ]
