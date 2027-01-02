@@ -155,10 +155,42 @@
   "img": "access|reader|keypad|lock",
   "area": "Long Island",
   "year": 2027,
-  "status": "video-todo",
+  "status": "built",
   "added": "2026-12-15",
   "scripted": "2026-12-23",
-  "title": "Best Mag Lock and Buzzer Setups for Long Island Stores and Offices"
+  "title": "Best Mag Lock and Buzzer Setups for Long Island Stores and Offices",
+  "chapters": [
+   [
+    "00:00",
+    "Intro"
+   ],
+   [
+    "00:37",
+    "Aiphone IX / IXG video intercom"
+   ],
+   [
+    "01:41",
+    "DoorBird D2101V IP video door station"
+   ],
+   [
+    "02:37",
+    "UL 294-listed maglock with keypad or card reader"
+   ],
+   [
+    "03:31",
+    "Intercom plus keypad or card reader plus maglock"
+   ],
+   [
+    "04:28",
+    "Delayed-egress maglock"
+   ],
+   [
+    "05:19",
+    "How to choose + get it installed"
+   ]
+  ],
+  "built": "2027-01-02",
+  "with_video": false
  },
  {
   "topic": "Best Mag Lock and Buzzer Setups for Hudson Valley Stores and Offices (2027)",
@@ -235,7 +267,8 @@
   "area": "Long Island",
   "year": 2027,
   "status": "todo",
-  "added": "2026-12-15"
+  "added": "2026-12-15",
+  "tries": 1
  },
  {
   "topic": "Best Commercial CCTV Systems for Hudson Valley Businesses (2027)",
