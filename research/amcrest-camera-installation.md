@@ -346,3 +346,45 @@ Every question below was found on a forum, Q&A site or competitor FAQ page, not 
 - Can a landlord put cameras outside the rental or at the door? — legal guide FAQ — https://www.recordinglaw.com/us-laws/surveillance-camera-laws/landlord-security-camera-laws/
 
 To fill the EMPTY lines, you'd need to check Google, Bing and DuckDuckGo by hand or with a SERP tool, search Reddit directly, and pull NYC Open Data for HPD, 311 and DOB. I couldn't reach any of those.
+
+## Bronx, Bronx — /amcrest-camera-installation-bronx (factory research, 2027-01-02)
+
+- A local installer’s Bronx page describes mounting, PoE wiring, structured cabling, and configuration for security-camera systems; it does not establish Amcrest-specific building conditions or independently verify local demand. — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- The NYC Landmarks Preservation Commission’s permit guide includes a section on installing security cameras on landmarked properties. Check the property’s designation and the guide’s criteria before describing exterior camera or conduit work as permit-free. — https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- A local installer lists a Bronx price of $1,703 for a four-camera Amcrest system, including recorder, hard drive, mounting, wiring up to 100 feet per camera, and phone setup. This is a vendor’s advertised price, not an independently verified market rate. — https://www.abstractenterprisessecuritysystems.com/amcrest-camera-installation-prices-bronx
+- The available search results did not verify Bronx-specific HPD violations, 311 complaints, DOB permits, local news, Reddit discussions, Yelp reviews, or block-level conditions tied to Amcrest installation. — EMPTY
+- Building-type and entry/wiring/AV situations specific to Amcrest installations in the Bronx were not independently established by the available results. — EMPTY
+
+### Questions people ask — Amcrest Camera Installation in Bronx
+
+- Google People Also Ask questions for “amcrest camera installation Bronx” — EMPTY
+- Google People Also Search For / related searches for “amcrest camera installation Bronx” — EMPTY
+- AnswerThePublic-style question fan-out — EMPTY
+- Bing questions not shown by Google — EMPTY
+- DuckDuckGo questions not shown by Google — EMPTY
+- Reddit questions or threads in the requested communities — EMPTY
+- Quora questions — EMPTY
+- Yelp complaints or praise about similar nearby services — EMPTY
+- X, YouTube, TikTok, Hacker News, or Polymarket questions — EMPTY
+
+### AI Overview — Amcrest Camera Installation in Bronx
+
+- AI Overview for “amcrest camera installation Bronx” and its cited sources — EMPTY
+- AI Overview for “amcrest camera installation cost Bronx” and its cited sources — EMPTY
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/amcrest-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/amcrest-camera-installation-prices-bronx
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter11_HealthSafety.pdf
+- https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-nyc
+- https://abstractcameranewyork.net/cctv-camera-installation-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-westchester-county-ny
+- https://www.abstractenterprisessecuritysystems.com/amcrest-camera-installation-prices-nyc
+- https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-bronx
+- https://www.nyc.gov/assets/lpc/downloads/pdf/LPC-Permit-Guidebook.pdf
+- https://www.abstractenterprisessecuritysystems.com/affordable-security-cameras-new-york
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-hudson-valley
