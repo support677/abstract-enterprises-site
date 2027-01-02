@@ -706,20 +706,20 @@
  {
   "query": "How does an IP video intercom system let me see and talk to visitors from my phone?",
   "slug": "how-does-an-ip-video-intercom-system-let-me-see-and-talk-to-visitors-from-my-pho",
-  "status": "todo",
+  "status": "skip",
   "added": "2027-01-02",
   "source": "ai-gap",
-  "lost": "2026-12-28",
-  "page": "https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc",
+  "reason": "same point as the tenants-answer-from-their-phone page"
  },
  {
   "query": "Do technicians need access to every apartment during an intercom installation?",
   "slug": "do-technicians-need-access-to-every-apartment-during-an-intercom-installation",
-  "status": "todo",
+  "status": "skip",
   "added": "2027-01-02",
   "source": "ai-gap",
-  "lost": "2026-12-28",
-  "page": "https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc",
+  "reason": "reads as our own rule for visits"
  },
  {
   "query": "What are the advantages of installing a video intercom in an apartment building?",
