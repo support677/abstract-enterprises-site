@@ -4498,3 +4498,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2027-01-01 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-mapleton-brooklyn-ny | QUEUED
 2027-01-02 | https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-bronx | QUEUED
 2027-01-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-parkville-brooklyn-ny | QUEUED
+2027-01-02 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-midwood-brooklyn-ny | QUEUED
