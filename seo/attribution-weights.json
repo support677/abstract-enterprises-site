@@ -3,7 +3,7 @@
   "2nd-floor-suite-1": 1.0,
   "bayside": 1.0,
   "bronx": 9378.529999999999,
-  "brooklyn": 11488.980000000001,
+  "brooklyn": 11487.980000000001,
   "coram": 212.82,
   "freeport": 195.79,
   "glendale": 1.0,
@@ -11,7 +11,7 @@
   "mastic-beach": 1543.54,
   "mount-kisco": 576.09,
   "mount-tremper": 2792.07,
-  "new-york": 14394.680000000002,
+  "new-york": 13197.050000000001,
   "queens": 5445.14,
   "rhinebeck": 567.97,
   "suffolk-county": 1.0,
@@ -21,8 +21,6 @@
   "woodside": 790.43
  },
  "generated": "2027-01-01T08:14:59.999763+00:00",
- "service": {
-  "security-camera-installation": 1.0
- },
+ "service": {},
  "window_days": 30
 }
