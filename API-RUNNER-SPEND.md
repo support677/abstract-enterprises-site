@@ -712,3 +712,4 @@ UTC time | cost | summary
 2027-01-02T07:56Z | $0.06 | (factory) gsc questions: 2 built
 2027-01-02T07:56Z | $0.00 | (factory) how-to guides: 0 built
 2027-01-02T07:56Z | $0.00 | (factory) audit 300 pages (441/3457 pass so far), 0 queued for rebuild; new pages on hold (daily limit reached or before the start date); Google is catching up
+2027-01-02T10:47Z | $0.03 | (factory) ChatGPT gap check 2026-12-28: left out of 15 of 15 answers, read 50 of 60 pages, 10 answer pages queued
