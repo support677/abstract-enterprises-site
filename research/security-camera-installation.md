@@ -6397,3 +6397,80 @@ Sources:
 - https://www.yelp.com/biz/queens-spy-shop-new-york
 - https://www.yelp.com/biz/mr-fixer-nyc-queens-2
 - https://www.yellowpages.com/hamilton-beach-ny/security-equipment-systems-consultants
+
+## Auburndale, Queens — /security-camera-installation-auburndale-queens-ny (factory research, 2027-01-02)
+
+- A Queens installer says it serves Auburndale and installs cameras, access control, video intercoms, and alarms for homes, co-ops, offices, and storefronts; it describes cable runs inside walls or in surface raceway. https://queenslockandtech.com/
+- A Queens installer lists single- and multifamily homes, apartment buildings, stores, restaurants, offices, houses of worship, and pharmacies as property types it serves. This is a provider’s service description, not independent evidence of Auburndale’s building mix. https://www.uasecurity.com/security-camera-system-installation-queens-new-york.htm
+- A Queens provider gives example installed prices of $1,200–$1,800 for a four-camera system and $2,500–$3,600 for an eight-camera system; these are that provider’s advertised estimates, not verified Auburndale prices. https://www.uasecurity.com/security-camera-system-installation-queens-new-york.htm
+- Another Queens provider advertises a four-camera residential installation starting at $950 and says larger commercial systems vary with camera count, property size, and access-control integration. This is a provider quote, not an independent local price benchmark. https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens-ny
+- A Queens installer describes camera work at storefronts, lobbies, hallways, stoops, and back doors, and lists Auburndale among its service areas. https://tnsdoors.com/
+- **HPD violations, 311 complaints, DOB permits, and LPC rules specifically bearing on Auburndale camera installation:** EMPTY — no relevant records or rules were established in the available search results.
+- **Auburndale-specific local news, Reddit discussions, business/block-level camera needs, and installation constraints:** EMPTY — no relevant results were established in the available search results.
+- **Google PAA/PASF, AnswerThePublic-style fan-out, Bing, DuckDuckGo, Quora, Yelp, and other platform questions or reviews:** EMPTY — the available results did not expose those features or provide verifiable platform-specific findings.
+
+### Questions people ask — Security Camera Installation in Auburndale
+
+- EMPTY — no real PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were available in the gathered results.
+
+### AI Overview — Security Camera Installation in Auburndale
+
+- EMPTY — no Google AI Overview text or cited sources were available in the gathered results.
+
+Sources:
+- https://www.uasecurity.com/security-camera-system-installation-queens-new-york.htm
+- https://queenslockandtech.com/
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens-ny
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-queens-ny
+- https://www.abstractenterprisessecuritysystems.com/resources/nyc-security-installation-prices/
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-queens
+- https://www.securitycamerainstallationqueensny.com/
+- https://770doorswindows.com/cctv-installation-near-me/
+- https://www.abstractenterprisessecuritysystems.com/ring-camera-installation-prices-queens
+- https://nio-tech.net/queens/
+- https://www.abstractenterprisessecuritysystems.com/affordable-security-cameras-new-york
+- https://tnsdoors.com/
+- https://www.abstractenterprisessecuritysystems.com/home-automation-installation-queens
+
+## Baisley Park, Queens — /security-camera-installation-baisley-park-queens-ny (factory research, 2027-01-02)
+
+- A Queens installer says it serves single-family and multifamily homes, apartment buildings, stores, restaurants, offices, houses of worship, and pharmacies; its page does not establish which of these building types are present on specific Baisley Park blocks. — https://www.uasecurity.com/security-camera-system-installation-queens-new-york.htm
+- NYC capital-construction project data lists “Baisley Park Installation of Security Cameras,” “Baisley Park Houses Installation of Security Cameras,” and a CCTV system for all 27 buildings at Baisley Houses. This is direct evidence of public-housing camera projects, not a current inventory of cameras or a description of private-building wiring. — https://www.nyc.gov/assets/omb/downloads/pdf/cpd5-23qn.pdf
+- A Queens installer advertises no-drill adhesive-plate camera installations inside NYCHA units, including Baisley Park, with examples such as an interior front-door view, kitchen entry, and window-facing view through glass. This is a vendor’s description, not an independently verified NYCHA rule or approval. — https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-queens-ny
+- Queens pricing varies substantially by vendor and stated package: one advertises a four-camera system at $1,200–$1,800, while another advertises a four-camera residential system starting at $950 and a broader residential range of $1,062–$2,500. These are advertised prices, not a Baisley Park quote. — https://www.uasecurity.com/security-camera-system-installation-queens-new-york.htm
+- A vendor’s published job-data page reports a Queens median camera job of $850, based on 24 jobs; the page does not identify Baisley Park jobs or establish that the sample represents the neighborhood. — https://www.abstractenterprisessecuritysystems.com/resources/nyc-security-installation-prices/
+- EMPTY — Baisley Park-specific HPD violations, 311 complaints, DOB permits, and LPC rules relevant to camera installation were not established by the available search results.
+- EMPTY — Local news or Reddit discussions specifically about security camera installation in Baisley Park were not established by the available search results.
+- EMPTY — Specific businesses or blocks in Baisley Park where camera installation is especially relevant were not established by the available search results.
+
+### Questions people ask — Security Camera Installation in Baisley Park
+
+- EMPTY — Google People Also Ask questions were not available in the gathered results.
+- EMPTY — Google People Also Search For / related searches were not available in the gathered results.
+- EMPTY — AnswerThePublic-style question fan-out was not available in the gathered results.
+- EMPTY — Bing questions were not available in the gathered results.
+- EMPTY — DuckDuckGo questions were not available in the gathered results.
+- EMPTY — Reddit questions or threads were not available in the gathered results.
+- EMPTY — Quora questions were not available in the gathered results.
+- EMPTY — Yelp complaints or praise about nearby similar services were not available in the gathered results.
+- EMPTY — X, YouTube, TikTok, Hacker News, and Polymarket questions were not available in the gathered results.
+
+### AI Overview — Security Camera Installation in Baisley Park
+
+- EMPTY — No Google AI Overview text or cited sources were available in the gathered results for “security camera installation Baisley Park” or “security camera installation cost Queens.”
+
+Sources:
+- https://www.uasecurity.com/security-camera-system-installation-queens-new-york.htm
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-queens-ny
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-queens-ny
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-queens
+- https://www.abstractenterprisessecuritysystems.com/resources/nyc-security-installation-prices/
+- https://www.securitycamerainstallationqueensny.com/
+- https://www.abstractenterprisessecuritysystems.com/ring-camera-installation-prices-queens
+- https://www.365securitysolution.com/security-cameras.html
+- https://www.4wires.com/security-camera-installation/queens/
+- https://www.nyc.gov/assets/omb/downloads/pdf/cpd5-23qn.pdf
