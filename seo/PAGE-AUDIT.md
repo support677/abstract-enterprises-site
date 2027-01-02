@@ -1,20 +1,20 @@
-# Blueprint audit (2027-01-01 22:36 UTC)
+# Blueprint audit (2027-01-02 01:50 UTC)
 
-Checked so far: 3,455 of 3,458 service pages (sweep position 964).
-Pass the full blueprint check: 435. Fail: 3,020.
+Checked so far: 3,456 of 3,458 service pages (sweep position 1,264).
+Pass the full blueprint check: 439. Fail: 3,017.
 Sent back to the factory for a rebuild this run: 0
 
 ## Most common failures
 
-- 2,848 pages: missing <meta> twitter:image
-- 2,846 pages: no visible X date
-- 2,780 pages: missing <meta> twitter:description
-- 2,780 pages: missing <meta> twitter:title
-- 2,764 pages: missing <meta> twitter:card
+- 2,845 pages: missing <meta> twitter:image
+- 2,843 pages: no visible X date
+- 2,777 pages: missing <meta> twitter:description
+- 2,777 pages: missing <meta> twitter:title
+- 2,761 pages: missing <meta> twitter:card
 - 2,506 pages: exact warranty text missing or altered (see WARRANTY in tools/check_page.py)
 - 2,500 pages: schema AggregateRating is not ratingValue N / reviewCount N
 - 2,490 pages: rating N / N not shown in visible text
-- 1,899 pages: missing <meta> og:description
+- 1,896 pages: missing <meta> og:description
 - 1,825 pages: rendered word count N (required N-N)
 - 1,811 pages: N figure images (exactly N required)
 - 1,779 pages: no dateModified in schema
@@ -24,9 +24,9 @@ Sent back to the factory for a rebuild this run: 0
 - 1,529 pages: no HowTo schema
 - 1,468 pages: N /api/contact forms (hero + detail required)
 - 1,464 pages: no BreadcrumbList schema
-- 1,386 pages: Service schema: no offers (Offer with the area's starting price)
+- 1,383 pages: Service schema: no offers (Offer with the area's starting price)
 - 1,347 pages: meta description is N chars (required N-N)
-- 1,294 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
+- 1,291 pages: answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X
 - 979 pages: missing <meta> og:url
 - 973 pages: missing <meta> og:title
 - 734 pages: no LocalBusiness schema
