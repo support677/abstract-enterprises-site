@@ -40,11 +40,11 @@ LIVE | poe-camera-installation-ulster-county | PoE Camera Installation | Ulster 
 LIVE | video-surveillance-installation-nyc | Video Surveillance Installation | NYC hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | video-surveillance-installation-long-island | Video Surveillance Installation | Long Island hub | up / | (800) 486-0943 | GBP Brooklyn
 LIVE | video-surveillance-installation-hudson-valley | Video Surveillance Installation | Hudson Valley hub | up / | (800) 486-0943 | GBP Bronx
-REBUILD | security-camera-installation-parkville-brooklyn-ny | Security Camera Installation | Parkville, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
+BUILDING 2027-01-02T01:59Z factory REBUILD | security-camera-installation-parkville-brooklyn-ny | Security Camera Installation | Parkville, Brooklyn | up /security-camera-installation-brooklyn-ny | (347) 934-8335 | GBP Brooklyn
 LIVE | intercom-repair-bath-beach-brooklyn-ny | Intercom Repair | Bath Beach, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-TODO | security-camera-installation-auburndale-queens-ny | Security Camera Installation | Auburndale, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
+BUILDING 2027-01-02T01:59Z factory | security-camera-installation-auburndale-queens-ny | Security Camera Installation | Auburndale, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
 LIVE | intercom-repair-bensonhurst-brooklyn-ny | Intercom Repair | Bensonhurst, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
-TODO | security-camera-installation-baisley-park-queens-ny | Security Camera Installation | Baisley Park, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
+BUILDING 2027-01-02T01:59Z factory | security-camera-installation-baisley-park-queens-ny | Security Camera Installation | Baisley Park, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
 TODO | security-camera-installation-arverne-queens-ny | Security Camera Installation | Arverne, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
 LIVE | intercom-repair-bay-ridge-brooklyn-ny | Intercom Repair | Bay Ridge, Brooklyn | up /intercom-repair-brooklyn | (347) 934-8335 | GBP Brooklyn
 TODO | security-camera-installation-astoria-queens-ny | Security Camera Installation | Astoria, Queens | up /security-camera-installation-queens | (347) 434-6392 | GBP Bronx
@@ -189,8 +189,8 @@ LIVE | blink-camera-repair-sullivan-county | Blink Camera Repair | Sullivan | up
 LIVE | cctv-repair-manhattan | CCTV Repair | Manhattan | up /cctv-repair-nyc | (929) 560-0737 | GBP Bronx
 LIVE | cctv-repair-brooklyn | CCTV Repair | Brooklyn | up /cctv-repair-nyc | (347) 934-8335 | GBP Brooklyn
 LIVE | cctv-repair-queens | CCTV Repair | Queens | up /cctv-repair-nyc | (347) 434-6392 | GBP Bronx
-REBUILD | cctv-repair-bronx | CCTV Repair | Bronx | up /cctv-repair-nyc | (646) 490-0629 | GBP Bronx
-REBUILD | cctv-repair-staten-island | CCTV Repair | Staten Island | up /cctv-repair-nyc | (347) 934-8335 | GBP Brooklyn
+BUILDING 2027-01-02T01:59Z factory REBUILD | cctv-repair-bronx | CCTV Repair | Bronx | up /cctv-repair-nyc | (646) 490-0629 | GBP Bronx
+BUILDING 2027-01-02T01:59Z factory REBUILD | cctv-repair-staten-island | CCTV Repair | Staten Island | up /cctv-repair-nyc | (347) 934-8335 | GBP Brooklyn
 REBUILD | cctv-repair-nassau-county | CCTV Repair | Nassau | up /cctv-repair-long-island | (516) 346-5778 | GBP Brooklyn
 REBUILD | cctv-repair-suffolk-county | CCTV Repair | Suffolk | up /cctv-repair-long-island | (631) 407-2884 | GBP Brooklyn
 REBUILD | cctv-repair-westchester-county | CCTV Repair | Westchester | up /cctv-repair-hudson-valley | (914) 877-2578 | GBP Bronx
@@ -769,8 +769,8 @@ LIVE | door-buzzer-repair-greenwood-heights-brooklyn-ny | Door Buzzer Repair | G
 LIVE | door-buzzer-repair-highland-park-brooklyn-ny | Door Buzzer Repair | Highland Park, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-manhattan-beach-brooklyn-ny | Door Buzzer Repair | Manhattan Beach, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 LIVE | door-buzzer-repair-mapleton-brooklyn-ny | Door Buzzer Repair | Mapleton, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-REBUILD | door-buzzer-repair-midwood-brooklyn-ny | Door Buzzer Repair | Midwood, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
-REBUILD | door-buzzer-repair-remsen-village-brooklyn-ny | Door Buzzer Repair | Remsen Village, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+BUILDING 2027-01-02T01:59Z factory REBUILD | door-buzzer-repair-midwood-brooklyn-ny | Door Buzzer Repair | Midwood, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
+BUILDING 2027-01-02T01:59Z factory REBUILD | door-buzzer-repair-remsen-village-brooklyn-ny | Door Buzzer Repair | Remsen Village, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-south-slope-brooklyn-ny | Door Buzzer Repair | South Slope, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-spring-creek-brooklyn-ny | Door Buzzer Repair | Spring Creek, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
 REBUILD | door-buzzer-repair-starrett-city-brooklyn-ny | Door Buzzer Repair | Starrett City, Brooklyn | up /door-buzzer-repair-brooklyn-new-york | (347) 934-8335 | GBP Brooklyn
@@ -2298,7 +2298,7 @@ TODO | wyze-camera-installation-ulster-county | Wyze Camera Installation | Ulste
 TODO | blink-camera-installation-manhattan | Blink Camera Installation | Manhattan | up /blink-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | blink-camera-installation-brooklyn | Blink Camera Installation | Brooklyn | up /blink-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | blink-camera-installation-queens | Blink Camera Installation | Queens | up /blink-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-TODO | blink-camera-installation-bronx | Blink Camera Installation | Bronx | up /blink-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+BUILDING 2027-01-02T01:59Z factory | blink-camera-installation-bronx | Blink Camera Installation | Bronx | up /blink-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | blink-camera-installation-staten-island | Blink Camera Installation | Staten Island | up /blink-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | blink-camera-installation-nassau-county | Blink Camera Installation | Nassau | up /blink-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | blink-camera-installation-suffolk-county | Blink Camera Installation | Suffolk | up /blink-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
@@ -2311,7 +2311,7 @@ TODO | blink-camera-installation-ulster-county | Blink Camera Installation | Uls
 TODO | tp-link-tapo-camera-installation-manhattan | Tapo Camera Installation | Manhattan | up /tp-link-tapo-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 LIVE | tp-link-tapo-camera-installation-brooklyn | Tapo Camera Installation | Brooklyn | up /tp-link-tapo-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | tp-link-tapo-camera-installation-queens | Tapo Camera Installation | Queens | up /tp-link-tapo-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-TODO | tp-link-tapo-camera-installation-bronx | Tapo Camera Installation | Bronx | up /tp-link-tapo-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+BUILDING 2027-01-02T01:59Z factory | tp-link-tapo-camera-installation-bronx | Tapo Camera Installation | Bronx | up /tp-link-tapo-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | tp-link-tapo-camera-installation-staten-island | Tapo Camera Installation | Staten Island | up /tp-link-tapo-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | tp-link-tapo-camera-installation-nassau-county | Tapo Camera Installation | Nassau | up /tp-link-tapo-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | tp-link-tapo-camera-installation-suffolk-county | Tapo Camera Installation | Suffolk | up /tp-link-tapo-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
@@ -2324,7 +2324,7 @@ TODO | tp-link-tapo-camera-installation-ulster-county | Tapo Camera Installation
 TODO | amcrest-camera-installation-manhattan | Amcrest Camera Installation | Manhattan | up /amcrest-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 LIVE | amcrest-camera-installation-brooklyn | Amcrest Camera Installation | Brooklyn | up /amcrest-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | amcrest-camera-installation-queens | Amcrest Camera Installation | Queens | up /amcrest-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-TODO | amcrest-camera-installation-bronx | Amcrest Camera Installation | Bronx | up /amcrest-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+BUILDING 2027-01-02T01:59Z factory | amcrest-camera-installation-bronx | Amcrest Camera Installation | Bronx | up /amcrest-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | amcrest-camera-installation-staten-island | Amcrest Camera Installation | Staten Island | up /amcrest-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | amcrest-camera-installation-nassau-county | Amcrest Camera Installation | Nassau | up /amcrest-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | amcrest-camera-installation-suffolk-county | Amcrest Camera Installation | Suffolk | up /amcrest-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
