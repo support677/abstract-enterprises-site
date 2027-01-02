@@ -650,20 +650,22 @@
  {
   "query": "How is access control installation done in an occupied building?",
   "slug": "how-is-access-control-installation-done-in-an-occupied-building",
-  "status": "todo",
+  "status": "built",
   "added": "2027-01-02",
   "source": "ai-gap",
   "lost": "2026-12-28",
-  "page": "https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc",
+  "built": "2027-01-02"
  },
  {
   "query": "What types of security systems are available for commercial buildings?",
   "slug": "what-types-of-security-systems-are-available-for-commercial-buildings",
-  "status": "todo",
+  "status": "built",
   "added": "2027-01-02",
   "source": "ai-gap",
   "lost": "2026-12-28",
-  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc",
+  "built": "2027-01-02"
  },
  {
   "query": "How does a video intercom system work?",

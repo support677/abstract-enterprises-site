@@ -189,3 +189,8 @@ A longer version with every borough and county page is at https://www.abstracten
 - [Privacy policy](https://www.abstractenterprisessecuritysystems.com/privacy-policy)
 
 ---
+
+## Answers
+Direct answers to long questions people search.
+- [How is access control installation done in an occupied building?](https://www.abstractenterprisessecuritysystems.com/answers/how-is-access-control-installation-done-in-an-occupied-building/): Access control in an occupied building is typically installed as a phased retrofit: survey the doors and existing systems, agree on entry and exit procedures, then install and test hardware and wiring
+- [What types of security systems are available for commercial buildings?](https://www.abstractenterprisessecuritysystems.com/answers/what-types-of-security-systems-are-available-for-commercial-buildings/): Commercial buildings can use video surveillance, access control, intrusion alarms, intercoms, and integrated security platforms, often supported by structured cabling and separate fire-alarm and life-

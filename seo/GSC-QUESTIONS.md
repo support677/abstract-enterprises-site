@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2027-01-02: 2 built, $0.06
+Last run 2027-01-02: 2 built, $0.07
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -68,3 +68,13 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | Are home intercoms still a thing? |  |  |  | built |
 | Where not to put security cameras? |  |  |  | built |
 | Do PoE cameras need a junction box? |  |  |  | built |
+| How is access control installation done in an occupied building? |  |  |  | built |
+| What types of security systems are available for commercial buildings? |  |  |  | built |
+| How does a video intercom system work? |  |  |  | todo |
+| How can I integrate access control with my existing door hardware? |  |  |  | todo |
+| What types of doors need access control in a commercial building? |  |  |  | todo |
+| How does a video intercom let tenants answer the door from their phone? |  |  |  | todo |
+| How does an IP video intercom system let me see and talk to visitors from my phone? |  |  |  | todo |
+| Do technicians need access to every apartment during an intercom installation? |  |  |  | todo |
+| What are the advantages of installing a video intercom in an apartment building? |  |  |  | todo |
+| What are the requirements for installing an alarm system in a commercial building? |  |  |  | todo |
