@@ -590,20 +590,22 @@
  {
   "query": "What security cameras and access control does a hotel need?",
   "slug": "what-security-cameras-and-access-control-does-a-hotel-need",
-  "status": "todo",
+  "status": "built",
   "added": "2027-01-02",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc",
+  "built": "2027-01-02"
  },
  {
   "query": "Is phone access control better than key cards for a building?",
   "slug": "is-phone-access-control-better-than-key-cards-for-a-building",
-  "status": "todo",
+  "status": "built",
   "added": "2027-01-02",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/access-control-installation-nyc",
+  "built": "2027-01-02"
  },
  {
   "query": "Which company is best for CCTV?",
