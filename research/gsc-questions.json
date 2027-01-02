@@ -610,20 +610,22 @@
  {
   "query": "Which company is best for CCTV?",
   "slug": "which-company-is-best-for-cctv",
-  "status": "todo",
+  "status": "built",
   "added": "2027-01-02",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/cctv-installation-nyc",
+  "built": "2027-01-02"
  },
  {
   "query": "Are home intercoms still a thing?",
   "slug": "are-home-intercoms-still-a-thing",
-  "status": "todo",
+  "status": "built",
   "added": "2027-01-02",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/intercom-installation-nyc",
+  "built": "2027-01-02"
  },
  {
   "query": "Where not to put security cameras?",

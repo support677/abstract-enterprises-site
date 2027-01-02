@@ -1,6 +1,6 @@
 # Long-question answer pages (Search Console, 8+ words)
 
-Last run 2027-01-02: 2 built, $0.08; 0 long questions in Search Console -> 0 new
+Last run 2027-01-02: 2 built, $0.08
 
 Positions 8-15 build first. Existing pages are never edited - every question gets a new page under /answers/.
 
@@ -64,7 +64,7 @@ Positions 8-15 build first. Existing pages are never edited - every question get
 | Do CCTV cameras need servicing? |  |  |  | built |
 | What security cameras and access control does a hotel need? |  |  |  | built |
 | Is phone access control better than key cards for a building? |  |  |  | built |
-| Which company is best for CCTV? |  |  |  | todo |
-| Are home intercoms still a thing? |  |  |  | todo |
+| Which company is best for CCTV? |  |  |  | built |
+| Are home intercoms still a thing? |  |  |  | built |
 | Where not to put security cameras? |  |  |  | todo |
 | Do PoE cameras need a junction box? |  |  |  | todo |
