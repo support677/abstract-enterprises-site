@@ -630,19 +630,21 @@
  {
   "query": "Where not to put security cameras?",
   "slug": "where-not-to-put-security-cameras",
-  "status": "todo",
+  "status": "built",
   "added": "2027-01-02",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/security-camera-installation-nyc",
+  "built": "2027-01-02"
  },
  {
   "query": "Do PoE cameras need a junction box?",
   "slug": "do-poe-cameras-need-a-junction-box",
-  "status": "todo",
+  "status": "built",
   "added": "2027-01-02",
   "source": "ai-search",
   "also": [],
-  "page": "https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-nyc"
+  "page": "https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-nyc",
+  "built": "2027-01-02"
  }
 ]
