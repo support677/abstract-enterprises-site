@@ -2298,7 +2298,7 @@ TODO | wyze-camera-installation-ulster-county | Wyze Camera Installation | Ulste
 TODO | blink-camera-installation-manhattan | Blink Camera Installation | Manhattan | up /blink-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 REBUILD | blink-camera-installation-brooklyn | Blink Camera Installation | Brooklyn | up /blink-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | blink-camera-installation-queens | Blink Camera Installation | Queens | up /blink-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2027-01-02T01:59Z factory | blink-camera-installation-bronx | Blink Camera Installation | Bronx | up /blink-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+LIVE | blink-camera-installation-bronx | Blink Camera Installation | Bronx | up /blink-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | blink-camera-installation-staten-island | Blink Camera Installation | Staten Island | up /blink-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | blink-camera-installation-nassau-county | Blink Camera Installation | Nassau | up /blink-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | blink-camera-installation-suffolk-county | Blink Camera Installation | Suffolk | up /blink-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn

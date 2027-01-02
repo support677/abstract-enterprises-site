@@ -292,3 +292,38 @@ None of these came from PAA, PASF, AnswerThePublic, Bing, DuckDuckGo, Reddit or 
 - How many cameras does a typical brownstone need? — Seneca Security FAQ — https://senecasecurity.com/services/security-cameras/brownstones/
 - Do you need Wi-Fi to set up the Blink camera? / Do I need a Sync Module for my Blink camera to function? / What should I do if my Blink camera is offline? — Wasserstein FAQ — https://wasserstein-home.com/blogs/smart-home/how-to-set-up-blink-outdoor-camera-in-6-easy-steps
 - Reddit: EMPTY. Yelp questions: EMPTY.
+
+## Bronx, Bronx — /blink-camera-installation-bronx (factory research, 2027-01-02)
+
+- A Bronx-specific installer page advertises Blink installation at **$270–$390 per camera** and a **four-camera package from $1,252**, including mounting, up to 100 feet of wiring per camera, and app setup. These are the business’s advertised prices, not independently verified market rates: https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-prices-bronx
+- The same page lists plug-in Mini cameras, a panoramic setup, and wired floodlight models; it notes that 120V floodlight wiring is handled by an electrician. This supports distinguishing plug-in or battery-powered camera placement from work involving line-voltage wiring: https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-prices-bronx
+- A Bronx apartment-building security page identifies possible shared-building camera locations including entrances and vestibules, lobbies, elevator areas, laundry and storage rooms, package areas, cellar corridors, yards or driveways, and roof bulkheads. It discusses building security generally, not Blink-specific installation conditions: https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+- A Bronx wireless-camera service page describes detached-home porch installations in Riverdale, Country Club, Throgs Neck, and Pelham Bay, with mounting, Wi-Fi or LTE setup, app pairing, and motion-zone tuning. It is not Blink-specific evidence: https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
+- **HPD violations, 311 complaints, DOB permits, and LPC rules specifically bearing on Blink camera installation in the Bronx:** EMPTY. The available search results did not establish any relevant, verified city record or rule.
+- **Local news, Reddit threads, Yelp feedback, and other local discussion specifically about Blink installation in the Bronx:** EMPTY. The available search results did not surface a verifiable item.
+- **Google PAA/PASF, AnswerThePublic-style results, Bing and DuckDuckGo questions, Quora, and Google AI Overview:** EMPTY. The available search results did not provide those results, so no questions or AI Overview claims can be reported as observed.
+
+### Questions people ask — Blink Camera Installation in Bronx
+
+- EMPTY — PAA / PASF / AnswerThePublic / Bing / DuckDuckGo / Reddit / Quora / Yelp / X / YouTube / TikTok / Hacker News / Polymarket — EMPTY
+
+### AI Overview — Blink Camera Installation in Bronx
+
+- EMPTY
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-prices-bronx
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-prices-nyc
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-prices-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-prices-westchester-county
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-prices-nassau-county
+- https://www.abstractenterprisessecuritysystems.com/wireless-camera-installation-bronx-ny
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-hudson-valley
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-long-island
+- https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
+- https://abstractcameranewyork.net/cctv-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-prices-brooklyn
+- https://www.abstractenterprisessecuritysystems.com/poe-camera-installation-bronx
+- https://www.abstractenterprisessecuritysystems.com/blink-camera-installation-prices-manhattan
+- https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-suffolk-county
+- https://www.abstractenterprisessecuritysystems.com/reolink-camera-installation-nyc
