@@ -197,4 +197,9 @@ Local best-of lists with video walkthroughs, every fact sourced.
 ## Answers
 Direct answers to long questions people search.
 - [What security cameras and access control does a hotel need?](https://www.abstractenterprisessecuritysystems.com/answers/what-security-cameras-and-access-control-does-a-hotel-need/): A New York hotel needs a site-specific security plan rather than a fixed camera count or one standard package, typically combining video surveillance of entrances, lobby, corridors, elevators, service
-- [Is phone access control better than key cards for a building?](https://www.abstractenterprisessecuritysystems.com/answers/is-phone-access-control-better-than-key-cards-for-a-building/): Phone access control is not universally better than key cards for a building; it can simplify issuing and revoking credentials, but cards are often more dependable for people who do not want to use a 
+- [Is phone access control better than key cards for a building?](https://www.abstractenterprisessecuritysystems.com/answers/is-phone-access-control-better-than-key-cards-for-a-building/): Phone access control is not universally better than key cards for a building; it can simplify issuing and revoking credentials, but cards are often more dependable for people who do not want to use a
+
+## How-to guides
+Step-by-step guides written from real customer questions.
+- [How to re-add a deleted camera in the DMSS app](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-re-add-a-deleted-camera-in-the-dmss-app/): Open DMSS, tap + on the home page, and add the camera again by scanning its QR code or entering its serial number. If the camera is initialized, you may also be able to add it by IP/domain or online-d
+- [How to manage user accounts in the Akuvox SmartPlus app](https://www.abstractenterprisessecuritysystems.com/how-to-guides/how-to-manage-user-accounts-in-the-akuvox-smartplus-app/): In the Akuvox SmartPlus app, end users with the Enduser role manage family-member accounts under Me > Family Members. Installers and property managers create resident or user accounts in the SmartPlus

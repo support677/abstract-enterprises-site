@@ -50,7 +50,7 @@
   "title": "How to fix a DoorBird app that says it can't connect",
   "brand": "doorbird",
   "model": "",
-  "asked": 15,
+  "asked": 16,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -80,7 +80,7 @@
   "title": "How to turn on the white light at night on a Dahua XVR camera",
   "brand": "dahua",
   "model": "",
-  "asked": 8,
+  "asked": 9,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -90,7 +90,7 @@
   "title": "How to fix a DoorBird system that is not logging on and is not working",
   "brand": "doorbird",
   "model": "",
-  "asked": 13,
+  "asked": 14,
   "status": "built",
   "added": "2026-12-17",
   "built": "2026-12-17"
@@ -211,7 +211,7 @@
   "title": "How to fix Dahua cameras not saving recordings in the DMSS app",
   "brand": "dahua",
   "model": "",
-  "asked": 13,
+  "asked": 14,
   "status": "skip",
   "added": "2026-12-17",
   "reason": "writer skipped: Research too thin: official sources do not provide a complete, current troubleshooting procedure for recordings not savi; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -581,7 +581,7 @@
   "title": "How to view a Dahua DVR from the phone app",
   "brand": "dahua",
   "model": "",
-  "asked": 3,
+  "asked": 4,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-21"
@@ -631,7 +631,7 @@
   "title": "How to turn off a temporary access code on an Akuvox intercom",
   "brand": "akuvox",
   "model": "",
-  "asked": 2,
+  "asked": 3,
   "status": "built",
   "added": "2026-12-19",
   "built": "2026-12-23"
@@ -721,7 +721,7 @@
   "title": "How to access DoorBird keypad settings",
   "brand": "doorbird",
   "model": "",
-  "asked": 3,
+  "asked": 5,
   "status": "skip",
   "added": "2026-12-21",
   "reason": "writer skipped: The available official DoorBird material is not sufficient to verify a complete, current procedure for accessing keypad ; fewer than 3 verified steps; no direct answer; verify fail: Dr"
@@ -911,7 +911,7 @@
   "title": "How to fix OSD time and name not showing on Dahua cameras after applying settings",
   "brand": "dahua",
   "model": "",
-  "asked": 1,
+  "asked": 2,
   "status": "skip",
   "added": "2026-12-28",
   "reason": "writer skipped: Research does not establish a verified fix for OSD time and name not showing after applying settings, nor does it provid; fewer than 3 verified steps; no direct answer; verify fail: Re"
@@ -931,7 +931,7 @@
   "title": "How to fix a DoorBird intercom that has no ringtone",
   "brand": "doorbird",
   "model": "",
-  "asked": 3,
+  "asked": 4,
   "status": "built",
   "added": "2026-12-29",
   "built": "2026-12-29"
@@ -1125,5 +1125,35 @@
   "status": "skip",
   "added": "2027-01-01",
   "reason": "writer skipped: Research does not establish a complete, current troubleshooting procedure for DMSS connection failures or recorder recor; fewer than 3 verified steps; no direct answer"
+ },
+ {
+  "slug": "how-to-re-add-a-deleted-camera-in-the-dmss-app",
+  "title": "How to re-add a deleted camera in the DMSS app",
+  "brand": "dahua",
+  "model": "",
+  "asked": 1,
+  "status": "built",
+  "added": "2027-01-02",
+  "built": "2027-01-02"
+ },
+ {
+  "slug": "how-to-change-the-doorbird-pin",
+  "title": "How to change the DoorBird PIN",
+  "brand": "doorbird",
+  "model": "",
+  "asked": 1,
+  "status": "skip",
+  "added": "2027-01-02",
+  "reason": "writer skipped: Research is too thin to publish verified steps. DoorBird's official materials confirm keypad PINs are configured in the ; fewer than 3 verified steps; no direct answer; verify fail: Re"
+ },
+ {
+  "slug": "how-to-manage-user-accounts-in-the-akuvox-smartplus-app",
+  "title": "How to manage user accounts in the Akuvox SmartPlus app",
+  "brand": "akuvox",
+  "model": "",
+  "asked": 1,
+  "status": "built",
+  "added": "2027-01-02",
+  "built": "2027-01-02"
  }
 ]
