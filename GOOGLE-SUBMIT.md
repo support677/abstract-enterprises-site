@@ -4501,3 +4501,4 @@ Run 2026-11-10 morning (scheduled, Claude in Chrome on Anwar's computer, account
 2027-01-02 | https://www.abstractenterprisessecuritysystems.com/door-buzzer-repair-midwood-brooklyn-ny | QUEUED
 2027-01-02 | https://www.abstractenterprisessecuritysystems.com/tp-link-tapo-camera-installation-bronx | QUEUED
 2027-01-02 | https://www.abstractenterprisessecuritysystems.com/cctv-repair-bronx | QUEUED
+2027-01-02 | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-baisley-park-queens-ny | QUEUED
