@@ -78,7 +78,7 @@
 "kinds": []
 },
 "_": {
-"cursor": 1564
+"cursor": 1864
 },
 "access-control-installation-allerton-bronx-ny": {
 "checked": "2027-01-01",
@@ -83226,7 +83226,7 @@
 ]
 },
 "geovision-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 269,
 "first": [
 "rendered word count 4,043 (required 12,000-25,000)",
@@ -83336,7 +83336,7 @@
 ]
 },
 "geovision-camera-installation-prices-long-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 283,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -83446,7 +83446,7 @@
 ]
 },
 "geovision-camera-installation-prices-manhattan": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 284,
 "first": [
 "rendered word count 3,953 (required 12,000-25,000)",
@@ -83557,7 +83557,7 @@
 ]
 },
 "geovision-camera-installation-prices-nassau-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -83668,7 +83668,7 @@
 ]
 },
 "geovision-camera-installation-prices-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 283,
 "first": [
 "rendered word count 3,953 (required 12,000-25,000)",
@@ -83778,7 +83778,7 @@
 ]
 },
 "geovision-camera-installation-prices-orange-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -83889,7 +83889,7 @@
 ]
 },
 "geovision-camera-installation-prices-putnam-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -84000,7 +84000,7 @@
 ]
 },
 "geovision-camera-installation-prices-queens": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 284,
 "first": [
 "rendered word count 3,953 (required 12,000-25,000)",
@@ -84111,7 +84111,7 @@
 ]
 },
 "geovision-camera-installation-prices-rockland-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -84222,7 +84222,7 @@
 ]
 },
 "geovision-camera-installation-prices-staten-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 279,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -84330,7 +84330,7 @@
 ]
 },
 "geovision-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -84441,7 +84441,7 @@
 ]
 },
 "geovision-camera-installation-prices-ulster-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -84552,7 +84552,7 @@
 ]
 },
 "geovision-camera-installation-prices-westchester-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 284,
 "first": [
 "rendered word count 3,998 (required 12,000-25,000)",
@@ -84663,7 +84663,7 @@
 ]
 },
 "google-nest-camera-installation-brooklyn": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -84687,7 +84687,7 @@
 ]
 },
 "google-nest-camera-installation-hudson-valley": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -84712,7 +84712,7 @@
 ]
 },
 "google-nest-camera-installation-long-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -84737,7 +84737,7 @@
 ]
 },
 "google-nest-camera-installation-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -84762,7 +84762,7 @@
 ]
 },
 "google-nest-camera-installation-prices-bronx": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 139,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -84835,7 +84835,7 @@
 ]
 },
 "google-nest-camera-installation-prices-brooklyn": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 139,
 "first": [
 "rendered word count 1,314 (required 12,000-25,000)",
@@ -84908,7 +84908,7 @@
 ]
 },
 "google-nest-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -84984,7 +84984,7 @@
 ]
 },
 "google-nest-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 129,
 "first": [
 "rendered word count 1,400 (required 12,000-25,000)",
@@ -85059,7 +85059,7 @@
 ]
 },
 "google-nest-camera-installation-prices-long-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 143,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85134,7 +85134,7 @@
 ]
 },
 "google-nest-camera-installation-prices-manhattan": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 144,
 "first": [
 "rendered word count 1,314 (required 12,000-25,000)",
@@ -85210,7 +85210,7 @@
 ]
 },
 "google-nest-camera-installation-prices-nassau-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85286,7 +85286,7 @@
 ]
 },
 "google-nest-camera-installation-prices-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 143,
 "first": [
 "rendered word count 1,324 (required 12,000-25,000)",
@@ -85361,7 +85361,7 @@
 ]
 },
 "google-nest-camera-installation-prices-orange-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85437,7 +85437,7 @@
 ]
 },
 "google-nest-camera-installation-prices-putnam-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85513,7 +85513,7 @@
 ]
 },
 "google-nest-camera-installation-prices-queens": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 144,
 "first": [
 "rendered word count 1,314 (required 12,000-25,000)",
@@ -85589,7 +85589,7 @@
 ]
 },
 "google-nest-camera-installation-prices-rockland-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85665,7 +85665,7 @@
 ]
 },
 "google-nest-camera-installation-prices-staten-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 139,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85738,7 +85738,7 @@
 ]
 },
 "google-nest-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85814,7 +85814,7 @@
 ]
 },
 "google-nest-camera-installation-prices-ulster-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85890,7 +85890,7 @@
 ]
 },
 "google-nest-camera-installation-prices-westchester-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 144,
 "first": [
 "rendered word count 1,357 (required 12,000-25,000)",
@@ -85966,7 +85966,7 @@
 ]
 },
 "guarding-vision-app-support-repair-bronx": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 226,
 "first": [
 "rendered word count 3,759 (required 12,000-25,000)",
@@ -86069,7 +86069,7 @@
 ]
 },
 "guarding-vision-app-support-repair-brooklyn": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 226,
 "first": [
 "rendered word count 3,760 (required 12,000-25,000)",
@@ -86172,7 +86172,7 @@
 ]
 },
 "guarding-vision-app-support-repair-dutchess-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 227,
 "first": [
 "rendered word count 3,765 (required 12,000-25,000)",
@@ -86276,7 +86276,7 @@
 ]
 },
 "guarding-vision-app-support-repair-hudson-valley": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 218,
 "first": [
 "rendered word count 3,773 (required 12,000-25,000)",
@@ -86371,7 +86371,7 @@
 ]
 },
 "guarding-vision-app-support-repair-long-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 212,
 "first": [
 "rendered word count 3,770 (required 12,000-25,000)",
@@ -86460,7 +86460,7 @@
 ]
 },
 "guarding-vision-app-support-repair-manhattan": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 226,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -86563,7 +86563,7 @@
 ]
 },
 "guarding-vision-app-support-repair-nassau-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 228,
 "first": [
 "rendered word count 3,775 (required 12,000-25,000)",
@@ -86668,7 +86668,7 @@
 ]
 },
 "guarding-vision-app-support-repair-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 226,
 "first": [
 "rendered word count 3,766 (required 12,000-25,000)",
@@ -86771,7 +86771,7 @@
 ]
 },
 "guarding-vision-app-support-repair-orange-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 227,
 "first": [
 "rendered word count 3,769 (required 12,000-25,000)",
@@ -86875,7 +86875,7 @@
 ]
 },
 "guarding-vision-app-support-repair-putnam-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 227,
 "first": [
 "rendered word count 3,764 (required 12,000-25,000)",
@@ -86979,7 +86979,7 @@
 ]
 },
 "guarding-vision-app-support-repair-queens": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 226,
 "first": [
 "rendered word count 3,756 (required 12,000-25,000)",
@@ -87082,7 +87082,7 @@
 ]
 },
 "guarding-vision-app-support-repair-rockland-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 227,
 "first": [
 "rendered word count 3,773 (required 12,000-25,000)",
@@ -87186,7 +87186,7 @@
 ]
 },
 "guarding-vision-app-support-repair-staten-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 226,
 "first": [
 "rendered word count 3,763 (required 12,000-25,000)",
@@ -87289,7 +87289,7 @@
 ]
 },
 "guarding-vision-app-support-repair-suffolk-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 228,
 "first": [
 "rendered word count 3,779 (required 12,000-25,000)",
@@ -87394,7 +87394,7 @@
 ]
 },
 "guarding-vision-app-support-repair-ulster-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 227,
 "first": [
 "rendered word count 3,771 (required 12,000-25,000)",
@@ -87498,7 +87498,7 @@
 ]
 },
 "guarding-vision-app-support-repair-westchester-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 227,
 "first": [
 "rendered word count 3,775 (required 12,000-25,000)",
@@ -87602,7 +87602,7 @@
 ]
 },
 "gw-security-camera-installation-prices-bronx": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 397,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -87670,7 +87670,7 @@
 ]
 },
 "gw-security-camera-installation-prices-brooklyn": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 397,
 "first": [
 "rendered word count 8,337 (required 12,000-25,000)",
@@ -87738,7 +87738,7 @@
 ]
 },
 "gw-security-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -87809,7 +87809,7 @@
 ]
 },
 "gw-security-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 387,
 "first": [
 "rendered word count 8,427 (required 12,000-25,000)",
@@ -87879,7 +87879,7 @@
 ]
 },
 "gw-security-camera-installation-prices-long-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 401,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -87949,7 +87949,7 @@
 ]
 },
 "gw-security-camera-installation-prices-manhattan": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 402,
 "first": [
 "rendered word count 8,337 (required 12,000-25,000)",
@@ -88020,7 +88020,7 @@
 ]
 },
 "gw-security-camera-installation-prices-nassau-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88091,7 +88091,7 @@
 ]
 },
 "gw-security-camera-installation-prices-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 401,
 "first": [
 "rendered word count 8,337 (required 12,000-25,000)",
@@ -88161,7 +88161,7 @@
 ]
 },
 "gw-security-camera-installation-prices-orange-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88232,7 +88232,7 @@
 ]
 },
 "gw-security-camera-installation-prices-putnam-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88303,7 +88303,7 @@
 ]
 },
 "gw-security-camera-installation-prices-queens": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 402,
 "first": [
 "rendered word count 8,337 (required 12,000-25,000)",
@@ -88374,7 +88374,7 @@
 ]
 },
 "gw-security-camera-installation-prices-rockland-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88445,7 +88445,7 @@
 ]
 },
 "gw-security-camera-installation-prices-staten-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 397,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88513,7 +88513,7 @@
 ]
 },
 "gw-security-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88584,7 +88584,7 @@
 ]
 },
 "gw-security-camera-installation-prices-ulster-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88655,7 +88655,7 @@
 ]
 },
 "gw-security-camera-installation-prices-westchester-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 402,
 "first": [
 "rendered word count 8,382 (required 12,000-25,000)",
@@ -88725,8 +88725,14 @@
 "visible phone (N) N-N is not approved for westchester-county"
 ]
 },
+"hanwha-camera-installation-bronx": {
+"checked": "2027-01-02",
+"fails": 0,
+"first": [],
+"kinds": []
+},
 "hanwha-camera-installation-brooklyn": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 9,
 "first": [
 "answer-first: first sentence must give the starting price $270 from /hanwha-camera-installation-prices-brooklyn: 'Hanwha camera installation in Brooklyn is mostly a wiring job in old masonry with a camera at the end of each '",
@@ -88747,7 +88753,7 @@
 ]
 },
 "hanwha-camera-installation-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -88774,7 +88780,7 @@
 ]
 },
 "hanwha-camera-installation-prices-bronx": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 346,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -88842,7 +88848,7 @@
 ]
 },
 "hanwha-camera-installation-prices-brooklyn": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 346,
 "first": [
 "rendered word count 4,123 (required 12,000-25,000)",
@@ -88910,7 +88916,7 @@
 ]
 },
 "hanwha-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -88981,7 +88987,7 @@
 ]
 },
 "hanwha-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 336,
 "first": [
 "rendered word count 4,211 (required 12,000-25,000)",
@@ -89051,7 +89057,7 @@
 ]
 },
 "hanwha-camera-installation-prices-long-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 350,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89121,7 +89127,7 @@
 ]
 },
 "hanwha-camera-installation-prices-manhattan": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 351,
 "first": [
 "rendered word count 4,123 (required 12,000-25,000)",
@@ -89192,7 +89198,7 @@
 ]
 },
 "hanwha-camera-installation-prices-nassau-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89263,7 +89269,7 @@
 ]
 },
 "hanwha-camera-installation-prices-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 350,
 "first": [
 "rendered word count 4,123 (required 12,000-25,000)",
@@ -89333,7 +89339,7 @@
 ]
 },
 "hanwha-camera-installation-prices-orange-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89404,7 +89410,7 @@
 ]
 },
 "hanwha-camera-installation-prices-putnam-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89475,7 +89481,7 @@
 ]
 },
 "hanwha-camera-installation-prices-queens": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 351,
 "first": [
 "rendered word count 4,123 (required 12,000-25,000)",
@@ -89546,7 +89552,7 @@
 ]
 },
 "hanwha-camera-installation-prices-rockland-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89617,7 +89623,7 @@
 ]
 },
 "hanwha-camera-installation-prices-staten-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 346,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89685,7 +89691,7 @@
 ]
 },
 "hanwha-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89756,7 +89762,7 @@
 ]
 },
 "hanwha-camera-installation-prices-ulster-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89827,7 +89833,7 @@
 ]
 },
 "hanwha-camera-installation-prices-westchester-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 351,
 "first": [
 "rendered word count 4,167 (required 12,000-25,000)",
@@ -89898,7 +89904,7 @@
 ]
 },
 "hik-connect-app-support-repair-bronx": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 215,
 "first": [
 "rendered word count 3,845 (required 12,000-25,000)",
@@ -89999,7 +90005,7 @@
 ]
 },
 "hik-connect-app-support-repair-brooklyn": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 215,
 "first": [
 "rendered word count 3,831 (required 12,000-25,000)",
@@ -90100,7 +90106,7 @@
 ]
 },
 "hik-connect-app-support-repair-dutchess-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 215,
 "first": [
 "rendered word count 3,839 (required 12,000-25,000)",
@@ -90201,7 +90207,7 @@
 ]
 },
 "hik-connect-app-support-repair-hudson-valley": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 212,
 "first": [
 "rendered word count 3,855 (required 12,000-25,000)",
@@ -90299,7 +90305,7 @@
 ]
 },
 "hik-connect-app-support-repair-long-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 212,
 "first": [
 "rendered word count 3,826 (required 12,000-25,000)",
@@ -90397,7 +90403,7 @@
 ]
 },
 "hik-connect-app-support-repair-manhattan": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -90421,7 +90427,7 @@
 ]
 },
 "hik-connect-app-support-repair-nassau-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 215,
 "first": [
 "rendered word count 3,844 (required 12,000-25,000)",
@@ -90522,7 +90528,7 @@
 ]
 },
 "hik-connect-app-support-repair-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 215,
 "first": [
 "rendered word count 3,805 (required 12,000-25,000)",
@@ -90623,7 +90629,7 @@
 ]
 },
 "hik-connect-app-support-repair-orange-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 215,
 "first": [
 "rendered word count 3,842 (required 12,000-25,000)",
@@ -90724,7 +90730,7 @@
 ]
 },
 "hik-connect-app-support-repair-putnam-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 215,
 "first": [
 "rendered word count 3,837 (required 12,000-25,000)",
@@ -90825,7 +90831,7 @@
 ]
 },
 "hik-connect-app-support-repair-queens": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 215,
 "first": [
 "rendered word count 3,836 (required 12,000-25,000)",
@@ -90926,7 +90932,7 @@
 ]
 },
 "hik-connect-app-support-repair-rockland-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 215,
 "first": [
 "rendered word count 3,841 (required 12,000-25,000)",
@@ -91027,7 +91033,7 @@
 ]
 },
 "hik-connect-app-support-repair-staten-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 215,
 "first": [
 "rendered word count 3,846 (required 12,000-25,000)",
@@ -91128,7 +91134,7 @@
 ]
 },
 "hik-connect-app-support-repair-suffolk-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 215,
 "first": [
 "rendered word count 3,842 (required 12,000-25,000)",
@@ -91229,7 +91235,7 @@
 ]
 },
 "hik-connect-app-support-repair-ulster-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 215,
 "first": [
 "rendered word count 3,836 (required 12,000-25,000)",
@@ -91330,7 +91336,7 @@
 ]
 },
 "hik-connect-app-support-repair-westchester-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 215,
 "first": [
 "rendered word count 3,844 (required 12,000-25,000)",
@@ -91431,55 +91437,55 @@
 ]
 },
 "hikvision-camera-repair-bronx": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-brooklyn": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-hudson-valley": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-long-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-queens": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-suffolk-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-camera-repair-westchester-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "hikvision-security-camera-installation-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 177,
 "first": [
 "rendered word count 4,660 (required 12,000-25,000)",
@@ -91550,7 +91556,7 @@
 ]
 },
 "hikvision-security-camera-installation-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 166,
 "first": [
 "rendered word count 4,637 (required 12,000-25,000)",
@@ -91620,7 +91626,7 @@
 ]
 },
 "hikvision-security-camera-installation-dutchess-county-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 221,
 "first": [
 "rendered word count 4,797 (required 12,000-25,000)",
@@ -91695,7 +91701,7 @@
 ]
 },
 "hikvision-security-camera-installation-hudson-valley-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 189,
 "first": [
 "rendered word count 4,908 (required 12,000-25,000)",
@@ -91761,7 +91767,7 @@
 ]
 },
 "hikvision-security-camera-installation-long-island-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -91785,7 +91791,7 @@
 ]
 },
 "hikvision-security-camera-installation-manhattan-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 151,
 "first": [
 "rendered word count 4,505 (required 12,000-25,000)",
@@ -91850,7 +91856,7 @@
 ]
 },
 "hikvision-security-camera-installation-nassau-county-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 210,
 "first": [
 "rendered word count 4,622 (required 12,000-25,000)",
@@ -91930,7 +91936,7 @@
 ]
 },
 "hikvision-security-camera-installation-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 134,
 "first": [
 "rendered word count 5,098 (required 12,000-25,000)",
@@ -91989,7 +91995,7 @@
 ]
 },
 "hikvision-security-camera-installation-orange-county-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 202,
 "first": [
 "rendered word count 4,800 (required 12,000-25,000)",
@@ -92065,7 +92071,7 @@
 ]
 },
 "hikvision-security-camera-installation-putnam-county-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 210,
 "first": [
 "rendered word count 4,774 (required 12,000-25,000)",
@@ -92142,7 +92148,7 @@
 ]
 },
 "hikvision-security-camera-installation-queens-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 188,
 "first": [
 "rendered word count 4,746 (required 12,000-25,000)",
@@ -92216,7 +92222,7 @@
 ]
 },
 "hikvision-security-camera-installation-rockland-county-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 208,
 "first": [
 "rendered word count 4,631 (required 12,000-25,000)",
@@ -92294,7 +92300,7 @@
 ]
 },
 "hikvision-security-camera-installation-staten-island-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 165,
 "first": [
 "rendered word count 4,795 (required 12,000-25,000)",
@@ -92369,7 +92375,7 @@
 ]
 },
 "hikvision-security-camera-installation-suffolk-county-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 183,
 "first": [
 "rendered word count 4,870 (required 12,000-25,000)",
@@ -92447,7 +92453,7 @@
 ]
 },
 "hikvision-security-camera-installation-ulster-county-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -92471,7 +92477,7 @@
 ]
 },
 "hikvision-security-camera-installation-westchester-county-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 12,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -92495,7 +92501,7 @@
 ]
 },
 "home-automation-dutchess-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 70,
 "first": [
 "rendered word count 7,589 (required 12,000-25,000)",
@@ -92552,7 +92558,7 @@
 ]
 },
 "home-automation-installation-bronx": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 78,
 "first": [
 "rendered word count 7,284 (required 12,000-25,000)",
@@ -92615,7 +92621,7 @@
 ]
 },
 "home-automation-installation-brooklyn": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 77,
 "first": [
 "rendered word count 8,013 (required 12,000-25,000)",
@@ -92677,7 +92683,7 @@
 ]
 },
 "home-automation-installation-hudson-valley": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 99,
 "first": [
 "rendered word count 7,817 (required 12,000-25,000)",
@@ -92743,7 +92749,7 @@
 ]
 },
 "home-automation-installation-long-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 98,
 "first": [
 "rendered word count 7,919 (required 12,000-25,000)",
@@ -92808,7 +92814,7 @@
 ]
 },
 "home-automation-installation-manhattan": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 100,
 "first": [
 "rendered word count 7,562 (required 12,000-25,000)",
@@ -92877,7 +92883,7 @@
 ]
 },
 "home-automation-installation-nassau-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 97,
 "first": [
 "rendered word count 7,569 (required 12,000-25,000)",
@@ -92945,7 +92951,7 @@
 ]
 },
 "home-automation-installation-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 86,
 "first": [
 "rendered word count 8,428 (required 12,000-25,000)",
@@ -93005,7 +93011,7 @@
 ]
 },
 "home-automation-installation-orange-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 98,
 "first": [
 "rendered word count 7,421 (required 12,000-25,000)",
@@ -93073,7 +93079,7 @@
 ]
 },
 "home-automation-installation-queens": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 96,
 "first": [
 "rendered word count 7,500 (required 12,000-25,000)",
@@ -93141,7 +93147,7 @@
 ]
 },
 "home-automation-installation-rockland-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 99,
 "first": [
 "rendered word count 7,418 (required 12,000-25,000)",
@@ -93209,7 +93215,7 @@
 ]
 },
 "home-automation-installation-staten-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 83,
 "first": [
 "rendered word count 7,354 (required 12,000-25,000)",
@@ -93276,7 +93282,7 @@
 ]
 },
 "home-automation-installation-westchester-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 78,
 "first": [
 "rendered word count 7,546 (required 12,000-25,000)",
@@ -93339,7 +93345,7 @@
 ]
 },
 "home-automation-putnam-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 68,
 "first": [
 "rendered word count 6,995 (required 12,000-25,000)",
@@ -93394,7 +93400,7 @@
 ]
 },
 "home-automation-suffolk-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 69,
 "first": [
 "rendered word count 7,653 (required 12,000-25,000)",
@@ -93451,7 +93457,7 @@
 ]
 },
 "home-automation-ulster-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 69,
 "first": [
 "rendered word count 8,008 (required 12,000-25,000)",
@@ -93507,7 +93513,7 @@
 ]
 },
 "home-security-system-installation-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 34,
 "first": [
 "rendered word count 1,474 (required 12,000-25,000)",
@@ -93551,7 +93557,7 @@
 ]
 },
 "honeywell-camera-installation-prices-bronx": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 241,
 "first": [
 "rendered word count 2,862 (required 12,000-25,000)",
@@ -93619,7 +93625,7 @@
 ]
 },
 "honeywell-camera-installation-prices-brooklyn": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 241,
 "first": [
 "rendered word count 2,817 (required 12,000-25,000)",
@@ -93687,7 +93693,7 @@
 ]
 },
 "honeywell-camera-installation-prices-dutchess-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 246,
 "first": [
 "rendered word count 2,862 (required 12,000-25,000)",
@@ -93758,7 +93764,7 @@
 ]
 },
 "honeywell-camera-installation-prices-hudson-valley": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 231,
 "first": [
 "rendered word count 2,907 (required 12,000-25,000)",
@@ -93828,7 +93834,7 @@
 ]
 },
 "honeywell-camera-installation-prices-long-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 245,
 "first": [
 "rendered word count 2,862 (required 12,000-25,000)",
@@ -93898,7 +93904,7 @@
 ]
 },
 "honeywell-camera-installation-prices-manhattan": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 246,
 "first": [
 "rendered word count 2,817 (required 12,000-25,000)",
@@ -93969,7 +93975,7 @@
 ]
 },
 "honeywell-camera-installation-prices-nassau-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 246,
 "first": [
 "rendered word count 2,862 (required 12,000-25,000)",
@@ -94040,7 +94046,7 @@
 ]
 },
 "honeywell-camera-installation-prices-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 245,
 "first": [
 "rendered word count 2,817 (required 12,000-25,000)",
@@ -94110,7 +94116,7 @@
 ]
 },
 "honeywell-camera-installation-prices-orange-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 246,
 "first": [
 "rendered word count 2,862 (required 12,000-25,000)",
@@ -94181,7 +94187,7 @@
 ]
 },
 "honeywell-camera-installation-prices-putnam-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 246,
 "first": [
 "rendered word count 2,862 (required 12,000-25,000)",
@@ -94252,7 +94258,7 @@
 ]
 },
 "honeywell-camera-installation-prices-queens": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 246,
 "first": [
 "rendered word count 2,817 (required 12,000-25,000)",
@@ -94323,7 +94329,7 @@
 ]
 },
 "honeywell-camera-installation-prices-rockland-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 246,
 "first": [
 "rendered word count 2,862 (required 12,000-25,000)",
@@ -94394,7 +94400,7 @@
 ]
 },
 "honeywell-camera-installation-prices-staten-island": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 241,
 "first": [
 "rendered word count 2,862 (required 12,000-25,000)",
@@ -94462,7 +94468,7 @@
 ]
 },
 "honeywell-camera-installation-prices-suffolk-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 246,
 "first": [
 "rendered word count 2,862 (required 12,000-25,000)",
@@ -94533,7 +94539,7 @@
 ]
 },
 "honeywell-camera-installation-prices-ulster-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 246,
 "first": [
 "rendered word count 2,862 (required 12,000-25,000)",
@@ -94604,7 +94610,7 @@
 ]
 },
 "honeywell-camera-installation-prices-westchester-county": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 246,
 "first": [
 "rendered word count 2,862 (required 12,000-25,000)",
@@ -94675,8 +94681,8 @@
 ]
 },
 "intercom-installation-allerton-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 170 chars (required 150-160)",
@@ -94714,7 +94720,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -94828,7 +94833,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -94891,7 +94895,7 @@
 ]
 },
 "intercom-installation-bath-beach-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 29,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -94932,8 +94936,8 @@
 ]
 },
 "intercom-installation-bathgate-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 170 chars (required 150-160)",
@@ -94971,7 +94975,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -95085,7 +95088,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -95148,7 +95150,7 @@
 ]
 },
 "intercom-installation-bay-ridge-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Bay Ridge is mostly a replacement job inside buildings that are close to a hundred ye'",
@@ -95170,8 +95172,8 @@
 ]
 },
 "intercom-installation-baychester-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -95209,7 +95211,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -95322,7 +95323,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -95385,8 +95385,8 @@
 ]
 },
 "intercom-installation-bedford-park-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -95424,7 +95424,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -95537,7 +95536,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -95600,8 +95598,8 @@
 ]
 },
 "intercom-installation-bedford-stuyvesant-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 245,
+"checked": "2027-01-02",
+"fails": 244,
 "first": [
 "rendered word count 6,250 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -95720,7 +95718,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -95784,8 +95781,8 @@
 ]
 },
 "intercom-installation-belmont-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 169 chars (required 150-160)",
@@ -95823,7 +95820,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -95937,7 +95933,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -96000,8 +95995,8 @@
 ]
 },
 "intercom-installation-bensonhurst-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,110 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -96121,7 +96116,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -96185,8 +96179,8 @@
 ]
 },
 "intercom-installation-bergen-beach-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,240 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -96306,7 +96300,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -96370,7 +96363,7 @@
 ]
 },
 "intercom-installation-beverley-square-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Beverley Square is mostly a job about big houses and long distances inside them.'",
@@ -96392,7 +96385,7 @@
 ]
 },
 "intercom-installation-boerum-hill-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 29,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -96433,7 +96426,7 @@
 ]
 },
 "intercom-installation-borough-park-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 29,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -96474,7 +96467,7 @@
 ]
 },
 "intercom-installation-brighton-beach-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 30,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -96516,8 +96509,8 @@
 ]
 },
 "intercom-installation-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1057,
+"checked": "2027-01-02",
+"fails": 1043,
 "first": [
 "rendered word count 4,369 (required 12,000-25,000)",
 "meta description is 142 chars (required 150-160)",
@@ -96605,7 +96598,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -96669,8 +96661,8 @@
 ]
 },
 "intercom-installation-bronx-river-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "meta description is 132 chars (required 150-160)",
@@ -96708,7 +96700,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -96822,7 +96813,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -96885,8 +96875,8 @@
 ]
 },
 "intercom-installation-bronxdale-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 134 chars (required 150-160)",
@@ -96924,7 +96914,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -97038,7 +97027,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -97101,8 +97089,8 @@
 ]
 },
 "intercom-installation-bronxwood-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 134 chars (required 150-160)",
@@ -97140,7 +97128,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -97254,7 +97241,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -97317,7 +97303,7 @@
 ]
 },
 "intercom-installation-brooklyn-chinatown-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 29,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -97358,8 +97344,8 @@
 ]
 },
 "intercom-installation-brooklyn-heights-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 250,
+"checked": "2027-01-02",
+"fails": 249,
 "first": [
 "rendered word count 6,266 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
@@ -97480,7 +97466,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -97544,7 +97529,7 @@
 ]
 },
 "intercom-installation-brooklyn-navy-yard-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in the Brooklyn Navy Yard is a workplace job, not an apartment job.'",
@@ -97566,8 +97551,8 @@
 ]
 },
 "intercom-installation-brooklyn-new-york": {
-"checked": "2026-12-31",
-"fails": 341,
+"checked": "2027-01-02",
+"fails": 337,
 "first": [
 "rendered word count 4,817 (required 12,000-25,000)",
 "meta description is 145 chars (required 150-160)",
@@ -97647,7 +97632,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-heights-bronx-ny: X",
@@ -97700,10 +97684,10 @@
 ]
 },
 "intercom-installation-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 230,
+"checked": "2027-01-02",
+"fails": 229,
 "first": [
-"rendered word count 5,044 (required 12,000-25,000)",
+"rendered word count 5,053 (required 12,000-25,000)",
 "meta description is 145 chars (required 150-160)",
 "rating 4.7 / 201 not shown in visible text",
 "exact warranty text missing or altered (see WARRANTY in tools/check_page.py)"
@@ -97786,7 +97770,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -97850,8 +97833,8 @@
 ]
 },
 "intercom-installation-brownsville-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 245,
+"checked": "2027-01-02",
+"fails": 244,
 "first": [
 "rendered word count 6,129 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -97970,7 +97953,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -98034,8 +98016,8 @@
 ]
 },
 "intercom-installation-bruckner-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 170 chars (required 150-160)",
@@ -98073,7 +98055,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -98187,7 +98168,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -98250,7 +98230,7 @@
 ]
 },
 "intercom-installation-bushwick-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Bushwick is mostly a small-building job.'",
@@ -98272,8 +98252,8 @@
 ]
 },
 "intercom-installation-cadman-plaza-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,242 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -98393,7 +98373,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -98457,7 +98436,7 @@
 ]
 },
 "intercom-installation-canarsie-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 29,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -98498,7 +98477,7 @@
 ]
 },
 "intercom-installation-carroll-gardens-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Carroll Gardens starts with a question almost no other Brooklyn neighborhood asks: wh'",
@@ -98520,8 +98499,8 @@
 ]
 },
 "intercom-installation-castle-hill-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -98559,7 +98538,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -98672,7 +98650,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -98735,8 +98712,8 @@
 ]
 },
 "intercom-installation-city-island-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -98774,7 +98751,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -98887,7 +98863,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -98950,7 +98925,7 @@
 ]
 },
 "intercom-installation-city-line-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -98976,8 +98951,8 @@
 ]
 },
 "intercom-installation-claremont-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 171 chars (required 150-160)",
@@ -99015,7 +98990,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -99129,7 +99103,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -99192,8 +99165,8 @@
 ]
 },
 "intercom-installation-clason-point-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -99231,7 +99204,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -99344,7 +99316,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -99407,13 +99378,13 @@
 ]
 },
 "intercom-installation-clinton-hill-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "intercom-installation-co-op-city-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $290 from START_PRICES (set by Anwar): 'Intercom installation in Co-op City, Bronx is priced per entrance and per job, after we know whether the door '",
@@ -99435,8 +99406,8 @@
 ]
 },
 "intercom-installation-cobble-hill-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,263 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -99556,7 +99527,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -99620,7 +99590,7 @@
 ]
 },
 "intercom-installation-columbia-street-waterfront-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Columbia Street Waterfront starts with a fact that surprises people who have only see'",
@@ -99642,8 +99612,8 @@
 ]
 },
 "intercom-installation-concourse-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 171 chars (required 150-160)",
@@ -99681,7 +99651,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -99795,7 +99764,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -99858,7 +99826,7 @@
 ]
 },
 "intercom-installation-coney-island-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Coney Island means planning for buildings most of Brooklyn does not have.'",
@@ -99880,7 +99848,7 @@
 ]
 },
 "intercom-installation-country-club-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $290 from START_PRICES (set by Anwar): 'Intercom installation in Country Club, Bronx is quoted house by house at our Bronx rate, once we know how many'",
@@ -99902,8 +99870,8 @@
 ]
 },
 "intercom-installation-crotona-park-east-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,475 (required 12,000-25,000)",
 "meta description is 138 chars (required 150-160)",
@@ -99941,7 +99909,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -100055,7 +100022,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -100118,7 +100084,7 @@
 ]
 },
 "intercom-installation-crown-heights-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Crown Heights is mostly a job about large, old, shared buildings and the people who d'",
@@ -100140,7 +100106,7 @@
 ]
 },
 "intercom-installation-cypress-hills-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -100167,8 +100133,8 @@
 ]
 },
 "intercom-installation-ditmas-park-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,242 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -100288,7 +100254,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -100352,7 +100317,7 @@
 ]
 },
 "intercom-installation-downtown-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Downtown Brooklyn is mostly lobby work at a scale few Brooklyn neighborhoods match.'",
@@ -100374,7 +100339,7 @@
 ]
 },
 "intercom-installation-dumbo-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Dumbo, Brooklyn means fitting a modern entry system into buildings that were made to '",
@@ -100396,10 +100361,10 @@
 ]
 },
 "intercom-installation-dutchess-county-ny": {
-"checked": "2026-12-31",
-"fails": 393,
+"checked": "2027-01-02",
+"fails": 391,
 "first": [
-"rendered word count 3,470 (required 12,000-25,000)",
+"rendered word count 3,479 (required 12,000-25,000)",
 "meta description is 113 chars (required 150-160)",
 "unbalanced <div>: 376 open vs 375 close",
 "phone (347) 934-8335 is tel-linked but not approved for dutchess-county (allowed: (800) 486-0943, (845) 640-3835)"
@@ -100491,7 +100456,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -100557,7 +100521,7 @@
 ]
 },
 "intercom-installation-dyker-heights-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -100584,7 +100548,7 @@
 ]
 },
 "intercom-installation-east-flatbush-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -100612,7 +100576,7 @@
 ]
 },
 "intercom-installation-east-new-york-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in East New York, Brooklyn covers a wider spread of buildings than almost any other part'",
@@ -100634,8 +100598,8 @@
 ]
 },
 "intercom-installation-east-tremont-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -100673,7 +100637,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -100786,7 +100749,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -100849,7 +100811,7 @@
 ]
 },
 "intercom-installation-east-williamsburg-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 16,
 "first": [
 "meta description is 161 chars (required 150-160)",
@@ -100877,8 +100839,8 @@
 ]
 },
 "intercom-installation-eastchester-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -100916,7 +100878,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -101029,7 +100990,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -101092,8 +101052,8 @@
 ]
 },
 "intercom-installation-edenwald-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 170 chars (required 150-160)",
@@ -101131,7 +101091,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -101245,7 +101204,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -101308,8 +101266,8 @@
 ]
 },
 "intercom-installation-edgewater-park-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "meta description is 135 chars (required 150-160)",
@@ -101347,7 +101305,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -101461,7 +101418,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -101524,7 +101480,7 @@
 ]
 },
 "intercom-installation-fairmount-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -101551,8 +101507,8 @@
 ]
 },
 "intercom-installation-fieldston-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 171 chars (required 150-160)",
@@ -101590,7 +101546,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -101704,7 +101659,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -101767,7 +101721,7 @@
 ]
 },
 "intercom-installation-fiske-terrace-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Fiske Terrace, Brooklyn is mostly about distance.'",
@@ -101789,7 +101743,7 @@
 ]
 },
 "intercom-installation-flatbush-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -101815,8 +101769,8 @@
 ]
 },
 "intercom-installation-flatlands-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,110 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -101936,7 +101890,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -102000,8 +101953,8 @@
 ]
 },
 "intercom-installation-fordham-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 169 chars (required 150-160)",
@@ -102039,7 +101992,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -102153,7 +102105,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -102216,7 +102167,7 @@
 ]
 },
 "intercom-installation-fort-greene-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Fort Greene, Brooklyn is mostly about one kind of building used in many ways: the 185'",
@@ -102238,7 +102189,7 @@
 ]
 },
 "intercom-installation-fort-hamilton-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 15,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -102265,8 +102216,8 @@
 ]
 },
 "intercom-installation-foxhurst-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 170 chars (required 150-160)",
@@ -102304,7 +102255,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -102418,7 +102368,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -102481,7 +102430,7 @@
 ]
 },
 "intercom-installation-fulton-ferry-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -102507,7 +102456,7 @@
 ]
 },
 "intercom-installation-gerritsen-beach-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Gerritsen Beach is mostly a house job, not a lobby job, and that changes what a good '",
@@ -102529,8 +102478,8 @@
 ]
 },
 "intercom-installation-gowanus-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,125 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -102650,7 +102599,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -102714,7 +102662,7 @@
 ]
 },
 "intercom-installation-gravesend-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Gravesend, Brooklyn means giving every apartment or household a reliable way to see o'",
@@ -102736,8 +102684,8 @@
 ]
 },
 "intercom-installation-greenpoint-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,125 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -102857,7 +102805,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -102921,7 +102868,7 @@
 ]
 },
 "intercom-installation-greenwood-heights-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -102946,8 +102893,8 @@
 ]
 },
 "intercom-installation-harding-park-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -102985,7 +102932,6 @@
 "file size N B is within N KB of sibling intercom-installation-foxhurst-bronx-ny (N B) and shares N% ",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -103098,7 +103044,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -103161,8 +103106,8 @@
 ]
 },
 "intercom-installation-highbridge-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -103200,7 +103145,6 @@
 "file size N B is within N KB of sibling intercom-installation-foxhurst-bronx-ny (N B) and shares N% ",
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -103313,7 +103257,6 @@
 "question duplicated on sibling intercom-installation-harding-park-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -103376,7 +103319,7 @@
 ]
 },
 "intercom-installation-highland-park-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -103401,7 +103344,7 @@
 ]
 },
 "intercom-installation-homecrest-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -103441,8 +103384,8 @@
 ]
 },
 "intercom-installation-hudson-hill-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -103480,7 +103423,6 @@
 "file size N B is within N KB of sibling intercom-installation-foxhurst-bronx-ny (N B) and shares N% ",
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -103593,7 +103535,6 @@
 "question duplicated on sibling intercom-installation-harding-park-bronx-ny: X",
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -103656,10 +103597,10 @@
 ]
 },
 "intercom-installation-hudson-valley-ny": {
-"checked": "2026-12-31",
-"fails": 268,
+"checked": "2027-01-02",
+"fails": 266,
 "first": [
-"rendered word count 4,861 (required 12,000-25,000)",
+"rendered word count 4,870 (required 12,000-25,000)",
 "meta description is 121 chars (required 150-160)",
 "unbalanced <div>: 483 open vs 482 close",
 "phone (347) 934-8335 is tel-linked but not approved for hudson-valley (allowed: (800) 486-0943)"
@@ -103745,7 +103686,6 @@
 "question duplicated on sibling intercom-installation-harding-park-bronx-ny: X",
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -103810,223 +103750,14 @@
 ]
 },
 "intercom-installation-hunts-point-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
-"first": [
-"rendered word count 4,433 (required 12,000-25,000)",
-"rating 4.7 / 201 not shown in visible text",
-"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
-"hf: landing_page is None (required 'intercom-installation-hunts-point-bronx-ny', extensionless)"
-],
-"kinds": [
-"JSON-LD block N contains an HTML entity (Unicode only)",
-"N figure images (exactly N required)",
-"_redirects needs exactly one X rule (found N rule(s) for /intercom-installation-hunts-point-bronx-ny",
-"answer-first: first sentence must give the starting price $N from START_PRICES (set by Anwar): X",
-"answer-first: first sentence under the HN doesnXintercom installationXProfessional intercom system i",
-"exact warranty text missing or altered (see WARRANTY in tools/check_page.py)",
-"file size N B is within N KB of sibling intercom-installation-allerton-bronx-ny (N B) and shares N% ",
-"file size N B is within N KB of sibling intercom-installation-bathgate-bronx-ny (N B) and shares N% ",
-"file size N B is within N KB of sibling intercom-installation-baychester-bronx-ny (N B) and shares N",
-"file size N B is within N KB of sibling intercom-installation-bedford-park-bronx-ny (N B) and shares",
-"file size N B is within N KB of sibling intercom-installation-belmont-bronx-ny (N B) and shares N% o",
-"file size N B is within N KB of sibling intercom-installation-bronx-river-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-bronxdale-bronx-ny (N B) and shares N%",
-"file size N B is within N KB of sibling intercom-installation-bronxwood-bronx-ny (N B) and shares N%",
-"file size N B is within N KB of sibling intercom-installation-bruckner-bronx-ny (N B) and shares N% ",
-"file size N B is within N KB of sibling intercom-installation-castle-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-city-island-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-claremont-bronx-ny (N B) and shares N%",
-"file size N B is within N KB of sibling intercom-installation-clason-point-bronx-ny (N B) and shares",
-"file size N B is within N KB of sibling intercom-installation-concourse-bronx-ny (N B) and shares N%",
-"file size N B is within N KB of sibling intercom-installation-crotona-park-east-bronx-ny (N B) and s",
-"file size N B is within N KB of sibling intercom-installation-east-tremont-bronx-ny (N B) and shares",
-"file size N B is within N KB of sibling intercom-installation-eastchester-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-edenwald-bronx-ny (N B) and shares N% ",
-"file size N B is within N KB of sibling intercom-installation-edgewater-park-bronx-ny (N B) and shar",
-"file size N B is within N KB of sibling intercom-installation-fieldston-bronx-ny (N B) and shares N%",
-"file size N B is within N KB of sibling intercom-installation-fordham-bronx-ny (N B) and shares N% o",
-"file size N B is within N KB of sibling intercom-installation-foxhurst-bronx-ny (N B) and shares N% ",
-"file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
-"file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
-"file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
-"file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
-"file size N B is within N KB of sibling intercom-installation-laconia-bronx-ny (N B) and shares N% o",
-"file size N B is within N KB of sibling intercom-installation-longwood-bronx-ny (N B) and shares N% ",
-"file size N B is within N KB of sibling intercom-installation-melrose-bronx-ny (N B) and shares N% o",
-"file size N B is within N KB of sibling intercom-installation-morris-heights-bronx-ny (N B) and shar",
-"file size N B is within N KB of sibling intercom-installation-mount-eden-bronx-ny (N B) and shares N",
-"file size N B is within N KB of sibling intercom-installation-mount-hope-bronx-ny (N B) and shares N",
-"file size N B is within N KB of sibling intercom-installation-norwood-bronx-ny (N B) and shares N% o",
-"file size N B is within N KB of sibling intercom-installation-olinville-bronx-ny (N B) and shares N%",
-"file size N B is within N KB of sibling intercom-installation-parkchester-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-pelham-parkway-bronx-ny (N B) and shar",
-"file size N B is within N KB of sibling intercom-installation-port-morris-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-riverdale-bronx-ny (N B) and shares N%",
-"file size N B is within N KB of sibling intercom-installation-schuylerville-bronx-ny (N B) and share",
-"file size N B is within N KB of sibling intercom-installation-silver-beach-bronx-ny (N B) and shares",
-"file size N B is within N KB of sibling intercom-installation-spuyten-duyvil-bronx-ny (N B) and shar",
-"file size N B is within N KB of sibling intercom-installation-throggs-neck-bronx-ny (N B) and shares",
-"file size N B is within N KB of sibling intercom-installation-tremont-bronx-ny (N B) and shares N% o",
-"file size N B is within N KB of sibling intercom-installation-unionport-bronx-ny (N B) and shares N%",
-"file size N B is within N KB of sibling intercom-installation-university-heights-bronx-ny (N B) and ",
-"file size N B is within N KB of sibling intercom-installation-van-cortlandt-village-bronx-ny (N B) a",
-"file size N B is within N KB of sibling intercom-installation-van-nest-bronx-ny (N B) and shares N% ",
-"file size N B is within N KB of sibling intercom-installation-wakefield-bronx-ny (N B) and shares N%",
-"file size N B is within N KB of sibling intercom-installation-washingtonville-bronx-ny (N B) and sha",
-"file size N B is within N KB of sibling intercom-installation-west-farms-bronx-ny (N B) and shares N",
-"file size N B is within N KB of sibling intercom-installation-westchester-heights-bronx-ny (N B) and",
-"file size N B is within N KB of sibling intercom-installation-westchester-square-bronx-ny (N B) and ",
-"file size N B is within N KB of sibling intercom-installation-williamsbridge-bronx-ny (N B) and shar",
-"file size N B is within N KB of sibling intercom-installation-woodlawn-heights-bronx-ny (N B) and sh",
-"file size N B is within N KB of sibling intercom-installation-woodstock-bronx-ny (N B) and shares N%",
-"hf: landing_page is None (required X, extensionless)",
-"live sibling intercom-installation-brooklyn-ny doesn't link back to /intercom-installation-hunts-poi",
-"live sibling intercom-installation-dutchess-county-ny doesn't link back to /intercom-installation-hu",
-"live sibling intercom-installation-hudson-valley-ny doesn't link back to /intercom-installation-hunt",
-"live sibling intercom-installation-long-island-ny doesn't link back to /intercom-installation-hunts-",
-"live sibling intercom-installation-manhattan-ny doesn't link back to /intercom-installation-hunts-po",
-"live sibling intercom-installation-nassau-county-new-york doesn't link back to /intercom-installatio",
-"live sibling intercom-installation-nyc doesn't link back to /intercom-installation-hunts-point-bronx",
-"live sibling intercom-installation-orange-county-ny doesn't link back to /intercom-installation-hunt",
-"live sibling intercom-installation-putnam-county-ny doesn't link back to /intercom-installation-hunt",
-"live sibling intercom-installation-queens-ny doesn't link back to /intercom-installation-hunts-point",
-"live sibling intercom-installation-rockland-county-ny doesn't link back to /intercom-installation-hu",
-"live sibling intercom-installation-staten-island-ny doesn't link back to /intercom-installation-hunt",
-"live sibling intercom-installation-suffolk-county-new-york doesn't link back to /intercom-installati",
-"live sibling intercom-installation-ulster-county-ny doesn't link back to /intercom-installation-hunt",
-"live sibling intercom-installation-westchester-county-ny doesn't link back to /intercom-installation",
-"missing <meta> og:description",
-"missing <meta> og:image",
-"missing <meta> og:title",
-"missing <meta> og:type",
-"missing <meta> og:url",
-"missing <meta> twitter:card",
-"missing <meta> twitter:description",
-"missing <meta> twitter:image",
-"missing <meta> twitter:title",
-"no BreadcrumbList schema",
-"no HowTo schema",
-"no Service schema",
-"no cross-link to live sibling /intercom-installation-dutchess-county-ny",
-"no cross-link to live sibling /intercom-installation-hudson-valley-ny",
-"no cross-link to live sibling /intercom-installation-long-island-ny",
-"no cross-link to live sibling /intercom-installation-orange-county-ny",
-"no cross-link to live sibling /intercom-installation-putnam-county-ny",
-"no cross-link to live sibling /intercom-installation-rockland-county-ny",
-"no cross-link to live sibling /intercom-installation-ulster-county-ny",
-"no cross-link to live sibling /intercom-installation-westchester-county-ny",
-"no dateModified in schema",
-"no visible FAQ (.faq-question / .faq-answer)",
-"no visible X date",
-"qf: landing_page is None (required X, extensionless)",
-"question duplicated on sibling intercom-installation-allerton-bronx-ny: X",
-"question duplicated on sibling intercom-installation-bathgate-bronx-ny: X",
-"question duplicated on sibling intercom-installation-baychester-bronx-ny: X",
-"question duplicated on sibling intercom-installation-bedford-park-bronx-ny: X",
-"question duplicated on sibling intercom-installation-bedford-stuyvesant-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-belmont-bronx-ny: X",
-"question duplicated on sibling intercom-installation-bensonhurst-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-bergen-beach-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-bronx-ny: X",
-"question duplicated on sibling intercom-installation-bronx-river-bronx-ny: X",
-"question duplicated on sibling intercom-installation-bronxdale-bronx-ny: X",
-"question duplicated on sibling intercom-installation-bronxwood-bronx-ny: X",
-"question duplicated on sibling intercom-installation-brooklyn-heights-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-brooklyn-new-york: X",
-"question duplicated on sibling intercom-installation-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-brownsville-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-bruckner-bronx-ny: X",
-"question duplicated on sibling intercom-installation-cadman-plaza-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-castle-hill-bronx-ny: X",
-"question duplicated on sibling intercom-installation-city-island-bronx-ny: X",
-"question duplicated on sibling intercom-installation-claremont-bronx-ny: X",
-"question duplicated on sibling intercom-installation-clason-point-bronx-ny: X",
-"question duplicated on sibling intercom-installation-cobble-hill-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-concourse-bronx-ny: X",
-"question duplicated on sibling intercom-installation-crotona-park-east-bronx-ny: X",
-"question duplicated on sibling intercom-installation-ditmas-park-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-dutchess-county-ny: X",
-"question duplicated on sibling intercom-installation-east-tremont-bronx-ny: X",
-"question duplicated on sibling intercom-installation-eastchester-bronx-ny: X",
-"question duplicated on sibling intercom-installation-edenwald-bronx-ny: X",
-"question duplicated on sibling intercom-installation-edgewater-park-bronx-ny: X",
-"question duplicated on sibling intercom-installation-fieldston-bronx-ny: X",
-"question duplicated on sibling intercom-installation-flatlands-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-fordham-bronx-ny: X",
-"question duplicated on sibling intercom-installation-foxhurst-bronx-ny: X",
-"question duplicated on sibling intercom-installation-gowanus-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-greenpoint-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-harding-park-bronx-ny: X",
-"question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
-"question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
-"question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
-"question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
-"question duplicated on sibling intercom-installation-kingsbridge-heights-bronx-ny: X",
-"question duplicated on sibling intercom-installation-laconia-bronx-ny: X",
-"question duplicated on sibling intercom-installation-long-island-ny: X",
-"question duplicated on sibling intercom-installation-longwood-bronx-ny: X",
-"question duplicated on sibling intercom-installation-madison-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-manhattan-ny: X",
-"question duplicated on sibling intercom-installation-melrose-bronx-ny: X",
-"question duplicated on sibling intercom-installation-midwood-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-morris-heights-bronx-ny: X",
-"question duplicated on sibling intercom-installation-mount-eden-bronx-ny: X",
-"question duplicated on sibling intercom-installation-mount-hope-bronx-ny: X",
-"question duplicated on sibling intercom-installation-nassau-county-new-york: X",
-"question duplicated on sibling intercom-installation-new-lots-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-norwood-bronx-ny: X",
-"question duplicated on sibling intercom-installation-ocean-parkway-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-olinville-bronx-ny: X",
-"question duplicated on sibling intercom-installation-orange-county-ny: X",
-"question duplicated on sibling intercom-installation-park-slope-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-parkchester-bronx-ny: X",
-"question duplicated on sibling intercom-installation-pelham-parkway-bronx-ny: X",
-"question duplicated on sibling intercom-installation-port-morris-bronx-ny: X",
-"question duplicated on sibling intercom-installation-putnam-county-ny: X",
-"question duplicated on sibling intercom-installation-queens-new-york: X",
-"question duplicated on sibling intercom-installation-queens-ny: X",
-"question duplicated on sibling intercom-installation-ridgewood-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-riverdale-bronx-ny: X",
-"question duplicated on sibling intercom-installation-rockland-county-new-york: X",
-"question duplicated on sibling intercom-installation-rockland-county-ny: X",
-"question duplicated on sibling intercom-installation-schuylerville-bronx-ny: X",
-"question duplicated on sibling intercom-installation-sheepshead-bay-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-silver-beach-bronx-ny: X",
-"question duplicated on sibling intercom-installation-spring-creek-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-spuyten-duyvil-bronx-ny: X",
-"question duplicated on sibling intercom-installation-staten-island-ny: X",
-"question duplicated on sibling intercom-installation-suffolk-county-new-york: X",
-"question duplicated on sibling intercom-installation-throggs-neck-bronx-ny: X",
-"question duplicated on sibling intercom-installation-tremont-bronx-ny: X",
-"question duplicated on sibling intercom-installation-ulster-county-ny: X",
-"question duplicated on sibling intercom-installation-unionport-bronx-ny: X",
-"question duplicated on sibling intercom-installation-university-heights-bronx-ny: X",
-"question duplicated on sibling intercom-installation-van-cortlandt-village-bronx-ny: X",
-"question duplicated on sibling intercom-installation-van-nest-bronx-ny: X",
-"question duplicated on sibling intercom-installation-vinegar-hill-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-wakefield-bronx-ny: X",
-"question duplicated on sibling intercom-installation-washingtonville-bronx-ny: X",
-"question duplicated on sibling intercom-installation-west-farms-bronx-ny: X",
-"question duplicated on sibling intercom-installation-westchester-county-ny: X",
-"question duplicated on sibling intercom-installation-westchester-heights-bronx-ny: X",
-"question duplicated on sibling intercom-installation-westchester-square-bronx-ny: X",
-"question duplicated on sibling intercom-installation-williamsbridge-bronx-ny: X",
-"question duplicated on sibling intercom-installation-wingate-brooklyn-ny: X",
-"question duplicated on sibling intercom-installation-woodlawn-heights-bronx-ny: X",
-"question duplicated on sibling intercom-installation-woodstock-bronx-ny: X",
-"rating N / N not shown in visible text",
-"rendered word count N (required N-N)",
-"schema AggregateRating is not ratingValue N / reviewCount N"
-]
+"checked": "2027-01-02",
+"fails": 0,
+"first": [],
+"kinds": []
 },
 "intercom-installation-indian-village-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "meta description is 135 chars (required 150-160)",
@@ -104065,7 +103796,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
 "file size N B is within N KB of sibling intercom-installation-laconia-bronx-ny (N B) and shares N% o",
@@ -104179,7 +103909,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-heights-bronx-ny: X",
@@ -104241,7 +103970,7 @@
 ]
 },
 "intercom-installation-jerome-park-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -104281,8 +104010,8 @@
 ]
 },
 "intercom-installation-kensington-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,124 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -104403,7 +104132,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-heights-bronx-ny: X",
@@ -104466,8 +104194,8 @@
 ]
 },
 "intercom-installation-kingsbridge-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -104506,7 +104234,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
 "file size N B is within N KB of sibling intercom-installation-laconia-bronx-ny (N B) and shares N% o",
@@ -104619,7 +104346,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-heights-bronx-ny: X",
@@ -104681,8 +104407,8 @@
 ]
 },
 "intercom-installation-kingsbridge-heights-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "meta description is 140 chars (required 150-160)",
@@ -104721,7 +104447,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-laconia-bronx-ny (N B) and shares N% o",
@@ -104835,7 +104560,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -104897,8 +104621,8 @@
 ]
 },
 "intercom-installation-laconia-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 169 chars (required 150-160)",
@@ -104937,7 +104661,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -105051,7 +104774,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -105113,7 +104835,7 @@
 ]
 },
 "intercom-installation-locust-point-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -105153,10 +104875,10 @@
 ]
 },
 "intercom-installation-long-island-ny": {
-"checked": "2026-12-31",
-"fails": 367,
+"checked": "2027-01-02",
+"fails": 364,
 "first": [
-"rendered word count 4,341 (required 12,000-25,000)",
+"rendered word count 4,350 (required 12,000-25,000)",
 "meta description is 86 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for long-island (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for long-island"
@@ -105258,7 +104980,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -105322,8 +105043,8 @@
 ]
 },
 "intercom-installation-longwood-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 170 chars (required 150-160)",
@@ -105362,7 +105083,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -105476,7 +105196,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -105538,8 +105257,8 @@
 ]
 },
 "intercom-installation-madison-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,106 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -105660,7 +105379,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -105723,7 +105441,7 @@
 ]
 },
 "intercom-installation-manhattan-beach-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -105763,10 +105481,10 @@
 ]
 },
 "intercom-installation-manhattan-ny": {
-"checked": "2026-12-31",
-"fails": 1066,
+"checked": "2027-01-02",
+"fails": 1052,
 "first": [
-"rendered word count 4,387 (required 12,000-25,000)",
+"rendered word count 4,396 (required 12,000-25,000)",
 "meta description is 146 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for manhattan (allowed: (800) 486-0943, (929) 560-0737)",
 "visible phone (347) 934-8335 is not approved for manhattan"
@@ -105859,7 +105577,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -105923,7 +105640,7 @@
 ]
 },
 "intercom-installation-mapleton-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -105963,7 +105680,7 @@
 ]
 },
 "intercom-installation-marine-park-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Marine Park means designing around two very different kinds of property that sit a fe'",
@@ -105985,8 +105702,8 @@
 ]
 },
 "intercom-installation-melrose-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 169 chars (required 150-160)",
@@ -106025,7 +105742,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -106139,7 +105855,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -106201,8 +105916,8 @@
 ]
 },
 "intercom-installation-midwood-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,127 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -106323,7 +106038,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -106386,7 +106100,7 @@
 ]
 },
 "intercom-installation-mill-basin-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -106426,8 +106140,8 @@
 ]
 },
 "intercom-installation-morris-heights-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "meta description is 135 chars (required 150-160)",
@@ -106466,7 +106180,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -106580,7 +106293,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -106642,7 +106354,7 @@
 ]
 },
 "intercom-installation-morris-park-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -106682,7 +106394,7 @@
 ]
 },
 "intercom-installation-morrisania-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 28,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -106722,14 +106434,14 @@
 ]
 },
 "intercom-installation-mott-haven-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 0,
 "first": [],
 "kinds": []
 },
 "intercom-installation-mount-eden-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -106768,7 +106480,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -106881,7 +106592,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -106943,8 +106653,8 @@
 ]
 },
 "intercom-installation-mount-hope-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -106983,7 +106693,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -107096,7 +106805,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -107158,10 +106866,10 @@
 ]
 },
 "intercom-installation-nassau-county-new-york": {
-"checked": "2026-12-31",
-"fails": 416,
+"checked": "2027-01-02",
+"fails": 413,
 "first": [
-"rendered word count 3,696 (required 12,000-25,000)",
+"rendered word count 3,705 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for nassau-county (allowed: (516) 346-5778, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nassau-county",
 "visible phone (347) 934-8335 is not approved for nassau-county"
@@ -107253,7 +106961,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -107317,8 +107024,8 @@
 ]
 },
 "intercom-installation-new-lots-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,245 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -107439,7 +107146,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -107502,7 +107208,7 @@
 ]
 },
 "intercom-installation-new-utrecht-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in New Utrecht, Brooklyn is mostly about putting a working entry system where there was '",
@@ -107524,8 +107230,8 @@
 ]
 },
 "intercom-installation-norwood-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 169 chars (required 150-160)",
@@ -107564,7 +107270,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -107678,7 +107383,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -107740,10 +107444,10 @@
 ]
 },
 "intercom-installation-nyc": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 123,
 "first": [
-"rendered word count 5,674 (required 12,000-25,000)",
+"rendered word count 5,683 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for nyc (allowed: (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for nyc",
 "visible phone (347) 934-8335 is not approved for nyc"
@@ -107836,7 +107540,7 @@
 ]
 },
 "intercom-installation-ocean-hill-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -107861,8 +107565,8 @@
 ]
 },
 "intercom-installation-ocean-parkway-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,248 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -107983,7 +107687,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -108046,8 +107749,8 @@
 ]
 },
 "intercom-installation-olinville-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 171 chars (required 150-160)",
@@ -108086,7 +107789,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -108200,7 +107902,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -108262,10 +107963,10 @@
 ]
 },
 "intercom-installation-orange-county-ny": {
-"checked": "2026-12-31",
-"fails": 392,
+"checked": "2027-01-02",
+"fails": 390,
 "first": [
-"rendered word count 3,468 (required 12,000-25,000)",
+"rendered word count 3,477 (required 12,000-25,000)",
 "meta description is 115 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for orange-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for orange-county"
@@ -108358,7 +108059,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -108422,8 +108122,8 @@
 ]
 },
 "intercom-installation-park-slope-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 245,
+"checked": "2027-01-02",
+"fails": 244,
 "first": [
 "rendered word count 6,263 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -108543,7 +108243,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -108606,7 +108305,7 @@
 ]
 },
 "intercom-installation-park-versailles-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -108632,8 +108331,8 @@
 ]
 },
 "intercom-installation-parkchester-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -108672,7 +108371,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -108785,7 +108483,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -108847,7 +108544,7 @@
 ]
 },
 "intercom-installation-pelham-bay-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -108872,7 +108569,7 @@
 ]
 },
 "intercom-installation-pelham-gardens-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 14,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -108898,8 +108595,8 @@
 ]
 },
 "intercom-installation-pelham-parkway-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "meta description is 135 chars (required 150-160)",
@@ -108938,7 +108635,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -109052,7 +108748,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -109114,8 +108809,8 @@
 ]
 },
 "intercom-installation-port-morris-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -109154,7 +108849,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -109267,7 +108961,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -109329,7 +109022,7 @@
 ]
 },
 "intercom-installation-prospect-heights-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -109354,7 +109047,7 @@
 ]
 },
 "intercom-installation-prospect-lefferts-gardens-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Prospect Lefferts Gardens, Brooklyn usually means one of two jobs: a new lobby system'",
@@ -109377,7 +109070,7 @@
 ]
 },
 "intercom-installation-prospect-park-south-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Prospect Park South, Brooklyn means two very different jobs that sit a few hundred fe'",
@@ -109399,10 +109092,10 @@
 ]
 },
 "intercom-installation-putnam-county-ny": {
-"checked": "2026-12-31",
-"fails": 392,
+"checked": "2027-01-02",
+"fails": 390,
 "first": [
-"rendered word count 3,459 (required 12,000-25,000)",
+"rendered word count 3,468 (required 12,000-25,000)",
 "meta description is 114 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for putnam-county (allowed: (800) 486-0943, (845) 640-3835)",
 "visible phone (347) 934-8335 is not approved for putnam-county"
@@ -109495,7 +109188,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -109559,8 +109251,8 @@
 ]
 },
 "intercom-installation-queens-new-york": {
-"checked": "2026-12-31",
-"fails": 1066,
+"checked": "2027-01-02",
+"fails": 1052,
 "first": [
 "rendered word count 3,847 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
@@ -109655,7 +109347,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -109719,10 +109410,10 @@
 ]
 },
 "intercom-installation-queens-ny": {
-"checked": "2026-12-31",
-"fails": 1071,
+"checked": "2027-01-02",
+"fails": 1057,
 "first": [
-"rendered word count 4,391 (required 12,000-25,000)",
+"rendered word count 4,400 (required 12,000-25,000)",
 "meta description is 149 chars (required 150-160)",
 "phone (347) 934-8335 is tel-linked but not approved for queens (allowed: (347) 434-6392, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for queens"
@@ -109820,7 +109511,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -109884,7 +109574,7 @@
 ]
 },
 "intercom-installation-remsen-village-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -109909,8 +109599,8 @@
 ]
 },
 "intercom-installation-ridgewood-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,124 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -110031,7 +109721,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -110094,8 +109783,8 @@
 ]
 },
 "intercom-installation-riverdale-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 171 chars (required 150-160)",
@@ -110134,7 +109823,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -110248,7 +109936,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -110310,8 +109997,8 @@
 ]
 },
 "intercom-installation-rockland-county-new-york": {
-"checked": "2026-12-31",
-"fails": 416,
+"checked": "2027-01-02",
+"fails": 413,
 "first": [
 "rendered word count 3,172 (required 12,000-25,000)",
 "meta description is 147 chars (required 150-160)",
@@ -110409,7 +110096,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -110473,10 +110159,10 @@
 ]
 },
 "intercom-installation-rockland-county-ny": {
-"checked": "2026-12-31",
-"fails": 393,
+"checked": "2027-01-02",
+"fails": 391,
 "first": [
-"rendered word count 3,462 (required 12,000-25,000)",
+"rendered word count 3,471 (required 12,000-25,000)",
 "meta description is 123 chars (required 150-160)",
 "unbalanced <div>: 376 open vs 375 close",
 "phone (347) 934-8335 is tel-linked but not approved for rockland-county (allowed: (800) 486-0943, (845) 640-3835)"
@@ -110569,7 +110255,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -110634,8 +110319,8 @@
 ]
 },
 "intercom-installation-schuylerville-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,391 (required 12,000-25,000)",
 "meta description is 134 chars (required 150-160)",
@@ -110674,7 +110359,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -110788,7 +110472,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -110850,7 +110533,7 @@
 ]
 },
 "intercom-installation-sea-gate-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Sea Gate, Brooklyn starts from a fact most installers miss: by the time a visitor rea'",
@@ -110872,8 +110555,8 @@
 ]
 },
 "intercom-installation-sheepshead-bay-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,258 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -110994,7 +110677,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -111057,8 +110739,8 @@
 ]
 },
 "intercom-installation-silver-beach-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1034,
+"checked": "2027-01-02",
+"fails": 1019,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -111097,7 +110779,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -111210,7 +110891,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -111272,7 +110952,7 @@
 ]
 },
 "intercom-installation-soundview-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -111297,7 +110977,7 @@
 ]
 },
 "intercom-installation-south-slope-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 10,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in South Slope, Brooklyn means putting a reliable panel at the street door and a station'",
@@ -111319,7 +110999,7 @@
 ]
 },
 "intercom-installation-south-williamsburg-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 16,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -111347,8 +111027,8 @@
 ]
 },
 "intercom-installation-spring-creek-brooklyn-ny": {
-"checked": "2026-12-31",
-"fails": 246,
+"checked": "2027-01-02",
+"fails": 245,
 "first": [
 "rendered word count 6,239 (required 12,000-25,000)",
 "rating 4.7 / 201 not shown in visible text",
@@ -111469,7 +111149,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -111532,8 +111211,8 @@
 ]
 },
 "intercom-installation-spuyten-duyvil-bronx-ny": {
-"checked": "2026-12-31",
-"fails": 1035,
+"checked": "2027-01-02",
+"fails": 1020,
 "first": [
 "rendered word count 4,433 (required 12,000-25,000)",
 "meta description is 135 chars (required 150-160)",
@@ -111572,7 +111251,6 @@
 "file size N B is within N KB of sibling intercom-installation-harding-park-bronx-ny (N B) and shares",
 "file size N B is within N KB of sibling intercom-installation-highbridge-bronx-ny (N B) and shares N",
 "file size N B is within N KB of sibling intercom-installation-hudson-hill-bronx-ny (N B) and shares ",
-"file size N B is within N KB of sibling intercom-installation-hunts-point-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-indian-village-bronx-ny (N B) and shar",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-bronx-ny (N B) and shares ",
 "file size N B is within N KB of sibling intercom-installation-kingsbridge-heights-bronx-ny (N B) and",
@@ -111686,7 +111364,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -111748,7 +111425,7 @@
 ]
 },
 "intercom-installation-starrett-city-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -111773,10 +111450,10 @@
 ]
 },
 "intercom-installation-staten-island-ny": {
-"checked": "2026-12-31",
-"fails": 1062,
+"checked": "2027-01-02",
+"fails": 1048,
 "first": [
-"rendered word count 4,453 (required 12,000-25,000)",
+"rendered word count 4,462 (required 12,000-25,000)",
 "approved phone (347) 934-8335 for staten-island is not tel-linked",
 "phone (718) 957-1295 is tel-linked but not approved for staten-island (allowed: (347) 934-8335, (800) 486-0943)",
 "rating 4.7 / 201 not shown in visible text"
@@ -111867,7 +111544,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -111931,7 +111607,7 @@
 ]
 },
 "intercom-installation-stuyvesant-heights-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 11,
 "first": [
 "answer-first: first sentence must give the starting price $250 from START_PRICES (set by Anwar): 'Intercom installation in Stuyvesant Heights, Brooklyn means fitting a modern entry system to houses and buildi'",
@@ -111954,10 +111630,10 @@
 ]
 },
 "intercom-installation-suffolk-county-new-york": {
-"checked": "2026-12-31",
-"fails": 416,
+"checked": "2027-01-02",
+"fails": 413,
 "first": [
-"rendered word count 3,733 (required 12,000-25,000)",
+"rendered word count 3,742 (required 12,000-25,000)",
 "phone (347) 934-8335 is tel-linked but not approved for suffolk-county (allowed: (631) 407-2884, (800) 486-0943)",
 "visible phone (347) 934-8335 is not approved for suffolk-county",
 "visible phone (347) 934-8335 is not approved for suffolk-county"
@@ -112049,7 +111725,6 @@
 "question duplicated on sibling intercom-installation-highbridge-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-hill-bronx-ny: X",
 "question duplicated on sibling intercom-installation-hudson-valley-ny: X",
-"question duplicated on sibling intercom-installation-hunts-point-bronx-ny: X",
 "question duplicated on sibling intercom-installation-indian-village-bronx-ny: X",
 "question duplicated on sibling intercom-installation-kensington-brooklyn-ny: X",
 "question duplicated on sibling intercom-installation-kingsbridge-bronx-ny: X",
@@ -112113,7 +111788,7 @@
 ]
 },
 "intercom-installation-sunset-park-brooklyn-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
@@ -112138,7 +111813,7 @@
 ]
 },
 "intercom-installation-the-hub-bronx-ny": {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "fails": 13,
 "first": [
 "rating 4.7 / 201 not shown in visible text",
