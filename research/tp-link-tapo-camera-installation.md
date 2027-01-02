@@ -316,3 +316,38 @@
 - **Reddit and city data:** No Reddit threads came up. I also didn't find HPD, 311 or DOB counts tied to cameras.
 - **Question sources:** None of the questions above came from PAA, Reddit or the other channels you listed. They come from Brick Underground, JustAnswer, and FAQ sections on competitor and vendor sites.
 - **Competitor claims:** Much of the Brooklyn-specific detail (prices, install times, Wi-Fi claims) comes from competitors' marketing pages. Check it independently before publishing.
+
+## Bronx, Bronx — /tp-link-tapo-camera-installation-bronx (factory research, 2027-01-02)
+
+- A Bronx-specific Tapo installation page was found. It says the research found no Bronx Reddit threads or local-news coverage specifically about Tapo installs, and no HPD violation or 311 complaint data about tenant cameras; it also notes LPC rules apply to street-facing façades in historic districts. These are claims on a service-provider page, not independently verified city records — https://www.abstractenterprisessecuritysystems.com/tp-link-tapo-camera-installation-nyc
+- Local security-installation providers describe Bronx work in multifamily apartment buildings, attached row houses, homes, storefronts, and mixed-use properties. Common camera locations include entrances, lobbies, mail areas, stairwells, laundry rooms, rear entrances, and roof doors — https://senecasecurity.com/security-cameras-bronx/
+- Bronx buildings may require different mounting and cable-routing approaches: one local installer describes brick, stucco, siding, concrete, plaster, basements, attics, risers, and existing conduit as relevant surfaces or routes. This is general security-camera installation information, not Tapo-specific field evidence — https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- A Bronx installer describes wired PoE and Cat6 systems routed through risers as an approach for building-wide coverage. That does not establish that a particular Tapo model supports PoE; check the camera’s specifications before planning power or cabling — https://senecasecurity.com/security-cameras-bronx/
+- Local providers also advertise intercom, access-control, and structured-cabling work alongside cameras, indicating that shared entry and wiring conditions can be part of a building project. The sources do not establish that Tapo integrates with any specific Bronx building’s entry system — https://www.protectoramerica.com/services/security-systems-bronx
+- **HPD violations, 311 complaints, DOB permits, and LPC rules:** The available search results did not provide primary-source records or a verified Bronx-specific dataset about Tapo cameras. The Tapo service page mentions LPC rules for historic-district street façades, but no LPC source or specific approval requirement was found — https://www.abstractenterprisessecuritysystems.com/tp-link-tapo-camera-installation-nyc
+- **Local news, Reddit, Quora, Yelp, and other community evidence:** No independently verifiable Bronx discussion, complaint, review, or news item specifically about Tapo camera installation was returned. EMPTY for specific Tapo-related local evidence.
+
+### Questions people ask — Tapo Camera Installation in Bronx
+
+- EMPTY — no Google People Also Ask, People Also Search For, or related-search results were captured — EMPTY
+- EMPTY — no AnswerThePublic-style question fan-out was captured — EMPTY
+- EMPTY — no Bing or DuckDuckGo question results were captured — EMPTY
+- EMPTY — no relevant Reddit, Quora, Yelp, X, YouTube, TikTok, Hacker News, or Polymarket questions were captured — EMPTY
+
+### AI Overview — Tapo Camera Installation in Bronx
+
+- EMPTY — no Google AI Overview text or cited sources were captured for “tapo camera installation Bronx” or “tapo camera installation cost Bronx.”
+
+Sources:
+- https://www.abstractenterprisessecuritysystems.com/security-camera-installation-bronx-ny
+- https://senecasecurity.com/security-cameras-bronx/
+- https://www.abstractenterprisessecuritysystems.com/tp-link-tapo-camera-installation-nyc
+- https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx
+- https://www.protectoramerica.com/services/security-systems-bronx
+- https://nycsecuritysystemspro.com/security-camera-installation-bronx/
+- https://senecasecurity.com/security-installation-bronx/
+- https://affordablehomeelectronics.com/security-cameras-bronx
+- https://www.paxsecurity.com/security-installation-bronx
+- https://www.protectoramerica.com/services/security-camera-installation-nyc
+- https://securityicam.com/locations/the-bronx-ny/
+- https://www.abstractenterprisessecuritysystems.com/tp-link-tapo-camera-installation-hudson-valley

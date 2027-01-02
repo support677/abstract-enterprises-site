@@ -2311,7 +2311,7 @@ TODO | blink-camera-installation-ulster-county | Blink Camera Installation | Uls
 TODO | tp-link-tapo-camera-installation-manhattan | Tapo Camera Installation | Manhattan | up /tp-link-tapo-camera-installation-nyc | (929) 560-0737 | GBP Bronx
 LIVE | tp-link-tapo-camera-installation-brooklyn | Tapo Camera Installation | Brooklyn | up /tp-link-tapo-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | tp-link-tapo-camera-installation-queens | Tapo Camera Installation | Queens | up /tp-link-tapo-camera-installation-nyc | (347) 434-6392 | GBP Bronx
-BUILDING 2027-01-02T01:59Z factory | tp-link-tapo-camera-installation-bronx | Tapo Camera Installation | Bronx | up /tp-link-tapo-camera-installation-nyc | (646) 490-0629 | GBP Bronx
+LIVE | tp-link-tapo-camera-installation-bronx | Tapo Camera Installation | Bronx | up /tp-link-tapo-camera-installation-nyc | (646) 490-0629 | GBP Bronx
 TODO | tp-link-tapo-camera-installation-staten-island | Tapo Camera Installation | Staten Island | up /tp-link-tapo-camera-installation-nyc | (347) 934-8335 | GBP Brooklyn
 TODO | tp-link-tapo-camera-installation-nassau-county | Tapo Camera Installation | Nassau | up /tp-link-tapo-camera-installation-long-island | (516) 346-5778 | GBP Brooklyn
 TODO | tp-link-tapo-camera-installation-suffolk-county | Tapo Camera Installation | Suffolk | up /tp-link-tapo-camera-installation-long-island | (631) 407-2884 | GBP Brooklyn
